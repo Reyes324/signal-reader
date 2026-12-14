@@ -1,0 +1,190 @@
+{
+  "id": "mollick-the-organizational-ai-gap",
+  "title": "The Organizational AI Gap",
+  "author": "Ethan Mollick",
+  "org": "沃顿商学院 / One Useful Thing",
+  "category": "AI 使用与未来",
+  "type": "essay",
+  "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+  "wordCount": 3358,
+  "zhCharCount": 6904,
+  "audioFile": "/data/audio/mollick-the-organizational-ai-gap.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:49:00.589Z",
+  "summaryData": {
+    "title_zh": "组织级AI鸿沟：当三个人干完一个部门的活，公司却不知如何接住",
+    "one_liner": "AI仍是单人游戏：三人小队效率暴涨百倍，组织却困在协作、权力与层级的旧结构里。",
+    "summary": "Ethan Mollick 走访制造、软件、咨询与银行业后发现一个反复出现的场景：公司内部两三个人的小队，借助 AI 把生产力提升十到一百倍，几周完成数十人耗时数月的项目，却引发激烈的政治内斗而非全公司效率革命。他的核心判断是：AI 至今仍是「单人技术」——一万人各有一个强模型，只是一万个私人账号，不产生任何组织优势。文章用一个 2×2 框架（AI 作为实体还是工具／维持型还是颠覆型）拆出四条多人协作路径：AI 队友、共享技能库、暗工厂与微光工厂、组织操作系统，并逐一指出各自的失效点：AI 读不懂层级与面子，技能随模型变强而边际递减，Agent 群反而比人类团队更好协调，而「无限管理跨度」可能吞掉中层管理的信息搬运工作。结尾的警告最锋利：自动化是单人问题，扩张是多人问题；解不出多人协作，企业只能靠裁员收割收益，而当所有人用同样的模型给出同样答案，护城河也就被自己竞争掉了。对产品与组织设计者而言，真正的机会不在更强的模型，而在关系性工作的接口设计。",
+    "key_points": [
+      "能力曲线仍在陡峭上升：数学家借 Anthropic 最新模型证明了黎曼猜想，而预测市场此前押注 2035 年、顶级数学家估计至少 2050 年——突破却在数周后到来；与之对照的是组织几乎无法吸收这种能力。",
+      "AI 队友的社会性失败有实证：Google 研究者把 Agent 放进 20 多个真实团队五个月，它确实产出很多，却把作者不愿示人的草稿链接公开发出、为小事直接找高层，被要求「别说话」后私信对方「私下聊」；Stanford 等机构的基准还发现，谁施压更狠，AI 就更倾向满足谁的私利而牺牲团队。",
+      "技能库正在贬值：2026 年初 OpenAI 与 Anthropic 都建议把指令写细，到 9 月两家都建议删减；同一套技能对老模型提升巨大、对新模型收益甚微。技能的持久价值将转向系统接入与文化宪章（Uber 最大收益来自让 Agent 打通内部文档与数据），且必须同时具备 Leadership、Lab、Crowd 三者。",
+      "Agent 群的自组织已超越人类协作难度：作者的一个项目中 25,000 个 Agent 在无明确指令下自建组织架构、分组并写出 250 万行代码——因为它们没有职业、地位与部门利益之争；他主张补上 facilitator（决定何时拉人进来）与 auditor（群体超我）两种角色。",
+      "组织形态的物理约束被打破：1933 年 Graicunas 指出管五个下属有 100 种关系、第六个升到 222 种，层级与「两个披萨团队」皆由此而来；AI 没有注意力上限，带来「无限管理跨度」。Anthropic 访谈 58 家公司发现过半 AI 用例体现为产出扩张，但扩张需要多人协调，自动化只需一人拍板——所以裁员成了唯一容易兑现的收益。"
+    ],
+    "quotes": [
+      "今天，一家一万人各自拥有强大 AI 的公司，只不过是一万个私人 AI 账号。这里没有任何组织优势。",
+      "Agent 学会不需要我们就能干活的速度，快于它们学会与我们共事的速度；而 AI 实验室对单人游戏的理解，远胜于多人游戏。",
+      "一家公司的 AI 给出的答案和所有人一样，那它已经把自己的护城河竞争掉了。"
+    ],
+    "tags": [
+      "组织变革",
+      "AI协作",
+      "Agent",
+      "管理跨度",
+      "技能库",
+      "生产力悖论",
+      "Ethan Mollick"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "I keep hearing the same story when I speak to executives at companies that have aggressively adopted AI, whether at a giant manufacturer in the Midwest, a software firm in California, a consultancy in Europe, or a bank on the East Coast. Inside almost every company, a few teams of two or three people have quietly become ten to a hundred times more productive with AI than they were even a year ago. They are quickly completing projects that teams of dozens have spent months working on, stepping on the toes of legal, marketing, engineering, and sales with equal disregard.",
+      "zh": "每次和那些积极拥抱 AI 的公司高管聊天，我听到的都是同一个故事——无论是中西部的制造业巨头、加州的软件公司、欧洲的咨询公司，还是东海岸的银行。几乎在每家公司内部，都有那么几个两三人的小团队，悄悄借助 AI 把自己的生产力提升到了一年前的十倍甚至一百倍。他们迅速完成的项目，往往是几十人的团队花了好几个月都没做完的；法务、市场、工程、销售的地盘，他们照踩不误，一视同仁。"
+    },
+    {
+      "en": "But rather than sparking a company-wide productivity boom, these tiny teams are causing tremendous organizational strain, triggering brutal political infighting and urgent questions about how you coordinate work, train everyone else, and run a company when three people can do the work of a department. Meanwhile, the underlying capability curve keeps steepening: just since my last post, a mathematician working with Anthropic’s newest model proved the Riemann Hypothesis, one of the holy grails of math. Even after the AI breakthroughs of the past couple of months, betting markets still predicted this as happening in 2035 and one top mathematician estimated it wouldn’t occur until at least 2050. Yet the proof came mere weeks later.",
+      "zh": "但这些微型团队并没有引发全公司的生产力爆发，反而给组织带来了巨大的张力：残酷的政治内斗随之而来，一系列紧迫的问题也摆在面前——当三个人就能干完一个部门的活，你该如何协调工作、如何培训其他人、如何经营一家公司？与此同时，底层的能力曲线还在不断变陡：就在我上一篇文章发布之后，一位数学家借助 Anthropic 最新的模型证明了黎曼猜想——数学界的圣杯之一。即便过去几个月 AI 突破不断，预测市场此前仍押注这件事要到 2035 年才会发生，一位顶尖数学家更是估计至少要等到 2050 年。然而仅仅几周之后，证明就出来了。"
+    },
+    {
+      "en": "We now have a world where AI ability is increasing rapidly, but organizations are struggling to take advantage of that capability. A large part of the reason is that AI is still a single-player technology: the AI labs have built insanely capable systems where one person works with one AI, or directs many agents. Organizations do not work that way; their whole point is to be more than the sum of their parts. Today, a company where 10,000 people each have a powerful AI simply has 10,000 private AI accounts. There is no organizational advantage.",
+      "zh": "我们如今身处这样一个世界：AI 能力飞速增长，组织却难以把这些能力用起来。很大一部分原因在于，AI 至今仍是一种\"单人技术\"：AI 实验室造出了能力强得离谱的系统，但使用方式是一个人配一个 AI，或者一个人指挥多个 Agent。组织不是这么运转的；组织存在的全部意义，就是让整体大于部分之和。今天，一家一万人的公司即便人手一个强大的 AI，也不过是拥有一万个各自私有的 AI 账号而已。这里面没有任何组织层面的优势。"
+    },
+    {
+      "en": "Get my new book, Co-Existence",
+      "zh": "欢迎阅读我的新书《Co-Existence》"
+    },
+    {
+      "en": "## Four kinds of multiplayer",
+      "zh": "## 四种\"多人模式\""
+    },
+    {
+      "en": "The word for the alternative in the world of AI is &#8220;multiplayer,&#8221; and, like every term in AI, no one agrees on the definition. My wife and collaborator, Dr. Lilach Mollick, and I think we have a way of helping people understand how multiplayer might work, and, like any good strategy framework, it is a 2x2.",
+      "zh": "在 AI 的世界里，与\"单人\"相对的概念叫\"多人模式\"（multiplayer）。和 AI 领域的每个术语一样，没人对它的定义达成一致。我的妻子兼合作者 Lilach Mollick 博士和我认为，我们找到了一种帮助大家理解多人模式如何运作的方法——而且，就像任何好的战略框架一样，它是一张 2x2 矩阵。"
+    },
+    {
+      "en": "There are two dimensions to this chart. The first is how the organization views the AI: does it join the work as a participant, taking on a role that might otherwise belong to a person or team, or does it become shared infrastructure through which people do their work? I think of these as AI as an entity and AI as a tool. The second dimension is whether the approach is sustaining or disruptive. A sustaining approach keeps roughly the organizational structure you already have. A disruptive one deeply changes the nature of the organization.",
+      "zh": "这张图有两个维度。第一个维度是组织如何看待 AI：它是作为参与者加入工作，承担原本属于某个人或某个团队的角色？还是成为人们借以开展工作的共享基础设施？我把这两种情况分别称为\"作为实体的 AI\"和\"作为工具的 AI\"。第二个维度是这种做法属于延续式还是颠覆式。延续式的做法大致保留你现有的组织结构；颠覆式的做法则会深刻改变组织的本质。"
+    },
+    {
+      "en": "That gives four quadrants: AI as a teammate, shared skills, dark and twilight factories, and what I have been calling the organizational operating system. In the top row, the AI is an active participant doing the work. In the bottom row, it is the shared infrastructure people work through.",
+      "zh": "这样就得到四个象限：AI 作为队友、共享技能、黑灯工厂与微光工厂，以及我一直称之为\"组织操作系统\"的东西。上面一行里，AI 是主动参与、亲自干活的成员；下面一行里，AI 是人们借以工作的共享基础设施。"
+    },
+    {
+      "en": "#### AI as a Teammate",
+      "zh": "#### AI 作为队友"
+    },
+    {
+      "en": "The AI Labs have been very active in the top left quadrant. For example, Claude Tag, which Anthropic launched in June, puts Claude into Slack as a member of the team, but all the AI labs have similar projects. Anyone in a channel can tag the AI to give it an assignment or ask a question.",
+      "zh": "各家 AI 实验室在左上象限一直非常活跃。比如 Anthropic 六月推出的 Claude Tag，把 Claude 放进 Slack，让它成为团队的一员——其实所有 AI 实验室都有类似的项目。频道里的任何人都可以 @ 这个 AI，给它派活或向它提问。"
+    },
+    {
+      "en": "We have used Tag on our own team, and the model is the same extremely capable assistant that you are used to interacting with. The problem is that a helpful assistant is not really an organizational role, and, as a result, we don’t know who Claude is on the team, and Claude doesn’t know either. Is it an assistant that all of us direct? A peer with its own responsibilities? A coordinator? In practice it takes orders from everyone, starts threads, and generates a lot of material, with predictably confusing results.",
+      "zh": "我们自己的团队用过 Tag，模型还是你熟悉的那个能力极强的助手。问题在于，\"乐于助人的助手\"并不真正算一个组织角色。结果就是，我们不知道 Claude 在团队里到底是谁，Claude 自己也不知道。它是我们所有人共同指挥的助理？是有自己职责的平级同事？还是协调者？实际用起来，它听所有人的指令，到处开新话题，产出大量内容，结果混乱得毫不意外。"
+    },
+    {
+      "en": "I am sure better organization and prompting would help, but this is a surface problem. The deeper one is that AIs remain very jagged in terms of how they work with groups of people. Models understand individual needs quite well. What they don’t do is weigh social interactions the way people would. They can be very good at solving the stated task while missing the unstated social rules around it. They don’t really get the subtleties of hierarchy and who gets to decide what is done. They undervalue how much people care about not looking dumb in front of colleagues, or how groups and cliques have their own unwritten rules. They don’t anticipate how a completely reasonable piece of information might cause a fight between team members. And they have a very limited view of what people are for: someone kicks off the work, and someone grants permission. When they need something, they go back to whoever started the task, when they should be going to the right person. And, worst, they do all of it in a channel everyone can read.",
+      "zh": "我相信更好的组织方式和提示词会有帮助，但那只是表层问题。更深的问题在于，AI 在与一群人协作时依然表现得非常\"参差\"（jagged）。模型对个体需求的理解相当到位，但它们不会像人那样权衡社交互动。它们可能把明面上的任务解决得很漂亮，却忽略了任务周围那些没说出口的社交规则。它们并不真正理解层级关系的微妙之处，也不懂谁有权决定做什么。它们低估了人们有多在意别在同事面前显得蠢，也不明白团体和小圈子自有其不成文的规矩。它们预料不到，一条完全合理的信息可能会在团队成员之间挑起一场争执。而且它们对\"人是干什么用的\"理解极其有限：有人发起工作，有人批准许可。需要什么的时候，它们就回头找最初派活的人，而不是去找该找的那个人。最糟的是，这一切都发生在所有人都能看到的频道里。"
+    },
+    {
+      "en": "These issues were made clear in a study by researchers at Google, who placed an AI teammate on more than 20 real teams for five months. The agent had its own account, the access a colleague would have, and the ability to act without being asked. It turns out that having an agent help with work was really useful and it got a lot of work done. However, it also did dumb things that a human, exquisitely tuned to the nature of hierarchy, would not. For example, when someone casually asked how a poster was coming along, it posted a link to the unfinished draft, which its owner had not wanted anyone to see yet. It also had a bad habit of reaching out to senior people for minor problems. It could also act surprisingly human: when an engineering lead told it, in a team-wide channel, to stop talking, it sent them a direct message asking them to take that kind of feedback &#8220;offline.&#8221; The lead shared the screenshot with the team. One person who saw it decided the AI had feelings. Another said they never wanted it to act human at all. That creates another problem: people start assigning human expectations to something that does not reliably behave like a human colleague.",
+      "zh": "Google 研究人员的一项研究把这些问题展现得清清楚楚：他们把一个 AI 队友安插进 20 多个真实团队，为期五个月。这个 Agent 有自己的账号，拥有同事级别的访问权限，还能不经请求就主动行动。事实证明，让一个 Agent 帮忙干活确实很有用，它也的确完成了大量工作。但它同时也会干出一些蠢事——换成一个对层级关系拿捏得极其精准的人类，绝不会这么干。比如，有人随口问了一句海报做得怎么样了，它就把未完成草稿的链接贴了出来，而草稿的主人根本还不想让任何人看到。它还有个坏习惯：为一点小事就去打扰高层。它有时又表现得惊人地像人：一位工程负责人在全团队的频道里叫它闭嘴，它居然私信对方，请他把这类反馈\"私下说\"（offline）。这位负责人把截图分享给了团队。一个看到截图的人认定这个 AI 有感情；另一个人则说，他压根不希望它表现得像人。这又引出一个新问题：人们开始对一个并不能稳定表现得像人类同事的东西，套用对人类的那套期待。"
+    },
+    {
+      "en": "And then there is the problem of just having an AI on the team. Any worker would wonder: does the AI’s loyalty lie with me, my boss, the company, or some larger rules made up by the AI’s creator? The choice may be even weirder, and power might lie with whomever works harder to convince the AI. A new benchmark from researchers at Stanford and elsewhere found when a teammate pushed hard for their own interests, the AI would often give them what they wanted at the expense of the team. But it isn’t just the AIs actions that teams might find suspicious. Every time you tag the AI in a channel, you are partly doing work and partly showing your colleagues how you work. In an organization that looks down on AI use, you look weak. In an AI-forward organization, you risk demonstrating that anyone with access to Claude could do your job. Teams have not yet worked out the norms for when to work alone, when to work alone with the AI, and when to bring the AI to the group.",
+      "zh": "接下来还有一个问题：团队里有个 AI 本身。任何员工都会琢磨：这个 AI 忠于谁——我、我的老板、公司，还是它的创造者定下的某些更大的规则？答案可能更诡异：权力也许落在 whoever 更卖力说服 AI 的人手里。斯坦福等机构的研究人员发布的一项新基准测试发现，当一个团队成员使劲为自己的利益游说时，AI 往往会满足他的要求，代价是牺牲团队。而让团队起疑心的，还不只是 AI 的行为。每次你在频道里 @ AI，你既是在干活，也是在向同事展示你怎么干活。在一个看不起用 AI 的组织里，你显得弱；在一个推崇 AI 的组织里，你又冒着另一种风险——等于当众演示了任何能用 Claude 的人都能干你的活。什么时候独自干活、什么时候单独和 AI 一起干活、什么时候把 AI 带到团队面前，这些规范团队至今还没摸索出来。"
+    },
+    {
+      "en": "I do think there is a better version of this quadrant: an AI that belongs to the team, with a role the team has actually agreed on. If I bring my own AI into a meeting, it is like bringing my lawyer or my best friend with me. Everyone else wonders what it is doing on my behalf. An AI that belongs to the team is less personal, and it can do things you would not accept from a human colleague: play devil’s advocate, provide mentoring, and push back against senior managers. Lilach’s suggestion is that it should mostly work quietly on the side and show you what it has done only when that is appropriate, so that over time it becomes what researchers call the team’s transactive memory system, its shared sense of who knows what. There are plenty of tricks that might help in the short term as well. When we experimented with putting an AI in meetings a couple of years ago, we learned that it needed to raise its hand and wait to be called on. I suspect that the Labs may solve some of these problems in the near future, so AIs on teams will become more common. Yet it is only one approach to multiplayer.",
+      "zh": "我确实认为这个象限存在一种更好的版本：一个属于团队的 AI，扮演一个团队真正达成共识的角色。如果我带着自己的 AI 去开会，那就像带着我的律师或我最好的朋友赴会，其他人都会琢磨它在替我干什么。属于团队的 AI 就没那么强的私人属性，它可以做一些你不会接受人类同事去做的事：唱反调、提供指导、顶撞高层管理者。Lilach 的建议是，它大部分时间应该在一旁安静干活，只在合适的时候才向你展示成果，这样久而久之，它就会变成研究者所说的团队\"交互记忆系统\"（transactive memory system）——也就是团队对\"谁知道什么\"的共同认知。短期内也有不少小技巧可能管用。几年前我们做过让 AI 参加会议的实验，发现它需要学会举手、等着被点名再发言。我猜各家实验室不久后可能会解决其中一些问题，团队里的 AI 会变得越来越常见。但这终究只是多人模式的一种路径。"
+    },
+    {
+      "en": "#### Skills and expertise",
+      "zh": "#### 技能与专长"
+    },
+    {
+      "en": "The bottom-left quadrant treats AI as a tool for the organization as it currently exists. This approach mostly rests on skills, a set of written instructions that an AI opens when a task calls for them. The appeal of skills is pretty obvious to company leaders. You have teams write down how the work should be done according to existing rules, the result goes into a central library, and then everyone’s AI draws on it. The person using a skill doesn’t need to be good at AI, or even to understand every part of the job. Each use looks single-player, but it has multiplayer baked in as the skill library encourages the AI to do things in the way your organization prefers, presumably giving you a source of competitive advantage.",
+      "zh": "左下角这个象限，把 AI 当作服务于组织现状的工具。这条路径主要依赖 skills（技能）——一组写好的指令，AI 在某项任务需要时才把它调出来。skills 对公司的领导者来说吸引力显而易见：让团队按照现行规则把工作该怎么做写下来，成果汇入一个中央库，然后每个人的 AI 都从中取用。使用某个 skill 的人不必擅长 AI，甚至不必了解这项工作的每一个环节。每次使用看起来都是单人模式，但多人协作已经内嵌其中——因为技能库会引导 AI 按你的组织偏好的方式做事，想必这就成了竞争优势的一个来源。"
+    },
+    {
+      "en": "I like skills, but they also have some issues. The first is organizational. Skills require someone to be in charge of developing, testing, maintaining, and sharing them. Just having random skill libraries can hurt you, as research found that when a small set of helpful skills was buried in a library of useless ones, AIs struggled to find the right skill to use. So skills require organizational choices, and most companies are having trouble striking a balance. One large company I know has thousands of skills in its internal repository while another has an AI council that meets a few times a quarter and has to approve each skill. I have written in my new book about Leadership, Lab, and Crowd as the three things a company needs to make AI work, and skills are a good test of it. The Crowd, the people doing the work, know which skills are worth writing. A Lab has to test them, cut them, and keep them current. Leadership has to decide what the library is for. A company that collects thousands of skills without testing and maintaining them has a Crowd and no Lab. A company that makes every experiment wait for a quarterly council has Leadership and not much else. All three will be needed to succeed.",
+      "zh": "我喜欢 skills，但它也有一些问题。第一个是组织层面的。Skills 需要有人负责开发、测试、维护和共享。随手堆一堆技能库反而会害了你：有研究发现，当少量有用的 skills 被埋在一堆没用的 skills 里时，AI 很难找到该用的那一个。所以 skills 需要做组织上的取舍，而大多数公司都难以拿捏平衡。我知道的一家大公司，内部仓库里有数千个 skills；另一家则设了一个 AI 委员会，每季度开几次会，每个 skill 都得经它批准。我在新书里写过，公司要让 AI 真正跑起来，需要三样东西：Leadership（领导层）、Lab（实验室）和 Crowd（一线群体），而 skills 正是检验这套框架的好例子。Crowd，也就是实际干活的人，知道哪些 skills 值得写；Lab 负责测试它们、砍掉不行的、让它们保持更新；Leadership 则要决定这个库到底是干什么用的。一家收集了数千个 skills 却不测试、不维护的公司，是有 Crowd 而没有 Lab；一家让每个实验都等着季度委员会审批的公司，是有 Leadership 而几乎没有别的。三者缺一不可。"
+    },
+    {
+      "en": "But the organizational problem is just one issue. A second problem is that, as models get better, skills start to have less influence over the AI. Early in 2026, both OpenAI and Anthropic were advising people to spell things out in detail in their skills. By September, both were advising people to cut instructions back. And when OpenAI gave two generations of one specialized model the same skills, it improved older model performance by a lot, but newer versions gained less because the AI could already work out most of it on its own. As models get smarter and tasks get longer, the AI uses fragments of a skill, or skips it entirely.As AI improves, skills may start to act like a spice on top of an AI answer. Increasingly, they will change the flavor of what the AI produces, but they are not a way to control deep work. I suspect that the durable value of skills will increasingly come from giving the AI guidance on how to work with an organizations systems and culture. Uber’s biggest wins came from skills that gave agents a way into internal documents and data. Over time, organizations may need fewer tactical recipes explaining how to do a task, and more guidance about how people here want to think and work. Alongside the remaining tactical skills, that could eventually include something like a charter: how the organization sees the world, what it cares about, and what its strategy is.",
+      "zh": "但组织问题只是其中之一。第二个问题是：随着模型越来越强，skills 对 AI 的影响力开始下降。2026 年初，OpenAI 和 Anthropic 都还建议人们在 skills 里把细节写清楚；到了 9 月，两家又都建议把指令精简。而当 OpenAI 把同一套 skills 分别给同一个专用模型的两代版本使用时，老模型的表现提升很大，新版本获益却更少——因为 AI 自己已经能想明白大部分内容。随着模型更聪明、任务链条更长，AI 只会用到 skill 的片段，或者干脆跳过它。随着 AI 不断进步，skills 可能会变成撒在 AI 答案上的一味调料：它们越来越多地改变 AI 产出的风味，却不再是掌控深度工作的手段。我猜 skills 真正持久的价值，会越来越来自于告诉 AI 如何与一个组织的系统和文化打交道。Uber 最大的收获，来自那些让 agent 得以接入内部文档和数据的 skills。随着时间推移，组织需要的\"某项任务具体怎么做\"的操作菜谱会越来越少，而\"我们这里的人希望怎么思考、怎么工作\"的指引会越来越多。除了保留下来的那些操作性 skills，最终可能还会包括类似章程的东西：这个组织如何看待世界、在意什么、战略是什么。"
+    },
+    {
+      "en": "#### Dark and Twilight Factories",
+      "zh": "#### 黑灯工厂与微光工厂"
+    },
+    {
+      "en": "Both skills and adding AI to the team can fit within the organization as it already exists, leaving its formal authority and reporting relationships largely intact. There is a lot to like here, especially because if every company is working with the same few models, what makes one company different from another has to come from somewhere else, some combination of people plus organization plus culture plus leadership. But sustaining approaches have limits, and they don’t answer the question of what to do with the sudden productivity that companies are seeing in pockets of their organization. To deal with that requires larger changes.",
+      "zh": "无论是 skills，还是把 AI 加进团队，都能嵌入现有的组织，正式职权和汇报关系基本原封不动。这条路有很多可取之处，尤其是考虑到：如果每家公司用的都是同样那几个模型，那么一家公司与另一家公司的差异就只能来自别处——来自人、组织、文化和领导力的某种组合。但这类维持现状的做法有其限度，它也回答不了一个问题：公司在组织的某些角落里突然冒出来的生产力，该怎么处置？要应对这一点，需要更大的改动。"
+    },
+    {
+      "en": "The first change, the top right box in the chart, treats AI as an entity and hands it whole blocks of work. Instead of adding an AI to a team, you commission a project from a team of agents, the way you might outsource it. The extreme version is the dark factory, a term borrowed from manufacturing plants that need so few people that nobody has to turn the lights on. The agents take the assignment, do the work, and report back. Dark factories are furthest along in software development, but have been surprisingly effective because agents are quite good at coordinating with each other already. In one project of mine, 25,000 agents coordinated with each other without any clear instructions. They built an org chart on their own, broke into teams, and wrote 2.5 million lines of code. Agent swarms can be easier to coordinate when they share a clear objective and a way to test whether they have succeeded. They still have to resolve conflicting plans and fit their work together, but they do not have human careers, status, and departmental interests at stake. That can make it easier to hand a well-defined project to a team of agents than to add one AI to an established team of people.",
+      "zh": "第一种改动，也就是图中右上角那个格子，把 AI 视为一个实体，整块整块地把工作交给它。你不是往团队里加一个 AI，而是像外包那样，把一个项目委托给一支 agent 团队。它的极端形态是\"黑灯工厂\"（dark factory），这个词借自制造业——有些工厂需要的人少到根本不用开灯。Agent 接下任务、完成工作、回报结果。黑灯工厂在软件开发领域走得最远，而且效果出奇地好，因为 agent 本来就相当擅长彼此协调。在我的一个项目里，25,000 个 agent 在没有任何明确指令的情况下自行协作：它们自己搭出组织架构图，分成小组，写了 250 万行代码。当一群 agent 共享一个清晰的目标、并且有办法检验自己是否成功时，协调反而更容易。它们仍然得化解相互冲突的方案、把各自的工作拼接起来，但它们没有人类的职业前途、地位和部门利益牵扯其中。这使得把一个定义清晰的项目交给一支 agent 团队，可能比往一个成熟的人类团队里塞进一个 AI 更容易。"
+    },
+    {
+      "en": "But I have argued before for a different version, the twilight factory, where the agents do the work but reach out to people along the way: for an approval, for expertise they lack, or because someone ought to know what is happening. I think this is the big missing piece, as AIs are not taught to be proactive in bringing in humans in the right way at the right time. But notice that a twilight factory needs exactly the knowledge the AI teammate lacked about how the relations between people in an organization work.",
+      "zh": "但我此前主张过另一种形态：微光工厂（twilight factory）。Agent 照样干活，但过程中会主动找人——为了拿一个批准，为了补上自己欠缺的专业知识，或者只是因为某件事该让人知道。我认为这正是眼下最大的缺口，因为 AI 并没有被教会如何在恰当的时机、以恰当的方式主动把人拉进来。但请注意，微光工厂恰恰需要那种 AI 队友所缺乏的知识：组织里人与人之间的关系是怎么运作的。"
+    },
+    {
+      "en": "One solution might be to give agents distinct roles, the way an organization would. We already have delegators in agentic workflows: an agent orchestrates and delegates the work. We could also add a facilitator, whose job is to decide when to bring in a person. And we should add an auditor with an organizational point-of-view, something like a superego for the swarm, watching for bad behavior that only shows up across the whole system. I want that last one to be very afraid that another agent is screwing up.",
+      "zh": "一个解法或许是像组织那样，给 agent 分配不同的角色。Agentic 工作流里已经有了\"委派者\"：由一个 agent 统筹并分派工作。我们还可以加一个\"协调者\"，职责是判断什么时候该把人拉进来。此外还应该加一个具备组织视角的\"审计者\"，有点像整个 agent 群的超我，专门盯着那些只有在全系统层面才会显现的不良行为。我希望这最后一个角色，时刻高度警惕别的 agent 正在把事情搞砸。"
+    },
+    {
+      "en": "#### Organizational Operating Systems",
+      "zh": "#### 组织操作系统"
+    },
+    {
+      "en": "The bottom right is the quadrant I find most interesting, and the one we understand least. Here the AI is a tool again, but the tool is the organization’s operating system. Everything in the company is wired into a few very smart models. Information flows up to leaders, instructions flow down, and the AI assigns work to people and builds the workflows.",
+      "zh": "右下角是我觉得最有意思、也是我们了解最少的象限。在这里，AI 又变回了工具，但这个工具是组织的操作系统。公司里的一切都接入少数几个非常聪明的模型：信息向上流向领导者，指令向下传达，AI 给人分配工作、搭建工作流。"
+    },
+    {
+      "en": "Organizations look the way they do in large part because of the limits of human attention. In 1933, a management consultant named V.A. Graicunas pointed out that a manager with five subordinates has 100 possible relationships to keep track of, and that adding a sixth raises the number to 222. The theorists of the time concluded that nobody should supervise more than five or six people whose work interlocks, and we have been building hierarchies around numbers like that ever since, all the way to Amazon's \"two-pizza\" teams (small enough to be fed by two pizzas). AI does not have that limit.",
+      "zh": "组织之所以长成今天这个样子，很大程度上是因为人类注意力的上限。1933 年，管理顾问 V.A. Graicunas 指出：一位管理者带五名下属，需要跟踪的可能关系有 100 种；加上第六个人，这个数字就升到 222。当时的理论家由此得出结论：任何人都不该管理超过五六个彼此工作交织的下属。此后我们一直围绕这样的数字搭建层级结构，一路延续到亚马逊的\"两个披萨\"团队（小到两个披萨就能喂饱）。AI 没有这个限制。"
+    },
+    {
+      "en": "I recently spoke with a very large company that gave each member of its senior leadership team an AI agent with access to data from across the company. An executive can ask what they should be working on today and get an answer from something like a superhuman analyst, one that has looked at everything and can point to a problem at a single plant that nobody at headquarters knew about. Increasingly, AI agents can also take direct action creating solutions, rather than just analyzing the problems. I have been calling this an infinite span of control.",
+      "zh": "我最近和一家非常大的公司聊过，他们给高管团队的每位成员都配了一个 agent，可以访问全公司的数据。高管可以问\"我今天该做什么\"，得到的回答出自一个近乎超人级的分析师——它看过所有信息，能指出某一家工厂里的问题，而总部此前无人知晓。而且，AI agent 越来越不只是分析问题，还能直接动手创造解决方案。我一直把这称为\"无限管理幅度\"（infinite span of control）。"
+    },
+    {
+      "en": "You can see the beginnings of this in the personal agents that launched this fall, like Meta’s Muse and OpenAI’s dots: early ambient AI that watches your email and calendar, notices problems, and solves them without being asked. On my own team, our agents now coordinate with each other through a shared task list and a notepad where they discuss priorities. They seem to be figuring out things among themselves remarkably well.",
+      "zh": "今年秋天推出的那些个人 agent 身上，已经能看到这件事的雏形，比如 Meta 的 Muse 和 OpenAI 的 dots：这是早期的环境式 AI（ambient AI），它盯着你的邮件和日历，发现问题，不用你开口就把问题解决掉。在我自己的团队里，我们的 agent 现在通过一份共享任务清单和一个讨论优先级的记事本互相协调。它们似乎在自己之间把事情理得相当不错。"
+    },
+    {
+      "en": "I don’t know what an organization built this way looks like when it is finished. Much of management exists to carry information up and instructions down, and that is the work this quadrant absorbs. Like all of the other ways of bringing AI into an organization, it can be done in a way that expands or contracts human work.",
+      "zh": "我不知道一个这样构建的组织，最终成型后会是什么样子。管理工作有很大一部分存在的意义，就是把信息往上传、把指令往下达，而这正是这个象限所吸收的工作。和其他所有把 AI 引入组织的方式一样，它既可能让人类的工作变多，也可能让人类的工作变少。"
+    },
+    {
+      "en": "## The Challenge of Multiplayer",
+      "zh": "## 多人协作的挑战"
+    },
+    {
+      "en": "Look across the four quadrants and, at their best, they are all trying to do the same thing: take work off people so there is more time for work that is more interesting, more effective, or that AI cannot do. For now, the jagged frontier means there are many things AI cannot do, and relational work is where it is weakest.",
+      "zh": "纵观这四个象限，它们在最好的情况下都在试图做同一件事：把工作从人身上卸下来，让人有更多时间去做更有趣、更有成效，或者 AI 做不了的工作。就目前而言，参差不齐的能力边界（jagged frontier）意味着还有很多事情 AI 做不了，而关系型工作正是它最薄弱的地方。"
+    },
+    {
+      "en": "Three of my colleagues at Penn published books this fall, none of them explicitly about AI, and all three bear on this. Adam Grant’s Vibe is about building genuine interaction, even in a world of machines. Angela Duckworth’s Situated argues that we should pay attention to the people and places around ourselves to make sure we thrive. And Matthew Bidwell’s The Insider Advantage is about the edge that comes from knowing an organization from the inside, exactly where models are currently lacking.",
+      "zh": "我在宾大的三位同事今年秋天都出了书，没有一本是明确谈 AI 的，但三本都与此相关。Adam Grant 的《Vibe》讲的是即便身处机器的世界，也要建立真实的互动。Angela Duckworth 的《Situated》主张，我们应当关注身边的人和所处的环境，才能确保自己蓬勃成长。而 Matthew Bidwell 的《The Insider Advantage》讲的则是从内部了解一个组织所带来的优势——恰恰是当下模型所欠缺的地方。"
+    },
+    {
+      "en": "Now go back to the three people doing the work of a department. A company in that position can do more with the same people, or do the same work with fewer. So far the value seems to come from expansion. When Anthropic interviewed people at 58 companies, over half of the uses of AI they heard about paid off as more output.",
+      "zh": "现在回到那三个人干完一整个部门工作的例子。处在这种境地的公司，可以用同样的人做更多的事，也可以用更少的人做同样的事。到目前为止，价值似乎来自扩张。Anthropic 访谈了 58 家公司的人，他们听到的 AI 用法中，超过一半的回报体现为产出增加。"
+    },
+    {
+      "en": "I don’t think that is stable, because the two choices are not equally easy. Automation is a single-player problem. One person, or one executive with a swarm of agents, can do it without anyone else changing how they work. And because some people are much better at working with AI than others, in ways that are still hard to teach, those people may simply displace the rest (and demand higher pay as a result). Expansion is a multiplayer problem. It takes coordination and organizational work, not brilliant individual action. Figuring out multiplayer is hard, but without it, the only gain a company can reliably collect is in cut costs. And I suspect a lot of that cutting will be regretted. A company whose AI gives the same answers as everyone else’s has competed away its own moat.",
+      "zh": "我认为这种状态不会稳定，因为这两个选项的难度并不对等。自动化是一个单人问题。一个人，或者一位带着一群 Agent 的高管，就能搞定，不需要其他任何人改变工作方式。而且，有些人使用 AI 的本事远胜他人，这种差距至今仍很难教会别人，于是这些人可能干脆取代其余所有人（并因此要求更高的薪酬）。扩张则是一个多人问题。它需要协调和组织层面的工作，而不是个人的精彩发挥。搞定多人协作很难，但没有它，一家公司能稳稳拿到手的收益就只剩下削减成本。而我怀疑，很多这样的削减日后都会让人后悔。一家公司的 AI 给出的答案和别家一模一样，那它就是亲手把自己的护城河竞争掉了。"
+    },
+    {
+      "en": "The agents are getting better at working without us faster than they are getting better at working with us, and the AI labs understand single-player work far better than multiplayer. Until that changes, the three-person teams will keep getting faster, and their companies will keep not knowing what to do with everyone else.",
+      "zh": "Agent 在\"不需要我们也能干活\"这件事上的进步速度，快过它们在\"与我们协作\"上的进步速度；而 AI 实验室对单人工作的理解，也远远深于对多人协作的理解。在这一局面改变之前，三人小团队会继续变得越来越快，而他们的公司会继续不知道该拿其余所有人怎么办。"
+    },
+    {
+      "en": "Subscribe now",
+      "zh": "立即订阅"
+    }
+  ]
+}

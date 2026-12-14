@@ -1,0 +1,1035 @@
+{
+  "id": "lenny-claire-vo",
+  "title": "Claire Vo (ChatPRD): AI-native product management & shipping 10x faster",
+  "author": "Claire Vo × Lenny Rachitsky",
+  "org": "ChatPRD",
+  "category": "AI 工具与编程",
+  "type": "podcast",
+  "url": "https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/claire-vo/transcript.md",
+  "wordCount": 16035,
+  "zhCharCount": 32942,
+  "audioFile": "/data/audio/lenny-claire-vo.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:33:54.440Z",
+  "summaryData": {
+    "title_zh": "Claire Vo：AI 时代的产品管理——把宇宙的弧线掰向自己想要的方向",
+    "one_liner": "从文案到三家公司 CPO，她用「快胜过对」和主动争取，把职业与组织的节奏都调快一档。",
+    "summary": "Claire Vo 是 Color、Optimizely、LaunchDarkly 的首席产品官，也是两次创业者、工程师、设计师与营销人，并在业余时间做出了可能是最流行的 PM 专用 AI 工具 ChatPRD。在这期 Lenny's Podcast 中，她把自己从文案一路做到 CPO/CPTO 的路径拆解成一套可复制的方法：先想清楚自己要什么，明确说出来，再把「为什么公司需要这个岗位、为什么我是最合适的人」做成一份老板可以直接批准的方案——她正是靠一张画着自己名字的组织架构图拿下了第一个总监职位。她还谈到 CPTO 角色的兴起（产品、工程、设计合为一个决策口径）、如何在大公司里保持创业公司的时钟速度（今年要做的事，这半年就得做完），以及 AI 会替代哪些 PM 技能、又会以多快的速度重塑这个角色。对产品、技术与设计从业者而言，最有价值的启发是她的两条底层信条：把晋升当成解决公司问题而非个人诉求，以及在不确定中相信「快胜过对」——先做决定、先执行，再修正方向。",
+    "key_points": [
+      "职业跃迁的秘诀不是「我能做什么」，而是「我想要什么 + 让老板极易点头」：营销负责人离职时，她花半天画出组织架构图、把自己的名字放在顶端，连同下属安排、推行方案和 JD 一起递进老板办公室，直接拿下第一个总监岗；在 Optimizely 她明确告诉老板目标是 CPO，面试 LaunchDarkly 时更直言下一站是 CEO。",
+      "晋升对话要换朝向：不是「我想当总监、我需要下属」，而是「你有 9 个直接汇报人、需要杠杆，这个岗位存在能让组织做得更多，而我已证明了 A、B、C」。同时要摸清公司的人才日历与晋升周期——大组织里并非想升就能升；而与老板谈自身发展的对话，只占她全部沟通的约 0.005%，剩下的靠结果说话。",
+      "PM 是极度通才的角色，「向左向右走一点，才能向上走」：她通过接手营销增长拿到首个总监位，又在 Color 主动接下工程组织与非临床运营，最终形成 CPTO 模式——产品、工程、设计统一在一个负责人下，不再争「什么对产品最好/对工程最好」，只问「什么对组织最好」。她被招进后期公司，不是教它们像大公司一样运作，而是提醒它们仍可以像创业公司一样跑：把时钟速度调快一档，今年的事这半年做完。",
+      "对 AI 与 PM 的判断克制而清醒：「明年会消灭 PM 吗？大概不会。所需技能会变吗？会。会不会比我们所有人预期的更快？很可能。」她自己用夜晚和周末做出 ChatPRD 来验证这一点；面试候选人时她必问「你会如何改进我们的商业模式」，考察对方是否理解定价、单位经济与整条价值链上的杠杆点。人生信条则是「快胜过对」（Fast beats right）——与其反复推演完美解，不如有信念就先决策、先执行。"
+    ],
+    "quotes": [
+      "人们常以为我被招进后期公司，是要教他们像大公司那样运作；事实上我说，我是被雇来提醒他们——他们仍然可以像创业公司那样运作。",
+      "快胜过对。每当我在「反复琢磨一千年以求完美方案」和「凭信念做个决定然后开始执行」之间摇摆时，我一次又一次看到并相信：最终赢的是快。"
+    ],
+    "tags": [
+      "产品管理",
+      "AI原生产品",
+      "ChatPRD",
+      "CPTO",
+      "职业发展",
+      "组织与执行力"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# Bending the universe in your favor | Claire Vo (LaunchDarkly, Color, Optimizely, ChatPRD)",
+      "zh": "# 让宇宙向你倾斜 | Claire Vo（LaunchDarkly、Color、Optimizely、ChatPRD）"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 逐字稿"
+    },
+    {
+      "en": "Claire Vo (00:00:00):\nPeople often think that I get hired into later stage companies because I'm supposed to teach them how to operate like a big company, and in fact, I say I'm hired to remind them they can operate like a startup.",
+      "zh": "Claire Vo (00:00:00):\n人们常以为，我被招进后期阶段的公司，是要教他们像大公司那样运作。但实际上我会说，我被招进来是为了提醒他们：你们仍然可以像创业公司那样运作。"
+    },
+    {
+      "en": "Lenny (00:00:11):\nEverybody wants this. Everyone's like, \"Yes, move fast, amazing quality.\" What's an example of that for you?",
+      "zh": "Lenny (00:00:11):\n这是所有人都想要的。每个人都会说：\"对，既要跑得快，又要质量高。\"对你来说，有什么具体的例子吗？"
+    },
+    {
+      "en": "Claire Vo (00:00:16):\nI communicate to my leaders that my expectation is they bring in the clock speed one click faster. If you think something needs to be done this year, it needs to be done this half.",
+      "zh": "Claire Vo (00:00:16):\n我会明确告诉我的下属负责人：我的期望是，把节奏再调快一档。如果你觉得某件事今年内要做完，那它就得在这半年内做完。"
+    },
+    {
+      "en": "Lenny (00:00:24):\nThere may be a trend happening here of combining engineering product.",
+      "zh": "Lenny (00:00:24):\n这里可能正在出现一个趋势：把工程和产品合到一起。"
+    },
+    {
+      "en": "Claire Vo (00:00:27):\nI'm using CPTO for short code of running product and engineering design functionally together. There should be no debates over what's best for product or what's best for engineering, what's best for design speed. What is best for the organization?",
+      "zh": "Claire Vo (00:00:27):\n我用 CPTO 这个简称，指的就是把产品、工程和设计在职能上统一管起来。不该再争论什么对产品最好、什么对工程最好、什么对设计速度最好。真正该问的是：什么对整个组织最好？"
+    },
+    {
+      "en": "Lenny (00:00:38):\nYou built a tool called ChatPRD. My guess is it's the single most popular AI PM-specific tool out there.",
+      "zh": "Lenny (00:00:38):\n你做了一个叫 ChatPRD 的工具。我猜它是目前最流行的、专门面向产品经理的 AI 工具。"
+    },
+    {
+      "en": "Claire Vo (00:00:44):\nIs it going to eliminate PMs next year? Probably not. Are the skills required going to shift? Yes. Could they shift much faster than we all anticipate? Probably.",
+      "zh": "Claire Vo (00:00:44):\n它明年会取代产品经理吗？大概不会。所需的技能会变吗？会。变化的速度会不会远超我们所有人的预期？很可能。"
+    },
+    {
+      "en": "Lenny (00:00:56):\nToday, my guest is Claire Vo. Claire is a longtime chief product officer at Color, Optimizely, and currently chief product officer at LaunchDarkly. She's also been a two-time founder, engineer, designer, and a marketer. She's also the creator of ChatPRD, which I suspect is the most used PM-specific AI product out there, which she builds on nights and weekends.",
+      "zh": "Lenny (00:00:56):\n今天的嘉宾是 Claire Vo。Claire 曾在 Color、Optimizely 长期担任首席产品官，目前是 LaunchDarkly 的首席产品官。她还两次创业，做过工程师、设计师和市场人。她也是 ChatPRD 的作者——我怀疑这是目前使用最广的产品经理专用 AI 产品——而这个产品是她利用晚上和周末的时间做出来的。"
+    },
+    {
+      "en": "(00:01:19):\nIn our conversation, we dig into what PM skills AI will complement and potentially replace in the future, the story behind ChatPRD, and Claire's advice for how to stay ahead of the curve on AI within the PM role, the importance of feeling agency over your career, and how to bend the arc of the universe to achieve the things that you want to achieve, insights into what it takes to be a successful woman in tech, especially as an exec, how she creates a fast pace within larger companies while also keeping the bar very high, the rise of the CPTO role, combining product and engineering under one leader plus a ton of career advice both for early career people and senior leaders, and so much more.",
+      "zh": "(00:01:19):\n在这次对话里，我们深入聊了：AI 会补足、并可能在未来替代哪些产品经理技能；ChatPRD 背后的故事；Claire 关于产品经理如何在 AI 浪潮中保持领先的建议；对自己的职业拥有掌控感有多重要，以及如何把宇宙的弧线掰向你想达成的目标；在科技行业做一名成功女性、尤其是女性高管需要什么；她如何在大公司里营造出快节奏，同时又把标准守得很高；CPTO 这一角色的兴起，也就是把产品和工程交给同一位负责人；此外还有大量职业建议，既给职场新人，也给资深管理者，等等等等。"
+    },
+    {
+      "en": "(00:02:01):\nThis episode has something for anyone that's in product or interested in the role of product, and I'm very excited to bring it to you. If you enjoy this podcast, don't forget to subscribe and follow it in your favorite podcasting app or YouTube. It's the best way to avoid missing future episodes, and it helps the podcast tremendously. With that, I bring you Claire Vo after a short word from our sponsors.",
+      "zh": "(00:02:01):\n无论你已经在做产品，还是只是对产品这个角色感兴趣，这期节目里都有你能用得上的东西，我非常期待把它带给你。如果你喜欢这个播客，别忘了在你常用的播客应用或 YouTube 上订阅关注。这是不错过后续节目最好的方式，也对这个播客帮助巨大。接下来，先听一段赞助商的简短介绍，然后我们就进入与 Claire Vo 的对话。"
+    },
+    {
+      "en": "(00:02:23):\nThis episode is brought to you by Orb. As a business, you care about revenue, but as a product team, the last thing you want to do is delay a product launch or a pricing change because your team has to rebuild billing from scratch. Orb is a flexible usage-based billing engine that lets you evolve your pricing with ease. The fastest growing product teams at companies like Vercel and Replit trust Orb to power their pricing changes and launches. Use Orb to ship product faster, stop worrying about billing, and evolve pricing with ease and control. Check it out at withorb.com/lenny and skip the line for a demo or sandbox by using promo code Lenny. That's withorb.com/lenny.",
+      "zh": "(00:02:23):\n本期节目由 Orb 赞助。作为一家企业，你在意的是营收；但作为产品团队，你最不想遇到的事，就是因为团队得从零重建计费系统，而不得不推迟产品发布或定价调整。Orb 是一个灵活的按用量计费引擎，让你能轻松演进自己的定价策略。Vercel、Replit 这些公司里增长最快的产品团队，都信任 Orb 来支撑他们的定价变更和产品发布。用 Orb 更快地交付产品，不再为计费操心，从容可控地演进定价。访问 withorb.com/lenny 了解详情，使用优惠码 Lenny 还能免排队直接体验 demo 或沙盒环境。网址是 withorb.com/lenny。"
+    },
+    {
+      "en": "(00:03:07):\nThis episode is brought to you by Dovetail, the customer insights hub for product teams. Are you working in a feature factory building filler that nobody wants? Probably, because the sad truth is that most SaaS features are rarely or never used, costing the industry billions every year. Let's change that. Product managers, Dovetail is holding their first industry conference, it's called Insight Out, and they want you to come.",
+      "zh": "(00:03:07):\n本期节目由 Dovetail 赞助，它是面向产品团队的客户洞察中枢。你是不是在一个\"功能工厂\"里，做着没人想要的填充式功能？很可能是——因为残酷的事实是，大多数 SaaS 功能很少被用到，甚至从未被用过，每年让整个行业损失数十亿美元。我们来改变这一点。产品经理们，Dovetail 要举办他们的首届行业大会，名字叫 Insight Out，他们希望你来参加。"
+    },
+    {
+      "en": "(00:03:34):\nOver one day in San Francisco, the product community is coming together to learn how to better leverage customer insights and build products that people actually love to use. It's on April 11, and you can hear from product leaders from Uber, Twitch, Meta, and Netflix as they share their strategies for driving innovation, thriving in uncertainty, and balancing customer-centered work with business needs. And here's the kicker, it's absolutely free for online tickets. Just go to dovetail.com/lenny to register. This is thanks to Dovetail, the best way for product teams to get the most out of customer insights. Check it out at dovetail.com/lenny.",
+      "zh": "(00:03:34):\n在旧金山为期一天的活动里，产品社区将聚在一起，学习如何更好地利用客户洞察，做出人们真正爱用的产品。时间是 4 月 11 日，你可以听到来自 Uber、Twitch、Meta 和 Netflix 的产品负责人分享他们的策略：如何驱动创新、如何在不确定性中稳步前行、如何平衡以用户为中心的工作与业务需求。最关键的是：线上门票完全免费。只需前往 dovetail.com/lenny 注册即可。这一切都要感谢 Dovetail——产品团队从客户洞察中挖掘最大价值的最佳方式。访问 dovetail.com/lenny 了解详情。"
+    },
+    {
+      "en": "(00:04:16):\nClaire, thank you so much for being here, and welcome to the podcast.",
+      "zh": "(00:04:16):\nClaire，非常感谢你来做客，欢迎来到这个播客。"
+    },
+    {
+      "en": "Claire Vo (00:04:20):\nOh, thank you for having me. I'm excited to be here.",
+      "zh": "Claire Vo (00:04:20):\n噢，谢谢你邀请我。我很高兴能来。"
+    },
+    {
+      "en": "Lenny (00:04:22):\nI'm even more excited. You're someone that, to me, has always felt inevitable would be on this podcast and that we'd be doing an episode together. Do you feel the same way, or not? And it's okay if you don't.",
+      "zh": "Lenny (00:04:22):\n我更兴奋。对我来说，你一直是那种\"迟早会出现在这个播客上、我们迟早会一起录一期\"的人。你也有同样的感觉吗？如果没有也没关系。"
+    },
+    {
+      "en": "Claire Vo (00:04:32):\nIt's a privilege and a pleasure, and I'm glad I'm here. I've been so impressed with your guests and your content. It's been so exciting to see just the wide range of product leaders and thinkers in this space. And if I can be on a list of product leaders and thinkers in this space, then I'm doing something good. Thanks for having me.",
+      "zh": "Claire Vo (00:04:32):\n这是一种荣幸，也是一件乐事，我很高兴能来。你请的嘉宾和你做的内容一直让我印象深刻。看到这个领域里如此多元的产品领导者和思考者，真的很令人兴奋。如果我也能被列进这个领域的产品领导者和思考者名单，那说明我做对了些什么。谢谢你邀请我。"
+    },
+    {
+      "en": "Lenny (00:04:51):\nIt's absolutely my pleasure.",
+      "zh": "Lenny (00:04:51):\n这绝对是我的荣幸。"
+    },
+    {
+      "en": "(00:04:53):\nI want to start by talking about career advice. I was perusing your LinkedIn, and your career path is basically what most PMs probably dream of in their career. Just to summarize, you went from associate product manager to product manager to senior product manager to director to senior director to VP to SVP to chief product officer, and now you've been chief product officer of three different companies. And along the way, you're a founder, you're a designer, you're an engineer.",
+      "zh": "(00:04:53):\n我想先聊聊职业建议。我翻了你的 LinkedIn，你的职业路径基本上就是大多数产品经理梦想中的那条路。简单概括一下：你从助理产品经理，到产品经理，到高级产品经理，到总监，到高级总监，到 VP，到 SVP，再到首席产品官——而现在你已经在三家不同的公司做过首席产品官。一路上，你还做过创业者、设计师、工程师。"
+    },
+    {
+      "en": "(00:05:22):\nHere's my question. If you had to boil down what you think your secret sauce has been to progressing so far and so quickly throughout your PM career, what might that be?",
+      "zh": "(00:05:22):\n我的问题是：如果要把你在产品经理这条路上走得这么远、这么快的\"秘诀\"提炼出来，你觉得那会是什么？"
+    },
+    {
+      "en": "Claire Vo (00:05:33):\nYeah, so when you list it all out, you can probably guess underneath it all is a relentlessly curious, impatient, eager to build person at their core. I just like building stuff and I find a lot of fun, and I think if you find a career or a craft that's fun, it's easy to accelerate your growth in that career. One thing, I just love what I do.",
+      "zh": "Claire Vo (00:05:33):\n嗯，你把这一串都列出来之后，大概能猜到，藏在底下的其实是一个骨子里极度好奇、没什么耐心、迫不及待想动手做东西的人。我就是喜欢做东西，而且从中获得很多乐趣。我觉得，如果你找到一份让自己觉得有趣的职业或手艺，那你在这条路上加速成长就会很容易。第一点就是：我真心热爱自己做的事。"
+    },
+    {
+      "en": "(00:05:56):\nBut when it comes to career growth and that progression from, I actually started as a copywriter of all things, copywriter all the way up to a CPO or CPTO that runs an engineering organization, it boils down to something really simple, which is know what you want out of your career, be clear and ask for it, and then make it easy for your boss or whoever can support or champion you to get you from here to there.",
+      "zh": "(00:05:56):\n但说到职业成长和那条晋升路径——其实我最早是做文案的，没错，从文案一路做到管理工程组织的 CPO 或 CPTO——归根结底是一件非常简单的事：搞清楚你想从职业生涯里得到什么，把它讲明白，主动提出来，然后让你的老板、或者任何能支持你、为你背书的人，尽可能容易地把你从现在的位置带到你想去的位置。"
+    },
+    {
+      "en": "(00:06:20):\nAnd so I'll take a really specific example from earlier in my career, where I had been in management for design and product management, so a senior manager level over product and design at an e-commerce company, and worked very closely with growth and marketing. We were just two sides of the same coin and worked very closely. And the head of marketing left and there was this big to-do pretty quickly of, \"Well, what are we going to do with marketing? And do we need to hire somebody?\"",
+      "zh": "(00:06:20):\n我举一个我职业早期非常具体的例子。当时我在一家电商公司做设计和产品管理的管理岗，算是统管产品与设计的高级经理，同时和增长、市场团队合作得非常紧密。我们就是一枚硬币的两面，配合极其密切。后来市场负责人离职了，很快就冒出一大堆讨论：\"那市场部怎么办？我们需要招人吗？\""
+    },
+    {
+      "en": "(00:06:49):\nAnd I sat for about a half a day and I thought, I think I can help here, drew out an org chart, put my name on the top, walked into my boss's office and said, \"This is one potential solve of your marketing organization question, is we'll bring product and marketing growth together. I can be in this position. Here's how I'd change the management structure underneath this. Not just where do you put me, but where do you put everybody else? And I think this could work for the company, and this is how I'd suggest we roll it out and this would be my JD.\" And I got that job. I think when people ask me about career advice, they want to hear, \"What can I do?\" Really, what do you want? And how do you make it as easy as possible to make the case to your boss to get you here to there?",
+      "zh": "(00:06:49):\n我坐着想了大概半天，觉得这件事我能帮上忙。于是我画了一张组织架构图，把自己的名字写在最上面，走进老板办公室说：\"关于市场部的问题，这是一个可能的解法：把产品和市场增长合并到一起。我可以坐这个位置。下面是我会怎么调整它下面的管理结构——不只是把我放在哪儿，而是把其他每个人放在哪儿。我认为这对公司是行得通的，这是我建议的推进方式，这是我的岗位说明书。\"然后我拿到了那个职位。我觉得，当人们向我请教职业建议时，他们想听的是\"我该做什么\"。但真正的问题是：你想要什么？以及，你怎样才能让你的老板尽可能轻松地被说服，把你从这里带到那里？"
+    },
+    {
+      "en": "(00:07:33):\nThe other thing that I give people advice about is know what you want out of your current role and know exactly what you want your next role to be. And I even know this, and I even say this to my boss. When I was VP of product at Optimizely, I said to my boss, \"I want to be a chief product officer. Here's how I'm going to get us here to there, and I want you to partner with me on it.\" And even coming into this role when I was interviewing at LaunchDarkly, my boss, Dan, the CEO of LaunchDarkly asked me, \"What do you want out of this role?\" And I said, \"I want my next role to be a CEO role, so I want this role to fill in my gaps, learn, help me elevate my experience to get me to that next step.\"",
+      "zh": "(00:07:33):\n我给人的另一条建议是：想清楚你要从当前这个位置上得到什么，也想清楚你的下一个位置到底要是什么。这一点我自己很清楚，甚至会直接跟老板讲。我在 Optimizely 做产品 VP 的时候，就跟老板说：\"我想做首席产品官（CPO）。这是我打算怎么带着我们从现在走到那一步的路径，我希望你能和我一起推进这件事。\"甚至在我面试 LaunchDarkly、准备接现在这个岗位的时候，我的老板、LaunchDarkly 的 CEO Dan 就问我：\"你想从这个岗位上得到什么？\"我说：\"我希望我的下一站是 CEO，所以我想用这个岗位补齐我的短板、学习、把我的经验往上抬一层，让我能迈到下一步。\""
+    },
+    {
+      "en": "(00:08:14):\nAnd so I always know what that next role is going to be and I'm always clear about it. Now, I think there's a fine balance here. There's one thing to be very clear about your goals. It's another to suck the oxygen out of the air about only talking about getting promoted. These are probably 0.005% of my interactions with my boss are about my career growth and my path. It's very small. \"Am I clear? Are we on the same page? And am I communicating as I'm making progress against those goals?\"",
+      "zh": "(00:08:14):\n所以我一直清楚下一站是什么，也一直把这件事讲明白。不过这里有个微妙的平衡。把自己的目标讲清楚是一回事；整天只谈升职、把空气里的氧气都吸干，是另一回事。我和老板的所有交流里，大概只有 0.005% 是关于我的职业成长和路径的，比例非常小。核心就是：\"我说清楚了吗？我们的认知一致吗？我在朝这些目标推进的过程中，有没有及时同步进展？\""
+    },
+    {
+      "en": "(00:08:44):\nHigh-slip people I think get promoted basically as fast as the org can support. I've almost never wished I promoted somebody earlier. I've seen managers or folks promote a little too early, and so as somebody that's managing their own career, you have to be a balance of ambitious and assertive and take care of yourself and advocate for yourself, and the work needs to speak for itself at the end of the day, and that's what's going to drive for your career growth. And so know what you want but do the work and produce the results, and you can have a career like mine.",
+      "zh": "(00:08:44):\n我觉得那些\"高斜率\"的人，基本上是以组织能承受的最快速度被提拔的。我几乎从来没有后悔过\"某人我应该更早提拔\"。我倒是见过一些管理者或者一些人提拔得稍微早了一点。所以作为一个自己经营自己职业生涯的人，你得在有野心、敢争取、照顾好自己、为自己发声之间保持平衡；但归根结底，工作成果得自己说话，那才是真正推动你职业成长的东西。所以，想清楚你要什么，然后把活干好、把结果做出来，你就能拥有像我这样的职业生涯。"
+    },
+    {
+      "en": "Lenny (00:09:24):\nMaybe first to summarize, some of the core advice you're sharing is know what you actually want because you're not going to progress towards this amazing future career if you don't actually know where you're going. Otherwise, you'll be pushed in directions that you're not necessarily interested in going.",
+      "zh": "Lenny (00:09:24):\n先总结一下，你分享的核心建议之一是：搞清楚你真正想要什么。因为如果你连自己要去哪儿都不知道，就不可能朝着那个理想的未来职业前进；否则你只会被推着走向一些你未必感兴趣的方向。"
+    },
+    {
+      "en": "(00:09:38):\nI have a sense of where you want to go to tell people and ask for it. \"Here's what I want to be doing in the future. Help me get there.\" And I love the other point you made of just, don't over-focus on that. There's many people that spend a lot of their energy on, \"I need to get promoted. How do I get to the next level? I deserve the next level.\" And I guess maybe along those lines, is there any other advice you could share of just how to avoid being that person that's just constantly obsessed with promotion? Any more advice of just how to find that balance?",
+      "zh": "(00:09:38):\n你对自己要去哪儿有个判断，然后把它讲出来、主动去要。\"这是我未来想做的事，帮我走到那儿。\"我也特别喜欢你提的另一点：别过度盯着这件事。有很多人把大量精力花在\"我得升职\"\"我怎么才能到下一级\"\"我配得上下一级\"上面。顺着这个思路，关于怎么避免变成那种一天到晚惦记着升职的人，你还有别的建议吗？关于怎么找到那个平衡，还有什么可分享的？"
+    },
+    {
+      "en": "Claire Vo (00:10:06):\nYeah. One, you've got to lock to the norms, the talent norms of your organization. You should know how those things work, and they can work very casually if you're a very small startup and they can work more formally if you're at a very large company. And one, understanding how promotions operationally happen inside an organization can help you have those conversations at the right time in the right moment with the right context. That's one thing I advise. We're a slightly larger organization. We do promotion cycles. We have times during which we promote people. And so if you're talking to me four months before a promo cycle, maybe it's top of mind, maybe it's not. I sometimes functionally cannot promote people inside larger organizations whenever I want.",
+      "zh": "Claire Vo (00:10:06):\n有。第一，你得对齐你所在组织的人才规则。你应该知道这套东西是怎么运转的——在很小的创业公司里，它可能非常随意；在很大的公司里，它会更正式。理解晋升在一个组织内部具体是怎么操作的，能帮你在正确的时间、正确的场合、带着正确的上下文去展开这些对话。这是我的第一条建议。我们公司算是稍大一点的组织，我们有晋升周期，有固定的给人晋升的时间窗口。所以如果你在晋升周期前四个月来跟我谈这事，它可能在我心上，也可能不在。在更大的组织里，我有时候在职能上根本没法想什么时候提拔人就什么时候提拔。"
+    },
+    {
+      "en": "(00:10:52):\nOne is, I think, understanding the talent calendar of your team, especially at a larger organization. I think the second thing is really the conversation needs to be about what you being in a different position does for the company and why the company needs it. Often the conversation is, \"I want to be promoted because I want to be a director of PM, because I want to become a manager, because I need direct reports.\" Instead of saying, \"Look, your span of control, you have nine direct reports, you need leverage here. I have a lot of credibility with this side of the product organization. I think we could be doing more if this position existed. And I think I'm good for this position because of what I've proven A, B and C.\"",
+      "zh": "(00:10:52):\n第一点，我认为是了解你团队的人才日历，在大公司尤其如此。第二点，这场对话真正应该谈的是：你换到一个不同的位置上，对公司意味着什么，公司为什么需要它。通常的对话是：\"我想升职，因为我想做产品管理总监，因为我想当管理者，因为我需要有下属。\"而不是说：\"你看，你的管理幅度已经有九个直接下属了，你需要一个杠杆。我在产品组织的这一侧很有公信力。我觉得如果设了这个岗位，我们能做的会更多。而且我认为我适合这个岗位，因为我已经证明了 A、B、C。\""
+    },
+    {
+      "en": "(00:11:43):\nThat's solving a problem for the company. That's not solving a career growth issue for an individual. And I think people who want to be promoted need to think in that orientation versus the other, because honestly, especially now, let's say [inaudible 00:12:01]. There are not just these wrote every 12 months we're going to give comp increases and merit increases and you get to be promoted. We really have to be thoughtful about the structure and size and organization of teams. Product teams are naturally pretty small.",
+      "zh": "(00:11:43):\n这是在为公司解决问题，而不是为个人解决职业成长问题。我觉得想升职的人需要用前一种视角去思考，而不是后一种。因为说实话，尤其是现在，比如说 [听不清 00:12:01]。已经不是那种每 12 个月照章给你涨薪、给你绩效加薪、然后你就升一级的年代了。我们真的必须认真思考团队的结构、规模和组织方式。产品团队天然就很小。"
+    },
+    {
+      "en": "(00:12:19):\nSo, there aren't just management and director and senior director roles to go around. And if you want to get into a management, for example, you have to prove that you're good at organization design. I think really focus on why a role is good for a company or necessary for a company and then why you are the best for that role, rather than, \"I want to get promoted.\"",
+      "zh": "(00:12:19):\n所以并不是遍地都有经理、总监、高级总监的位置等着人。举个例子，如果你想进入管理层，你得证明你擅长组织设计。我觉得真正该聚焦的是：为什么这个岗位对公司有价值、或者公司为什么需要它，然后再说为什么你是这个岗位的最佳人选——而不是\"我想升职\"。"
+    },
+    {
+      "en": "Lenny (00:12:41):\nThat is such good advice and such important advice that focus on how do you solve problems for your manager and the business, not, \"Hey, here's what I need for my career. This sucks. My career is stagnating.\" I love that. And I love so much of your message is empowerment. It's not just, here, there's the place you're in and there's not a lot you can do about it. Look for opportunities to help your manager, help your business. \"Here's what I can do to move things further.\"",
+      "zh": "Lenny (00:12:41):\n这建议太好了，也太重要了：聚焦在你怎么为你的老板和业务解决问题，而不是\"喂，这是我职业发展需要的东西。太糟了，我的职业生涯停滞了。\"我很喜欢这一点。我也很喜欢你传递的信息里有很大一部分是\"赋能自己\"。不是那种\"你现在就在这个位置上，你也做不了什么\"，而是去找机会帮你的老板、帮你的业务。\"这是我能做的、能把事情往前推的事。\""
+    },
+    {
+      "en": "(00:13:06):\nAnd I think there's an element of timing that you touched on. Propose this at a time when something could happen. You shared this example of there was a marketing gap.",
+      "zh": "(00:13:06):\n我觉得你提到的还有一个时机因素：要在某件事有可能发生的时候提出这个方案。你举过一个例子，当时市场营销那块有个缺口。"
+    },
+    {
+      "en": "Claire Vo (00:13:15):\nYep, exactly.",
+      "zh": "Claire Vo (00:13:15):\n对，就是这样。"
+    },
+    {
+      "en": "Lenny (00:13:17):\nIs there another example where you did this sort of thing where you presented, \"Here's how I can help the org,\" and that helped another promotion? If not, that's good.",
+      "zh": "Lenny (00:13:17):\n还有别的例子吗？就是你做过类似的事，摆出\"这是我能怎么帮到组织\"，然后促成了另一次晋升？如果没有，也没关系。"
+    },
+    {
+      "en": "Claire Vo (00:13:25):\nIt's honestly how I expanded into leading engineering teams in the technology organization. I was at Color and there was a real need to up-level our engineering organization, and I knew exactly what to do. I had high confidence I had the skills, both technical and organizational, to scale the engineering organization in a way that was really critical to the business, both from a architecture perspective and from a team and talent perspective. And so that was one where I knew there was a problem to solve. I knew that problem was important. I knew we had to solve it fast, and I was confident I knew I could do it. I had confidence that I could help there.",
+      "zh": "Claire Vo (00:13:25):\n说实话，我就是这么把职责扩展到在技术组织里带工程团队的。我当时在 Color，公司的工程组织确实急需升级，而我很清楚该怎么做。我非常有信心自己具备相应的能力——技术上和组织上的都有——能把工程组织扩展起来，而这对业务至关重要，无论是从架构角度，还是从团队和人才角度。所以那件事就是：我知道有个问题要解决，我知道这个问题很重要，我知道我们必须快速解决它，而且我有信心我能做到。我有信心自己能在那儿帮上忙。"
+    },
+    {
+      "en": "(00:14:06):\nAnd so I'm still doing it today. And at Color, I came in as product. I very quickly began leading the engineering organization, which was fabulous, and then I actually took on some of our non-clinical operations as well where we had a pretty operational leader. We had some high-scale challenges to deal with, and it fit my talent set and I knew I could help the company pretty quickly.",
+      "zh": "(00:14:06):\n所以我今天还在这么做。在 Color，我是以产品的身份进去的，很快就开始带工程组织，那段经历特别棒；后来我还接手了一部分非临床运营的工作，当时我们有一位相当强的运营负责人。我们有一些高并发规模上的挑战要处理，而这正好契合我的能力组合，我知道自己能很快帮到公司。"
+    },
+    {
+      "en": "(00:14:32):\nAnd this is the other advice I might give particular to PMs. PM is such a generalist role, it's okay to go a little left and a little right to go up. I took this marketing growth role. That was actually my first director role. It wasn't only for product, it was for marketing. And I had to learn marketing and I had to develop skills there, but it was a foundation on which I could build a broader leadership career. And so I do think also looking left and right outside of your scope of product can be a really effective way to find growth opportunities.",
+      "zh": "(00:14:32):\n这也是我可能会给产品经理的另一条建议。PM 是一个非常通才型的角色，为了往上走，稍微往左偏一点、往右偏一点是可以的。我接过那个市场营销增长的岗位，那其实是我第一个总监岗位。它不只管产品，还管市场营销。我得学市场营销，得在那方面培养技能，但它成了一个基础，让我能在上面搭建更宽的领导力生涯。所以我确实认为，跳出产品的职责范围往左右看看，是找到成长机会的一条非常有效的路径。"
+    },
+    {
+      "en": "Lenny (00:15:08):\nI love that advice, and it leads to so many unexpected opportunities. One of the, I think, big questions with PMs, and coming back to your original advice of know where you want to go, there's so many directions a PM can go. You can eventually become a founder, become a GM, become a CO, something else. And trying these sorts of things often helps you understand, \"Here's what I'm actually excited about. Maybe I want to move into design.\"",
+      "zh": "Lenny (00:15:08):\n我很喜欢这条建议，它会带来很多意想不到的机会。回到你最初那条\"知道自己要去哪儿\"的建议，我觉得产品经理面临的一个大问题是：PM 能去的方向太多了。你最终可以去做创始人，可以做 GM（总经理），可以做 COO，也可以做别的。而尝试这类事情往往能帮你搞清楚：\"这才是真正让我兴奋的东西。也许我想转去做设计。\""
+    },
+    {
+      "en": "Claire Vo (00:15:31):\nYeah, and one of the other things that I think people don't understand, and maybe I experienced this as a founder and I really feel it inside companies, is the universe is bendable to your will. And what I mean is in most, at least in the stage I operate in in startups and growth stage companies and late stage startups, organizations are very fluid and I like to organize around talented motivated individuals.",
+      "zh": "Claire Vo (00:15:31):\n是的。还有一点我觉得大家没意识到——也许我作为创始人体会过，在公司内部也感受很深——就是这个宇宙是可以按你的意志弯曲的。我的意思是，至少在我所处的阶段，也就是初创公司、成长期公司和后期创业公司里，组织其实非常灵活，而我倾向于围绕那些有才华、有干劲的人来搭建组织。"
+    },
+    {
+      "en": "(00:15:58):\nAnd so just because we're organized in a particular way now, just because these organizations are separate or these are different, together, doesn't mean that's necessarily the way they have to be, and so you should think about your career growth in the existing structure of the organization. But as an org design thinker, it's a very important job that I have to do. You also have to think of this system as a living, breathing entity that can shift over time in particular around highly motivated, highly talented people.",
+      "zh": "(00:15:58):\n所以，仅仅因为我们现在是这样组织的，仅仅因为这些部门是分开的、或者合在一起的，并不意味着它们就必须一直如此。你当然应该在现有的组织架构里思考自己的职业发展——作为组织设计的思考者，这本来就是我要做的一项重要工作。但你同时也得把这套系统看成一个活的、会呼吸的有机体，它可以随时间变化，尤其是围绕那些高度自驱、极有才华的人发生变化。"
+    },
+    {
+      "en": "Lenny (00:16:30):\nAnd I think along the same lines, referencing this advice you've already shared of just thinking from the perspective of what is my manager and folks above, what are they struggling with and how can I propose, \"Here's a solution that happens to also have me move into a more interesting role?\"",
+      "zh": "Lenny (00:16:30):\n我觉得沿着同样的思路，回到你已经分享过的那条建议：站在你的经理以及更上层的人的角度去想，他们正在为什么发愁，然后我怎么提出一个方案——\"这里有个解决办法，而它恰好也能让我进入一个更有意思的角色\"？"
+    },
+    {
+      "en": "Claire Vo (00:16:46):\nYep, exactly.",
+      "zh": "Claire Vo (00:16:46):\n对，就是这样。"
+    },
+    {
+      "en": "Lenny (00:16:48):\nThere's a direction I wasn't planning to go into, but I think it's really important and interesting is people like you that are incredibly good and successful end up taking on a lot, and that often ends up not being what they want.",
+      "zh": "Lenny (00:16:48):\n有个方向我本来没打算聊，但我觉得它真的很重要、也很有意思：像你这样能力极强、又很成功的人，最后往往会揽下大量的事情，而这常常并不是他们真正想要的。"
+    },
+    {
+      "en": "Claire Vo (00:16:58):\nSOS.",
+      "zh": "Claire Vo (00:16:58):\n求救信号（SOS）。"
+    },
+    {
+      "en": "Lenny (00:17:00):\nExactly. Any advice on the classic, be careful what you're good at advice? Any advice on just how to not end up with everything?",
+      "zh": "Lenny (00:17:00):\n没错。对于那句老话\"小心你擅长的事\"，你有什么建议吗？怎么才能不至于最后什么都落到自己头上？"
+    },
+    {
+      "en": "Claire Vo (00:17:08):\nI really believe operating in your zone of genius. I really believe in leaning into strengths. And if you are in a position in which you're good at things and you've been giving a lot of responsibility, but you have tremendous growth edges and you're spending more time on the things you need to level up than the things you are exceptional at, I think that's not fair for the organization. I think that's not fair for you.",
+      "zh": "Claire Vo (00:17:08):\n我非常相信要在自己的\"天才区\"（zone of genius）里工作，非常相信要发挥长处。如果你处在一个位置上，你确实很能干，也被赋予了很多责任，但你还有巨大的成长空间，结果你花在需要补短板的事情上的时间，比花在你真正卓越的事情上的时间还多——我觉得这对组织不公平，对你自己也不公平。"
+    },
+    {
+      "en": "(00:17:32):\nI truly believe defining and understanding your zone of genius, where you are exceptional, where no one else can step into the job and do just as good of a job as you can, and where you derive tremendous intellectual emotional joy out of the work is what makes it sustainable over time. And so I don't actually think it's about the volume or breadth of the work. It's about sustainability of the work. And can you show up every day energized and engaged and excited about what you do?",
+      "zh": "(00:17:32):\n我真心认为，定义并理解自己的天才区——你在哪些方面出类拔萃，别人接手也做不到和你一样好，而且你能从这份工作里获得极大的智识与情感上的愉悦——才是让这件事长期可持续的关键。所以我其实不认为问题在于工作量或工作的广度，而在于可持续性。你能不能每天都精力充沛、投入且兴奋地出现在工作里？"
+    },
+    {
+      "en": "(00:18:04):\nAnd I think being very aware if you are operating the space or if you're not. And this might go back to, I think, I have never regretted promoting somebody too slowly, I have regretted promoting somebody too quickly. High-slope individuals in particular areas want to get more responsibility, want to have more scope, and I've seen less experienced managers or directors or even people at my level want to give opportunities that put people in a position where they're neither effective nor happy. And so I think being self-aware of that is really important, and then I also think as a manager, being cognizant of that is really important.",
+      "zh": "(00:18:04):\n我觉得要非常清楚地意识到自己是不是在这个区间里。这可能又回到那句话：我从没后悔过给谁晋升得太慢，但我后悔过给谁晋升得太快。那些在某些领域上升斜率很陡的人，想要更多责任、更大的范围。我见过一些经验不足的经理、总监，甚至和我同级的人，急于给出机会，结果把人放到了一个既做不好、也不开心的位置上。所以我觉得，自己对此有清醒的认知非常重要；而作为管理者，意识到这一点也同样重要。"
+    },
+    {
+      "en": "(00:18:50):\nIndividually, I do do a lot, but I do feel like I'm in my zone of genius and I also know that part of staying in my personal zone of genius is having this breadth of responsibility but preserving builder time. And what I mean from time is I have to have time to produce real work that comes from me as an individual, and that means that calendar management is quite important. Time management.",
+      "zh": "(00:18:50):\n就我个人而言，我确实做了很多事，但我感觉自己是在天才区里。而且我也知道，要待在自己的天才区里，一部分前提就是：在承担这么宽的责任范围的同时，保住\"建造者时间\"。我说的时间是指，我必须留出时间，产出真正出自个人之手的实际成果。这就意味着日程管理相当重要，时间管理很重要。"
+    },
+    {
+      "en": "Lenny (00:19:21):\nWe're going to talk about some of the things that you built.",
+      "zh": "Lenny (00:19:21):\n我们待会儿会聊聊你做出来的那些东西。"
+    },
+    {
+      "en": "(00:19:23):\nIn terms of finding your zone of genius, any advice for someone that's trying to figure out what it is that is in that zone of genius? I know there's a Ted Talk of here's how to think about the zone of genius specifically [inaudible 00:19:33].",
+      "zh": "(00:19:23):\n关于找到你的天才区，对于那些还在摸索自己天才区到底是什么的人，你有什么建议？我知道有个 TED 演讲专门讲怎么理解天才区 [听不清 00:19:33]。"
+    },
+    {
+      "en": "Claire Vo (00:19:32):\nYeah. I'm not going to relay it in precision, but one of the tactics that I've seen out there is basically go through your calendar for the last month or quarter, whatever it is, write everything down, and basically group them into, I hated doing this, I didn't love doing it but it was fine, I love doing this, and then I love doing this, and if I could spend all my time on this, I would be the happiest person in the whole world. And literally categorize the way you're spending your time into those buckets, and then put the bottom buckets away. Just focus on that top bucket and go, \"How can I be here more?\" And often, that is a true guide to where your passion is, where your special expertise is, and where you're going to add a lot of value because you're highly engaged.",
+      "zh": "Claire Vo (00:19:32):\n嗯，我没法复述得很精确，但我见过的一个方法是：把过去一个月或一个季度——随便什么周期——的日历翻一遍，把所有事情写下来，然后大致分成几类：我讨厌做这件事；我不算喜欢，但也还行；我喜欢做这件事；以及，我热爱这件事，如果我能把所有时间都花在上面，我会是全世界最幸福的人。就这么把你的时间开销归到这几个桶里，然后把下面那几个桶放到一边，只盯着最上面那个桶问：\"我怎样才能更多地待在这里？\"通常，这就是一个真实的指引，告诉你热情在哪里、独特的专长在哪里，以及你会在哪里创造大量价值——因为你在那里高度投入。"
+    },
+    {
+      "en": "(00:20:26):\nI think the other thing is really asking yourself, and this maybe goes back to the career advice perspective, really asking yourself, \"What do I do that no one else in this organization can do?\" There are lots of things that I do that other people in the organization can do, but what are the things that I do that are... You think about a differentiated product that are hard to replicate, and knowing what that is and leaning into that can drive a lot of exceptional career growth but also just make you quite happy.",
+      "zh": "(00:20:26):\n我觉得另一点是认真问自己——这可能又回到职业发展的视角——认真问自己：\"我做的哪些事，是这个组织里没有别人能做的？\"我做的很多事情，组织里其他人也能做，但哪些是我做的、……你可以想想一个差异化的产品，那些难以被复制的东西。搞清楚那是什么，然后往那个方向发力，既能带来非凡的职业成长，也能让你相当快乐。"
+    },
+    {
+      "en": "Lenny (00:20:58):\nWhat's an example of that for you?",
+      "zh": "Lenny (00:20:58):\n对你来说，能举个例子吗？"
+    },
+    {
+      "en": "Claire Vo (00:21:00):\nI think I'm actually quite good at traversing across and up and down. What I mean is I am fluent across product engineering, design, data and operations, and candidly revenue in a way that vertical or functional leaders maybe are less so. I feel like I have a high level of fluency broadly and can bring conversations between functions together against a business objective pretty easily. It's just the way I'm wired. I was a founder. It's second nature.",
+      "zh": "Claire Vo (00:21:00):\n我觉得我其实很擅长横向跨越、以及上下贯通。我的意思是，我在产品、工程、设计、数据和运营之间都能自如切换，坦白说还包括营收——这种流畅度，垂直或职能线的负责人可能就没那么强。我感觉自己在很宽的范围内都有很高的熟练度，能相当轻松地围绕一个业务目标，把不同职能之间的对话拉到一起。这就是我天生的思维方式。我做过创始人，这已经是第二天性了。"
+    },
+    {
+      "en": "(00:21:31):\nAnd the other thing that I think I can do pretty well that I find very joyous is traverse elevation. And so, yes, I love to be up here and think about strategy and vision, but I also like to drop into the details to move things forward. And I think that operating horizontally and then being able to spend some time in the vertical up and down, wherever that vertical up and down happens makes me quite happy. I think I'm pretty good at it.",
+      "zh": "(00:21:31):\n另一件我觉得自己做得挺好、而且乐在其中的事，是在不同\"海拔\"之间穿梭。是的，我喜欢站在高处思考战略和愿景，但我也喜欢一头扎进细节里把事情往前推。我觉得，既能横向运作，又能花时间在纵向上上下下——不管这个纵向发生在哪儿——都让我很开心。我觉得我挺擅长这个。"
+    },
+    {
+      "en": "Lenny (00:21:58):\nAmazing. We're going to touch on some of these things you just mentioned actually, but real quick, you mentioned this idea of essentially an energy audit. There's actually a really good guide that I'll point to in the show notes by Matt Mochary that walks you through how to do this. And we talk about this a bunch on this podcast actually, this whole idea of just find things that give you energy, do more of that. Find things that zap you of energy, do less of that. Easier said than done when you have a job and you have to do stuff that people are paying you to do, but it's still really helpful if nothing else to help you point you where you want to be going in your career long-term.",
+      "zh": "Lenny (00:21:58):\n太棒了。你刚提到的这些点我们后面都会聊到。不过先快速说一句，你提到的其实就是一次\"能量审计\"。Matt Mochary 写过一份很好的指南，手把手教你怎么做，我会放在节目笔记里。我们在这档播客里其实反复聊过这个思路：找到那些给你能量的事，多做；找到那些消耗你能量的事，少做。当你有一份工作、必须做别人付钱让你做的事时，说起来容易做起来难。但哪怕只是帮你指明长期职业方向，它也依然很有帮助。"
+    },
+    {
+      "en": "(00:22:29):\nOkay, so you mentioned you're a founder, and it feels like you're a founder at heart, but you've been working at larger companies for a while now. And I hear that you're really good at setting a fast pace within larger companies and maintaining that startup focus while also having a very high bar for quality and product. Everybody wants this. Everyone's like, \"Yes, move fast, amazing quality.\" Why would we not want that? I'm curious just what you actually put into practice concretely that allow for you to build teams that move really fast and maintain a high bar. Are there processes you find helpful, values, ways of working?",
+      "zh": "(00:22:29):\n好，你提到你做过创始人，感觉你骨子里就是个创始人，但你已经在大公司工作了一段时间。我听说你特别擅长在大公司里带出快节奏，保持创业公司那种专注度，同时对质量和产品又有很高的标准。这是所有人都想要的。每个人都说：\"对，既要跑得快，又要质量高。\"我们为什么不想要呢？我很好奇，你具体落地了哪些做法，才让你能带出跑得飞快、又守住高标准的团队？有没有你觉得有用的流程、价值观或者工作方式？"
+    },
+    {
+      "en": "Claire Vo (00:23:06):\nYeah, it's really funny, people often think that I get hired into the roles that I get hired into in later stage companies because I'm supposed to teach them how to operate like a big company. And in fact, I say I'm hired to remind them they can operate like a startup. And so I think about it completely differently.",
+      "zh": "Claire Vo (00:23:06):\n是啊，特别有意思的是，人们常以为后期公司把我招进这些岗位，是要我教他们怎么像大公司那样运作。但实际上我说，我被招进来是为了提醒他们：你们可以像创业公司那样运作。所以我的想法完全是反过来的。"
+    },
+    {
+      "en": "(00:23:23):\nAnd there are two things I think about in terms of pace and high bar. From a pace, it's know what your internal pace is, and essentially don't let it degrade to the pace of your recurring meetings. I often find that pace of organization locks to pace of the calendar, and so I am really thoughtful that reoccurring meetings do not drive next steps. It's a very tactical thing, but when somebody says, \"Oh, we'll discuss this or we'll decide this in the next meeting,\" it's, \"No, we should discuss this now. We should decide this tomorrow.\"",
+      "zh": "(00:23:23):\n关于节奏和高标准，我会想两件事。先说节奏：要清楚自己内部的节奏是什么，关键是别让它退化到例会节奏的水平。我经常发现，一个组织的节奏会被日历的节奏锁死，所以我特别留意，不让例行会议来决定下一步动作。这是很具体的做法——当有人说\"哦，这个我们下次会上讨论吧\"\"这个我们下次会上再定吧\"，我的回应是：\"不，我们现在就该讨论，明天就该定下来。\""
+    },
+    {
+      "en": "(00:23:58):\nThe other thing that I think about is setting one click faster pace expectations inside an organization. I tend to come in and love this, hate it, it's what I do, which is if I look at an organization that is operating at a lower pace than I would expect, I communicate to my leaders that my expectation is they bring in the clock speed one click faster, which means if you think something needs to be done this year, it needs to be done this half. If you think it needs to be done this half, it needs to be done this quarter. This quarter, this month. This week, today. End of day, in this meeting. And actually setting an expectation that your natural pace is going to be slower than your ambition and being explicit about pulling things in I think can change the way expectations are set and honestly change the energy and momentum in the organization.",
+      "zh": "(00:23:58):\n另一件我会想的事，是在组织内部设定\"快一档\"的节奏预期。我进来之后往往会这么做，有人喜欢有人讨厌，但这就是我的风格：如果我看到一个组织的运转节奏低于我的预期，我会明确告诉我的下属负责人，我的要求是把时钟速度调快一档。意思是，你觉得今年该做完的事，得在这半年做完；觉得这半年该做完的，得在这个季度做完；这个季度的，这个月；这周的，今天；今天下班前的，这次会上就搞定。真正建立起这样一种预期——你的自然节奏一定会慢于你的野心——并且明确地把事情往前拉，我认为这能改变预期设定的方式，说实话也能改变整个组织的能量和势能。"
+    },
+    {
+      "en": "(00:24:51):\nThe third thing on pace is personal SLA. I never want to be a bottleneck for the organization. This is one of the more challenging things about being in my role, is you are often a point of decision-making, tie-breaking, next steps, approvals, socialization. And if my personal SLA is slow, then the rest of my organization cannot be as fast as possible. I try to be fairly responsive. I try to say, \"Do both very high rate,\" and also very quickly. It's really hard, sometimes it's not totally possible, but it's a goal I have.",
+      "zh": "(00:24:51):\n关于节奏的第三点是个人 SLA（服务响应时限）。我绝不希望自己成为组织的瓶颈。这是我这个岗位比较有挑战的地方之一：你常常是决策、拍板、推进下一步、审批、对齐沟通的那个节点。如果我个人的 SLA 很慢，那组织里的其他人就不可能跑到最快。我尽量做到及时响应，尽量做到既高质量、又高频率，同时还要快。这真的很难，有时候做不到十全十美，但这是我的目标。"
+    },
+    {
+      "en": "Lenny (00:25:27):\nI love this clock speed concept of just let's move one iteration faster than we would normally move. How do you actually do that? Is this just you doing it and then everyone trickles down from the way you're approaching it? Is this a principle on a team? Is there a phrase you use?",
+      "zh": "Lenny (00:25:27):\n我很喜欢\"时钟速度\"这个概念——就是比我们平常的速度再快一个迭代。具体怎么落地？是你自己先这么干，然后大家跟着你的方式一层层传导下去？还是把它作为团队的一条原则？你有没有什么固定的说法？"
+    },
+    {
+      "en": "Claire Vo (00:25:41):\nYeah, it's a phrase I use and something I asked our leadership teams to do. It started at, one, I'm going to do this, and two, my expectation is you look for opportunities to do this. And the reason I think this is effective, it's very tangible and it's very tactical. It just is one of those things that a moment when you're about to say a due date, you check yourself and you go, \"Is this right or do I need to pull it in by an iteration?\" And so it's a very tactical piece of advice and expectation I give to my leadership team. If they can show up that way, then the expected pace of the organization goes up, and then people tend to rise to the occasion.",
+      "zh": "Claire Vo (00:25:41):\n有的，这是我常用的说法，也是我要求领导团队去做的事。它分两层：第一，我自己会这么做；第二，我期待你们主动去找这样做的机会。我觉得之所以有效，是因为它非常具体、非常可操作。就是那种在你即将说出一个截止日期的瞬间，你会停下来自查一下：\"这个时间对吗？还是我应该往前拉一个迭代？\"所以这是我给领导团队的一条非常具体的建议和预期。如果他们能以这种方式出现，整个组织的预期节奏就会提上去，而人往往会被激发出相应的状态。"
+    },
+    {
+      "en": "Lenny (00:26:26):\nAnd then it connects very directly to your first piece of advice, is not rely on the meeting cadence to determine your action cadence. I imagine that's a similar situation where you tell people, \"Here's how I want to operate,\" and then you actually work that way and that starts to filter through.",
+      "zh": "Lenny (00:26:26):\n这其实和你的第一条建议直接呼应——不要让会议节奏决定你的行动节奏。我猜做法也类似：你告诉大家\"我希望这样运作\"，然后你自己真的这么干，慢慢就渗透下去了。"
+    },
+    {
+      "en": "Claire Vo (00:26:41):\nYeah, I just think there's this anti-pattern of, \"We'll make the decision in the next meeting,\" or, \"We'll follow up on this in the next meeting.\" That is an artificial timeline introduced by Google Calendar or whatever calendar you use. It's not a real thing, and so I want to put us on real timelines. When can we make the decision? How much information do we need? And that doesn't mean that every decision is made now, today, tomorrow, but it does mean we don't snap to artificial cadences to make our product move forward.",
+      "zh": "Claire Vo (00:26:41):\n对，我就是觉得有一种反模式：\"我们下次会上再做决定\"\"我们下次会上再跟进这件事\"。那是 Google Calendar 或者你用的任何日历强加给你的人为时间线，它不是真实存在的东西。我想让大家回到真实的时间线上：我们什么时候能做这个决定？我们需要多少信息？这不是说每个决定都必须现在、今天、明天就做出来，而是说，我们不该为了推动产品前进，去迁就那些人为的节奏。"
+    },
+    {
+      "en": "Lenny (00:27:12):\nAwesome. Let's talk about quality. What are some lessons there?",
+      "zh": "Lenny (00:27:12):\n太棒了。我们来聊聊质量。这方面有哪些经验？"
+    },
+    {
+      "en": "Claire Vo (00:27:17):\nYeah, I think in terms of high bar, there's probably two things that I think about as a leader. There's the talent bar being exceptionally high, and then there's the product bar being high.",
+      "zh": "Claire Vo (00:27:17):\n说到高标准，作为领导者我大概会想两件事：一是人才标准要极高，二是产品标准要高。"
+    },
+    {
+      "en": "(00:27:28):\nI'll start with talent, which is, on the talent side I think you have to define the bar. You have to be really specific, and that means you have to think about pretty deeply what are your leadership principles? If your leadership principle is bring the clock speed up one iteration, be explicit that that's what you expect to see, and then articulate that and hold people accountable to it.",
+      "zh": "(00:27:28):\n先说人才。在人才这块，我认为你必须把标准定义清楚，必须非常具体，这意味着你得相当深入地思考：你的领导力原则是什么？如果你的领导力原则是\"把时钟速度调快一档\"，那就要明确说出这就是你期待看到的行为，把它讲清楚，并据此追责。"
+    },
+    {
+      "en": "(00:27:51):\nAnd so I do think it's really important to have a specific and measurable career ladder, especially at the senior levels. I often find that they're very soft. They're hires and manages multiple departments or takes in cross-functional stakeholder feedback. Those are just not tractable, specific things. And so I think, PMs, put on your product definition or OKR hat or whatever and define some real goals for these levels and be specific in a way that you can look at people and say, definitively, \"Yes. Measurably, yes, they're meaning this bar measurably. No, they're not meeting that bar.\" And so I think that's very important.",
+      "zh": "(00:27:51):\n所以我确实认为，有一套具体、可衡量的职级阶梯非常重要，尤其是在高级别岗位上。我经常发现这些标准写得很虚，比如\"招聘并管理多个部门\"或者\"吸纳跨职能利益相关方的反馈\"。这些根本不是可操作、可界定的具体事项。所以我觉得，产品经理们，戴上你们做产品定义或者写 OKR 的那顶帽子，给这些职级定义一些真正的目标，具体到你能看着一个人斩钉截铁地说：\"是的，可衡量地达到了这个标准\"，或者\"不，他没有达到这个标准\"。我认为这一点非常重要。"
+    },
+    {
+      "en": "(00:28:39):\nThe second thing I think is you have to normalize feedback. And Brené Brown, fellow Texan, love her, \"Clear is kind,\" I think conflict-avoidant, feedback-avoidant cultures degrade the talent bar. They just do, because the expectations are not stated and you're not holding accountability. And I do not think that's kind. That is not setting up people for success in their careers. That is not helping them become the best teammate that they can become.",
+      "zh": "(00:28:39):\n第二件事，我认为你必须让反馈常态化。Brené Brown，我的德州老乡，我很喜欢她那句\"清晰即善意\"（Clear is kind）。我觉得回避冲突、回避反馈的文化会拉低人才标准，就是会。因为期望没有被说出来，也没有人被追责。我不认为那是善意。那不是让人在职业生涯里走向成功，也不是帮他们成为最好的队友。"
+    },
+    {
+      "en": "(00:29:08):\nI really like to normalize feedback and, as I say, take the temperature out of the room when it comes to open and candid feedback. And that means being very clear when people are not meeting expectations, making it very clear that questioning ideas is not questioning innate talent. And I think that has something that people need to hear to normalize feedback. But I think feedback is quite important.",
+      "zh": "(00:29:08):\n我很希望把反馈变成常态，用我的话说，就是在开放坦诚的反馈这件事上\"把房间里的温度降下来\"。这意味着当别人没有达到预期时要说得非常清楚，也要让大家明白：质疑一个想法，不等于质疑一个人的天赋。我觉得这是让人们接受反馈常态化时必须听到的话。总之，我认为反馈相当重要。"
+    },
+    {
+      "en": "(00:29:30):\nAnd I think the third thing is unfortunately when you're working to build a high talent bar and high talent density, then when folks aren't a fit and it's not working, moving against that quickly is part of the job. And it's a hard part of the job and it's part of the job that most managers really avoid, but I think it's important because it keeps your overall team operating in a really healthy, effective, performant way that makes everybody happier, including people that probably weren't a great fit for the work of the role at the time.",
+      "zh": "(00:29:30):\n第三件事，很遗憾，当你在打造高人才标准和高人才密度时，如果有人不合适、事情行不通，迅速采取行动也是这份工作的一部分。这是工作里很难的一部分，也是大多数管理者极力回避的一部分，但我认为它很重要，因为它能让整个团队保持健康、高效、高产出的运转状态，让所有人都更开心——包括那些当时可能本来就不太适合这个岗位的人。"
+    },
+    {
+      "en": "Lenny (00:30:02):\nIs there an example of you being surprisingly candid to someone or giving feedback, hard feedback, to someone about quality, something that's just like, \"Oh wow, that's what I should be doing?\"",
+      "zh": "Lenny (00:30:02):\n有没有什么例子，是你对某个人出乎意料地直白，或者给了很硬的反馈，关于质量的，让人听完会觉得\"哇，原来我该这么做\"？"
+    },
+    {
+      "en": "Claire Vo (00:30:16):\nThere were two leaders in my organization, I won't say which ones and I won't say when, but two leaders in the organization, partners across product and engineering, and they could not get it together. They could not work together. They were having misalignments and priorities strategy. They could not communicate. They were having conflict in front of the team.",
+      "zh": "Claire Vo (00:30:16):\n我组织里有两位负责人，我不说是谁，也不说是什么时候，就是两位负责人，产品和工程两条线上的搭档，但他们始终搞不到一起。他们没法共事，在优先级和战略上对不齐，沟通不了，还会当着团队的面起冲突。"
+    },
+    {
+      "en": "(00:30:38):\nAnd the managers that had managed them were taking this very soft pedal approach of, \"You need to work on your [inaudible 00:30:47] functional stakeholder, and here am I expecting all this performance management stuff to happen.\" And I called both of them individually and I said, \"The way you are operating is not meeting our leadership expectations. If you do not change, you cannot be part of this organization anymore. I believe you can operate differently. I do.\" And I did. I believe these are very talented people who could operate. \"I believe you can operate differently, but it is your responsibility to do so, and I need to see change starting tomorrow.\"",
+      "zh": "(00:30:38):\n而管他们的上级采取的是非常轻描淡写的处理方式：\"你需要改善一下和你的[听不清 00:30:47]职能利益相关方的关系\"，而我这边期待的是一整套绩效管理动作真正发生。于是我把他们俩分别叫来，我说：\"你现在的做事方式没有达到我们的领导力预期。如果你不改变，你就不能再留在这个组织里。我相信你可以换一种方式做事，我真的相信。\"我是真心这么认为的，我认为他们都是很有才华、完全有能力做好的人。\"我相信你能换一种方式做事，但做到这一点是你的责任，我需要从明天开始就看到改变。\""
+    },
+    {
+      "en": "(00:31:20):\nI wanted them to succeed. And in fact, they did. It snapped in, they got it, and one of the... Turned into one of the most influential effective managers in our team over the course of probably the next six to nine months. And I think just clearly saying, \"You are not meeting expectations. You will not be successful here if you continue on this path. I believe you can get here, but it is your responsibility.\" That is the conversation that is clear and kind and honestly very effective in most instances.",
+      "zh": "(00:31:20):\n我希望他们成功。事实上他们做到了。一下子就通了，他们懂了，其中一位……在接下来大概六到九个月里，成了我们团队里最有影响力、最有效的管理者之一。我觉得就是把话说明白：\"你没有达到预期。如果继续这样下去，你在这里不会成功。我相信你能做到，但这是你的责任。\"这样的对话既清晰又善意，说实话在大多数情况下都非常有效。"
+    },
+    {
+      "en": "Lenny (00:31:55):\nThat's an amazing example. Clear is kind, as you said. It reminds me of Kim Scott, who's on the podcast, shared this story about Bob. I don't know if you remember that story at all of just this guy at their company who was just doing a bad job and everyone knew he was doing a bad job, and then they had to fire him. When they're firing him, he's just like, \"Why didn't you tell me? Why didn't anyone tell me that nobody thought I was doing a great job?\"",
+      "zh": "Lenny (00:31:55)：\n这个例子太棒了。就像你说的，把话说清楚才是善意。这让我想起 Kim Scott——她也上过这个播客——讲过一个关于 Bob 的故事。不知道你还记不记得那个故事：他们公司有这么一个人，工作干得很差，所有人都知道他干得很差，最后他们不得不把他开掉。结果开除他的时候，他反而说：\"你们为什么不早告诉我？为什么没人告诉我，大家都不觉得我干得好？\""
+    },
+    {
+      "en": "Claire Vo (00:32:16):\nAnd I honestly think saying, \"You are not doing a good job,\" is much kinder than, \"I think you can improve on this aspect or that aspect.\" Or, \"I've gotten some feedback that you could be better at...\" That's not kind because it doesn't set somebody else up for success either in your organization or somewhere else.",
+      "zh": "Claire Vo (00:32:16)：\n说实话，我觉得直接说\"你现在的工作没做好\"，比说\"我觉得你在这个方面或那个方面还可以再提升\"要善意得多。或者那种\"我收到一些反馈，说你在……上可以做得更好\"。那不叫善意，因为那既没有帮对方在你的组织里走向成功，也没有帮他在别的地方走向成功。"
+    },
+    {
+      "en": "Lenny (00:32:36):\nOkay, let's go in a different direction. Let's talk about being a woman in tech.",
+      "zh": "Lenny (00:32:36)：\n好，我们换个方向。聊聊在科技行业做女性这件事。"
+    },
+    {
+      "en": "Claire Vo (00:32:40):\nOh yeah.",
+      "zh": "Claire Vo (00:32:40)：\n好啊。"
+    },
+    {
+      "en": "Lenny (00:32:41):\nThis doesn't get talked about a ton on podcasts like this. I know you have a lot of thoughts. Obviously, you've been through a lot. You've had a lot of experiences. There's probably a lot of stories you haven't shared in other places, so I just want to give you a chance to share what you've been through, what you've seen, and any advice you may have.",
+      "zh": "Lenny (00:32:41)：\n这类话题在这样的播客里聊得不多。我知道你有很多想法。显然，你经历过很多，有过很多切身体会。可能还有不少故事你没在别的场合讲过，所以我想给你一个机会，讲讲你的经历、你的所见，以及你想给的任何建议。"
+    },
+    {
+      "en": "Claire Vo (00:32:58):\nYeah, and I'm happy to talk about this. I know a lot of people don't want to be defined or consistently asked about being a woman or a mom in a C-level leadership role. Let's not have women in tech panels anymore. But I've been reflecting a bit on this lately because I just came from a few years in healthcare, which, from my experience, it's a lot more women in leadership roles. I was a little spoiled, even in our technology organization. And now, I'm back in startups and tech, where the ratios are completely opposite, especially in roles like engineering, which is a team that I run.",
+      "zh": "Claire Vo (00:32:58)：\n嗯，我很乐意聊这个。我知道很多人不希望自己被\"身处 C-level 领导岗位的女性\"或\"妈妈\"这样的标签定义，也不想反复被问到这些。别再办什么\"科技行业女性\"圆桌了。但我最近确实一直在反思这件事，因为我刚在医疗健康行业待了几年——就我的经历而言，那里担任领导角色的女性要多得多。哪怕是在我们的技术部门里，我都有点被\"惯坏\"了。而现在我回到了创业公司和科技圈，这里的比例完全反过来，尤其是工程这类岗位，而工程恰恰是我现在带的团队。"
+    },
+    {
+      "en": "(00:33:30):\nAnd look, this is just, it's math. I think Carta said that 13-something percent of founders last year were women. It's declining year over year. FEMA led founded teams, or at least 2% of venture capital, women hold 30% of senior leadership org roles. Women are 30% of software engineering teams. This is just math. We're just facts. We're not in the room in the equal proportions. And as somebody who has, despite the numbers, had a fairly successful career so far in technology, I feel like I owe it to the industry to say it hasn't been easy and it's still not easy, even at my level.",
+      "zh": "(00:33:30)：\n你看，这就是个数学问题。我记得 Carta 说过，去年只有百分之十三点几的创始人是女性，而且这个数字还在逐年下降。女性创办的团队拿到的风险投资，至少只有 2%；女性占据高管职位的 30%；软件工程团队里女性占 30%。这就是数学，就是事实。我们并没有以同等的比例出现在这个房间里。作为一个尽管面对这些数字、迄今在科技行业还算走得比较顺的人，我觉得我有责任对这个行业说一句：这一路并不容易，而且即便到了我这个层级，它依然不容易。"
+    },
+    {
+      "en": "(00:34:09):\nAnd what I want to be clear about, because it gets talked about a lot in forms like this, this is not about imposter syndrome. How could I have any right to imposter syndrome? I've proven myself. I've been a founder, I've raised venture capital, I've had a successful exit. I've been, as you said, a CPO across increasing large teams. I get to invest in red companies. I'm on boards. I get to be on this podcast. I'm a TikTok influencer. This is not about feeling like an imposter. It's really about, it is hard and it is different, and the numbers pencil out in a way that is not favorable to women.",
+      "zh": "(00:34:09)：\n我想说清楚一点——因为在这类场合这个话题经常被谈起——这跟冒名顶替综合征（imposter syndrome）无关。我凭什么会有冒名顶替感？我已经证明过自己了。我做过创始人，融过风险投资，成功退出过。就像你说的，我做过 CPO，带的团队规模越来越大。我能投资很红的公司，我在董事会里有席位，我能上这个播客，我还是个 TikTok 网红。这不是\"觉得自己是个冒牌货\"的问题。真正的问题是：这条路确实更难，也确实不一样，而这些数字算下来，对女性并不有利。"
+    },
+    {
+      "en": "(00:34:47):\nAnd as you said, there's been a lot of stuff in the past that you look at me now and you say, \"Oh, she did associate and all the way up,\" but I had to fight for my all-girls school to carry computer science at the same rate that the all-boys school had it naturally. I grew up in teeny tiny startups in the early aughts. I saw some nonsense. I had VCs tell me, \"Don't get pregnant,\" when I was... These things happened. And yet here I am, and it's fine.",
+      "zh": "(00:34:47)：\n就像你说的，过去发生过很多事。你现在看着我，会说\"哦，她从associate一路做到了今天\"，但当年我得去争取，才能让我的女子中学开设和男子中学天然就有的同等分量的计算机科学课程。我是在 2000 年代初那些小得不能再小的创业公司里成长起来的。我见过一些荒唐事。有 VC 在我……的时候对我说\"别怀孕\"。这些事真的发生过。但我还是走到了今天，而且我挺好的。"
+    },
+    {
+      "en": "(00:35:21):\nAnd I'm not complaining. I just think what people also don't understand is that stuff still happens. I don't need to litigate who it happens with, where it happens. It still happens. I have arrived and it still happens. And the reason I bring this up is I think it should be a point of reflection for industry, and I think it can be a really effective point of reflection for women who want to get into leadership roles.",
+      "zh": "(00:35:21)：\n我不是在抱怨。我只是觉得，人们同样没意识到的是：这些事到今天还在发生。我不需要去追究它发生在谁身上、发生在哪里。它就是还在发生。我已经算是\"功成名就\"了，它照样发生。我之所以提这件事，是因为我认为整个行业应该以此自省；而对那些想走上领导岗位的女性来说，这也可以成为一个非常有效的自省切入点。"
+    },
+    {
+      "en": "(00:35:46):\nAnd the way I approach it is I'm just very curious. I wonder what is structural about technology that creates these things happen? What is cultural? What is external? What has happened to me or happens around me? What is internal? What do I bring into the room that doesn't serve me? And so I try to stay very curious. And then constant product thinker, what are the points of leverage I can use to move things not just forward for me, but for the industry broadly? How can I influence thinking? Where can I not? Where can I walk away from things?",
+      "zh": "(00:35:46)：\n我的处理方式就是保持好奇。我会想：科技行业里有哪些结构性的因素导致了这些事？哪些是文化层面的？哪些是外部的——发生在我身上、或在我周围发生的？哪些又是内部的——我带进这个房间的什么东西，其实对我自己不利？所以我努力保持好奇。然后，作为一个永远的产品思考者，我会问：有哪些杠杆点是我能用的，不只推动我自己往前走，也推动整个行业往前走？我能在哪些地方影响别人的想法？哪些地方影响不了？哪些事情我可以选择走开？"
+    },
+    {
+      "en": "(00:36:24):\nAnd then as for the internal aspect of it, I think this is also a very powerful thing, which is I try to stay in an empowered space. I know my value. I have no time for imposter syndrome. It's not a constructive thing for me, but I do think knowing that, as I said earlier, the universe is bendable to your will. There are things we can change. I don't think these numbers are not tractable. And so my recommendation and what I'd love to say to the industry generally, to women in particular, is curiosity and empowerment have been my path to joy in this sometimes complicated industry. And I think there's a lot better we can do. There's a little bit of ways to go.",
+      "zh": "(00:36:24)：\n至于内部那一面，我觉得还有一点特别有力量，就是我尽量让自己待在一种\"有掌控力\"的状态里。我知道自己的价值。我没时间搞冒名顶替综合征，那对我没有任何建设性。但我确实相信，就像我前面说的，宇宙是可以按你的意志弯曲的。有些事我们能改变。我不认为这些数字是不可撼动的。所以我的建议，也是我想对整个行业、尤其是对女性说的话是：好奇心加上自我赋能，是我在这个有时挺复杂的行业里通往快乐的路径。我觉得我们可以做得比现在好得多，只是还有一段路要走。"
+    },
+    {
+      "en": "Lenny (00:37:10):\nIs there a story that you could share if you're comfortable of just something you've gone through or been through that maybe people are like, \"Oh, wow, I see what stuff she's dealing with or other women are dealing with that I had no sense of?\"",
+      "zh": "Lenny (00:37:10)：\n如果你愿意的话，有没有什么故事可以分享？就是你亲身经历过的事，让别人听完会想：\"哇，原来她、或者其他女性在应对这些，而我此前完全没有概念。\""
+    },
+    {
+      "en": "Claire Vo (00:37:21):\nI've been trying to wrap my head around this one, which is I consistently get asked if I'm technical enough. Not even if I'm technical enough. Let's put enough aside. If I'm technical. And it's fascinating to me because as a technical co-founder of my startup, I wrote code for the first 12 months solo. I led the engineering team there. That code is still in production in very large environments. I have run multi-hundred people, engineering teams for many years, and I spend my Saturdays and Sundays shipping code. This is what I do. And truly, the first question most people ask me is, \"Oh, well you're not technical though. You're a product person.\"",
+      "zh": "Claire Vo (00:37:21)：\n有一件事我一直想弄明白：我总是被问\"你技术够不够硬\"。甚至都不是\"够不够硬\"——先把\"够不够\"放一边——而是直接被问\"你懂不懂技术\"。这让我觉得很不可思议，因为我是自己创业公司的技术联合创始人，头 12 个月的代码是我一个人写的，我还带那里的工程团队。那些代码至今还在很大规模的生产环境里跑着。我带过几百人的工程团队，带了很多年，而且我现在周六周日还在写代码、发版本。这就是我干的事。可大多数人问我的第一个问题真的是：\"哦，不过你不是技术出身吧，你是产品的人。\""
+    },
+    {
+      "en": "(00:38:11):\nAnd I've been really trying to unpack where that is coming from. It's hard for me to imagine somebody else that looks different, that has a different name, that has a different gender getting that question with my background. And so that's one of those things that has really been spinning my head. Again, it's not about imposter syndrome. I don't have anything to prove to people, but I am quite curious where that orientation comes from. And if it comes to somebody like me, who has really had some proven success, I know it's happening to other people, and I'm hoping that I can do something from my position to turn that a little bit.",
+      "zh": "(00:38:11)：\n我一直在试着拆解这种印象到底从哪儿来。我很难想象，换成一个长相不同、名字不同、性别不同的人，带着我这样的履历，还会被问到这个问题。所以这是真正让我脑子转个不停的事情之一。再说一次，这不是冒名顶替综合征的问题，我没什么需要向别人证明的，但我真的很好奇这种预设是从哪来的。如果连我这样已经拿出实打实成绩的人都会遇到，那我知道其他人一定也在遇到。我希望自己能站在现在的位置上做点什么，把这件事稍微扭转一点。"
+    },
+    {
+      "en": "Lenny (00:38:50):\nAnd this connects to what you shared, the advice you had of just try to get curious about why it's happening, which is exactly what you just said. Is that just mostly to help you not get upset and frustrated? Let me just understand, why is this happening again and again?",
+      "zh": "Lenny (00:38:50)：\n这正好接上你刚才分享的那条建议——试着对\"为什么会发生这种事\"保持好奇，你刚刚说的就是这个。这么做主要是为了让自己不那么生气、不那么挫败吗？就是先搞清楚：为什么这事一次又一次地发生？"
+    },
+    {
+      "en": "Claire Vo (00:39:02):\nOne, I do think sitting in your power is very effective. And so curiosity means that I'm in control, and I do think I'm in control more than I'm not. That's one part of it is, I think. And the other thing is I think a lot of this is it's complicated. It's structural, it's cultural. It's what you see and what you don't see, not just in the workplace. It's what you see and don't see in media. Am I reading my 7-year-old and my 4-year-old books of, \"My grandma's a software engineer?\"",
+      "zh": "Claire Vo (00:39:02)：\n第一，我确实认为，坐在自己的力量之上是很有效的。好奇意味着我掌握着主动权，而我也确实认为自己更多时候是掌控局面的一方，而不是被动的一方。这是一部分原因。另一部分是，我觉得这里面很多东西都很复杂：有结构性的，有文化性的；有你看得见的，也有你看不见的——不只是在职场里，媒体里也一样，有你看得见的和看不见的。我有没有在给我 7 岁和 4 岁的孩子读那种《我奶奶是软件工程师》的书？"
+    },
+    {
+      "en": "(00:39:35):\nBooks called the Mom Test, which I actually think is a great book, but it has this underlying presumption of who is technical, who's not, who understands things, who doesn't. And that all bubbles up into how individuals experience an industry that's driving tremendous economic growth here, where at the end of the day, it's about economic participation. It can be about individuals and aspirations, but it is also about economic participation.",
+      "zh": "(00:39:35)：\n还有像《The Mom Test》（妈妈测试）这样的书——我其实觉得它是本好书——但它底下藏着一套预设：谁懂技术、谁不懂，谁明白事理、谁不明白。所有这些最终汇聚成个体在这个行业里的体验，而这个行业正在这里创造巨大的经济增长。说到底，这关乎经济参与。它可以关乎个人和抱负，但它同样关乎经济参与。"
+    },
+    {
+      "en": "(00:40:00):\nThe reason I'm curious about it is I do think it's complicated and I do think you can be successful, but I don't think we're being successful at the rates I would love to see. And I think we're missing a lot of innovation and a lot of economic growth by not having incredible, technical, capable women start companies and lead organizations. And so I think we're all missing out for that, and I'd love to see more of it.",
+      "zh": "(00:40:00):\n我之所以对这件事好奇，是因为我确实觉得它很复杂，也确实认为女性能成功，但我不认为我们现在的成功率达到了我希望看到的水平。我觉得，因为没有让那些出色的、懂技术、有能力的女性去创业、去领导组织，我们错失了大量创新，也错失了大量经济增长。所以我认为这是我们所有人的损失，我希望能看到更多这样的女性。"
+    },
+    {
+      "en": "Lenny (00:40:25):\nAnd is there an answer to how do we do this better? Anything you think, hey, you've seen work to help get us past this?",
+      "zh": "Lenny (00:40:25):\n那有没有答案——我们怎么才能把这件事做得更好？你有没有见过什么真正有效的做法，能帮我们跨过这道坎？"
+    },
+    {
+      "en": "Claire Vo (00:40:34):\nI think normalize seeing it, so thanks for bringing me on this podcast, but I do think normalize seeing it is one of the simplest ways. If you close your eyes and imagine a software engineer, my dream is you imagine a diverse set of folks. You don't imagine a very specific art type. And so I do think you can't believe it unless you see it, and so the more that you can provide platforms for diverse voices to talk about their journey in technology, expose that there are leaders out there that come from different backgrounds, technically, culturally, all those things, the more the industry can imagine different types of leaders in different types of roles.",
+      "zh": "Claire Vo (00:40:34):\n我觉得是让大家习以为常地看到她们。所以谢谢你邀请我来上这个播客——我确实认为，\"让人看见\"是最简单的方法之一。如果你闭上眼睛想象一位软件工程师，我的理想状态是你脑海里浮现的是一群形形色色的人，而不是某个非常特定的类型。我一直相信，看不见就不可能相信。所以你越是为多元的声音提供平台，让他们讲述自己在技术行业的历程，越是让大家知道：有各种技术背景、文化背景等等不同出身的领导者存在——这个行业就越能想象出不同类型的领导者出现在不同类型的岗位上。"
+    },
+    {
+      "en": "(00:41:17):\nAnd so I just want to see it more. I want to invest more and raise the voices of female founders. I want to call out their amazing female CTOs out there, all those things. And I think if you can see it, you can start to unlock these very embedded concepts of who is and is not a technology leader who is and is not technical.",
+      "zh": "(00:41:17):\n所以我就是想看到更多这样的画面。我想投入更多资源，放大女性创始人的声音；我想点名表扬那些了不起的女性 CTO，诸如此类。我认为只要你能看见，就能开始松动那些根深蒂固的观念——谁算技术领导者、谁不算，谁懂技术、谁不懂。"
+    },
+    {
+      "en": "Lenny (00:41:40):\nAwesome. I love that advice. It's something I try really hard to do with this podcast.",
+      "zh": "Lenny (00:41:40):\n太棒了。我很喜欢这个建议，这也是我在做这个播客时非常努力去践行的一件事。"
+    },
+    {
+      "en": "(00:41:44):\nThis episode is brought to you by Vanta. When it comes to ensuring your company has top-notch security practices, things get complicated fast. Now, you can assess risk, secure the trust of your customers, and automate compliance for SOC 2, ISO 27001, HIPAA, and more with a single platform, Vanta. Vanta's market-leading trust management platform helps you continuously monitor compliance alongside reporting and tracking risk. Plus, you can save hours by completing security questionnaires with Vanta AI. Join thousands of global companies that use Vanta to automate evidence collection, unify risk management, and streamline security reviews. You get $1,000 off Vanta when you go to vanta.com/lenny. That's V-A-N-T-A.com/lenny.",
+      "zh": "(00:41:44):\n本期节目由 Vanta 赞助。要确保公司具备一流的安全实践，事情很快就会变得复杂。现在，你可以用 Vanta 这一个平台完成风险评估、赢得客户信任，并自动化 SOC 2、ISO 27001、HIPAA 等合规工作。Vanta 市场领先的信任管理平台，帮你持续监控合规状态，同时生成报告、追踪风险。此外，用 Vanta AI 填写安全问卷，还能省下好几个小时。全球已有数千家公司使用 Vanta 来自动收集证据、统一风险管理、简化安全审查。访问 vanta.com/lenny，可立减 1,000 美元。网址是 V-A-N-T-A.com/lenny。"
+    },
+    {
+      "en": "(00:42:36):\nI know you have a fun story about when you were very pregnant selling your startup to Optimizely. Can you share that story? I haven't actually heard the story.",
+      "zh": "(00:42:36):\n我知道你有个很有意思的故事：你在怀孕月份很大的时候，把自己的创业公司卖给了 Optimizely。能讲讲吗？我其实还没听过这个故事。"
+    },
+    {
+      "en": "Claire Vo (00:42:45):\nYeah, this was a fun one. Again, this is the universe is bendable to your will and lean into your power, which is, I had been running Experiment Engine, which was a platform for enterprises to run high scale experimentation programs. Not necessarily the underlying A/B testing technology, but all the stuff around hypothesis gathering, insights, aggregation, operations, keeping things on track. Because I really know, as you do, that high scale experimentation programs can be very impactful to businesses.",
+      "zh": "Claire Vo (00:42:45):\n好，这段确实挺有意思。还是那句话：宇宙是可以被你的意志掰弯的，要敢于运用自己的力量。当时我在经营 Experiment Engine，这是一个让企业大规模开展实验项目的平台。它做的不一定是底层的 A/B 测试技术，而是围绕实验的所有配套工作：收集假设、汇总洞察、运营管理、保证项目按计划推进。因为我和你一样很清楚，大规模的实验项目能给业务带来非常大的影响。"
+    },
+    {
+      "en": "(00:43:19):\nThat being said, it was like a niche inside in industry, as opposed to a large TAM problem. And so I think we just fundamentally hit a TAM ceiling here. We had a great product for a great market that was very narrow. And three years, four years into running the company, I knew that to be true and I knew that we would be better served by being part of a larger organization, and one of those organizations could be a large testing company. And so I remember that was noodling on my mind, but we were also really trying to sell to enterprises.",
+      "zh": "(00:43:19):\n话虽如此，这更像是行业里的一个细分缝隙，而不是一个 TAM（潜在市场规模）很大的问题。所以我觉得我们根本上是撞到了 TAM 的天花板：产品很好，对应的市场也很好，但那个市场非常窄。公司经营到第三年、第四年的时候，我心里已经清楚这是事实，也清楚如果能并入一个更大的组织，对我们更有利——而大型测试公司就是这样的组织之一。我记得当时脑子里一直在琢磨这件事，但同时我们也在拼命把产品卖给大企业客户。"
+    },
+    {
+      "en": "(00:43:52):\nAnd I heard that Microsoft, who was one of our biggest customers, was doing a experimentation day with Optimizely, and I knew Optimizely was a natural acquirer. And I knew I had to get into that room, so I called Microsoft and I said, \"Hey, friend of Microsoft, I'm going to be up in Seattle seeing our other customer, very large Seattle company, this week, week of experimentation day. Could we stop by?\" And they're like, \"Oh yeah, sure.\" Well, then I went to other big Seattle companies and said, \"Hey, other big Seattle company, I'm going to be up Microsoft at their experimentation day. Would you be...\"",
+      "zh": "(00:43:52):\n后来我听说微软——我们最大的客户之一——要和 Optimizely 一起办一场\"实验日\"活动，而我知道 Optimizely 是个天然的收购方。我必须进到那个房间里。于是我打电话给微软说：\"嘿，作为微软的老朋友，我这周正好要去西雅图拜访我们另一家客户，一家很大的西雅图公司，时间刚好就在实验日那一周。我们能顺道过来一趟吗？\"他们说：\"哦，当然可以。\"然后我又去找那家西雅图大公司说：\"嘿，我这周要去微软参加他们的实验日，你们能不能……\""
+    },
+    {
+      "en": "(00:44:34):\nI got these two meetings to manifest against each other, and then I walked into that experimentation day and I eyeballed the CFO of Optimizely and I sat in front of him and started pulling up the product and coding at the same time. I was just like, \"I'm going to sit in front of him in the row and I'm going to do this and we're going to have my screens.\" And then I went up and did a demo. And I'm not saying that's the thing that made it happen, but I will say very quickly after that, we became very close partners and ultimately they acquired me.",
+      "zh": "(00:44:34):\n我就这样让两个会议互相\"背书\"，把两边都促成了。然后我走进那场实验日，一眼锁定了 Optimizely 的 CFO，直接坐到他前面那排，一边打开产品，一边写代码。我当时就想：我要坐在他前面这一排，我要这么干，让他能看到我的屏幕。之后我上前做了一次演示。我不是说这就是促成交易的关键，但我可以说，在那之后很快，我们就成了非常紧密的合作伙伴，最终他们收购了我的公司。"
+    },
+    {
+      "en": "(00:45:06):\nAnd I give this advice to founders because one of the things that, and founders and PMs, one of the things that I really hire for is scrappiness. I think you have to be able to do a lot with a little, and I think you have to know where you're getting and, come hell or high water, figure out a way to get there. And this was a very fun example of working my way into the right room, setting myself up for the success that I wanted, and having the backing, the good job, the great product, the outcomes to earn it. But you also have to get yourself in the room.",
+      "zh": "(00:45:06):\n我把这个建议讲给创始人和产品经理听，因为我招人时特别看重的一点就是\"折腾劲儿\"（scrappiness）。我认为你必须能用很少的资源做出很多事，必须清楚自己要去哪儿，然后不管遇到什么艰难险阻，都要想办法到达。这就是一个特别有趣的例子：我硬是把自己挤进了那个正确的房间，为自己想要的成功创造了条件——当然，背后也有实打实的支撑：过硬的工作、优秀的产品、拿得出手的成果，让我配得上这个机会。但你首先得让自己进到那个房间里。"
+    },
+    {
+      "en": "Lenny (00:45:39):\nAnd how many months pregnant were you?",
+      "zh": "Lenny (00:45:39):\n那你当时怀孕几个月了？"
+    },
+    {
+      "en": "Claire Vo (00:45:44):\nI was extremely pregnant. A ticking time bomb of a belly is a really good negotiation tactic in a deal. I think I remember when we were negotiating the final term sheet, I was 34 weeks pregnant, something like that, and they said, \"Can you fly out to San Francisco?\" I was in Austin at the time. And I said, \"Literally, you can fly me out today and back tomorrow, and then I'm not allowed on planes.\" And that's how. It was very fun. It was fun, and what a happy acquisition. I can talk all day about how that was great. Great experience.",
+      "zh": "Claire Vo (00:45:44):\n月份非常大了。一个随时可能\"引爆\"的肚子，在谈判桌上其实是相当好用的筹码。我记得我们谈最终条款清单（term sheet）的时候，我大概怀孕 34 周左右，他们说：\"你能飞一趟旧金山吗？\"我当时在奥斯汀。我说：\"说实话，你们今天把我飞过去、明天飞回来还行，再往后我就不允许坐飞机了。\"事情就是这么成的。特别有意思，真的很好玩，而且是一次皆大欢喜的收购。我可以聊一整天那次有多顺利，是非常棒的经历。"
+    },
+    {
+      "en": "Lenny (00:46:11):\nAnd I love it's another example of the phrase you've been coming back to of bending, I don't know if it's bending the world to your will.",
+      "zh": "Lenny (00:46:11):\n我很喜欢这一点，它又是你反复提到的那句话的一个例证——把世界掰弯，我不确定原话是不是\"让世界屈从于你的意志\"。"
+    },
+    {
+      "en": "Claire Vo (00:46:17):\nBending the universe towards your will.",
+      "zh": "Claire Vo (00:46:17):\n是让宇宙朝着你的意志弯曲。"
+    },
+    {
+      "en": "Lenny (00:46:19):\nThe universe? Even bigger. I love it. It feels like a recurring theme here, is to take agency and control where your career and life is going. And that's such a good example of just finding a way into this room that would be very hard for someone to get into.",
+      "zh": "Lenny (00:46:19):\n宇宙？格局更大了。我喜欢。感觉这是贯穿整场对话的一个主题：主动掌控自己的职业和人生走向。而这个例子太好了——想方设法进入一个别人很难进得去的房间。"
+    },
+    {
+      "en": "(00:46:33):\nYou've touched on the CTPO role that I haven't heard much about. And I know that this is a big topic for you, and I feel like there might be a trend happening here of combining engineering product. Can you just talk about this role and why you think it might be emerging?",
+      "zh": "(00:46:33):\n你提到了 CTPO 这个角色，我之前听得不多。我知道这对你来说是个重要话题，而且我感觉这里可能正在形成一个趋势：把工程和产品合并起来。你能聊聊这个角色，以及你为什么觉得它正在兴起吗？"
+    },
+    {
+      "en": "Claire Vo (00:46:51):\nYeah, I get asked about it a lot because it's not super rare, but it's not super common either, and I think it could potentially be rising. And I'm using CPTO for short code of running product and engineering design functionally together. It's very different. I've done both. It's very different than a pure product or a VP product role.",
+      "zh": "Claire Vo (00:46:51):\n是的，我经常被问到这个，因为它不算特别罕见，但也谈不上普遍，而且我觉得它有可能正在变多。我用 CPTO 作为简称，指的是在职能上把产品、工程和设计放在一起统管。这跟纯产品负责人或产品 VP 的角色非常不一样——两种我都做过，差别很大。"
+    },
+    {
+      "en": "(00:47:13):\nAnd so first, I talked a little bit about how I got into this role. I do think you have to be technical to do a role like this. I think a lot of people look at my professional background and think that I use my broad leadership skills and leverage of a great SVP to keep engineering team going. But no, actually I spent quite a bit of time on the engineering side, because as somebody who is responsible for the business outcomes of the product, one of the best ways to drive value is having a highly performant engineering team that works on a scalable platform.",
+      "zh": "(00:47:13):\n先说说我是怎么走上这个岗位的。我确实认为，做这样的角色必须懂技术。很多人看我的职业履历，会以为我是靠宽泛的管理能力，再加上一位出色的 SVP 来撑着工程团队。但并不是——我其实在工程侧花了相当多时间。因为作为一个要对产品业务结果负责的人，创造价值最好的方式之一，就是拥有一支高效能的工程团队，跑在一个可扩展的平台之上。"
+    },
+    {
+      "en": "(00:47:45):\nAnd so I spend a lot of time making sure that we're building the right architectural decisions, that our infrastructure meets the needs of our team, that our edge team is operating in a way that drives velocity. And I just don't think you can do that job if you don't understand how software gets built on a technical level. So I'm the kind of person that when we're doing a product review, I have the PRD up and GitHub up and I'm comparing both, because I think both sides matter.",
+      "zh": "(00:47:45):\n所以我会花大量精力确保我们做出正确的架构决策，确保基础设施能满足团队的需要，确保我们的 edge 团队的运作方式能推动交付速度。我就是不认为，一个不懂软件在技术层面是怎么构建出来的人，能干好这份工作。所以我属于那种做产品评审时，会把 PRD 和 GitHub 同时打开、两边对照着看的人，因为我认为两边都重要。"
+    },
+    {
+      "en": "(00:48:10):\nI think the other thing that's different about this role is it's quite operational, and so you really have to know about operations and organization design. Edge teams are by nature much larger than product organizations. You just think about the classic ratios, there are more people in engineering than there are in product. And the talent challenges are significantly different in engineering, whether it's the high volume of recruiting, culture-shaped challenges are different. You have to really think about org design. And so you have to have a different level of mindset around organization design and operations when you're in a CPTO role.",
+      "zh": "(00:48:10):\n我觉得这个角色另一个不同之处在于，它非常偏运营，所以你必须懂运营和组织设计。工程团队天然就比产品组织大得多。想想那些经典的人员配比就知道，工程师的人数总是多于产品经理。而且工程侧的人才挑战也完全不同，无论是大批量招聘带来的压力，还是文化塑造上的难题，都不一样。你必须认真思考组织设计。所以当你身处 CPTO（首席产品与技术官）这个位置时，你在组织设计和运营上必须具备另一种层次的思维方式。"
+    },
+    {
+      "en": "(00:48:51):\nYou're on pager duty. You're getting paged at 1:00 AM if a service, if there's a Sub-Zero and it goes down. That is not what it's like to be a product leader. So you got to know what you're getting into and you have to be technical. And then the thing I would be remiss to say about this role is the P and the T get a lot of air time. Product and engineering get a lot of air time. Design data, these are such functional, very important organizations, and why these roles get... That's what the role is and how you could be good at it or whether it would be a fit for your skills.",
+      "zh": "(00:48:51):\n你要值 on-call。如果某个服务出了 Sev-0（最高级别故障）、系统挂了，凌晨一点你就会被叫起来。做产品负责人可不是这样的。所以你得清楚自己要面对什么，而且你必须懂技术。还有一点，如果不说就不完整了：这个角色里，P 和 T 占了太多话语权。产品和工程被谈论得最多。设计、数据，这些同样是非常重要、非常专业的职能组织，可为什么这些角色会被……这就是这个角色的本质，也是你怎么才能做好它、它是否适合你的技能的问题。"
+    },
+    {
+      "en": "(00:49:24):\nThe question of why have this kind of role, and I think there's two reasons. There's the obvious strategic reason of, they're all the same thing. They're all building capital P product, they're all builders, they're the same types of folks, they're all builders, and bringing them under one house allows you to optimize for the whole, as opposed to optimize for the function. And if you can find a leader that is effective at that, I think you can get a lot of value added. And honestly, the second thing is it provides a tremendous amount of leverage to the CEO in many ways. At the end of the day, R&D is a very expensive and complicated investment the company is making, and having a single person responsible for R&D investment at the executive level is quite important, especially when you're candidly spending a lot there.",
+      "zh": "(00:49:24):\n至于为什么要设这样一个角色，我觉得有两个原因。一个是显而易见的战略理由：它们本来就是一回事。它们都在打造大写 P 的 Product（产品），他们都是建造者，是同一类人，都是建造者。把他们收拢到同一个屋檐下，你就能为整体做优化，而不是为单个职能做优化。如果你能找到一个真正胜任的领导者，我认为能带来很大的附加价值。老实说，第二个原因是，它在很多方面为 CEO 提供了巨大的杠杆。归根结底，研发是公司一笔非常昂贵且复杂的投资，在高管层有一个人专门对研发投资负责相当重要，尤其是当你坦白说在这上面花了很多钱的时候。"
+    },
+    {
+      "en": "(00:50:21):\nAnd so I think it's those two things. It's, these are one team. There should be be no debates over what's best for product or what's best for engineering, what's best for design. It should be what is best for the organization at whole. What do our customers need and what do our business needs? And then it's the accountability candidly of this quite meaningful investment against business objectives and having a singularly responsible individual to care for that investment.",
+      "zh": "(00:50:21):\n所以我认为就是这两点。第一，这是一个团队。不该再争论什么对产品最好、什么对工程最好、什么对设计最好，而应该问什么对整个组织最好。我们的客户需要什么，我们的业务需要什么。第二，坦率地说，是要让这笔相当可观的投资对业务目标负责，并且有一个明确的责任人来照管这笔投资。"
+    },
+    {
+      "en": "Lenny (00:50:46):\nIt sounds wonderful, having one person to deal with across all these functions.",
+      "zh": "Lenny (00:50:46):\n听起来很棒，所有这些职能只需要对接一个人。"
+    },
+    {
+      "en": "Claire Vo (00:50:50):\nIt is and isn't. I'll just say, I've done both. I've been a CPO next to an SVP of Eng. I've run both together. Founders can play this role. And again, this is why I say you have to optimize around talent in your organization. If your CEO has the skills, bandwidth, et cetera, to do this, they can do this. You can keep the organization separate. They can hold that. If they have a different area of expertise, if they've never done that before, if it's just not working operationally, they have broader areas of focus, then bring it together under someone. I don't think there's a perfect organization structure. This has just been one that's worked well in the shape of organizations that need someone like me.",
+      "zh": "Claire Vo (00:50:50):\n既是，也不是。我只能说，两种模式我都做过。我做过 CPO，旁边配一位工程 SVP；我也把两者一起管过。创始人也可以扮演这个角色。所以我才反复强调，你必须围绕组织里的人才来做优化。如果你的 CEO 具备相应的能力、精力等等，他完全可以自己扛。你可以让组织保持分开，由他来统筹。但如果他的专长在别处，如果他从没做过这件事，如果在运营层面就是跑不通，或者他有更广的关注面，那就把这些职能合并到某个人手下。我不认为存在完美的组织结构。这只是在那些需要我这样的人的组织形态里，被证明行之有效的一种。"
+    },
+    {
+      "en": "Lenny (00:51:33):\nAnd along the same lines, designing an org around the person, I imagine there's not many very engineering background experience people that are also really good at product and can do design. I guess how deep do you need to be in each of these functions to be successful in this role? Because it feels really rare.",
+      "zh": "Lenny (00:51:33):\n顺着同样的思路——围绕人来设计组织——我想，既有很深的工程背景和经验，又特别擅长产品、还能做设计的人，应该不多吧。我好奇的是，要在这个角色上取得成功，你在每个职能上究竟需要有多深？因为这感觉实在太稀缺了。"
+    },
+    {
+      "en": "Claire Vo (00:51:51):\nStart a company and then you have to do it, in some ways. I've worked for both and they've told me, I've worked for two, they go, \"I'm not a founder, but I'm the CEO.\" And I go, \"That's fine. I'm an operator, but I'm going to bring a founder mindset.\"",
+      "zh": "Claire Vo (00:51:51):\n去创个业，然后你就不得不全都干了，某种意义上就是这样。我为两种人都工作过，他们跟我说过——我给两个人打过工，他们说：\"我不是创始人，但我是 CEO。\"我就说：\"没关系。我是个操盘手，但我会带着创始人的心态来做事。\""
+    },
+    {
+      "en": "(00:52:08):\nAnd so I think as a founder, especially early stage, you do all of this. You see how all of this is one person, because honestly sometimes it is one person, and sometimes that person is you. And so I do think working in a very small startup gives you the opportunity to experience a breadth of functional skills and develop a breadth of functional skills that can set you up for this kind of role much further down the line. I do think early stage startup experience is one of those shortcuts to getting visibility here.",
+      "zh": "(00:52:08):\n所以我认为，作为创始人，尤其是在早期阶段，这些事你都得干。你会明白这一切怎么就能由一个人承担，因为说实话，有时候确实就是一个人，而那个人有时候就是你自己。所以我确实觉得，在一家非常小的创业公司工作，能让你有机会体验并培养出跨职能的广度技能，为你很久以后胜任这类角色打下基础。我确实认为，早期创业经历是让你在这方面获得视野的捷径之一。"
+    },
+    {
+      "en": "(00:52:46):\nI think the other thing is, again, I said this earlier, so many people get siloed into, \"I'm a product manager, and so my job is this, but it's not that. And I can only do this, and if designs are needed, I am blocked and I will just wait.\" And I just give permission for people to make... We have a leadership principle inside our team that's like, \"There are no lanes.\" Our lanes are dotted. They're not solid in that you can shift over and pencil out a design, an engineer can write a spec. All those things are fine. They're natural, they're normal, and I actually think they're quite healthy. And it's that kind of thinking that probably is going to breed the type of leaders that could do this type of role.",
+      "zh": "(00:52:46):\n另一点，我前面也说过，太多人把自己困在筒仓里：\"我是产品经理，所以我的工作就是这个，不是那个。我只能做这些，如果需要设计稿，我就被卡住了，只能等着。\"而我要做的就是给大家许可，让他们放手去做……我们团队内部有一条领导力原则，叫\"没有车道线\"。我们的车道线是虚线，不是实线——你可以变道过去，随手画个设计稿；工程师也可以写需求文档。这些都完全没问题。它们很自然、很正常，我甚至认为相当健康。正是这种思维方式，才可能孕育出能胜任这类角色的领导者。"
+    },
+    {
+      "en": "Lenny (00:53:29):\nAwesome. It reminds me at GitLab. I just interviewed their head of product, or CPO, and they have a core value of, \"Short toes.\" Don't worry about stepping on people's toes. Have short toes. Don't worry about people getting into your stuff. It's all good.",
+      "zh": "Lenny (00:53:29):\n太棒了。这让我想起 GitLab。我刚采访过他们的产品负责人，也就是 CPO，他们有一条核心价值观叫\"脚趾要短\"（Short toes）。别担心踩到别人的脚趾，把脚趾修短一点。也别担心别人来动你的东西。都挺好的。"
+    },
+    {
+      "en": "Claire Vo (00:53:43):\nYep.",
+      "zh": "Claire Vo (00:53:43):\n是的。"
+    },
+    {
+      "en": "Lenny (00:53:43):\nOkay. You mentioned AI. Amazing segue to my next topic that I want to spend some time on. You built a tool called ChatPRD. My guess is it's the single most popular AI PM-specific tool out there, other than some big company's tool like, I don't know, Sprague or Figma or something like that. First of all, just what is ChatPRD, and then why did you build it?",
+      "zh": "Lenny (00:53:43):\n好。你提到了 AI，这真是无缝衔接到我想花时间聊的下一个话题。你做了一个叫 ChatPRD 的工具。我猜它是目前最流行的、专门面向产品经理的 AI 工具，当然不算某些大厂的产品，比如我不知道，Sprague 或者 Figma 之类的。首先，ChatPRD 到底是什么？其次，你为什么要做它？"
+    },
+    {
+      "en": "Claire Vo (00:54:06):\nYeah. ChatPRD comes out of, again, pace setting. And I'll actually tell you the real genesis of ChatPRD, which is at a previous company we had a quite technical product we needed to build. We're scrappy and resource-constrained, and our platform PMs were working on something very important, but this was critical and we needed to get it done. And we didn't really have a platform technical PM to spec this thing out. And it was quite complicated.",
+      "zh": "Claire Vo (00:54:06):\n嗯。ChatPRD 同样源于\"定节奏\"这件事。我可以讲讲 ChatPRD 真正的起源：在上一家公司，我们需要做一个技术性很强的产品。我们当时人手紧、资源有限，平台方向的 PM 都在忙另一件非常重要的事，但这个产品又非做不可。我们手头没有一个懂平台的技术型 PM 来把它的需求写清楚，而它相当复杂。"
+    },
+    {
+      "en": "(00:54:35):\nAnd I raised my hand and I said, \"I'll IC this. I think I know what we need.\" And between the beginning of the meeting and the end of the meeting, I had used ChatGPT and a prompt to come up with a very serviceable PRD spec for this very technical product. And I took that prompt and that long-running ChatGPT thread and crafted the Claire version of a product leader or product person that could, with really solid consistency, output product specs, give good feedback, build out plans, build out tracking mechanisms and goals.",
+      "zh": "(00:54:35):\n于是我举手说：\"我来当 IC（一线执行者）做这件事，我觉得我知道我们需要什么。\"就在会议开始到结束这段时间里，我用 ChatGPT 加一段 prompt，写出了一份相当能用的 PRD 规格文档，对应的正是那个技术性很强的产品。然后我把那段 prompt 和那条长长的 ChatGPT 对话线程拿过来，打磨出了一个 Claire 版本的产品负责人／产品人：它能以非常稳定的水准输出产品规格文档、给出好的反馈、制定计划、搭建跟踪机制和目标。"
+    },
+    {
+      "en": "(00:55:20):\nAnd so while I say, \"She may just be a prompt, but she is prompt,\" this was lovingly crafted over several months. And so when the GPT Store came out, for my team I just said, \"Hey, you all know I've been writing PRDs with ChatGPT.\" I created a GPT and just gave it to my team. I was like, \"Here, you can use this if you want it.\" And they really liked it, and other people started asking about it and I eventually ran into the monetization and access wall that is the GPT Store right now. And so I've also been having a lot of fun coding again, and so I thought, this is easy. We're just going to stand up a standalone app and wrap, come on, it's a wrapper, it started as wrapper, wrap some of these capabilities and just publish it and put a fairly reasonable price tag on it and see what happens.",
+      "zh": "(00:55:20):\n所以我常说：\"她也许只是一段 prompt，但她确实是 prompt。\"不过这是我花了好几个月精心打磨出来的。后来 GPT Store 上线了，我就跟团队说：\"你们都知道我一直在用 ChatGPT 写 PRD。\"我建了一个 GPT，直接给了团队，说：\"给，想用就用。\"他们特别喜欢，其他人也开始打听。最后我撞上了 GPT Store 目前在变现和访问权限上的那堵墙。而那阵子我又重新找回了写代码的乐趣，于是我想，这很简单嘛，我们就搭一个独立应用，把这些能力包一层——拜托，它就是个 wrapper（套壳），一开始就是个套壳——包一层，发布出去，标一个相当合理的价格，看看会发生什么。"
+    },
+    {
+      "en": "(00:56:12):\nAnd now, I have thousands of people using ChatPRD. Every day, people are creating dozens of specs and PRDs every month. It's everything from, \"I'm an engineer on a team with too few PMs and I get blocked, so I'm going to build my own requirements,\" to, \"I'm a solo founder and I need to put some structure on my thought for my team,\" to, \"I'm a PM and this has saved me truly hours of work to get the basics of my product requirements done so I can spend time on the details.\" And then I've added on more functions and capabilities than the standalone app. It is my personal product copilot that I've released for the world.",
+      "zh": "(00:56:12):\n现在，已经有数千人在用 ChatPRD。每天、每个月都有人用它创建几十份规格文档和 PRD。用户五花八门：有\"我是团队里的工程师，PM 太少，我老是被卡住，所以我自己来写需求\"；有\"我是独立创始人，我需要把自己的想法梳理出结构，好交给团队\"；还有\"我是 PM，它真的帮我省下了好几个小时，把产品需求的基础部分搞定，这样我就能把时间花在细节上\"。后来我又在这个独立应用上加了更多功能和能力。它就是我个人的产品 copilot，我把它发布给了全世界。"
+    },
+    {
+      "en": "Lenny (00:56:49):\nOkay. First of all, where can people check this out? Is it chatprd.com?",
+      "zh": "Lenny (00:56:49):\n好。首先，大家去哪儿可以体验？是 chatprd.com 吗？"
+    },
+    {
+      "en": "Claire Vo (00:56:53):\n.ai. Come on.",
+      "zh": "Claire Vo (00:56:53):\n.ai。拜托。"
+    },
+    {
+      "en": "Lenny (00:56:54):\n.ai, of course.",
+      "zh": "Lenny (00:56:54):\n当然是 .ai。"
+    },
+    {
+      "en": "Claire Vo (00:56:54):\nYeah, chatprd.ai.",
+      "zh": "Claire Vo (00:56:54):\n对，chatprd.ai。"
+    },
+    {
+      "en": "Lenny (00:56:58):\nI saw some stuff about the country that has .ai is just making so much bank right now.",
+      "zh": "Lenny (00:56:58):\n我看到一些报道说，拥有 .ai 这个后缀的那个国家现在简直赚翻了。"
+    },
+    {
+      "en": "Claire Vo (00:57:01):\nSo much money.",
+      "zh": "Claire Vo (00:57:01):\n赚得盆满钵满。"
+    },
+    {
+      "en": "Lenny (00:57:02):\nAll these domains.",
+      "zh": "Lenny (00:57:02):\n全靠这些域名。"
+    },
+    {
+      "en": "(00:57:04):\nThen in terms of the stack, just to be clear, so it started as a ChatGPT prompt, custom prompt, you evolved, then it became a GPT, a custom GPT, and now it's your own app that is using the OpenAI APIs behind-",
+      "zh": "(00:57:04):\n再说回技术栈，我想确认一下：它一开始是一个 ChatGPT 提示词，一个自定义提示词，后来你不断迭代，它变成了一个 GPT，一个自定义 GPT，而现在它是你自己的应用，背后调用的是 OpenAI 的 API——"
+    },
+    {
+      "en": "Claire Vo (00:57:17):\nIt is, yeah. It's using the assistance APIs. And what's different about the standalone app versus the GPT is every person that uses the standalone app gets a customized assistant. It learns from their specific content. It learns from their role. It learns from their company. If you use the GPT version, you're not getting that customization. When you use the standalone app, you are getting that customization. And then I've layered on a couple of different capabilities. In addition to having the chat format, it will actually create the document for you and iterate on the actual doc for you, and then working on some additional tools and integrations in the future.",
+      "zh": "Claire Vo (00:57:17):\n是的，用的是 Assistants API。独立应用和 GPT 版本的区别在于，每个使用独立应用的人都会得到一个为自己定制的助手。它会学习你的具体内容，学习你的角色，学习你的公司。如果你用的是 GPT 版本，就没有这种定制化；用独立应用，就有。然后我还在上面叠加了几项能力。除了聊天形式之外，它还会真的帮你把文档写出来，并在真实文档上反复迭代。未来我还打算做一些额外的工具和集成。"
+    },
+    {
+      "en": "Lenny (00:57:55):\nOkay, great. What are the most common use cases again? Just so people can get a sense of, \"Oh, let me use this for these things.\"",
+      "zh": "Lenny (00:57:55):\n好，很好。最常见的用例有哪些？再讲一遍吧，让大家有个概念：\"哦，我可以拿它来做这些事。\""
+    },
+    {
+      "en": "Claire Vo (00:58:00):\nYeah, about 60% of people use it to put in an idea and get a PRD out. Just get the specs of what are my objectives and user goals, what are user stories, what is out of scope, walk through the UX. In our standard template, I have what's called a narrative, which is, how do you pitch this product? Which I feel like is a thing product managers miss a lot, which is how to position and pitch it, sequencing and milestones, measurements and goals, all those sorts of things.",
+      "zh": "Claire Vo (00:58:00):\n嗯，大约 60% 的人是输入一个想法，然后拿到一份 PRD。就是把规格说明生成出来：我的目标和用户目标是什么，用户故事有哪些，哪些不在范围内，把 UX 走一遍。在我们的标准模板里，有一块我称之为\"叙事\"（narrative），也就是你要怎么推介这个产品。我觉得这是产品经理经常忽略的一环——如何定位、如何推介。此外还有排期与里程碑、度量指标与目标，诸如此类。"
+    },
+    {
+      "en": "(00:58:33):\nNow, that's the out-of-the-box template. As I said, you can actually customize what your PRD template is in ChatPRD if you do something different or want something different for your company. About 60% of people are using it for that. 30% of people, I would say, are using it to put in a spec or a PRD or a strategy doc or a roadmap and improve it. And then the rest are using it to brainstorm ideas, internal PM work. How do I come up with a good agenda for X, Y, and Z? That kind of stuff.",
+      "zh": "(00:58:33):\n这是开箱即用的模板。就像我说的，如果你们公司的做法不一样，或者你想要不一样的东西，你可以在 ChatPRD 里自定义自己的 PRD 模板。大约 60% 的人是这么用的。我会说，另外 30% 的人是输入一份规格说明、PRD、战略文档或路线图，让它来改进。剩下的人则用它来头脑风暴、处理内部的产品管理工作，比如\"我该怎么给某某事项拟一份好的会议议程？\"这类事情。"
+    },
+    {
+      "en": "Lenny (00:59:02):\nAmazing. Okay, so I wrote a post recently sharing a bunch of examples of how people are using different GPT specifically at work, and I think it's spurred a lot of people to experiment with this stuff. If there's one tip that you could share for someone that's trying to build a GPT or their own custom app using APIs, any advice?",
+      "zh": "Lenny (00:59:02):\n太棒了。我最近写了一篇文章，分享了一堆人们在工作中使用各种 GPT 的例子，我觉得这激发了很多人去尝试这些东西。如果有人想做一个 GPT，或者用 API 做自己的定制应用，你能分享一条建议的话，会是什么？"
+    },
+    {
+      "en": "Claire Vo (00:59:24):\nPrompt matters. We went through this whole cycle of prompt engineering is a thing, it's not really a thing, fine-tuning is... Prompt really does matter, and a good PM, I do competitive analysis. I use the same input and look at different GPT or ChatGPT. I look at the GPT Store version, I look at other PM tools that do this and I look at mine. I think mine is actually better.",
+      "zh": "Claire Vo (00:59:24):\n提示词很重要。我们经历了一整个循环：提示词工程是门真本事，其实也不算什么，微调才是……但提示词确实很重要，而且要做好产品经理该做的事——我会做竞品分析。我用同样的输入，去看不同的 GPT 或 ChatGPT：看 GPT Store 上的版本，看其他做这件事的产品经理工具，再看我自己的。我觉得我的确实更好。"
+    },
+    {
+      "en": "(00:59:50):\nAnd then I'm getting into a mode now where I may do some model experimentation and tuning behind the scenes, so it might not be OpenAI, it may be other things, but it matters. The instructions matter, the context matters for the quality of the output is something that I would say when building these kinds of products. I think the other thing is there is no solution right now for monetization. Knock on wood, open it and we'll figure it out. If I had more time, maybe I would create a platform out of what I've created for ChatGPT to let other people monetize their GPTs and add on capabilities. But it's not out of the box yet for folks. There's a lot of work that I had to do to get it from here to there.",
+      "zh": "(00:59:50):\n现在我正进入一个新阶段，可能会在后台做一些模型实验和调优，所以底层未必是 OpenAI，也可能是别的，但这确实有影响。指令很重要，上下文对输出质量很重要——这是我在构建这类产品时的体会。另一点是，目前还没有现成的变现方案。但愿好运，先上线，我们再慢慢摸索。如果我有更多时间，也许我会把我为 ChatGPT 做的这套东西做成一个平台，让其他人也能给自己的 GPT 变现、叠加能力。但现在还没有开箱即用的方案。从这一步走到那一步，我做了大量工作。"
+    },
+    {
+      "en": "Lenny (01:00:31):\nAre you making real money with this thing? And is it an idea that this becomes the thing you do someday maybe long term?",
+      "zh": "Lenny (01:00:31):\n这东西真的让你赚到钱了吗？有没有想过，长远来看它也许会成为你全职去做的事？"
+    },
+    {
+      "en": "Claire Vo (01:00:38):\nMy original goal, and I said this out on X, my original goal is I just want to buy a nice glass of wine a week. That was my goal. I could buy cases of wine now. This is very exciting for me. It's making what I would consider real money. Is it a venture scale thing? No. Does it need to be? No. I have a goal around my kids' education expenses. I would love for this to cover a little bit. I have a ambitious but not audacious goal for ChatPRD.",
+      "zh": "Claire Vo (01:00:38):\n我最初的目标——我在 X 上也说过——就是每周能买一杯好酒。这就是我的目标。现在我能成箱成箱地买酒了。这让我特别兴奋。它赚到的钱，在我看来已经是真金白银了。它是风险投资级别的项目吗？不是。它需要是吗？也不需要。我给自己定了个孩子教育经费的目标，希望它能覆盖一部分。我对 ChatPRD 的目标是有野心，但不算狂妄。"
+    },
+    {
+      "en": "(01:01:13):\nThe other goal that I have, which is, let's put monetization aside, is this is my joy space, zone of genius joy space. And my goal with ChatPRD is it has to be a hundred percent fun for me. This is my hobby, so I'm not doing anything that makes it not fun. It is a pure bliss space for me. I get to code on the weekends, I get to do customer support at night, and I get to build things that I would use. I get to learn new technologies. I want to keep it in that space because it provides a lot of joy for me. Put money aside, I just want it to be fun.",
+      "zh": "(01:01:13):\n我还有一个目标，先把变现放一边：这是我的快乐空间，是我\"天赋所在 + 乐在其中\"的那块地。我对 ChatPRD 的要求是，它必须百分之百让我觉得有趣。这是我的爱好，所以任何让它变得无趣的事我都不做。对我来说这是一片纯粹的幸福之地。我可以在周末写代码，可以在晚上做客服，可以构建我自己会用的东西，可以学新技术。我想让它一直保持在这个状态，因为它给了我很多快乐。把钱放一边，我只希望它是有趣的。"
+    },
+    {
+      "en": "Lenny (01:01:51):\nLove that. Okay, so some people listening to this, especially PMs, may be like, \"Claire, what the hell are you doing? Are you going to replace product managers in a year or two?\" This connects to something I've just generally been thinking about and that's come up a bunch, is just over time, which skills and jobs of a product manager will be greatly enhanced by AI and which will be completely replaced by AI, if any, so that people can understand which skills they should be investing in and which maybe are less important.",
+      "zh": "Lenny (01:01:51):\n我很喜欢这一点。不过，有些听众，尤其是产品经理，可能会想：\"Claire，你到底在干什么？一两年后你是不是要把产品经理取代掉？\"这也关联到我一直在思考、而且被反复提起的一个问题：随着时间推移，产品经理的哪些技能和工作会被 AI 大幅增强，哪些又会被 AI 彻底取代（如果有的话）？这样大家才知道该在哪些技能上投入，哪些可能没那么重要了。"
+    },
+    {
+      "en": "(01:02:22):\nI guess just broadly, do you have a sense of just here's skills that are going to continue to be incredibly important and AI will not take these skills and jobs off your plate? Versus, these are going to be the less important, AI will do these?",
+      "zh": "(01:02:22):\n broadly 来说，你有没有一个大致的判断：哪些技能会一直极其重要，AI 不会把这些技能和工作从你手上拿走；而哪些会变得不那么重要，AI 就能搞定？"
+    },
+    {
+      "en": "Claire Vo (01:02:36):\nAt the highest level, I tend to be very short-term pessimistic, although I'll frame that short-term pessimistic and very long-term optimistic. I am a big believer that technology has made society generally much more affluent, wealthier, happier, healthier. I am a big believer in technology and I am optimistic about its impact on the human race. There are lots of things that are not going well, but I really do believe that innovation and technology, I'm excited for my kid's future. I'm not afraid of it.",
+      "zh": "Claire Vo (01:02:36):\n从最宏观的层面说，我往往是短期悲观、长期极度乐观——我就这么界定吧。我非常相信技术让整个社会变得更富足、更富有、更幸福、更健康。我是技术的坚定信仰者，对它给人类带来的影响持乐观态度。虽然有很多事情进展不顺，但我真心相信创新和技术。我对孩子的未来感到兴奋，我不害怕它。"
+    },
+    {
+      "en": "(01:03:11):\nNow, that being said, I am of the mind excitedly that this is going to change stuff in companies incredibly quickly. And part of building ChatPRD is I hold myself to the bar as a technology leader, I need to be leading the league on understanding what this can disrupt, using these tools to make a better team, and actually shifting the size and shape of my organization in response to the technology around us. Is it going to eliminate PMs next year? Probably not. Are the ratios between PMs and other teams going to shift over time? Yes. Are the skills required going to shift? Yes. Could they shift much faster than we all anticipate? Probably. I think there's a lot of change coming and I want to be prepared for it.",
+      "zh": "(01:03:11):\n话虽如此，我也兴奋地认为，这会以极快的速度改变公司里的很多东西。做 ChatPRD 的一部分原因在于，作为技术领导者，我给自己定了一个标准：我必须在理解\"这项技术能颠覆什么\"上走在前列，用这些工具打造更好的团队，并且真正根据身边的技术变化去调整组织的规模和形态。它明年就会消灭产品经理这个岗位吗？大概不会。产品经理和其他团队之间的人数配比会随时间改变吗？会。所需的技能会变吗？会。会不会比我们所有人预期的快得多？很可能。我认为大量变化正在到来，而我想为此做好准备。"
+    },
+    {
+      "en": "(01:04:00):\nNow, what do I think this replaces and what does it not replace? I was reflecting on this question and communication, lowercase C, I feel like is one of the places that's going to be replaced. And I call it lowercase C. It's the functional trading of information that allows other people to do jobs. I think that these language models and these tools are really good synthesizing information, putting together communication, and can coordinate who that communication goes to and get it out in many modalities of content.",
+      "zh": "(01:04:00):\n那么，我觉得它会取代什么、不会取代什么？我一直在琢磨这个问题。我觉得\"沟通\"——小写的 c——是会被取代的领域之一。我之所以说是小写的 c，指的是那种功能性的信息传递，让别人能据此完成工作。我认为这些语言模型和工具非常擅长综合信息、组织沟通内容，还能协调这些信息该发给谁，并以多种内容形式分发出去。"
+    },
+    {
+      "en": "(01:04:41):\nAnd so I'm really thinking about the PM as the keeper of cross-functional relationships and communication is really, I think, potentially going to change. Now, but capital C communication of are you influential? Are you convincing? Are you bold? Can you get this system of humans to follow you down a path? That's, I think, going to be much harder to replace, and so I'm thinking about the edges of communication and where they'll change and what they won't.",
+      "zh": "(01:04:41):\n所以我真的在想，产品经理作为跨职能关系维护者的这个角色，以及沟通这件事，很可能会发生变化。但是，大写的 C 的那种沟通——你有影响力吗？你有说服力吗？你够不够大胆？你能让这一整套人的系统跟着你走上一条路吗？——我认为这就难取代得多了。所以我在思考沟通的边界在哪里，哪些会变，哪些不会。"
+    },
+    {
+      "en": "Lenny (01:05:15):\nThat's really interesting. I did a little poll on Twitter asking people of between communication, execution, strategy, and product sense, which skills are most likely to be basically taken over by AI. And communication was number one, by far. I have a contrarian perspective. And strategy was the least voted. I feel like, so strategy work is essentially, \"Here's everything we know about the world and competitors and the market and our advantages. Here's a plan to win in the market essentially.\" I feel like that's what AI is incredibly good at.",
+      "zh": "Lenny (01:05:15):\n这真的很有意思。我在 Twitter 上做过一个小投票，问大家：沟通、执行、战略、产品感这四项能力里，哪一项最可能被 AI 接管？结果沟通高居第一，遥遥领先。我的看法正好相反。得票最少的是战略。我觉得，战略工作本质上就是：\"这是我们对世界、竞争对手、市场以及自身优势的全部了解，这是一份在市场上取胜的计划。\"我感觉这恰恰是 AI 极其擅长的事。"
+    },
+    {
+      "en": "Claire Vo (01:05:49):\nI agree with you. I totally agree with you. I think, and again this comes to synthesis, good decision-making, and communication, if you can synthesize, distill it into a plan and communicate that plan, I found these tools exceptional. Use ChatPRD and give it a try.",
+      "zh": "Claire Vo (01:05:49):\n我同意你的看法，完全同意。还是回到综合归纳、做出好决策和沟通这三件事上——如果你能把信息综合起来，提炼成一份计划，再把这份计划讲清楚，我发现这些工具的表现非常出色。用 ChatPRD 试试看就知道了。"
+    },
+    {
+      "en": "(01:06:09):\nNow, I think it's the human aspect though of boldness, seeing the future in a way that a thing trained on priors cannot. Those things I still think, and then charisma and attracting all those things to actually make the thing happen are pretty hard to replicate, which is why I love using ChatPRD. I'm not going to come up with the most genius way to do data export for Snowflake for some... That is a solved area that we should just scaffold up. I should customize it to what we do, and then we should ship it. That is not a place where my magic skills as a human are going to impact.",
+      "zh": "(01:06:09):\n不过我觉得，人身上那种胆识，那种能看到未来、而一个基于既有数据训练出来的东西看不到的能力，这些我仍然认为很难复制；还有个人魅力，以及把各种资源吸引过来、真正把事情做成的本事，都很难复制。这也是我喜欢用 ChatPRD 的原因。我不可能想出给 Snowflake 做数据导出的最天才的方案……那是一个已经被解决的问题，我们直接搭个框架就行。我应该把它定制成符合我们业务的样子，然后发布出去。那不是我这个人的独门魔法能产生影响的地方。"
+    },
+    {
+      "en": "(01:06:54):\nBut I don't think a lot of PMs see it that way. I think there's this real identity shift that's going to happen where PMs think that their value is coming from their ideas that they manifest into the world and how they individually manifest them. And I think we're going to shift to, are you building the right stuff? Are you building it quickly? And is it delivering? No matter what the tool chain is.",
+      "zh": "(01:06:54):\n但我觉得很多 PM 不这么看。我认为会发生一场真正的身份认同转变：PM 现在觉得自己的价值来自那些由自己构想、并由自己亲手落地的想法。而我觉得我们会转向另一套标准——你有没有在做正确的东西？做得够不够快？有没有交付成果？不管用的是什么工具链。"
+    },
+    {
+      "en": "Lenny (01:07:19):\nYeah. I think your point about getting buy-in and getting everyone aligned, I don't know how an AI bot does that unless everybody's got their own little bot and they're all talking to each other.",
+      "zh": "Lenny (01:07:19):\n是的。你说的争取认同、让所有人对齐这一点，我不知道 AI 机器人要怎么做，除非每个人都有自己的小机器人，然后它们互相聊。"
+    },
+    {
+      "en": "Claire Vo (01:07:29):\nThey all just get along.",
+      "zh": "Claire Vo (01:07:29):\n它们相处得可融洽了。"
+    },
+    {
+      "en": "Lenny (01:07:30):\nWe're in. I'll [inaudible 01:07:32] this a little higher.",
+      "zh": "Lenny (01:07:30):\n那我们就成了。我把这个[听不清 01:07:32]调高一点。"
+    },
+    {
+      "en": "Claire Vo (01:07:32):\nYeah.",
+      "zh": "Claire Vo (01:07:32):\n嗯。"
+    },
+    {
+      "en": "Lenny (01:07:33):\nI actually made this list. I feel like this could be the entire podcast, but I made it a quick list of, \"Here's the jobs of a PM.\" And it's interesting. I don't know if this is really a question, but it's just interesting to think about which of these will some ChatPRD maybe do in the future. What does the job feel? You're writing PRDS, you're setting goals, proposing a roadmap, aligning a team behind a roadmap, developing a strategy, developing a vision, communicating timelines, finding blockers, and unblocking people, getting buy-in from up on high, getting budget resources for your team, giving feedback on product and design. Those are just some of the day-to-day jobs. I'm so curious just which of these AI can actually just do and not have to worry about it.",
+      "zh": "Lenny (01:07:33):\n我其实列了个清单。感觉光这个话题就能撑起一整期播客，但我还是快速列了一份\"PM 的工作有哪些\"。挺有意思的。我不知道这算不算一个问题，但想想其中哪些将来可能由某个 ChatPRD 来做，是件很有趣的事。这份工作是什么感觉？你要写 PRD、定目标、提出路线图、让团队围绕路线图对齐、制定战略、构建愿景、沟通时间节点、找出阻塞点并帮人解除阻塞、从高层那里拿到支持、为团队争取预算和资源、对产品和设计给出反馈。这些只是日常工作的一部分。我特别好奇，这里面哪些 AI 真的能直接搞定，让你完全不用操心。"
+    },
+    {
+      "en": "Claire Vo (01:08:17):\nI think a lot of them AI can do. And so the question is, which of them do you want to hand the keys to an AI tool? And which of them are going to be much more valuable as a tool that an individual or a team's intellect can use to do a better, faster, higher impact job?",
+      "zh": "Claire Vo (01:08:17):\n我觉得其中很多 AI 都能做。所以问题在于：哪些你愿意把钥匙交给 AI 工具？哪些则是作为工具交到一个有头脑的个人或团队手里，能让他们做得更好、更快、影响力更大，因而价值更高？"
+    },
+    {
+      "en": "(01:08:38):\nAgain, I believe in technology and I think this stuff, what's interesting about this moment right now is every week I see something that I would not have in a million years thought was possible three years ago. Every week, something new comes out where it just changes my mind of what's possible. I believe all of those are 80% good functionally tractable. The question is, is 80% good functionally tractable the best way to do that? Or can we take a certain type of person with a certain skill set backed by a purpose-built toolkit and make it 3X better, 4X better, 10X better? I think that's the more interesting question.",
+      "zh": "(01:08:38):\n再说一次，我相信技术的力量。当下这个时刻有意思的地方在于，每周我都会看到一些三年前打死也想不到能实现的东西。每周都有新东西冒出来，刷新我对\"什么是可能的\"的认知。我相信刚才说的那些工作，做到 80% 的水准在功能上都是可行的。问题是，做到 80% 的水准是不是最好的方式？还是说，我们可以找一类具备特定技能的人，配上一套专门打造的工具，把效果提升 3 倍、4 倍、10 倍？我觉得这才是更有意思的问题。"
+    },
+    {
+      "en": "Lenny (01:09:16):\nI think on the point of amazing things are happening every day, we had SpaceX launched the Starship and it was barely mentioned anywhere. We have the spaceship that could take us to Mars and, \"Meh, we don't need to talk about that.\"",
+      "zh": "Lenny (01:09:16):\n说到每天都在发生惊人的事——SpaceX 发射了星舰（Starship），几乎没什么地方报道。我们有了能把人类送上火星的飞船，结果大家的反应是：\"哦，没什么好聊的。\""
+    },
+    {
+      "en": "Claire Vo (01:09:31):\nWe get the kids up and stream it on YouTube.",
+      "zh": "Claire Vo (01:09:31):\n我们会把孩子们叫起来，在 YouTube 上看直播。"
+    },
+    {
+      "en": "Lenny (01:09:32):\nOh, that's awesome.",
+      "zh": "Lenny (01:09:32):\n哇，太棒了。"
+    },
+    {
+      "en": "Claire Vo (01:09:33):\nIt's magic. We live in this magic time. I think it's so fascinating. But I agree, we're getting spoiled by innovation.",
+      "zh": "Claire Vo (01:09:33):\n这就是魔法。我们生活在一个充满魔法的时代。我觉得这太迷人了。但我同意，我们被创新惯坏了。"
+    },
+    {
+      "en": "Lenny (01:09:41):\nYou said that there's this ratio that might shift with product managers, engineers. I'm curious which ratio, because engineers are also getting more efficient, and so it's interesting if the ratios will be consistent as engineers become more efficient, PMs get it more efficient.",
+      "zh": "Lenny (01:09:41):\n你提到产品经理和工程师之间的配比可能会变。我好奇是哪个配比，因为工程师的效率也在提升。所以有意思的是，当工程师更高效、PM 也更高效时，这个比例会不会保持不变。"
+    },
+    {
+      "en": "Claire Vo (01:09:53):\nI wonder if whole roles get eliminated and replaced, and then ratios aren't even the right way to think about things. There's the ratio of this PM role to this many, one PM to seven to 10 engineers or one EM to... There's those ratios.",
+      "zh": "Claire Vo (01:09:53):\n我在想，会不会有些岗位整个被取消、被替代，那样一来配比根本就不是思考问题的正确方式了。现在的配比是这样的：一个 PM 对七到十个工程师，或者一个 EM（工程经理）对……就是这些比例。"
+    },
+    {
+      "en": "(01:10:12):\nI also think there's going to be this interesting shift of as a manager, as a leader, how you allocate budget against tools and people I also think is going to shift. And I saw something where somebody said that every role that they got asked to open, the team had to spend a week trying to automate it before they were allowed to open the JD. It's just this very interesting... In my mind people, think that's scary and it's going to reduce jobs. Yes, and I do think there's also potentially other jobs that open up that can become very interesting.",
+      "zh": "(01:10:12):\n我还觉得会出现一个有意思的转变：作为管理者、作为领导者，你在工具和人之间怎么分配预算，这件事也会变。我看到有人说过，他们每被要求新开一个岗位，团队都必须先花一周时间尝试把这个岗位自动化，然后才允许发布 JD（职位描述）。这是个非常有意思的做法……我知道很多人会觉得这很可怕，会减少就业岗位。是的，但我也认为，可能会有另外一些岗位随之出现，而且会变得很有意思。"
+    },
+    {
+      "en": "(01:10:45):\nAnd so I don't know how it's going to pencil out. I really don't. What I do know is things are going to change and I, as a leader and a person that cares for people's long-term careers, want to be much more forward-thinking than close my eyes to what the possible maybe dramatic changes are in our industry. I'm thinking about it, I'm experimenting with things, and I'm hoping that in our team in LaunchDarkly we're leading from the front here as opposed to on our back foot.",
+      "zh": "(01:10:45):\n所以我不知道这笔账最后会怎么算。真的不知道。我确定的是，事情一定会变。作为一个领导者，也作为一个在意员工长期职业发展的人，我希望自己更有前瞻性，而不是对我们这个行业可能发生的、也许相当剧烈的变化视而不见。我在思考这些，也在做各种尝试，我希望我们在 LaunchDarkly 的团队能在这件事上走在前面，而不是被动挨打。"
+    },
+    {
+      "en": "Lenny (01:11:17):\nI'm thinking many people listening here are like, \"Okay, I need to get on top of this. I need to stay ahead. I want to follow Claire's lead.\" Is your advice simply create GPTs, play with ChatGPT? Is there anything else there to help people?",
+      "zh": "Lenny (01:11:17):\n我想很多听众现在心里在想：\"好吧，我得赶紧跟上，我得走在前面，我要学 Claire。\"你的建议就是创建 GPTs、玩玩 ChatGPT 吗？还有别的什么能帮到大家？"
+    },
+    {
+      "en": "Claire Vo (01:11:29):\nI also think PMs need to be thinking about building product skills particularly around these non-deterministic products. It's been [inaudible 01:11:40]. Part of why I built ChatPRD is not just to stress test how these sorts of things are going to change the product function. It's literally, this is a new type of product built by a new type of technology and it's moving very fast. And learning how to build these kinds of products, if you can do that, I just think back to when mobile happened, if you're a PM that jumped on mobile, you had the pick of the litter when it came to jobs in very interesting startups.",
+      "zh": "Claire Vo (01:11:29):\n我还认为 PM 需要琢磨怎么积累做产品的能力，尤其是围绕这类非确定性产品。[听不清 01:11:40]。我做 ChatPRD 的部分原因，不只是想压力测试这类东西会怎样改变产品职能。更实在的原因是：这是一种由新型技术打造出来的新型产品，而且演进极快。学会怎么做这类产品——如果你能做到，我就回想当年移动互联网兴起的时候，如果你是那个早早扑向移动端的 PM，在那些特别有意思的创业公司里，工作机会任你挑。"
+    },
+    {
+      "en": "(01:12:11):\nAnd so I think we're in the same moment here where, if you can ratchet down and specialize and learn a new technology, you actually can get into very interesting positions. Those are both of my motivations on ChatPRD, is understand how it impacts the function that I lead, but also understand how to build a great product with these underlying technologies that are just much different than the technologies that I personally built on before.",
+      "zh": "(01:12:11):\n所以我觉得我们现在处在同样的时刻：如果你能沉下心来钻研、做专，学会一门新技术，你就真的能进入非常有意思的位置。这也是我做 ChatPRD 的两个动机：一是搞清楚它如何影响我所领导的这个职能，二是搞清楚怎么用这些底层技术做出好产品——它们和我过去做产品所依赖的技术完全不同。"
+    },
+    {
+      "en": "Lenny (01:12:37):\nAnd so for someone, let's say, not super engineering-oriented, I guess how do you recommend people on your team explore this sort of thing? Is it [inaudible 01:12:46]?",
+      "zh": "Lenny (01:12:37):\n那么对于不那么偏工程背景的人，你会建议团队里的人怎么去探索这类东西？是[听不清 01:12:46]吗？"
+    },
+    {
+      "en": "Claire Vo (01:12:45):\nYeah. I do think studying products that are out there is quite interesting. I love this idea of doing outside-in product tear-downs. What is good about this? What is bad about this? How would I have written the PRD here? What would I be measuring? How would I think about error states? How would I think about if this is a great product, a good product, or an okay product? I do think doing that sort of crit on an external product can be a really accessible way to start to stress test your own skills around this and figure out where there are gaps.",
+      "zh": "Claire Vo (01:12:45):\n是的。我确实觉得研究市面上已有的产品很有意思。我很喜欢\"由外而内做产品拆解\"这个思路：这个产品好在哪？差在哪？如果是我，这份 PRD 会怎么写？我会衡量哪些指标？我会怎么考虑错误状态？我怎么判断它是一个伟大的产品、一个好产品，还是一个还凑合的产品？我觉得对外部产品做这样的评析，是一个门槛很低的方式，可以帮你检验自己在这方面的能力，找出差距在哪里。"
+    },
+    {
+      "en": "(01:13:20):\nThat's one thing I think you can do. Two, I think there's a lot of no-code, low-code stuff you can play with. Even if you can't put your hands on keyboard and write code, you can certainly stitch together things and try some no-code tools. That's another way to do it. The other thing is find where it's fun. I think how fun is Midjourney? How fun are some of these more creative tools? And so find where there's something fun and build art out of it as a mechanism for learning. It doesn't always have to be commercially driven. It doesn't have to be part of work. It can just be find a space that you're personally interested in and play with what's out there.",
+      "zh": "(01:13:20):\n这是我觉得你可以做的一件事。第二，我觉得有很多无代码、低代码的东西可以玩。就算你没法亲自上手敲代码，你也完全可以把各种东西拼在一起，试试那些无代码工具。这是另一条路。还有一点是，找到好玩的地方。Midjourney 多好玩啊？那些更有创意的工具多好玩啊？所以去找点有意思的东西，把它做成艺术作品，当作一种学习方式。不一定非得由商业驱动，也不一定是工作的一部分。你就找一个自己真正感兴趣的领域，玩玩现有的这些东西就行。"
+    },
+    {
+      "en": "Lenny (01:14:00):\nAwesome. One last question about ChatPRD. With Copilot, there's all these stats. It's making engineers 50% more efficient, whatever percentage. Do you have any sense of efficiency gains so far with ChatPRD?",
+      "zh": "Lenny (01:14:00):\n太棒了。关于 ChatPRD 还有最后一个问题。Copilot 有一堆数据，说它让工程师效率提升了 50%，或者别的什么百分比。ChatPRD 到目前为止在效率提升上有什么数据吗？"
+    },
+    {
+      "en": "Claire Vo (01:14:14):\nI have qualitative feedback from product managers who have used ChatPRD, who have said, \"This has saved me dozens of hours I would've spent on writing documents.\" And another person said, \"I am a single PM on a team that's growing and I don't think we're going to have to hire another PM now.\" There's the people, there's both the individual aspect and the hours aspect, which is it's helping individuals PMs get higher leverage across a broad engineering or building team, and that it's helping them spend their time more effectively.",
+      "zh": "Claire Vo (01:14:14):\n我收到的是用过 ChatPRD 的产品经理们的定性反馈。有人说：\"这帮我省下了几十个小时，本来都要花在写文档上。\"还有人说：\"我是一个不断扩张的团队里唯一的 PM，我觉得我们现在不用再招一个 PM 了。\"这里既有人手的层面，也有工时的层面：它让单个 PM 在一个更大的工程或产品团队里获得更高的杠杆，也让他们把时间花得更有效。"
+    },
+    {
+      "en": "Lenny (01:14:57):\nMany people don't want to hear that they don't need to hire a PM. There's many people looking for jobs right now.",
+      "zh": "Lenny (01:14:57):\n很多人可不爱听\"不用招 PM 了\"这种话。现在有不少人正在找工作。"
+    },
+    {
+      "en": "Claire Vo (01:14:59):\nIt's true, but we can't... I think we saw this in the last couple of years. Inefficiently hiring and building unsustainable costs into a company leads no one to success. And if that's a lesson that I can teach anybody, it's sustainability in organizations is the responsibility of a leader. Yes, I would love to give everybody positions. There are not positions to have. And the best I can do for the people in the team is be really responsible and really thoughtful about that because that helps me grow their careers and helps me sustain their careers long-term.",
+      "zh": "Claire Vo (01:14:59):\n确实如此，但我们不能……我觉得过去这几年我们已经看到了：低效地招人、把不可持续的成本结构塞进公司，对谁都没有好处。如果有什么是我能教给大家的，那就是：组织的可持续性是领导者的责任。是的，我很想给每个人一个岗位，但根本没有那么多岗位。我能为团队里的人做的最好的事，就是在这件事上真正负责、真正深思熟虑，因为这样才能帮他们发展职业生涯，让他们的职业生涯长期可持续。"
+    },
+    {
+      "en": "(01:15:41):\nIt's incredibly complicated, but also on the flip side, this is a very small startup. They can't afford another PM and they're extending their runway to build something transformational by not growing the team. And so, yes, people [inaudible 01:15:57] their teams and have these jobs and startups can't afford it, and they still have great things to do in the world.",
+      "zh": "(01:15:41):\n这件事极其复杂。但反过来看，这是一家非常小的创业公司。他们负担不起再招一个 PM，不扩张团队反而延长了资金跑道，让他们能做出真正有变革意义的东西。所以，是的，人们[听不清 01:15:57]自己的团队、拥有这些工作，而创业公司负担不起，但它们依然有伟大的事情要做。"
+    },
+    {
+      "en": "Lenny (01:16:04):\nGreat answer. To start to wrap up our conversation, I have these two segments, Failure Corner and Contrarian Corner, and we can pick which corner you want to head to. Would you like to share a story of your career where you failed and something you learned from that? Or something you believe that most people don't believe? Which corner sounds more interesting?",
+      "zh": "Lenny (01:16:04):\n回答得很好。我们的对话要开始收尾了，我有两个环节：失败角（Failure Corner）和反共识角（Contrarian Corner），你可以挑一个想去哪个角。你想分享一段职业生涯中失败的经历，以及从中学到了什么？还是分享一个你相信、但大多数人不相信的观点？哪个角听起来更有意思？"
+    },
+    {
+      "en": "Claire Vo (01:16:24):\nI'll take Contrarian Corner.",
+      "zh": "Claire Vo (01:16:24):\n我选反共识角。"
+    },
+    {
+      "en": "Lenny (01:16:26):\nLet's go for there.",
+      "zh": "Lenny (01:16:26):\n那我们就去那儿。"
+    },
+    {
+      "en": "Claire Vo (01:16:27):\nYep.",
+      "zh": "Claire Vo (01:16:27):\n好。"
+    },
+    {
+      "en": "Lenny (01:16:28):\nI need some sound effects for these corners. Do share.",
+      "zh": "Lenny (01:16:28):\n我得给这两个角配点音效。请讲。"
+    },
+    {
+      "en": "Claire Vo (01:16:33):\nI'm sharing this because you just released your podcast with Marty again. And I'm a sales-led product apologist unabashedly, which is, I think that it is okay to listen to the market and to be commercially oriented in products in ways that probably would make some folks in some types of product organizations squirm a little bit. And the reason why I believe this is I think there are tremendous businesses built on sales-led motions. And I disagree with the fact that that means you do not care for the craft or the experience of users. I think it can be the best of both worlds.",
+      "zh": "Claire Vo (01:16:33):\n我要讲这个，是因为你刚又发布了和 Marty 的那期播客。我是个毫不掩饰的\"销售驱动型产品\"辩护者。我认为，倾听市场、在产品上以商业为导向是可以的——尽管这种做法在某些类型的产品组织里，可能会让一些人有点坐立不安。我之所以这么认为，是因为有很多了不起的企业是靠销售驱动的打法建立起来的。我不认同\"销售驱动就意味着你不在乎手艺、不在乎用户体验\"这种说法。我觉得两者完全可以兼得。"
+    },
+    {
+      "en": "(01:17:19):\nI love sales. I say if I was not in this role, put me on a quota and make me enterprise West. I love to sell, but I think product teams, this opposition we have industry-wide with sales-led I'm not convinced is healthy in every organization. And I was listening to the podcast and I think you all were talking about, you said, \"SAP is like this. And who wants to be SAP?\" Man alive. There are a lot of companies out there that would love to be SAP, now with a better product, with better experience, with more love from the industry maybe. But what a powerhouse company. And I think we as PMs turn our nose up to powerhouse companies too often because we want companies to be product-led, not sales-led.",
+      "zh": "(01:17:19):\n我热爱销售。我常说，如果我不做现在这个岗位，那就给我定个销售指标，让我去做西部区的企业客户销售。我喜欢卖东西。但我觉得，我们整个行业对\"销售驱动\"的这种对立情绪，我并不认为在每个组织里都是健康的。我听那期播客的时候，你们好像在聊，你说：\"SAP 就是这样的。谁想成为 SAP 啊？\"天哪。外面有一大堆公司做梦都想成为 SAP——当然，最好是产品更好、体验更好、也许还能得到行业更多喜爱的那种。但那是一家多么强大的公司啊。我觉得我们做 PM 的，太经常对这些巨头公司嗤之以鼻了，就因为我们希望公司是产品驱动而不是销售驱动。"
+    },
+    {
+      "en": "Lenny (01:18:07):\nAmazing. I'm going to not go deeper into this topic because I don't want to be speaking on behalf of Marty's perspective, but there's so much debate that came out of that episode and I love that it trickles to more opinions being shared about ways product can work.",
+      "zh": "Lenny (01:18:07):\n很精彩。这个话题我就不深入了，因为我不想替 Marty 表达他的观点。但那期节目引发了大量争论，我很喜欢它延伸出更多关于\"产品可以怎么做\"的观点被分享出来。"
+    },
+    {
+      "en": "(01:18:20):\nI guess, just to understand your takeaway here, is sales-led companies can be awesome. They can build amazing businesses, and it can be great to be a PM at a company like that.",
+      "zh": "(01:18:20):\n我想确认一下我对你观点的理解：销售驱动的公司也可以很棒，它们能建立起了不起的业务，在这样的公司当 PM 也可以很好。"
+    },
+    {
+      "en": "Claire Vo (01:18:27):\nYeah, and they can build great products.",
+      "zh": "Claire Vo (01:18:27):\n对，而且它们也能做出很棒的产品。"
+    },
+    {
+      "en": "Lenny (01:18:30):\nGreat. Claire, is there anything else that you want to share or leave listeners with before we get to our very exciting lightning round?",
+      "zh": "Lenny (01:18:30):\n很好。Claire，在进入我们激动人心的快问快答环节之前，你还有什么想分享、或者想留给听众的吗？"
+    },
+    {
+      "en": "Claire Vo (01:18:39):\nI will say, because we've been talking a lot about AI and replacing PMs, I love to sell. I love to help people get jobs, so if there are ways that I can help people find great fit companies, it's one of the things that I get a lot of energy out of. I just want to say that in the world. It's something that sparks a lot of joy. I get a lot of it inbound, \"Can you help me get in here? Can you help me get there?\" But if there is a tractable way that I can help you get to a connected to a company or a role that you think is great for you, that's fun for me and I'm totally open to it.",
+      "zh": "Claire Vo (01:18:39):\n我想说，因为我们聊了很多 AI 和取代 PM 的话题——我热爱销售，我也热爱帮人找到工作。所以如果有办法帮人找到真正合适的公司，这是最能给我带来能量的事情之一。我就是想把这句话放到世界上。这件事能点燃我很多快乐。我经常收到这类私信：\"你能帮我进这家吗？你能帮我进那家吗？\"只要有可行的方式，让我帮你联系上一家你觉得很适合你的公司或岗位，我都很乐意，这对我也是一种乐趣，我完全开放。"
+    },
+    {
+      "en": "Lenny (01:19:09):\nHow would people reach out to you to try to help you get them [inaudible 01:19:13]?",
+      "zh": "Lenny (01:19:09):\n大家该怎么联系你，来让你帮他们[听不清 01:19:13]？"
+    },
+    {
+      "en": "Claire Vo (01:19:15):\nI am, of course, on LinkedIn. I'm on X at ClaireVo, all one word. And then if you really want to go into the archives, I have a very fabulous TikTok where I'm ChiefProductOfficer. It's all one word.",
+      "zh": "Claire Vo (01:19:15):\n我当然在 LinkedIn 上。X 上是 ClaireVo，连在一起一个词。如果你真想翻我的老底，我还有一个非常精彩的 TikTok，账号是 ChiefProductOfficer，也是连在一起一个词。"
+    },
+    {
+      "en": "Lenny (01:19:27):\nAmazing. We'll link to all these in the show notes. And we will refresh these two facts at the end of the podcast anyway, because I always ask this anyway. Before we do that, welcome to our very exciting lightning round. Are you ready?",
+      "zh": "Lenny (01:19:27):\n太好了。我们会把这些都放在节目笔记里链接出来。反正播客结尾我们还会再把这两条信息重复一遍，因为我每次都会问。在那之前，欢迎来到我们激动人心的快问快答环节。准备好了吗？"
+    },
+    {
+      "en": "Claire Vo (01:19:28):\nI am so ready.",
+      "zh": "Claire Vo (01:19:28):\n我准备好了。"
+    },
+    {
+      "en": "Lenny (01:19:41):\nOkay. First question, what are two or three books that you've recommended most to other people?",
+      "zh": "Lenny (01:19:41):\n好。第一个问题，你最常推荐给别人的两三本书是什么？"
+    },
+    {
+      "en": "Claire Vo (01:19:46):\nHigh Growth Handbook I love, and I like Scaling People. These are two books that the reason why I recommend them to people is because they have solid playbook answers to 80%, 90% of everyday leadership scaling people questions. And so they're just great reference books for what I think great leadership inside startups can look like, and they solve some of the things that you don't need to solve novel-ly. And then one on the fiction side that I've been recommending is Circe, which is a retelling of Circe's story from her perspective. It's a great read, and everybody I've recommended it to really loves it.",
+      "zh": "Claire Vo (01:19:46):\n我很喜欢《High Growth Handbook》，也喜欢《Scaling People》。我推荐这两本书的原因是，对于日常领导力和团队扩张中 80%、90% 的问题，它们都给出了扎实的、可直接照做的答案。所以它们是很好的参考书，能让你看到创业公司里优秀的领导力大概是什么样子，而且帮你解决掉那些不需要你另辟蹊径去重新发明的问题。小说方面我最近在推荐的是《Circe》（《喀耳刻》），是从喀耳刻本人的视角重述她的故事。非常好读，我推荐过的每个人都很喜欢。"
+    },
+    {
+      "en": "Lenny (01:20:28):\nFrom Game of Thrones?",
+      "zh": "Lenny (01:20:28):\n《权力的游戏》里的那个？"
+    },
+    {
+      "en": "Claire Vo (01:20:31):\nNo, Circe from the Odyssey. Odysseus [inaudible 01:20:34]. She turns men into pigs.",
+      "zh": "Claire Vo (01:20:31):\n不是，是《奥德赛》里的喀耳刻。奥德修斯[听不清 01:20:34]。她会把男人变成猪。"
+    },
+    {
+      "en": "Lenny (01:20:36):\n[inaudible 01:20:36] lack of culture.",
+      "zh": "Lenny (01:20:36):\n[听不清 01:20:36]没文化了。"
+    },
+    {
+      "en": "Claire Vo (01:20:37):\nIt's great. My kids are very into Greek mythology, so this is me meeting them on my side.",
+      "zh": "Claire Vo (01:20:37):\n这本书很棒。我的孩子们特别迷希腊神话，所以这也算是我在向他们靠拢。"
+    },
+    {
+      "en": "Lenny (01:20:42):\nAmazing. The first two books are both Straight Press. Shout out to Straight Press.",
+      "zh": "Lenny (01:20:42):\n太棒了。前两本书都是 Straight Press 出的。向 Straight Press 致敬。"
+    },
+    {
+      "en": "Claire Vo (01:20:46):\nYeah, Straight Press.",
+      "zh": "Claire Vo (01:20:46):\n对，Straight Press。"
+    },
+    {
+      "en": "Lenny (01:20:47):\nAnd I have both books in the back there, and my laptop's actually sitting on Scaling People.",
+      "zh": "Lenny (01:20:47):\n这两本书我后面书架上都有，而且我的笔记本电脑现在其实就压在《Scaling People》上面。"
+    },
+    {
+      "en": "(01:20:52):\nNext question. What is a favorite recent movie or TV show you've really enjoyed?",
+      "zh": "(01:20:52):\n下一个问题。最近有没有你特别喜欢的电影或电视剧？"
+    },
+    {
+      "en": "Claire Vo (01:20:57):\nI have kids, so I don't get to go see movies. Movies are, that's an adventure. It's basically a vacation. I saw Poor Things, which if you like capital W weird capital A art, highly recommend Poor Things. The show that I recommend to people, I love Mythic Quest. Everybody references Silicon Valley, but Mythic Quest gets at some of, I was in gaming once, gets at some of my experiences in the technology organizations. It's got a technical female lead and think it's quite funny. I like Mythic Quest.",
+      "zh": "Claire Vo (01:20:57):\n我有孩子，所以基本没机会去看电影。看电影对我来说是一场冒险，基本上等于度假。我看了《Poor Things》（《可怜的东西》），如果你喜欢大写 W 的 Weird、大写 A 的 Art（也就是彻头彻尾的怪异艺术片），强烈推荐《可怜的东西》。剧集方面我推荐的是《Mythic Quest》（《神话任务》）。大家都爱提《硅谷》，但《Mythic Quest》触及了我的一些亲身经历——我以前在游戏行业待过——它拍出了我在科技公司里的一些体验。剧里有个技术出身的女主角，我觉得挺好笑的。我喜欢《Mythic Quest》。"
+    },
+    {
+      "en": "Lenny (01:21:31):\nDo you have a favorite interview question that you like to ask candidates?",
+      "zh": "Lenny (01:21:31):\n面试候选人时，你有没有特别喜欢问的一个问题？"
+    },
+    {
+      "en": "Claire Vo (01:21:31):\nI like to ask candidates how they would improve our business model. I think so many PMs come in with a point of view of the product and the target market but don't actually understand the underlying mechanisms of how we make money and what our unit economics are and how that could be improved. And the candidates that do come in and have a strong point of view on business model often are pretty successful in our organization.",
+      "zh": "Claire Vo (01:21:31):\n我喜欢问候选人，他们会怎么改进我们的商业模式。我觉得很多 PM 来的时候，对产品和目标市场都有自己的看法，却并不真正理解我们赚钱的底层机制是什么、单位经济模型（unit economics）是怎样的、又该如何改进。而那些带着清晰的商业模式观点来的候选人，在我们公司往往都做得相当成功。"
+    },
+    {
+      "en": "Lenny (01:21:55):\nAnd what do you look for in a good answer that's, \"Oh wow, this candidate's great?\"",
+      "zh": "Lenny (01:21:55):\n那什么样的回答会让你觉得\"哇，这个候选人真不错\"？你看重的是什么？"
+    },
+    {
+      "en": "Claire Vo (01:21:59):\nIt's thinking along the chain of value from how do we identify people in the market? What does our pricing model look like? What could they hypothesize our underlying unit economics or cogs are? And then where are their points of leverage along that whole funnel? It's really, do they have a mental model for thinking about a business model? Have they thought at all about how we make money, either top line or margin? And then can they identify places where they might improve it?",
+      "zh": "Claire Vo (01:21:59):\n是顺着价值链一路想下去：我们怎么在市场上找到目标用户？我们的定价模型是什么样的？他们能不能推测出我们底层的单位经济模型或销货成本（COGS）大概是多少？然后，在这整条漏斗上，哪些地方是可以撬动的杠杆点？说到底就是：他们脑子里有没有一套思考商业模式的框架？有没有想过我们是怎么赚钱的——无论是营收还是利润率？以及，他们能不能找出可以改进的地方？"
+    },
+    {
+      "en": "Lenny (01:22:28):\nAwesome. Basically understanding the business really well. Great.",
+      "zh": "Lenny (01:22:28):\n太棒了。基本上就是把生意本身理解得很透。很好。"
+    },
+    {
+      "en": "(01:22:30):\nDo you have a favorite product that you've recently discovered that you really like?",
+      "zh": "(01:22:30):\n最近有没有发现什么你特别喜欢的产品？"
+    },
+    {
+      "en": "Claire Vo (01:22:36):\nOkay, I'm going to make you laugh because you've gotten all these cars, right?",
+      "zh": "Claire Vo (01:22:36):\n好吧，我要让你笑出来了，因为你收到的答案全是各种车，对吧？"
+    },
+    {
+      "en": "Lenny (01:22:40):\nYeah, I have such expensive cars.",
+      "zh": "Lenny (01:22:40):\n是啊，我这儿的车都贵得离谱。"
+    },
+    {
+      "en": "Claire Vo (01:22:42):\nYou've got expensive cars. It's not new, I love my minivan. I am a big fan of my minivan. As my friend says, \"It's like driving around your living room.\" And when you have two kids, you know what I want to do? I just want to drive around my living room, Bluey included. And so no Rivian, no Mercedes-Benz, but I really love my Pacifica.",
+      "zh": "Claire Vo (01:22:42):\n你那儿都是豪车。我这个不算新产品——我爱我的 MPV。我是我这辆 minivan 的头号粉丝。用我朋友的话说：\"开着它就像开着自家客厅到处跑。\"当你有两个孩子的时候，你知道我想干什么吗？我就想开着我的客厅到处转，还得带上《Bluey》。所以没有 Rivian，也没有奔驰，但我真的很爱我的 Pacifica。"
+    },
+    {
+      "en": "Lenny (01:23:06):\nPacifica? Okay, I was going to ask.",
+      "zh": "Lenny (01:23:06):\nPacifica？好吧，我正想问呢。"
+    },
+    {
+      "en": "Claire Vo (01:23:07):\nBut the actual car product that I really love, I love Waymo. We're in San Francisco, we've got these autonomous vehicles. It is, top to bottom, just a lovely product experience from the app to when it shows up, the sound design is great, the cars are comfortable, the displays in the car are great. It is, now every time a tourist comes in, a friend comes in to visit San Francisco, I make them take a round-trip ride in a robot car. And then even I've had a customer service experience with the Waymo team where my friend left an iPhone and [inaudible 01:23:44] and customer experience was great, 24-hour service. Top to bottom, great product design, great service design.",
+      "zh": "Claire Vo (01:23:07):\n不过要说我真正喜欢的汽车类产品，我爱 Waymo。我们在旧金山，这儿有这些自动驾驶车。从头到尾，整个产品体验都很讨人喜欢：从 App，到车开过来接你的那一刻，声音设计很棒，车坐着舒服，车内的显示屏也很出色。现在只要有游客来、有朋友来旧金山玩，我都会拉着他们坐一趟无人车的往返。我甚至还跟 Waymo 团队打过一次客服交道——我朋友把一部 iPhone 落在车上，还有 [听不清 01:23:44]，客服体验非常好，24 小时服务。从头到尾，产品设计好，服务设计也好。"
+    },
+    {
+      "en": "Lenny (01:23:53):\nI just got into Waymo actually in the wait list, and so I'm excited to actually try it. I was actually treated as press early on to ride in a Waymo with a person from the company, just to experience it. And then I never got access to it after. Now, I finally can try it.",
+      "zh": "Lenny (01:23:53):\n我刚从 Waymo 的等候名单里排到，终于能用了，特别期待去试试。早期我还被当作媒体接待过，跟他们公司的人一起坐了一趟 Waymo，纯粹是体验一下。但之后我就再没拿到使用权限。现在总算可以自己试了。"
+    },
+    {
+      "en": "Claire Vo (01:24:08):\nEnjoy. It's so nice. It's my preferred mode of travel.",
+      "zh": "Claire Vo (01:24:08):\n好好享受。真的特别舒服。这是我现在出行的首选方式。"
+    },
+    {
+      "en": "Lenny (01:24:12):\nThe future. We've talked about a lot of ways the world is changing. That's another great example.",
+      "zh": "Lenny (01:24:12):\n这就是未来。我们聊了很多世界正在发生的变化，这又是一个绝佳的例子。"
+    },
+    {
+      "en": "(01:24:18):\nTwo questions to go. Do you have a favorite life motto that you often come back to, share with friends or family they find useful in work or in life?",
+      "zh": "(01:24:18):\n还剩两个问题。有没有哪句人生格言是你常常回想起来、也会分享给朋友或家人的，而且他们觉得在工作或生活中很有用？"
+    },
+    {
+      "en": "Claire Vo (01:24:26):\nFast beats right. Every time when debating between, do I noodle this for a thousand years and try to come to the perfect solution or do I make a decision and get executing and direction I have conviction on, I consistently see and believe that fast at the end of the day, wins. Fast beats right.",
+      "zh": "Claire Vo (01:24:26):\n快胜过对。每次纠结的时候——是把一件事翻来覆去琢磨一千年、力求找到完美方案，还是干脆做个决定、朝着自己有把握的方向先干起来——我一次又一次看到、也始终相信：到头来赢的是\"快\"。快胜过对。"
+    },
+    {
+      "en": "Lenny (01:24:51):\nFinal question. You mentioned TikTok. You put a bunch of awesome content out on TikTok. Any advice, slash is there a tip you could share with someone that is trying to be successful on TikTok from your experience?",
+      "zh": "Lenny (01:24:51):\n最后一个问题。你提到了 TikTok。你在 TikTok 上发了不少特别棒的内容。以你的经验，对那些想在 TikTok 上做出成绩的人，有什么建议或者小技巧可以分享吗？"
+    },
+    {
+      "en": "Claire Vo (01:25:03):\nI've been neglecting my TikTok for a little bit with new job and winter with sick kids. This is my advice, and I think you know this, consistency drives audience growth, which is, when I was on TikTok posting every day, you would get followers and engagement and the algorithm would bless you. And when you don't, you don't. I think consistency in almost all things wins.",
+      "zh": "Claire Vo (01:25:03):\n换了新工作，加上冬天孩子老生病，我最近有点疏于打理 TikTok 了。我的建议是——我想你也懂这一点——持续更新才能带来粉丝增长。我在 TikTok 上每天发内容的那段时间，会涨粉、会有互动，算法也会眷顾你。一旦你不发了，这些就都没了。我觉得几乎在所有事情上，坚持都能赢。"
+    },
+    {
+      "en": "(01:25:27):\nThe other thing that I think is a really good advice for any quote-unquote creator of whatever scale, of whatever ambition, is I think thinking about content creation as documentation, not creative generation is really helpful. I just like to talk about what I think about at work and I like to, an interesting meeting or interesting interaction, document why I thought that was interesting or what could be done better. And that becomes the basis of a very natural flow of content for me. It's a tactic that's worked really well for me and helps me do stuff in my free time.",
+      "zh": "(01:25:27):\n另一条我觉得对任何所谓\"创作者\"都适用的建议——不管体量多大、野心多大——是把内容创作看成\"记录\"，而不是\"凭空创作\"，这会非常有帮助。我就是喜欢聊聊自己在工作中思考的东西；遇到一场有意思的会议或一次有意思的交流，我会记下自己为什么觉得它有意思、哪里可以做得更好。这就成了我非常自然的内容来源。这个方法对我特别管用，也让我能在业余时间里持续产出。"
+    },
+    {
+      "en": "Lenny (01:26:00):\nAmazing. It might be time to start exploring Instagram also with all this TikTok news.",
+      "zh": "Lenny (01:26:00):\n太赞了。考虑到 TikTok 最近的这些新闻，也许该开始探索一下 Instagram 了。"
+    },
+    {
+      "en": "Claire Vo (01:26:05):\nI know. Yep.",
+      "zh": "Claire Vo (01:26:05):\n我知道。是的。"
+    },
+    {
+      "en": "Lenny (01:26:06):\nClaire, before we started this podcast, I asked you what your goal for this was, and it was to be helpful to people. I think we've 100% done that in so many different ways. Thank you again so much for being here.",
+      "zh": "Lenny (01:26:06):\nClaire，在录这期播客之前，我问过你这次的目标是什么，你说是希望能帮到大家。我觉得我们已经百分之百做到了，而且是在很多不同的层面上。再次非常感谢你来参加。"
+    },
+    {
+      "en": "(01:26:16):\nTwo final questions. We already covered these, but just to refresh people's memories, where can people find you online if they want to reach out? And then how can listeners be useful to you?",
+      "zh": "(01:26:16):\n最后两个问题。我们其实已经聊过了，但为了帮大家再回忆一下：如果想联系你，在网上哪里能找到你？以及，听众们可以怎么帮到你？"
+    },
+    {
+      "en": "Claire Vo (01:26:24):\nLinkedIn, X, I'm ClaireVo, all one word. And then on TikTok, get me back into it. Give me a follow, maybe I'll start posting some of my excellent content. But it's @ChiefProductOfficer.",
+      "zh": "Claire Vo (01:26:24):\nLinkedIn、X 上都是 ClaireVo，连在一起一个词。TikTok 上嘛——帮我重新捡起来吧。关注我一下，说不定我就又开始发那些优质内容了。账号是 @ChiefProductOfficer。"
+    },
+    {
+      "en": "Lenny (01:26:37):\nAwesome. And then how can people be useful to you?",
+      "zh": "Lenny (01:26:37):\n太好了。那大家又能怎么帮到你呢？"
+    },
+    {
+      "en": "Claire Vo (01:26:41):\nHelp each other. That's what I want the most, which is I do really see, it is a tough time in tech right now and there are a lot of people looking for jobs. One, I think help each other. And then the other thing that I really, if I could ask your audience anything, is if you have a job where your job is typing into an internet box to create products out of nothing, really acknowledge the privilege and joy of that job and try to have some fun because a lot of people want to sit where you're sitting. Have fun. Appreciate what you have. Enjoy it. Enjoy each other.",
+      "zh": "Claire Vo (01:26:41):\n互相帮助。这是我最希望看到的。我是真切地感受到，现在科技行业处境艰难，很多人在找工作。第一，我希望大家互相帮助。另外，如果我能对你的听众提一个请求，那就是：如果你的工作是往互联网的一个输入框里敲字、就能凭空造出产品，请认真意识到这份工作有多幸运、多快乐，试着从中找点乐子，因为很多人都想坐在你现在坐的位置上。开心一点。珍惜你拥有的。享受它。也享受彼此。"
+    },
+    {
+      "en": "Lenny (01:27:13):\nGreat and important advice to leave people with. Claire, thank you so much for being here.",
+      "zh": "Lenny (01:27:13):\n留给大家的这个建议既好又重要。Claire，非常感谢你的到来。"
+    },
+    {
+      "en": "Claire Vo (01:27:13):\nThank you.",
+      "zh": "Claire Vo (01:27:13):\n谢谢你。"
+    },
+    {
+      "en": "Lenny (01:27:18):\nBye, everyone.",
+      "zh": "Lenny (01:27:18):\n各位，再见。"
+    },
+    {
+      "en": "(01:27:21):\nThank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review, as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com. See you in the next episode.",
+      "zh": "(01:27:21):\n非常感谢你的收听。如果你觉得这期内容有价值，可以在 Apple Podcasts、Spotify 或你常用的播客 App 上订阅本节目。也欢迎给我们打分或留下评论，这能帮助更多听众发现这档播客。你可以在 lennyspodcast.com 上找到所有往期节目，或了解更多关于本节目的信息。下期再见。"
+    }
+  ]
+}

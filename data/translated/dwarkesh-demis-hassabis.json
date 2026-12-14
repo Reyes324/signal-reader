@@ -1,0 +1,1029 @@
+{
+  "id": "dwarkesh-demis-hassabis",
+  "title": "Demis Hassabis — Scaling, superhuman AIs, AlphaZero atop LLMs, AlphaFold",
+  "author": "Demis Hassabis × Dwarkesh Patel",
+  "org": "Google DeepMind",
+  "category": "AI 前沿访谈",
+  "type": "podcast",
+  "url": "https://www.dwarkesh.com/p/demis-hassabis",
+  "wordCount": 11033,
+  "zhCharCount": 22574,
+  "audioFile": "/data/audio/dwarkesh-demis-hassabis.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:07:02.730Z",
+  "summaryData": {
+    "title_zh": "Demis Hassabis 深谈：Scaling 是一门艺术，AGI 还需在 LLM 之上叠加 AlphaZero",
+    "one_liner": "大模型只是世界模型，真正的 AGI 还要在其上叠加搜索、规划与自我对弈。",
+    "summary": "这是 Dwarkesh Patel 于 2024 年 2 月对 Google DeepMind CEO Demis Hassabis 的深度访谈，正值 Gemini 发布、Brain 与 DeepMind 合并之后。Hassabis 从神经科学出发，认为智能背后存在通用算法原理——大脑本身就是通用智能可行的\"存在性证明\"；他也观察到编码与数学能力的提升会迁移为更强的通用推理。核心论点是：把大模型做成越来越可靠的世界模型是 AGI 的必要但不充分条件，下一步要在其上叠加 AlphaZero 式的规划、搜索与思维链，并用自我对弈和仿真生成合成数据突破数据瓶颈。他用一组对比说明\"模型越好、搜索越省\"：Deep Blue 每步看数百万走法，AlphaZero 约数万，人类顶尖棋手仅数百。在安全治理上，他主张权重需达到国家级网络安全防护、部署前完成红队评估与修补，反对拿高后果系统做线上 A/B 测试。对从业者的启发是：与其一味堆算力，不如提升世界模型质量、复用数据、把搜索花在正确的叶节点上，并把评测与安全前置到产品流程中。",
+    "key_points": [
+      "智能有通用底层原理：大脑是通用智能可行的\"存在性证明\"，经验回放、注意力等早期灵感均来自神经科学；他呼吁用\"虚拟脑分析\"（类比 fMRI、单细胞记录）来解剖大模型内部表征。",
+      "LLM 是必要但不充分的世界模型：DeepMind 正在其上构建 AlphaZero 式规划机制，串联推理链、用搜索探索巨大可能性空间——这正是当前大模型缺失的部分。",
+      "模型质量决定搜索效率：传统 Stockfish/Deep Blue 每步搜索数百万走法，AlphaZero/AlphaGo 约数万个局面，人类世界冠军只看几百步；爱因斯坦靠极精确的物理直觉模型而非蒙特卡洛树搜索。",
+      "合成数据与自我对弈可破数据墙：多模态与视频仍有大量未用数据，仿真环境与系统互相博弈可生成新知识；但需要一门\"数据策展科学\"，识别分布空洞并定向补齐。",
+      "安全优先于速度：权重必须防住流氓国家窃取，危险能力须在部署前通过红队与独立评测发现并修补（宪法、护栏、RLHF、剔除训练数据），拒绝\"move fast and break things\"式的线上试错。"
+    ],
+    "quotes": [
+      "大脑是一个存在性证明，证明通用智能是可能的。一旦你知道某件事可行，就更容易全力朝那个方向推进——因为那只是努力的问题，是\"何时\"而非\"是否\"的问题。",
+      "你不会想拿这些后果极其重大的系统在真实世界里做实时 A/B 测试，因为意外后果可能相当严重。"
+    ],
+    "tags": [
+      "AGI",
+      "强化学习",
+      "AI安全"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "Dwarkesh Podcast",
+      "zh": "Dwarkesh 播客"
+    },
+    {
+      "en": "Demis Hassabis — Scaling, superhuman AIs, AlphaZero atop LLMs, AlphaFold",
+      "zh": "Demis Hassabis —— Scaling、超人 AI、在 LLM 之上叠加 AlphaZero、AlphaFold"
+    },
+    {
+      "en": "0:00",
+      "zh": "0:00"
+    },
+    {
+      "en": "Current time : 0:00 / Total time : -1:01:33",
+      "zh": "当前时间：0:00 / 总时长：-1:01:33"
+    },
+    {
+      "en": "-1:01:33",
+      "zh": "-1:01:33"
+    },
+    {
+      "en": "Audio playback is not supported on your browser. Please upgrade.",
+      "zh": "你的浏览器不支持音频播放，请升级浏览器。"
+    },
+    {
+      "en": "## Demis Hassabis — Scaling, superhuman AIs, AlphaZero atop LLMs, AlphaFold",
+      "zh": "## Demis Hassabis —— Scaling、超人 AI、在 LLM 之上叠加 AlphaZero、AlphaFold"
+    },
+    {
+      "en": "\"scaling is an artform\"",
+      "zh": "“scaling 是一门艺术”"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Feb 28, 2024",
+      "zh": "2024 年 2 月 28 日"
+    },
+    {
+      "en": "Here is my episode with Demis Hassabis, CEO of Google DeepMind",
+      "zh": "这是我对 Google DeepMind CEO Demis Hassabis 的访谈。"
+    },
+    {
+      "en": "We discuss:",
+      "zh": "我们聊了这些话题："
+    },
+    {
+      "en": "- Why scaling is an artform",
+      "zh": "- 为什么 scaling 是一门艺术"
+    },
+    {
+      "en": "- Adding search, planning, & AlphaZero type training atop LLMs",
+      "zh": "- 在 LLM 之上加入搜索、规划，以及 AlphaZero 式的训练"
+    },
+    {
+      "en": "- Making sure rogue nations can't steal weights",
+      "zh": "- 如何确保流氓国家偷不走模型权重"
+    },
+    {
+      "en": "- The right way to align superhuman AIs and do an intelligence explosion",
+      "zh": "- 对齐超人 AI、实现智能爆炸的正确方式"
+    },
+    {
+      "en": "Watch on YouTube. Listen on Apple Podcasts, Spotify, or any other podcast platform. Read the full transcript here.",
+      "zh": "可在 YouTube 观看视频，在 Apple Podcasts、Spotify 或其他任意播客平台收听音频。完整文字稿见此处。"
+    },
+    {
+      "en": "## Timestamps",
+      "zh": "## 时间戳"
+    },
+    {
+      "en": "(0:00:00) - Nature of intelligence",
+      "zh": "(0:00:00) - 智能的本质"
+    },
+    {
+      "en": "(0:05:56) - RL atop LLMs",
+      "zh": "(0:05:56) - 在 LLM 之上叠加强化学习"
+    },
+    {
+      "en": "(0:16:31) - Scaling and alignment",
+      "zh": "(0:16:31) - Scaling 与对齐"
+    },
+    {
+      "en": "(0:24:13) - Timelines and intelligence explosion",
+      "zh": "(0:24:13) - 时间表与智能爆炸"
+    },
+    {
+      "en": "(0:28:42) - Gemini training",
+      "zh": "(0:28:42) - Gemini 的训练"
+    },
+    {
+      "en": "(0:35:30) - Governance of superhuman AIs",
+      "zh": "(0:35:30) - 超人 AI 的治理"
+    },
+    {
+      "en": "(0:40:42) - Safety, open source, and security of weights",
+      "zh": "(0:40:42) - 安全、开源与权重保护"
+    },
+    {
+      "en": "(0:47:00) - Multimodal and further progress",
+      "zh": "(0:47:00) - 多模态与后续进展"
+    },
+    {
+      "en": "(0:54:18) - Inside Google DeepMind",
+      "zh": "(0:54:18) - Google DeepMind 内部"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 文字稿"
+    },
+    {
+      "en": "### Nature of intelligence",
+      "zh": "### 智能的本质"
+    },
+    {
+      "en": "Edited by Teddy Kim, with lots of helpful links",
+      "zh": "由 Teddy Kim 编辑整理，并补充了大量有用的链接"
+    },
+    {
+      "en": "Dwarkesh Patel 00:00:44",
+      "zh": "Dwarkesh Patel 00:00:44"
+    },
+    {
+      "en": "Today it is a true honor to speak with Demis Hassabis, who is the CEO of DeepMind. Demis, welcome to the podcast.",
+      "zh": "今天非常荣幸能与 DeepMind 的 CEO Demis Hassabis 对话。Demis，欢迎来到播客。"
+    },
+    {
+      "en": "Demis Hassabis 00:00:51",
+      "zh": "Demis Hassabis 00:00:51"
+    },
+    {
+      "en": "Thanks for having me.",
+      "zh": "谢谢邀请。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:00:52",
+      "zh": "Dwarkesh Patel 00:00:52"
+    },
+    {
+      "en": "First question, given your neuroscience background, how do you think about intelligence? Specifically, do you think it’s one higher-level general reasoning circuit, or do you think it’s thousands of independent subskills and heuristics?",
+      "zh": "第一个问题：考虑到你的神经科学背景，你是怎么理解智能的？具体来说，你认为它是一个更高层的通用推理回路，还是成千上万个彼此独立的子技能和启发式规则？"
+    },
+    {
+      "en": "Demis Hassabis 00:01:05",
+      "zh": "Demis Hassabis 00:01:05"
+    },
+    {
+      "en": "It’s interesting because intelligence is so broad and what we use it for is so generally applicable. I think that suggests there must be high-level common algorithmic themes around how the brain processes the world around us. Of course, there are specialized parts of the brain that do specific things, but I think there are probably some underlying principles that underpin all of that.",
+      "zh": "这个问题很有意思，因为智能的覆盖面极广，我们用它做的事情又具有极强的普适性。我觉得这说明，大脑处理周围世界的方式背后，一定存在一些高层的、共通的算法主题。当然，大脑里确实有负责特定功能的专门区域，但我认为，支撑这一切的底层原理大概是存在的。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:01:37",
+      "zh": "Dwarkesh Patel 00:01:37"
+    },
+    {
+      "en": "How do you make sense of the fact that in these LLMs, when you give them a lot of data in any specific domain, they tend to get asymmetrically better in that domain. Wouldn’t we expect a general improvement across all the different areas?",
+      "zh": "那你怎么解释这样一个现象：给这些 LLM 喂某个特定领域的大量数据后，它们往往在这个领域进步得格外突出，并不对称。我们不是应该期待它在所有领域都获得普遍提升吗？"
+    },
+    {
+      "en": "Demis Hassabis 00:01:51",
+      "zh": "Demis Hassabis 00:01:51"
+    },
+    {
+      "en": "First of all, I think you do sometimes get surprising improvement in other domains when you improve in a specific domain. For example, when these large models improve at coding, that can actually improve their general reasoning. So there is evidence of some transfer although we would like a lot more evidence of that. But that’s how the human brain learns too. If we experience and practice a lot of things like chess, creative writing, or whatever, we also tend to specialize and get better at that specific thing even though we’re using general learning techniques and general learning systems in order to get good at that domain.",
+      "zh": "首先，我认为当你在某个特定领域取得进步时，有时确实会在其他领域看到令人意外的提升。比如这些大模型的编程能力变强之后，它们的通用推理能力其实也会跟着提高。所以迁移是有证据的，尽管我们希望看到更多这样的证据。人脑的学习也是这么回事。如果我们大量体验和练习国际象棋、创意写作之类的东西，我们也会变得专门化，在那件具体的事情上越来越擅长——即便我们用的是通用的学习方法和通用的学习系统来精通那个领域。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:02:31",
+      "zh": "Dwarkesh Patel 00:02:31"
+    },
+    {
+      "en": "What’s been the most surprising example of this kind of transfer for you? Will you see language and code, or images and text?",
+      "zh": "对你来说，这类迁移中最让你意外的例子是什么？是语言与代码之间，还是图像与文本之间？"
+    },
+    {
+      "en": "Demis Hassabis 00:02:37",
+      "zh": "Demis Hassabis 00:02:37"
+    },
+    {
+      "en": "I’m hoping we’re going to see a lot more of this kind of transfer, but I think things like getting better at coding and math, and then generally improving your reasoning. That is how it works with us as human learners. But I think it’s interesting seeing that in these artificial systems.",
+      "zh": "我希望未来能看到更多这类迁移。不过我觉得，像编程和数学变强、进而整体推理能力提升，就是这样的例子。我们人类学习者就是这么运作的。但在这些人工系统里看到同样的现象，我觉得很有意思。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:02:55",
+      "zh": "Dwarkesh Patel 00:02:55"
+    },
+    {
+      "en": "And can you see the sort of mechanistic way, in the language and code example, in which you’ve found the place in a neural network that’s getting better with both the language and the code? Or is that too far down the weeds?",
+      "zh": "以语言和代码为例，你能从机制层面看清楚吗——比如在神经网络里找到那个同时让语言和代码都变好的位置？还是说这已经钻得太细了？"
+    },
+    {
+      "en": "Demis Hassabis 00:03:07",
+      "zh": "Demis Hassabis 00:03:07"
+    },
+    {
+      "en": "I don’t think our analysis techniques are quite sophisticated enough to be able to hone in on that. I think that’s actually one of the areas where a lot more research needs to be done, the kind of mechanistic analysis of the representations that these systems build up. I sometimes like to call it virtual brain analytics. In a way, it’s a bit like doing fMRI, or single-cell recording from a real brain. What are the analogous analysis techniques for these artificial minds? There’s a lot of great work going on in this sort of stuff. People like Chris Olah, I really like his work. I think a lot of computational neuroscience techniques can be brought to bear on analyzing the current systems we’re building. In fact, I try to encourage a lot of my computational neuroscience friends to start thinking in that direction and applying their know-how to the large models.",
+      "zh": "我觉得我们的分析技术还没精细到能定位到那个程度。这其实是需要大量深入研究的领域之一：对这些系统构建出的表征做机制层面的分析。我有时喜欢把它叫做“虚拟大脑分析学”。某种意义上，它有点像对真实大脑做 fMRI，或者单细胞记录。那么，针对这些人工心智，对应的分析技术是什么？这方面已经有很多出色的工作在进行。像 Chris Olah，我非常喜欢他的研究。我认为很多计算神经科学的技术都可以拿来分析我们现在构建的系统。事实上，我一直在鼓励我那些做计算神经科学的朋友往这个方向思考，把他们的专业知识用到大模型上。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:03:58",
+      "zh": "Dwarkesh Patel 00:03:58"
+    },
+    {
+      "en": "What do other AI researchers not understand about human intelligence that you have some sort of insight on, given your neuroscience background?",
+      "zh": "凭借你的神经科学背景，关于人类智能，有哪些是你有所洞察、而其他 AI 研究者并不理解的？"
+    },
+    {
+      "en": "Demis Hassabis 00:04:06",
+      "zh": "Demis Hassabis 00:04:06"
+    },
+    {
+      "en": "I think neuroscience has added a lot, if you look at the last 10-20 years that we’ve been at it. I’ve been thinking about this for 30+ years. In the earlier days of the new wave of AI, neuroscience was providing a lot of interesting directional clues, things like reinforcement learning and combining that with deep learning. Some of our pioneering work we did there were things like experience replay and even the notion of attention, which has become super important. A lot of those original inspirations came from some understanding about how the brain works, although not the exact specifics of course. One is an engineered system and the other one’s a natural system. It’s not so much about a one-to-one mapping of a specific algorithm, but more so inspirational direction. Maybe it’s some ideas for architecture, or algorithmic ideas, or representational ideas. The brain is an existence proof that general intelligence is possible at all. I think the history of human endeavors has been such that once you know something’s possible it’s easier to push hard in that direction, because you know it’s a question of effort, a question of when and not if. That allows you to make progress a lot more quickly. So I think neuroscience has inspired a lot of the thinking, at least in a soft way, behind where we are today. As for going forward, I think there’s still a lot of interesting things to be resolved around planning. How does the brain construct the right world models? I studied how the brain does imagination, or you can think of it as mental simulation. How do we create very rich visual spatial simulations of the world in order for us to plan better?",
+      "zh": "我觉得神经科学贡献了很多——如果你回顾我们从事这一行的过去十到二十年的话。我自己思考这个问题已经三十多年了。在这一波 AI 浪潮的早期，神经科学提供了很多有意思的方向性线索，比如强化学习，以及把它和深度学习结合起来。我们当时做的一些开创性工作，比如经验回放（experience replay），甚至注意力（attention）这个如今极其重要的概念，最初的灵感很多都来自对大脑运作方式的某种理解——当然不是精确的细节对应。一个是工程系统，另一个是自然系统。重点不在于某个具体算法的一一映射，而更多是启发性的方向：可能是架构上的想法，算法上的想法，或者表征上的想法。大脑本身就是一个存在性证明，说明通用智能根本是可能的。我认为人类做事的历史一再表明：一旦你知道某件事是可能的，你就更容易朝那个方向全力投入，因为你知道这只是投入多少的问题，是“何时”而不是“能否”的问题。这会让你推进得快得多。所以我认为，至少以一种柔性的方式，神经科学启发了我们今天所处位置背后的很多思考。至于往前看，我觉得围绕规划还有很多有趣的问题待解。大脑是如何构建出正确的世界模型的？我研究过大脑如何进行想象，你也可以把它理解为心理模拟。我们是怎么创造出关于世界的、极其丰富的视觉空间模拟，从而让自己规划得更好的？"
+    },
+    {
+      "en": "### RL atop LLMs",
+      "zh": "### 在 LLM 之上叠加强化学习"
+    },
+    {
+      "en": "Dwarkesh Patel 00:05:56",
+      "zh": "Dwarkesh Patel 00:05:56"
+    },
+    {
+      "en": "Actually, I’m curious how you think that will interface with LLMs. Obviously, DeepMind is at the frontier and has been for many years with systems like AlphaZero and so forth, having these agents which can think through different steps to get to an end outcome. Is there a path for LLMs to have this tree search kind of thing on top of them? How do you think about this?",
+      "zh": "我其实很好奇，你觉得这会怎么和 LLM 结合。显然，DeepMind 多年来一直处在这方面的前沿，靠的是 AlphaZero 这类系统——这些 agent 能推演不同的步骤，最终达成目标结果。LLM 有没有可能在其之上加一层这种树搜索？你怎么看这件事？"
+    },
+    {
+      "en": "Demis Hassabis 00:06:15",
+      "zh": "Demis Hassabis 00:06:15"
+    },
+    {
+      "en": "I think that’s a super promising direction. We’ve got to carry on improving the large models. We’ve got to carry on making them more and more accurate predictors of the world, making them more and more reliable world models. That’s clearly a necessary, but probably insufficient component of an AGI system. On top of that, we’re working on things like AlphaZero-like planning mechanisms on top that make use of that model in order to make concrete plans to achieve certain goals in the world. Perhaps chaining thought, lines of reasoning, together and using search to explore massive spaces of possibility. I think that’s kind of missing from our current large models.",
+      "zh": "我觉得这是个极有前景的方向。我们必须继续改进大模型，让它们成为越来越准确的世界预测器，成为越来越可靠的世界模型。这显然是 AGI 系统的必要组成部分，但很可能还不充分。在此之上，我们正在研究类似 AlphaZero 的规划机制，利用那个模型来制定具体计划，在世界中达成某些目标。也许是把思路、推理链条串起来，用搜索去探索巨大的可能性空间。我觉得这正是我们当前大模型所缺失的东西。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:07:01",
+      "zh": "Dwarkesh Patel 00:07:01"
+    },
+    {
+      "en": "How do you get past the immense amount of compute that these approaches tend to require? Even the AlphaGo system was a pretty expensive system because you sort of had to run an LLM on each node of the tree. How do you anticipate that’ll get made more efficient?",
+      "zh": "那你怎么解决这类方法通常需要海量算力的问题？就连 AlphaGo 系统也相当昂贵，因为你差不多得在树的每个节点上都跑一遍 LLM。你预计这会怎样变得更高效？"
+    },
+    {
+      "en": "Demis Hassabis 00:07:18",
+      "zh": "Demis Hassabis 00:07:18"
+    },
+    {
+      "en": "One thing is Moore’s law tends to help. Over every year more computation comes in. But we focus a lot on sample-efficient methods and reusing existing data, things like experience replay and also just looking at more efficient ways. The better your world model is, the more efficient your search can be. One example I always give is AlphaZero, our system to play Go and chess and any game. It’s stronger than human world champion level in all these games and it uses a lot less search than a brute force method like Deep Blue to play chess. One of these traditional Stockfish or Deep Blue systems would maybe look at millions of possible moves for every decision it’s going to make. AlphaZero and AlphaGo may look at around tens of thousands of possible positions in order to make a decision about what to move next. A human grandmaster or world champion probably only looks at a few hundred moves, even the top ones, in order to make their very good decision about what to play next. So that suggests that the brute force systems don’t have any real model other than the heuristics about the game. AlphaGo has quite a decent model but the top human players have a much richer, much more accurate model of Go or chess. That allows them to make world-class decisions on a very small amount of search. So I think there’s a sort of trade-off there. If you improve the models, then I think your search can be more efficient and therefore you can get further with your search.",
+      "zh": "有一点是，摩尔定律往往会帮上忙。每过一年，可用的算力就更多一些。但我们花了很多精力在样本高效的方法上，以及复用已有数据上，比如经验回放（experience replay），还有单纯寻找更高效的路径。你的世界模型越好，搜索就能越高效。我常举的一个例子是 AlphaZero，我们那个能下围棋、国际象棋以及任何棋类游戏的系统。它在所有这些游戏上都强于人类世界冠军的水平，而它用的搜索量，比 Deep Blue 那种靠暴力穷举下国际象棋的方法要少得多。Stockfish 或 Deep Blue 这类传统系统，每做一个决策可能要考察数百万种可能的走法。AlphaZero 和 AlphaGo 为了决定下一步怎么走，大概只看几万种可能的局面。而一位人类特级大师或世界冠军，为了做出相当出色的下一步决策，可能只看几百步棋，甚至只看最顶尖的那几种选择。这说明，暴力穷举的系统除了关于游戏的一些启发式规则之外，并没有真正的模型。AlphaGo 有一个还算不错的模型，但顶尖人类棋手对围棋或国际象棋的模型要丰富得多、也精确得多。这让他们能在极少的搜索量下做出世界级的决策。所以我觉得这里存在某种权衡：如果你把模型做得更好，搜索就能更高效，因而同样的搜索能走得更远。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:09:00",
+      "zh": "Dwarkesh Patel 00:09:00"
+    },
+    {
+      "en": "I have two questions based on that. With AlphaGo, you had a very concrete win condition: at the end of the day, do I win this game of Go or not? You can reinforce on that. When you’re thinking of an LLM putting out thought, do you think there will be this ability to discriminate in the end, whether that was a good thing to reward or not?",
+      "zh": "基于这一点我有两个问题。AlphaGo 有一个非常明确的胜负条件：说到底，这盘围棋我赢了没有？你可以据此做强化。但当你考虑让一个 LLM 输出思考过程时，你觉得最终会有能力去判别——这到底是不是一个值得奖励的好东西？"
+    },
+    {
+      "en": "Demis Hassabis 00:09:19",
+      "zh": "Demis Hassabis 00:09:19"
+    },
+    {
+      "en": "Of course that’s why we pioneered, and what DeepMind is sort of famous for, using games as a proving ground. That’s partly because it’s efficient to research in that domain. The other reason is, obviously, it’s extremely easy to specify a reward function. Winning the game or improving the score, something like that is built into most games. So that is one of the challenges of real-world systems. How does one define the right objective function, the right reward function, and the right goals? How does one specify them in a general way, but specific enough that one actually points the system in the right direction? For real-world problems, that can be a lot harder. But actually, if you think about it in even scientific problems, there are usually ways that you can specify the goal that you’re after.",
+      "zh": "当然，这正是我们率先采用、也是 DeepMind  somewhat 出名的做法：把游戏当作试验场。一部分原因是在这个领域做研究效率很高。另一个原因显然是，奖励函数极其容易设定。赢下比赛、提高分数，这类目标本身就内置在大多数游戏里。所以这也是现实世界系统面临的挑战之一：如何定义正确的目标函数、正确的奖励函数、正确的目标？如何用一种足够通用、但又足够具体的方式把它们表述出来，从而真正把系统引向正确的方向？对现实世界的问题来说，这可能难得多。但其实你想想，即便是科学问题，通常也有办法把你追求的目标明确表述出来。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:10:07",
+      "zh": "Dwarkesh Patel 00:10:07"
+    },
+    {
+      "en": "When you think about human intelligence, you were just saying that humans thinking about these thoughts are just super sample-efficient. Einstein coming up with relativity, right? There’s thousands of possible permutations of the equations. Do you think it’s also this sense of different heuristics like, “I’m going to try out this approach instead of this”? Or is it a totally different way of approaching and coming up with that solution than what AlphaGo does to plan the next move?",
+      "zh": "说到人类智能，你刚才说人类思考这些想法时样本效率高得惊人。爱因斯坦提出相对论，对吧？那些方程有成千上万种可能的排列组合。你觉得这也是一种不同的启发式判断，比如\"我要试试这条路而不是那条路\"？还是说，这是一种与 AlphaGo 规划下一步完全不同的、抵达并构想出那个解的方式？"
+    },
+    {
+      "en": "Demis Hassabis 00:10:29",
+      "zh": "Demis Hassabis 00:10:29"
+    },
+    {
+      "en": "I think it’s different because our brains are not built for doing Monte Carlo tree search. It’s just not the way our organic brains work. I think that people like Einstein, in order to compensate for that, have used their intuition—and maybe we can come to what intuition is—and their knowledge and their experience to build in Einstein’s case, extremely accurate models of physics that include mental simulations. If you read about Einstein and how he came up with things, he used to visualize and really feel what these physical systems should be like, not just the mathematics of it. He had a really intuitive feel for what they would be like in reality. That allowed him to think these thoughts that were very outlandish at the time. So I think that that gets to the sophistication of the world models that we’re building. Imagine your world model can get you to a certain node in a tree that you’re searching, and then you just do a little bit of search around that leaf node and that gets you to these original places. Obviously, if your model and your judgment on that model is very, very good, then you can pick which leaf nodes you should expand with search much more accurately. So overall, you therefore do a lot less search. I mean, there’s no way that any human could do a kind of brute force search over any kind of significant space.",
+      "zh": "我觉得是不同的，因为我们的大脑并不是为做蒙特卡洛树搜索而生的。我们的生物大脑就不是这么运作的。我认为像爱因斯坦这样的人，为了弥补这一点，运用了自己的直觉——也许我们可以聊聊直觉到底是什么——以及自己的知识和经验，构建出极其精确的物理模型，其中包含心理模拟。就爱因斯坦而言，如果你读一读他是怎么想出那些东西的，会发现他习惯于在脑中可视化，真切地感受这些物理系统应该是什么样子，而不只是它的数学形式。他对这些系统在现实中会是什么样，有一种非常直觉性的把握。这让他能想出在当时看来极为离奇的想法。所以我觉得这就回到了我们正在构建的世界模型的精细程度。设想你的世界模型能把你带到搜索树上的某个节点，然后你只需在那个叶节点周围做一点点搜索，就能抵达那些原创性的地方。显然，如果你的模型、以及你对这个模型的判断非常非常好，那你就能更准确地挑选该用搜索去展开哪些叶节点。于是总体上，你需要做的搜索就少得多。我是说，任何人类都不可能在任何有规模的搜索空间里做暴力穷举。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:11:54",
+      "zh": "Dwarkesh Patel 00:11:54"
+    },
+    {
+      "en": "A big open question right now is whether RL will allow these models to use the self-play synthetic data to get over data bottlenecks. It sounds like you’re optimistic about this?",
+      "zh": "现在一个很大的悬而未决的问题是：RL 能否让这些模型利用自我对弈产生的合成数据，突破数据瓶颈。听起来你对此挺乐观？"
+    },
+    {
+      "en": "Demis Hassabis 00:12:04",
+      "zh": "Demis Hassabis 00:12:04"
+    },
+    {
+      "en": "I’m very optimistic about that. First of all, there’s still a lot more data that can be used, especially if one views multimodal and video and these kinds of things. Obviously, society is adding more data all the time to the Internet and things like that. I think that there’s a lot of scope for creating synthetic data. We’re looking at that in different ways, partly through simulation, using very realistic game environments, for example, to generate realistic data, but also self-play. That’s where systems interact with each other or converse with each other. It worked very well for us with AlphaGo and AlphaZero where we got the systems to play against each other and actually learn from each other’s mistakes and build up a knowledge base that way. I think there are some good analogies for that. It’s a little bit more complicated to build a general kind of world data.",
+      "zh": "我非常乐观。首先，还有大量数据可以用，尤其是如果把多模态、视频这类东西算进来的话。显然，社会每时每刻都在往互联网之类的地方添加更多数据。我认为创造合成数据也有很大空间。我们正在从不同方向探索这件事，一部分是通过模拟，比如用非常逼真的游戏环境来生成真实感的数据，另一部分是自我对弈——也就是让系统彼此交互、彼此对话。这在 AlphaGo 和 AlphaZero 上对我们效果非常好：我们让系统互相对弈，真正从对方的错误中学习，以此积累起一个知识库。我觉得这里有一些很好的类比。只不过要构建通用的世界数据，会稍微复杂一些。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:12:58",
+      "zh": "Dwarkesh Patel 00:12:58"
+    },
+    {
+      "en": "How do you get to the point with these models where the synthetic data they’re outputting on the self-play they’re doing is not just more of what’s already in their data set, but something they haven’t seen before? To actually improve the abilities.",
+      "zh": "你要怎么让这些模型达到这样一个临界点：它们在自我对弈中输出的合成数据，不再只是数据集里已有内容的重复，而是它们此前没见过的东西？从而真正提升能力。"
+    },
+    {
+      "en": "Demis Hassabis 00:13:12",
+      "zh": "Demis Hassabis 00:13:12"
+    },
+    {
+      "en": "I think there’s a whole science needed there. I think we’re still in the nascent stage of this, of data curation and data analysis and actually analyzing the holes that you have in your data distribution. This is important for things like fairness and bias and other stuff. To remove that from the system is to really make sure that your data set is representative of the distribution you’re trying to learn. There are many tricks there one can use, like overweighting or replaying certain parts of the data. Or if you identify some gap in your data set, you could imagine that’s where you put your synthetic generation capabilities to work on.",
+      "zh": "我觉得这需要一整门科学。我认为我们在数据筛选、数据分析，以及真正分析数据分布中的空缺这件事上，还处在很初级的阶段。这对公平性、偏见之类的问题很重要。要把这些从系统中剔除，就得真正确保你的数据集能代表你想学习的那个分布。这里有很多技巧可用，比如对数据的某些部分加权或重放。或者，如果你发现数据集里有某处缺口，就可以把合成生成的能力投放到那里去。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:13:47",
+      "zh": "Dwarkesh Patel 00:13:47"
+    },
+    {
+      "en": "Nowadays, people are paying attention to the RL stuff that DeepMind did many years before. What are the early research directions, or something that was done way back in the past, that you think will be a big deal but people just haven’t been paying attention to it? There was a time where people weren’t paying attention to scaling. What’s the thing now that is totally underrated?",
+      "zh": "如今大家开始关注 DeepMind 很多年前做的 RL 工作。有哪些早期的研究方向，或者很久以前做过的事情，你认为将会很重要，但人们一直没注意到？曾经有一段时间，没人关注 scaling。那么现在被完全低估的东西是什么？"
+    },
+    {
+      "en": "Demis Hassabis 00:14:07",
+      "zh": "Demis Hassabis 00:14:07"
+    },
+    {
+      "en": "Well, I think that the history of the last couple of decades has been things coming in and out of fashion, right? A while ago, maybe five-plus years ago, we were pioneering with AlphaGo and before that DQN. It was the first system that worked on Atari, our first big system really more than ten years ago now, that scaled up Q-learning and reinforcement learning techniques and combined that with deep learning to create deep reinforcement learning. We used that to scale up to master some pretty complex tasks like playing Atari games just from the pixels. I do actually think a lot of those ideas need to come back in again and, as we talked about earlier, combine them with the new advances in large models and large multimodal models, which are obviously very exciting as well. So I do think there’s a lot of potential for combining some of those older ideas together with the newer ones.",
+      "zh": "嗯，我觉得过去这二十年的历史，就是各种东西轮流时髦又过时，对吧？前一阵子，大概五年多以前，我们用 AlphaGo 在做开创性的工作，再往前是 DQN。那是第一个能在 Atari 上跑通的系统，也是我们真正意义上的第一个大系统，距今已经十多年了。它把 Q-learning 和强化学习技术规模化，并与深度学习结合，创造出了深度强化学习。我们用它扩展开来，掌握了一些相当复杂的任务，比如仅凭像素就学会玩 Atari 游戏。我确实认为，那些想法里有很多需要重新回来，并且正如我们前面聊到的，把它们与大模型、大型多模态模型的新进展结合起来——后者显然也非常令人兴奋。所以我确实觉得，把那些较早的想法和较新的想法结合起来，潜力很大。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:15:00",
+      "zh": "Dwarkesh Patel 00:15:00"
+    },
+    {
+      "en": "Is there any potential for the AGI to eventually come from a pure RL approach? The way we’re talking about it, it sounds like the LLM will form the right prior and then this sort of tree search will go on top of that. Or is it a possibility that it comes completely out of the dark?",
+      "zh": "AGI 有没有可能最终出自一条纯粹的 RL 路线？按我们现在讨论的方式，听起来是 LLM 先形成正确的先验，然后在其之上叠加这种树搜索。还是说，也有可能它完全从石头缝里蹦出来？"
+    },
+    {
+      "en": "Demis Hassabis 00:15:15",
+      "zh": "Demis Hassabis 00:15:15"
+    },
+    {
+      "en": "Theoretically, I think there’s no reason why you couldn’t go full AlphaZero-like on it. There are some people here at Google DeepMind and in the RL community who work on that, fully assuming no priors, no data, and just building all knowledge from scratch. I think that’s valuable because those ideas and those algorithms should also work when you have some knowledge too. Having said that, I think by far the quickest way to get to AGI, and the most plausible way, is to use all the knowledge that’s existing in the world right now that we’ve collected from things like the Web. We have these scalable algorithms, like transformers, that are capable of ingesting all of that information. So I don’t see why you wouldn’t start with a model as a kind of prior, or to build on it and to make predictions that help bootstrap your learning. I just think it doesn’t make sense not to make use of that. So my betting would be that the final AGI system will have these large multimodal models as part of the overall solution, but they probably won’t be enough on their own. You’ll need this additional planning search on top.",
+      "zh": "理论上，我觉得没有理由不能在这件事上走彻底的 AlphaZero 路线。Google DeepMind 内部和强化学习社区里都有人在做这个方向：完全假设没有任何先验、没有任何数据，所有知识都从零开始自己构建。我认为这很有价值，因为那些思路和算法在你已经拥有一些知识的情况下应该同样管用。话虽如此，我认为通往 AGI 最快、也最靠谱的路径，是把当今世界上已有的、我们从互联网之类的地方收集来的全部知识都用上。我们有 Transformer 这类可扩展的算法，能够把这些信息全部吸收进去。所以我看不出为什么不先拿一个模型当作某种先验，在它的基础上继续搭建，让它做出预测来引导（bootstrap）自己的学习。放着这些不用，我觉得说不通。所以我的判断是，最终的 AGI 系统会把这类大型多模态模型作为整体方案的一部分，但光靠它们大概不够，你还需要在上面叠加规划与搜索。"
+    },
+    {
+      "en": "### Scaling and alignment",
+      "zh": "### Scaling 与对齐"
+    },
+    {
+      "en": "Dwarkesh Patel 00:16:31",
+      "zh": "Dwarkesh Patel 00:16:31"
+    },
+    {
+      "en": "This sounds like the answer to the question I’m about to ask. As somebody who’s been in this field for a long time and seen different trends come and go, what do you think the strong version of the scaling hypothesis gets right and what does it get wrong? The idea that you just throw enough compute at a wide enough distribution of data and you get intelligence.",
+      "zh": "这听起来正好是我接下来要问的问题的答案。作为一个在这个领域待了很久、见过各种潮流起落的人，你觉得 scaling hypothesis（规模假说）的强版本，哪些地方说对了，哪些地方说错了？也就是那个想法：只要往足够广的数据分布上砸足够多的算力，就能得到智能。"
+    },
+    {
+      "en": "Demis Hassabis 00:16:47",
+      "zh": "Demis Hassabis 00:16:47"
+    },
+    {
+      "en": "My view is that this is kind of an empirical question right now. I think it was pretty surprising to almost everyone, including the people who first worked on the scaling hypotheses, how far it’s gone. In a way, I look at the large models today and I think they’re almost unreasonably effective for what they are. I think it’s pretty surprising some of the properties that emerge. In my opinion, they’ve clearly got some form of concepts and abstractions and things like that. I think if we were talking five-plus years ago, I would have said to you that maybe we need an additional algorithmic breakthrough in order to do that, maybe more like how the brain works. I think that’s still true if we want explicit abstract concepts, neat concepts, but it seems that these systems can implicitly learn that. Another really interesting, unexpected thing was that these systems have some sort of grounding even though they don’t experience the world multimodally, at least until more recently when we have the multimodal models. The amount of information and models that can be built up just from language is surprising. I think that I’d have some hypotheses about why that is. I think we get some grounding through the RLHF feedback systems because obviously the human raters are by definition, grounded people. We’re grounded in reality, so our feedback is also grounded. Perhaps there’s some grounding coming in through there. Also if you’re able to ingest all of it, maybe language contains more grounding than linguists thought before. So it actually raises some very interesting philosophical questions that people haven’t even really scratched the surface of yet. Looking at the advances that have been made, it’s quite interesting to think about where it’s going to go next. In terms of your question of large models, I think we’ve got to push scaling as hard as we can and that’s what we’re doing here. It’s an empirical question, whether that will hit an asymptote or a brick wall, and there are different people who argue about that. I think we should just test it. I think no one knows. In the meantime, we should also double down on innovation and invention. This is something where Google Research and DeepMind and Google Brain have pioneered many, many things over the last decade. That’s our bread and butter. You can think of half our effort as having to do with scaling and half our efforts having to do with inventing the next architectures and the next algorithms that will be needed, knowing that larger and larger scaled models are coming down the line. So my betting right now, but it’s a loose betting, is that you need both. I think you’ve got to push both of them as hard as possible and we’re in a lucky position that we can do that.",
+      "zh": "我的看法是，这在当下算是个实证问题。它能走到今天这么远，几乎让所有人都很意外，包括最早研究规模假说的那批人。某种意义上，我看着今天的大模型，觉得就它们的本质而言，效果好得近乎不合理。涌现出来的一些性质相当令人惊讶。在我看来，它们显然已经具备了某种形式的概念、抽象之类的东西。如果我们是五年多以前聊这个话题，我大概会对你说，要做到这一点，也许还需要一次额外的算法突破，可能得更接近大脑的工作方式。我认为，如果我们想要的是显式的、干净利落的抽象概念，这个判断依然成立；但这些系统似乎能隐式地学到这些。另一件非常有意思、出乎意料的事是：这些系统居然有某种程度的 grounding（与现实世界的锚定），尽管它们并没有以多模态的方式体验世界——至少直到最近有了多模态模型之前是这样。仅凭语言就能积累起的信息量和模型，多得让人吃惊。对此我有一些猜想。我觉得我们通过 RLHF 的反馈系统获得了一部分 grounding，因为人类标注者按定义就是扎根于现实的人。我们锚定在现实之中，所以我们给出的反馈也是锚定的，也许有一部分 grounding 是从这里进来的。另外，如果你能把语言全部吸收进去，也许语言本身包含的 grounding 比语言学家过去以为的要多。这其实引出了一些非常有意思的哲学问题，人们连表面都还没真正触及。看着已经取得的这些进展，去思考它接下来会走向哪里，是件很有意思的事。回到你关于大模型的问题，我认为我们必须把 scaling 推到极限，这也正是我们在这里做的事。它究竟会趋于渐近线，还是撞上一堵墙，这是个实证问题，不同的人有不同的主张。我觉得直接去试就好，没人知道答案。与此同时，我们也应该在创新和发明上加码。过去十年里，Google Research、DeepMind 和 Google Brain 在这方面开创了很多很多东西，这是我们的看家本领。你可以把我们一半的精力理解为投入在 scaling 上，另一半投入在发明下一代架构和下一代算法上——因为我们知道，规模越来越大的模型正在路上。所以我现在的判断是两者都需要，不过这个判断留有余地。我认为两条路都得尽全力推，而我们很幸运，处在能同时做到的位置上。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:19:27",
+      "zh": "Dwarkesh Patel 00:19:27"
+    },
+    {
+      "en": "I want to ask more about the grounding. You can imagine two things that might change which would make the grounding more difficult. One is that as these models get smarter, they are going to be able to operate in domains where we just can’t generate enough human labels, just because we’re not smart enough. If it does a million-line pull request, how do we tell it, for example, this is within the constraints of our morality and the end goal we wanted and this isn’t?  The other thing has to do with what you were saying about compute. So far we’ve been doing next token prediction and in some sense it’s a guardrail, because you have to talk as a human would talk and think as a human would think. Now, additional compute is maybe going to come in the form of reinforcement learning where it’s just getting to the objective and we can’t really trace how you got there. When you combine those two, how worried are you that the grounding goes away?",
+      "zh": "我想再多问问 grounding。可以设想有两种变化会让 grounding 变得更困难。一是随着这些模型越来越聪明，它们将能在一些我们根本没法生成足够人类标注的领域里工作，纯粹因为我们不够聪明。如果它提交了一个上百万行的 pull request，我们怎么判断，比如说，这部分符合我们的道德约束和我们想要的最终目标，而那部分不符合？另一件事跟你刚才说的算力有关。到目前为止我们做的都是 next token prediction（下一个 token 预测），这在某种意义上是一道护栏，因为它必须像人一样说话、像人一样思考。而接下来增加的算力，可能会以强化学习的形式投入——它只管达成目标，我们没法真正追溯它是怎么走到那一步的。把这两件事放在一起，你有多担心 grounding 会消失？"
+    },
+    {
+      "en": "Demis Hassabis 00:20:12",
+      "zh": "Demis Hassabis 00:20:12"
+    },
+    {
+      "en": "I think if it’s not properly grounded, the system won’t be able to achieve those goals properly. In a sense, you have to have some grounding for a system to actually achieve goals in the real world. I do actually think that these systems, and things like Gemini, are becoming more multimodal. As we start ingesting things like video and audiovisual data as well as text data, then the system starts correlating those things together. I think that is a form of proper grounding. So I do think our systems are going to start to understand the physics of the real world better.",
+      "zh": "我认为如果没有恰当的 grounding，系统就没法 properly 地达成那些目标。某种意义上，一个系统要真正在现实世界里达成目标，就必须具备某种 grounding。我确实认为，我们这些系统，比如 Gemini，正在变得越来越 multimodal。当我们开始把视频、音视频数据和文本数据一起吸收进来，系统就会把这些东西关联起来。我认为这就是一种真正的 grounding。所以我确实认为，我们的系统会开始更好地理解真实世界的物理规律。"
+    },
+    {
+      "en": "Then one could imagine the active version of that as a very realistic simulation or game environment where you’re starting to learn about what your actions do in the world and how that affects the world itself. The world stays itself, but it also affects what next learning episode you’re getting. So these RL agents we’ve always been working on and pioneered, like AlphaZero and AlphaGo, actually are active learners. What they decide to do next affects what next learning piece of data or experience they’re going to get. So there’s this very interesting sort of feedback loop.",
+      "zh": "再往前一步，可以设想它的主动版本：一个非常逼真的模拟环境或游戏环境，你在其中开始了解自己的行动会对世界产生什么作用、又如何影响世界本身。世界还是那个世界，但它同时也决定了你下一段学习经历会是什么。所以我们一直在做、并且率先开创的那些 RL agent，比如 AlphaZero 和 AlphaGo，实际上都是主动学习者。它们决定下一步做什么，会影响接下来拿到什么样的学习数据或经验。这里面有一个非常有意思的反馈循环。"
+    },
+    {
+      "en": "And of course, if we ever want to be good at things like robotics, we’re going to have to understand how to act in the real world.",
+      "zh": "当然，如果我们想在机器人这类事情上做好，就必须懂得如何在真实世界中行动。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:21:35",
+      "zh": "Dwarkesh Patel 00:21:35"
+    },
+    {
+      "en": "So there’s grounding in terms of whether the capabilities will be able to proceed, whether they will be enough in touch with reality to do the things we want. There’s another sense of grounding in that we’ve gotten lucky that since they’re trained on human thought, they maybe think like a human. To what extent does that stay true when more of the compute for training comes from just “did you get the right outcome” and it’s not guardrailed by “are you proceeding on the next token as a human would?” Maybe the broader question I’ll pose to you is, and this is what I asked Shane as well, what would it take to align a system that’s smarter than a human? Maybe it thinks in alien concepts and you can’t really monitor the million-line pull request because you can’t really understand the whole thing and you can’t give labels.",
+      "zh": "所以一种意义上的 grounding，是能力能不能继续往前走，也就是它们是否还与现实保持足够的接触，去做我们想让它做的事。另一种意义上的 grounding 是：我们运气不错，因为它们是在人类思想上训练出来的，所以它们也许像人一样思考。当训练中越来越多的算力只来自“你有没有拿到正确的结果”，而不再被“你预测下一个 token 时是不是像人那样”这道护栏约束时，这一点还能在多大程度上成立？也许我该问你一个更大的问题——这也是我问过 Shane 的：要对齐一个比人更聪明的系统，需要什么条件？也许它用的是异类般的概念在思考，你没法真正审查那个上百万行的 pull request，因为你根本理解不了全貌，也给不出标注。"
+    },
+    {
+      "en": "Demis Hassabis 00:22:13",
+      "zh": "Demis Hassabis 00:22:13"
+    },
+    {
+      "en": "This is something Shane and I, and many others here, have had at the forefront of our minds since before we started DeepMind because we planned for success. In 2010, no one was thinking about AI let alone AGI. But we already knew that if we could make progress with these systems and these ideas, the technology created would be unbelievably transformative. So we were already thinking 20 years ago about what the consequences of that would be, both positive and negative. Of course, the positive direction is amazing science, things like AlphaFold, incredible breakthroughs in health and science, and mathematical and scientific discovery. But we also have to make sure these systems are sort of understandable and controllable.",
+      "zh": "这件事，Shane 和我，还有这里的很多人，早在创办 DeepMind 之前就把它放在心里最重要的位置，因为我们是奔着成功去规划的。2010 年那会儿，没人在想 AI，更别说 AGI 了。但我们当时就已经知道，如果我们能在这些系统和这些想法上取得进展，由此创造出的技术将带来难以置信的变革。所以二十年前我们就已经在思考它会带来什么后果，正面的和负面的都有。当然，正面的方向是了不起的科学，比如 AlphaFold，是健康与科学领域惊人的突破，是数学和科学上的发现。但我们同时也必须确保，这些系统是某种程度上可理解、可控制的。"
+    },
+    {
+      "en": "This will be a whole discussion in itself, but there are many, many ideas that people have such as more stringent eval systems. I think we don’t have good enough evaluations and benchmarks for things like if the system can deceive you. Can it exfiltrate its own code or do other undesirable behaviors? There are also ideas of using AI, not general learning ones but maybe narrow AIs that are specialized for a domain, to help us as the human scientists to analyze and summarize what the more general system is doing. So there’s narrow AI tools. I think that there’s a lot of promise in creating hardened sandboxes or simulations that are hardened with cybersecurity arrangements around the simulation, both to keep the AI in and to keep hackers out. You could experiment a lot more freely within that sandbox domain. There’s many, many other ideas, including the analysis stuff we talked about earlier, where we can analyze and understand what the concepts are that this system is building and what the representations are. So maybe then they’re not so alien to us and we can actually keep track of the kind of knowledge that it’s building.",
+      "zh": "这本身就够展开一整场讨论了，但大家提出的想法非常非常多，比如更严格的评估体系。我觉得我们目前的评估和基准测试还不够好，没法判断系统会不会欺骗你、能不能把自己的代码偷偷传出去，或者做出其他我们不希望看到的行为。还有一种思路是用 AI 来帮忙——不是通用学习型的 AI，而是针对某个领域专门打造的窄 AI，帮助我们这些人类科学家去分析、总结那个更通用的系统在做什么。也就是窄 AI 工具。我认为构建加固的沙箱或仿真环境很有前景：在仿真外围配上网络安全措施，既把 AI 关在里面，也把黑客挡在外面。在这样的沙箱范围内，你就可以放开手脚做更多实验。还有非常非常多的其他想法，包括我们前面聊到的那些分析工作——我们可以分析并理解这个系统正在构建哪些概念、形成了哪些表征。这样它们对我们来说也许就不那么陌生，我们也就真能追踪它积累起来的那类知识。"
+    },
+    {
+      "en": "### Timelines and intelligence explosion",
+      "zh": "### 时间表与智能爆炸"
+    },
+    {
+      "en": "Dwarkesh Patel 00:24:13",
+      "zh": "Dwarkesh Patel 00:24:13"
+    },
+    {
+      "en": "Stepping back a bit, I’m curious what your timelines are. So Shane said his modal outcome is 2028. I think that’s maybe his median. What is yours?",
+      "zh": "往回退一步，我很好奇你的时间表是怎样的。Shane 说他的众数预期是 2028 年，我想那大概也是他的中位数。你的呢？"
+    },
+    {
+      "en": "Demis Hassabis 00:24:21",
+      "zh": "Demis Hassabis 00:24:21"
+    },
+    {
+      "en": "I don’t have prescribed specific numbers to it because I think there’s so many unknowns and uncertainties. Human ingenuity and endeavor comes up with surprises all the time. So that could meaningfully move the timelines. I will say that when we started DeepMind back in 2010, we thought of it as a 20-year project. And I think we’re on track actually, which is kind of amazing for 20-year projects because usually they’re always 20 years away. That’s the joke about whatever, quantum, AI, take your pick. But I think we’re on track. So I wouldn’t be surprised if we had AGI-like systems within the next decade.",
+      "zh": "我没有给出具体数字，因为未知和不确定的因素太多了。人类的聪明才智和努力总能带来意外，这可能实质性地改变时间表。我要说的是，2010 年创办 DeepMind 的时候，我们把它当成一个二十年的项目。而我觉得我们确实走在正轨上——对一个二十年的项目来说这挺神奇的，因为这类项目通常永远都还差二十年。这就是关于量子、AI 之类的那个笑话，随便你挑哪个。但我认为我们进度是对的。所以如果未来十年内出现类 AGI 的系统，我不会感到意外。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:25:02",
+      "zh": "Dwarkesh Patel 00:25:02"
+    },
+    {
+      "en": "Do you buy the model that once you have an AGI, you have a system that basically speeds up further AI research? Maybe not in an overnight sense, but over the course of months and years you would have much faster progress than you would have otherwise had?",
+      "zh": "你认同这样一个模型吗：一旦有了 AGI，你就有了一个能加速后续 AI 研究的系统？也许不是一夜之间的事，但在几个月、几年的尺度上，进展会比原本快得多？"
+    },
+    {
+      "en": "Demis Hassabis 00:25:12",
+      "zh": "Demis Hassabis 00:25:12"
+    },
+    {
+      "en": "I think that’s potentially possible. I think it partly depends on what we, as a society, decide to use the first nascent AGI systems or proto-AGI systems for. Even the current LLMs seem to be pretty good at coding and we have systems like AlphaCode. We also have theorem proving systems. So one could imagine combining these ideas together and making them a lot better. I could imagine these systems being quite good at designing and helping us build future versions of themselves, but we also have to think about the safety implications of that of course.",
+      "zh": "我觉得这是有可能的。部分取决于我们作为一个社会，决定拿最早那批初生的 AGI 系统、或者说原型 AGI 系统去做什么。即便是现在的 LLM，写代码看起来也已经相当不错，我们还有 AlphaCode 这样的系统，也有定理证明系统。所以可以设想把这些思路结合起来，让它们变得强得多。我能想象这些系统会很擅长设计、并帮我们构建自己的下一代版本，当然我们也必须考虑这件事在安全上的影响。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:25:51",
+      "zh": "Dwarkesh Patel 00:25:51"
+    },
+    {
+      "en": "I’m curious what you think about that. I’m not saying this is happening this year, but eventually you’ll be developing a model where you think there’s some chance that it’ll be capable of an intelligence explosion-like dynamic once it’s fully developed. What would have to be true of that model at that point where you’re comfortable continuing the development of the system? Something like, “I’ve seen these specific evals, I’ve understood its internal thinking and its future thinking enough.”",
+      "zh": "我很好奇你怎么看这一点。我不是说今年就会发生，但总有一天，你在开发某个模型时会觉得，它一旦完全成型，就有一定概率触发类似智能爆炸的动态。到那个时候，这个模型必须具备什么条件，你才愿意继续开发下去？比如“我已经看过这些具体的评估，我对它内部的思考方式、以及它接下来会怎么想，已经了解得足够充分了”。"
+    },
+    {
+      "en": "Demis Hassabis 00:26:17",
+      "zh": "Demis Hassabis 00:26:17"
+    },
+    {
+      "en": "We need a lot more understanding of the systems than we do today before I would even be confident of explaining to you what we’d need to tick box there. I think what we’ve got to do in the next few years, in the time before those systems start arriving, is come up with the right evaluations and metrics. Ideally formal proofs, but it’s going to be hard for these types of systems, so at least empirical bounds around what these systems can do. That’s why I think about things like deception as being quite root node traits that you don’t want. If you’re confident that your system is exposing what it actually thinks, then that opens up possibilities of using the system itself to explain aspects of itself to you. The way I think about that is like this. If I were to play a game of chess against Garry Kasparov, which I’ve played in the past, Magnus Carlsen, or the amazing chess players of all time, I wouldn’t be able to come up with a move that they could. But they could explain to me why they came up with that move and I could understand it post hoc, right? That’s the sort of thing one could imagine. One of the capabilities that we could make use of these systems is for them to explain it to us and even maybe get the proofs behind why they’re thinking something, certainly in a mathematical problem.",
+      "zh": "我们对这些系统的理解，得比今天深入得多，我才有信心跟你讲清楚那张清单上要打勾的项目是什么。我认为接下来这几年，在那些系统开始到来之前，我们要做的就是拿出正确的评估方法和指标。最理想的是形式化证明，但对这类系统来说很难，所以至少要有经验性的边界，界定这些系统能做什么。这也是为什么我会把欺骗之类的东西看作你不希望出现的根节点特质。如果你确信系统在如实暴露它真实的想法，那就打开了一种可能：用系统本身来向你解释它自己的某些方面。我是这么想的：假如我和 Garry Kasparov 下一盘棋——我过去和他下过——或者和 Magnus Carlsen，或者历史上任何一位顶尖棋手下，我想不出他们能想到的那步棋。但他们可以向我解释为什么走那一步，而我事后能理解，对吧？这就是可以设想的那种情形。我们可以利用这些系统的一种能力，就是让它们向我们解释，甚至拿到它们为什么这么想的证明，至少在数学问题上是可以的。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:27:42",
+      "zh": "Dwarkesh Patel 00:27:42"
+    },
+    {
+      "en": "Got it. Do you have a sense of what the converse answer would be? So what would have to be true where tomorrow morning you’re like “oh, man, I didn’t anticipate this.” You see some specific observation tomorrow morning that makes you say “we got to stop Gemini 2 training.”",
+      "zh": "明白。那反过来呢，你有概念吗？也就是说，什么情况会让你明天早上一醒来就想“天哪，这我没料到”。明天早上你看到某个具体的观察结果，让你说“我们得停下 Gemini 2 的训练”。"
+    },
+    {
+      "en": "Demis Hassabis 00:27:55",
+      "zh": "Demis Hassabis 00:27:55"
+    },
+    {
+      "en": "I could imagine that. This is where things like the sandbox simulations are important. I would hope we’re experimenting in a safe, secure environment when something very unexpected happens. There’s a new unexpected capability or something that we didn’t want. We explicitly told the system we didn’t want it but then it did and it lied about it. These are the kinds of things where one would want to then dig in carefully. The systems that are around today are not dangerous, in my opinion, but in a few years they might have potential. Then you would ideally pause and really get to the bottom of why it was doing those things before one continued.",
+      "zh": "这我能想象。这正是沙箱仿真之类东西重要的地方。我希望当非常意外的事情发生时，我们是在一个安全、可靠的环境里做实验。比如出现了某种意料之外的新能力，或者出现了我们不想要的东西——我们明确告诉过系统不要这么做，它还是做了，并且就此撒谎。这类情况就需要仔细深挖。在我看来，今天周围的这些系统并不危险，但再过几年它们可能就具备这种潜力了。那时候理想的做法是先暂停，真正搞清楚它为什么会那么做，然后再继续。"
+    },
+    {
+      "en": "### Gemini training",
+      "zh": "### Gemini 的训练"
+    },
+    {
+      "en": "Dwarkesh Patel 00:28:42",
+      "zh": "Dwarkesh Patel 00:28:42"
+    },
+    {
+      "en": "Going back to Gemini, I’m curious what the bottlenecks were in the development. Why not immediately make it one order of magnitude bigger if scaling works?",
+      "zh": "回到 Gemini，我很好奇开发过程中的瓶颈是什么。既然 scaling 有效，为什么不直接把它做大一个数量级？"
+    },
+    {
+      "en": "Demis Hassabis 00:28:52",
+      "zh": "Demis Hassabis 00:28:52"
+    },
+    {
+      "en": "First of all, there are practical limits. How much compute can you actually fit in one data center? You’re also bumping up against very interesting distributed computing kind of challenges. Fortunately, we have some of the best people in the world working on those challenges and cross data center training, all of these kinds of things. There are very interesting hardware challenges and we have our TPUs that we’re building and designing all the time as well as using GPUs. So there’s all of that. Scaling laws also don’t just work by magic. You still need to scale up the hyperparameters, and various innovations are going in all the time with each new scale. It’s not just about repeating the same recipe at each new scale. You have to adjust the recipe and that’s a bit of an art form. You have to sort of get new data points. If you try to extend your predictions and extrapolate them several orders of magnitude out, sometimes they don’t hold anymore. There can be step functions in terms of new capabilities and some things hold, other things don’t. Often you do need those intermediate data points to correct some of your hyperparameter optimization and other things, so that the scaling law continues to be true. So there are various practical limitations to that. One order of magnitude is probably about the maximum that you want to do between each era.",
+      "zh": "首先是有现实的限制。一个数据中心里你到底能塞进多少算力？你还会撞上一些非常有意思的分布式计算难题。幸运的是，全世界最顶尖的一批人正在为我们攻克这些难题，还有跨数据中心训练等等这一类问题。硬件上的挑战也很有意思，我们一直在自研自造 TPU，同时也在用 GPU。这些都是限制。另外，Scaling Law 也不是靠魔法生效的。你仍然需要调整超参数，每上一个新的规模量级，都会有各种创新持续加进来。并不是在每个新规模上重复同一套配方就行，你得改配方，这有点像一门手艺。你必须拿到新的数据点。如果你把预测往外推、外推好几个数量级，有时候它就不成立了。新能力上可能出现阶跃式的变化，有些规律还成立，有些就不成立了。往往你确实需要那些中间的数据点，来修正超参数优化之类的东西，好让 Scaling Law 继续成立。所以这里有各种现实的限制。一个数量级，大概就是每一代之间你想跨越的上限了。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:30:23",
+      "zh": "Dwarkesh Patel 00:30:23"
+    },
+    {
+      "en": "That’s so fascinating. In the GPT-4 technical report, they say that they were able to predict the training loss with a model with tens of thousands of times less compute than GPT-4. They could see the curve. But the point you’re making is that the actual capabilities that loss implies may not be so.",
+      "zh": "太有意思了。GPT-4 的技术报告里说，他们用比 GPT-4 少几万倍算力的模型，就能预测出训练损失。他们能看到那条曲线。但你的意思是，这个损失所隐含的实际能力，未必真的对得上。"
+    },
+    {
+      "en": "Demis Hassabis 00:30:39",
+      "zh": "Demis Hassabis 00:30:39"
+    },
+    {
+      "en": "Yeah, the downstream capabilities sometimes don’t follow. You can often predict the core metrics like training loss or something like that, but then it doesn’t actually translate into MMLU, or math, or some other actual capability that you care about. They’re not necessarily linear all the time. There are non-linear effects there.",
+      "zh": "对，下游能力有时候跟不上。像训练损失这类核心指标你往往能预测出来，但它并不一定能转化成 MMLU、数学，或者其他你真正在意的实际能力。它们不一定始终是线性的，这里面有非线性效应。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:30:57",
+      "zh": "Dwarkesh Patel 00:30:57"
+    },
+    {
+      "en": "What was the biggest surprise to you during the development of Gemini in terms of something like this happening?",
+      "zh": "在 Gemini 的开发过程中，这类情况里最让你意外的是什么？"
+    },
+    {
+      "en": "Demis Hassabis 00:31:02",
+      "zh": "Demis Hassabis 00:31:02"
+    },
+    {
+      "en": "I wouldn’t say there was one big surprise. It was very interesting trying to train things at that size and learning about all sorts of things from an organizational standpoint, like how to babysit such a system and to track it. There’s also things like getting a better understanding of the metrics you’re optimizing versus the final capabilities that you want. I would say that’s still not a perfectly understood mapping, but it’s an interesting one that we’re getting better and better at.",
+      "zh": "我不会说有什么特别大的意外。在那个规模上做训练本身就很有意思，从组织管理的角度能学到各种东西，比如怎么\"照看\"这样一个系统、怎么追踪它的状态。还有比如，你优化的那些指标和你最终想要的能力之间到底是什么关系，这一点也需要更好地理解。我觉得这个映射关系至今还没被完全搞清楚，但它很有意思，我们也越来越擅长了。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:31:32",
+      "zh": "Dwarkesh Patel 00:31:32"
+    },
+    {
+      "en": "There’s a perception that maybe other labs are more compute-efficient than DeepMind has been with Gemini. I don’t know what you make of that perception.",
+      "zh": "有一种看法是，其他实验室在算力使用效率上可能比 DeepMind 做 Gemini 时更高。不知道你怎么看这种说法。"
+    },
+    {
+      "en": "Demis Hassabis 00:31:40",
+      "zh": "Demis Hassabis 00:31:40"
+    },
+    {
+      "en": "I don’t think that’s the case. I think that actually Gemini 1 used roughly the same amount of compute, maybe slightly more, than what was rumored for GPT-4. I don’t know exactly what was used but I think it was in the same ballpark. I think we’re very efficient with our compute and we use our compute for many things. One is not just the scaling but, going back to earlier, more innovations and ideas. A new innovation, a new invention, is only useful if it can also scale. So you need quite a lot of compute to do new invention because you’ve got to test many things, at least some reasonable scale, and make sure that they work at that scale. Also, some new ideas may not work at a toy scale but do work at a larger scale. In fact, those are the more valuable ones. So if you think about that exploration process, you need quite a lot of compute to be able to do that. The good news is we’re pretty lucky at Google. I think this year we’re going to have the most compute by far of any sort of research lab. We hope to make very efficient and good use of that in terms of both scaling and the capability of our systems and also new inventions.",
+      "zh": "我不认为是这样。实际上 Gemini 1 用的算力大致和外界传闻中 GPT-4 的用量相当，可能还略多一点。我不知道确切数字，但我觉得是同一个量级。我认为我们的算力使用效率很高，而且我们把算力用在很多事情上。一方面当然是 scaling，另一方面回到前面说的，还有更多的创新和想法。一项新创新、新发明，只有在它同样能 scale 的前提下才有用。所以做新发明需要相当多的算力，因为你得测试很多东西，至少要在一个合理的规模上测试，确认它们在那个规模下确实有效。另外，有些新想法在小规模的玩具环境里跑不通，但在更大规模上却行得通——事实上，这类想法才是更有价值的。所以你想想这个探索过程，就知道它需要相当多的算力。好消息是，我们在 Google 挺幸运的。我想今年我们的算力会远超任何一家研究机构。我们希望能高效地用好这些算力，既用于扩展规模、提升系统能力，也用于新的发明。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:32:51",
+      "zh": "Dwarkesh Patel 00:32:51"
+    },
+    {
+      "en": "What’s been the biggest surprise to you, if you go back to yourself in 2010 when you were starting DeepMind, in terms of what AI progress has looked like? Did you anticipate back then that it would, in some large sense, amount to spending billions of dollars into these models? Or did you have a different sense of what it would look like?",
+      "zh": "如果回到 2010 年你刚创办 DeepMind 的时候，就 AI 进展的实际样貌而言，最让你意外的是什么？你当时预想过，它在很大程度上会变成往这些模型里砸几十亿美元吗？还是说你当时设想的是另一种图景？"
+    },
+    {
+      "en": "Demis Hassabis 00:33:06",
+      "zh": "Demis Hassabis 00:33:06"
+    },
+    {
+      "en": "We thought that actually, and I know you’ve interviewed my colleague Shane. He always thought in terms of compute curves and comparing it roughly to the brain, how many neurons and synapses there are very loosely. Interestingly, we’re actually in that kind of regime now with roughly the right order of magnitude of number of synapses in the brain and the sort of compute that we have. But I think more fundamentally, we always thought that we bet on generality and learning. So those were always at the core of any technique we would use. That’s why we triangulated on reinforcement learning, and search, and deep learning as three types of algorithms that would scale, be very general, and not require a lot of handcrafted human priors. We thought that was the sort of failure mode of the efforts to build AI in the 90s in places like MIT. There were very logic-based systems, expert systems, and masses of hand-coded, handcrafted human information going into them that turned out to be wrong or too rigid. So we wanted to move away from that and I think we spotted that trend early. Obviously, we used games as our proving ground and we did very well with that. I think all of that was very successful and maybe inspired others. AlphaGo, I think, was a big moment for inspiring many others to think “oh, actually, these systems are ready to scale.” Of course then, with the advent of transformers, invented by our colleagues at Google Research and Brain, that was the type of deep learning that allowed us to ingest masses of amounts of information. That has really turbocharged where we are today. So I think that’s all part of the same lineage. We couldn’t have predicted every twist and turn there, but I think the general direction we were going in was the right one.",
+      "zh": "其实我们当时就是这么想的。我知道你采访过我的同事 Shane。他一直是用算力曲线来思考问题的，粗略地拿它和大脑对比——大脑有多少神经元、多少突触，非常粗略地比。有意思的是，我们现在真的进入了那个区间：突触数量的量级和我们拥有的算力，大致对得上。但更根本地说，我们一直押注的是通用性和学习。这两点始终是我们所用任何技术的核心。这也是为什么我们最终锁定了强化学习、搜索和深度学习这三类算法：它们能 scale，足够通用，而且不需要大量人工设计的先验知识。我们认为，90 年代 MIT 那些地方构建 AI 的努力，失败就失败在这里。那些系统高度依赖逻辑，是专家系统，里面塞满了手工编码、人工构造的人类知识，结果证明这些知识要么是错的，要么太僵化。所以我们想摆脱那条路，我觉得我们很早就看出了这个趋势。当然，我们用游戏作为试验场，而且做得很成功。我认为这一切都很成功，也许还启发了其他人。AlphaGo 我觉得是个重要时刻，它让很多人开始意识到：\"哦，原来这些系统已经可以 scale 了。\"再往后，随着 Transformer 的出现——那是我们 Google Research 和 Brain 的同事发明的——这种深度学习架构让我们能够吞下海量信息。这才真正给我们今天的局面装上了涡轮增压。所以我觉得这都是同一条脉络。我们不可能预测到其中的每一个转折，但我认为我们当时选的大方向是对的。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:34:57",
+      "zh": "Dwarkesh Patel 00:34:57"
+    },
+    {
+      "en": "It’s fascinating if you read your old papers or Shane’s old papers. In Shane’s thesis in 2009, he said “well, the way we would test for AI is, can you compress Wikipedia?” And that’s literally, the loss function for LLMs. Or in your own paper in 2016 before transformers, you were comparing neuroscience and AI and you said attention is what is needed.",
+      "zh": "读你或者 Shane 早年的论文特别有意思。Shane 在 2009 年的博士论文里说：\"我们检验 AI 的方法就是，你能不能压缩维基百科？\"而这恰恰就是 LLM 的损失函数。或者你自己 2016 年那篇论文，在 Transformer 出现之前，你在比较神经科学和 AI，说注意力机制正是所需要的东西。"
+    },
+    {
+      "en": "Demis Hassabis 00:35:16",
+      "zh": "Demis Hassabis 00:35:16"
+    },
+    {
+      "en": "Exactly. So we had these things called out and we had some early attention papers, but they weren’t as elegant as transformers in the end, neural Turing machines and things like this. Transformers were the nicer and more general architecture of that.",
+      "zh": "没错。这些方向我们当时都点出来了，也有一些早期的注意力相关论文，只是最终都不如 Transformer 那么优雅，比如神经图灵机之类的东西。Transformer 是这条路上更好、更通用的架构。"
+    },
+    {
+      "en": "### Governance of superhuman AIs",
+      "zh": "### 超人类 AI 的治理"
+    },
+    {
+      "en": "Dwarkesh Patel 00:35:30",
+      "zh": "Dwarkesh Patel 00:35:30"
+    },
+    {
+      "en": "When you extrapolate all this out forward and you think about superhuman intelligence, what does that landscape look like to you? Is it still controlled by a private company? What should the governance of that look like concretely?",
+      "zh": "把这一切往前外推，想到超人类智能的时候，你眼中的图景是什么样的？它还会由一家私营公司掌控吗？具体来说，它的治理应该是什么样子？"
+    },
+    {
+      "en": "Demis Hassabis 00:35:45",
+      "zh": "Demis Hassabis 00:35:45"
+    },
+    {
+      "en": "I think that this is so consequential, this technology. I think it’s much bigger than any one company or even industry in general. I think it has to be a big collaboration with many stakeholders from civil society, academia, government, etc. The good news is that with the popularity of the recent chatbot systems, I think that has woken up many of these other parts of society to the fact that this is coming and what it will be like to interact with these systems. And that’s great. It’s opened up lots of doors for very good conversations. An example of that was the safety summit the UK hosted a few months ago, which I thought was a big success in getting this international dialogue going. I think the whole of society needs to be involved in deciding what we want to deploy these models for? How do we want to use them and what do we not want to use them for? I think we’ve got to try and get some international consensus around that and also make sure that these systems benefit everyone, for the good of society in general. That’s why I push so hard for things like AI for science. I hope that with things like our spin-out, Isomorphic, we’re going to start curing terrible diseases with AI, accelerate drug discovery, tackle climate change, and do other amazing things. There are big challenges that face humanity, massive challenges. I’m actually optimistic we can solve them because we’ve got this incredibly powerful tool of AI coming down the line that we can apply to help us solve many of these problems. Ideally, we would have a big consensus around that and a big discussion at sort of the UN level if possible.",
+      "zh": "我觉得这项技术的影响太重大了，远远超出任何一家公司、甚至整个行业的范畴。我认为它必须是一场大规模协作，让公民社会、学术界、政府等多方利益相关者都参与进来。好消息是，最近这些聊天机器人系统的流行，让社会上很多其他群体意识到这件事正在到来，也意识到跟这些系统打交道会是什么感觉。这很好，它为很多高质量的对话打开了大门。一个例子就是几个月前英国主办的安全峰会，我认为它在推动国际对话方面非常成功。我觉得整个社会都需要参与决定：我们希望把这些模型用在什么地方？我们想怎么用它们，又不想用它们做什么？我认为我们得努力就此达成某种国际共识，同时确保这些系统惠及每一个人，服务于整个社会的福祉。这也是我为什么这么用力地推动\"AI for science\"这类事情。我希望通过像我们拆分出来的 Isomorphic 这样的公司，我们能开始用 AI 攻克那些可怕的疾病、加速药物发现、应对气候变化，以及其他了不起的事情。人类面临着巨大的挑战，极其严峻的挑战。我其实挺乐观的，觉得我们能解决它们，因为 AI 这个强大得难以置信的工具正在到来，我们可以用它来帮助解决其中很多问题。理想情况下，我们能围绕这些形成广泛共识，如果可能的话，在联合国层面展开一场大讨论。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:37:25",
+      "zh": "Dwarkesh Patel 00:37:25"
+    },
+    {
+      "en": "One interesting thing is if you look at these systems and chat with them, they’re immensely powerful and intelligent. But it’s interesting the extent to which they haven’t automated large sections of the economy yet. Whereas if five years ago I showed you Gemini, you’d be like “wow, this is totally coming for a lot of things.” So how do you account for that? What’s going on that it hasn’t had the broader impact yet?",
+      "zh": "有个有意思的现象：你看这些系统、跟它们聊天，会发现它们极其强大、极其聪明。但耐人寻味的是，它们至今还没有自动化掉经济中的大片领域。可要是五年前我把 Gemini 拿给你看，你会说\"哇，这东西显然要颠覆一大堆事情了\"。你怎么解释这个落差？为什么它还没产生更广泛的影响？"
+    },
+    {
+      "en": "Demis Hassabis 00:37:48",
+      "zh": "Demis Hassabis 00:37:48"
+    },
+    {
+      "en": "I think that just shows we’re still at the beginning of this new era. I think there are some interesting use cases where you can use these chatbot systems to summarize stuff for you and do some simple writing, maybe more boilerplate-type writing. But that’s only a small part of what we all do every day. I think for more general use cases we still need new capabilities, things like planning and search but also things like personalization and episodic memory. That’s not just long context windows, but actually remembering what we spoke about 100 conversations ago. I’m really looking forward to things like recommendation systems that help me find better, more enriching material, whether that’s books or films or music and so on. I would use that type of system every day. So I think we’re just scratching the surface of what these AI assistants could actually do for us in our general, everyday lives and also in our work context as well. I think they’re not reliable yet enough to do things like science with them. But I think one day, once we fix factuality and grounding and other things, I think they could end up becoming the world’s best research assistant for you as a scientist or as a clinician.",
+      "zh": "我觉得这恰恰说明我们还处在这个新时代的开端。目前确实有一些不错的用例，你可以让这些聊天机器人帮你做总结、写点简单的东西，可能是那种比较模板化的写作。但这只占我们每天所做事情的一小部分。我认为要覆盖更通用的场景，我们还需要新的能力，比如规划和搜索，还有个性化和情景记忆。这不只是长上下文窗口的问题，而是真正记得我们一百轮对话之前聊过什么。我特别期待那样的推荐系统，能帮我找到更好、更能滋养人的内容，不管是书、电影还是音乐等等。那种系统我会每天都用。所以我觉得，无论在日常生活中还是在工作场景里，这些 AI 助手能为我们做的事情，我们现在只是刚刚触及表面。我认为它们还不够可靠，还不足以用来做科研。但我想总有一天，等我们解决了事实准确性、grounding 等问题之后，它们可能会成为世界上最好的研究助理——无论你是科学家还是临床医生。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:39:12",
+      "zh": "Dwarkesh Patel 00:39:12"
+    },
+    {
+      "en": "I want to ask about memory. You had this fascinating paper in 2007 where you talked about the links between memory and imagination and how they, in some sense, are very similar. People often claim that these models are just memorizing. How do you think about that claim? Is memorization all you need because in some deep sense, that’s compression? What’s your intuition here?",
+      "zh": "我想聊聊记忆。你在 2007 年有一篇很有意思的论文，谈到记忆与想象之间的联系，以及它们在某种意义上非常相似。人们常说这些模型只是在死记硬背。你怎么看这种说法？是不是只要有记忆就够了，因为从某种深层意义上说，记忆就是压缩？你的直觉是什么？"
+    },
+    {
+      "en": "Demis Hassabis 00:39:34",
+      "zh": "Demis Hassabis 00:39:34"
+    },
+    {
+      "en": "At the limit, one maybe could try and memorize everything but it wouldn’t generalize out of your distribution. The early criticisms of these early systems were that they were just regurgitating and memorizing. I think clearly in the Gemini, GPT-4 type era, they are definitely generalizing to new constructs. Actually my thesis, and that paper particularly that started that area of imagination in neuroscience, was showing that first of all memory, at least human memory, is a reconstructive process. It’s not a videotape. We sort of put it together back from components that seem familiar to us, the ensemble. That’s what made me think that imagination might be the same thing. Except in this case you’re using the same semantic components, but now you’re putting it together in a way that your brain thinks is novel, for a particular purpose like planning. I do think that that kind of idea is still probably missing from our current systems, pulling together different parts of your world model to simulate something new that then helps with your planning, which is what I would call imagination.",
+      "zh": "在极限情况下，人或许可以尝试把一切都记下来，但那样就无法泛化到分布之外。早期对这些系统的批评就是说它们只是在照搬和背诵。我认为到了 Gemini、GPT-4 这个时代，它们显然已经能泛化到全新的构造上。其实我的博士论文，尤其是那篇开创了神经科学中想象力研究领域的论文，首先证明了一点：记忆——至少人类的记忆——是一个重构的过程，不是一盘录像带。我们是从那些看起来熟悉的组件中，把整体重新拼合起来的。正是这一点让我想到，想象可能是同一回事。区别在于，你用的是同样的语义组件，但这次是以一种大脑认为是新颖的方式把它们组合起来，服务于某个特定目的，比如规划。我确实认为，这类想法在我们当前的系统中大概还是缺失的：把你世界模型的不同部分拉到一起，模拟出某种新东西，进而帮助你做规划——这就是我所说的想象。"
+    },
+    {
+      "en": "### Safety, open source, and security of weights",
+      "zh": "### 安全、开源与权重保护"
+    },
+    {
+      "en": "Dwarkesh Patel 00:40:42",
+      "zh": "Dwarkesh Patel 00:40:42"
+    },
+    {
+      "en": "For sure. Now you guys have the best models in the world with the Gemini models. Do you plan on putting out some sort of framework like the other two major AI labs have? Something like “once we see these specific capabilities, unless we have these specific safeguards, we’re not going to continue development or we’re not going to ship the product out.”",
+      "zh": "确实如此。现在你们凭借 Gemini 系列拥有了世界上最好的模型。你们打算像另外两家主要 AI 实验室那样，推出某种框架吗？类似\"一旦我们看到这些特定能力出现，除非具备这些特定的防护措施，否则我们不会继续开发，或者不会把产品发布出去\"。"
+    },
+    {
+      "en": "Demis Hassabis 00:41:02",
+      "zh": "Demis Hassabis 00:41:02"
+    },
+    {
+      "en": "Yes, we already have lots of internal checks and balances but we’re going to start publishing. Actually, watch this space. We’re working on a whole bunch of blog posts and technical papers that we’ll be putting out in the next few months along similar lines of things like responsible scaling laws and so on. We have those implicitly internally in various safety councils that people like Shane chair and so on. But it’s time for us to talk about that more publicly I think. So we’ll be doing that throughout the course of the year.",
+      "zh": "是的，我们内部已经有很多制衡机制，但我们准备开始对外公布。其实，敬请关注。我们正在撰写一系列博客文章和技术论文，未来几个月就会陆续发布，内容围绕负责任扩展法则（responsible scaling laws）之类的主题。这些东西我们内部其实一直隐性地存在，比如由 Shane 等人主持的各类安全委员会。但我认为，是时候更公开地谈论这些了。所以今年我们会持续做这件事。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:41:33",
+      "zh": "Dwarkesh Patel 00:41:33"
+    },
+    {
+      "en": "That’s great to hear. Another thing I’m curious about is, there’s not only the risk of the deployed model being something that people can use to do bad things, but there’s also rogue actors, foreign agents, and so forth, being able to steal the weights and then fine-tune them to do crazy things. How do you think about securing the weights to make sure something like this doesn’t happen, making sure a very key group of people has access to them?",
+      "zh": "听到这个太好了。我好奇的另一件事是：风险不只在于部署出去的模型可能被人拿去做坏事，还在于一些不法之徒、外国特工之类的人可能窃取权重，然后微调它们去干疯狂的事。你们怎么考虑权重的安全防护，确保这类事情不会发生，确保只有一个非常关键的小群体能接触到它们？"
+    },
+    {
+      "en": "Demis Hassabis 00:41:57",
+      "zh": "Demis Hassabis 00:41:57"
+    },
+    {
+      "en": "It’s interesting. First of all, there’s two parts. One is security, one is open source, which maybe we can discuss. The security is super key just as normal cybersecurity type things. I think we’re lucky at Google DeepMind. We’re behind Google’s firewall and cloud protection which I think is best in class in the world corporately. So we already have that protection. Behind that, we have specific DeepMind protections within our code base. It’s sort of a double layer of protection. So I feel pretty good about that. You can never be complacent on that but I feel it’s already the best in the world in terms of cyber defenses. We’ve got to carry on improving that and again, things like the hardened sandboxes could be a way of doing that as well. Maybe there are even specifically secure data centers or hardware solutions to this too that we’re thinking about. I think that maybe in the next three, four, five years, we would also want air gaps and various other things that are known in the security community. So I think that’s key and I think all frontier labs should be doing that because otherwise for rogue nation-states and other dangerous actors, there would obviously be a lot of incentive for them to steal things like the weights. Of course, open source is another interesting question. We’re huge proponents of open source and open science. We’ve published thousands of papers, things like AlphaFold and transformers and AlphaGo. All of these things we put out there into the world, published and open source, most recently GraphCast, our weather prediction system. But when it comes to the general-purpose foundational technology, I think the question I would have for open source proponents is, how does one stop bad actors, individuals or up to rogue states, taking those same open source systems and repurposing them for harmful ends? We have to answer that question. I don’t know what the answer is to that, but I haven’t heard a compelling, clear answer to that from proponents of just open sourcing everything. So I think there has to be some balance there. Obviously, it’s a complex question of what that is.",
+      "zh": "这个问题很有意思。首先要分成两部分：一是安全防护，二是开源，后者我们可以再讨论。安全防护极其关键，就跟常规的网络安全一样。我觉得我们在 Google DeepMind 很幸运，我们处在 Google 的防火墙和云防护之后，而我认为这在企业界是世界顶尖水平。所以我们已经有了这层保护。在此之下，DeepMind 在自己的代码库里还有专门的防护措施，算是双层保护。所以我对这一点相当放心。当然在这件事上永远不能自满，但我觉得就网络防御而言，我们已经是世界上最好的了。我们必须继续改进，同样，加固沙箱之类的做法也可以是一种手段。也许还会有专门的安全数据中心，或者针对这个问题的硬件方案，这些我们都在考虑。我想在未来三到五年，我们还会需要物理隔离（air gap）以及安全圈里熟知的各种其他措施。所以我认为这是关键，而且所有前沿实验室都应该这么做，否则对于那些流氓国家和其他危险行为者来说，窃取权重这类东西显然会有巨大的诱惑。当然，开源是另一个有意思的问题。我们是开源和开放科学的坚定支持者。我们发表了数千篇论文，AlphaFold、Transformer、AlphaGo 等等，所有这些都公开发表、开源，向全世界开放，最近的例子是我们的天气预测系统 GraphCast。但涉及通用的基础性技术时，我想反问开源支持者一个问题：如何阻止坏人——从个人到流氓国家——把这些同样的开源系统拿去改作有害用途？我们必须回答这个问题。我不知道答案是什么，但我还没从那些主张一切都要开源的人那里听到一个有说服力、清晰的答案。所以我认为这里必须有某种平衡。至于具体是什么，显然是个复杂的问题。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:44:18",
+      "zh": "Dwarkesh Patel 00:44:18"
+    },
+    {
+      "en": "I feel like tech doesn’t get the credit it deserves for funding hundreds of billions of dollars’ worth of R&D, obviously you have DeepMind with systems like AlphaFold and so on. When we talk about securing the weights, as we said maybe right now it’s not something that is going to cause the end of the world or anything, but as these systems get better and better, there’s the worry that a foreign agent or something gets access to them. Presumably right now there’s dozens to hundreds of researchers who have access to the weights. What’s a plan for getting the weights in a situation room where if you need to access them it’s some extremely strenuous process and no individual can really take them out?",
+      "zh": "我觉得科技行业在资助数千亿美元规模的研发这件事上，没有得到应有的认可——你们 DeepMind 就有 AlphaFold 这样的系统。说到权重保护，正如我们刚才说的，眼下这或许还不至于导致世界末日之类的事情，但随着这些系统越来越强，就会担心外国特工之类的人拿到它们。目前大概有几十到几百名研究人员能接触到权重吧。有没有什么计划，把权重放进一个\"作战室\"式的环境里，让访问它需要经过极其繁琐的流程，任何单个个体都无法真正把它带走？"
+    },
+    {
+      "en": "Demis Hassabis 00:44:54",
+      "zh": "Demis Hassabis 00:44:54"
+    },
+    {
+      "en": "One has to balance that with allowing for collaboration and speed of progress. Another interesting thing is that of course you want brilliant independent researchers from academia or things like the UK AI Safety Institute and the US one to be able to red team these systems. So one has to expose them to a certain extent, although that’s not necessarily the weights. We have a lot of processes in place about making sure that only if you need them, those people who need access have access. Right now, I think we’re still in the early days of those kinds of systems being at risk. As these systems become more powerful and more general and more capable, I think one has to look at the access question.",
+      "zh": "这必须与协作的便利性和进展速度之间取得平衡。另一件有意思的事是，你当然希望来自学术界、或者英国 AI 安全研究所和美国对应机构的那些杰出的独立研究者能够对这些系统做红队测试。所以必须在一定程度上向他们开放，尽管这不一定是开放权重。我们有很多流程来确保：只有确实需要的人，才能拿到访问权限。就目前而言，我认为这类系统面临的风险还处于早期阶段。随着这些系统变得更强大、更通用、更有能力，我认为就必须重新审视访问权限的问题。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:45:42",
+      "zh": "Dwarkesh Patel 00:45:42"
+    },
+    {
+      "en": "Some of these other labs have specialized in different things relative to safety, Anthropic for example with interpretability. Do you have some sense of where you guys might have an edge? Now that you have the frontier model, where are you guys going to be able to put out the best frontier research on safety?",
+      "zh": "其他一些实验室在安全的不同方向上各有专长，比如 Anthropic 的可解释性。你们对自己可能在哪个方向上有优势有概念吗？既然你们现在拥有前沿模型，你们能在安全的哪个领域做出最好的前沿研究？"
+    },
+    {
+      "en": "Demis Hassabis 00:45:59",
+      "zh": "Demis Hassabis 00:45:59"
+    },
+    {
+      "en": "I think we helped pioneer RLHF and other things like that which can obviously be used for performance but also for safety. I think that a lot of the self-play ideas and these kinds of things could also be used to auto-test a lot of the boundary conditions that you have with the new systems. Part of the issue is that with these very general systems, there’s so much surface area to cover about how these systems behave. So I think we are going to need some automated testing. Again, with things like simulations and games, very realistic virtual environments, I think we have a long history of using those kinds of systems and making use of them for building AI algorithms. I think we can leverage all of that history. And then around Google, we’re very lucky to have some of the world’s best cybersecurity experts, hardware designers. I think we can bring that to bear for security and safety as well.",
+      "zh": "我认为我们参与开创了 RLHF 等技术，这些显然既能用于提升性能，也能用于安全。我觉得很多自我博弈的思路以及类似方法，也可以用来自动测试新系统的各种边界条件。问题的一部分在于，这些系统非常通用，它们的行为方式需要覆盖的面太大了。所以我认为我们需要一些自动化测试。同样，借助模拟和游戏、非常逼真的虚拟环境——我们在使用这类系统、并用它们来构建 AI 算法方面有很长的历史。我认为我们可以充分利用这些积累。另外在 Google 内部，我们很幸运拥有世界上最好的一些网络安全专家和硬件设计师。我想我们也能把这些力量用在安全防护和安全研究上。"
+    },
+    {
+      "en": "### Multimodal and further progress",
+      "zh": "### 多模态与后续进展"
+    },
+    {
+      "en": "Dwarkesh Patel 00:47:00",
+      "zh": "Dwarkesh Patel 00:47:00"
+    },
+    {
+      "en": "Let’s talk about Gemini. So now you guys have the best model in the world. I’m curious. The default way to interact with these systems has been through chat so far. Now that we have multimodal and all these new capabilities, how do you anticipate that changing? Do you think that’ll still be the case?",
+      "zh": "我们来聊聊 Gemini。现在你们拥有世界上最好的模型。我很好奇：到目前为止，与这些系统交互的默认方式一直是聊天。现在我们有了多模态和各种新能力，你预计这会怎么变化？你觉得聊天还会是主要方式吗？"
+    },
+    {
+      "en": "Demis Hassabis 00:47:17",
+      "zh": "Demis Hassabis 00:47:17"
+    },
+    {
+      "en": "I think we’re just at the beginning of actually understanding how exciting that might be to interact with a full multimodal model system. It’ll be quite different from what we’re used to today with the chatbots. I think the next versions of this over the next year, 18 months, we’ll maybe have some contextual understanding of the environment around you through a camera or a phone or some glasses. I could imagine that as the next step. And then I think we’ll start becoming more fluid in understanding “let’s sample from a video, let’s use voice.” Maybe even eventually things like touch and if you think about robotics, other types of sensors. So I think the world’s about to become very exciting in the next few years as we start getting used to the idea of what true multimodality means.",
+      "zh": "我觉得，我们才刚刚开始体会到，与一个完整的多模态模型系统交互会有多令人兴奋。那会和我们今天习惯的聊天机器人很不一样。我想在未来一年到一年半里，这类系统的下一批版本，也许能通过摄像头、手机或者眼镜，对你周围的环境有一些情境理解。我可以想象这是下一步。再往后，我觉得我们在\"从视频里采样\"\"用语音\"这些事情上会变得更自如。也许最终还会涉及触觉之类的东西——如果考虑到机器人，还会有其他类型的传感器。所以我认为，随着我们开始习惯真正的多模态意味着什么，未来几年这个世界会变得非常令人兴奋。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:48:13",
+      "zh": "Dwarkesh Patel 00:48:13"
+    },
+    {
+      "en": "On the robotics subject, when he was on the podcast Ilya said that the reason OpenAI gave up on robotics was because they didn’t have enough data in that domain, at least at the time they were pursuing it. You guys have put out different things like Robo-Transformer and other things. Do you think that’s still a bottleneck for robotics progress, or will we see progress in the world of atoms as well as the world of bits?",
+      "zh": "说到机器人，Ilya 上次来播客时说，OpenAI 之所以放弃机器人方向，是因为他们在那个领域没有足够的数据，至少在他们做这件事的那个时期是这样。你们发布过 Robo-Transformer 之类的不同成果。你觉得数据仍然是机器人进展的瓶颈吗？还是说，我们在原子世界里也能像在比特世界里一样看到进步？"
+    },
+    {
+      "en": "Demis Hassabis 00:48:30",
+      "zh": "Demis Hassabis 00:48:30"
+    },
+    {
+      "en": "We’re very excited about our progress with things like Gato and RT-2. We’ve always liked robotics and we’ve had amazing research in that. We still have that going now because we like the fact that it’s a data-poor regime. That pushes us in very interesting research directions that we think are going to be useful anyway: sampling efficiency and data efficiency in general, transfer learning, learning from simulation and transferring that to reality, sim-to-real. All of these are very interesting general challenges that we would like to solve. The control problem. So, we’ve always pushed hard on that. I think Ilya is right. It is more challenging because of the data problem. But I think we’re starting to see the beginnings of these large models being transferable to the robotics regime. They can learn in the general domain, language domain and other things, and then just treat tokens like Gato as any type of token. The token could be an action, it could be a word, it could be part of an image, a pixel, or whatever it is. That’s what I think true multimodality is. To begin with, it’s harder to train a system like that than a straightforward language system. But going back to our early conversation on transfer learning, you start seeing that with a true multimodal system, the other modalities benefit some different modalities. You get better at language because you now understand a little bit about video. So I do think it’s harder to get going, but ultimately we’ll have a more general, more capable system like that.",
+      "zh": "我们对 Gato、RT-2 这类工作的进展非常兴奋。我们一直很喜欢机器人，也在这方面做过很出色的研究，现在仍在继续，因为我们恰恰喜欢它是一个数据稀缺的领域。这会把我们推向一些非常有意思的研究方向，而且我们认为这些方向无论如何都会有用：采样效率和整体的数据效率、迁移学习、在仿真中学习再迁移到现实，也就是 sim-to-real。这些都是我们想解决的、非常有意思的通用挑战，还有控制问题。所以我们一直在这上面用力。我觉得 Ilya 说得对，因为数据问题，它确实更难。但我认为我们已经开始看到，这些大模型能够迁移到机器人领域的苗头。它们可以先在通用领域、语言领域等等地方学习，然后像 Gato 那样，把 token 当作任意类型的 token 来处理。一个 token 可以是一个动作，可以是一个词，可以是图像的一部分、一个像素，或者别的什么。这才是我心目中真正的多模态。一开始，训练这样一个系统比训练一个单纯的语言系统更难。但回到我们前面聊过的迁移学习，你会开始看到，在一个真正的多模态系统里，某些模态会让另一些模态受益。因为你现在对视频有了一点理解，你的语言能力也会变好。所以我确实认为它起步更难，但最终我们会得到一个更通用、能力更强的系统。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:50:10",
+      "zh": "Dwarkesh Patel 00:50:10"
+    },
+    {
+      "en": "What ever happened to Gato? That was super fascinating that you could have it play games and also do video and also do text.",
+      "zh": "Gato 后来怎么样了？那个特别有意思，同一个模型既能玩游戏，又能处理视频，还能处理文本。"
+    },
+    {
+      "en": "Demis Hassabis 00:50:15",
+      "zh": "Demis Hassabis 00:50:15"
+    },
+    {
+      "en": "We’re still working on those kinds of systems, but you can imagine we’re trying to build those ideas into our future generations of Gemini to be able to do all of those things. Robotics, transformers, and things like that, you can think of them as follow-ups to that.",
+      "zh": "我们还在做这类系统，不过你可以理解为，我们正试着把这些想法融入未来几代 Gemini，让它能做所有这些事情。机器人、transformer 之类的工作，你可以把它们看作那条路线的后续。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:50:33",
+      "zh": "Dwarkesh Patel 00:50:33"
+    },
+    {
+      "en": "Will we see asymmetric progress in the domains in which the self-play kinds of things you’re talking about will be especially powerful? So math and code. Recently, you have these papers out about this. You can use these things to do really cool, novel things. Will they be superhuman coders, but in other ways they might still be worse than humans? How do you think about that?",
+      "zh": "在你说的自我博弈（self-play）这类方法特别强大的领域，我们会不会看到不均衡的进展？比如数学和代码。最近你们发了相关论文，可以用这些方法做出很酷、很新颖的东西。它们会不会成为超越人类的程序员，但在别的方面仍然不如人类？你怎么看这件事？"
+    },
+    {
+      "en": "Demis Hassabis 00:50:52",
+      "zh": "Demis Hassabis 00:50:52"
+    },
+    {
+      "en": "I think that we’re making great progress with math and things like theorem proving and coding. But it’s still interesting if one looks at creativity in general, and scientific endeavor in general. I think we’re getting to the stage where our systems could help the best human scientists make their breakthroughs quicker, almost triage the search space in some ways. Perhaps find a solution like AlphaFold does with a protein structure. They’re not at the level where they can create the hypothesis themselves or ask the right question. As any top scientist will tell you, the hardest part of science is actually asking the right question. It’s boiling down that space to the critical question we should go after and then formulating the problem in the right way to attack it. That’s not something our systems really have any idea how to do, but they are suitable for searching large combinatorial spaces if one can specify the problem with a clear objective function. So that’s very useful already for many of the problems we deal with today, but not the most high-level creative problems.",
+      "zh": "我觉得我们在数学、定理证明和编程这些事情上进展很好。但如果从更一般的创造力、更一般的科学探索来看，情况仍然很有意思。我认为我们正在走到这样一个阶段：我们的系统可以帮助最优秀的人类科学家更快取得突破，某种程度上像是对搜索空间做初筛分诊，也许能像 AlphaFold 处理蛋白质结构那样找出一个解。但它们还没到能自己提出假设、或者提出正确问题的水平。任何顶尖科学家都会告诉你，科学中最难的部分其实是提出正确的问题——把整个空间收敛到我们该去攻的那个关键问题上，然后用正确的方式把问题表述出来以便求解。这件事我们的系统真的完全不知道怎么做；但只要你能把问题设定清楚、给出明确的目标函数，它们就很适合在巨大的组合空间里搜索。所以对我们今天面对的很多问题来说，这已经非常有用了，但对最高层次的创造性问题还不行。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:52:06",
+      "zh": "Dwarkesh Patel 00:52:06"
+    },
+    {
+      "en": "DeepMind has published all kinds of interesting stuff in speeding up science in different areas. If you think AGI is going to happen in the next 10 to 20 years, why not just wait for the AGI to do it for you? Why build these domain-specific solutions?",
+      "zh": "DeepMind 发表了各种有意思的成果，在不同领域加速科学进展。如果你认为 AGI 会在未来 10 到 20 年内出现，那为什么不干脆等 AGI 来替你做呢？为什么要构建这些针对特定领域的解决方案？"
+    },
+    {
+      "en": "Demis Hassabis 00:52:21",
+      "zh": "Demis Hassabis 00:52:21"
+    },
+    {
+      "en": "I think we don’t know how long AGI is going to be. We always used to say, back even when we started DeepMind, that we don’t have to wait for AGI in order to bring incredible benefits to the world. My personal passion especially has been AI for science and health. You can see that with things like AlphaFold and all of our various Nature papers on different domains and material science work and so on. I think there’s lots of exciting directions and also impact in the world through products too. I think it’s very exciting and a huge unique opportunity we have as part of Google. They’ve got dozens of billion-user products that we can immediately ship our advances into and then billions of people can improve, enrich, and enhance their daily lives. I think it’s a fantastic opportunity for impact on all those fronts.",
+      "zh": "我觉得我们并不知道 AGI 还要多久。哪怕早在创办 DeepMind 的时候，我们就一直说，不必等到 AGI 才能给世界带来巨大的好处。我个人尤其热衷的方向是用 AI 推动科学和健康。你可以从 AlphaFold，以及我们在不同领域发表的各种 Nature 论文、材料科学的工作等等看到这一点。我认为这里有很多令人兴奋的方向，同时通过产品也能在世界上产生影响。作为 Google 的一部分，我们拥有一个非常令人兴奋、独一无二的巨大机会，我觉得这很棒。他们有几十个用户量达十亿级的产品，我们可以立刻把自己的进展部署进去，让数十亿人改善、丰富、提升自己的日常生活。我认为在所有这些战线上，这都是一个产生影响的绝佳机会。"
+    },
+    {
+      "en": "I think the other reason from the point of view of AGI specifically is that it battle tests your ideas. You don’t want to be in a research bunker where you theoretically are pushing things forward, but then actually your internal metrics start deviating from real-world things that people would care about, or real-world impact. So you get a lot of direct feedback from these real-world applications that then tells you whether your systems really are scaling or if  we need to be more data efficient or sample efficient. Because most real-world challenges require that. So it kind of keeps you honest and pushes you to keep nudging and steering your research directions to make sure they’re on the right path. So I think it’s fantastic. Of course, the world benefits from that. Society benefits from that on the way, maybe many years before AGI arrives.",
+      "zh": "另外，单从 AGI 的角度看，还有一个理由：它能让你的想法经受实战检验。你不会想待在一个研究地堡里，理论上在推进各种东西，但实际上你的内部指标开始偏离人们真正关心的现实事物、偏离真实世界的影响。所以你能从这些真实应用中拿到大量直接反馈，它会告诉你，你的系统是不是真的在 scale，还是说我们需要更高的数据效率或采样效率——因为大多数现实世界的挑战都要求这些。这有点像让你保持诚实，逼着你不断微调、校准研究方向，确保它们走在正确的路上。所以我觉得这非常好。当然，世界也从中受益，社会在这个过程中就受益了，也许比 AGI 到来早很多年。"
+    },
+    {
+      "en": "### Inside Google DeepMind",
+      "zh": "### Google DeepMind 内部"
+    },
+    {
+      "en": "Dwarkesh Patel 00:54:18",
+      "zh": "Dwarkesh Patel 00:54:18"
+    },
+    {
+      "en": "The development of Gemini is super interesting because it comes right at the heels of merging these different organizations, Brain and DeepMind. I’m curious, what have been the challenges there? What have been the synergies? It’s been successful in the sense that you have the best model in the world now. What’s that been like?",
+      "zh": "Gemini 的研发特别有意思，因为它紧接着 Brain 和 DeepMind 这两个组织的合并而来。我很好奇，这里面有哪些挑战？又产生了哪些协同效应？从结果看它是成功的，毕竟你们现在拥有世界上最好的模型。这个过程是什么样的？"
+    },
+    {
+      "en": "Demis Hassabis 00:54:33",
+      "zh": "Demis Hassabis 00:54:33"
+    },
+    {
+      "en": "It’s been fantastic actually, over the last year. Of course it’s been challenging to do, like any big integration coming together. You’re talking about two world-class organizations with long, storied histories of inventing many important things from deep reinforcement learning to transformers. So it’s very exciting to actually pool all of that together and collaborate much more closely. We always used to be collaborating, but more on a project-by-project basis versus a much deeper, broader collaboration like we have now. Gemini is the first fruit of that collaboration, including the name Gemini implying twins. Of course, a lot of other things are made more efficient like pooling compute resources together and ideas and engineering. I think at the stage we’re at now, there are huge amounts of world-class engineering that have to go into building the frontier systems. I think it makes sense to coordinate that more.",
+      "zh": "其实过去一年非常棒。当然，做起来是有挑战的，任何大规模整合都是如此。你说的是两个世界级的组织，各自都有悠久而辉煌的历史，发明过很多重要的东西，从深度强化学习到 transformer。所以能把这一切汇聚起来、更紧密地协作，是非常令人兴奋的。我们过去也一直有合作，但更多是一个项目一个项目地合作，而不是像现在这样更深入、更广泛的协作。Gemini 是这种合作的第一个果实，连名字 Gemini（双子座）都暗含着\"双子\"的意思。当然，还有很多别的事情变得更高效，比如把算力资源、想法和工程力量汇集到一起。我觉得在我们现在这个阶段，构建前沿系统需要投入大量世界级的工程能力。把这些更好地协调起来，我认为是合理的。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:55:31",
+      "zh": "Dwarkesh Patel 00:55:31"
+    },
+    {
+      "en": "You and Shane started DeepMind partly because you were concerned about safety. You saw AGI coming as a live possibility. Do you think the people who were formerly part of Brain, that half of Google DeepMind now, approach it in the same way? Have there been cultural differences there in terms of that question?",
+      "zh": "你和 Shane 创办 DeepMind，部分原因是出于对安全的担忧。你们当时看到 AGI 已经是一种现实的可能性。你觉得原来属于 Brain 的那些人，也就是现在 Google DeepMind 的另一半，看待这个问题的方式是一样的吗？在这个问题上有没有文化差异？"
+    },
+    {
+      "en": "Demis Hassabis 00:55:47",
+      "zh": "Demis Hassabis 00:55:47"
+    },
+    {
+      "en": "This is one of the reasons we joined forces with Google back in 2014. I think the entirety of Google and Alphabet, not just Brain and DeepMind, takes these questions of responsibility very seriously. Our kind of mantra is to try and be bold and responsible with these systems. I’m obviously a huge techno-optimist but I want us to be cautious given the transformative power of what we’re bringing into the world collectively. I think it’s important. It’s going to be one of the most important technologies humanity will ever invent. So we’ve got to put all our efforts into getting this right and be thoughtful and also humble about what we know and don’t know about the systems that are coming and the uncertainties around that. In my view, the only sensible approach when you have huge uncertainty is to be cautiously optimistic and use the scientific method to try and have as much foresight and understanding about what’s coming down the line and the consequences of that before it happens. You don’t want to be live A/B testing out in the world with these very consequential systems because unintended consequences may be quite severe. So I want us to move away, as a field, from a sort of “move fast and break things attitude” which has maybe served the Valley very well in the past and obviously created important innovations. I think in this case we want to be bold with the positive things that it can do and make sure we advance things like medicine and science whilst being as responsible and thoughtful as possible with mitigating the risks.",
+      "zh": "这也是我们在 2014 年选择与 Google 联手的原因之一。我认为整个 Google 和 Alphabet，不只是 Brain 和 DeepMind，都非常严肃地对待这些责任问题。我们的信条大致是：在构建这些系统时，既要大胆，也要负责。我显然是个坚定的技术乐观主义者，但考虑到我们 collectively 带入世界的这种变革性力量，我希望我们能保持谨慎。我觉得这很重要。这将是人类有史以来发明的最重要的技术之一。所以我们必须全力以赴把它做对，要深思熟虑，也要对我们已知和未知的东西、对即将到来的系统及其周边的不确定性保持谦逊。在我看来，面对巨大的不确定性，唯一明智的做法就是谨慎乐观，用科学方法尽可能提前预见和理解接下来会发生什么、会带来什么后果，而不是等它发生之后再说。你不会想拿这些影响深远的系统在现实世界里做实时 A/B 测试，因为意外后果可能相当严重。所以我希望我们这个领域能摆脱那种\"快速行动、打破常规\"的态度——这种态度过去或许让硅谷受益良多，也确实催生了重要的创新。但在这件事上，我认为我们应该大胆去发挥它能带来的正面价值，确保推动医学、科学等领域的进步，同时在缓解风险方面尽可能负责、审慎。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:57:27",
+      "zh": "Dwarkesh Patel 00:57:27"
+    },
+    {
+      "en": "That’s why it seems like the responsible scaling policies are something that are a very good empirical way to pre-commit to these kinds of things.",
+      "zh": "正因如此，负责任扩展政策（responsible scaling policies）看起来是一种很好的实证方式，可以提前对这类事情做出承诺。"
+    },
+    {
+      "en": "Demis Hassabis 00:57:34",
+      "zh": "Demis Hassabis 00:57:34"
+    },
+    {
+      "en": "Yes, exactly.",
+      "zh": "是的，完全正确。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:57:35",
+      "zh": "Dwarkesh Patel 00:57:35"
+    },
+    {
+      "en": "When you’re doing these evaluations and for example it turns out your next model could help a layperson build a pandemic-class bioweapon or something, how would you think first of all about making sure those weights are secure so that they don't get out? And second, what would have to be true for you to be comfortable deploying that system? How would you make sure that this latent capability isn’t exposed?",
+      "zh": "当你们做这些评估时，比如说发现下一个模型可能会帮助一个外行造出大流行级别的生物武器之类的东西，首先你会怎么考虑确保那些权重是安全的、不会泄露出去？其次，要满足什么条件你才会放心部署这个系统？你怎么确保这种潜在能力不会被暴露出来？"
+    },
+    {
+      "en": "Demis Hassabis 00:57:58",
+      "zh": "Demis Hassabis 00:57:58"
+    },
+    {
+      "en": "The secure model part I think we’ve covered with the cybersecurity and making sure that’s world-class and you’re monitoring all those things. I think if a capability like that was discovered through red teaming or external testing, independent testers like government institutes or academia or whatever, then we would have to fix that loophole. Depending on what it was, that might require a different kind of constitution perhaps, or different guardrails, or more RLHF to avoid that. Or you could remove some training data, depending on what the problem is. I think there could be a number of mitigations. The first part is making sure you detect it ahead of time. So that’s about the right evaluations and right benchmarking and right testing. Then the question is how one would fix that before you deployed it. But I think it would need to be fixed before it was deployed generally, for sure, if that was an exposure surface.",
+      "zh": "模型安全这部分，我想我们已经谈过了，就是网络安全要做到世界一流水平，并且对所有这些环节进行监控。我认为，如果通过红队测试或外部测试——比如政府机构、学术界或其他独立测试方——发现了这样的能力，那我们就必须堵上这个漏洞。具体取决于问题是什么，可能需要一套不同的 constitution（宪法式准则），或者不同的护栏，或者更多的 RLHF 来避免这种情况。也可以移除某些训练数据，视问题而定。我想缓解手段可以有很多种。第一步是确保你能提前检测到它，这就涉及正确的评估、正确的基准测试和正确的测试方法。然后问题是，在部署之前如何修复它。但我认为一般来说，如果那是一个暴露面，肯定需要在部署前就修好。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:58:57",
+      "zh": "Dwarkesh Patel 00:58:57"
+    },
+    {
+      "en": "Final question. You’ve been thinking in terms of the end goal of AGI at a time when other people thought it was ridiculous in 2010. Now that we’re seeing this slow takeoff where we’re actually seeing generalization and intelligence, what is like psychologically seeing this? What has that been like? Has it just been sort of priced into your world model so it’s not new news for you? Or actually just seeing it live, are you like “wow, something’s really changed”? What does it feel like?",
+      "zh": "最后一个问题。早在 2010 年别人还觉得 AGI 这个终极目标很荒唐的时候，你就已经在按这个思路思考了。现在我们看到的是这种缓慢起飞的过程，我们确实在见证泛化能力和智能的涌现——从心理上说，亲眼看到这一切是什么感受？是不是早就计入了你的世界模型，所以对你来说不算新闻？还是说真的看着它发生，你也会觉得\"哇，确实有什么东西变了\"？那是什么感觉？"
+    },
+    {
+      "en": "Demis Hassabis 00:59:24",
+      "zh": "Demis Hassabis 00:59:24"
+    },
+    {
+      "en": "For me, yes, it’s already priced into my world model of how things were going to go, at least from the technology side. But obviously, we didn’t necessarily anticipate that the general public would be so interested this early in the sequence. If ChatGPT and chatbots hadn’t gotten the interest they ended up getting—which I think was quite surprising to everyone that people were ready to use these things even though they were lacking in certain directions, impressive though they are—then we would have produced more specialized systems built off of the main track, like AlphaFold and AlphaGo, our scientific work. I think then the general public maybe would have only paid attention later down the road when in a few years’ time, we have more generally useful assistant-type systems. So that’s been interesting. That’s created a different type of environment that we’re now all operating in as a field. It’s a little bit more chaotic because there’s so many more things going on, and there’s so much VC money going into it, and everyone’s sort of almost losing their minds over it. The only thing I worry about is that I want to make sure that, as a field, we act responsibly and thoughtfully and scientifically about this and use the scientific method to approach this in an optimistic but careful way. I think I’ve always believed that that’s the right approach for something like AI, and I just hope that doesn’t get lost in this huge rush.",
+      "zh": "对我来说，是的，至少从技术层面讲，这早已计入我对事情将如何发展的世界模型。但显然，我们没有预料到公众会在这么早的阶段就产生如此浓厚的兴趣。如果 ChatGPT 和聊天机器人没有获得后来那样的关注度——我觉得让所有人都相当惊讶的是，尽管这些产品在某些方面还有欠缺，人们已经愿意使用它们了，虽然它们确实令人印象深刻——那我们本来会沿着主线做出更多专用系统，就像 AlphaFold 和 AlphaGo 那样，也就是我们的科学工作。我想那样的话，公众可能要等到几年后我们有了更通用的助手型系统时才会关注。所以这一点很有意思。它造就了一种不同的环境，我们整个领域现在都在其中运作。局面稍微更混乱一些，因为同时发生的事情太多了，涌入的 VC 资金也太多了，所有人几乎都有点为之疯狂。我唯一担心的是，我希望确保我们这个领域能以负责任、审慎、科学的态度行事，用科学方法以一种乐观但谨慎的方式来推进。我一直相信，对于 AI 这样的事物，这才是正确的路径，我只希望这一点不要在这场巨大的狂潮中被丢掉。"
+    },
+    {
+      "en": "Dwarkesh Patel 01:00:59",
+      "zh": "Dwarkesh Patel 01:00:59"
+    },
+    {
+      "en": "Well, I think that’s a great place to close. Demis, thank you so much for your time and for coming on the podcast.",
+      "zh": "好，我觉得这是个很好的收尾。Demis，非常感谢你抽出时间，来参加这期播客。"
+    },
+    {
+      "en": "Demis Hassabis 01:01:04",
+      "zh": "Demis Hassabis 01:01:04"
+    },
+    {
+      "en": "Thanks. It’s been a real pleasure.",
+      "zh": "谢谢，这是一次非常愉快的交流。"
+    },
+    {
+      "en": "#### Discussion about this episode",
+      "zh": "#### 关于本期节目的讨论"
+    },
+    {
+      "en": "CommentsRestacks",
+      "zh": "评论 转发"
+    },
+    {
+      "en": "Dwarkesh Podcast",
+      "zh": "Dwarkesh Podcast"
+    },
+    {
+      "en": "Deeply researched interviews",
+      "zh": "深度调研的访谈"
+    },
+    {
+      "en": "Deeply researched interviews",
+      "zh": "深度调研的访谈"
+    },
+    {
+      "en": "Substack App",
+      "zh": "Substack App"
+    },
+    {
+      "en": "RSS Feed",
+      "zh": "RSS 订阅"
+    },
+    {
+      "en": "Appears in episode",
+      "zh": "本期嘉宾"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Recent Episodes",
+      "zh": "近期节目"
+    },
+    {
+      "en": "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil",
+      "zh": "AI 研究者辩论我们接下来该做什么 —— Daniel Kokotajlo 与 Ege Erdil"
+    },
+    {
+      "en": "Nov 27 • Dwarkesh Patel",
+      "zh": "11 月 27 日 • Dwarkesh Patel"
+    },
+    {
+      "en": "Responding to objections to recursive self-improvement",
+      "zh": "回应对递归自我改进的质疑"
+    },
+    {
+      "en": "Nov 24 • Dwarkesh Patel",
+      "zh": "11 月 24 日 • Dwarkesh Patel"
+    },
+    {
+      "en": "Paul Christiano – We could be 12 months away from AIs that can overthrow the government",
+      "zh": "Paul Christiano —— 我们距离能推翻政府的 AI 可能只有 12 个月"
+    },
+    {
+      "en": "Nov 16 • Dwarkesh Patel",
+      "zh": "11 月 16 日 • Dwarkesh Patel"
+    },
+    {
+      "en": "What Robert Caro learned about power after studying it for 50 years",
+      "zh": "Robert Caro 研究权力 50 年后学到了什么"
+    },
+    {
+      "en": "Oct 30 • Dwarkesh Patel",
+      "zh": "10 月 30 日 • Dwarkesh Patel"
+    },
+    {
+      "en": "What I learned about power from LBJ and Robert Moses",
+      "zh": "我从 LBJ 和 Robert Moses 身上学到的权力之道"
+    },
+    {
+      "en": "Oct 29 • Dwarkesh Patel",
+      "zh": "10 月 29 日 • Dwarkesh Patel"
+    },
+    {
+      "en": "What will computer chips look like in 2045?",
+      "zh": "2045 年的计算机芯片会是什么样？"
+    },
+    {
+      "en": "Oct 22 • Dwarkesh Patel",
+      "zh": "10 月 22 日 • Dwarkesh Patel"
+    },
+    {
+      "en": "Si Sheppard – How did a few hundred Spanish soldiers topple two empires?",
+      "zh": "Si Sheppard —— 几百名西班牙士兵是如何颠覆两大帝国的？"
+    },
+    {
+      "en": "Oct 1 • Dwarkesh Patel",
+      "zh": "10 月 1 日 • Dwarkesh Patel"
+    },
+    {
+      "en": "Noam Brown – Agent swarms, alignment, & recursive self-improvement",
+      "zh": "Noam Brown —— Agent 集群、对齐与递归自我改进"
+    },
+    {
+      "en": "Sep 17 • Dwarkesh Patel",
+      "zh": "9 月 17 日 • Dwarkesh Patel"
+    }
+  ]
+}

@@ -1,0 +1,669 @@
+{
+  "id": "lenny-michael-truell",
+  "title": "Michael Truell (Cursor CEO): Building Cursor & the future of AI coding",
+  "author": "Michael Truell × Lenny Rachitsky",
+  "org": "Cursor / Lenny Podcast",
+  "category": "AI 工具与编程",
+  "type": "podcast",
+  "url": "https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/michael-truell/transcript.md",
+  "wordCount": 13387,
+  "zhCharCount": 25396,
+  "audioFile": "/data/audio/lenny-michael-truell.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:24:16.618Z",
+  "summaryData": {
+    "title_zh": "Cursor CEO Michael Truell：代码之后，工程师将变成「逻辑设计师」",
+    "one_liner": "Cursor 两年做到 3 亿美元 ARR，但真正的野心是发明一种「代码之后」的编程方式——人始终握着方向盘。",
+    "summary": "这是 Cursor 母公司 Anysphere 联合创始人兼 CEO Michael Truell 极少接受的一次长访谈（此前他只上过 Lex Fridman）。产品上线 20 个月做到 1 亿美元 ARR、两年突破 3 亿美元，Truell 却说增长只是一条平滑的指数曲线，早期数字太小反而显得慢。他真正想谈的是「代码之后」：他同时反对两种流行叙事——一是未来仍是 TypeScript/Rust 的文本编辑，二是把需求丢给聊天机器人当「工程部」。Cursor 押注第三条路：把软件逻辑压缩成更接近英语、可指可改的伪代码式表达，人类保留对每个细节的控制权和极快的迭代回路。由此他推导出职业判断：工程师会从「谨慎的实现者」转向「逻辑设计师」，品味（知道该造什么）比小心不出错更值钱；而软件成本一旦下降一个量级，被压抑的需求会释放，工程师需求反而更多。对产品与技术从业者，最有启发的是两条反直觉经验：他们从没打算自研模型，如今每一个「魔法时刻」背后都有定制模型；以及别人劝你别招太快，他们复盘却是招得太慢。",
+    "key_points": [
+      "增长没有戏剧性拐点：0 到 1 亿美元 ARR 用了约 20 个月，两年达 3 亿美元，Truell 强调这是一条持续的指数曲线，「指数在基数很小时看起来相当慢」，并非某次爆发。",
+      "最反直觉的一课是自研模型：团队起初完全没计划做模型开发，但现在 Cursor 里每一个「magic moment」都以某种方式涉及定制模型——垂直应用公司同时做底层技术与产品体验，才可能真正推动前沿。",
+      "「代码之后」的第三条路：既不是继续手写形式化语言，也不是 Slack 式聊天机器人（缺乏精确度）。目标是把软件逻辑写成更简洁、可读可编辑、接近英语/伪代码的表示，人仍在驾驶座、保留全部控制权与快速反馈循环。",
+      "技能重心从「谨慎」转向「品味」：工程师更像逻辑设计师，负责精确定义意图与「要什么」，而非底层「怎么做」。他指出当下 vibe coding 的瓶颈正是失控——AI 替你做了大量你无法驾驭的决定，东西一大就改不动。",
+      "招人复盘与市场判断：多数人被告诫招太快，Cursor 的问题是起步招得太慢；他不认为工程师会被替代，因为今天做一款简单生产力软件的成本高得像拍大片，成本降一个数量级会释放海量未被满足的软件需求。"
+    ],
+    "quotes": [
+      "我们做 Cursor 的目标，是发明一种全新的编程方式：把它蒸馏到你用最简洁的方式向计算机描述意图，只剩下定义你认为软件该如何运作、该长成什么样。",
+      "越来越多地，做工程师会开始像做一名逻辑设计师——真正的工作是指定你的意图，说清楚你到底希望每件事如何运转。",
+      "我们完全没预料到会自己做模型开发。而到今天，Cursor 里每一个魔法时刻，都以某种方式涉及一个定制模型。",
+      "你常听人说很多公司招人招得太快；我觉得我们其实是起步时招得太慢了。"
+    ],
+    "tags": [
+      "Cursor",
+      "AI 编程",
+      "产品增长",
+      "软件工程未来",
+      "Michael Truell"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# The rise of Cursor: The $300M ARR AI tool that engineers can’t stop using | Michael Truell",
+      "zh": "# Cursor 的崛起：工程师爱不释手的 AI 工具，ARR 已达 3 亿美元 | Michael Truell"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 访谈实录"
+    },
+    {
+      "en": "Michael Truell (00:00:00):\n... our goal with Cursor is to invent a new type of programming, a very different way to build software. So a world kind of after code, I think that more and more being an engineer will start to feel like being a logic designer, and really, it will be about specifying your intent for how exactly you want everything to work.",
+      "zh": "Michael Truell (00:00:00):\n……我们做 Cursor 的目标，是发明一种全新的编程方式，一种截然不同的软件构建方式。所以在一个\"代码之后\"的世界里，我觉得当工程师会越来越像是在做逻辑设计——真正要做的事，是把你的意图讲清楚：你到底希望这一切如何运作。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:16):\nWhat is the most counter-intuitive thing you've learned so far about building Cursor?",
+      "zh": "Lenny Rachitsky (00:00:16):\n在做 Cursor 的过程中，你学到的最反直觉的一件事是什么？"
+    },
+    {
+      "en": "Michael Truell (00:00:20):\nWe definitely didn't expect to be doing any of our own model development. And at this point, every magic moment in Cursor involves a custom model in some way.",
+      "zh": "Michael Truell (00:00:20):\n我们完全没想过要自己做模型研发。而到现在，Cursor 里每一个让人惊艳的瞬间，背后都以某种方式用到了自研模型。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:26):\nWhat's something that you wish you knew before you got into this role?",
+      "zh": "Lenny Rachitsky (00:00:26):\n有什么事是你希望自己在担任这个角色之前就知道的？"
+    },
+    {
+      "en": "Michael Truell (00:00:29):\nMany people you hear hire too fast, I think we actually hired too slow to begin with.",
+      "zh": "Michael Truell (00:00:29):\n你常听人说招人招得太快，我倒觉得我们一开始招得太慢了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:35):\nYou guys went from $0 to 100 million ARR in a year and a half, which is historic. Was there an inflection point where things just started to really take off?",
+      "zh": "Lenny Rachitsky (00:00:35):\n你们用一年半时间把 ARR 从 0 做到了 1 亿美元，这是历史级的速度。有没有某个拐点，让增长突然真正起飞？"
+    },
+    {
+      "en": "Michael Truell (00:00:43):\nThe growth has been fairly just consistent on an exponential. And exponential to begin with feels fairly slow when the numbers are really low, and it didn't really show off to the races to begin with.",
+      "zh": "Michael Truell (00:00:43):\n增长其实相当稳定，一直是指数曲线。而指数增长在基数很小的时候，感觉是相当慢的，一开始并没有那种一飞冲天的样子。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:51):\nWhat do you think is the secret to your success?",
+      "zh": "Lenny Rachitsky (00:00:51):\n你觉得你们成功的秘诀是什么？"
+    },
+    {
+      "en": "Michael Truell (00:00:53):\nI think it's been...",
+      "zh": "Michael Truell (00:00:53):\n我觉得是……"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:55):\nToday, my guest is Michael Truell. Michael is co-founder and CEO of Anysphere, the company behind Cursor. If you've been living under a rock and haven't heard of Cursor, it is the leading AI code editor, and is at the very forefront of changing how engineers and product teams build software. It's also one of the fastest growing products of all time, hitting 100 million ARR just 20 months after launching, and then 300 million ARR just two years since launch.",
+      "zh": "Lenny Rachitsky (00:00:55):\n今天我的嘉宾是 Michael Truell。Michael 是 Anysphere 的联合创始人兼 CEO，也就是 Cursor 背后的那家公司。如果你一直与世隔绝、还没听说过 Cursor：它是最领先的 AI 代码编辑器，正处在改变工程师和产品团队构建软件方式的最前沿。它也是史上增长最快的产品之一——上线仅 20 个月就做到 1 亿美元 ARR，上线两年就达到 3 亿美元 ARR。"
+    },
+    {
+      "en": "(00:01:22):\nMichael's been working on AI for 10 years. He studied computer science and math at MIT, did AI research at MIT and Google, and is a student of tech and business history. As you'll soon see, Michael thinks deeply about where things are heading, and what the future of building software looks like. We chat about the origin story of Cursor, his prediction of what happens after code, his biggest counter-intuitive lessons from building Cursor, where he sees things going for software engineers, and so much more.",
+      "zh": "(00:01:22):\nMichael 做 AI 已经十年了。他在 MIT 学计算机科学和数学，在 MIT 和 Google 做过 AI 研究，同时也是科技史和商业史的爱好者。你很快就会看到，Michael 对事情的走向、对软件构建的未来，有着很深的思考。我们聊了 Cursor 的起源故事、他对\"代码之后会发生什么\"的预测、他在做 Cursor 过程中最大的那些反直觉教训、他眼中软件工程师的未来走向，以及更多内容。"
+    },
+    {
+      "en": "(00:01:49):\nMichael does not do many podcasts. The only other podcast he's ever done is Lex Fridman, so it was a true honor to have Michael on. If you enjoy this podcast, don't forget to subscribe and follow it in your favorite podcasting app or YouTube. Also, if you become an annual subscriber of my newsletter, you get a year free of Perplexity, Linear, Superhuman, Notion, and Granola. Check it out at lennysnewsletter.com, and click bundle. With that, I bring you Michael Truell.",
+      "zh": "(00:01:49):\nMichael 很少上播客。他此前唯一上过的播客是 Lex Fridman 的节目，所以能请到 Michael 真是莫大的荣幸。如果你喜欢这期节目，别忘了在你常用的播客 App 或 YouTube 上订阅关注。另外，如果你成为我 newsletter 的年度订阅者，可以免费获得 Perplexity、Linear、Superhuman、Notion 和 Granola 各一年的使用权。到 lennysnewsletter.com 点击 bundle 了解详情。接下来，有请 Michael Truell。"
+    },
+    {
+      "en": "(00:02:14):\nThis episode is brought to you by Eppo. Eppo is a next-generation A/B testing and feature management platform built by alums of Airbnb and Snowflake for modern growth teams. Companies like Twitch, Miro, ClickUp, and DraftKings rely on Eppo to power their experiments. Experimentation is increasingly essential for driving growth, and for understanding the performance of new features, and Eppo helps you increase experimentation velocity, while unlocking rigorous deep analysis in a way that no other commercial tool does.",
+      "zh": "(00:02:14):\n本期节目由 Eppo 赞助。Eppo 是新一代 A/B 测试与功能管理平台，由 Airbnb 和 Snowflake 的前员工打造，面向现代增长团队。Twitch、Miro、ClickUp、DraftKings 等公司都靠 Eppo 来支撑自己的实验体系。实验对于驱动增长、理解新功能的表现越来越关键，而 Eppo 能帮你提升实验速度，同时提供其他商业工具都做不到的严谨深度分析。"
+    },
+    {
+      "en": "(00:02:44):\nWhen I was at Airbnb, one of the things that I loved most was our experimentation platform, where I could set up experiments easily, troubleshoot issues, and analyze performance all on my own. Eppo does all that and more, with advanced statistical methods that can help you shave weeks off experiment time, an accessible UI for diving deeper into performance, and out-of-the-box reporting that helps you avoid annoying, prolonged analytics cycles. Eppo also makes it easy for you to share experiment insights with your team, sparking new ideas for the A/B testing flywheel. Eppo powers experimentation across every use case, including product, growth, machine learning, monetization, and email marketing. Check out Eppo at geteppo.com/lenny, and 10X your experiment velocity. That's getE-P-P-O.com/lenny.",
+      "zh": "(00:02:44):\n我在 Airbnb 的时候，最喜欢的东西之一就是我们的实验平台：我可以自己轻松搭建实验、排查问题、分析表现。Eppo 把这些全都做到了，而且做得更多——先进的统计方法能帮你把实验周期缩短好几周，易用的 UI 让你深入挖掘数据表现，开箱即用的报表帮你摆脱烦人又漫长的分析流程。Eppo 还让你很容易把实验洞察分享给团队，为 A/B 测试的飞轮激发新想法。Eppo 支持所有场景的实验，包括产品、增长、机器学习、变现和邮件营销。到 geteppo.com/lenny 了解 Eppo，把你的实验速度提升十倍。网址是 getE-P-P-O.com/lenny。"
+    },
+    {
+      "en": "(00:03:31):\nThis episode is brought to you by Vanta. When it comes to ensuring your company has top-notch security practices, things get complicated fast. Now, you can assess risk, secure the trust of your customers, and automate compliance for SOC 2, ISO 27001, HIPAA, and more with a single platform, Vanta. Vanta's market-leading trust management platform helps you continuously monitor compliance, alongside reporting and tracking risk. Plus, you can save hours by completing security questionnaires with Vanta AI. Join thousands of global companies that use Vanta to automate evidence collection, unify risk management, and streamline security reviews. Get $1,000 off Vanta when you go to vanta.com/lenny. That's V-A-N-T-A.com/lenny.",
+      "zh": "(00:03:31):\n本期节目由 Vanta 赞助。要确保公司具备一流的安全实践，事情很快就会变得复杂。现在，你可以用一个平台——Vanta——来评估风险、赢得客户信任，并自动完成 SOC 2、ISO 27001、HIPAA 等合规工作。Vanta 市场领先的信任管理平台帮你持续监控合规状态，同时报告和追踪风险。此外，用 Vanta AI 填写安全问卷还能省下好几个小时。全球已有数千家公司用 Vanta 来自动收集证据、统一风险管理、简化安全审查。访问 vanta.com/lenny 可立减 1,000 美元。网址是 V-A-N-T-A.com/lenny。"
+    },
+    {
+      "en": "(00:04:26):\nMichael, thank you so much for being here. Welcome to the podcast.",
+      "zh": "(00:04:26):\nMichael，非常感谢你来这里。欢迎来到这档播客。"
+    },
+    {
+      "en": "Michael Truell (00:04:30):\nThank you. It's great to be here. Thank you for having me.",
+      "zh": "Michael Truell (00:04:30):\n谢谢。很高兴能来，谢谢你邀请我。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:04:33):\nWhen we were chatting earlier, you had this really interesting phrase, this idea of what comes after code. Talk about that, just the vision you have of where you think things are going in terms of moving from code to maybe something else.",
+      "zh": "Lenny Rachitsky (00:04:33):\n我们之前聊天时，你提到一个特别有意思的说法——\"代码之后会是什么\"。聊聊这个吧，就是你眼中从代码走向别的什么东西的那个愿景。"
+    },
+    {
+      "en": "Michael Truell (00:04:45):\nOur goal with Cursor is to invent sort of a new type of programming, a very different way to build software, that's kind of just distilled down into you describing the intent to the computer for what you want in the most concise way possible, and really distilled down to just defining how you think the software should work, and how you think it should look. With the technology that we have today, and as it matures, we think you can get to a place where you can invent a new method of building software that's [inaudible 00:05:16] higher level, and more productive, in some cases, more accessible too.",
+      "zh": "Michael Truell (00:04:45):\n我们做 Cursor 的目标，是发明一种新的编程方式，一种截然不同的软件构建方式。把它提炼到极致，就是你用最简洁的方式向计算机描述你想要什么的意图，真正浓缩成只是定义你认为软件该怎么运作、该长成什么样。以我们今天拥有的技术，加上它不断成熟，我们认为可以走到这样一步：发明一种全新的软件构建方法，它 [听不清 00:05:16] 更高层级、更高产，在某些情况下也更容易上手。"
+    },
+    {
+      "en": "(00:05:21):\nAnd that process will be a gradual moving away from what building software looks like today. I want to contrast it with maybe the vision of what software looks like in the future that I think... A couple of visions that are in a popular consciousness that we at least have some disagreement with. One is, there's a group of people who think that software building in the future is going to look very much like it does today, which mostly means text editing, formal programming languages, like TypeScript, and Go, and C, and Rust. And then there's another group that kind of thinks you're just going to type into a bot, and you're going to ask it to build you something, and then you're going to ask it to change something about what you're building, and it's kind of like this chatbot, Slackbot style where you're talking to your engineering department.",
+      "zh": "(00:05:21):\n这个过程会是逐步远离今天的软件构建形态。我想把它和另外几种关于未来软件的愿景对照一下——那些在大众认知里比较流行、但我们至少部分不认同的看法。一种是，有一群人认为未来的软件构建跟今天差不多，主要就是文本编辑，用正式的编程语言，比如 TypeScript、Go、C、Rust。另一群人则觉得，你只要对着一个 bot 打字，让它给你做点东西，然后再让它改改你正在做的东西，就像 chatbot、Slackbot 那种形式——你在跟自己的工程部门对话。"
+    },
+    {
+      "en": "(00:06:10):\nAnd we think that there are problems with both of those visions. I think that on the chatbot style end of things... And we think it's going to look weirder than both. The problem with the chatbot style end of things is that lacks a lot of precision. If you want humans to have complete control over what the software looks like, and how it works, you need to let them gesture at what they want to be changed in a form factor that's more precise than just, \"Change this about my app.\" In a text box, removed from the whole thing. And then the version of the world where nothing changes we think is wrong, because we think the technology is going to get much, much, much better.",
+      "zh": "(00:06:10):\n我们认为这两种愿景都有问题。先说 chatbot 那一端……我们觉得未来的样子会比这两者都更奇怪。chatbot 那种形式的问题在于缺乏精确度。如果你希望人类对软件长什么样、怎么运作拥有完全的掌控，你就得让他们以一种更精确的形式指出自己想改哪里，而不是在一个脱离整体的文本框里说一句\"把我的应用这里改一下\"。至于那个什么都不变的世界版本，我们认为也是错的，因为我们相信技术会变得好得多得多得多。"
+    },
+    {
+      "en": "(00:06:54):\nAnd so a world after code, I think that it looks like a world where you have a representation of the logic of your software that does look more like English, you have written down... You can imagine in [inaudible 00:07:08] form, you can imagine in kind of an evolution of programming language towards pseudocode. You have written down the logic of the software, and you can edit that at a high level, and you can point at that. And it won't be the impenetrable millions of lines of code, it'll instead be something that's much Terser, and easier to understand, easier to navigate. But that world where the kind of crazy, hard to understand symbols start to evolve towards something that's a little bit more human-readable, and human-editable, is one that we're working towards.",
+      "zh": "(00:06:54):\n所以在一个\"代码之后\"的世界里，我觉得你会有一份软件逻辑的表述，它看起来更像英语，你把逻辑写下来……你可以想象是 [听不清 00:07:08] 的形式，也可以想象成编程语言朝伪代码方向的一种演化。你把软件的逻辑写下来，可以在很高的层级上编辑它，可以直接指着它说话。它不会是那种难以读懂的数百万行代码，而是简洁得多、更容易理解、更容易浏览的东西。那个疯狂难懂的符号逐渐演化成更可读、更可编辑的形态的世界，正是我们在努力奔向的方向。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:07:36):\nThis is a profound point. I want to make sure people don't miss what you're saying here, which is that what you're envisioning in the next year essentially is kind of when things start to shift, is, people move away from even seeing code, having to think in code in JavaScript and Python, and there's this abstraction that will appear, essentially pseudocode, describing what the code should be doing more in English sentences.",
+      "zh": "Lenny Rachitsky (00:07:36):\n这是个很深刻的观点。我想确保大家不会错过你刚才说的意思：你所设想的未来一年，差不多就是变化开始发生的时候——人们不再需要看到代码，不再需要用 JavaScript 和 Python 这样的语言去思考，而是会出现一层抽象，本质上就是伪代码，用更接近英语句子的方式描述这段代码应该做什么。"
+    },
+    {
+      "en": "Michael Truell (00:07:59):\nYep. We think it ends up looking like that, and we're very opinionated that that path goes through existing professional engineers, and it looks like this evolution away from code. And it definitely looks like the human still being in the driver's seat, and the human having both a ton of control over all aspects of the software and not giving that up. And then also the human having the ability to make changes very quickly, having a fast duration loop and not just having something in the background that's super slow and takes weeks, go do all your work for you.",
+      "zh": "Michael Truell (00:07:59):\n对。我们认为最终就会是那个样子，而且我们非常明确地认为，这条路径要经由现有的专业工程师，表现为一种逐步脱离代码的演进。而且人一定还是坐在驾驶位上，人对软件的方方面面都拥有大量控制权，并且不会放弃这种控制权。同时，人还要能非常快地做出修改，拥有一个快速的迭代循环，而不是把什么东西丢在后台，慢得要命、花上几周时间替你干完所有活。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:08:33):\nThis begs the question for people that are currently engineers, or thinking about becoming engineers, or designers, or product manager, what skills do you think will be more and more valuable in this world of what comes after code?",
+      "zh": "Lenny Rachitsky (00:08:33):\n这就引出一个问题：对于现在已经是工程师的人，或者正在考虑成为工程师、设计师、产品经理的人，你觉得在这个\"后代码时代\"的世界里，哪些技能会越来越有价值？"
+    },
+    {
+      "en": "Michael Truell (00:08:50):\nI think taste will be increasingly more valuable. And I think often when people think about tastes in the realm of software, they think about visuals, or taste over smooth animations, and coloring things, UI, UX, et cetera on the visual design of things. And the visual side of things is an important part of defining a piece of software, but then, as mentioned before, I think that the other half of defining a piece of software is the logic of it, and how the thing works.",
+      "zh": "Michael Truell (00:08:50):\n我觉得品味会越来越有价值。人们一想到软件领域的品味，往往想到的是视觉，是对流畅动画、配色、UI、UX 等视觉设计层面的品味。视觉确实是定义一款软件的重要部分，但正如前面提到的，我认为定义一款软件的另一半，是它的逻辑，是这东西究竟怎么运作。"
+    },
+    {
+      "en": "(00:09:22):\nAnd we have amazing tools for specing out the visuals of things, and then when you get into the logic of how a piece of software works, really, the best representation we have of that is code right now. You can kind of gesture at it with Figma, and you can gesture at it with writing down notes, but it's when you have an actual working prototype. And so I think that more and more, being an engineer will start to feel like being a logic designer, and really, it will be about specifying your intent for how exactly you want everything to work. It'd be more about the whats, and a little bit less about how exactly you're going to do things under the hood.",
+      "zh": "(00:09:22):\n我们有非常棒的工具来把视觉规格描述清楚，可一旦进入软件如何运作的逻辑层面，目前最好的表达方式其实就是代码。你可以用 Figma 大致比划一下，也可以写点笔记来比划一下，但真正说清楚，还得靠一个能跑起来的原型。所以我认为，做工程师会越来越像是做一个逻辑设计师，核心在于把你的意图讲清楚：你到底希望每件事怎么运作。更多是关于\"做什么\"，而不是底层到底\"怎么实现\"。"
+    },
+    {
+      "en": "(00:09:59):\nI think taste will be increasingly important. I think one aspect of software engineering, and we're very far from this right now, and there are lots of funny memes going around the internet about some of the trials and tribulations people can run into if they trust AI for too many things that comes to engineering, around building apps that have glaring deficiencies, and problems, and functionality issues. But I think we will get to a place where you'll be able to be less careful as a software engineer, which, right now, is an incredibly, incredibly important skill. We'll move a little bit from carefulness, and a little bit more towards taste.",
+      "zh": "(00:09:59):\n我认为品味会越来越重要。软件工程还有一个方面——我们现在离它还非常远，网上流传着很多好笑的梗，讲的是如果你把太多工程上的事情交给 AI，会遭遇哪些坑：做出来的应用有明显的缺陷、问题和功能故障。但我觉得我们会走到那样一个阶段：作为软件工程师，你可以不必那么小心翼翼。而\"小心谨慎\"在今天是一项极其、极其重要的技能。我们会从谨慎稍微挪开一点，更多地转向品味。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:10:40):\nThis makes me think of vibe coding, is that kind of what you're describing when you talk about not having to think about the details as much, and just kind of going with the flow?",
+      "zh": "Lenny Rachitsky (00:10:40):\n这让我想到 vibe coding（凭感觉编程）。你说的不用太操心细节、跟着感觉走，是不是就是这个意思？"
+    },
+    {
+      "en": "Michael Truell (00:10:49):\nI think it's related. I think that vibe coding right now describes exactly this state of creation that is pretty controversial, where you're generating a lot of coding, you aren't really understanding the details. That is a state of creation that then has lots of problems, you don't really... By not understanding the details under the hood right now, you then very quickly get to a place where you're kind of limited at a certain point, where you create something that's big enough that you can't change. And so I think some of the ideas that we're interested around, how do you give people continued control over all the details when they don't really understand the code? I think that solutions there are very relevant to the people who are vibe coding right now. I think that right now, we lack the ability to let the tastemakers actually have complete control over the software. One of the issues also with vibe coding, and letting taste really shine through from people is, you can create stuff, but a lot of it the AI making decisions that are unwieldy and you don't have to control over.",
+      "zh": "Michael Truell (00:10:49):\n我觉得是相关的。vibe coding 现在描述的正是这样一种颇具争议的创作状态：你生成了大量代码，却并不真正理解其中的细节。这种创作状态会带来很多问题——因为你不了解底层的细节，很快就会撞上一个天花板：你做出来的东西大到你自己都改不动了。所以我们感兴趣的一些想法是：当人们并不真正理解代码时，怎么让他们依然对所有细节保有控制权？我认为这些解决方案，对今天正在 vibe coding 的人非常相关。我觉得现在我们还没有能力让那些有品味的人真正完全掌控软件。vibe coding 还有一个问题，也是让人的品味难以充分展现的原因：你能造出东西，但其中很多决策是 AI 做的，笨重难用，而你根本控制不了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:11:56):\nOne more question along these lines. You threw out this word taste. When you say taste, what are you thinking?",
+      "zh": "Lenny Rachitsky (00:11:56):\n顺着这个话题再问一个问题。你抛出了\"品味\"这个词。你说品味的时候，具体指的是什么？"
+    },
+    {
+      "en": "Michael Truell (00:12:01):\nI'm thinking having the right idea for what should be built. It will become more and more about effortless translation of, here's exactly what you want built, here's how you want everything to work, here's how you want it to look. And then you'll be able to make that on a computer, and it will less be about this kind of translation layer of, you and your team have a picture of what you'd want to build, and then you have to really painstakingly, labor-intensive, lay out that into a format that a computer can then execute and interpret. I think less than the UI side of things, maybe taste is a little bit of a misnomer, but just about having the right idea for what should be built.",
+      "zh": "Michael Truell (00:12:01):\n我指的是，对\"该造什么\"有正确的判断。以后会越来越变成一种毫不费力的转译：这就是你想造的东西，这就是你希望它如何运作，这就是你希望它长什么样，然后你就能在计算机上把它做出来。而不像现在这样存在一层转译：你和你的团队脑子里有一幅想造的东西的图景，然后必须极其 painstakingly、耗费大量人力地把它铺陈成计算机能执行、能解释的格式。所以相比 UI 那一面，\"品味\"这个说法也许有点名不副实，它更多是指对\"该造什么\"有正确的想法。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:12:39):\nAwesome. Okay. I'm going to come back to these topics, but I want to actually zoom us back out to the beginnings of Cursor. I have never heard the origin story, I don't think many people know how this whole thing started. Basically you guys are building one of the fastest growing products in the history of the world, it's changing the way people build products, it's changing careers, professions, it's changing so much. How did it all begin? Any memorable moments along the journey of the early days?",
+      "zh": "Lenny Rachitsky (00:12:39):\n太棒了。好，这些话题我待会儿还会回来聊，但我想先把镜头拉回到 Cursor 最开始的时候。我从没听过你们的创业起源故事，我想也没多少人知道这一切是怎么开始的。你们基本上做出了世界历史上增长最快的产品之一，它在改变人们做产品的方式，在改变职业、改变行业，改变了太多东西。这一切是怎么开始的？早期这一路上有什么难忘的时刻吗？"
+    },
+    {
+      "en": "Michael Truell (00:13:05):\nCursor kind of started as a solution search of a problem, and a little bit where it very much came from reflecting on how AI was going to get better over the course of the next 10 years. There were kind of two defining moments, one was being really excited by using the first beta version of Code Pilot, actually. This was the first time we had used an AI product that was really, really, really useful, and was actually just useful at all, and wasn't just a vaporware kind of demo thing.",
+      "zh": "Michael Truell (00:13:05):\nCursor 的起点，其实是围绕一个问题去寻找解法，很大程度上来自我们对\"未来十年 AI 会如何变强\"的思考。有两个决定性的时刻。一个是第一次用上 Copilot 的 beta 版本时的兴奋。那是我们第一次用到一个真正、真正、真正有用的 AI 产品——是真的有用，而不只是那种雾件式的演示。"
+    },
+    {
+      "en": "(00:13:43):\nAnd in addition to being the first AI product that we'd use that was useful, Code Pilot was also one of the most useful, if not the most useful dev tool we'd ever adopted, and that got us really excited. Another moment that got us really excited was the series of scaling on papers coming out of OpenAI and other places that showed that even if we had no new ideas, AI was going to get better and better just by pulling on simple levers, like scaling up the models, and also scaling up the data that was going into the models.",
+      "zh": "(00:13:43):\nCopilot 不仅是我们用过的第一个真正有用的 AI 产品，还是我们用过的最有用的开发者工具之一，甚至可能就是最有用的那个，这让我们非常兴奋。另一个让我们兴奋的时刻，是 OpenAI 和其他机构陆续发表的一系列 Scaling Law 论文：它们表明，即便我们没有任何新想法，只要拉动几个简单的杠杆——比如把模型规模做大，把喂进模型的数据规模做大——AI 也会变得越来越强。"
+    },
+    {
+      "en": "(00:14:12):\nAnd so at the end of 2021, beginning of 2022, this got us excited about how AI products were now possible, this technology was going to mature into the future. And it felt like when we looked around, there were lots of people talking about making models, and it felt like people weren't really picking an area of knowledge work and thinking about what it was going to look like as AI got better and better. And that set us on the path to an idea generation exercise, it was like, \"How are these areas of knowledge work going to change in the future as this tech gets more mature? What is the end state of the work going to look like? How are the tools that we use to do that work going to change? How are the models going to need to get better to support changes in the work? And once scaling and pre-training ran out, how are you going to keep pushing for technological capabilities?\"",
+      "zh": "(00:14:12):\n所以在 2021 年底、2022 年初，这让我们意识到 AI 产品如今已经变得可行，这项技术在未来会不断成熟。而环顾四周，我们发现很多人在谈怎么造模型，却似乎没人真正挑一个知识工作领域，去思考随着 AI 越来越强，这个领域会变成什么样。于是我们开始做一轮想法生成的推演：\"随着这项技术走向成熟，这些知识工作领域未来会怎么变？这些工作的终局形态是什么样？我们用来完成这些工作的工具会怎么变？模型需要在哪些方面变强，才能支撑工作方式的变化？以及，当 scaling 和预训练的红利耗尽之后，你要怎么继续推进技术能力？\""
+    },
+    {
+      "en": "(00:15:07):\nAnd the misstep at the beginning of Cursor is we actually worked on... We sort of did this whole grand exercise, and we decided to work on an area of knowledge work that we thought would be relatively uncompetitive, and sleepy, and boring, and no one would be looking at it, because we thought, \"Oh, coding's great, coding's totally going to change with this AI, but people are already doing that.\" So there was a period of four months to begin with, where we were actually working on a very different idea, which was helping to automate and augment mechanical engineering, and building tools for mechanical engineers.",
+      "zh": "(00:15:07):\n而 Cursor 一开始走的弯路是：我们做完了这一整套宏大的推演，然后选了一个我们认为竞争相对不激烈、安静、无聊、没人会关注的知识工作领域去做。因为我们当时想：\"编程当然很好，编程肯定会被这波 AI 彻底改变，但已经有人在做了。\"所以最初有四个月，我们其实在做一个完全不同的想法：帮助机械工程实现自动化和增强，为机械工程师打造工具。"
+    },
+    {
+      "en": "(00:15:44):\nThere were problems from the get-go in that. Me and my co-founders, we weren't mechanical engineers. We had friends who were mechanical engineers, but we were very much unfamiliar with the field. So there was a little bit of a blind man and the elephant problem from the get-go. There were problems around, how would you actually take the models that exist to today and make them useful for mechanical engineering? The way we netted out is, you need to actually develop your own models from the get-go. And the way we did that was tricky, and there's not a lot of data on the internet of 3D models of different tools and parts, and the steps that I expect to build up to those 3D models, and then getting them from the sources that have them is also a tricky process too.",
+      "zh": "(00:15:44)：\n这件事从一开始就有问题。我和几位联合创始人，都不是机械工程师。我们有做机械工程的朋友，但我们自己对这个领域非常陌生。所以一开始就有点像盲人摸象。还有一系列问题是：你要怎么把今天已有的模型，真正用到机械工程上？我们最后的结论是，你得从一开始就自己训练模型。而这件事做起来很棘手——互联网上关于各种工具和零件的 3D 模型的数据本来就不多，更缺少构建出这些 3D 模型所需的中间步骤；而从那些掌握数据的源头把数据拿到手，同样是个麻烦的过程。"
+    },
+    {
+      "en": "(00:16:30):\nBut eventually what happened was, we came to our senses, we realized we're not super excited about mechanical engineering, it's not the thing we want to dedicate our lives to. And we looked around, and in the area of programming, it felt like despite a decent amount of time ensuing, not much has changed, and it felt like the people that were working on the space maybe had a disconnect with us, and it felt like they weren't being sufficiently ambitious about where everything was going to go in the future, and how all of software creation was going to blow through these models. And that's what set us off on the path to building Cursor.",
+      "zh": "(00:16:30)：\n但最后发生的是，我们清醒过来了，意识到自己对机械工程并没有那么兴奋，那不是我们愿意投入一生的事情。于是我们环顾四周，发现在编程这个领域，尽管已经过去了相当长一段时间，却好像没发生多少变化；而且感觉在这个方向上做事情的人，跟我们之间存在某种脱节，他们对未来会走向哪里、整个软件创造会如何被这些模型彻底改写，似乎不够有野心。正是这一点，让我们走上了做 Cursor 的路。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:17:04):\nOkay. So interesting. Okay, so first of all, I love that... This is advice that you often hear of go after a boring industry because no one's going to be there, and there's opportunity. And sometimes it works, but I love that in this journey, it's like, \"No, actually, go after the hottest, most popular space, AI coding, app building.\" And it worked out. And the way you phrased it just now is, you didn't see enough ambition potentially, that you thought there was more to be done. So it feels like that's an interesting lesson. Even if something looks like, \"Okay, it's too late, there's GitHub, Code Pilot's out there.\" Some other products. If you notice that they're just not as ambitious as they could be, or as you are, or you see almost a flaw in their approach, that there's still a big opportunity. Does that resonate?",
+      "zh": "Lenny Rachitsky (00:17:04)：\n好，太有意思了。首先我很喜欢这一点……你经常听到的一条建议是：去做一个无聊的行业，因为没人会去那里，机会就在那儿。有时候这确实管用。但我特别喜欢你们这段经历里的反转：\"不，其实应该去做最热门、最拥挤的方向——AI 编程、应用开发。\"结果还成了。而且你刚才的说法是，你没看到足够的野心，你觉得还有更多事情可以做。所以这是个很有意思的经验：即便某件事看起来\"已经晚了，有 GitHub 了，Copilot 也出来了\"，还有其他一些产品——但如果你发现它们没有做到应有的野心，或者不如你有野心，或者你看出它们思路上几乎有个缺陷，那机会依然很大。这个说法你认同吗？"
+    },
+    {
+      "en": "Michael Truell (00:17:46):\nThat totally resonates. A part of it is, you need there to be leapfrogs that can happen, you need there to be things that you can do. And I think the exciting thing about AI is, in a bunch of places, and I think this is very much still true of our space, and can talk about how we think about that and how we deal with that, but I think that just the ceiling is really high. And yes, if you look around, probably even if you take the best tool, any of these fields, there should be a lot more that needs to be done over the next few years. Having that space, having that high ceiling, I think is unique amongst areas of software, at least the degree to which it is high with AI.",
+      "zh": "Michael Truell (00:17:46)：\n完全认同。其中一部分在于，你得有实现跨越式超越的空间，得有你能做的事情。我觉得 AI 令人兴奋的地方在于，在很多领域都是如此——我认为在我们这个方向上尤其仍然成立，我们可以聊聊我们怎么看待、怎么应对这一点——就是天花板真的很高。是的，如果你环顾四周，哪怕拿这些领域里最好的工具来看，未来几年应该都还有大量事情要做。有这样的空间、有这么高的天花板，我觉得在软件的各个方向里是独特的，至少以 AI 带来的这种高度而言是这样。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:18:30):\nLet's come back to the IDE questions. So there's a few routes you could have taken, and other companies are doing different routes. So there's building an IDE for engineers to work within and adding AI magic to it, there's another route of just a full AI agentic dev product, and then there's just a model that is very good at coding, and focusing on building the best possible coding model. What made you decide and see that the IDE path was the best route?",
+      "zh": "Lenny Rachitsky (00:18:30)：\n我们回到 IDE 的问题。当时你们其实有几条路可以走，别的公司也在走不同的路。一条是做一个供工程师在里面工作的 IDE，再往里加 AI 的魔法；另一条是直接做一个完全 AI agent 化的开发产品；还有一条就是做一个特别擅长写代码的模型，专注于打造尽可能强的编程模型。是什么让你们判断并决定，IDE 这条路是最好的？"
+    },
+    {
+      "en": "Michael Truell (00:18:54):\nThe folks who were from the get-go working on just a model were working on end-to-end automation programming. I think they were trying to build something very different from us, which is, we care about giving humans control over all of the decisions in the end tool that they're building. And I think those folks were very much thinking of a future where end-to-end, the whole thing is done by AI, and maybe the AI is making all the decisions too. And so, one, there was a personal interest component. Two, I think that always, we've tried to be intense realists about where the technology is today, very, very, very excited about how AI is going to mature over the course of many decades. But I think that sometimes people... There's an instinct to see AI do magical things in one area, and then kind of anthropomorphize these models, and think it's better than a smart person here, and so it must be better than a smart person there.",
+      "zh": "Michael Truell (00:18:54)：\n那些从一开始就只做模型的人，做的是端到端全自动编程。我觉得他们想做的东西和我们非常不一样：我们在意的是，让人类对最终构建出来的工具里的所有决策保有控制权。而那些人所设想的未来，是整件事从头到尾都由 AI 完成，也许连所有决策都由 AI 来做。所以，第一，这里有个人兴趣的成分。第二，我觉得我们始终努力做极度务实的现实主义者，看清技术今天到了什么位置，同时对 AI 在未来几十年里会如何成熟感到非常非常兴奋。但我觉得有时候人们……有一种本能：看到 AI 在某个领域做出神奇的事情，就开始把这些模型拟人化，觉得它在这里比一个聪明人强，那它在那里肯定也比一个聪明人强。"
+    },
+    {
+      "en": "(00:19:55):\nBut these things have massive issues, and we... From the very start, our product development process was really about dogfooding, and using the tool intensely every day. And we never wanted to ship anything that wasn't useful to us, and we had the benefit of doing that because we were the end users part of our product. And I think that that instills a realism in you around where the tech is right now, and so that definitely made us think that we need the humans to be in the driver's seat, the AI cannot do everything. We're also interested in giving humans that control too for personal reasons, and so that gets you away from just your model company that also gets you away from just this end-end stuff without the human having control.",
+      "zh": "(00:19:55)：\n但这些模型其实有大量问题。我们从最开始，产品开发流程的核心就是 dogfooding（自己吃自己的狗粮），每天高强度地使用这个工具。我们从来不想发布任何对我们自己都没用的东西，而我们之所以能这么做，是因为我们自己就是产品的终端用户。我觉得这会在你心里植入一种对技术当下水平的现实感，所以这确实让我们认定：必须让人类坐在驾驶位上，AI 不可能什么都做。出于个人原因，我们也希望把这种控制权交给人类。这样一来，你就既不会只是一家模型公司，也不会变成那种人类没有控制权的端到端方案。"
+    },
+    {
+      "en": "(00:20:39):\nAnd then the way you get to an IDE versus maybe a plug-in to an existing coding environment is the belief that programming is going to flow through these models, and the active programming is going to change a lot over the course of the next few years. And that the extensibility that existing coding environments have is so, so, so limited, so if you think that the UIs may change a lot, if you think that the form factor programming is going to change a lot, necessarily need to have control over the entire application.",
+      "zh": "(00:20:39)：\n至于为什么是做 IDE，而不是给现有编程环境做个插件——这背后的信念是：编程将会经由这些模型来完成，实际的编程方式在未来几年会发生很大变化。而现有编程环境的可扩展性实在太太太有限了。所以如果你认为 UI 可能会大幅改变，如果你认为编程的形态会大幅改变，那你就必然需要掌控整个应用。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:21:04):\nI know that you guys today have an IDE, and that's probably the bias you have of this is maybe where the future is heading, but I'm just curious, do you think a big part of the future is also going to be AI engineers that are just sitting in Slack and just doing things for you? Is that something that fits into Cursor one day?",
+      "zh": "Lenny Rachitsky (00:21:04)：\n我知道你们今天做的是一个 IDE，这也可能让你们倾向于认为未来就朝这个方向走。但我只是好奇：你觉得未来的很大一部分，会不会也是那种就待在 Slack 里、直接帮你干活的 AI 工程师？这有可能有一天成为 Cursor 的一部分吗？"
+    },
+    {
+      "en": "Michael Truell (00:21:20):\nI think you'll want the ability to move between all of these things fairly effortlessly, and sometimes I think you will want to have the thing kind of go spin off on its own for a while, and then I think you'll want the ability to pull in the AI's work, and then work with it very, very, very quickly, and then maybe have it go spin off again. And so these kind of background versus foreground form factors, I think you want that all to work well in one place. And I think the background stuff, there's a segment of programming that it's especially useful for, which is type of programming tasks where it's very easy to specify exactly what you want without much description, and exactly what correctness looks like without much description.",
+      "zh": "Michael Truell (00:21:20)：\n我觉得你会希望能在所有这些形态之间相当轻松地切换。有时候你会想让这个东西自己跑出去干一会儿，然后你会希望能把 AI 的成果拉回来，非常非常快地在上面继续加工，接着也许再让它自己跑出去。所以这种后台与前台的形态，我觉得你会希望它们在同一个地方都运转良好。而后台那部分，对某一类编程特别有用：就是那种你不需要太多描述，就能非常明确地说清自己想要什么、以及正确性长什么样的编程任务。"
+    },
+    {
+      "en": "(00:22:05):\nBug fixes are a great example of that, but it's definitely not all of programming. So I think that what the IDE is will totally change over time, and our approach to having our own editor was premised on, it's going to have to evolve over time. And I think that that will both include, you can spin off things from different surface areas like Slack, or your issue tracker, or whatever it is, and I think that will also include the pane of glass that you're staring at is going to change a lot. We just mostly think of an IDE as the place where you are building software.",
+      "zh": "(00:22:05)：\n修 bug 就是个很好的例子，但这绝对不是编程的全部。所以我认为 IDE 是什么，会随着时间彻底改变；而我们坚持自己做编辑器，前提就是它必须不断演进。我觉得这既包括你可以从不同的入口把任务派出去，比如 Slack、你的 issue 跟踪系统，或者别的什么地方；也包括你眼前盯着的那块\"玻璃面板\"会发生很大变化。我们对 IDE 的理解基本上就是：它是你构建软件的地方。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:22:38):\nI think something people don't talk enough about with talking about agents and all these AI engineers that are going to be doing all this stuff for you, is basically we're all becoming engineering managers, with a lot of reports that are just not that smart, and you have to do a lot of reviewing, and approving, and specifying. I guess thoughts on that, and is there anything you could do to make that easier? Because that sounds really hard. Anyone that has had a large team, being like, \"Oh my god, all these junior people just checking in with me doing not high quality work over and over.\" It's just like, \"What a life. It's going to suck.\"",
+      "zh": "Lenny Rachitsky (00:22:38)：\n我觉得在谈 agent、谈这些要替你干各种活的 AI 工程师时，有件事大家说得不够多：本质上我们都在变成工程经理，手下带着一大堆并不那么聪明的下属，你得做大量的评审、批准和明确需求。你怎么看这件事？有什么办法能让它轻松一点吗？因为这听起来真的很难。任何带过大团队的人都懂那种感觉：\"天啊，这些初级员工一遍遍来找我确认，交上来的活质量还不高。\"简直就是——\"这日子过的，太糟心了。\""
+    },
+    {
+      "en": "Michael Truell (00:23:11):\nYeah. Maybe you [inaudible 00:23:12] one-on-ones with [inaudible 00:23:15].",
+      "zh": "Michael Truell (00:23:11)：\n是啊。也许你还得跟 [听不清 00:23:15] 开一对一 [听不清 00:23:12]。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:23:15):\nSo many one-on-ones.",
+      "zh": "Lenny Rachitsky (00:23:15)：\n无穷无尽的一对一。"
+    },
+    {
+      "en": "Michael Truell (00:23:17):\nYeah. So the customers we've seen have most success with AI I think are still fairly conservative about some of the ways in which they use this stuff. And so I do think today, the most successful customers really lean on things like our next edit prediction, where your coding is normal, and making the next into actions you're going to do. And then they also really lean on scoping down the stuff that you're going to hand off to the bot, and for a fixed percent of your time spent reviewing code, from an agent, or from an AI overall, you could... There's two patterns. One is, you could spend a bunch of time specifying things up front, the AI goes and works, and then you then go and review the AI's work, and then you're done. That's the whole task.",
+      "zh": "Michael Truell (00:23:17):\n是的。我觉得，我们见过的那些把 AI 用得最成功的客户，在使用方式上其实还是相当保守的。所以我认为，今天最成功的客户，真正倚重的是像我们的\"下一步编辑预测\"这类功能——你照常写代码，它预测你接下来要做的动作。另外，他们也会刻意缩小交给 AI 的任务范围。在审查 AI（或者说 agent）产出的代码上投入固定比例的时间，有两种模式：一种是，你花大量时间事先把需求说清楚，AI 去干活，然后你去审查它的成果，任务就结束了，整个任务就这一轮。"
+    },
+    {
+      "en": "(00:24:07):\nOr you can really chop things up. So you can specify a little bit, AI writes something, review, specify a little bit, AI writes something, review. Autocompletes all in the way of that spectrum. And still we see often the most successful people using these tools are chopping things up right now, and keeping things fairly [inaudible 00:24:28].",
+      "zh": "(00:24:07):\n另一种是把事情切得很碎：先说一点需求，AI 写一点，你审一下；再说一点，AI 再写一点，再审一下。自动补全则处在这个光谱的另一端。而我们看到，目前把这些工具用得最成功的人，往往还是在把事情切碎，让每一步都保持得比较[听不清 00:24:28]。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:24:27):\nThat sounds less terrible. I'm glad there's a solution here. I want to go back to you guys building Cursor for the first time. What was the point where you realized this is ready? What was a moment of, \"Okay, I think this is time to put it out there, and see what happens\"?",
+      "zh": "Lenny Rachitsky (00:24:27):\n听起来没那么糟糕了。很高兴这事儿有解。我想回到你们最初做 Cursor 的时候。你们是在哪个节点觉得\"这东西可以了\"？有没有那么一刻，你觉得\"好，是时候放出去，看看会发生什么了\"？"
+    },
+    {
+      "en": "Michael Truell (00:24:41):\nSo when we started building Cursor, we were fairly paranoid about spinning for a while, without releasing to the world. And so to begin with too, we actually... The first version of Cursor was hand-rolled. Now we use VS Code as a base, like many browsers use Chromium as a base, and hit foot off of that. To begin with, we didn't, and built the prototype of Cursor from scratch, and that involved a lot of work. We had to build our own... There were a lot of things that go into a modern code editor, including support for many different languages, and navigation support for moving amongst the language, error tracking support for things. There's things like an integrated command line, the ability to use remote servers, the ability to connect to remote servers to view and run code. And so we kind of just went on this blitz of building things incredibly quickly, building our own editor from scratch, and then also the AI components.",
+      "zh": "Michael Truell (00:24:41):\n我们刚开始做 Cursor 的时候，特别怕自己闷头空转很久，却迟迟不向外界发布。所以一开始，我们其实是……Cursor 的第一个版本是完全手写的。现在我们以 VS Code 为底座，就像很多浏览器以 Chromium 为底座那样，在此基础上继续开发。但最开始不是这样，我们是从零开始搭 Cursor 的原型，这涉及大量工作。我们得自己造……一个现代代码编辑器要包含的东西非常多：支持多种编程语言、语言内的跳转导航、错误追踪，还有集成命令行、连接远程服务器查看和运行代码的能力，等等。所以我们当时就是一路狂奔，以极快的速度从零造出自己的编辑器，同时还要做 AI 那部分。"
+    },
+    {
+      "en": "(00:25:45):\nIt was after maybe five weeks that we were living on the editor full-time, and had thrown away our previous editor, and we're using a new one. And then once it got to a point where we found it a bit useful, then we put it in other people's hands, and had this very short beta period. And then we launched it out to the world within a couple of months from the first line of code, I think it was probably three months. And it was definitely a, \"Let's just get this out to people and build in public quickly.\" The thing that took us by surprise is we thought we would be building for a couple hundred people for a long time. And from the get-go, there was an immediate rush of interest, and a lot of feedback too. That was super helpful, we learned from that. That's actually why we switched to being based off of VS Code instead of just this hand-rolled thing. A lot of that was motivated by the initial user feedback, and then had been iterating in public from there.",
+      "zh": "(00:25:45):\n大概五周之后，我们就已经全天候活在这个编辑器里了，把之前用的编辑器彻底扔掉，改用新的。等它好用到我们自己觉得有点价值的时候，我们就把它交到别人手里，做了一个很短的 beta 期。从写下第一行代码到正式对外发布，只用了几个月，我记得大概是三个月。当时的心态就是\"赶紧放出去给大家用，快速地在公开中迭代\"。让我们意外的是，我们本以为会在很长一段时间里只服务几百个人。结果一上来，兴趣就涌了过来，还带来大量反馈。这些反馈帮助极大，我们从中学到很多。这也正是我们后来改成基于 VS Code、而不是继续用那个纯手写版本的原因——很大程度上是被早期用户反馈推动的，从那以后就一直在公开中迭代。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:26:44):\nI like how you understated the traction that you got. I think you guys went from $0 to 100 million ARR in a year, year and a half or something like that, which is historic. What do you think was the key to success of something like this? You just talked about dogfooding being a big part of it. You built it in three months, that's insane. What do you think is the secret to your success?",
+      "zh": "Lenny Rachitsky (00:26:44):\n你把拿到的增长说得太轻描淡写了。我记得你们是在一年、一年半左右的时间里，从 0 做到了 1 亿美元 ARR，这是历史级的。你觉得这样的成功，关键是什么？你刚才说 dogfooding（自己用自己的产品）是很大的一部分。三个月就做出来了，太疯狂了。你认为你们成功的秘诀是什么？"
+    },
+    {
+      "en": "Michael Truell (00:27:12):\nThe three-month version wasn't very good, and so I think it's been a sustained paranoia about, there are all of these ways in which this thing could get better. The end goal is really to invent a very new form of programming that involves automating a lot of coding, as we know today. And no matter where we are with Cursor, it feels like we're very, very far away from that end goal, there's always a lot to do. A lot of it hasn't been over rotated on that initial push, but instead is the continued evolution of the tool, and just making the tool consistently better.",
+      "zh": "Michael Truell (00:27:12):\n三个月做出来的那个版本并不怎么样。所以我觉得，靠的是一种持续的危机感：这东西还有无数可以变好的地方。终极目标是发明一种全新的编程形态，把我们今天所知的大量编码工作自动化掉。而无论 Cursor 走到哪一步，我们都觉得自己离那个终点还非常非常远，永远有一大堆事要做。所以关键并不在于最初那一波冲刺用力过猛，而在于工具的持续演进，让它一点一点稳定地变好。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:27:47):\nWas there an inflection point after those three months where things just started to really take off?",
+      "zh": "Lenny Rachitsky (00:27:47):\n在那三个月之后，有没有出现某个拐点，事情就真正开始起飞了？"
+    },
+    {
+      "en": "Michael Truell (00:27:51):\nTo be honest, it felt fairly slow to begin with, and maybe it comes from some impatience on our part. I think there's the overall speed of the growth which continues to take us by surprise. I think one of the things that has been most surprising too is that the growth has been fairly just consistent on an exponential, of just consistent month-over-month growth, accelerated at times by launches on our part and other things. But an exponential to begin with feels fairly slow and the numbers are really low, and so it didn't really feel off to the races to begin with.",
+      "zh": "Michael Truell (00:27:51):\n说实话，一开始感觉挺慢的，可能也有我们自己不够耐心的成分。整体的增长速度至今仍然让我们吃惊。我觉得最让人意外的一点是，增长相当稳定地沿着指数曲线走，就是稳定的环比增长，有时会被我们的发布或其他事件加速一下。但指数增长在早期看起来是很慢的，数字也很小，所以起初并没有那种一飞冲天的感觉。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:28:32):\nTo me this sounds like build it and they will come actually working. You guys just built an awesome product that you loved yourselves as engineers, you put it out, people just loved it, told everyone about it.",
+      "zh": "Lenny Rachitsky (00:28:32):\n在我听来，这就是\"只要东西做出来，用户自然会来\"真的奏效了。你们作为工程师，做出了一个自己都爱不释手的优秀产品，放出去，大家就是喜欢，然后口口相传。"
+    },
+    {
+      "en": "Michael Truell (00:28:42):\nIt being essentially all just us, the team working on the product, and making the product good in lieu of other things one could spend one's time on. We definitely spent time on tons of other things, for instance, building the team was incredibly important, and doing things like support rotations are very important. But some of the normal things that people would maybe reach for in building the company early on, we really let those fires burn for a long time, especially when it came to things like sales and marketing.",
+      "zh": "Michael Truell (00:28:42):\n本质上就是我们这支做产品的团队，把时间都花在把产品做好上，而不是花在别的可做的事情上。当然我们确实在很多其他事情上花了时间，比如组建团队极其重要，安排客服轮值这类事也很重要。但有些人在公司早期通常会去做的那些常规动作，我们真的任由那些火烧了很久，尤其是销售和市场营销这类事。"
+    },
+    {
+      "en": "(00:29:15):\nAnd so just working on the product, and building a product that you like first, your team likes, and then also then adjusting it for some set of users, that can kind of sound simple, but then, as you know, it's hard to do that well. And there are a bunch of different directions one could have run in, a bunch of different product directions.",
+      "zh": "(00:29:15):\n所以就是专注做产品：先做一个你自己喜欢、你的团队喜欢的产品，然后再针对某一群用户去调整它。这听起来好像很简单，但你也知道，真要做好很难。而且可以跑的方向有很多，产品上有太多不同的路可以走。"
+    },
+    {
+      "en": "(00:29:35):\nI think focus, and strategically picking the right things to build, and prioritizing effectively is tricky. I think another thing that's tricky about this domain is, it's kind of a new form of product building, where it's very interdisciplinary in that we are something in between a normal software company and then a foundation model company, in that we're developing a product for millions of people, and that side of things has to be excellent, but then also one important dimension of product quality is doing more and more on the science, and doing more and more on the model side of things in places where it makes sense. And so that element of things doing that well too has been tricky. The overall thing would note is maybe some of these things sound simple to specify, but doing them well is hard, and they're a lot of different way you can run in.",
+      "zh": "(00:29:35):\n我觉得，保持专注、在战略上挑对该做的东西、有效地排优先级，这些都很难。这个领域另一个棘手之处在于，它是一种新形态的产品打造方式，跨学科属性很强：我们介于一家普通软件公司和一家基础模型公司之间。一方面我们在为几百万人做产品，这部分必须做到出色；另一方面，产品质量的一个重要维度，是在科研上投入越来越多，在有意义的地方越来越多地深入到模型层面。所以要把这一块也做好，同样很难。总的来说我想说的是：这些事说起来好像很简单，但做好很难，而且可以奔跑的方向实在太多。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:30:30):\nI'm excited to have Andrew Luo joining us today. Andrew is CEO of OneSchema, one of our podcast sponsors. Welcome, Andrew.",
+      "zh": "Lenny Rachitsky (00:30:30):\n很高兴今天请到 Andrew Luo。Andrew 是 OneSchema 的 CEO，也是我们播客的赞助商之一。欢迎你，Andrew。"
+    },
+    {
+      "en": "Speaker 3 (00:30:38):\nThanks for having me, Lenny. Great to be here.",
+      "zh": "Speaker 3 (00:30:38):\n谢谢邀请，Lenny。很高兴来到这里。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:30:40):\nSo what is new with OneSchema? I know that you work with some of my favorite companies, like Ramp, and [inaudible 00:30:46], and Watershed. I heard you guys launched a new data intake product that automates the hours of manual work that teams spent importing, and mapping, and integrating CSV in Excel files?",
+      "zh": "Lenny Rachitsky (00:30:40):\nOneSchema 最近有什么新进展？我知道你们服务的客户里有不少我很喜欢的公司，比如 Ramp、[听不清 00:30:46]，还有 Watershed。我听说你们推出了一款新的数据接入产品，能把团队在导入、映射、集成 CSV 和 Excel 文件上耗费的大量手工工作自动化掉？"
+    },
+    {
+      "en": "Speaker 3 (00:30:55):\nYes. So we just launched the 2.0 of OneSchema FileFeeds. We've rebuilt it from the ground up with AI. We saw so many customers coming to us with teams of data engineers that struggled with the manual work required to clean messy spreadsheets. FileFeeds 2.0 allows non-technical teams to automate the process of transforming CSV and Excel files with just a simple prompt. We support all of the trickiest file integrations, SFTP, S3, and even email.",
+      "zh": "Speaker 3 (00:30:55):\n是的。我们刚刚发布了 OneSchema FileFeeds 2.0，用 AI 从头重写了一遍。我们看到太多客户找上门来，他们的数据工程师团队被清洗脏乱表格的手工活儿折磨得苦不堪言。FileFeeds 2.0 让非技术团队也能只用一句简单的 prompt，就自动完成 CSV 和 Excel 文件的转换。我们支持所有最棘手的文件集成方式：SFTP、S3，甚至邮件。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:31:22):\nI can tell you that if my team had to build integrations like this, how nice would it be to take this off our roadmap and instead use something like OneSchema.",
+      "zh": "Lenny Rachitsky (00:31:22):\n我可以告诉你，如果我的团队不得不去做这类集成，能把这件事从路线图里拿掉、改用 OneSchema 这样的东西，那该有多好。"
+    },
+    {
+      "en": "Speaker 3 (00:31:30):\nAbsolutely, Lenny. We've heard so many horror stories of outages from even just a single bad record, in transactions, employee files, purchase orders, you name it. Debugging these issues is often like finding a needle in a haystack. OneSchema stops any bad data from entering your system, and automatically validates your files, generating error reports with the exact issues in all bad files.",
+      "zh": "Speaker 3 (00:31:30):\n没错，Lenny。我们听过太多这样的惨痛故事：仅仅一条有问题的记录，就能让交易、员工档案、采购订单——你能想到的任何数据——出故障。排查这类问题往往像大海捞针。OneSchema 能阻止任何脏数据进入你的系统，自动校验你的文件，并生成错误报告，精确指出所有问题文件中的具体问题。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:31:51):\nI know that importing incorrect data can cause all kinds of pain for your customers and quickly lose their trust. Andrew, thank you so much for joining me. If you want to learn more, head on over to oneschema.co., that's oneschema.co.",
+      "zh": "Lenny Rachitsky (00:31:51):\n我知道，导入错误的数据会给客户带来各种麻烦，也会很快让他们失去信任。Andrew，非常感谢你来参加节目。想了解更多，可以访问 oneschema.co，就是 oneschema.co。"
+    },
+    {
+      "en": "(00:32:05):\nWhat is the most counterintuitive thing you've learned so far about building Cursor, building AI products?",
+      "zh": "(00:32:05):\n到目前为止，在做 Cursor、做 AI 产品的过程中，你学到的最反直觉的一件事是什么？"
+    },
+    {
+      "en": "Michael Truell (00:32:11):\nI think one thing that's been counterintuitive for us, [inaudible 00:32:14] added a little bit before, but is, we definitely didn't expect to be doing any of our own model development when we started. As mentioned, when we got into this, there were companies that were immediately from the get-go going and just focusing on training model from scratch. And we had done the calculation for what it to train before, and just knew that that was not [inaudible 00:32:36] going to be able to do. And also felt a bit like focusing one's attention in the wrong area, because there were lots of amazing models out there, and why develop all this work to replicate what other players had done. Especially on the pre-training side of things, taking a neural network that knows nothing, and then teaching it the whole internet.",
+      "zh": "Michael Truell (00:32:11):\n我觉得有一件对我们来说很反直觉的事，[听不清 00:32:14] 前面稍微提到过一点，就是：刚开始的时候，我们完全没想过要自己做模型研发。前面说过，我们进入这个领域时，有些公司一上来就专注于从零开始训练模型。而我们之前算过训练的成本，很清楚那不是我们 [听不清 00:32:36] 能做的事。而且我们也觉得，把精力放在那个方向有点跑偏了，因为外面已经有那么多出色的模型，何必花那么大力气去重复别人已经做过的工作。尤其是在预训练这一侧——拿一个什么都不知道的神经网络，然后把整个互联网教给它。"
+    },
+    {
+      "en": "(00:32:55):\nAnd so we thought we weren't going to be doing that at all, and it seems clear to us from the start that the existing models, there were lots of things that they could be doing for us that they weren't doing, because there wasn't the right tool built for them. In fact though, we do a ton of model development, and internally, it's a big focus for us on the hiring front, and have assembled a fantastic team there.",
+      "zh": "(00:32:55):\n所以我们当时以为自己根本不会碰这块。从一开始我们就看得很清楚：现有模型其实有很多本可以为我们做的事却没做到，原因是没有为它们打造合适的工具。但事实上，我们做了大量模型研发，在内部这也是招聘上的重点方向，我们已经组建了一支非常出色的团队。"
+    },
+    {
+      "en": "(00:33:18):\nAnd it's also been a big win on the product quality side of things for us. And at this point, every magic moment in Cursor involves a custom model in some way. So that was definitely counterintuitive, and surprising, and it's been a gradual thing, where there was an initial use case for training our own model, where it really didn't make sense to use any of the biggest foundation models. That was incredibly successful, moved to another use case that worked really well, and had been going from there. And one of the helpful things in doing this sort of model development is picking your spots carefully, not trying to reinvent the wheel, not trying to focus on places, and maybe where the best foundation models are excellent, but instead kind of focusing on their weaknesses, and how you can complement them.",
+      "zh": "(00:33:18):\n这在产品质量上也给我们带来很大收益。到现在，Cursor 里每一个「魔法时刻」都以某种方式用到了自研模型。所以这确实很反直觉，也很让人意外。而且这是个渐进的过程：最初有一个用例让我们决定训练自己的模型，因为在那个场景下用任何一个最大的基础模型都不合适。那次尝试极其成功，接着我们又换到另一个用例，效果同样很好，然后就这么一路做下来了。做这类模型研发，有一点很有帮助：谨慎选择切入点，不要重复造轮子，不要把力气花在那些顶级基础模型本来就做得很好的地方，而是聚焦它们的弱点，想想怎么补足。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:34:05):\nI think this is going to be surprising to a lot of people hearing that you have your own models. When people talk about Cursor and all the folks in the space, they would kind of call them GPT wrappers, they're just sitting on top of ChatGPT or Sonnet. What you're saying is that you have your own models, talk about just the stack behind the scenes.",
+      "zh": "Lenny Rachitsky (00:34:05):\n我想很多人听到你们有自己的模型会很惊讶。大家谈起 Cursor 和这个领域的其他公司时，往往会把它们叫做「GPT 套壳」，说它们只是架在 ChatGPT 或 Sonnet 之上。而你说的是，你们有自己的模型。聊聊背后这套技术栈吧。"
+    },
+    {
+      "en": "Michael Truell (00:34:21):\nYeah, of course. So we definitely use the biggest foundation models a bunch of different ways, they're really important components of bringing the Cursor experience to people. The places where we use our own models, so sometimes it's to survey a use case that a foundation model wouldn't be able to serve at all for cost or speed reasons. And so one example of that is the autocomplete side of things. And so this can be a little bit tricky for people who don't code to understand, but code is this weird form of work, where sometimes, really, the next 5, 10, 20, 30 minutes of your work is entirely predictable from looking over your shoulder.",
+      "zh": "Michael Truell (00:34:21):\n好，当然。我们确实在很多不同环节用到最大的那些基础模型，它们是把 Cursor 体验带给用户的重要组成部分。至于用自研模型的地方：有时是为了支撑某个基础模型根本无法服务的用例，原因可能是成本，也可能是速度。一个例子就是自动补全。这一点对不写代码的人来说可能有点难理解，但代码是一种很奇特的工作形式：有时候，只要在你身后看一眼，接下来 5 分钟、10 分钟、20 分钟、30 分钟的工作就完全可以预测出来。"
+    },
+    {
+      "en": "(00:35:02):\nAnd I would contrast this with writing. So writing, lots of people are familiar with Gmail's autocomplete, and the different forms of autocomplete that show up when you're trying to post text messages, or emails, or things like that. They can only be so helpful, because often, it's just really not clear what you're going to be writing just by looking at what you've written before. But in code sometimes, when you edit a part of a code base, you're going to need to change things, and in other parts of code base, and it's entirely clear how you're going to need to change things.",
+      "zh": "(00:35:02):\n我会把它和写作对比一下。说到写作，很多人都熟悉 Gmail 的自动补全，以及你发短信、写邮件之类东西时出现的各种自动补全。它们能帮上的忙是有限的，因为很多时候，仅凭你前面写了什么，根本不清楚你接下来要写什么。但在代码里，有时候你改了代码库的某一处，就必然要改动代码库的其他地方，而且该怎么改是完全清楚的。"
+    },
+    {
+      "en": "(00:35:30):\nSo one core part of Cursor is this really suit to autocomplete experience, where you predict the next set of that you're going to be doing across multiple files, across multiple places within a file. And making models good at that use case, one, there's a speed component of, those models need to be really fast, they need to give you a completion within 300 milliseconds. There's also this cost component of, we're running tons, and tons, and tons of molecules, every keystroke, we need to be changing our prediction for what you're going to do next. And then it's also this really specialty use case of, you need models that are really good, not at completing the next token, just a generic tech sequence, but are really good at autocompleting a series of diffs, looking at what's changed within a code base, and then creating the next set of things that are going to change, both deleted and added and all of that, and we found a ton of success in training models specifically for that task.",
+      "zh": "(00:35:30):\n所以 Cursor 的一个核心部分，就是这套非常适配的自动补全体验：跨多个文件、跨文件内多个位置，预测你接下来要做的一组改动。要让模型擅长这个用例，第一是速度：这些模型必须非常快，要在 300 毫秒内给出补全。第二是成本：我们运行着海量的模型调用，每敲一次键，就要更新对你下一步动作的预测。第三，这是一个非常专门的用例：你需要的模型不是擅长补全一段通用文本序列里的下一个 token，而是擅长自动补全一连串 diff——看清代码库里已经改了什么，然后生成接下来要改的那一组内容，包括删除、新增等等。我们发现，专门为这个任务训练模型取得了巨大成功。"
+    },
+    {
+      "en": "(00:36:23):\nSo that's a place where no foundation models are involved, it's kind of our own thing. We don't have a lot of labeling or branding about this in the app, power is a very core part of Cursor. And then another set of places where a user own models are to help things like Sonnet, or Gemini, or GPT, and those sit both on the inputs of those big models, and on the output. On the input side of things, those models are searching throughout a code base, try to figure out the parts of a code base to show to one of these big models. You can kind of think about this as a mini Google search that's specifically built for finding the relevant parts of the code base to show one of these big models.",
+      "zh": "(00:36:23):\n所以这块完全不涉及基础模型，是我们自己的东西。我们在产品里没有给它做太多标注或品牌包装，但它是 Cursor 非常核心的一部分。另一类使用自研模型的地方，是用来辅助 Sonnet、Gemini 或 GPT 这样的大模型，既作用在这些大模型的输入端，也作用在输出端。输入端这边，这些模型会在整个代码库里检索，找出应该展示给大模型的那些代码片段。你可以把它想成一个迷你 Google 搜索，专门用来找到代码库中相关的部分，交给大模型去看。"
+    },
+    {
+      "en": "(00:37:02):\nAnd then on the output side of things, we take the sketches of the changes that these models are suggesting, you make with that code base. And then we have models that then fill in the details of, the high level thinking is done by the smartest models, they spend a few tokens on doing that, and then these smaller specialty incredibly fast models, coupled with some inference tricks, then take those high level changes and turn them actually into full code diffs. And so it's been super helpful for pushing on quality in places where you need a specialty task, and it's been super helpful for pushing on speed, which is such an important dimension of product quality for us too.",
+      "zh": "(00:37:02):\n然后在输出端，我们拿到这些大模型给出的改动草案——也就是它建议你对代码库做的修改。接着由我们的模型来补全细节：高层思路由最聪明的模型完成，它们只花少量 token 做这件事；然后这些更小、更专用、极快的模型，配合一些推理技巧，把这些高层改动真正变成完整的代码 diff。所以这对提升质量非常有帮助，尤其是在需要专门能力的环节；对提升速度也非常有帮助，而速度对我们来说同样是产品质量中极其重要的一个维度。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:37:39):\nThis is so interesting. I just had Kevin Weil on the podcast, CPO of OpenAI, and he calls this the ensemble of models, that's the same way-",
+      "zh": "Lenny Rachitsky (00:37:39):\n这太有意思了。我刚请 OpenAI 的 CPO Kevin Weil 上过播客，他把这叫做「模型集成」（ensemble of models），也是同样的——"
+    },
+    {
+      "en": "Michael Truell (00:37:46):\nYes.",
+      "zh": "Michael Truell (00:37:46):\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:37:46):\n... they work, to use the best feature of each one, and to your point, the cost advantages of using cheaper models. These other models, are they based on Llama and things like that, just open source models that you guys plug into and build on?",
+      "zh": "Lenny Rachitsky (00:37:46):\n……同样的做法，发挥每个模型最强的部分，而且正如你说的，用更便宜的模型还有成本优势。这些其他模型是基于 Llama 之类的吗？就是你们接入并在其上构建的开源模型？"
+    },
+    {
+      "en": "Michael Truell (00:38:00):\nYeah. So again, we try to be very pragmatic about the place that we're going to do this work, and we don't want to reinvent the wheel. And so starting from the very best pre-trained models that exist out there, often open source ones, sometimes in collaboration with these big model providers that don't share their weights out into the world, because the thing we care about last is the ability to read line by line, the matrix of weights that then go to give you a certain output. We just care about the ability to train these things, to post-train them. And so by and large, yes, open source models, sometimes working with the closed source providers too to tune things.",
+      "zh": "Michael Truell (00:38:00):\n是的。还是那句话，我们对在哪里投入这项工作非常务实，不想重复造轮子。所以我们会从市面上最好的预训练模型出发，通常是开源模型，有时也会和那些不对外公开权重的大模型厂商合作。因为我们最不关心的，恰恰是能逐行读取那个权重矩阵、看它如何产生某个输出。我们只关心能不能训练它们、能不能做后训练。所以总体来说，是的，主要是开源模型，有时也和闭源厂商合作来做调优。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:38:42):\nThis leads to a discussion that a lot of AI founders always think about and investors, which is moats, and defensibility in AI. So it feels like one is custom models, is a moat in the space. How do you just think about long-term defensibility in the space, knowing there's other folks, as you said, launching constantly trying to eat your lunch?",
+      "zh": "Lenny Rachitsky (00:38:42):\n这就引出了一个很多 AI 创业者和投资人一直在思考的话题：护城河，以及 AI 领域的可防御性。感觉其中一条就是自研模型，在这个领域算是一道护城河。你怎么看这个领域长期的可防御性？毕竟正如你所说，不断有其他玩家冒出来，想抢你的饭碗。"
+    },
+    {
+      "en": "Michael Truell (00:39:03):\nI think that there are ways to build in inertia and traditional moats, but I think by and large, we're in a space where it is incumbent on us to continue to try to build the best thing, and everyone in this industry. And I truly just think that the ceiling is so high that no matter what entrenchment you build, you can be leapfrogged. And I think that this resembles markets that are maybe a little bit different from normal software markets, normal enterprise markets of the past. I think one that comes to mind is the market for search engines at the end of 1999, or at the end of the '90s and beginning of the 2000s. I think another market that comes to mind that resembles this market in many ways, it's actually just the development of the peripheral computer and many computers in the '70s, '80s, '90s.",
+      "zh": "Michael Truell (00:39:03):\n我觉得，惯性和传统意义上的护城河都是可以建立的，但总体而言，我们所在的这个领域，要求我们——以及这个行业里的每一个人——必须持续不断地做出最好的东西。我真心认为天花板太高了，无论你筑起多深的壁垒，都可能被人一步跨过。我觉得这更像是一些与过去的常规软件市场、常规企业级市场略有不同的市场。我能想到的一个例子，是 1999 年底、也就是九十年代末到两千年代初的搜索引擎市场。另一个在很多方面与之相似的市场，其实是七十、八十、九十年代个人电脑乃至整个计算机产业的发展。"
+    },
+    {
+      "en": "(00:40:03):\nAnd I think that, yes, in each of those markets, the ceiling was incredibly high, it was possible to swish. You could keep getting value for the incremental hour of a smart person's time, the incremental R&D dollar for a really long time, you wouldn't run out of useful things to build. And then in search in particular, not on the computer case, adding distribution was helpful for making the product better too, in that you could tune the algorithms, you could tune the learning based off of the data and the feedback you're getting from users. And I think that all of those dynamics exist in our market too. And so I think maybe the sad truth for people like us, but then the amazing truth for the world is, I think that there are many leapfrogs that exist, there's more useful things to build. We're a long way away from where we can compete in 5, 10 years, and it's incumbent in our state to keep that going.",
+      "zh": "(00:40:03):\n我认为，在那些市场里，天花板都高得惊人，你随时可能被反超。聪明人多投入一个小时、研发上多投入一块钱，都能在很长一段时间里持续换来价值，你根本不会把有用的东西做完。而在搜索这个案例里（计算机那个案例不是这样），渠道分发还能反过来让产品变得更好：你可以基于用户的数据和反馈去调优算法、调优学习过程。我觉得这些机制在我们这个市场里同样存在。所以，对我们这样的人来说，也许残酷的事实是——但对整个世界而言却是极好的事实——反超的机会还有很多，值得做的东西也还有很多。我们离五年、十年后能达到的水平还差得很远，而保持这种推进，是我们责无旁贷的事。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:40:55):\nSo what I'm hearing, this sounds like a lot more like a consumer sort of moat, where it's just, be the best thing consistently so that people stick with you versus creating lock-in and things like that, where they're just... Like Salesforce, where it's just contracts with the entire company, and you have to use this product.",
+      "zh": "Lenny Rachitsky (00:40:55):\n所以我听下来，这更像是一种消费级的护城河：只要你始终是最好的，用户就会一直留在你这儿；而不是靠制造锁定效应之类的东西——比如 Salesforce，跟整家公司签合同，你就不得不用这个产品。"
+    },
+    {
+      "en": "Michael Truell (00:41:10):\nYeah. I think the important thing to note is, if you're in a space where you run out of useful things to do very quickly, then that's not a great situation to be in. But if you're in a place where big investments, and having more and more great people working on the right path can keep giving you value, then you can get these economies of scale of R&D, and you can deeply work on the technology in the right direction, and get to a place where that is defensible. But yes, it is... I think there's a consumer-like tendency to it, and I really think it's just about building the best thing possible.",
+      "zh": "Michael Truell (00:41:10):\n是的。我想有一点很重要：如果你所在的领域，很快就把有用的事情做完了，那处境就不太妙。但如果你所在的领域，大额投入、以及越来越多优秀的人朝着正确方向努力，都能持续带来价值，那你就能获得研发上的规模经济，可以在正确的方向上深耕技术，最终走到一个具备防御力的位置。不过没错，它确实……我觉得这里有一种偏消费品的倾向，而我真的认为，核心就是把最好的东西做出来。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:41:48):\nDo you think in the future there's one winner in this space, or do you think it's going to be a world of a number of products like this?",
+      "zh": "Lenny Rachitsky (00:41:48):\n你觉得未来这个领域会是一家独大，还是会出现一堆这样的产品？"
+    },
+    {
+      "en": "Michael Truell (00:41:53):\nI think the market is just so very big. You asked about the IDE thing early on, and one thing that I think a trip of some people that were thinking about the space is, they looked at the IDE market of the past 10 years, and they said, \"Who's making money off of the editors?\" It's this super fragmented space where everyone kind of has their own thing, with their own figuration, and there's one company that actually makes money off making great editors, but that company is only so big. And then the conclusion was, it was going to look like that in the future. And I think that the thing that people missed was that there was only so much you could do building an editor in the 2010s for coders, and the company that made money off of editors was doing things like making it easy to navigate around a code base, and doing some error checking and type checking for things, and having good debugging tools.",
+      "zh": "Michael Truell (00:41:53):\n我觉得这个市场实在太大了。你前面问过 IDE 的问题，我认为一些思考这个领域的人踩过的一个坑是：他们看了过去十年的 IDE 市场，然后问：\"谁靠编辑器赚到钱了？\"这是一个极度碎片化的领域，每个人都有自己的那一套、自己的配置，真正靠做好编辑器赚到钱的只有一家公司，而那家公司的体量也就那么大。于是他们得出结论：未来也会是这个样子。我觉得他们忽略的一点是，在 2010 年代，为程序员做一个编辑器，能做的事情本来就有限；那家靠编辑器赚钱的公司，做的无非是让代码库里的跳转导航更方便、做一些错误检查和类型检查、提供好用的调试工具。"
+    },
+    {
+      "en": "(00:42:57):\nWhich were all very useful, but I think that the set of things you can build for programmers, I think the set of things you can build for knowledge workers in many different areas just goes very far and very deep. The problem in front of all of us is the automation of a lot of busy work and knowledge work, and really changing all the areas of knowledge work in front of us to be much higher level and more productive.",
+      "zh": "(00:42:57):\n这些都很有用，但我认为，你能为程序员构建的东西、乃至你能为各行各业的知识工作者构建的东西，可以走得非常远、非常深。摆在我们所有人面前的问题，是把大量繁琐的事务性工作和知识工作自动化，真正让眼前所有知识工作的领域变得更高层次、更高产。"
+    },
+    {
+      "en": "(00:43:19):\nSo that was a long-winded way to say, I think the market's really, really big that we're in. I think it's much bigger than people have realized than the other building tools for developers in the past. And I think that there will be a bunch of different solutions. I think that there will be one company, to be determined if it's going to be us, but I do think that there will be one company that builds the general tool that builds almost all the world's software, and that will be a very, very generationally big business. But I think that there will be kind of niches you can occupy in doing something for a particular segment of the market, or for a very particular part of the software development life cycle. But the general programming shifts from just writing formal programming languages to something way higher level. This is the application you purchase and use to do that. I think that there will be generally one winner there, and it will be a very big business.",
+      "zh": "(00:43:19):\n所以绕了这么一大圈，我想说的是：我们所在的这个市场真的非常非常大。我认为它比过去那些给开发者做工具的人所意识到的要大得多。我觉得未来会出现一批不同的解决方案。我认为会有一家公司——是不是我们还待定——但我确实相信，会有一家公司做出那个通用工具，全世界几乎所有软件都由它构建出来，那将是一家世代级别的巨型企业。但同时也会存在一些细分空间：你可以服务某个特定的市场人群，或者软件开发生命周期中某个非常具体的环节。而当通用的编程方式从书写形式化的编程语言，转向某种高得多的层次时，你用来做这件事的那个应用——我认为那里最终会有一个赢家，而且会是一门非常大的生意。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:44:10):\nJuicy. Along those lines, it's interesting that Microsoft was actually at the center of this first, with an amazing product, amazing distribution, Copilot you said was the thing that got you over the hump of, \"Wow, there could be something really big here.\" And it doesn't feel like they're winning, it feels like they're falling behind. What do you think happened there?",
+      "zh": "Lenny Rachitsky (00:44:10):\n有意思。顺着这个话题，很耐人寻味的是，微软其实最早站在这个位置上：产品出色、分发渠道强大，你也说过 Copilot 是让你跨过那道坎、意识到\"哇，这里可能藏着很大的机会\"的东西。但现在感觉他们并没有在赢，反而像是在掉队。你觉得那里发生了什么？"
+    },
+    {
+      "en": "Michael Truell (00:44:34):\nI think that there are specific historical reasons why Copilot might not have lived up... So far have lived up to the expectations that some people have for it, and then I think that there are structural reasons. I think the structural reason is... And to be clear, Microsoft, in the Copilot case, obviously a big inspiration for our work, and in general, I think they do lots of awesome things, and we're users of many Microsoft products, but I think that this is a market that's not super friendly to incumbents, in that a market that's friendly to incumbents might be one where there's only so much to do, it kind of gets commoditized fairly quickly, and you can bundle that in with other products, and where the ROI between different products is quite small. And in that case, perhaps it doesn't make sense to buy the innovative solution, it makes sense to just kind of buy the thing that's bundled in with other stuff.",
+      "zh": "Michael Truell (00:44:34):\n我觉得 Copilot 到目前为止没能达到某些人对它的期待，既有具体的历史原因，也有结构性原因。先说结构性原因……需要说明的是，就 Copilot 这件事而言，微软显然给了我们很大启发；总体上我认为他们做了很多很棒的事情，我们自己也是很多微软产品的用户。但我认为，这是一个对在位者不太友好的市场。对在位者友好的市场，可能是那种可做的事情有限、很快就商品化的市场，你可以把它打包进其他产品里，而不同产品之间的投入产出差距很小。在那种情况下，买那个创新方案也许并不划算，直接买捆绑在其他东西里的那个反而更合理。"
+    },
+    {
+      "en": "(00:45:31):\nAnother market that might be particularly helpful for incumbents is one where there's... From the get-go, you have your stuff in one place, and it's really, really excruciatingly hard to switch, and for better or for worse. I think in our case, you can try out different tools, and you can decide which product you think is better. And so that's not super friendly to incumbents, and that's more friendly to whoever you think is going to have the most innovative product. And then the specific historical reasons, as I understand them are the group of people that worked on the first version of Copilot have, by and large, gone on to do other things at other places. I think it's been a little hard to coordinate among all the different departments and parties that might be involved in making something like this.",
+      "zh": "(00:45:31):\n另一种可能特别有利于在位者的市场，是从一开始你的东西就都集中在一处，切换起来极其痛苦——无论这是好是坏。而在我们这个案例里，你可以试用不同的工具，然后自己判断哪个产品更好。所以这对在位者不太友好，反而更有利于那个你认为能做出最具创新性产品的人。至于具体的历史原因，据我了解，做第一版 Copilot 的那批人，大多已经离开去做别的事情、去了别的地方。我觉得，要在所有可能参与这类项目的部门和团队之间协调一致，是有难度的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:46:15):\nI want to come back to Cursor. A question I like to ask everyone that's building a tool like this, if you could sit next to every new user that uses Cursor for the first time, just whisper a couple tips in their ear to be more successful, most successful with Cursor, what would be 1 or 2 tips?",
+      "zh": "Lenny Rachitsky (00:46:15):\n我想回到 Cursor。有个问题我喜欢问每一个做这类工具的人：如果你能坐在每一位第一次使用 Cursor 的新用户旁边，在他们耳边悄悄说一两条建议，让他们把 Cursor 用得最成功，你会说哪一两条？"
+    },
+    {
+      "en": "Michael Truell (00:46:32):\nI think right now, and we'd want to fix this at a product level, a lot of being successful with Cursor is kind of having a taste for what the models can do, both what complexity of a task they can handle, and how much you need to specify things to that model, but having a taste for the quality of the model, and where its gaps exist, and what it can do and what it can't. And right now, we don't do a good job in the product of educating people around that, and maybe giving people some swim lanes, giving people some guidelines.",
+      "zh": "Michael Truell (00:46:32):\n我觉得就目前而言——这一点我们希望能在产品层面解决——能否用好 Cursor，很大程度上取决于你对模型能力有没有一种\"手感\"：它能处理多复杂的任务，你需要把事情交代到多细，以及对模型的质量、它的短板在哪里、什么能做、什么不能做，心里有没有数。而现在，我们在产品里并没有把这件事教好，也没有给用户划出一些清晰的边界、给出一些指引。"
+    },
+    {
+      "en": "(00:47:06):\nBut to develop that taste, would give two tips. So one is, as mentioned before, would bias less toward, trying in one go to tell the model, \"Hey, here's exactly what I want you to do.\" Then seeing the output, and then either being disappointed or accepting the entire thing for an entire big task. Instead what I would do is I would chop things up into bits, and you can spend basically the same amount of time specifying things overall, but chopped up more. So you're specifying a little bit, you're getting a little bit of work, you're specifying a little bit, getting a little bit of work, and not doing as much the, \"Let's write a giant thing telling the model exactly what to do.\" I think that will be a little bit of a recipe for disaster right now.",
+      "zh": "(00:47:06):\n但要培养这种手感，我有两条建议。第一条，就像前面说的，别太倾向于一口气把话说完——\"喏，这就是我要你做的全部事情\"，然后看输出结果，要么大失所望，要么整个照单全收，而这还是一整个大任务。我会换个做法：把事情切成小块。你花在描述需求上的总时间基本一样，只是拆得更碎。说一点，拿到一点成果；再说一点，再拿到一点成果，而不是写一大篇东西，把要模型做的事一股脑交代清楚。我觉得后者在当下多少算是自找麻烦。"
+    },
+    {
+      "en": "(00:47:48):\nAnd so biasing toward chopping things up. At the same time, and it might make sense to do this on a side project and not on your professional work, I would encourage people to, especially developers who are used to existing workflows for building software, I would encourage people to explicitly try to fall on their face, and try to discover the limits of what these models can do by being ambitious in a safe environment, like perhaps a side project, and trying to kind of go around town, use AI to the fullest. Because a lot of the time, we run into people who haven't given the AI yet a fair shake, and are underestimating its abilities. So generally biasing towards chopping things up and making things smaller, but to discover the limits of what you can do there, explicitly just try to go for broke in a safe environment, and get a taste for... You might be surprised in some of the places where the model doesn't break.",
+      "zh": "(00:47:48):\n所以要倾向于把事情拆小。与此同时——这件事也许更适合放在业余项目里做，而不是你的正式工作——我想鼓励大家，尤其是那些已经习惯了既有软件开发流程的开发者，主动去摔几个跟头：在一个安全的环境里（比如一个业余项目）放开手脚，尽可能把 AI 用到极致，以此摸清这些模型能力的边界。因为我们经常遇到一些人，还没真正给过 AI 一个公平的机会，就低估了它的能力。所以总体上，一方面倾向于把事情拆小、做小；另一方面，为了探到能力的上限，就在安全的环境里放手一搏，去建立那种手感……有些你以为模型会崩的地方，它反而没崩，这可能会让你意外。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:48:45):\nWhat I'm essentially hearing is build a gut feeling of what the model can do, and how far it can take an idea versus just kind of guiding it along. And I bet that you need to rebuild this gut every time there's a new model launch, when it's on... I don't know, 4.0 comes out, you have to do this again. Is that generally right?",
+      "zh": "Lenny Rachitsky (00:48:45):\n我听下来的意思 basically 就是：要建立起一种直觉，知道模型能做什么、能把一个想法推进到什么程度，而不是一路手把手地引导它。而且我猜，每次有新模型发布，你都得把这套直觉重建一遍——比如我不知道，4.0 出来了，你就得重来一次。大体上是这样吗？"
+    },
+    {
+      "en": "Michael Truell (00:49:04):\nYes. For the past few years, it hasn't been as big as I think the first experience people have had with some of these big models. This is also a problem we would hope to solve much better just for users, and take the burden off of them. But each of these things have slightly different quirks and different personalities.",
+      "zh": "Michael Truell (00:49:04):\n是的。过去这几年，这种落差没有人们第一次接触某些大模型时那么大。这也是我们希望替用户解决得更好、让他们不必再背这个负担的问题。但每个模型都有各自略微不同的怪癖和脾气。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:49:26):\nAlong these lines, something that people are always debating tools like Cursor, are they more helpful to junior engineers, or are they more helpful to senior engineers? Do they make senior engineers 10X better? Do they make junior engineers more like senior engineers? Who do you think benefits most today from Cursor?",
+      "zh": "Lenny Rachitsky (00:49:26):\n顺着这个话题，关于 Cursor 这类工具，大家一直在争论：它们对初级工程师帮助更大，还是对资深工程师帮助更大？是让资深工程师效率提升十倍，还是让初级工程师变得更像资深工程师？你觉得今天谁从 Cursor 中获益最多？"
+    },
+    {
+      "en": "Michael Truell (00:49:43):\nI think across the board. Both of these cohorts benefit in big ways. It's a little hard to say on the relative ranking. I will say, they fall into different anti-patterns. The junior engineers we see going a little too wholesale, relying on AI for everything, and we're not yet in a place where you can kind of do that end-to-end on a professional tool, working with tens, hundreds of other people within a long-lived code base. And then the senior engineers... For many folks, it's not true for all, and we actually often... One of the ways these tools are adopted is, there's developer experience teams within companies, often those are staffed by incredibly senior people, because often, those are people who are building tools to make the rest of the engineers within an organization more productive.",
+      "zh": "Michael Truell (00:49:43):\n我觉得是全面受益，两类人都从中获得了很大的好处。相对排名有点难说。我要说的是，他们各自掉进了不同的反模式。我们看到的初级工程师，有点过于全盘依赖 AI 去做所有事，而现在还没到能在专业场景里端到端这么干的地步——你要和几十上百号人协作，代码库还是长期维护的那种。至于资深工程师……对很多人来说是这样，当然不是所有人。而且实际上我们经常……这类工具被采用的路径之一是：公司内部有开发者体验团队，这些团队往往由极其资深的人组成，因为他们通常就是在做工具，让组织里其他工程师更高效。"
+    },
+    {
+      "en": "(00:50:33):\nAnd we've seen some very, very boundary pushing kind of... We've seen people who are on the front lines of really trying to adopt the technology as much as possible there. But by and large, I would say on average, as a group, the senior engineers underrate what AI can do for them, and stick to their existing workflows. And so the relative ranking is a little hard, I think they fall into different anti-patterns, but they both, by and large, yet get big benefits with these tools.",
+      "zh": "(00:50:33):\n我们见过一些非常敢于突破边界的人……在这件事上，他们处在最前线，真的在尽最大可能拥抱这项技术。但总体而言，作为一个群体，我认为资深工程师平均低估了 AI 能为他们做什么，仍然固守原有的工作流程。所以相对排名确实不好排，我觉得他们是掉进了不同的反模式，但总的来说，两类人目前都从这些工具里获得了很大收益。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:51:04):\nThat makes absolute sense. I love that it's two ends of the spectrum, expect too much, don't expect enough. It's like the three bears allegory.",
+      "zh": "Lenny Rachitsky (00:51:04):\n完全说得通。我很喜欢这个说法：光谱的两端，一端期望过高，一端期望不足。就像三只熊的那个寓言。"
+    },
+    {
+      "en": "Michael Truell (00:51:15):\nYeah.",
+      "zh": "Michael Truell (00:51:15):\n是啊。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:51:16):\nYeah. Okay.",
+      "zh": "Lenny Rachitsky (00:51:16):\n嗯，好。"
+    },
+    {
+      "en": "Michael Truell (00:51:18):\nYeah. Maybe the sort of senior, but not staff, right in the middle.",
+      "zh": "Michael Truell (00:51:18):\n对，也许正好卡在中间的是那种资深、但还没到 staff 级别的人。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:51:24):\nInteresting. Okay. Just a couple more questions. What's something that you wish you knew before you got into this role? If you could go back to Michael at the beginning of Cursor, which was not that long ago, and you could give him some advice, what's something that you would tell him?",
+      "zh": "Lenny Rachitsky (00:51:24):\n有意思。好，再问几个问题。有什么是你希望自己在担任这个角色之前就知道的？如果你能回到 Cursor 刚起步时的 Michael 身边——那其实也没过多久——给他一点建议，你会告诉他什么？"
+    },
+    {
+      "en": "Michael Truell (00:51:38):\nThe tough thing with this is, it feels like so much of the hard-won knowledge is tacit, and a bit hard to communicate verbally. And the sad fact of life feels like for some areas of human endeavor, you kind of do need to fall on your face to... Either need to fall on your face to learn the correct thing, or you need to be around someone who's a great example of excellence in the thing. And one area where we have felt this is hiring. I think that we actually were... So we tried to be incredibly patient on the hiring front.",
+      "zh": "Michael Truell (00:51:38):\n这个问题难就难在，很多来之不易的经验都是隐性的，很难用语言讲清楚。生活里有个挺无奈的事实：在某些领域，你好像非得亲自摔一跤不可——要么摔一跤才能学到正确的东西，要么身边得有一个在这方面堪称卓越典范的人。招聘就是我们深有体会的一个领域。我觉得我们其实……我们在招聘上一直努力做到极有耐心。"
+    },
+    {
+      "en": "(00:52:20):\nIt was really important to us that, both for personal reasons and also for, I think actually for the company's strategy, having a world-class group of engineers and researchers to work on Cursor with us was going to be incredibly important. Also, getting people who fit... A certain mix of intellectual curiosity and experimentation, because there can be so many new things we need to build. And then also an intellectual honesty, and maybe micro-pessimism, bluntness, because if all the noise, and... Especially as the company's grown, and the business has grown, keeping a level head I think is incredibly important too.",
+      "zh": "(00:52:20):\n对我们来说，拥有一支世界级的工程师和研究员队伍来一起做 Cursor，是极其重要的——既出于个人层面的原因，我认为也出于公司战略的考虑。同时，还要找到具备某种特质组合的人：求知欲和实验精神，因为我们要造的新东西可能非常多；还有智识上的诚实，或许再加上一点微观层面的悲观和直率——因为噪音太多了，尤其随着公司和业务不断变大，保持清醒的头脑我觉得也极其重要。"
+    },
+    {
+      "en": "(00:52:59):\nBut getting the right group of people into the company was the thing that maybe more than anything else, apart from building the product, we really, really fussed over. We actually waited a long time to grow the team because of that. And I think that many people you hear hired too fast, think we actually hired too slow to begin with. I think it could have been remedied, I think we could have been better at it.",
+      "zh": "(00:52:59):\n但把合适的一批人招进公司，可能是除了做产品之外，我们最最较真的一件事。正因如此，我们等了很久才扩张团队。你常听人说自己招人招得太快，我倒觉得我们一开始招得太慢了。我想这是可以补救的，我们本可以做得更好。"
+    },
+    {
+      "en": "(00:53:28):\nAnd the method of recruiting that we ended up eventually falling into and working really well for us, which isn't that novel, of going after people that we think are really world-class, and recruiting them over the course of, in some cases, many years, ended up working for us in the end, but I don't think we were very good at it to begin with. And so I think that there were hard-won lessons around both who was the right profile, who actually made sense in that team, what did greatness look like, and then how to talk with someone about the opportunity, and get them excited if they really weren't looking for anything. There were lots of learnings there about how to do that well, and that took us a bit of time.",
+      "zh": "(00:53:28):\n我们最终摸索出来、并且用得特别顺的那套招聘方法，其实并不新鲜：锁定我们认为真正世界级的人，然后持续去争取，有些情况下要花上好几年。这套办法最后对我们奏效了，但我不觉得我们一开始就做得很好。所以我觉得，这里面积累了不少来之不易的教训：什么样的人才是对的画像、谁真正适合这个团队、卓越究竟长什么样；以及怎么跟一个人聊这个机会，在他压根没在找工作的情况下把他打动。这里面有很多如何做好它的经验，我们花了一些时间才学到。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:54:12):\nWhat are some of those learnings for folks that are hiring right now? What's something you missed or learned?",
+      "zh": "Lenny Rachitsky (00:54:12):\n对正在招人的人来说，这些经验里有哪些值得分享？有什么是你当初忽略了、或者后来才学到的？"
+    },
+    {
+      "en": "Michael Truell (00:54:18):\nI think to start with, maybe we actually biased a little bit too much towards looking for people who fit the archetype of well-known school, very young, had done the things that were high credential in those well-known school environments. And actually, I think found... Were lucky early on to find fantastic people who are willing to do this with us who were later careered. I think we should kind of spent a bunch of time on maybe a little bit the wrong profile to begin with, and part of that was a seniority thing. Part of that was kind of an interest and experience thing too, we have hired people who are excellent, excellent, excellent and very young, but they maybe look in some cases slightly different from being straight out of central casting.",
+      "zh": "Michael Truell (00:54:18):\n首先我觉得，我们一开始可能有点过于偏向某一类画像：名校出身、非常年轻、在那些名校环境里拿过各种硬通货式的资历。而实际上，我觉得我们早期很幸运，找到了一批愿意跟我们一起干这件事的、职业生涯已经走到更后阶段的出色的人。我想我们一开始大概在不那么对的画像上花了不少时间，其中一部分是资历深浅的问题，另一部分是兴趣和经历的问题。我们也招到过极其极其出色、又非常年轻的人，但他们某些情况下看上去，并不完全像是照着标准模板选出来的那种人。"
+    },
+    {
+      "en": "(00:55:12):\nAnother lesson is just, we very much evolved our interview loop, and so now, we have a hand-rolled set of interview questions, and then core our... Core to how we interview too, is actually, we have people onsite for two days, and do a project with us, a work test project. And that has worked really well, that increasingly you're finding that. I think how to learn about what people are interested in, and put our best foot forward, and letting them know about the opportunity when they're really not looking for anything, and have those conversations. There's definitely been... Gotten better at that over time.",
+      "zh": "(00:55:12):\n另一个经验是，我们的面试流程做了很大的调整。现在我们有一套自己手写的面试题；而面试的核心环节其实是：我们请候选人到现场待两天，和我们一起做一个项目，一个工作测试项目。这个做法效果非常好，而且越来越多地被沿用下来。我想，还有一点是如何了解一个人真正感兴趣的东西，如何把我们最好的一面展现出来——在对方其实并没有在找机会的时候，让他们知道这里有这样一个机会，并展开这样的对话。这方面我们确实随着时间做得越来越好了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:55:53):\nDo you have a favorite interview question that you like to ask?",
+      "zh": "Lenny Rachitsky (00:55:53):\n你有没有特别喜欢问的面试题？"
+    },
+    {
+      "en": "Michael Truell (00:55:56):\nI think this two-day work test which we thought would not scale past a few people has had surprising staying power. And the great thing about it is, it lets someone go end-to-end on it like a real project. It's not work that we use, it's canned list of projects. But it gives you two days of seeing a real work product, and it doesn't have to be incredibly time-enhancing other teams from time. You can take the time you would spend in a half day or one day onsite, and you kind of spread it out over those two days, and give someone a lot of time to do work on their projects, and so that can actually help it scale.",
+      "zh": "Michael Truell (00:55:56):\n我觉得这个两天的工作测试，本来我们以为人多了就撑不住了，结果它的生命力出乎意料地强。它最大的好处是，能让一个人像做真实项目那样，从头到尾走完一遍。这些活儿我们不会真的拿去用，是一份预先准备好的项目清单。但它能让你用两天时间看到一份真实的工作产出，而且并不一定要占用其他团队特别多的时间。你可以把原本花半天或一天现场面试的时间，摊到这两天里，给候选人充足的时间去做他们的项目——这样反而有助于它规模化。"
+    },
+    {
+      "en": "(00:56:38):\nIt helps to enforce, do you want to be around this person type test, because you are around this person for two days, a bunch of meals with them. We didn't expect that one to stick around, but that has been really, really important to our value to process, and then also important to getting people excited at, especially the very early stages of the company. Because before, people are using the product, and know about it. And when the product is comparatively not very good, really, the only thing you have going for you is a team of people that some people find special and want to be around. And the two days would give us a chance to just have this person meet us, and in some cases, hopefully get convinced that they want to throw in with us. That one was unexpected. Not exactly an interview question, but kind of like a forward interview.",
+      "zh": "(00:56:38):\n它还能帮你完成那种\"你愿不愿意和这个人待在一起\"的检验，因为你要和这个人共处两天，一起吃好几顿饭。我们没想到这一条会一直保留下来，但它对我们的招聘流程真的非常非常重要，同时在公司早期阶段，对让人兴奋起来也很关键。因为那时候，人们还没在用我们的产品，也不了解它，产品相对来说还很不好，你真正能拿得出手的，只有一群让某些人觉得特别、愿意与之共事的人。这两天给了我们一个机会，让这个人认识我们，有些情况下，希望他能被说服，愿意加入我们。这一点是我们没预料到的。严格说它不算一道面试题，更像是一场前置的面试。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:57:29):\nThe ultimate interview question. So just to be very clear about what you're describing, you give them an assignment, like, \"Build this feature in our actual code base, work with the team to code it and ship it.\" Is that roughly right?",
+      "zh": "Lenny Rachitsky (00:57:29):\n终极面试题。为了把你说的这件事讲清楚：你们给他们一个任务，比如\"在我们真实的代码库里把这个功能做出来，和团队一起写代码、把它发布上线\"。大致是这样吗？"
+    },
+    {
+      "en": "Michael Truell (00:57:40):\nYes. So we don't use the IP, not shift end-to-end, but it's like a mock... Very often in our code base, \"Here's a real mini two-day project. You're going to do it end-to-end.\" Largely being left alone, there's collaboration too. And then we're a pretty imprisoned company, in almost all cases, it's actually just sitting in office with us too.",
+      "zh": "Michael Truell (00:57:40):\n是的。不过我们不会用他们的知识产权，也不是真的端到端上线，而是一个模拟项目……很多时候就在我们的代码库里，\"这是一个真实的、为期两天的迷你项目，你要从头做到尾。\"大部分时间是让他自己独立干，但也有协作。而且我们是一家相当坚持线下办公的公司，所以几乎所有情况下，他其实就是坐在办公室里和我们一起干活。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:58:02):\nAnd you've been saying that this has scaled to even today, so how big are you guys at this point?",
+      "zh": "Lenny Rachitsky (00:58:02):\n你刚才说这套做法一直沿用到了今天，那你们现在规模有多大？"
+    },
+    {
+      "en": "Michael Truell (00:58:07):\nSo we are going on 60 people.",
+      "zh": "Michael Truell (00:58:07):\n我们快到 60 人了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:58:10):\nSo small for the scale and impact. I was thinking it'd be a lot larger than that.",
+      "zh": "Lenny Rachitsky (00:58:10):\n以你们的体量和影响力来说，这算很小了。我本以为会大得多。"
+    },
+    {
+      "en": "Michael Truell (00:58:15):\nYeah.",
+      "zh": "Michael Truell (00:58:15):\n是啊。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:58:16):\nAnd I imagine the largest percent is engineers?",
+      "zh": "Lenny Rachitsky (00:58:16):\n我猜占比最大的是工程师？"
+    },
+    {
+      "en": "Michael Truell (00:58:19):\nYeah. To be clear, a big part of the work ahead of us is building a group of people that is bigger, and awesome, and can continue to make the product better, and the service we give to customers better. And so you don't plan to stay that small for longer, wouldn't hope so. But part of the reason that that number is small is, the percentage of engineering and research and design is very high within the company, and so many software companies when they have roughly 40 engineers would be over 100 people, because there's lots of operational work, and often, they're very, very sales-led from the get-go, and that's just quite labor-intensive. And here, we started from a place of being incredibly lean in product-led, and we now serve lots of our market customers, and it built that out, but there's much more to do there.",
+      "zh": "Michael Truell (00:58:19):\n是的。说清楚一点：接下来我们要做的一大块工作，就是把这支队伍建得更大、更强，能持续把产品做得更好，把给客户的服务做得更好。所以我们并不打算长期保持这么小的规模，也不希望如此。但这个数字之所以小，一部分原因是公司里工程、研究和设计的占比非常高。很多软件公司在有大约 40 名工程师的时候，总人数早就超过 100 了，因为有大量运营性的工作，而且它们往往从一开始就非常非常销售驱动，那是相当耗人力的。我们则是从极度精简、产品驱动的状态起步的，如今已经服务了大量客户，这块也搭建起来了，但还有很多要做的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:59:10):\nA question I wanted to ask you, there's so much happening in AI, there's things launching every... There's newsletters, many newsletters, whose entire function is to tell you what is happening in AI every single day. Running a company that's at the center, the white-hot center of this space, how do you stay focused, and how do you help your team stay focused, and heads down, and just build and not get distracted by all these shiny things?",
+      "zh": "Lenny Rachitsky (00:59:10):\n有个问题我一直想问你：AI 领域正在发生的事情太多了，每隔一阵就有新东西发布……有很多 newsletter，它们存在的唯一功能就是每天告诉你 AI 圈发生了什么。经营一家处在这个领域最炙手可热的中心位置的公司，你怎么保持专注？又怎么帮团队保持专注、埋头做事、只管把东西做出来，而不被这些光鲜的新玩意儿分心？"
+    },
+    {
+      "en": "Michael Truell (00:59:35):\nI think hiring is a big part of it, and if you get people with the right attitude. All of this should be asterisked in, I think we're doing well there, I think that we'd probably be doing better there too, and it's something that we should probably talk even more about as a company. But I think that hiring people with the right disposition, people who are less focused on external validation, more focused on building something really great, more focused on doing really high quality work, and people who are just generally level-headed, and maybe the highs aren't very high, the lows aren't very low. I think hiring can get you through a lot here, and I think that's actually a learning throughout the company, is that for any... You need process, you need hierarchy, you need lots of things, but for any kind of organizational tool that you're introducing into a company, the result you're looking to get from that tool also... You can go pretty far on hiring people with the right behaviors that you want to resolve from that for organizational thing.",
+      "zh": "Michael Truell (00:59:35):\n我觉得招聘是很重要的一环，前提是你招到心态对的人。这些话都得打个星号：我觉得我们在这方面做得不错，但大概还可以做得更好，而且作为一家公司，我们 probably 应该更多地谈论这件事。但我认为，招到性情合适的人——不那么在意外部认可，更在意做出真正出色的东西，更在意做出高质量的工作，整体上头脑冷静，也许高点不会太高、低点也不会太低——招聘能帮你解决很多问题。这其实是整个公司的一条经验：你需要流程，需要层级，需要很多东西，但对于你引入公司的任何一种组织工具，你想从这个工具里得到的结果……只要招到具备你希望这个组织机制带来的那些行为的人，你就能走得相当远。"
+    },
+    {
+      "en": "(01:00:39):\nAnd the specific example that comes to mind is, we've been able to get away with not a ton of process yet on the engineering front, and I think we need a little bit more process, but for our size, not a ton of process, by hiring people who I think are really excellent. One is hiring people that are level-headed. I think two is just talking about it a lot. I think three is hopefully leading by example. And for us personally, we've since 2021, 2022 been professionally working on this, and been working on AI, and we've just seen a sea change of the comings and goings of various technologies and ideas of... If you're to transport yourself back to end of 2021, beginning of 2022, this is GPT-3, Instruct GPT doesn't exist, there's no Dolly, there's no stable diffusion. And then we've gone through all of those image technologies existing, ChatGPT and that rise, and GPT-4, all of these new models, all these different modalities, all the video stuff, and only a very small number of these things really kind of affects the business.",
+      "zh": "(01:00:39):\n一个具体的例子是：在工程这条线上，我们至今没上太多流程也照样运转。我觉得我们需要再多一点流程，但以我们的规模来说，并不多——靠的就是招到我认为真正优秀的人。第一是招头脑冷静的人。第二我觉得就是反复地讲这件事。第三是希望能以身作则。对我们个人而言，从 2021、2022 年起我们就在专业地做这件事，一直在做 AI，我们目睹了各种技术和想法来来去去的沧海桑田……如果你把自己传送回 2021 年底、2022 年初，那时只有 GPT-3，InstructGPT 还不存在，没有 DALL·E，没有 Stable Diffusion。然后我们经历了这些图像技术的出现、ChatGPT 及其崛起、GPT-4、所有这些新模型、各种不同的模态、所有视频相关的东西——而其中真正会影响到业务的，只有极少数。"
+    },
+    {
+      "en": "(01:01:45):\nSo I think we've kind of just built up a little bit of an immune system, and know when an event comes around that actually is really going to matter for us. This dynamic too of there being lots, and lots, and lots of chatter, but then maybe only a few things that really matter, I think has been mirrored in AI over the last decade, where there have been so many papers on deep learning in academia, so many papers on AI in academia, then the amazing thing is there are really a lot of... A lot the progress of AI can be attributed to some very simple elegant ideas that have stayed around, and the vast majority of ideas that have been put out there haven't had staying power, and haven't mattered a ton. And so the dynamic is a little bit mirrored in the evolution of deep learning as a field overall.",
+      "zh": "(01:01:45):\n所以我觉得我们已经建立起了一点免疫系统，知道什么时候出现的事件才是真正对我们重要的。这种\"讨论声浪一波接一波、多到不行，但真正重要的也许只有几件事\"的动态，我觉得在过去十年的 AI 领域也有同样的映照：学术界关于深度学习的论文那么多，关于 AI 的论文那么多，而神奇的是，AI 的很大一部分进展，其实可以归功于少数几个非常简单优雅、并且一直留存下来的想法；绝大多数被提出来的想法都没有生命力，也没那么重要。所以这种动态，和深度学习作为一个领域整体的演进过程，是有点相互映照的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:02:33):\nLast question. What do you think people still most misunderstand, or maybe don't fully grasp about where things are heading with AI in building in the way the world will change?",
+      "zh": "Lenny Rachitsky (01:02:33):\n最后一个问题。关于 AI 的走向、关于构建方式以及世界将如何改变，你觉得人们最普遍的误解，或者说还没有完全理解的是什么？"
+    },
+    {
+      "en": "Michael Truell (01:02:46):\nPeople are still a little bit occupied too much, either end of a spectrum of it's all going to happen very fast, and this is all bluster, and hype, and snake well, and I think we're in the middle of a technology shift that's going to be incredibly consequential. I think it's going to be more consequential than the internet, I think it's going to be more consequential than any shift in tech that we've seen since the advent of computers. And I think it's going to take a while, and I think it's going to be a multi-decade thing, and I think many different groups will be consequential in pushing it forward.",
+      "zh": "Michael Truell (01:02:46):\n人们还是有点过于纠结在光谱的两端：要么认为一切都会很快发生，要么认为这全是虚张声势、炒作和江湖骗术。而我认为，我们正处在一场影响极其深远的技术变革之中。我觉得它的影响会比互联网更大，比自计算机问世以来我们见过的任何一次技术变革都更大。同时我认为它需要时间，会是一件跨越数十年的事情，而且会有许多不同的群体在推动它向前的过程中发挥重要作用。"
+    },
+    {
+      "en": "(01:03:24):\nAnd to get to a world where computers can increasingly do more, and more, and more for us, there's all of these independent problems that need to be knocked down, and progress needs to be made on them, and some of those are on the science side of things of getting these models to understand different types of data, be faster, cheaper, smarter, conform to the modalities that we care about, take actions in the real world. And then some of it's on how we're going to work with them, and what's the experience that a human should actually be seeing and controlling on a computer, and working with these things.",
+      "zh": "(01:03:24):\n而要走到那样一个世界——计算机能越来越多地替我们做事——中间有一大堆彼此独立的问题需要逐个攻克，每一个都得取得进展。其中一些属于科学层面：让这些模型理解不同类型的数据，变得更快、更便宜、更聪明，适配我们关心的交互形态，能在真实世界里采取行动。另一些则关乎我们将如何与它们协作：人在计算机上究竟应该看到什么、掌控什么，以怎样的体验与这些东西共事。"
+    },
+    {
+      "en": "(01:03:58):\nBut I think it's going to take decades. I think that there's going to be lots of amazing work to do. I think that also, one of the most... A pattern of a group that I think will be especially important here, not to talk our own book, but I think is the company that works on automating and augmenting a particular area of knowledge work, builds both the technology under the surface for that, integrating the best parts from providers, sometimes doing it in-house, and then also builds the product experience for that. I think people who do that, and... We're trying to do it in software, people do that in other areas, I think those folks will be really, really, really consequential. Not just for the end value that users see, but then I think as they get to scale, they'll be really important for pushing forward the technology, because I think they'll be able to build... The most successful of them will be able to build very, very big businesses. So, excited to see the rise of other companies like that in other areas.",
+      "zh": "(01:03:58):\n但我认为这需要几十年。会有大量了不起的工作等着去做。我还觉得，有一种类型的团队会在这里格外重要——不是自卖自夸——就是那种专注于把某一类知识工作自动化、增强化的公司：它既打造底层技术，整合各家供应商最好的部分，有时也自己研发；同时又打造面向用户的产品体验。我认为做这件事的人——我们试图在软件领域做，也有人在其他领域做——会非常、非常、非常重要。不只是因为他们交付给用户的最终价值，还因为一旦他们做到规模，就会成为推动技术进步的重要力量，因为他们有能力建立起……其中最成功的那些，能做成非常非常大的生意。所以我很期待看到其他领域涌现出这样的公司。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:04:59):\nI know you guys are hiring. For folks that are interested in, \"Hey, I want to go work here, and build this sort of stuff.\" What kind of roles are you looking for right now? Anyone specifically you're trying... Any roles you're most excited about filling ASAP? What should people know if they're curious?",
+      "zh": "Lenny Rachitsky (01:04:59):\n我知道你们在招人。如果有人想\"我想去你们那儿工作，做这类东西\"，你们现在在找什么样的岗位？有没有哪些职位是你特别希望尽快补上的？感兴趣的人应该了解些什么？"
+    },
+    {
+      "en": "Michael Truell (01:05:12):\nThere are so many things that this group of people need to do that we are not get equipped to do. Generic across the board, first of all, and so if you don't think we have a role for something, maybe you should reach out, that won't actually be the case. And maybe we can actually learn from you, and decide that we need something that we weren't yet aware of. But by and large, I think that two of the most important things for us to do this year are have the best product in the space, and then grow it. And we're kind of in this land grab mode, where almost everyone in the world is either using no tool like ours, or they're using one that's maybe developing less quickly. So growing Cursor too is a big goal, and I would say, especially always on the hunt for folks who... Excellent engineers, designers, researchers, but then folks all across the business side too.",
+      "zh": "Michael Truell (01:05:12):\n这个团队要做的事情太多了，多到我们目前根本没能力全部覆盖。首先，这是普遍情况。所以如果你觉得我们没有适合你的岗位，也许还是应该联系我们，因为实际情况未必如此。说不定我们能从你身上学到东西，进而意识到我们需要某个此前压根没想到的角色。但总体来说，我认为今年对我们最重要的两件事是：做出这个领域最好的产品，然后把它做大。我们现在有点像在\"跑马圈地\"——全世界几乎每个人，要么没用过我们这类工具，要么用的是一款迭代速度可能更慢的产品。所以把 Cursor 做大也是一个重要目标。我会说，我们一直在寻找优秀的人才：工程师、设计师、研究员，业务侧的各类人才也一样。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:06:13):\nI can't help but ask this question now that you talk about engineers, there's this question of just, \"AI's going to write all our code.\" But everyone's still hiring engineers like crazy. All the foundational models, so many open roles.",
+      "zh": "Lenny Rachitsky (01:06:13):\n既然你提到工程师，我忍不住要问这个问题：大家都在说\"AI 会把我们的代码全写了\"，可所有人还是在疯狂招工程师。那些基础模型公司，开放的岗位多得不得了。"
+    },
+    {
+      "en": "Michael Truell (01:06:28):\nYeah. We're not out there tooting the horn of, people can learn to code.",
+      "zh": "Michael Truell (01:06:28):\n是啊。我们可不是在外面鼓吹\"人人都能学会编程\"的那一派。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:06:29):\nDo you think there's going to be an inflection point of engineering roles start to slow down? I know this is a big question, but just... Do you see engineers being more and more needed across all these companies, or do you think at some point there's all these Cursor agents running building for us?",
+      "zh": "Lenny Rachitsky (01:06:29):\n你觉得会不会出现一个拐点，工程岗位的需求开始放缓？我知道这是个大问题，但就是……你看到的是所有这些公司对工程师的需求越来越大，还是说到某个时候，会有一堆 Cursor agent 跑起来替我们把东西造出来？"
+    },
+    {
+      "en": "Michael Truell (01:06:45):\nAgain, we have the view that there's this both long messy middle of it not jumping to a, just you step back, and you ask for all your stuff to be done, and you have your engineering department. And very much, you want to evolve from programming as it exists today, we want humans to be in the driver's seat, and we think even in the end state, that's giving folks control over everything is really important, and you will need professionals to do that, and decide what the software looks like.",
+      "zh": "Michael Truell (01:06:45):\n还是那句话，我们认为中间会有一段漫长而混乱的过渡期，不会一下子跳到那种状态：你往后一靠，把所有活儿都交代出去，然后就自带一个工程部门。我们非常明确地希望从今天的编程方式逐步演进，让人始终坐在驾驶位上。我们认为即便到了终局，把一切的控制权交到人手里依然极其重要，而这需要专业人士来做，由他们决定软件应该长成什么样。"
+    },
+    {
+      "en": "(01:07:18):\nSo both I think that, yes, engineers are definitely needed. I think that engineers will be able to do much more. I think the demand for software is very lasting, which is not the most novel thing, but I think it's kind of crazy to think about how expensive and labor-intensive it is to build things that are pretty simple and easy to specify, or it would look like it to the outside observer, and just how hard those things are to do right now.",
+      "zh": "(01:07:18):\n所以我认为，一方面，工程师肯定是需要的；另一方面，工程师能做的事情会多得多。我觉得对软件的需求是非常持久的——这算不上什么新鲜观点，但你想想会觉得挺离谱：那些相当简单、很容易描述清楚的东西，或者在外人看来很简单的东西，做起来居然那么昂贵、那么费人力，而现在要把它们做好又那么难。"
+    },
+    {
+      "en": "(01:07:49):\nAll of the stuff that exists right now that's justified by the cost and demand that we have now, if you could bring that down by [inaudible 01:07:56], I think you would have tons, and tons, and tons of more stuff that we could do in our computers, tons more tools. And I've felt this, where... One of my early jobs actually was working for a biotechnology company, and it was building internal tools for them, and the off-the-shelf tools that existed were horrible, and did not fit their use case at all. And then the internal tools I was building, there was definitely a ton of demand there for things that could be built, and that far outstripped just the things that I could build in the time that I was with them.",
+      "zh": "(01:07:49):\n今天已经存在的这些东西，都是在当前的成本和需求下才算得过账才做出来的。如果你能把成本降低 [听不清 01:07:56]，我认为我们在计算机上能做的事情会多出无数倍，会多出无数工具。我自己就有过这种体会——我早期的一份工作其实是在一家生物科技公司，给他们做内部工具。市面上现成的工具糟透了，完全不符合他们的使用场景。而我在做的内部工具，那边确实有海量待建的需求，远远超出我在那段时间里能做完的量。"
+    },
+    {
+      "en": "(01:08:29):\nThe physics of working on computers are so great, you should be able to basically just move everything around, do everything that you want to do. There's still so much friction, I think that there's much more demand for software than what we can build today with things costing like a blockbuster movie to make simple productivity software. And so I think long into the future, yes, there will actually be more demand for engineers.",
+      "zh": "(01:08:29):\n在计算机上干活的\"物理条件\"其实好得不得了，你本该可以随意挪动一切、做任何你想做的事。可现实中的摩擦还是太多了。我认为软件的需求远远超过我们今天的建造能力——做一款简单的生产力软件，成本竟然堪比拍一部大片。所以我认为，放眼很长远的未来，对工程师的需求实际上会更多。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:08:51):\nIs there anything that we didn't cover that you wanted to mention? Any last nugget wisdom you wanted to leave listeners with? You could also say no, because we've done a lot.",
+      "zh": "Lenny Rachitsky (01:10:00 之前的 01:08:51):\n还有什么我们没聊到、但你想提的吗？有没有什么最后的智慧结晶想留给听众？你也可以说没有，因为我们已经聊了很多了。"
+    },
+    {
+      "en": "Michael Truell (01:09:00):\nWe think a lot about how you set up a team to be able to make new stuff, in addition to continuing to improve the stuff that you have right now. And I think if we were to be successful, IDE is going to have to change a ton, [inaudible 01:09:18] looks like is going to have to change a ton going into the future. And if you look around, the companies we respect, there are definitely examples of companies that have continued to really ride the wave of many leapfrogs, and continue to actually push the frontier. But they're kind of rare too, it's a hard thing to do. So part of that is just kind of thinking about the thing, and trying to reflect on it in our good days, and the first principle side of things, part of it's also trying to get in and study past examples of greatness here, and that's something that we think about a lot too.",
+      "zh": "Michael Truell (01:09:00):\n我们经常思考的一个问题是：怎么搭建一个团队，让它在持续改进现有产品的同时，还能做出新东西。我认为如果我们要成功，IDE 必须发生巨大的变化，[听不清 01:09:18] 的样子在未来也必须发生巨大的变化。看看周围，在我们尊敬的公司里，确实有一些例子：它们持续踏上一轮又一轮的技术跃迁浪潮，不断推动前沿。但这样的公司也挺罕见的，这件事很难做到。所以一部分功夫在于思考这件事本身，在状态好的日子里从第一性原理出发去反思；另一部分则是深入研究过去那些伟大的案例——这也是我们花很多心思的地方。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:10:00):\nYeah. Yeah. Before we started recording, you had all these books behind you, and I was like, \"What's that over there?\" It's the history of some old computer company that was influential in a lot of ways that I've never heard of. And I think that says a lot about you of, where a lot of this innovation comes from, is studying the past, and study history, and what's worked and what hasn't.",
+      "zh": "Lenny Rachitsky (01:10:00):\n是啊，是啊。开始录制之前，你身后摆着那么多书，我当时还想\"那本是什么？\"结果是某家老牌计算机公司的历史，那家公司在很多方面都很有影响力，我却从没听说过。我觉得这很能说明你这个人：很多创新的来源，就是研究过去、研究历史，看什么奏效了、什么没奏效。"
+    },
+    {
+      "en": "(01:10:19):\nOkay. Where can folks find you online if they want to reach out and maybe apply? You said that there may be roles they may not even be aware of, where do they go find that, and then how can listeners be useful to you?",
+      "zh": "(01:10:19):\n好。如果大家想在网上找到你、联系你，甚至投个简历，该去哪儿？你说有些岗位可能大家根本不知道，那要去哪里了解？另外，听众能为你做些什么？"
+    },
+    {
+      "en": "Michael Truell (01:10:28):\nYeah. If folks are interested in working on this stuff, would love to speak, they can find... If they go to cursor.com, they can kind of both find the product and find out how to reach us.",
+      "zh": "Michael Truell (01:10:28):\n好的。如果有人对做这些事情感兴趣，我们非常乐意聊聊。他们可以上 cursor.com，既能找到产品，也能找到联系我们的方式。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:10:41):\nEasy. Michael, thank you so much for being here. This was incredible.",
+      "zh": "Lenny Rachitsky (01:10:41):\n很简单。Michael，非常感谢你来做客。这次聊得太棒了。"
+    },
+    {
+      "en": "Michael Truell (01:10:44):\nIt was wonderful. Thank you.",
+      "zh": "Michael Truell (01:10:44):\n我也很开心。谢谢你。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:10:46):\nBye, everyone.",
+      "zh": "Lenny Rachitsky (01:10:46):\n各位，再见。"
+    },
+    {
+      "en": "(01:10:49):\nThank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating, or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com. See you in the next episode.",
+      "zh": "(01:10:49):\n非常感谢你的收听。如果你觉得这期内容有价值，可以在 Apple Podcasts、Spotify 或你常用的播客应用上订阅本节目。也请考虑给我们打个分或留个评论，这真的能帮助更多听众发现这档播客。你可以在 lennyspodcast.com 找到所有往期节目，或了解更多关于本节目的信息。下期再见。"
+    }
+  ]
+}

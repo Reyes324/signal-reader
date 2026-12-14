@@ -1,0 +1,170 @@
+{
+  "id": "karpathy-auto-grade-hn",
+  "title": "Auto-grading decade-old Hacker News discussions with hindsight",
+  "author": "Andrej Karpathy",
+  "org": "Eureka Labs / 前 OpenAI 联创",
+  "category": "OpenAI / GPT",
+  "type": "essay",
+  "url": "https://karpathy.bearblog.dev/auto-grade-hn/",
+  "wordCount": 1037,
+  "zhCharCount": 2762,
+  "audioFile": "/data/audio/karpathy-auto-grade-hn.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:16:59.477Z",
+  "summaryData": {
+    "title_zh": "用 LLM 给十年前的 Hacker News 讨论打分：Karpathy 的「后见之明」时间胶囊",
+    "one_liner": "当智能便宜到不必计量，十年前的每条评论都会被重新审判——Karpathy 花 58 美元做了个示范。",
+    "summary": "2015 年 12 月的 Hacker News 首页上，Swift 刚开源、Figma 刚发布、OpenAI 刚刚宣布成立。十年后，Karpathy 偶然翻到这些旧帖，一边读一边在心里给评论者的「预见力」打分，随即意识到：这件事 LLM 做得比人好得多。他先用 Opus 4.5 vibe coding 三小时搭出流水线，抓取 31 天×30 篇共 930 篇文章与完整评论，再交给 GPT 5.1 Thinking 按六段式提示词做回溯分析——摘要、后来实际发生了什么、评出「最有先见之明」与「最离谱」评论、给每位评论者打 A+ 到 F 的成绩，最后给出 0–10 的趣味分。全程约一小时、花费约 58 美元，结果做成静态站点与「名人堂」。他的两个宏观论点更值得从业者细品：一是预测未来的能力可以被训练；二是「未来的 LLM 正在看着你」——当智能便宜到不必计量，今天所有靠「无人细看」而成立的言行都将被完整重建与审视。对产品设计者而言，这也是一个范式样本：把海量非结构化历史语料 + 事后事实喂给模型，就能低成本产出可排序、可聚合的判断。",
+    "key_points": [
+      "工程成本极低：Opus 4.5 vibe coding 约 3 小时完成项目，930 次 GPT 5.1 Thinking 调用（31 天×30 篇）耗时约 1 小时、花费约 58 美元，代码与中间数据全部开源可复现。",
+      "提示词是核心设计：六段式结构强制输出「最有先见之明/最离谱」奖项、逐人 A+~F 评级和 0–10 趣味分，并规定严格格式以便程序解析，从而把单次点评聚合成跨时间的账号声誉排行。",
+      "名人堂用 IMDb 式加权均分排序，pcwalton、tptacek、paulmd、cstross、moxie 等被评为最具洞察力；往下滑则能看到 HN 熟悉的「噪声」，形成鲜明对照。",
+      "两个宏观判断：预测未来的能力可通过训练与努力获得；以及「security by obscurity」式的行为假设将失效——智能太便宜时，一切历史记录都能被完美重建与综合。"
+    ],
+    "quotes": [
+      "做个好人吧，未来的 LLM 正在看着你。",
+      "我认为很多人当下的行为方式，隐含着一种「靠无人细看获得安全」的假设。但如果智能真的变得便宜到不必计量，对一切进行完美的重建与综合就将成为可能。"
+    ],
+    "tags": [
+      "LLM应用",
+      "Karpathy",
+      "Vibe Coding",
+      "Hacker News",
+      "提示词工程"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# Auto-grading decade-old Hacker News discussions with hindsight",
+      "zh": "# 用事后之明给十年前的 Hacker News 讨论打分"
+    },
+    {
+      "en": "10 Dec, 2025",
+      "zh": "2025 年 12 月 10 日"
+    },
+    {
+      "en": "TLDR: https://karpathy.ai/hncapsule/",
+      "zh": "太长不看：https://karpathy.ai/hncapsule/"
+    },
+    {
+      "en": "Yesterday I stumbled on this HN thread Show HN: Gemini Pro 3 hallucinates the HN front page 10 years from now, where Gemini 3 was hallucinating the frontpage of 10 years from now. One of the comments struck me a bit more though - Bjartr linked to the HN frontpage from exactly 10 years ago, i.e. December 2015. I was reading through the discussions of 10 years ago and mentally grading them for prescience when I realized that an LLM might actually be a lot better at this task. I copy pasted one of the article+comment threads manually into ChatGPT 5.1 Thinking and it gave me a beautiful analysis of what people thought + what actually happened in retrospect, even better and significantly more detailed than what I was doing manually. I realized that this task is actually a really good fit for LLMs and I was looking for excuses to vibe code something with the newly released Opus 4.5, so I got to work. I'm going to get all the front pages of December (31 days, 30 articles per day), get ChatGPT 5.1 Thinking to do the analysis, and present everything in a nice way for historical reading.",
+      "zh": "昨天我偶然刷到一个 HN 帖子《Show HN: Gemini Pro 3 hallucinates the HN front page 10 years from now》，里面 Gemini 3 在幻想十年后的首页长什么样。不过更打动我的是其中一条评论——Bjartr 贴出了整整十年前、也就是 2015 年 12 月的 HN 首页。我一边翻着十年前的那些讨论，一边在心里给它们的先见之明打分，忽然意识到：这件事 LLM 可能比我做得好得多。我手动把其中一篇文章连同评论区复制粘贴进 ChatGPT 5.1 Thinking，它给出了一份漂亮的分析：当时人们怎么想，事后实际发生了什么——比我自己做的更好，也详细得多。我意识到这个任务其实非常适合 LLM，而我正好在找借口用刚发布的 Opus 4.5 vibe code 点什么，于是就动手了。我打算抓取 12 月每一天的首页（31 天，每天 30 篇文章），让 ChatGPT 5.1 Thinking 做分析，再用一种舒服的方式呈现出来，供人当作历史来读。"
+    },
+    {
+      "en": "There are two macro reasons for why I think the exercise is interesting more generally:",
+      "zh": "我觉得这个练习在更普遍的意义上也有意思，主要有两个宏观原因："
+    },
+    {
+      "en": "- I believe it is quite possible and desirable to train your forward future predictor given training and effort.",
+      "zh": "- 我相信，只要经过训练和努力，你完全可以、也很值得去训练自己那个\"面向未来的预测器\"。"
+    },
+    {
+      "en": "- I was reminded again of my tweets that said \"Be good, future LLMs are watching\". You can take that in many directions, but here I want to focus on the idea that future LLMs are watching. Everything we do today might be scrutinized in great detail in the future because doing so will be \"free\". A lot of the ways people behave currently I think make an implicit \"security by obscurity\" assumption. But if intelligence really does become too cheap to meter, it will become possible to do a perfect reconstruction and synthesis of everything. LLMs are watching (or humans using them might be). Best to be good.",
+      "zh": "- 我又想起了自己发过的那条推文：\"做个好人，未来的 LLM 在看着。\"这句话可以往很多方向理解，但这里我想聚焦在\"未来的 LLM 在看着\"这一点上。我们今天做的一切，将来都可能被极其细致地审视，因为这么做将是\"免费\"的。我觉得人们当下的很多行为方式，都隐含着一个\"靠无人知晓来保安全\"（security by obscurity）的假设。但如果智能真的变得便宜到不值得计量，那么对一切事情做完美的重建与综合就成了可能。LLM 在看着（或者说，使用它们的人可能在看着）。最好还是做个好人。"
+    },
+    {
+      "en": "Vibe coding the actual project was relatively painless and took about 3 hours with Opus 4.5, with a few hickups but overall very impressive. The repository is on GitHub here: karpathy/hn-time-capsule. Here is the progression of what the code does:",
+      "zh": "用 vibe coding 把这个项目做出来相当顺利，用 Opus 4.5 花了大约 3 小时，中间有几个小磕绊，但整体表现非常惊艳。代码仓库在 GitHub 上：karpathy/hn-time-capsule。下面是这套代码的工作流程："
+    },
+    {
+      "en": "- Given a date, download the frontpage of 30 articles",
+      "zh": "- 给定一个日期，下载首页的 30 篇文章"
+    },
+    {
+      "en": "- For each article, download/parse the article itself and the full comment thread using Algolia API.",
+      "zh": "- 对每篇文章，用 Algolia API 下载并解析文章本身以及完整的评论区。"
+    },
+    {
+      "en": "- Package up everything into a markdown prompt asking for the analysis. Here is the prompt prefix I used:",
+      "zh": "- 把所有内容打包成一个 markdown prompt，请求分析。这是我用的 prompt 前缀："
+    },
+    {
+      "en": "The following is an article that appeared on Hacker News 10 years ago, and the discussion thread.",
+      "zh": "以下是一篇十年前出现在 Hacker News 上的文章，以及它的讨论帖。"
+    },
+    {
+      "en": "Let's use our benefit of hindsight now in 6 sections:",
+      "zh": "现在让我们利用事后之明，分 6 个部分来分析："
+    },
+    {
+      "en": "1. Give a brief summary of the article and the discussion thread.\n2. What ended up happening to this topic? (research the topic briefly and write a summary)\n3. Give out awards for \"Most prescient\" and \"Most wrong\" comments, considering what happened.\n4. Mention any other fun or notable aspects of the article or discussion.\n5. Give out grades to specific people for their comments, considering what happened.\n6. At the end, give a final score (from 0-10) for how interesting this article and its retrospect analysis was.",
+      "zh": "1. 简要总结这篇文章和讨论帖。\n2. 这个话题后来怎么样了？（对该话题做简短调研并写一段总结）\n3. 结合后来实际发生的事，评出\"最有先见之明\"和\"错得最离谱\"的评论奖。\n4. 提及文章或讨论中其他有趣或值得注意的地方。\n5. 结合后来实际发生的事，给具体的人的评论打分。\n6. 最后，为这篇文章及其回顾分析的有趣程度给出一个总分（0-10）。"
+    },
+    {
+      "en": "As for the format of Section 5, use the header \"Final grades\" and follow it with simply an unordered list of people and their grades in the format of \"name: grade (optional comment)\". Here is an example:",
+      "zh": "至于第 5 部分的格式，请使用标题 \"Final grades\"，后面直接跟一个无序列表，列出人名和分数，格式为 \"name: grade (optional comment)\"。示例如下："
+    },
+    {
+      "en": "Final grades\n- speckx: A+ (excellent predictions on ...)\n- tosh: A (correctly predicted this or that ...)\n- keepamovin: A\n- bgwalter: D\n- fsflover: F (completely wrong on ...)",
+      "zh": "Final grades\n- speckx: A+ (excellent predictions on ...)\n- tosh: A (correctly predicted this or that ...)\n- keepamovin: A\n- bgwalter: D\n- fsflover: F (completely wrong on ...)"
+    },
+    {
+      "en": "Your list may contain more people of course than just this toy example. Please follow the format exactly because I will be parsing it programmatically. The idea is that I will accumulate the grades for each account to identify the accounts that were over long periods of time the most prescient or the most wrong.",
+      "zh": "当然，你的列表可以比这个玩具示例包含更多人。请严格遵循这个格式，因为我会用程序来解析它。我的想法是，把每个账号的分数累积起来，从而找出那些在长时间跨度里最有先见之明、或者错得最离谱的账号。"
+    },
+    {
+      "en": "As for the format of Section 6, use the prefix \"Article hindsight analysis interestingness score:\" and then the score (0-10) as a number. Give high scores to articles/discussions that are prominent, notable, or interesting in retrospect. Give low scores in cases where few predictions are made, or the topic is very niche or obscure, or the discussion is not very interesting in retrospect.",
+      "zh": "至于第 6 部分的格式，请使用前缀 \"Article hindsight analysis interestingness score:\"，然后跟上分数（0-10）这个数字。对于事后看来重要、 notable 或有趣的文章/讨论，给高分。如果几乎没什么预测，或者话题非常小众冷门，或者讨论事后看来并不怎么有趣，就给低分。"
+    },
+    {
+      "en": "Here is an example:\nArticle hindsight analysis interestingness score: 8\n---",
+      "zh": "示例如下：\nArticle hindsight analysis interestingness score: 8\n---"
+    },
+    {
+      "en": "- Submit prompt to GPT 5.1 Thinking via the OpenAI API",
+      "zh": "- 通过 OpenAI API 把 prompt 提交给 GPT 5.1 Thinking"
+    },
+    {
+      "en": "- Collect and parse the results",
+      "zh": "- 收集并解析结果"
+    },
+    {
+      "en": "- Render the results into static HTML web pages for easy viewing",
+      "zh": "- 把结果渲染成静态 HTML 网页，方便浏览"
+    },
+    {
+      "en": "- Host the html result pages on my website: https://karpathy.ai/hncapsule/",
+      "zh": "- 把这些 HTML 结果页托管在我的网站上：https://karpathy.ai/hncapsule/"
+    },
+    {
+      "en": "- Host all the intermediate results of the data directory if someone else would like to play. It's the file data.zip under the exact same url prefix (intentionally avoiding a direct link).",
+      "zh": "- 把 data 目录里所有中间结果也放出来，供有兴趣的人自己玩。文件是同一个 url 前缀下的 data.zip（故意不放直接链接）。"
+    },
+    {
+      "en": "I spent a few hours browsing around and found it to be very interesting. A few example threads just for fun:",
+      "zh": "我花了几个小时四处翻看，觉得非常有意思。随手举几个帖子为例："
+    },
+    {
+      "en": "- December 3 2015 Swift went open source.",
+      "zh": "- 2015 年 12 月 3 日 Swift 开源。"
+    },
+    {
+      "en": "- December 6 2015 Launch of Figma",
+      "zh": "- 2015 年 12 月 6 日 Figma 发布"
+    },
+    {
+      "en": "- December 11 2015 original announcement of OpenAI :').",
+      "zh": "- 2015 年 12 月 11 日 OpenAI 最初的发布公告 :')。"
+    },
+    {
+      "en": "- December 16 2015 geohot is building Comma",
+      "zh": "- 2015 年 12 月 16 日 geohot 在做 Comma"
+    },
+    {
+      "en": "- December 22 2015 SpaceX launch webcast: Orbcomm-2 Mission",
+      "zh": "- 2015 年 12 月 22 日 SpaceX 发射直播：Orbcomm-2 任务"
+    },
+    {
+      "en": "- December 28 2015 Theranos struggles",
+      "zh": "- 2015 年 12 月 28 日 Theranos 陷入困境"
+    },
+    {
+      "en": "And then when you navigate over to the Hall of Fame, you can find the top commenters of Hacker News in December 2015, sorted by imdb-style score of their grade point average. In particular, congratulations to pcwalton, tptacek, paulmd, cstross, greglindahl, moxie, hannob, 0xcde4c3db, Manishearth, johncolanduoni - GPT 5.1 Thinking found your comments very insightful and prescient. You can also scroll all the way down to find the noise of HN, which I think we're all familiar with too :)",
+      "zh": "然后如果你点进 Hall of Fame（名人堂），就能看到 2015 年 12 月 Hacker News 上排名最高的评论者，按他们平均绩点的 IMDb 式评分排序。特别恭喜 pcwalton、tptacek、paulmd、cstross、greglindahl、moxie、hannob、0xcde4c3db、Manishearth、johncolanduoni——GPT 5.1 Thinking 认为你们的评论非常有洞见、非常有先见之明。你也可以一路滚到最底下，看看 HN 的那些噪音，我想这个大家也都再熟悉不过了 :)"
+    },
+    {
+      "en": "My code (wait, Opus' code?) on GitHub can be used to reproduce or tweak the results. Running 31 days of 30 articles through GPT 5.1 Thinking meant 31 * 30 = 930 LLM queries and cost about $58 and somewhere around ~1 hour. The LLM megaminds of the future might find this kind of a thing a lot easier, a lot faster and a lot cheaper.",
+      "zh": "我在 GitHub 上的代码（等等，是 Opus 的代码？）可以用来复现或调整这些结果。把 31 天、每天 30 篇文章跑一遍 GPT 5.1 Thinking，意味着 31 * 30 = 930 次 LLM 查询，花费约 58 美元，耗时大约 1 小时。未来的 LLM 超级大脑们做这类事情，可能会容易得多、快得多，也便宜得多。"
+    }
+  ]
+}

@@ -1,0 +1,1002 @@
+{
+  "id": "lenny-wes-kao",
+  "title": "Wes Kao: Executive communication, spiky point of view & persuasion",
+  "author": "Wes Kao × Lenny Rachitsky",
+  "org": "Maven 联合创始人",
+  "category": "产品战略与思维",
+  "type": "podcast",
+  "url": "https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/wes-kao/transcript.md",
+  "wordCount": 17859,
+  "zhCharCount": 33648,
+  "audioFile": "/data/audio/lenny-wes-kao.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:42:04.059Z",
+  "summaryData": {
+    "title_zh": "Wes Kao：高管沟通、说服力与「先卖再讲流程」的实战法则",
+    "one_liner": "沟通不是天赋而是可练的技能：先赢得认同再谈细节，把每次对话都当成正式比赛来打。",
+    "summary": "Maven 联合创始人、altMBA 联合创办人 Wes Kao 二度做客 Lenny Rachitsky 的播客，系统拆解她在高管沟通课程中反复打磨的方法论。她的出发点是一种近乎苛刻的自我归因：当对方困惑、质疑或冷淡时，先问「我是不是没讲清楚」，而不是抱怨别人不懂。由此展开一条清晰的论证脉络——沟通是达成结果的手段而非目的；要「像比赛日一样练习」，把每位跨部门同事都当作重要听众，否则一个季度只向高管汇报几次，根本攒不够练习次数；要遵循「先销售、后物流」的顺序，先让人认同为什么做、为何此刻做，再谈文档格式和截止时间；要用 MOO（最明显的反对意见）提前两分钟预判质疑，避免会上被打个措手不及。她还强调一封写得糟糕的备忘录有巨大的「爆炸半径」：15 人的频道里含糊一句话，换来的是无休止的来回确认。对产品、技术与设计从业者而言，这提醒我们：推动方案落地的瓶颈往往不在方案本身，而在你如何组织理由、预判异议、降低他人的理解成本。",
+    "key_points": [
+      "自我归因优先：与其震惊于别人的困惑与冷漠，不如反问「我如何能讲得更清楚、更有说服力、更能预判他们的疑问」。沟通是可训练的技能，改进它虽不能解决一切，但能显著提高拿到你想要结果的概率。",
+      "「先销售，后物流」（Sales, then logistics）：最常见的错误是高估听众已有的认同度，直接跳进流程细节。案例中一位运营负责人要求高管每周填写团队亮点，只讲文档、格式、截止时间，结果无人响应；正确做法是先讲清「这是让你的团队被全公司看见、被激励的机会」。即便对方两周前已同意，也要重新唤起「为什么」，避免冷启动。",
+      "MOO = Most Obvious Objection（最明显的反对意见）：会议上的「被突袭感」多半可以消除——花两分钟想想最可能被问到的明显异议，你往往立刻就能列出来。你无法预判所有质疑，但完全可以预判显而易见的那些。",
+      "糟糕写作的「爆炸半径」远超想象：在 15 人的 Slack 频道发一条含糊消息，会引发大量来回澄清；多花一分钟重看一遍，这 15 个人就能立刻各自跑起来。此外她的人生信条是「一切都比你以为的更耗时」（给发布和技能成长留缓冲）与「Always be selling」——不是推销货品，而是持续投入精力让对方接受你的建议。"
+    ],
+    "quotes": [
+      "沟通中最大的问题，就是误以为沟通已经发生了。（萧伯纳，Lenny 引用）",
+      "如果你没有得到想要的反应，最好的起点是反思：我该如何把沟通这项技能练得更好？它确确实实是一项技能。"
+    ],
+    "tags": [
+      "高管沟通",
+      "说服力与影响力",
+      "职场写作",
+      "向上管理",
+      "产品领导力"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# Persuasive communication and managing up | Wes Kao (Maven, altMBA, Section4)",
+      "zh": "# 有说服力的沟通与向上管理 | Wes Kao（Maven、altMBA、Section4）"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 访谈实录"
+    },
+    {
+      "en": "Wes Kao (00:00:00):\nI often see operators who explain things poorly and then are shocked and horrified when people are confused or there's skepticism, there's apathy. I'm a big proponent of asking myself, if I'm not getting the reaction that I'm looking for, how might I be contributing? How could I explain this more clearly? How can I be more compelling? How can I anticipate any questions that they might have?",
+      "zh": "Wes Kao (00:00:00)：\n我经常看到一些做事的人，把事情讲得含混不清，然后当别人一头雾水、心存怀疑或者毫无兴趣时，他们又震惊又崩溃。我特别推崇这样一种自问：如果我没有得到期待的反应，我自己是不是也有责任？我怎样才能把这件事讲得更清楚？怎样才能更有说服力？怎样才能提前想到对方可能会有的疑问？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:22):\nYou are one of the best teachers of communication I've ever come across. I made a list of people's favorite tactics and frameworks and approaches that you teach in writing. Any tactics you can share for someone to be a little more concise?",
+      "zh": "Lenny Rachitsky (00:00:22)：\n你是我见过的最好的沟通老师之一。我把你教过的那些大家最喜欢的技巧、框架和方法整理成了一份清单。有没有什么办法，能让人表达得更简洁一点？"
+    },
+    {
+      "en": "Wes Kao (00:00:35):\nI think the blast radius of a poorly written memo is way bigger than most people think. If you are just shooting off a message in a Slack channel with 15 other people, and it's confusing, you didn't include information you should have included, there's going to be a bunch of back and forth. Whereas if you had just taken another look at it, those 15 people would be off to the races.",
+      "zh": "Wes Kao (00:00:35)：\n我觉得一份写得糟糕的备忘录，波及范围远比大多数人以为的要大。如果你在一个还有另外 15 个人的 Slack 频道里随手发条消息，结果表述混乱、该给的信息没给，接下来就会有一大堆来回拉扯。可要是你当时多看一眼再发，那 15 个人就能立刻各就各位、干起来了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:52):\nYou have an awesome framework called MOO.",
+      "zh": "Lenny Rachitsky (00:00:52)：\n你有一个很棒的框架，叫 MOO。"
+    },
+    {
+      "en": "Wes Kao (00:00:54):\nMOO stands for Most Obvious Objection. A lot of times we're surprised by the questions that we get especially in meetings, we feel blindsided. When really, if you thought for even two minutes about what are obvious objections that I'm likely to get, you often immediately come up with what some of those things are. Are you going to be able to anticipate every single objection? No. But can you anticipate the obvious ones? Absolutely.",
+      "zh": "Wes Kao (00:00:54)：\nMOO 是 Most Obvious Objection 的缩写，意思是\"最显而易见的反对意见\"。很多时候我们会被收到的问题打个措手不及，尤其是在会上，感觉被人从背后偷袭了。但其实，哪怕你只花两分钟想想\"我大概率会遇到哪些明显的反对意见\"，往往马上就能列出几条。你能预判到每一条反对意见吗？不能。但那些显而易见的，你能预判到吗？绝对可以。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:01:22):\nToday my guest is Wes Kao. Wes co-created the Alt-MBA program with Seth Godin. She Co-Founded a company called Maven, which I often collaborate with, which makes it easy for people to host live cohort-based courses. She recently left Maven to launch her own course on Executive Communication and Influence. There's a quote that came to mind after I stopped recording this conversation with Wes by George Bernard Shaw, \"The single biggest problem in communication is the illusion that it has taken place.\"",
+      "zh": "Lenny Rachitsky (00:01:22)：\n今天的嘉宾是 Wes Kao。Wes 和 Seth Godin 一起创办了 altMBA 项目。她还联合创立了一家叫 Maven 的公司，我经常和他们合作，这家公司让人们能轻松地开设直播式的同期班课程（cohort-based course）。她最近离开 Maven，推出了自己关于高管沟通与影响力的课程。和 Wes 录完这期对话之后，我脑子里冒出了萧伯纳的一句话：\"沟通中最大的问题，在于误以为沟通已经发生了。\""
+    },
+    {
+      "en": "(00:01:51):\nBy the end of this podcast if you listen to what Wes suggests, you'll be a lot closer to becoming a world-class communicator. If you enjoy this podcast, don't forget to subscribe and follow it in your favorite podcasting app or YouTube. Also, if you become a yearly subscriber of my newsletter, you get a year free of Perplexity Pro, Superhuman, Notion, Linear and Granola. Check it out at lennysnewsletter.com. With that, I bring you Wes Kao.",
+      "zh": "(00:01:51)：\n听完这期播客，如果你照着 Wes 的建议去做，你离成为一个顶尖沟通者就近了一大步。如果你喜欢这档播客，别忘了在你常用的播客 App 或 YouTube 上订阅关注。另外，如果你成为我 newsletter 的年度订阅用户，还能免费获得一年的 Perplexity Pro、Superhuman、Notion、Linear 和 Granola。详情见 lennysnewsletter.com。下面，有请 Wes Kao。"
+    },
+    {
+      "en": "(00:02:18):\nThis episode is brought to you by WorkOS. If you're building a SaaS app, at some point your customers will start asking for enterprise features like SAML authentication and SCIM provisioning. That's where WorkOS comes in, making it fast and painless to add enterprise features to your app. Their APIs are easy to understand so that you can ship quickly and get back to building other features. Today, hundreds of companies are already powered by WorkOS, including ones you probably know like Vercel, Webflow, and Loom.",
+      "zh": "(00:02:18)：\n本期节目由 WorkOS 赞助播出。如果你在做 SaaS 应用，迟早会有客户开始要求企业级功能，比如 SAML 认证和 SCIM 账号同步。这就是 WorkOS 的用武之地——它能让你快速、无痛地给应用加上企业级功能。他们的 API 很好理解，你可以迅速上线，然后回去继续做别的功能。如今已有数百家公司在用 WorkOS，其中不乏你可能听过的名字，比如 Vercel、Webflow 和 Loom。"
+    },
+    {
+      "en": "(00:02:50):\nWorkOS also recently acquired Warrant, the Fine Grained Authorization Service. Warrant's product is based on a groundbreaking authorization system called Zanzibar, which was originally designed for Google to power Google Docs and YouTube. This enables fast authorization checks at enormous scale while maintaining a flexible model that can be adapted to even the most complex use cases. If you're currently looking to build role-based access control or other enterprise features like single sign-on, SCIM or user management, you should consider WorkOS. It's a drop-in replacement for Auth0 and supports up to 1 million monthly active users for free. Check it out at workos.com to learn more. That's workos.com.",
+      "zh": "(00:02:50)：\nWorkOS 最近还收购了细粒度授权服务 Warrant。Warrant 的产品基于一套开创性的授权系统 Zanzibar，这套系统最初是为 Google 设计的，用来支撑 Google Docs 和 YouTube。它能在超大规模下完成快速的权限校验，同时保持模型的灵活性，连最复杂的使用场景也能适配。如果你正打算搭建基于角色的访问控制（RBAC），或者单点登录、SCIM、用户管理这类企业级功能，不妨考虑 WorkOS。它可以直接替换 Auth0，并且支持最多 100 万月活用户免费使用。访问 workos.com 了解更多。网址是 workos.com。"
+    },
+    {
+      "en": "(00:03:36):\nThis episode is brought to you by Vanta. When it comes to ensuring your company has top-notch security practices, things get complicated fast. Now you can assess risk, secure the trust of your customers, and automate compliance for SOC 2, ISO 27001, HIPAA and more with a single platform, Vanta. Vanta's market-leading trust management platform helps you continuously monitor compliance alongside reporting and tracking risks. Plus, you can save hours by completing security questionnaires with Vanta AI. Join thousands of global companies that use Vanta to automate evidence collection, unify risk management, and streamline security reviews. Get $1,000 off Vanta when you go to vanta.com/lenny. That's V-A-N-T-A.com/lenny. Wes, thank you so much for being here and welcome back to the podcast.",
+      "zh": "(00:03:36)：\n本期节目由 Vanta 赞助播出。要确保公司具备一流的安全实践，事情很快就会变得复杂。现在，你可以用一个平台——Vanta——来评估风险、赢得客户信任，并自动完成 SOC 2、ISO 27001、HIPAA 等合规工作。Vanta 领先的信任管理平台能帮你持续监控合规状态，同时生成报告、追踪风险。此外，用 Vanta AI 填写安全问卷，还能省下好几个小时。全球已有数千家公司用 Vanta 自动收集证据、统一风险管理、简化安全审查。访问 vanta.com/lenny，可享 1,000 美元优惠。网址是 V-A-N-T-A.com/lenny。Wes，非常感谢你来参加节目，欢迎再次做客。"
+    },
+    {
+      "en": "Wes Kao (00:04:36):\nThanks, Lenny. I'm very honored to be a second-time guest.",
+      "zh": "Wes Kao (00:04:36)：\n谢谢你，Lenny。能第二次来做客，我很荣幸。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:04:40):\nVery rare honor. No pressure, but I think this is going to be one of the highest leverage episodes I've done and let me tell you why I think that's the case in the newsletter and on the podcast, I often talk about just how important and how high leverage the skill of communication is to product leaders, to leaders, just to people in general. There's this quote that Boz, the CTO of Meta, he's been on the podcast, he wrote this famous blog post, \"Communication is the job.\" And I think that's true for product people, but it's true for basically any sort of leadership role. Anyone trying to get ahead. And you are one of the best communicators I've ever met. You are one of the best teachers of communication I've ever come across. You have one of the most popular courses on Maven, on executive communication, so I'm really excited to have you here and to help people become better communicators, better at influence and all these things. So thank you again for being here.",
+      "zh": "Lenny Rachitsky (00:04:40)：\n这可是很少见的待遇。没有给你压力的意思，但我觉得这会是我做过的杠杆率最高的几期节目之一。让我说说为什么这么想。在 newsletter 和播客里，我经常谈到沟通能力对产品负责人、对管理者、乃至对所有人来说有多重要、杠杆有多高。Meta 的 CTO Boz——他也上过这档播客——写过一篇很有名的博客文章，标题是《沟通就是工作本身》（Communication is the job）。我觉得这话对产品人成立，但对几乎任何领导岗位都成立，对任何想往上走的人都成立。而你是我见过最会沟通的人之一，也是我遇到过最好的沟通老师之一。你在 Maven 上有一门最受欢迎的高管沟通课程。所以我特别高兴你能来，帮大家成为更好的沟通者，更擅长影响他人，等等。再次感谢你的到来。"
+    },
+    {
+      "en": "Wes Kao (00:05:32):\nAbsolutely.",
+      "zh": "Wes Kao (00:05:32)：\n当然。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:05:34):\nOkay. So something that I often do with guests on the podcast, not even often, always, I ping people that the guests have worked with and ask them, \"What should I ask Wes? What should I know about Wes?\" Let me read a few quotes about you in regards to your communication skills from folks that have worked with you-",
+      "zh": "Lenny Rachitsky (00:05:34)：\n好。我在播客里经常对嘉宾做一件事——其实不是经常，是每次都做：我会去联系和嘉宾共事过的人，问他们：\"我该问 Wes 什么？关于 Wes，我应该知道些什么？\"我来念几段和你共事过的人对你沟通能力的评价——"
+    },
+    {
+      "en": "Wes Kao (00:05:34):\nAll right.",
+      "zh": "Wes Kao (00:05:34)：\n好啊。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:05:51):\nAnd these are three different people. Okay, so first, \"Wes single handedly raised the quality of the entire company's writing by like two X across the board. I always say the best writing course I ever took was working with Wes for a year.\"",
+      "zh": "Lenny Rachitsky (00:05:51)：\n这来自三个不同的人。第一条：\"Wes 凭一己之力，把全公司的写作质量整体拉高了差不多两倍。我常说，我上过最好的写作课，就是和 Wes 共事的那一年。\""
+    },
+    {
+      "en": "Wes Kao (00:06:07):\nWow.",
+      "zh": "Wes Kao (00:06:07)：\n哇。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:06:09):\nOkay. That's one.",
+      "zh": "Lenny Rachitsky (00:06:09)：\n好，这是第一条。"
+    },
+    {
+      "en": "Wes Kao (00:06:10):\nGreat.",
+      "zh": "Wes Kao (00:06:10)：\n太好了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:06:10):\n\"Wes never just throws things out there, she's precise with her use of language, meticulous about examining her own ideas before bringing them in front of others and knows how to make her points in a way that people will understand them and buy into them.\" Okay. And third, \"Wes includes a reasoning with every proposal in the context behind all of her recommendations so that everyone around her learns in order of magnitude faster. This also makes her an exceptional teacher because she can clearly define what excellence is and why something is the goal, and then break down the steps and principles involved.\" Okay, reactions.",
+      "zh": "Lenny Rachitsky (00:06:10)：\n\"Wes 从不随口抛观点。她用词精准，在把想法摆到别人面前之前，会一丝不苟地审视自己的想法；而且她知道该怎么表达，才能让人听懂、认同。\"好，第三条：\"Wes 每一份提案都会附上推理过程，每一条建议都会交代背后的来龙去脉，所以她身边所有人的学习速度都快了一个数量级。这也让她成为一位出色的老师，因为她能清楚地界定什么叫卓越、为什么要把某件事定为目标，然后再拆解出其中的步骤和原则。\"好了，说说你的反应吧。"
+    },
+    {
+      "en": "Wes Kao (00:06:46):\nThose are really nice things. That's amazing. Yeah, thank you so much.",
+      "zh": "Wes Kao (00:06:46)：\n这些评价真的太好了。太棒了。嗯，非常感谢。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:06:52):\nAnd these are people across different companies, so.",
+      "zh": "Lenny Rachitsky (00:06:52)：\n而且这几位来自不同的公司，所以……"
+    },
+    {
+      "en": "Wes Kao (00:06:52):\nCool.",
+      "zh": "Wes Kao (00:06:52)：\n酷。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:06:55):\nOkay, so that was just to highlight of how good you are at this stuff. And what we're going to be doing with our chat is going through a bunch of your tactics that you teach and that have helped people become better communicators, executive communicators, better at influence. Before we get into the specific tactics, is there anything that you think is important for people to understand just broadly around the skill of becoming a better communicator?",
+      "zh": "Lenny Rachitsky (00:06:55)：\n好，刚才只是想说明你在这方面有多厉害。接下来我们要聊的，是把你教过的那些技巧过一遍——那些帮助人们成为更好的沟通者、更好的高管沟通者、更擅长影响他人的技巧。在进入具体技巧之前，关于\"如何成为一个更好的沟通者\"这项能力，有没有什么你觉得大家首先应该理解的、比较宏观的东西？"
+    },
+    {
+      "en": "Wes Kao (00:07:17):\nI often see operators who explain things poorly and then are shocked and horrified when people are confused or there's skepticism, there's apathy, there's a lot of avoidable questions, and I'm a big proponent of asking myself, \"If I'm not getting the reaction that I'm looking for, how might I be contributing to that?\" So, you know, instead of blaming other people for not understanding me, I think about how could I explain this more clearly? How can I be more compelling? How can I anticipate any questions that they might have? So I'm a big proponent of agency. And realizing that we can only control our own behavior. And so the best place to start, if you're not getting the reaction you're looking for, is reflecting on how can I get better at the skill of communicating? And it absolutely is a skill.",
+      "zh": "Wes Kao (00:07:17):\n我经常看到一些业务负责人把事情讲得含混不清，然后当别人一头雾水、心存怀疑、提不起兴趣、抛来一堆本可避免的问题时，他们又震惊又崩溃。我特别推崇一种自问的方式：\"如果我没得到想要的反应，我自己是不是也有责任？\"所以，与其怪别人没听懂我，我会想：我怎样才能把这件事讲得更清楚？怎样才能更有说服力？怎样才能提前想到他们可能会有的疑问？我非常看重主动性（agency），也认清一个事实：我们只能控制自己的行为。所以，如果你没得到想要的反应，最好的起点就是反思——我怎么才能把沟通这项本事练得更好？它确确实实是一项技能。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:08:11):\nSo what I'm hearing is if you're having a hard time people buying into what you're trying to convince them to do or you're finding people are doing not what you asked them to do, it's likely an issue with your ability to communicate, it's probably not their fault.",
+      "zh": "Lenny Rachitsky (00:08:11):\n所以我听到的是：如果你很难让别人认同你想说服他们去做的事，或者发现别人做的并不是你要求他们做的，那多半是你的沟通能力出了问题，大概不是他们的错。"
+    },
+    {
+      "en": "Wes Kao (00:08:28):\nYeah, I would say so. You can't solve everything with improving your communication, but you can increase the likelihood of getting what you want.",
+      "zh": "Wes Kao (00:08:28):\n对，我会这么说。提升沟通并不能解决所有问题，但它能提高你如愿以偿的概率。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:08:39):\nCool. Okay. Anything else along these lines of just things that are important to understand just broadly around communication, executive communication?",
+      "zh": "Lenny Rachitsky (00:08:39):\n好，明白。在进入具体技巧之前，关于沟通、关于高管沟通，还有什么大方向上重要的认知需要大家理解吗？"
+    },
+    {
+      "en": "Wes Kao (00:08:46):\nI think another big one that I teach in my course and really kick off with is practicing like it's game day, playing like it's game day. So I see a lot of operators who save their best behavior for executives only. So you know, they want to shine when they're presenting to senior leadership, but with everyone else, they're kind of calling it. And I just don't think that you're going to be able to get enough reps to actually get good at executive communication if you are only doing it with executives. Because many of us only present to execs once a month, right? Or a couple of times a quarter. And that's just not a lot of chance to practice. So really treating every single stakeholder as if they are important because they are, and you shouldn't be if you don't want to waste your CEO's time, you also shouldn't waste your cross-functional team members' time or your manager's time or your direct reports' time. So that's something else that I ask to keep in mind.",
+      "zh": "Wes Kao (00:08:46):\n我觉得还有一条很重要，我在课程里会讲，而且一开篇就讲：练习时就当是正式比赛，上场时也当是正式比赛。我看到很多业务负责人把最好的状态只留给高管。他们想在向高层汇报时闪闪发光，但面对其他人就有点敷衍了事。我不认为只在高管面前这么做，你能攒够足够的练习次数，真正练好高管沟通。因为我们大多数人一个月才向高管汇报一次，对吧？或者一个季度就那么两三次。这点练习机会实在太少了。所以要真正把每一位利益相关方都当成重要的人来对待——因为他们本来就重要。如果你不想浪费 CEO 的时间，那你同样不该浪费跨部门同事的时间、你上司的时间、你下属的时间。这是我希望大家记住的另一点。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:09:39):\nAnd maybe a last question before we get into the tactics. When people think communication, they think email, they think meeting presentations, things like that. How do you think about, when you talk about executive communication and communication in general, what's kind of the umbrella of things that includes?",
+      "zh": "Lenny Rachitsky (00:09:39):\n进入具体技巧之前，也许还有最后一个问题。人们一想到沟通，就想到邮件、会议演示之类的。当你谈高管沟通、谈广义上的沟通时，你觉得这把大伞底下都涵盖了哪些东西？"
+    },
+    {
+      "en": "Wes Kao (00:09:53):\nYeah, I would say broadly the two mediums are verbal communication and written. So verbal being meetings, conversations, presentations. And written being emails, strategy docs, notion docs, Slack messages, text messages, those two categories broadly. And I also think about communication as more of a means to an end, which might be interesting for some people because I teach a course on communication. So you would think that's like the end in and of itself, but I really see it as a means to an end where the end is getting the ideal outcome you're looking for. So whether that is buy-in or making a good decision as a team or moving to the next step, whatever that might be, communication is really in service of that end goal.",
+      "zh": "Wes Kao (00:09:53):\n嗯，我会说大体上是两种媒介：口头沟通和书面沟通。口头包括会议、对话、演示；书面包括邮件、战略文档、Notion 文档、Slack 消息、短信，大致就这两类。我还把沟通看作达成目的的手段——这一点有些人可能觉得意外，毕竟我教的是一门沟通课，你会以为沟通本身就是目的。但我真的把它视为手段，而目的是拿到你想要的理想结果。无论是获得认同、让团队做出一个好决策，还是推进到下一步，不管是什么，沟通都是为那个最终目标服务的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:10:43):\nAwesome. Okay. So I made a list of people's favorite tactics and frameworks and approaches that you teach, and talking to folks that you've taught and folks that you've worked with. So I'm just going to go through a bunch and let's just help people get better at these things.",
+      "zh": "Lenny Rachitsky (00:10:43):\n太好了。我列了一份清单，是你教的那些最受欢迎的技巧、框架和方法，来源是我跟你教过的学员、跟你共事过的人聊出来的。接下来我就一条条过，帮大家把这些本事练起来。"
+    },
+    {
+      "en": "Wes Kao (00:10:58):\nAll right, let's do it.",
+      "zh": "Wes Kao (00:10:58):\n好，开始吧。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:11:00):\nOkay. So the first is something you call sales, then logistics. What is that about?",
+      "zh": "Lenny Rachitsky (00:11:00):\n第一条是你说的\"先推销，再讲执行细节\"（sales, then logistics）。这是什么意思？"
+    },
+    {
+      "en": "Wes Kao (00:11:07):\nYes. So a common mistake that I see is overestimating the amount of buy-in that you have from your audience. So that looks like jumping straight into talking about the logistics, the details of the how to do something, of the process. When in reality your audience has not yet decided if they even want to do the thing. So what I see operators do in response then is go even deeper into the logistics and the how, thinking that, \"Oh, if I just explain this more than that person will want to do it.\" When really a sales note is different than a logistics note. A sales note is meant to get people excited to do the thing you want them to do, and to agree to do it. And only then after they have bought in, does it make sense to share the logistics.",
+      "zh": "Wes Kao (00:11:07):\n对。我常看到一个错误：高估了听众对你的认同程度。表现就是一上来就讲执行细节，讲怎么做、流程是什么，可实际上对方还没决定要不要做这件事。然后我看到业务负责人的应对方式是：往细节和\"怎么做\"里钻得更深，心想\"只要我再多解释一点，他就会愿意做了\"。但推销性质的信息和执行细节性质的信息是两回事。前者是为了让人对你想让他做的事产生兴趣、并同意去做；只有等他们认同之后，讲执行细节才有意义。"
+    },
+    {
+      "en": "(00:11:57):\nSo there's an order of operations here. If you switch the order of operations, you will likely get a slow response or just no response, right? We've all put a Slack message in a channel and got crickets and tumbleweed. So really starting off with selling the person and making sure that they know why we're doing this, why this matters to the company, why now, and then sharing the logistics tends to be a lot more effective.",
+      "zh": "(00:11:57):\n所以这里有个先后顺序。如果你把顺序颠倒，很可能得到的就是回应缓慢，或者干脆没人回应，对吧？我们都干过这种事：在频道里发一条 Slack 消息，结果一片死寂，连个回声都没有。所以真正有效的做法是：先说服对方，确保他们知道我们为什么要做这件事、为什么这对公司重要、为什么是现在，然后再讲执行细节。这样通常有效得多。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:12:22):\nIs there an example of that that might help illustrate that point or that approach?",
+      "zh": "Lenny Rachitsky (00:12:22):\n有没有什么例子能把这个观点、这个方法讲得更具体一点？"
+    },
+    {
+      "en": "Wes Kao (00:12:27):\nYeah. So one of my clients is a head of operations and she was trying to get the rest of her executive team, which she was a part of, to fill in some wins for the week so that they could share this out with the whole company. And this was going to be motivating, it was going to shine a light on folks. And she led with the logistics of which document to send, to put the details in, what time to put it in by, the format that you should put these wins and didn't really get much of a response from the leadership team, which makes sense, right? Because this totally sounds like one of those things that's another item to check off on your list when you already have so many other things to do and here's this other process that like we're all supposed to do now, like yay, right? And so she wasn't really getting response. And that's because she dove straight into logistics.",
+      "zh": "Wes Kao (00:12:27):\n有。我的一位客户是运营负责人，她想让高管团队的其他成员（她自己也是其中一员）填写本周的一些亮点成绩，好分享给全公司。这件事本来能激励人心，也能让大家被看见。可她开口就是执行细节：填哪个文档、什么时候之前填完、这些亮点该用什么格式写。结果领导团队几乎没什么反应——这也很合理，对吧？因为听起来完全就是那种\"你手上已经一堆事了，现在又多一项待办、又多一套大家都得走的流程\"，是吧，太棒了。所以她基本没收到回应，原因就是她一上来就直奔执行细节。"
+    },
+    {
+      "en": "(00:13:20):\nWhereas what she could have done is start by selling folks, selling the other executives on why are we doing this? Well, we're doing this because this is a chance to shine a light on your team members who are doing amazing work, for them to feel motivated and to feel like the rest of the company really sees them and understands what they're doing. And this is all something that is going to motivate your team, right? So sharing why this is helpful and useful and how this is in service of you and your team versus like, \"Oh, this is a favor that you're doing for me to fill out this form and fill it out this way and by this date,\" et cetera, et cetera.",
+      "zh": "(00:13:20):\n而她本来可以先做推销，先说服其他高管：我们为什么要做这件事？因为这是一个机会，让你团队里那些干得出色的成员被看见，让他们感到被激励，感到公司其他人真的看见了他们、理解他们在做什么。这些都会激励你的团队，对吧？所以要先讲清楚这件事为什么有用、有价值，它怎么服务于你和你的团队；而不是让人觉得\"哦，这是帮我一个忙，填个表，按这个格式填，这个日期之前交\"，等等等等。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:14:00):\nI know that execs often want the opposite where they're just like, \"Okay, I know, just tell me what you want to do. Just like, okay, just get to the point. I don't want time for all this context and background.\" Any advice on when to spend any time on the sales? Like what are signs that, okay, maybe you don't have them sold yet, or what are maybe contexts where you should probably still try to sell them first?",
+      "zh": "Lenny Rachitsky (00:14:00):\n我知道高管常常想要相反的：他们就是\"行了我知道了，直接告诉我你想干什么，说重点，我没时间听这些前因后果和背景\"。关于什么时候该花点时间做推销，你有什么建议？比如哪些信号说明\"好吧，他们还没被说服\"，或者哪些场景下你大概还是应该先试着说服他们？"
+    },
+    {
+      "en": "Wes Kao (00:14:20):\nYeah. So I actually think that you should always do a little bit of selling even for situations where people have generally bought in. Because most of us have a lot going on and we're not actively thinking about whatever you're talking about. So even though I agreed to something two weeks ago, by the time you're telling me about it again, like I thought about a billion other things since then, right? So reminding me of why are we talking about this? Why does this matter? And then getting into it and framing that conversation upfront is way more likely for us to not get stuck in a cold start and not kind of go two steps back one step forward.",
+      "zh": "Wes Kao (00:14:20):\n嗯。我其实认为，哪怕对方大体上已经认同了，你也总该做一点推销。因为我们大多数人手头事情一大堆，并不会主动想着你要谈的那件事。所以就算我两周前同意了某件事，等你再来跟我说的时候，我这中间已经想过十亿件别的事了，对吧？所以先提醒我一下：我们为什么要谈这个？这件事为什么重要？然后再进入正题——开场就把这场对话框定好，我们就更不容易卡在冷启动上，也不至于走两步退一步。"
+    },
+    {
+      "en": "(00:14:55):\nThe other thing is, you can frame a conversation and sell a bit at the beginning very concisely. So I'm not talking about spending 15 minutes out of a 30 minute meeting selling, I'm talking about one to two minutes, even a couple sentences, and then transitioning into the main thing you want to talk about. So I'm a huge proponent of doing that and basically reminding people, why are we doing this? Why are we here today? Why does this matter? And then getting into the meat.",
+      "zh": "(00:14:55):\n另外一点是，你可以在开头非常简洁地框定对话、做一点推销。我不是说 30 分钟的会议里花 15 分钟推销，我说的是一两分钟，甚至就两三句话，然后转入你真正想谈的主题。我极力主张这么做：基本上就是提醒大家，我们为什么要做这件事？今天为什么坐在这儿？这件事为什么重要？然后再进入实质内容。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:15:24):\nI love that. So basically you can do this really briefly, it doesn't have to be a whole pitch for half an hour. It's just a reminder, \"Here's why we think this is important.\" And I think that's such a good point because a lot of times it's like a leader is looking at this thing you're asking them to do and they're like, \"Why are we even, why am I spending time on this?\" And just a reminder of like, \"Okay, I see, I forgot this was going to be, this a part of our strategy, this has this much impact potential or here's how it could help our team be more efficient.\"",
+      "zh": "Lenny Rachitsky (00:15:24):\n我很喜欢这一点。所以基本上你可以非常简短地做这件事，不需要花半小时来一通完整的推销。它只是一个提醒：\"这就是我们认为它重要的原因。\"我觉得这个点说得特别好，因为很多时候，一位领导看着你请他做的这件事，心里想的是：\"我们到底为什么要……我为什么要在这上面花时间？\"而只要一句提醒——\"哦，我明白了，我都忘了这是我们战略的一部分，它有多大的潜在影响，或者它能这样帮我们团队提升效率。\""
+    },
+    {
+      "en": "Wes Kao (00:15:52):\nYeah. And you can really do that in like 30 seconds.",
+      "zh": "Wes Kao (00:15:52):\n对。而且你真的可以在大概 30 秒内做到。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:15:56):\nIs there like a, I don't know, structure to this? Is it just like why? Is there a kind of a template you like or some way you recommend of selling first? Is it like, \"Here's why we're doing this.\" Starting like that? Anything along those lines?",
+      "zh": "Lenny Rachitsky (00:15:56):\n这个有没有什么……我不知道，结构？就是只讲\"为什么\"吗？你有没有喜欢的模板，或者推荐的先做铺垫的方式？是不是像\"这就是我们为什么要做这件事\"这样开头？类似这样的东西？"
+    },
+    {
+      "en": "Wes Kao (00:16:09):\nYeah. I think explaining why we're doing this, why this benefits the business, what problem this is solving. Again, you can do a lot of this in a couple of sentences. And then I also like asking or stating what I need from the other person upfront. So saying, \"Hey, we're here today because two weeks ago we were reviewing the product flow and realized that there were a couple of parts that were kind of confusing. So I took a stab at fixing those areas, rewriting the microcopy, and I want to present them to you today, see if you agree with these changes, and then we're going to roll them out. What I'm looking for from you is feedback on the changes and if you agree.\" So like that was like 15 seconds, right? Super fast. And then now we're all on the same page about why we're here. And you can listen more intently knowing that I'm looking for a certain kind of feedback.",
+      "zh": "Wes Kao (00:16:09):\n有的。我觉得就是解释我们为什么要做这件事、它对业务有什么好处、它在解决什么问题。同样，这些你用几句话就能讲完。然后我还喜欢在一开始就提出或说明我需要对方做什么。比如说：\"我们今天之所以坐在这里，是因为两周前我们在过产品流程时，发现有几个地方有点让人困惑。所以我试着改了一下那几处，重写了微文案（microcopy），今天想拿给你看，看看你是否认同这些改动，然后我们就上线。我希望从你这里得到的，是对这些改动的反馈，以及你是否同意。\"这大概就 15 秒，对吧？非常快。然后现在大家都清楚了为什么坐在这里。而且你知道我要的是某一类反馈，就能听得更专注。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:17:01):\nI would love to hear it that way. I think there's like an implication here that maybe is worth sharing of just, a lot of this is about communicating effectively to execs, which will make you communicate better to most people. But especially with folks up the ladder. They don't have a lot of time, they have a million things in their head. Maybe just share like why this is so important, like what the state of mind of a leader is that you need to kind of break through.",
+      "zh": "Lenny Rachitsky (00:17:01):\n我会很希望别人这样跟我讲。我觉得这里有个隐含的意思，也许值得说一说：这些很大程度上是关于如何有效地跟高管沟通，而这会让你跟大多数人沟通都更顺畅。但尤其是跟层级更高的人。他们时间不多，脑子里装着一百万件事。也许可以讲讲为什么这件事这么重要，比如你需要突破的、一位领导者当时的心理状态是什么样的。"
+    },
+    {
+      "en": "Wes Kao (00:17:25):\nYeah. So I call it the yes, yes, yes, next, next, next mindset where if I'm listening to direct reports present something to me, very often I find myself thinking, \"Got it. All right, yes, let's keep going.\" Right? And you know, on the other side of that, I've often presented to executives where I had a 15 slide deck and execs would do that and I'd be like, whoa, whoa, whoa. Like I have a whole sequence, I have a whole order, you know? And sometimes they would give me buy or make the decision by slide four, you know? And I'd be like, \"Okay, well you know, slide 13, I want to show you this great graph I put together.\" Right? And what was really helpful for me was realizing that I should take the win. Okay, if five seconds already agreed, take the win and keep it moving, move on.",
+      "zh": "Wes Kao (00:17:25):\n好。我把这叫做\"是是是、下一个下一个下一个\"的心态。如果我在听下属向我汇报，我经常发现自己在想：\"懂了。好，是的，继续。\"对吧？而在另一边，我也常常向高管做汇报，我准备了 15 页幻灯片，结果高管们就是那个反应，我心里想：等等等等，我有一整套顺序，我有完整的编排啊，你知道吗？有时候他们在第四页就拍板做了决定，我就想：\"好吧，可是第 13 页，我还想给你看我精心做的那张图表呢。\"对吧？对我真正有帮助的一个认识是：我应该接受这个胜利。好，如果五秒钟对方就已经同意了，那就收下这个胜利，往下走，继续推进。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:18:13):\nYeah. What's that quote like? \"If you've sold them, stop talking.\"",
+      "zh": "Lenny Rachitsky (00:18:13):\n是啊。那句话怎么说的来着？\"如果已经说服了对方，就闭嘴。\""
+    },
+    {
+      "en": "Wes Kao (00:18:16):\nRight. Yes. Yeah, you might talk them out of agreeing.",
+      "zh": "Wes Kao (00:18:16):\n对，是的。你说多了，反而可能把对方说得不同意了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:18:20):\nYeah. Okay. You mentioned being concise. Let's talk about that. You have some really good advice on just how to effectively be concise and not too concise. What's your advice there?",
+      "zh": "Lenny Rachitsky (00:18:20):\n嗯，好。你提到了简洁。我们来聊聊这个。关于如何做到有效的简洁、又不至于过于简略，你有一些很好的建议。这方面你怎么说？"
+    },
+    {
+      "en": "Wes Kao (00:18:31):\nYes. One of my pet peeves is when people are too concise and they equate being concise with brief, being brief. And being concise is not about absolute word count, it's about economy of words. It's about the density of the insight that you're sharing. And so you can have a 300 word memo that's meandering and long-winded and a thousand word memo that is tight and concise. And so not equating concision with briefness I think is a really big one to understand.",
+      "zh": "Wes Kao (00:18:31):\n好。我特别受不了的一件事，是人们过于简略，把\"简洁\"等同于\"短\"。简洁不在于绝对的字数，而在于用词的经济性，在于你所传递的洞察的密度。所以你完全可能写出一份 300 字却东拉西扯、啰里啰嗦的备忘录，也可能写出一份一千字却紧凑精炼的备忘录。所以不要把简洁和简短划等号，我觉得这是非常关键的一点。"
+    },
+    {
+      "en": "(00:19:05):\nThe second thing is a lot of advice about being concise, I think misses an important point. So we've all heard, \"Don't bury the lead, cut to the chase.\" Main point, put the main point at the top, bottom line up front, right? And all of these pithy aphorisms assume that you actually know what your core point is. So you can't cut to the chase unless you know what the chase is. You can't unbury the lead unless you know what the lead is. And so that I found is the bottleneck to being concise. It's actually not really being clear of what you are thinking, that's what's leading to being long-winded.",
+      "zh": "(00:19:05):\n第二点是，很多关于简洁的建议，我觉得漏掉了一个重要的前提。我们都听过：\"别把重点埋起来\"\"直奔主题\"\"把核心观点放在最前面\"\"结论先行\"，对吧？这些精辟的格言都假定你真的知道自己的核心观点是什么。可你不知道主题是什么，就没法直奔主题；你不知道重点是什么，就没法把重点挖出来。我发现这才是做到简洁的瓶颈所在。真正导致啰嗦的，其实是你自己都没想清楚自己在想什么。"
+    },
+    {
+      "en": "(00:19:49):\nAnd you can kind of test this theory because most of us have a go-to story that we've told a bunch of times, right? We're like, you know exactly when people are going to laugh, you know when they're going to gasp or hold their breath, right? And why are you so good at telling that story and why are you so concise about it? Because you've told it a bunch of times, you know all of the beats. So in meetings though, at work, we are very rarely talking about the same thing that many times it's always something new. It's something that we are also probably likely processing ourselves and are in the midst of processing as we are in a quick turnaround time, telling someone else about it, telling our team about it. And so you are basically asking your brain to do a lot of different processes, especially in a real time conversation. You're listening to the other person absorbing, making sense of it, processing it, figuring out what you think and how you would react.",
+      "zh": "(00:19:49):\n你可以验证一下这个说法，因为我们大多数人都有一段讲过很多遍的拿手故事，对吧？你清楚地知道大家会在哪一刻笑，知道他们什么时候会倒吸一口气或者屏住呼吸，对吧？那你为什么这么擅长讲这个故事，为什么讲得这么简洁？因为你讲过很多遍，你知道所有的节奏点。但在工作会议上，我们极少会把同一件事讲那么多遍，每次都是新东西。而且很可能是我们自己也在消化、还在消化的过程中，就要在很短的周转时间里把它讲给别人听、讲给团队听。所以你其实是在要求大脑同时跑很多个进程，尤其是在实时对话中：你在听对方说话、吸收信息、理解它、处理它、想清楚自己怎么看、要怎么回应。"
+    },
+    {
+      "en": "(00:20:39):\nAnd then trying to say something cohesive that makes sense, right? And then trying to be concise about it. So it's just a lot of different processes. And so the only solution I found consistently to being concise is preparation. It's not a very glamorous solution by any means, but the clearer I am going into a meeting, going into a conversation, going into a pitch, the better I am at being concise and being able to bring the conversation back to the most important points at being able to stay flexible, but also firm and preparation. I don't mean spending hours and hours preparing for a weekly meeting, even a couple of minutes really makes a huge difference.",
+      "zh": "(00:20:39):\n然后还要试着说出连贯、有道理的话，对吧？再然后还要说得简洁。所以这真的是一堆不同的进程。我发现唯一能稳定做到简洁的办法，就是准备。这绝不是什么光鲜亮丽的答案，但我走进一场会议、一次对话、一场提案时，心里越清楚，我就越能做到简洁，越能把话题拉回到最重要的点上，越能既保持灵活又守住立场。所谓准备，我不是说要为一个周会花好几个小时准备，哪怕只有几分钟，也会带来巨大的差别。"
+    },
+    {
+      "en": "(00:21:25):\nMost of us are so back to back in meetings that we're doing zero preparation. It's like the meeting has started 30 seconds in and you're still unwinding from the last Zoom call that you were on, right? So most of us are in that mental state. So if you even take 30 seconds to one minute to ground yourself on why am I in this meeting? What do I want to share and make sure I get across in the time that we have, you're going to go in there so much more focused and so much more able to be concise.",
+      "zh": "(00:21:25):\n我们大多数人会议一个接一个，根本零准备。会议都开始 30 秒了，你还没从上一个 Zoom 电话里缓过来，对吧？大多数人就是这种精神状态。所以哪怕你只花 30 秒到一分钟，让自己定一定神：我为什么要参加这个会？在有限的时间里，我想分享什么、一定要把什么讲清楚？你进去的时候就会专注得多，也更能做到简洁。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:21:51):\nSo the advice there, so this is for meetings and I want to talk about writing also, but for meetings, the advice here is before you get into a meeting, actually think about why am I in this meeting? What do I want to get out of it? Instead of in the meeting figuring out a lot as you go, which to your point, you're just going to ramble and be like, \"Oh, okay, here's what I actually want to say.\"",
+      "zh": "Lenny Rachitsky (00:14:51):\n所以这里的建议——这是针对开会的，写作我也想聊——针对开会，建议就是在进入一场会议之前，真的想一想：我为什么要参加这个会？我想从中得到什么？而不是进了会议边走边想，就像你说的，那样你只会东拉西扯，最后才冒出一句：\"哦，好吧，这才是我真正想说的。\""
+    },
+    {
+      "en": "Wes Kao (00:22:10):\nYeah. And what might I want to share in the meeting too? You know, especially for more introverted folks. Sometimes you need to decide beforehand that you want to speak and you want to make sure you get a certain point across. So even deciding that beforehand makes a huge difference.",
+      "zh": "Wes Kao (00:22:10):\n对。还有，我在这场会上可能想分享什么？尤其是对偏内向的人来说。有时候你需要事先就决定：我要发言，我一定要把某个观点讲出来。哪怕只是提前做这个决定，都会带来巨大的差别。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:22:25):\nYeah, I found this extremely powerful just like five minutes before you get into a meeting. And it could happen earlier in the day, right? It doesn't have to happen right before the meeting, or worst case, it's right before the meeting. Just, \"Okay, what do I want to get out of this? What am I here? What do I want to say?\" And just like giving your brain a little bit of time to prepare. Super powerful. In writing, is there like any tactics you can share for someone to be a little more concise?",
+      "zh": "Lenny Rachitsky (00:22:25):\n是的，我发现这个特别管用，就在进会议前五分钟。也可以放在当天更早的时候，对吧？不一定非得在会议开始前，最差的情况才是紧贴着会议前。就是想一下：\"好，我想从这里得到什么？我来这儿干嘛？我想说什么？\"给你的大脑一点点准备的时间。超级有用。那在写作上，有没有什么方法可以分享，让人写得更简洁一点？"
+    },
+    {
+      "en": "Wes Kao (00:22:50):\nI think the main tactic is to remind yourself to be concise. And usually when I do that, I end up trimming 20% at least of what I wrote, tightening up some sentences. I also ask myself, how might I be adding cognitive load to whatever it is that I'm saying? So is there a tighter, clearer, cleaner way that I can ask what I'm asking or present the information I'm presenting or make the recommendation that I'm making? And usually if you even ask yourself that, your brain automatically comes up with stuff. You just see whatever you wrote differently and you're like, \"Oh shit, I could trim this entire paragraph because that's secondary.\" And maybe you have your primary message in Slack, and then within the thread add some of the secondary stuff, right? So I find that most of us, it's reminding yourself to be concise. And once you think of it, your brain naturally will see places where you can trim.",
+      "zh": "Wes Kao (00:22:50)：\n我觉得最主要的技巧，就是提醒自己写得简洁一点。通常我这么做的时候，至少能砍掉自己写的内容的 20%，把一些句子收紧。我还会问自己：我说的这些话，有没有在给别人增加认知负担？也就是说，我要问的问题、要呈现的信息、要给出的建议，有没有更紧凑、更清楚、更干净的表达方式？通常你只要这么问一句，大脑就会自动冒出答案。你会用另一种眼光看自己写的东西，然后想：\"哎，这一整段都可以删掉，因为它是次要信息。\"也许你可以把主要信息放在 Slack 消息里，然后在同一条消息的回复串里补充那些次要内容，对吧？所以我发现，对我们大多数人来说，关键就是提醒自己要简洁。一旦你想到这一点，大脑自然就会看出哪些地方可以删。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:23:50):\nThere's a layer of advice under this that you're not saying that I'm going to say, which is actually look at the thing you wrote at least once before you share it. Because I used to be really bad at this. I just like, \"Okay, I don't have time. I wrote this doc, send it, get feedback.",
+      "zh": "Lenny Rachitsky (00:23:50)：\n这底下还有一层你没说、但我得说的建议：在分享出去之前，至少把自己写的东西看一遍。因为我以前在这方面特别糟糕。我就是那种，\"好吧，我没时间了，文档写完就发出去，收反馈。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:24:00):\n... really bad at this. I just like, \"Okay, I don't have time. We wrote this doc, send it, get feedback. All right. Send this email. I don't have time to read this email.\" And I find just forcing yourself to look at it solves so much of this.",
+      "zh": "Lenny Rachitsky (00:24:00)：\n……这方面真的特别糟糕。我就是那种，\"好吧，我没时间了，我们文档写完就发出去，收反馈。行，把这封邮件发了，我没时间读这封邮件。\"后来我发现，只要强迫自己先看一遍，就能解决很大一部分问题。"
+    },
+    {
+      "en": "Wes Kao (00:24:10):\nOh, yes, yes, definitely. I was assuming before doing that, but you're right, some people might not be. And yes, definitely reading your own message first is huge. And yeah, I find that even doing that you can often spot a lot of low-hanging fruit.",
+      "zh": "Wes Kao (00:24:10)：\n哦，对对对，绝对是。我刚才默认你已经做过这一步了，但你说得对，有些人可能真没做。而且没错，先读一遍自己写的东西，作用非常大。我发现哪怕只是这么做一下，你往往就能揪出一堆唾手可得的改进点。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:24:31):\nRight. You'll find the typos and grammar issues and you'll be like, \"Oh, I don't need this word.\" Along those lines, let me share two books. People always ask me, \"How did you learn to write?\" I'm like, \"I'm not a writer, I don't know what I'm doing.\" But two books really helped me write more effectively. And one is specifically to help you write more concisely called On Writing Well. I don't know if you've read that.",
+      "zh": "Lenny Rachitsky (00:24:31)：\n对。你会发现错别字和语法问题，还会想：\"哦，这个词根本不需要。\"顺着这个话题，我推荐两本书。总有人问我：\"你是怎么学会写作的？\"我就说：\"我不是作家，我也不知道自己在干什么。\"但确实有两本书帮我把文字写得更有效。其中一本专门教你写得更简洁，叫《On Writing Well》（写作法宝）。不知道你读过没有。"
+    },
+    {
+      "en": "Wes Kao (00:24:51):\nYeah.",
+      "zh": "Wes Kao (00:24:51)：\n读过。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:24:52):\nOkay. And it's basically chapter after chapter of, \"Here's what you can cut. And you can cut more. And look what more you can cut and cut this stuff.\" And he has screenshots of essays that students have written in his class and he's like, \"Look at all those words you cut and nothing has changed. It's exactly the same message and even is better with 40% of the words cut.\"",
+      "zh": "Lenny Rachitsky (00:24:52)：\n好。它基本上就是一章接一章地告诉你：\"这些可以删。还能再删。你看，这里还能删，这块也删掉。\"书里有他课上学生写的文章的截图，他会说：\"看看你删掉的这些词，什么都没变。意思完全一样，砍掉 40% 的字之后反而更好了。\""
+    },
+    {
+      "en": "Wes Kao (00:25:12):\nIs this by Sol Stein or another author?",
+      "zh": "Wes Kao (00:25:12)：\n这本是 Sol Stein 写的，还是别的作者？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:25:16):\nI don't have it... It's somewhere in my bookshelf. So we'll look it up.",
+      "zh": "Lenny Rachitsky (00:25:16)：\n我手头没有……它在我书架上的某个地方。我们查一下吧。"
+    },
+    {
+      "en": "Wes Kao (00:25:19):\nYeah, there's a writing book by Sol Stein that I absolutely love. And I feel like it might be called On Writing Well, but then also I could see there being multiple books called On Writing Well.",
+      "zh": "Wes Kao (00:25:19)：\n嗯，Sol Stein 有本讲写作的书我特别喜欢。我感觉它好像就叫《On Writing Well》，不过我也能想象，会有好几本书都叫《On Writing Well》。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:25:29):\nThere's also Writing Well I think by Stephen King, that's another one that people love, but there On Writing Well is the one I really loved because it's very tactical.",
+      "zh": "Lenny Rachitsky (00:25:29)：\n还有一本我想是 Stephen King 写的《Writing Well》，也是很多人推崇的。但《On Writing Well》才是我真正喜欢的那本，因为它非常实操。"
+    },
+    {
+      "en": "Wes Kao (00:25:37):\nGoing back to something that you were saying earlier with rereading what you wrote, I think the blast radius of a poorly written memo is way bigger than most people think. So if you're just shooting off a message in a Slack channel with 15 other people and it's confusing and you didn't include information you should have included, there's going to be a bunch of back and forth. All 15 of these people are reading this being like, \"Okay, what do I do with this?\"",
+      "zh": "Wes Kao (00:25:37)：\n回到你刚才说的重读自己写的东西这件事，我觉得一份写得糟糕的备忘录，它的\"波及半径\"比大多数人以为的要大得多。比如你在一个还有另外 15 个人的 Slack 频道里随手发条消息，写得让人看不懂，该给的信息又没给，接下来就会有一大堆来回追问。这 15 个人都在读这条消息，心里想着：\"好吧，那我该拿它怎么办？\""
+    },
+    {
+      "en": "(00:26:05):\nWhereas if you had just taken another look at it, those 15 people would be off to the races. They would've read your message and then known exactly what to do next or what their part was or what you were looking for from them. So I think about that a lot too. It's not just me writing this and sending it off. It's, \"Who are all the people who are going to come in contact with this message who are going to refer to it and use it? And if I just take 30 more seconds to make sure that it's clean, how much can I unblock from their work?\"",
+      "zh": "(00:26:05)：\n可如果你当时多看一眼，这 15 个人就能立刻行动起来。他们读完你的消息，就清楚下一步该做什么、自己负责哪部分、或者你想从他们那里得到什么。所以这一点我也经常想。事情不只是\"我写完发出去\"，而是：\"有哪些人会接触到这条消息、会引用它、会用到它？如果我只多花 30 秒把它写干净，能替他们的工作解除多少阻碍？\""
+    },
+    {
+      "en": "Lenny Rachitsky (00:26:34):\nThat's such a good point. I like that, I love that term blast radius. It's such a good point. Just like there's so much negative leverage in writing inefficiently and inconcisely. If you spend like... Inconcisely? I don't know the word is there, but if you just spend three minutes spending a little more time making it more clear just like the impact and leverage that has, that's such a good point. I looked up the books, it's so funny. Okay, so there's On Writing Well by William Zinsser. There's Stein On Writing by Sol Stein, which is what you said you were talking about. And then Stephen King has a book called On Writing. Everyone's got the same.",
+      "zh": "Lenny Rachitsky (00:26:34)：\n这点说得太好了。我喜欢这个说法，特别喜欢\"波及半径\"这个词。真是说到点子上了。写得低效、不简洁，会带来多大的负面杠杆效应啊。如果你花……\"不简洁\"这个词存在吗？我不知道有没有这个词，但如果你就多花三分钟，把它写得更清楚一点，那带来的影响和杠杆效应——这点说得太好了。我查了那几本书，太有意思了。好，William Zinsser 写的是《On Writing Well》；Sol Stein 写的是《Stein On Writing》，就是你说的那本；然后 Stephen King 有一本叫《On Writing》。大家的书名都差不多。"
+    },
+    {
+      "en": "Wes Kao (00:27:09):\nYeah. Common title.",
+      "zh": "Wes Kao (00:27:09)：\n是啊，书名撞车了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:27:12):\nNot ideal for SEO but On Writing Well is the one that I love by William Zinsser. There's also one called A Series Of Short Sentences if you haven't seen that one. It's a really good rate too. It's just how to write short sentences and just the power of just keeping sentences short, which I struggle with.",
+      "zh": "Lenny Rachitsky (00:27:12)：\n对 SEO 不太友好，不过我喜欢的那本是 William Zinsser 的《On Writing Well》。还有一本叫《A Series Of Short Sentences》，如果你没看过的话。它也很不错，讲的就是怎么写短句，以及把句子写短的力量——这恰恰是我一直做不好的地方。"
+    },
+    {
+      "en": "Wes Kao (00:27:27):\nYeah. Yeah, I like that.",
+      "zh": "Wes Kao (00:27:27)：\n嗯，嗯，我喜欢这个。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:27:28):\nOkay. Back to our agenda. There's another framework/tactic that I've heard you recommend. It's called signposting. What is signposting?",
+      "zh": "Lenny Rachitsky (00:27:28)：\n好，回到我们的议程。我还听你推荐过另一个框架或者说技巧，叫 signposting（路标式提示）。什么是 signposting？"
+    },
+    {
+      "en": "Wes Kao (00:27:38):\nSignposting is using certain words, phrases, formatting, and an overall structure in your writing that helps guide your reader and signals what is coming in the rest of the post. So, this is especially helpful if you have a long memo. It adds structure to where are we going and what certain sections of paragraphs are about. So some of my favorite signposting words are, \"for example,\" shows that you're about to show an example because shows that you're about to share your logic and rationale behind something. \"As a next step,\" is a great one. People's eyes automatically zoom to, \"as a next step.\" Even \"First, second, third,\" kicking off a paragraph with that, you're not needing to rely on rich text formatting with bolding, italics, underlines and all that craziness. If you kick off sentences with signposting words, you can often signal, \"Here's what I'm about to talk about in this paragraph.\"",
+      "zh": "Wes Kao (00:27:38)：\nSignposting 就是在写作中使用某些词、短语、排版格式和整体结构，来引导读者，并预告后面内容的走向。如果你的备忘录很长，这招尤其有用。它能给文章加上结构，让读者知道我们要往哪儿去、某几段分别在讲什么。我最喜欢的一些路标词，比如\"举个例子\"，表示你接下来要给一个例子；\"因为\"，表示你接下来要讲某件事背后的逻辑和理由。\"下一步\"是个特别好的词，人们的眼睛会自动锁定\"下一步\"这几个字。甚至\"第一、第二、第三\"，用它来开头一段，你就不必依赖加粗、斜体、下划线这些花里胡哨的富文本格式了。只要用路标词起头，你往往就能传达出：\"这一段我要讲的是这个。\""
+    },
+    {
+      "en": "Lenny Rachitsky (00:28:41):\nThese are power words for clarity. There's this whole concept of power words like, \"free.\"",
+      "zh": "Lenny Rachitsky (00:28:41)：\n这些是让表达更清晰的\"力量词\"。有一整套关于力量词的说法，比如\"免费\"。"
+    },
+    {
+      "en": "Wes Kao (00:28:47):\nYeah. \"A gift.\"",
+      "zh": "Wes Kao (00:28:47)：\n对，\"礼物\"。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:28:48):\n\"Gift.\" Yeah. For copywriting and these are basically power words for helping your brain see the structure and get to the thing you want to pay attention to. So I'll read back the words you just used. \"For example,\" \" because,\" \"as a next step,\" and then, \"first, second, third.\"",
+      "zh": "Lenny Rachitsky (00:28:48)：\n\"礼物\"，对。那是文案写作里的用法。而这些词本质上是帮助大脑看清结构、快速找到该关注的地方的力量词。我把你刚才用的词复述一遍：\"举个例子\"\"因为\"\"下一步\"，还有\"第一、第二、第三\"。"
+    },
+    {
+      "en": "Wes Kao (00:29:05):\nYeah. Yeah. You can use signposting in writing and verbally too. So if you're doing a product demo, you might say something like, \"The most important part to pay attention to is, blank.\" Or, \"The part that we were most surprised by is, blank.\" Or, \"The part that customers are,\" et cetera. Right? So it's, you're signaling that whatever comes after this thing is something that you may want to pay attention to. So it's a great way not only to add structure, but to also grab people's attention back if it has strayed some time as they were either listening to you or reading.",
+      "zh": "Wes Kao (00:29:05)：\n嗯，对。路标式提示不光能用在写作里，口头上也能用。比如你做产品演示时，可以说：\"最需要关注的部分是……\"或者\"最让我们意外的部分是……\"或者\"客户最……的部分是……\"等等。对吧？也就是说，你在提示对方：这句话之后的内容，可能是你需要留意的。所以它不仅是很好的加结构的方法，还能在人们听你讲话或读你文字的过程中走神之后，把注意力重新抓回来。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:29:42):\nAlong those lines, I find I find formatting really helpful here, just bold and bullets. I know you have a pet peeve with too much formatting. How much is too much formatting?",
+      "zh": "Lenny Rachitsky (00:29:42)：\n顺着这个话题，我觉得排版在这里特别有用，就是加粗和项目符号。我知道你对过度排版有点受不了。那到底多少算过度？"
+    },
+    {
+      "en": "Wes Kao (00:29:51):\nI really hate excessive formatting. So, I've seen memos where 30% of the note was bolded. And that just negates the entire point of bolding because if everything is bolded then nothing is being highlighted, right? So I think using formatting in general more sparingly than you think you have to is probably a good rule of thumb. I also dislike when people overuse bullets and sentence fragments, phrases in bullets when they should use complete sentences that actually show the connected tissue between ideas, that show the logical flow of what it is that you're saying.",
+      "zh": "Wes Kao (00:29:51)：\n我真的很讨厌滥用格式。我见过有的备忘录里 30% 的内容都是加粗的。这就把加粗的意义彻底抵消了——如果所有东西都加粗，那就等于什么都没被突出，对吧？所以我觉得一条不错的经验法则是：格式用得比你自以为需要的更少一些。我也不喜欢有人滥用项目符号和句子片段，本该写成完整句子、把观点之间的连接组织呈现出来、把你所说内容的逻辑脉络交代清楚的地方，却塞成一堆零碎的短语。"
+    },
+    {
+      "en": "(00:30:33):\nAnd it feels faster and more concise to put bullets and fragments, but a lot of times your reader on the other end of that is needing to decipher and interpret and guess what you actually meant. So it net, net takes longer. And I also think that it can be a little bit of a crutch, it can be a little bit lazy because you are telling yourself that you're being concise when really, if you had to turn your sentence fragment into a full sentence, a lot of times it actually is harder than you think because you realize that you actually didn't really know exactly what you meant. So as you're trying to turn it into a full sentence, you're actually needing to use brainpower.",
+      "zh": "(00:30:33):\n用要点和句子片段，感觉上更快、更简洁，但很多时候，另一端的读者需要去破译、揣摩、猜测你到底想说什么。所以算总账，反而更费时间。我还觉得这有点像一根拐杖，有点偷懒——因为你告诉自己\"我很简洁\"，可实际上，如果要把那个句子片段补成完整的句子，往往比你想象的更难，因为你会发现，自己其实并不清楚到底想表达什么。所以在把它写成完整句子的过程中，你是真的需要动脑子的。"
+    },
+    {
+      "en": "(00:31:15):\nSo that's I think a great litmus test of, \"Was that idea fully thought out?\" Because if it was, you should be able to really quickly turn it into a complete sentence. And many times, you actually aren't. So I see people like basically think, \"Oh, I want to make this easier to read, more skimmable. I'm just going to throw a bunch of formatting and bullets and turn everything into bullets.\" And it's not quite that easy of a solution.",
+      "zh": "(00:31:15):\n所以我觉得这是一个很好的试金石：\"这个想法你真的想透了吗？\"因为如果想透了，你应该能很快把它写成一个完整的句子。而很多时候，你做不到。我看到人们基本上是这样想的：\"哦，我想让这段东西更好读、更方便扫读，那我就加一堆格式和要点，把所有内容都变成要点。\"但解决方案没那么简单。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:31:41):\nThis is very much along the lines of the whole Amazon six-page memo where Jeff Bezos just realized, \"If you can't write it out as a long memo and explain yourself in prose, you don't actually know what you're saying.\" And it's a really good filter for helping people actually crystallize and know themselves, \"Okay, I see. I don't actually know what I'm doing here.\" And I love this is a microcosm of that. Can you just make a bullet point a real sentence versus a fragment of a sentence?",
+      "zh": "Lenny Rachitsky (00:31:41):\n这和亚马逊那套六页备忘录的思路非常一致。Jeff Bezos 意识到：\"如果你没法把它写成一份长备忘录，用连贯的文字把自己讲清楚，那你其实并不知道自己在说什么。\"这是一个非常好的过滤器，能帮人把想法真正结晶出来，也让人看清自己：\"好吧，我明白了，我其实并不知道自己在干什么。\"我很喜欢这一点，它就是那件事的一个缩影：你能不能把一个要点写成真正的句子，而不是一个句子片段？"
+    },
+    {
+      "en": "(00:32:06):\nI'm thinking about as a listener being like, \"Okay, how do I actually get better at this?\" So maybe let's take a tangent. I know that you teach a whole course, you do all this stuff hands-on with people to help them actually build these skills. For someone that hasn't taken the course or isn't taking it, what's a good way to start practicing these skills and know if what you're writing is getting better, is good. Is it find a mentor, find someone that you think is a great writer and have them review stuff? Any tips there?",
+      "zh": "(00:32:06):\n作为听众我在想：\"好，那我到底该怎么把这件事做得更好？\"要不我们岔开聊一下。我知道你有一门完整的课程，会带着大家动手练，帮他们真正建立这些技能。对于没上过、也不打算上这门课的人，有什么好的入门练习方式，能知道自己写的东西在变好、写得不错？是找个导师，找个你认为写作很棒的人来帮你审阅吗？这方面有什么建议？"
+    },
+    {
+      "en": "Wes Kao (00:32:34):\nYeah. So I have a pretty first principles driven approach for this, which is to think about how long does it take me right now to get to the reaction I'm looking for from my recipient? If it takes a bunch of back and forth and a bunch of friction, then that's my baseline. And once you start practicing some of these communication skills, how does that speed up? If you would have had seven different touch points of back and forth, does that shrink to two to three?",
+      "zh": "Wes Kao (00:32:34):\n有的。我的方法相当从第一性原理出发：想一想，我现在要花多久，才能从收件人那里得到我想要的反应？如果需要来回好几轮、充满摩擦，那这就是我的基线。等你开始练习这些沟通技巧之后，速度有没有变快？原本要来回七个回合，是不是缩短到了两三个？"
+    },
+    {
+      "en": "(00:33:08):\nNot every point of friction is going to be avoidable, but a lot of it is if you get better at communicating. So I like watching for the reaction and how quickly and how enthusiastically I'm able to get that reaction. And for the things that are working, do more of that. For things that are not working, adjust your execution because it might not be that the tactic doesn't work, it might be your execution of it wasn't great. And keep trying, basically.",
+      "zh": "(00:33:08):\n不是每一处摩擦都能避免，但只要你沟通能力变强，很多摩擦是可以消掉的。所以我喜欢观察对方的反应，以及我能多快、多积极地拿到那个反应。有效的做法，就多做；无效的做法，先调整你的执行方式——因为可能不是这个方法本身没用，而是你执行得不够好。然后，继续试。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:33:35):\nSo the advice here is just see how well you're writing/meeting/suggestion goes, how well it does. And if it's not like there's the ideal immediately, \"Yes, let's do it.\" And then there's the, \"I don't really understand.\" There's the spectrum of response. And what I'm hearing is just pay attention to if the speed to getting what you want is increasing in general.",
+      "zh": "Lenny Rachitsky (00:33:35):\n所以这里的建议就是：看看你写的东西、开的会、提的建议效果如何。如果没有立刻得到理想中的那句\"好，我们就这么干\"，而是收到\"我不太明白\"，这中间其实是一个反应的光谱。我听到的是：留意整体上你拿到想要的结果的速度有没有在提升。"
+    },
+    {
+      "en": "Wes Kao (00:33:59):\nYeah, yeah. I don't think that there's any single shortcut on how to get better besides that. I do think that being fascinated by a topic and being excited about it makes it more likely that you're going to find it fun to try all these different things and try different ways to get through to people. So, I would approach it with a hypothesis-driven experimental mindset and almost like a game. Like, \"When I do this, how does that other person react? If I frame it this way, do I get a different reaction? When I try this, am I able to cut through the noise more?\"",
+      "zh": "Wes Kao (00:33:59):\n对，对。除此之外，我不认为有什么单一的捷径能让你变好。但我确实觉得，对一个话题着迷、感到兴奋，会让你更容易觉得尝试各种方法、试着打动别人是件有趣的事。所以我会用一种假设驱动的实验心态去做，几乎当成一场游戏。比如：\"我这么做的时候，对方是什么反应？如果我换一种框架来表达，会不会得到不同的反应？我这样试，是不是更能穿透噪音？\""
+    },
+    {
+      "en": "(00:34:39):\nYeah. So I really think it's about practicing. And I will say that the way not to do it is to try to incorporate 30 different tactics at the same time and then beat yourself up when you don't remember to do them. It's really easy when you are learning a new field or function to get overwhelmed when you're learning a new skill. And the way to build a habit is usually not changing so many different things at once. It's picking one thing that you want to try and keeping that top of mind, trying it in a bunch of different settings in different ways. And getting it better at that thing before moving on to the next thing.",
+      "zh": "(00:34:39):\n是的。所以我真的认为关键在于练习。而且我要说，错误的做法是：同时套用三十种不同的技巧，然后因为记不住去做而责怪自己。当你在学一个新领域、新职能、新技能时，非常容易 overwhelmed（不知所措）。而养成习惯的方式，通常不是一次改一大堆东西，而是挑一件你想尝试的事，把它放在心里最重要的位置，在各种不同场景、用各种不同方式去试。等这一件事做得 better 了，再进入下一件。"
+    },
+    {
+      "en": "(00:35:19):\nSo that's like a really common thing I see in my course is people feeling overwhelmed. And I always remind folks that, \"You are building a new habit here. And be patient with yourself, take it step by step.\"",
+      "zh": "(00:35:19):\n这也是我在课程里非常常见的一个现象：大家觉得招架不住。我总是提醒他们：\"你是在建立一个新习惯。对自己耐心一点，一步一步来。\""
+    },
+    {
+      "en": "Lenny Rachitsky (00:35:31):\nThere's a lot of stuff we're talking about here that a lot of people might be like, \"This is so minor. What? I just bullet point sentences, be a little... Tell them the why at the beginning.\"",
+      "zh": "Lenny Rachitsky (00:35:31):\n我们这里聊的很多东西，不少人可能会觉得：\"这也太琐碎了吧。什么？就是把句子写成要点，稍微……开头先告诉人家为什么。\""
+    },
+    {
+      "en": "(00:35:41):\nAnd I just want to share in my experience the biggest jump I made in my career was actually getting better at these very specific skills. I had this manager, Vlad, who's been on the podcast and I talk about him regularly, who was such a stickler about communicating well and being very clear and concise and thinking and just spending more time on documents and emails, on strategy docs. Just like, \"No, this isn't ready. Spend more time, here's something that's not clear.\" And just doing that was such an accelerant for me.",
+      "zh": "(00:35:41):\n我想分享的是，在我的经历里，职业生涯中最大的一次跃升，恰恰来自把这些非常具体的技能练得更好。我有一位经理叫 Vlad，他上过这个播客，我也经常提起他。他对沟通质量极其较真，要求非常清晰、简洁，要求你先想清楚，要求在文档、邮件、战略文档上多花时间。就是那种：\"不行，这还没到可以发出去的程度。再多花点时间，这里有个地方没说清楚。\"仅仅是这样做，对我来说就是巨大的加速器。"
+    },
+    {
+      "en": "(00:36:12):\nAnd it's all these little things. That's what's interesting about it. It's like everything seems really minor but it all adds up to a lot of impact because to your point, people see it, \"Okay, cool, I get it, let's go.\" Versus like, \"I don't like this idea.\" And then it's like it all falls apart. So I guess any reactions to that?",
+      "zh": "(00:36:12):\n而全都是这些小事。有意思的地方就在这儿：每件事看起来都很微不足道，但加起来影响巨大。因为正如你说的，别人看到的是\"好，明白了，我们走\"，而不是\"我不喜欢这个想法\"，然后整件事就崩掉了。对此你有什么回应吗？"
+    },
+    {
+      "en": "Wes Kao (00:36:29):\nYeah. All these little things compound and make a big difference. I often hear people think, \"Well, this individual instance, this individual email, the Slack message is not worth spending a couple more minutes on. It's just an email or it's just a Slack message.\" The problem with that line of thinking is that no one instance of something is ever going to feel important enough to spend a little bit more time on that. And then, but when you zoom out, that's like, \"Well that's all your work then. This is literally everything you've touched. This is all your work output then.\" because any piece of that process you thought wasn't worth spending time on and now this is just the quality of your work and it's not as good as it could be.",
+      "zh": "Wes Kao (00:36:29):\n有。所有这些小事都会复利叠加，带来很大的差别。我经常听到有人想：\"这一次、这一封邮件、这条 Slack 消息，不值得再多花几分钟。不就是一封邮件嘛，不就是一条 Slack 消息嘛。\"这种思路的问题在于：单独任何一次，都不会让你觉得重要到值得多花一点时间。但当你把视角拉远，就会发现——那这就是你全部的工作啊。这确确实实是你经手的每一件事，这就是你全部的工作产出。因为过程中每一个你觉得\"不值得花时间\"的环节，最后就构成了你工作的质量，而它本可以更好。"
+    },
+    {
+      "en": "(00:37:15):\nSo yes, these might seem minor but A, it compounds. And also B, all the \"big things,\" everyone else is already doing. So, there's not a lot of alpha in that. Whereas if you are paying attention to skills that people think are boring or too basic and realizing that's a lever that you can pull, that someone else thought, \"Oh, we're hitting diminishing returns on that. I'm not going to spend more time on that.\" But you realize that there's actually more juice left to squeeze there and you decide to squeeze that juice. Well, now, you have extra juice that the other person doesn't have.",
+      "zh": "(00:37:15):\n所以是的，这些看起来很小，但第一，它会复利累积；第二，所有那些\"大事\"，别人早就都在做了，里面没多少 alpha（超额收益）。反过来，如果你关注那些别人觉得无聊、太基础的技能，并意识到这是一根你可以拉动的杠杆——别人想的是\"哦，这块已经边际收益递减了，我不打算再投入时间了\"，而你发现那里其实还有汁水可榨，并且决定去榨。那么现在，你就拥有了别人没有的那份额外汁水。"
+    },
+    {
+      "en": "(00:37:56):\nSo yeah, in my experience I find that people claim the point of diminishing returns way too early. And this isn't just for communication, this is for strategies, tactics, et cetera. They'll try something once, a mediocre attempt and be like, \"This channel doesn't work. This tactic doesn't work.\" It's like, \"Really? Because it's working for a lot of other people who are getting really creative with it.\"",
+      "zh": "(00:37:56):\n所以，就我的经验来看，人们宣称\"到了边际收益递减点\"的时机太早了。这不只适用于沟通，也适用于战略、战术等等。他们试了一次，还是一次平庸的尝试，就说：\"这个渠道不行。这个打法没用。\"你会想说：\"真的吗？因为很多把它玩出创意的人，用得挺好的。\""
+    },
+    {
+      "en": "(00:38:19):\nI'm not saying that everything has to work for you but for you to claim, \"This thing just doesn't work,\" feels a little bit intellectually dishonest. It's more likely that your skill level, your creativity, your execution ability was not good enough. And that's fine. Let's admit that to ourselves because if we admit that, then we can do the hard work of getting better at those things.",
+      "zh": "(00:38:19):\n我不是说所有方法都必须对你有效，但你张口就说\"这东西就是没用\"，感觉有点在智识上不诚实。更可能的情况是：你的技能水平、你的创造力、你的执行能力还不够好。这没关系。让我们对自己承认这一点，因为只有承认了，我们才能去做那些艰苦的功课，把这些能力练上去。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:38:42):\nIt feels like if you really boil this down, all the advice comes down to just spend a little more time on all these things you're putting out.",
+      "zh": "Lenny Rachitsky (00:38:42):\n感觉如果真的把这些提炼到底，所有建议归结起来就是一句话：在你产出的每一样东西上，多花一点时间。"
+    },
+    {
+      "en": "Wes Kao (00:38:51):\nI like thinking about it as a little bit more upfront investment. And it is an investment. It's not just time. It's an investment because yes, it takes a little bit longer to make a Slack message a little bit better, but net, net if you save a bunch of questions and back and forth and people asking you things that you don't think they should be asking, then by investing a little bit of upfront effort, you've prevented all that from happening. So yeah, it is a little bit more time in the moment but reaps a lot of benefits down the line.",
+      "zh": "Wes Kao (00:38:51):\n我更愿意把它看成是多一点前期投入。而且这确实是一种投资，不只是花时间。之所以说是投资，是因为没错，把一条 Slack 消息写得更好一点，当下是要多花些时间，但归根结底，如果你因此省掉了一大堆追问、来回拉扯，以及那些你觉得对方本不该来问你的问题，那么这点前期功夫就把后面这些麻烦全都挡掉了。所以是的，当下多花了一点时间，但后面会收获很多好处。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:39:25):\nToday's episode is brought to you by Coda. I personally use Coda every single day to manage my podcast and also to manage my community. It's where I put the questions that I plan to ask every guest that's coming on the podcast. It's where I put my community resources, it's how I manage my workflows. Here's how Coda can help you. Imagine starting a project at work and your vision is clear. You know exactly who's doing what and where to find the data that you need to do your part. In fact, you don't have to waste time searching for anything because everything your team needs from project trackers and OKRs to documents and spreadsheets lives in one tab all in Coda. With Coda's collaborative all-in-one workspace, you get the flexibility of docs, the structure of spreadsheets, the power of applications, and the intelligence of AI all in one easy to organize tab. Like I mentioned earlier, I use Coda every single day. And more than 50,000 teams trust Coda to keep them more aligned and focused. If you're a startup team looking to increase alignment and agility, Coda can help you move from planning to execution in record time. To try it for yourself, go to coda.io/lenny today and get six months free of the team plan for startups. That's C-O-D-A.I-O/lenny to get started for free and get six months of the team plan, coda.io/lenny.",
+      "zh": "Lenny Rachitsky (00:39:25):\n本期节目由 Coda 赞助。我自己每天都在用 Coda 管理我的播客，也用它管理我的社群。我打算问每位上节目的嘉宾的问题，都放在里面；我的社群资源放在里面；工作流也是靠它来管理。下面说说 Coda 能怎么帮到你。想象一下，你在公司启动一个项目，目标很清晰：你清楚谁负责什么，也清楚去哪儿找自己这部分工作所需的数据。事实上，你根本不用浪费时间到处找东西，因为团队需要的一切——从项目进度表、OKR，到文档和表格——全都在 Coda 的同一个标签页里。有了 Coda 这个协作式的一体化工作空间，你可以在一个便于整理的标签页里，同时获得文档的灵活、表格的结构、应用的能力，以及 AI 的智能。就像我前面说的，我每天都在用 Coda。已经有超过 50,000 个团队信赖 Coda，让他们更对齐、更专注。如果你是一个希望提升协同性和敏捷度的创业团队，Coda 能帮你以极快的速度从规划走向执行。想亲自试试，现在就去 coda.io/lenny，可以免费获得六个月的创业团队版 Team 套餐。也就是 C-O-D-A.I-O/lenny，免费开始使用，并获得六个月的 Team 套餐，coda.io/lenny。"
+    },
+    {
+      "en": "(00:40:42):\nYou mentioned Slack. I have a great quote also about you that I didn't read that I'm just going to read right now from someone that worked with you. She said she searched the Slack channel at the company you worked at for old posts from Wes for inspiration for what to ask you. And she said you had zero half-baked thoughts, 100% complete sentences, perfect punctuation, clear takeaways at the top of every message. It's the kind of thing you don't notice in isolation, but once you see everyone else's messages in a remote-first company, it's a stark contrast.",
+      "zh": "(00:40:42):\n你提到了 Slack。我这里还有一段关于你的评价，之前没念，现在正好读一下，来自一位和你共事过的人。她说，她会去你当时所在公司的 Slack 频道里翻 Wes 以前发的帖子，从中找灵感，想想该怎么向你提问。她说你从来没有半成品的想法，100% 都是完整的句子，标点完美，每条消息开头都有清晰的结论。这种事单看一条你不会注意到，但在一家远程优先的公司里，当你看过其他所有人的消息之后，对比就非常鲜明了。"
+    },
+    {
+      "en": "Wes Kao (00:41:14):\nYeah, thank you. I will also say that as someone who tries to walk the talk, I feel like I get a pretty good response rate pretty quickly for the things that I ask for, for the recommendations I'm making. It's not instant, it's not 100%, but over time I've realized that improving my communication has led to people receiving my ideas better. Ideas that used to be locked in my head that I would get frustrated that no one else understood. People were now understanding and that feels really good. That's very, very exciting and it made me want to do it more and pay more attention to that. So that's going back to what I said earlier about watching for what's working. There's momentum is really encouraging.",
+      "zh": "Wes Kao (00:41:14):\n嗯，谢谢。我还想说，作为一个努力做到言行一致的人，我感觉自己提出的请求、给出的建议，通常都能比较快地得到不错的回应率。不是立刻，也不是百分之百，但时间久了我意识到，改善沟通让别人更容易接受我的想法了。那些原本锁在我脑子里、让我很沮丧——因为没人理解——的想法，现在别人能理解了，那种感觉真的很好。这非常非常令人兴奋，也让我更想继续这么做、更用心去做。这就回到我前面说的：留意哪些做法起了作用。有了这种势头，是很鼓舞人的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:42:01):\nAnd I totally feel that. If you start getting the things you want, that feels great. I'd be like, \"Okay, cool.\"",
+      "zh": "Lenny Rachitsky (00:42:01):\n我完全有同感。如果你开始拿到自己想要的东西，那感觉太棒了。我会想：“行，不错。”"
+    },
+    {
+      "en": "Wes Kao (00:42:08):\nYeah, more.",
+      "zh": "Wes Kao (00:42:08):\n对，还要更多。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:42:09):\n\"Let's do more of that.\" Yeah, and again, it's like very minor things. It's like a couple more minutes on the Slack message, a couple more minutes on email.",
+      "zh": "Lenny Rachitsky (00:42:09):\n“那就多做点这样的事。”是啊，再说一次，这些都是很小的事情。就是在 Slack 消息上多花几分钟，在邮件上多花几分钟。"
+    },
+    {
+      "en": "Wes Kao (00:42:16):\nVery doable.",
+      "zh": "Wes Kao (00:42:16):\n完全做得到。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:42:17):\nYeah, which everyone can do. There's no magic here, it's just spend a little more time and use some of these tactics that we're talking about. Speaking of that, let me talk about another tactic. Apparently you have some really good advice on finding the right level of confidence in what you're saying. There's always this question of, \"I come to this leader. How confident should I be about, 'This is the answer,' versus, 'Here's a bunch of ideas'?\" What do you think? What's your advice there?",
+      "zh": "Lenny Rachitsky (00:42:17):\n对，这是每个人都做得到的。这里没有什么魔法，就是多花一点时间，用上我们聊的这些方法。说到这个，我再讲另一个方法。据说你在“该用多大的确信度来表达”这件事上有一些很好的建议。总有这样一个问题：“我去找这位领导，我该多确定地说‘这就是答案’，还是说‘这里有一堆想法’？”你怎么看？在这方面你有什么建议？"
+    },
+    {
+      "en": "Wes Kao (00:42:41):\nI find that people tend to naturally be on the spectrum a little bit too confident as a baseline or not confident enough. So people who are too confident might state hypotheses as if they are fact. So that really bothers me. That's another one of my pet peeves, where if you say, \"This is X,\" or, \"This will X,\" that is different than saying, \"This could X,\" or, \"This might X,\" or, \"This will increase the likelihood of X.\"",
+      "zh": "Wes Kao (00:42:41):\n我发现，人们的默认状态往往在这个光谱上偏一点：要么过于自信，要么信心不足。过于自信的人，可能会把假设当成事实来讲。这一点特别让我不舒服，也是我另一个受不了的毛病：你说“这就是 X”，或者“这一定会 X”，跟你说“这可能会 X”、“这也许会 X”、“这会提高 X 发生的概率”，是不一样的。"
+    },
+    {
+      "en": "(00:43:12):\nSo I'm a big proponent of speaking accurately. You can avoid a lot of problems if you speak accurately about your level of conviction and about the actual amount of evidence that you have for something. It's okay for something to be an initial hunch. Say, \"It's an initial hunch.\" Don't act like this is something that you are super sure about. You've proven out that this is absolutely this way because the rest of your team is listening to you at face value. And y'all might spend real headcount and dollars pursuing something that you have advocated for in a way where you overreached with your level of confidence.",
+      "zh": "(00:43:12):\n所以我非常主张准确地表达。如果你能准确地说出自己的确信程度，以及手上到底有多少证据，就能避免很多问题。一个想法只是初步直觉，没关系，那就说“这是个初步直觉”。别装得好像你无比确定，好像你已经验证过事情绝对就是这样——因为团队里的其他人是按字面意思在听你说的。而你们可能真的会投入人力和真金白银，去推进一件你所倡导的事，而你在倡导时把自己的确信程度说过头了。"
+    },
+    {
+      "en": "(00:43:52):\nSo, that's for people who are overconfident. It's equally a problem if you're under-confident. So I have some clients who their CEO asked them to share some recommendations with another team because they've run something before and so they share all this amazing information and at the end they're like, \"Oh, but you can ignore everything I just said. Obviously, make your own decision. Do what you think is best. And if you want to just ignore everything, that's totally cool too.\" And it's like you just didn't have to say that. You could say, \"Make your own decision, take all this into account,\" but you don't have to diminish to that degree.",
+      "zh": "(00:43:52):\n以上是针对过于自信的人。信心不足同样是问题。我有些客户，他们的 CEO 让他们把一些建议分享给另一个团队，因为他们之前做过类似的事。于是他们分享了一大堆非常有价值的信息，结果最后来一句：“哦，不过我刚才说的你们都可以忽略。当然啦，你们自己做决定，觉得怎么最好就怎么做。要是想全部无视，也完全没问题。”其实这句话你根本不必说。你可以说“你们自己决定，把这些都纳入考虑”，但没必要把自己贬低到那个程度。"
+    },
+    {
+      "en": "(00:44:31):\nAnd so again, speaking accurately, if you have really strong reasons to recommend something to the cross-functional team, it's almost irresponsible to act like you are not really sure and it's just this random idea, \"Hey, try it if you want to.\" We might lose a lot of money and time if we don't take this idea, right? So again, speaking accurately is so, so important.",
+      "zh": "(00:44:31):\n所以还是那句话：准确地表达。如果你有非常充分的理由向跨职能团队推荐某件事，却表现得好像自己也不太确定、这只是个随口的想法——“嘿，想试就试试吧”——那几乎是不负责任的。如果不采纳这个想法，我们可能会损失大量的钱和时间，对吧？所以再说一次，准确地表达真的非常非常重要。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:44:56):\nIs a simple way to think about then the right balance is have a point of view, have a recommendation, present accurate facts, and be clear when you are not? \"It's not actually 100% true, but here's a hunch I have, or here's a theory we have.\"",
+      "zh": "Lenny Rachitsky (00:44:56):\n那么，一个简单的判断标准是不是：要有观点，要有建议，陈述准确的事实，并且在不确定时说清楚？比如“这其实并非百分之百成立，但这是我的一个直觉，或者这是我们的一個理论。”"
+    },
+    {
+      "en": "Wes Kao (00:45:11):\nYeah, I think sharing a point of view, sharing a recommendation, and then backing it up with evidence, with logic, with first principles, with examples, with data, if you have it. Not every situation you're going to have data for, especially if you're building something new. So this is where first principles comes in. Even explaining how you got to where you got to and why you think this is going to work, that all gives your team, your manager, something to push back on, to poke holes on or to align on and say, \"Yeah, I agree here, but I disagree on this part.\"",
+      "zh": "Wes Kao (00:45:11):\n对，我觉得就是分享一个观点、分享一个建议，然后用证据、逻辑、第一性原理、例子，以及数据（如果你有的话）来支撑它。不是每种情况你都有数据，尤其是当你在做一个全新的东西时。这时候第一性原理就派上用场了。哪怕只是解释你是怎么推导出这个结论的、为什么你认为它行得通，这些都给了你的团队、你的上级一个可以反驳、可以挑漏洞，或者可以对齐的抓手，让他们能说：“对，这部分我同意，但那部分我不同意。”"
+    },
+    {
+      "en": "(00:45:44):\nSo you can talk about ideas with a lot more specificity when you share your thought process. And you can frame it all kicking off saying, \"My initial thinking is,\" or, \"Based on what we know, my hunch is, blank.\" So speaking accurately and then still bringing up those facts so that we can all make as informed of a decision as we can make given what we know.",
+      "zh": "(00:45:44):\n所以，当你把自己的思考过程分享出来，讨论想法时就能具体得多。你还可以在开头就把框架定好，比如说“我初步的想法是……”，或者“基于我们目前掌握的信息，我的直觉是……”。也就是准确地表达，同时仍然把那些事实摆出来，好让我们在已知的范围内，尽可能做出最明智的决定。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:46:07):\nAdvice I got that really helped here for me was to try not to be biased with how you frame everything. You have your suggestion for how to do something. It's easy to just bias all of the data to point in that direction. And if people notice that, they're like, \"Oh, okay. Well, I can't really trust this because I see you're just like, you clearly have an agenda.\" So it's a little bit like having an agenda and a POV, but be clear about what is actually true. Be accurate.",
+      "zh": "Lenny Rachitsky (00:46:07):\n我得到过一条在这方面对我帮助很大的建议：尽量不要在组织表述时带上偏向。你对某件事该怎么做有自己的建议，很容易就把所有数据都往那个方向去裁剪。而如果别人察觉到了，他们会想：“哦，好吧。那我没法真的相信这些，因为我看得出来你明显是有立场的。”所以这有点像：你可以有立场、有观点，但要说清楚哪些是真正成立的。要准确。"
+    },
+    {
+      "en": "Wes Kao (00:46:36):\nYeah. I think anytime people have to discount what you're saying because you are biased in this way is not great.",
+      "zh": "Wes Kao (00:46:36):\n是的。我觉得只要别人因为你带着这种偏向，而不得不对你说的话打个折扣，那就不是好事。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:46:45):\nIs there an example by any chance that highlights what you're describing here?",
+      "zh": "Lenny Rachitsky (00:46:45):\n有没有什么例子，正好能说明你描述的这种情况？"
+    },
+    {
+      "en": "Wes Kao (00:46:49):\nYeah, so in my course I talk about not being a single-minded martyr. So single-minded martyr is someone who very much has an agenda, who wants the recommendation to go through and is presenting a bunch of evidence, supporting that direction. And then gets really frustrated when other people are not seeing it or are skeptical. And so one of my clients was a single-minded martyr in a recommendation she was making. So she was on the growth acquisition side of her company. And was having trouble with cross-functional team members lending headcount to her project. And so everyone would say like, \" Oh, yes, we believe in this, this is important,\" but wouldn't want to actually give her half of their engineer for two weeks.",
+      "zh": "Wes Kao (00:46:49):\n是的。我在课程里讲过一个概念，叫\"一根筋的殉道者\"（single-minded martyr）。这种人心里有很强的既定主张，一心想让自己的建议通过，于是摆出一堆证据来支撑那个方向；一旦别人不认同或者表示怀疑，他就特别恼火。我有一位客户，在提一个建议时就是这种状态。她在公司负责增长获客这一块，遇到的麻烦是跨部门的同事不愿意给她的项目借调人手。每个人嘴上都说：\"对对，我们相信这件事，这很重要。\"但真要让他们把半个工程师借给她两周，就不愿意了。"
+    },
+    {
+      "en": "(00:47:36):\nAnd we were talking about it and as we were talking, she revealed that the CEO had at the beginning of the year said that the company-wide goal is retention that year. That their biggest challenges and areas of opportunity were in retention, not necessarily in growth. And once she zoomed out and realized this, she was able to put her recommendation in context. And realized that it's not just-",
+      "zh": "(00:47:36):\n我们聊到这件事时，她透露说，CEO 在年初就定过调：那一年全公司的目标是留存。公司最大的挑战和机会都在留存上，不一定在增长上。当她把视角拉远、意识到这一点之后，她就能把自己的建议放到更大的背景里去看了。她意识到，事情并不是——"
+    },
+    {
+      "en": "Wes Kao (00:48:00):\n... recommendation in context. And realize that it's not just I'm the only one who cares about this company. Everyone is a hypocrite. They say they believe this, but don't actually want to work on it. Before that was kind of her narrative, but once she zoomed out and realized she was being a single [inaudible 00:48:16], she could better fit her proposal in the context of what else was happening in the organization. I think actually this is a really big difference between more junior people versus more senior people. More junior people are like, \"I need to win. I need to get a yes for this proposal and I'm going to keep advocating for it until I get a yes.\" Whereas really sometimes the best decision for the company is not right now. This doesn't actually fit our priorities right now, right?",
+      "zh": "Wes Kao (00:48:00):\n……把建议放到背景里去看。她意识到，并不是\"只有我一个人在乎这家公司，其他人都是伪君子，嘴上说相信这件事，实际上根本不想干\"。在那之前，她心里的叙事大致就是这样。但当她拉远视角、发现自己正在做一个一根筋的〔听不清 00:48:16〕之后，她就能更好地把自己的提案放进组织当下正在发生的其他事情里去衡量。我觉得这其实是资历较浅的人和更资深的人之间一个很大的差别。资历浅的人想的是：\"我必须赢。这个提案我必须拿到一个'同意'，我会一直争取，直到拿到为止。\"但有时候，对公司最好的决定恰恰是\"现在不做\"——这件事眼下并不符合我们的优先级，对吧？"
+    },
+    {
+      "en": "(00:48:42):\nOr maybe yes, but let's right size the level of investment. So it might look like half whatever the size of what that recommendation actually was, and having the maturity to realize that, to put your idea into context is huge. That took me a really long time to learn and I think that goes under the umbrella of always do what's best for the company, not necessarily what's best for me, my career, my team, my wins. If you prioritize what's best for the company, that helps you have a more right-sized way of still advocating for your ideas, but doing it with a bit more equanimity.",
+      "zh": "(00:48:42):\n或者是\"可以做，但我们把投入规模调到合适的大小\"。可能最后只有原本提案规模的一半。能有这份成熟度，把自己的想法放到大局里去衡量，是非常关键的。这一点我花了很长时间才学会。我觉得它属于一个大原则：永远做对公司最好的事，而不是对我、我的职业发展、我的团队、我的战绩最好的事。如果你把\"对公司最好\"放在首位，你依然可以为自己的想法争取，但争取的方式会更合乎分寸，心态也更平和一些。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:49:26):\nAnd also just connecting to what the company is. Just this idea of if the thing you're pitching is not aligned with what is important to the company right now, it's unlikely to be prioritized. It makes sense. This is why leaders choose, here's what matters most. We got to do the things that are going to help us drive this thing right now, like retention or revenue. And so that's just, I think, a sub tactic there is just whenever you're pitching something, connect that to the goal of the person you're pitching to so that they're like, \"Oh, I see how this is going to help me. That's great. Let's do it. Great advice.\"",
+      "zh": "Lenny Rachitsky (00:49:26):\n而且这也和公司本身的方向挂上了钩。就是说，如果你推销的东西跟公司当下最重要的事不一致，那它大概率不会被排上优先级。这很合理。领导者之所以要做取舍——\"这些才是最重要的，我们得做那些能推动当下这件事的事，比如留存或营收\"——原因就在这里。所以我觉得这里有个配套的小技巧：无论你在推销什么，都把它和你要说服的那个人的目标连起来，让他觉得：\"哦，我明白这事怎么帮到我了。太好了，那就干吧。\"这个建议很棒。"
+    },
+    {
+      "en": "(00:50:01):\nAnd I think this is something a lot of people run into. It's just, \"Why aren't they listening to me? Why don't they want... That's such a good idea. They hate me.\" It's something, \"Oh, I bet they hate me. They don't trust me.\" When it's just like, okay, this isn't a priority right now. Let's come back to it another time. Okay. I'm going to get to a couple more tactics and then I'm going to shift directions to talk about managers and being manager. You have an awesome framework called MOO. What is MOO? What does it stand for and what is it all about?",
+      "zh": "(00:50:01):\n我觉得这是很多人都会掉进去的坑：\"他们为什么不听我的？他们为什么不想……这明明是个好主意啊。他们讨厌我。\"变成\"我敢打赌他们讨厌我，他们不信任我\"。而实际情况只是：好吧，这件事现在不是优先级，我们改天再说。好，我再讲几个技巧，然后换个方向，聊聊管理者、以及做管理这件事。你有一个很棒的框架叫 MOO。MOO 是什么？它是哪几个词的缩写，具体讲的是什么？"
+    },
+    {
+      "en": "Wes Kao (00:50:26):\nMOO stands for Most Obvious Objection. M-O-O. And the thought there is that a lot of times we're surprised by the questions that we get, especially in meetings where we feel blindsided, that was unexpected, and then we're on our back foot. When really, if you thought for even two minutes about what are obvious objections that I'm likely to get when I share this, you often immediately come up with what some of those things are. So are you going to be able to anticipate every single objection? No. But can you anticipate the obvious ones? Absolutely. And so this is where knowing your own argument in and out, including counterarguments becomes so important. So knowing your counterarguments as well as you know the arguments for doing the thing. When you do that, when you have prepared in that way, you're less likely to feel caught off guard.",
+      "zh": "Wes Kao (00:50:26):\nMOO 是 Most Obvious Objection 的缩写，也就是\"最显而易见的反对意见\"，M-O-O。背后的想法是：我们常常被别人提出的问题打个措手不及，尤其是在会上，感觉被人从背后偷袭了一下，完全没料到，然后就落了下风。但其实，你只要花哪怕两分钟想一想\"我把这个抛出去，可能会遇到哪些显而易见的反对意见\"，往往马上就能想出几条来。那你能预判到每一条反对意见吗？不能。但显而易见的那几条能预判到吗？绝对可以。所以这时候，把自己的论点吃透——包括反方论点——就变得格外重要。也就是说，你对反对理由的了解，要和你对支持理由的了解一样透彻。做到这一点、这样准备过之后，你就不太容易被打了个措手不及。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:51:23):\nWhen you hear you talk about this, it's like, obviously I shouldn't do this, but very few people actually do this, actually spend a couple minutes, \" Okay, here's what I'm going to pitch.\"",
+      "zh": "Lenny Rachitsky (00:51:23):\n听你这么一说，感觉这不是明摆着该做的事嘛，但真正去做的人极少，真的花上几分钟想一想\"好，我要推销的是这个东西\"的人很少。"
+    },
+    {
+      "en": "Wes Kao (00:51:31):\nEven a couple seconds, really. Really, even a couple seconds, your brain will think of something.",
+      "zh": "Wes Kao (00:51:31):\n其实哪怕几秒钟就够了。真的，就几秒钟，你的脑子就会冒出点东西来。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:51:38):\nIs there a story or an example of this that you share that highlights this idea of the power of MOO?",
+      "zh": "Lenny Rachitsky (00:51:38):\n有没有什么故事或例子，能体现 MOO 的威力？"
+    },
+    {
+      "en": "Wes Kao (00:51:43):\nI use MOO multiple times a day, every day, every single day. Literally whatever I'm about to say I think how might someone disagree with this or what might an objection be? So whatever it is I'm writing, saying, it's a really good mental filter because it encourages you to think a couple steps ahead in kind of a structured way, right? If I'm about to say this, the person may then say this to me. Well, if I take that into account, I can volunteer that information upfront or I can frame it in a way where they're less likely to think that that's an issue.",
+      "zh": "Wes Kao (00:51:43):\n我每天要用 MOO 好几次，天天如此，每一天都用。不管我马上要说什么，我都会想：别人可能怎么不同意？可能的反对意见是什么？所以无论我在写什么、说什么，这都是一个很好的思维过滤器，因为它会促使你以一种有结构的方式往前多想几步，对吧？如果我打算说这句话，对方可能会那样回我。那我把这一点考虑进去，就可以提前主动把那部分信息说出来，或者换一种表述方式，让对方不太会觉得那是个问题。"
+    },
+    {
+      "en": "(00:52:19):\nAnd so it's muscle memory for me at this point, and this might be something we include at the end is something to start with. But putting MOO on a post-it, Most Obvious Objection, what is someone likely to object about? And then just keeping that top of mind. It's a great way to train yourself to empathize with your audience and with your recipient. We all say that and we all know we should do it, but for me this is a really tactical concrete way to do it.",
+      "zh": "(00:52:19):\n到现在这对我来说已经是肌肉记忆了。这一点也许我们可以放在最后，作为一个上手的方法：把 MOO 写在便利贴上——Most Obvious Objection，别人最可能就什么提出反对？然后让它一直在你脑子里挂着。这是训练自己去共情听众、共情接收方的绝佳方式。这个道理我们都会说，也都知道该这么做，但对我来说，这是一个非常具体、可操作的做法。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:52:50):\nI think what's great about a lot of the tactics you're sharing is not only is it going to help you communicate it better, but it helps you actually think and crystallize it better for yourself because you may realize, oh, that's a really good objection. Like, oh, the objection's probably going to be this. Will it drive enough impact for the business? Oh, that's a great point. Maybe I should not pitch this right now.",
+      "zh": "Lenny Rachitsky (00:52:50):\n我觉得你分享的很多技巧，妙就妙在不只是帮你把话说得更好，还帮你自己想得更清楚、把思路凝练出来。因为你可能会意识到：哦，这个反对意见提得真好。比如\"反对意见大概是这个——它能给业务带来足够大的影响吗？哦，这点说得对，也许我现在不该推这个\"。"
+    },
+    {
+      "en": "Wes Kao (00:53:10):\nYeah. It definitely helps shape your own thinking. I think communication and thinking are so much more interrelated than we think. I think people think there's a thinking as phase one and then communicating the thinking, and the reality is a lot more intertwined. And I loved your example there that thinking ahead to what might be the most obvious objection actually then prompts you to realize that maybe there was a gap in what you were planning to present and then you now have an opportunity to strengthen that pitch before you say it out loud.",
+      "zh": "Wes Kao (00:53:10):\n是的，它确实能帮你塑造自己的思考。我觉得沟通和思考之间的关联，比我们以为的要紧密得多。人们通常以为，思考是第一阶段，然后把思考的结果沟通出去；但实际上两者要交织得多。我很喜欢你刚才那个例子：提前想到最显而易见的反对意见，反过来会让你意识到，自己原本准备讲的东西里可能有个缺口——于是你就有机会在说出口之前，把这个提案补强。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:53:45):\nThere's a quote I have highlighted on this podcast a number of times that I love that is exactly along these lines by Joan Didion. \"I don't know what I think until I write it down.\" I know exactly that feeling. Okay. So there's a couple more things that people have shared that you are amazing at helping them get better at. One is just keeping your cool and staying calm during very high stakes, real-time conversations when things maybe aren't going your way or if you disagree with someone, any advice on that, it feels like you're really good at this.",
+      "zh": "Lenny Rachitsky (00:53:45):\n有一句我在这个播客里引用过好几次的话，我特别喜欢，说的正是这个意思，来自 Joan Didion：\"我不知道自己在想什么，直到我把它写下来。\"这种感觉我太懂了。好，还有几件事，是很多人反馈说你特别擅长帮他们提升的。其中一件就是在高风险的实时对话中保持冷静、稳住阵脚——比如事情没按你的预期走，或者你和别人意见不合的时候。这方面有什么建议吗？感觉你在这方面真的很厉害。"
+    },
+    {
+      "en": "Wes Kao (00:54:17):\nI think one thing that tends to throw people off is putting a lot of pressure on themselves to get the exact right answer. So if they are asked a question and they don't know the answer, a lot of people will then kind of freak out. And I was taught early in my career that if you don't know the answer, you should say, \"Let me look into it, I'll get back to you.\" So that's a fine approach. It's definitely better than making something up, right? So definitely don't make something up. But if you are more experienced and have some confidence in your subject matter area, just saying I'll get back to you, is sometimes a missed opportunity. You can ask for a bit more information to be able to continue the conversation in that moment. So let's say that your exec says what percentage of users came from mobile last month and you don't have that number off the top of your head.",
+      "zh": "Wes Kao (00:54:17):\n我觉得有一件事特别容易让人乱了阵脚，就是给自己太大压力，非要给出完全正确的答案。所以一旦被问到问题、又不知道答案，很多人当场就慌了。我职业生涯早期就被教过：如果不知道答案，就说\"我去查一下，回头答复你\"。这是个不错的做法，肯定比胡编乱造强，对吧？所以千万别瞎编。但如果你已经比较有经验，对自己负责的领域也有把握，只说一句\"我回头答复你\"，有时候其实是错失了一个机会。你可以多要一点信息，让这场对话在当下继续下去。比如说，你的高管问：\"上个月有多少比例的用户来自移动端？\"而这个数字你一时想不起来。"
+    },
+    {
+      "en": "(00:55:20):\nSo person A says, \"Let me look into it and I'll get back to you.\" Person B might say, \"I don't have that number off the top of my head, but in the last quarter the number has been 60 to 70% and it's grown in the past year, so mobile is now a bigger part of our business, et cetera. Are you wondering if we are investing in mobile appropriately or where's that commission coming from, basically? Right? And so being able to answer a similar question in the direction you think the person is asking about and then validating why they're asking that question allows you to still continue that conversation in the moment. I call it the question behind the question, sometimes you get a question, but underneath there's a deeper underlying concern.",
+      "zh": "(00:55:20):\nA 会说：\"我去查一下，回头答复你。\"B 可能会说：\"这个数字我一时想不起来，不过上个季度一直在 60% 到 70% 之间，而且过去一年还在增长，所以移动端现在在我们业务里的占比更大了，等等。你是想确认我们在移动端的投入是否到位，还是想弄清楚这块业务的增长来自哪里？\"对吧？也就是说，顺着你想到的、对方可能真正关心的方向，先回答一个相近的问题，再确认他为什么问这个——这样你就能让对话在当下继续进行。我把这叫作\"问题背后的问题\"：有时候你收到一个问题，但它底下藏着一个更深层的顾虑。"
+    },
+    {
+      "en": "(00:56:10):\nAnd many times people don't even know that it's there, right? Subconscious. So it's not nefarious, they're not withholding anything from you. But when you are explaining something and you're kind of getting multiple questions on the same thing, it's a good sign that there might be a deeper question behind the question and it's our responsibility to figure out what might that be. And so probing, asking for a bit more information, answering in that general direction and then validating these are all techniques you can use when you are in the moment without feeling like, oh, I must have every single thing prepared and the moment that I'm caught off guard, everything goes to shit.",
+      "zh": ""
+    },
+    {
+      "en": "Lenny Rachitsky (00:56:49):\nAnother tactic along these lines that's very similar to what you're describing, but I'll share that I learned that was really helpful is just if you're not sure what to say, basically just reflecting back their question and just being like, let me just make sure I understand what you're looking for. You want to understand monthly retention for, and then maybe clarify. And that one gives you time to think about it as you're talking. Two, it helps the person recognize, \"Oh, he hears me. Great. Okay, this is good. He's thinking about this.\" And then at the end of that you could be like, \"Okay. I don't actually have that specific number. Let me think about it.\" Or, \"I have the quarterly number. Okay. That's what I know.\" So there's an interim step almost that I'll add into your piece of advice of just reflect back their question, just better understand what they're looking for.",
+      "zh": ""
+    },
+    {
+      "en": "Wes Kao (00:57:32):\nYeah, I love that. Mm-hmm. Mm-hmm.",
+      "zh": ""
+    },
+    {
+      "en": "Lenny Rachitsky (00:57:34):\nAwesome. Okay, let's go back to what I said we do. Let's pick one tactic that you think people should try first, maybe one or two. So let me read the ones we've gone through and then see what you think would be a good first step. So one is starting with sales, before getting to logistics and giving people the why signposting using specific words to help people guide the doc and not get overwhelmed. Finding the right level of confidence, having a POV, that sort of thing. Getting better, being concise, MOO, not overusing formatting, something else you shared. And then this idea of when you don't know the answer, not saying I'll get back to you as the default, maybe giving them a different answer, maybe asking them more questions. Across those, which do you think someone should try to like, \"Okay. Let me start here.\"",
+      "zh": ""
+    },
+    {
+      "en": "Wes Kao (00:58:25):\nI would start with Most Obvious Objection and also framing your conversation up front. And that kind of relates to using signposting words if needed to help you frame that conversation.",
+      "zh": ""
+    },
+    {
+      "en": "Lenny Rachitsky (00:58:37):\nSweet. That's such an easy one to remember. Just MOO. Okay. So stick a post it somewhere when you're about to share something in Slack and ask someone for something, present in a meeting, send a strategy, and just think about for a few seconds what might be the most obvious objection to what I'm trying to ask them to do. Great. Okay. So let's talk about management. And there's kind of two sides to it. Being a manager and being a person reporting to a manager, you have a bunch of really good advice here. One is there around managing up. One of my most popular posts in the early days was advice for managing up and just how important it is. What advice do you have for someone to get better at managing up? Why is that even so important? Why do you think people may be under appreciating how important it is to manage your manager, let's say.",
+      "zh": ""
+    },
+    {
+      "en": "Wes Kao (00:59:18):\nOne of the most common myths about managing up that I definitely felt early on in my career was that I would have to manage up if I were more junior, but eventually I would outgrow it, that I would get senior enough that I would no longer have to do it. And it was a rude awakening that no matter how senior I got, managing up, I not only had to manage up, it actually became more important. So I think managing up is one of those skills that if you invest in learning it, it serves you now and for the rest of your career. And I realize that many senior people are actually the best at managing up. That's partially how they got to be so senior in the first place. But also, the more senior you get, the less likely that your manager is going to give you really well-defined tasks and problems on a silver platter and ask you to solve them.",
+      "zh": ""
+    },
+    {
+      "en": "(01:00:09):\nYou are going to be dealing with more ambiguity and you're going to be dealing with sometimes a mandate like make this number go up or create this division, right? Where you need to manage up and make sure that your leader, your manager, is in the loop about what you are about to try and what you're about to do and make sure that they're aligned. And so for me, realizing that managing up is something that is ongoing and that it shifts and evolves and looks different as you go in your career, that was a big unlock for me.",
+      "zh": ""
+    },
+    {
+      "en": "Lenny Rachitsky (01:00:44):\nJust that even if you become even a VP, if you become a director and still something you want to invest in, any specific tactic or advice for how to manage up well.",
+      "zh": ""
+    },
+    {
+      "en": "Wes Kao (01:00:54):\nThe biggest one is to share your point of view. So this some people are surprised by because they think I'm going to say do a weekly recap of the tasks that you worked on or what you contributed. And that is a good idea, if you want to do it, you can do it. But I think the more highly leveraged way to contribute and manage up is by being more vocal about sharing your point of view. When you just ask your manager, \"Hey manager, what should we do?\" You're putting a lot of cognitive load on your manager to need to think about the problem, think about potential solutions, craft the solution, and then tell you what to do. Whereas if you instead said, \"Hey manager, here's what I think we should do. How does that sound? Where do you see gaps? Am I thinking in the right direction?\" You give them something to build off of and that reduces the amount of mental lift that they have to put forth.",
+      "zh": ""
+    },
+    {
+      "en": "(01:01:54):\nAnd so sharing your point of view more readily, backing it up with evidence, that's a wonderful way of making your manager's life easier. And also showing that you are an active rigorous thinker who is thinking strategically about the business. You're not just waiting to be told what to do, you're not expecting them to figure things out and then tell you you are actively looking around the corner trying to solve problems, forming hypotheses in your mind, observing and noticing things. And again, sharing your point of view doesn't mean that you have the perfect answer. You can share that, \"Hey, I've noticed this problem popping up in a couple of different places. Here's what I think might be happening.\"",
+      "zh": "(01:01:54):\n所以，更主动地分享你的观点，并用证据支撑它，这是让你上司的日子好过一点的绝佳方式。同时这也表明，你是一个积极、严谨的思考者，在从战略层面思考业务。你不是坐等别人告诉你该做什么，也不是指望他们把一切想明白再来通知你——你在主动往前看一步，试着解决问题，在脑子里形成假设，观察并留意各种迹象。再说一次，分享观点并不意味着你得有完美的答案。你完全可以说：\"嘿，我注意到这个问题在好几个地方都冒出来了。我觉得可能是这么回事。\""
+    },
+    {
+      "en": "(01:02:36):\nOr when you share a report, don't only share the report and expect your manager to come up with insights and takeaways. You should look at the report too and point out insights and takeaways. So it's really changing that posture from more reactive and more waiting to be told what to do or kind of staying in this narrow box to being willing to share your recommendation, your point of view, share what you're noticing, and this is something that even junior people could do.",
+      "zh": "(01:02:36)：\n或者当你分享一份报告时，不要只是把报告发出去，然后指望你的经理自己从中提炼洞察和结论。你自己也应该看这份报告，指出其中的洞察和要点。所以这其实是在转变一种姿态——从被动等待别人告诉你该做什么、把自己局限在一个狭窄的框框里，转变为愿意分享你的建议、你的观点、你注意到的事情。而这件事，即便是初级员工也能做到。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:03:04):\nI was going to say exactly that. I think not only is it something junior people can do, this is a really good way to get promoted and to take on more leadership opportunities. You coming to your manager with, \"Here's something I think we should do. Here's a perspective I have. Here's an opportunity.\" If you were in charge, you're like, how awesome would it be for people to come to me with amazing ideas and have clear recommendations? That sounds great. Everyone wants that. So if you can do that, amazing. Who wouldn't want that? But then what's interesting is similar to how writing helps you crystallize your thinking, you coming in with a recommendation forces you to really think deeply about it because that's putting your reputation on the line. So there's a second order effect of it makes you actually spend more time on the thing and be clear about why you think this is a good idea and do more research. So a lot of wins here.",
+      "zh": "Lenny Rachitsky (01:03:04)：\n我正想说这个。我觉得这不仅是初级员工能做的事，更是获得晋升、争取更多领导机会的好方法。你带着\"我认为我们应该做这件事\"\"我有这样一个看法\"\"这里有个机会\"去找你的经理。假如你是负责人，你会觉得，如果团队成员带着很棒的想法和明确的建议来找你，那该有多好？听起来太棒了，谁都想要这样。所以如果你能做到，那就太好了，谁会不想要呢？但有意思的地方在于，就像写作能帮你把思路理清楚一样，带着建议去沟通会逼着你真正深入地思考，因为这等于把你的声誉押上了。所以它有一个二阶效应：让你真的在这件事上花更多时间，想清楚自己为什么认为这是个好主意，做更多的调研。所以这里有很多重收益。"
+    },
+    {
+      "en": "Wes Kao (01:03:53):\nThere are a lot of situations where you might have the most visibility into a problem. You might have the most proximity into an issue. And so if you're not speaking up about it and sharing what you're observing, sharing what you're noticing, your manager doesn't necessarily have visibility into that. And so I've heard so many managers say that they want their junior people to speak up more because their junior people have often close contact with customers, with support tickets, with cleaning data, with a bunch of things where the manager would love to hear insights from that.",
+      "zh": "Wes Kao (01:03:53)：\n在很多情况下，你可能是对某个问题看得最清楚的人，你可能是离某个议题最近的人。所以如果你不开口说出来，不分享你观察到的、注意到的东西，你的经理未必能看到这些。我听过太多经理说，他们希望自己的初级员工多开口，因为这些员工往往直接接触客户、处理客服工单、清洗数据，接触各种各样的一线事务，而经理非常想听到从这些地方得出的洞察。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:04:32):\nIf you're not having success with this, if you're hearing this and be like, but it never worked, my manager doesn't listen to me, listen to the rest of this podcast we just did, which is basically advice on how to effectively convince someone of a thing. It's like, tell them why this is a problem, be really concise about it, sign post words, all these things. That's exactly what this whole conversation's been about. Okay. Let's see. We have a couple more really cool tactics that people have suggested we talk about. One is how to give feedback well, how to do better, how to be more effective at giving feedback. What's your advice there?",
+      "zh": "Lenny Rachitsky (01:04:32)：\n如果你这么做没有成功，如果你听到这里心想\"可是从来没用啊，我的经理根本不听我的\"，那就去听我们刚录的那期播客的后半部分，那基本上就是在讲如何有效地说服别人接受一件事。比如，告诉对方这为什么是个问题，说得非常简洁，用路标词，等等这些。这正是我们整场对话一直在聊的内容。好，我们看看，还有几个大家建议我们聊的、很棒的技巧。一个是如何把反馈给好，怎么做得更好、更有效地给出反馈。这方面你有什么建议？"
+    },
+    {
+      "en": "Wes Kao (01:05:05):\nI have a framework called strategy, not self-expression. And so the idea here is that most of the time, by the time we are giving feedback to someone, we have been frustrated for a while. I used to be very conflict diverse, so I would wait and try to convince myself that I wasn't bothered by something until I really couldn't hold it in anymore. Then I would schedule a one-on-one with a coworker to tell them the feedback and it would inevitably turn into a venting session where I was in the name of sharing the impact of what they did would share all my frustrations and all the ways that they have basically harmed me and made my life difficult. And this would be very counterproductive because the person would either feel like and feel really demoralized or they'd get really defensive and they'd want to argue with me about how what they did actually was not that bad or it was partially my fault too or whatever.",
+      "zh": "Wes Kao (01:05:05)：\n我有一个框架，叫\"策略，而非自我表达\"（strategy, not self-expression）。它的核心想法是：大多数时候，等到我们要给某人反馈时，我们已经憋了一肚子火好一阵子了。我以前非常回避冲突，所以我会一直等，试图说服自己\"这事没让我烦\"，直到实在忍不住为止。然后我会约同事一对一，把反馈告诉他，结果不可避免地变成一场发泄大会——打着\"说明你的行为造成了什么影响\"的旗号，把我所有的不满、以及他基本上如何伤害了我、让我的日子有多难过，全都倒出来。这非常适得其反，因为对方要么觉得很受打击、士气低落，要么变得非常有防御性，想跟我争辩说他做的事其实没那么糟，或者说这里面也有我一部分责任，诸如此类。"
+    },
+    {
+      "en": "(01:05:59):\nAnd so I realized that a better way of giving feedback is thinking about motivating the person's behavior change. The goal is behavior change. So if that's the goal, trim everything else that you were about to say that does not actually contribute to that goal and only keep the part that will make the person want to change, help them understand the benefit to them as well as to the people around them. And so usually for me, that's trimming 90% of the initial stuff that I want to say and really keeping only that 10%. And that's made a really big difference. Whenever I am giving constructive feedback of any kind, I always keep that in mind. And when I don't do it, I almost always regret it.",
+      "zh": "(01:05:59)：\n所以我意识到，更好的反馈方式，是想着如何促成对方的行为改变。目标是行为改变。既然目标如此，那就把你原本要说、但对达成这个目标没有实际帮助的内容全部删掉，只保留那些能让对方愿意改变的部分，帮他理解这对他自己、以及对他周围的人有什么好处。对我来说，通常这意味着砍掉我最初想说的 90%，真正只留下那 10%。这带来了非常大的不同。每当我给出任何形式的建设性反馈时，我都会记着这一点。而只要我没这么做，几乎每次都会后悔。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:06:46):\nSomeone close to me in my life is working on the skill, which is there's just, \"I want people to know how they messed up. Justice. I need this to be fair.\" And what I always recommend is just think about what you want to get out of this conversation, what do you want from them? And then, okay, what's the best way to get that? Versus just making sure they hear you and making sure they understand how screwed up this was. And that's basically what you're saying is focus on the outcome you want to achieve, not something that's useful, something that will make you just feel better.",
+      "zh": "Lenny Rachitsky (01:06:46)：\n我身边有个亲近的人正在练这项技能，他的心态就是：\"我要让他们知道自己搞砸了。要公道。我得让这件事公平。\"我总是建议他：先想想你想从这次对话里得到什么，你想从对方那里得到什么？然后再想，好，达成这个目的最好的方式是什么？而不是只顾着确保对方听见了你、确保对方明白这事儿有多离谱。这基本上就是你在说的：聚焦于你想达成的结果，而不是那些没什么用、只是让你自己心里舒服一点的东西。"
+    },
+    {
+      "en": "Wes Kao (01:07:23):\nYeah. I definitely think that having a space to vent and to share those frustrations is important. So you want to get that out before you go into the conversation with your counterpart. So whether it's talking to your therapist or your partner or friend, you want to basically get all that energy out because otherwise you bring it into the conversation and it doesn't take much to set you off. You might have a whole script, you're controlled, you're calm, and then you start talking and the other person raises an eyebrow and is acting a little incredulous at what you're saying, and that's all it takes for you to snap and be like, \"You're surprised? You're incredulous? Why are you incredulous?\" Right? And then you're off, right? Yeah. Getting that energy out, I would say step one, so that you can go into the conversation clear, grounded, setting that emotional tone that is more positive and that allows you to stay focused on only the part that will get them to behave in the way you want them to behave.",
+      "zh": "Wes Kao (01:07:23)：\n是的。我确实认为，有个地方能发泄、能把那些不满说出来很重要。所以你要在跟对方谈话之前先把这些情绪排掉。不管是找你的心理咨询师、伴侣还是朋友聊，你基本上要把那股能量释放出去，否则你会把它带进对话里，然后一点点火星就能把你点着。你可能准备了一整套说辞，你很克制、很平静，然后你一开口，对方挑了下眉毛，对你说的话露出一点难以置信的表情——就这一下，你就炸了：\"你惊讶？你不信？你凭什么不信？\"对吧？然后你就失控了。所以我会说，第一步是把那股能量释放掉，这样你才能清醒、沉稳地进入对话，设定一个更积极的情绪基调，让自己始终聚焦在那些真正能让对方按你期望的方式行动的部分上。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:08:23):\nSuch good advice. And I think we come back to are you getting the outcomes you want? If you're not, this is another reason it might be the case is you just need them to hear your mind. I just need you to know. And I think a lesson here is that may not be the best path to getting what you want, but it may feel good. Maybe people are like, \"Ah, but I really want them to know this.\"",
+      "zh": "Lenny Rachitsky (01:08:23)：\n非常好的建议。我觉得我们又回到了那个问题：你有没有拿到你想要的结果？如果没有，另一个可能的原因就是，你只是想让他们听到你的心声——\"我就是需要你知道\"。我想这里的教训是：这也许不是拿到你想要的东西的最佳路径，但它会让你感觉良好。可能有人会说：\"啊，可我真的很想让他们知道这件事。\""
+    },
+    {
+      "en": "Wes Kao (01:08:42):\nThere's that great Einstein quote about insanity being repeating things that you're doing expecting a different outcome. And I feel like that applies so much to the workplace and to communication. Most of us have certain patterns that we are used to and certain ways of responding, and if you believe that there is untapped upside that whatever you are at is kind of a local maximum and that there's better out there, then that's where switching things up could be useful and not just doing everything that you've been doing and getting the same result that you might be getting.",
+      "zh": "Wes Kao (01:08:42)：\n爱因斯坦有句名言，说所谓疯狂，就是重复做同样的事，却期待不同的结果。我觉得这句话特别适用于职场和沟通。我们大多数人都有一些习惯性的模式和固定的回应方式。如果你相信还有尚未挖掘的上升空间，相信你现在的状态只是一个局部最大值，外面还有更好的可能，那么换换做法就有价值了，而不是继续照老样子做一切，然后拿到你一直在拿的那个结果。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:09:19):\nThis resonates with Toby Lutke when he is doing the podcast, talked about how... He had this quote that I love that just \"No human in history has come anywhere near their potential and everyone is way, way, way better than they think are,\" and these are really cool tactics and really effective ways to actually get closer to your potential. Okay. Two more things I want to talk about real quick. One is your advice on delegating, but also continuing to have high standards. This is something I spent a lot of time on because a lot of people don't delegate because they're afraid it's not going to be as great. I just want this to be really good. I don't trust that it's going to go as well. If I did it my way, it'd be great. So just advice on how to delegate effectively while maintaining high standards.",
+      "zh": "Lenny Rachitsky (01:09:19)：\n这让我想起 Toby Lutke 上播客时说的话。他有句话我特别喜欢：\"历史上没有任何人接近过自己的潜能上限，每个人都比自己以为的要强得多得多得多。\"而这些技巧真的很酷，是让你真正更接近自身潜能的有效方法。好，还有两件事我想快速聊一下。一个是关于授权、同时又保持高标准的建议。这是我花了很多时间琢磨的问题，因为很多人不敢授权，就是怕交出去的活儿不够好——\"我只想让这件事做得非常好\"\"我不相信它能像我亲自做那样顺利\"\"要是按我的方式来，肯定很棒\"。所以，关于如何在保持高标准的同时有效授权，你有什么建议？"
+    },
+    {
+      "en": "Wes Kao (01:10:04):\nYeah. I have a framework called CEDAF. C-E-D-A-F.",
+      "zh": "Wes Kao (01:10:04)：\n有的。我有一个框架叫 CEDAF，C-E-D-A-F。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:10:08):\nMm-hmm. I love all these acronyms.",
+      "zh": "Lenny Rachitsky (01:10:08)：\n嗯嗯。我太喜欢这些首字母缩写了。"
+    },
+    {
+      "en": "Wes Kao (01:10:09):\nIt's kind of like Cedar, but with an F at the end. I need acronyms for myself. All of these are really reminders for myself because I need a short way to remind myself. So CEDAF stands for the C is comprehension. So have I given this person that I'm delegating to everything that they need to understand what it is that I want them to do. That includes more simple things like logins to all the right software tools that they need to look up, whatever you need to look up. And understanding what the end result should look like, right? So that's all under C for comprehension. E is excitement. Am I explaining this in a way that is making this as exciting as it could be? There are a lot of tasks that aren't inherently that exciting, but by explaining the why behind we're doing this or why it's important to the project we're working on, that makes people more likely to understand and be excited about how this fits into everything.",
+      "zh": "Wes Kao (01:10:09):\n有点像 Cedar，但结尾换成 F。我需要给自己弄些缩写口诀。这些其实都是给我自己的提醒，因为我需要一个简短的方式来提醒自己。CEDAF 里的 C 是 comprehension（理解）。也就是说，我有没有把这个人——我要委派任务的这个人——所需要的信息都给全，让他明白我到底想让他做什么。这包括一些很基础的东西，比如他需要查资料时用到的各种软件工具的登录账号；也包括让他明白最终成果应该长什么样，对吧？这些都归在 C，也就是\"理解\"下面。E 是 excitement（兴奋感）。我在解释这件事的时候，有没有尽可能把它讲得让人有干劲？很多任务本身并不那么令人兴奋，但如果你解释清楚我们为什么要做这件事、它对我们正在推进的项目为什么重要，人们就更容易理解、也更容易为它在整件事中的位置感到兴奋。"
+    },
+    {
+      "en": "(01:11:06):\nSo E is for excitement. D is for de-risk. Am I de-risking any obvious risks from delegating this? So usually when I ask clients this, they immediately think of something. They're like, \"Oh yeah, I wouldn't want my direct report to spend a ton of time going in the wrong direction, filling out a hundred rows of the spreadsheet if actually it took longer than we expected.\" Okay, great. If that's a risk, then maybe you have them do 10 rows, see how long it takes, see if we need all the information that they're actually gathering, and then regroup, right? So what's an obvious risk? Another might be I can see this person misunderstanding and thinking I'm looking for this where I'm really looking for that. Okay, perfect. Just tell them, \"When I explain this, you might think I mean this, but really I don't want that. I actually want this,\" right? So just vocalize it. The A is for align. So am I giving the other person a chance to-",
+      "zh": "(01:11:06):\n所以 E 是兴奋感。D 是 de-risk（降低风险）。委派这件事有没有什么明显的风险，我提前排掉了没有？通常我问客户这个问题时，他们马上就能想到点什么。他们会说：\"哦对，我不希望我的直接下属花一大堆时间往错的方向走，填了一百行表格，结果发现实际耗时比我们预期的长得多。\"好，很好。如果这是个风险，那也许你可以让他先填十行，看看要花多久，看看他收集的这些信息是不是我们真的都需要，然后再碰一次头，对吧？所以，什么是明显的风险？还有一种可能是：我能预见到这个人会误解，以为我要的是这个，其实我要的是那个。好，那就直接告诉他：\"我这么讲的时候，你可能会以为我是这个意思，但其实我不要那个，我要的是这个。\"就是把它说出来。A 是 align（对齐）。也就是我有没有给对方一个机会去——"
+    },
+    {
+      "en": "Wes Kao (01:12:00):\nThe A is for align. So am I giving the other person a chance to speak up and make sure we are actually aligned, that they're picking up what I'm putting down? Because you might be explaining a bunch of stuff, but how much are they actually absorbing? You won't ever know if you wrap up your little spiel and then say, \"Okay, go off. Come back to me when you're done.\" So give people a chance to ask questions to see what parts are resonating, what parts they might be a little bit confused on. Usually, when I do this, it's amazing. Because my team member will say, \"What did you mean by this part? How does this part fit in?\" I'm like, \"Oh my God, I totally forgot to mention this thing.\" Or, \"Oh yeah, I didn't even really explain that well.\" Okay, so let's go into that.",
+      "zh": "Wes Kao (01:12:00):\nA 是对齐。我有没有给对方机会开口，确认我们真的对齐了，确认他接收到的就是我传达的？因为你可能讲了一大堆，但他真正吸收了多少？如果你把自己那一小段话说完，然后来一句\"好了，去吧，做完再来找我\"，那你永远都不会知道。所以要给人提问的机会，看看哪些部分他听进去了，哪些部分他可能还有点困惑。通常我这么做的时候，效果特别惊人。因为我的团队成员会说：\"你这部分是什么意思？这块怎么衔接进来？\"我心里就想：\"天哪，我完全忘了提这件事。\"或者\"哦对，那块我根本没讲清楚。\"好，那我们就展开讲讲。"
+    },
+    {
+      "en": "(01:12:42):\nAnd then F is feedback. How can you have the shortest feedback loop possible? I am a huge fan of shorting the feedback loop as much as possible and then shortening it again. So even within that initial conversation where I'm delegating something, instead of waiting a week, what if we waited a day and checked in on the initial direction that person was going? And let's do it even more. What if after I finished explaining, at the end of that conversation, we brainstormed a couple things that, that person wants to do? So within this same conversation, I'm delegating, I'm already getting a sense of, where do you want to go with this? Once you start, do you see any bottlenecks?",
+      "zh": "(01:12:42):\n然后 F 是 feedback（反馈）。怎样让反馈回路尽可能短？我特别推崇把反馈回路缩到最短，然后再缩短一次。所以哪怕是在我委派任务的那次初始对话里，与其等一周，能不能只等一天，就检查一下这个人最初的方向对不对？我们还可以再进一步：如果我讲完之后，在这次对话的结尾，我们就一起头脑风暴几个他想做的方向呢？这样在同一次委派对话里，我就已经能感觉到：你打算往哪个方向走？一旦开始动手，你预见到有什么卡点吗？"
+    },
+    {
+      "en": "(01:13:24):\nAnd so just really keeping that feedback loop super tight. I found that when I run through the CDAP acronym, there's usually one letter that I could amp up a little bit more like, oh, I didn't really put much thought into making this exciting for the person. How can I connect this to their career goals or to the company's priorities this quarter or to something else? So it's a nice mental checklist.",
+      "zh": "(01:13:24):\n就是把反馈回路收得非常紧。我发现每次走一遍 CDAP 这个口诀，通常总有一个字母是我还能再加把劲的，比如\"哦，我其实没怎么用心把这件事讲得让对方有干劲。我怎么把它跟他的职业目标、跟公司这个季度的优先事项、或者跟别的什么联系起来？\"所以这是一份很好用的心理清单。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:13:49):\nSo much of your advice comes back to this idea that we've touched on a couple of times. We just spend a little bit more time upfront. Is that how you described it, a little more time upfront?",
+      "zh": "Lenny Rachitsky (01:13:49):\n你的很多建议最后都回到我们已经聊过几次的那个想法上：我们在前期多花一点时间。你是这么说的吧，前期多花一点时间？"
+    },
+    {
+      "en": "Wes Kao (01:13:56):\nYeah, a little bit more time. A little bit more of an investment upfront.",
+      "zh": "Wes Kao (01:13:56):\n对，多花一点时间。前期多投入一点。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:13:59):\nUpfront to save you tons of time later. Okay. So as you described this, I don't know if you're realizing this, but you're basically just helping people work better with AI and agents. This framework is exactly I think what people need to effectively delegate to this future world of this agent world of society of agents doing work for us. Basically, you're going to be delegating to these agents in the future, and this framework is a really cool way to frame it. So think about it. Am I communicating this well, comprehension? So CDAP. Comprehension is, again, can I make this clear? Is that the way to think about that?",
+      "zh": "Lenny Rachitsky (01:13:59):\n前期多投入，换来后面省下大量时间。好。你在讲这套东西的时候，不知道你自己意识到没有——你其实是在帮大家更好地跟 AI 和 Agent 协作。我觉得这个框架恰恰就是人们在未来那个 Agent 世界里、那个由一群 Agent 替我们干活的社会里，有效委派任务所需要的东西。基本上，未来你要委派的对象就是这些 Agent，而这个框架是一个特别妙的表述方式。所以你想想：我有没有把这件事沟通清楚，也就是理解？所以是 CDAP。理解，再说一遍，就是\"我能不能把这件事讲清楚\"？是这么理解吗？"
+    },
+    {
+      "en": "Wes Kao (01:14:41):\nYeah. Can I make this clear? Does this person have everything they need to be able to accomplish what I am asking them to do?",
+      "zh": "Wes Kao (01:14:41):\n对。我能不能讲清楚？这个人有没有拿到他完成我所要求的事情所需的一切？"
+    },
+    {
+      "en": "Lenny Rachitsky (01:14:47):\nOkay. And then it's communicate why you're excited about this, basically the why. And it's interesting, there's this funny prompt technique I've learned, prompting engineering technique of just telling the AI, \"This is very important to my job.\" Just using that sentence, it does it better.",
+      "zh": "Lenny Rachitsky (01:14:47):\n好。然后是传达你为什么对这件事感到兴奋，本质上就是讲清\"为什么\"。有意思的是，我学到一个挺好玩的提示词技巧，一种 prompt engineering 技巧，就是直接告诉 AI：\"这对我的工作非常重要。\"就加这么一句话，它就做得更好。"
+    },
+    {
+      "en": "Wes Kao (01:14:47):\nOh, interesting, yeah.",
+      "zh": "Wes Kao (01:14:47):\n哦，有意思，是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:15:04):\nIt takes it more seriously. It's just so weird. I have a post about this, and that's one of the pieces of advice, just tell me why this is important. I think people take it to the extreme as someone will die if you don't get this right. That actually works.",
+      "zh": "Lenny Rachitsky (01:15:04):\n它会更当回事。就是特别怪。我写过一篇帖子讲这个，其中一条建议就是：告诉我这件事为什么重要。我觉得有人把它推到极端，比如\"你要是做错了就会有人死\"。那居然真的管用。"
+    },
+    {
+      "en": "Wes Kao (01:15:16):\nThat is extreme. Cool.",
+      "zh": "Wes Kao (01:15:16):\n那确实够极端。酷。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:15:18):\nIt's wild. Okay, so CEDF, comprehension, excited, de-risk, think about ways you can de-risk, which is moot, basically. What's the most? It's a similar concept. Just think ahead to what might go wrong. Make sure you're aligned, which is quite important in the AI space. Make sure you're aligned. And feedback, get a quick feedback cycle. And it's interesting with deep research on some of these AI tools now, it's like, \"I'm off for half an hour. See you.\" And I imagine more and more of them will check in with you as it's going and ask you questions. I used deep research recently and it's really good at just like, okay, let me have five questions for you before I go off and do this work just to clarify what you want.",
+      "zh": "Lenny Rachitsky (01:15:18):\n太野了。好，所以 CEDF：理解、兴奋感、降低风险——想想有哪些办法可以提前降风险，这 basically 就是 MOOT（Most Obvious Obstacle Test，最明显障碍测试），差不多是同一个概念，就是提前想清楚哪里可能出问题。确保你们对齐，这在 AI 领域相当重要，一定要确保对齐。还有反馈，把反馈周期缩短。有意思的是，现在有些 AI 工具的 deep research 功能，感觉就像\"我出去半小时，回头见\"。我猜以后会有越来越多的工具在过程中跟你确认、向你提问。我最近用了 deep research，它特别擅长在开工前先问你五个问题，把你要什么弄清楚。"
+    },
+    {
+      "en": "Wes Kao (01:15:58):\nYeah, I found that AI will often shorten the feedback loop and align with you as well. When you prompt it, when it comes back, it will not do the entire task for me, sometimes. It'll say, \"I've done the first part of this. Does this sound right? Is this what you're looking for? If so, I will complete the next section.\" And then sometimes I'm like, \"Do the whole thing. Just stop trying to conserve energy and just do. I want you to do the whole thing.\" But that's what it's doing, it's breaking it into smaller chunks to de-risk that it's going to use all this bandwidth to process this thing and I'm going to say, \"Oh, that's not what I was looking for.\"",
+      "zh": "Wes Kao (01:15:58):\n对，我发现 AI 也常常会缩短反馈回路、跟你对齐。你给它提示词之后，它回来时有时并不会把整个任务做完。它会说：\"我已经完成了第一部分。这样对吗？这是你想要的吗？如果是，我就继续完成下一部分。\"有时候我就会说：\"全都做完。别老想着省算力了，赶紧做。我要你把整件事做完。\"但它那么做是有道理的：它把任务拆成小块来降低风险，免得它耗掉一大堆带宽处理完这个东西，我却来一句\"哦，这不是我要的\"。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:16:37):\nI'm going to come back to AI real quick, but before I do that, I have one more question for you, but let me just say, I feel like we've discovered an AI version of your course now. Basically, how to delegate well to AI agents that I think people are going to find really valuable, planting a seed. Okay. Before we get back to AI, you have this other concept that I love that I actually learned from you years ago when I was working on my course called the swipe file. Swipe file, what is a swipe file? What is that about? What can it help you with? Why should people be doing this?",
+      "zh": "Lenny Rachitsky (01:16:37):\n我一会儿再回到 AI，不过在那之前，我还有一个问题要问你。先说一句：我感觉我们刚刚发现了你那门课的 AI 版本——基本上就是\"如何有效地把任务委派给 AI Agent\"，我觉得大家会觉得这个特别有价值，先埋个种子。好，在回到 AI 之前，你还有个概念我特别喜欢，其实是几年前我做自己那门课的时候从你这儿学到的，叫 swipe file（灵感素材库）。Swipe file，什么是 swipe file？它是干什么的？能帮你什么？为什么大家应该做这件事？"
+    },
+    {
+      "en": "Wes Kao (01:17:03):\nYeah. So swipe files are really common for marketers, and I think other functions haven't caught on as much, but I think it is really, really useful. And basically a swipe file is collecting inspiration that you can refer back to later on. So some marketers will collect examples of copy, landing pages, ads, et cetera. For me, I have a file, an Apple Notes, file called Smart Things People Have Said, where I will basically paste in phrases, words, things people have said that I thought were well articulated or sounded really intelligent or sounded strategic. And I don't actually go back and look through my swipe file very often, I think other people do, but for me, even the act of adding it to my swipe file, I've already gotten value from it because it's training me to be more alert to noticing when something is working well.",
+      "zh": "Wes Kao (01:17:03):\n嗯。Swipe file 在营销人里非常常见，我觉得其他职能还没怎么跟上，但它真的非常非常有用。基本上，swipe file 就是收集灵感素材，方便你以后回头参考。有些营销人会收集文案、落地页、广告等等的案例。我自己有一个文件，是一个 Apple Notes 备忘录，叫\"别人说过的聪明话\"（Smart Things People Have Said），我会把一些短语、用词、别人说过的话粘进去——那些我觉得表达得很到位、听起来很有洞见、或者很有战略感的话。其实我并不经常回头翻我的 swipe file，我想有些人会常翻，但对我来说，光是把它加进 swipe file 这个动作本身，就已经让我获益了，因为它在训练我更敏锐地察觉什么时候某个东西是奏效的。"
+    },
+    {
+      "en": "(01:18:01):\nI think there's so much happening around us all the time that your coworker says something smart and you're like, \"Oh, that was nice,\" and then you keep moving on. But when you stop and pause and think, oh, that was really effective, let me add it to my file, and also think about, why was that effective and is that something I can borrow? So in my course, I encourage folks to create a work journal where they can jot down some of these observations, some of these phrases, and basically encourage yourself to be more alert to things you can borrow from other people all around you.",
+      "zh": "(01:18:01)：\n我觉得我们身边每时每刻都在发生太多事情，同事说了句很聪明的话，你心想\"哦，说得不错\"，然后就过去了。但如果你停下来想一想：这句话真的很有效，我把它存进我的文件里，再想想它为什么有效、有没有什么是我可以借用的？所以在我的课程里，我鼓励大家建一个工作日志，把这些观察、这些说法随手记下来，本质上就是训练自己更敏锐地留意身边人身上那些值得借鉴的东西。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:18:38):\nSomething else about the swipe file, you use quotes. It could be screenshots of cool designs. It could be strategy docs you found to be really effective. It could be conversion flows that are really cool. It could be just whatever you're interested in.",
+      "zh": "Lenny Rachitsky (01:18:38)：\n关于这个素材库还有一点：你收集的是别人的原话。但它也可以是酷炫设计的截图，可以是你觉得特别有效的战略文档，可以是做得很棒的转化流程，也可以就是任何你感兴趣的东西。"
+    },
+    {
+      "en": "Wes Kao (01:18:52):\nYeah. And the great thing about that is you can then go back and analyze it and break down the structure, break down the argument, break down why was this so effective? Whereas if you're not capturing it, it's easy to just move on to the next thing.",
+      "zh": "Wes Kao (01:18:52)：\n对。这么做的好处是，你之后可以回头去分析它，拆解它的结构、拆解它的论证、拆解它为什么这么有效。而如果你没有把它存下来，就很容易直接翻篇去看下一件事了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:19:09):\nYeah, cool. And I did this for a while. I stopped, to be honest, but I really want to be doing this. So this is maybe some homework or something, because I know a lot of people stick with it, is just start like a folder or a Notes, note, whatever you use for your note-taking, and just start throwing stuff in there. And it could be messy, right? It's just like, throw it in.",
+      "zh": "Lenny Rachitsky (01:19:09)：\n嗯，很酷。我自己也做过一段时间。老实说后来停了，但我真的很想继续做。所以这大概算是给我留的作业吧，因为我知道很多人是能坚持下来的——就是建个文件夹，或者一条备忘录，随便你用什么记笔记的工具，然后开始往里扔东西。而且可以很乱，对吧？就是扔进去就行。"
+    },
+    {
+      "en": "Wes Kao (01:19:27):\nIt can be super messy. I was going to say, my back end system is super messy and it's fine. It's not a problem I need to be solving. It works. I find things I need to find. So I like having as simple of a process as possible. So Apple Notes, I open it. It's just on my home screen, I just add something. I'm not tagging anything, I'm not putting it in certain rows and filling information out. I'm just including it in a file, and if I want to go back and look at it, it served its purpose.",
+      "zh": "Wes Kao (01:19:27)：\n可以非常乱。我正想说，我后台那套系统就超级乱，但没关系。这不是我需要解决的问题。它能用，我要找的东西都能找到。所以我喜欢让流程尽可能简单。比如 Apple Notes，我打开它，它就在我手机主屏上，我直接加一条。我不打标签，不把它归到某一行里去填各种信息。我就是把它放进一个文件里，如果我想回头看，它就已经完成使命了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:19:58):\nAwesome. Okay, so last question. AI, I'm going to just come back to this briefly. We have this segment on the podcast called AI Corner, and we touched on this already, but I'm just curious how you have found AI to be useful in your work or your life, whether it's helped you become a better communicator? Is there anything you can share that might be helpful to folks?",
+      "zh": "Lenny Rachitsky (01:19:58)：\n太棒了。好，最后一个问题。AI，我再简短地回到这个话题。我们播客里有个环节叫 AI Corner，前面已经聊到一些了，但我还是很好奇：你觉得 AI 在你的工作或生活里有哪些用处？它有没有帮你成为一个更好的沟通者？有什么可以分享、对大家有帮助的吗？"
+    },
+    {
+      "en": "Wes Kao (01:20:18):\nYeah. I love Claude. There are days when I talk to Claude for three or four hours prompting as a thought partner. So yeah, I think that AI is really helpful for an initial draft of something to bounce off of. Sometimes I'll paste in an email that I am not quite sure how to respond to and ask Claude, \"Tell me draft reply.\" And I'll usually give it some direction. So I found that sharing my point of view makes the output way better. If I just give it something and say, \"What would you say?\" It's just not as good. Whereas if I say, \"I am not sure about how to tell this person no, because I previously said yes and so I feel on the hook, but history has changed and so is there a nice way where I can be really respectful of our relationship and also make them feel seen and heard, but decline?\"",
+      "zh": "Wes Kao (01:20:18)：\n有。我特别喜欢 Claude。有些日子我会跟 Claude 聊三四个小时，把它当作思考伙伴来提示。所以是的，我觉得 AI 在给你一个初稿、让你有个东西可以碰撞的时候特别有用。有时我会把一封自己不太确定该怎么回的邮件贴进去，让 Claude\"帮我起草一封回复\"。我通常会给它一些方向。我发现，把我的观点告诉它，输出质量会好很多。如果我只是丢给它一段东西说\"你会怎么说？\"，效果就没那么好。但如果我说：\"我不太确定该怎么拒绝这个人，因为我之前答应过，所以觉得自己有责任，但现在情况变了。有没有一种得体的方式，既能充分尊重我们的关系、让对方感到被看见和被理解，又能把这件事拒掉？\""
+    },
+    {
+      "en": "(01:21:19):\nSo if I explain, \"That's the problem I'm dealing with and here's what I would ideally like to be able to do,\" Claude comes back to something that's pretty good. And then from there I'll edit it to my voice because usually it's a little bit too formal sounding. And so I'll make some edits and then I'll share it back to Claude and say, \"What do you think of this version? Would you make any improvements?\" And then we go back and forth from there.",
+      "zh": "(01:21:19)：\n所以如果我解释清楚\"这是我面临的问题，这是我理想中希望做到的事\"，Claude 给出的东西就相当不错。然后我会在此基础上改成我自己的语气，因为它通常听起来有点太正式了。改完之后我再发回给 Claude，问：\"你觉得这一版怎么样？还有什么可以改进的吗？\"然后我们就这样来回打磨。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:21:41):\nWes, this is the most useful thing I've ever heard.",
+      "zh": "Lenny Rachitsky (01:21:41)：\nWes，这是我听过的最有用的东西。"
+    },
+    {
+      "en": "Wes Kao (01:21:44):\n[inaudible 01:21:44].",
+      "zh": "Wes Kao (01:21:44)：\n[听不清 01:21:44]。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:21:45):\nI need this and I need this immediately, just nice ways to say no to stuff. This needs to be an extension that I can have in my browser, just, \"Help me say no to this, please.\" Wow, such a great idea. Okay, good one. Okay, great. Wes, is there anything else? We've gone through a lot. I imagine the answer is no, but before we get to our very exciting lightning round, is there anything else that you wanted to share or leave listeners with?",
+      "zh": "Lenny Rachitsky (01:21:45)：\n我需要这个，而且我现在就需要——就是各种得体地说\"不\"的方式。这应该做成一个浏览器插件，我随时能点一下：\"请帮我拒绝这件事。\"哇，真是个好主意。好，这条太赞了。好，很好。Wes，还有别的吗？我们聊了很多。我猜答案是没有，但在进入我们非常精彩的快问快答环节之前，你还有什么想分享、或者想留给听众的吗？"
+    },
+    {
+      "en": "Wes Kao (01:22:11):\nNo, I feel like we covered a bunch of great frameworks, principles, so lots for folks to get started.",
+      "zh": "Wes Kao (01:22:11)：\n没有了，我觉得我们已经讲了一堆很棒的框架和原则，够大家上手了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:22:18):\nAll the things. And I love that so much of this will apply to being more effective with AI tools and I feel like people can go through this again and just through that lens of, how will this helped me get more out of Claude and ChatGPT? I bet so much of this will actually apply and I feel like there's an interesting course there. With that, Wes, we've reached our very exciting lightning round.",
+      "zh": "Lenny Rachitsky (01:22:18)：\n全都讲到了。而且我特别喜欢的一点是，这里面很多内容同样适用于如何更高效地使用 AI 工具。我觉得大家可以把这期再听一遍，只是换一个视角：这些方法怎么帮我从 Claude 和 ChatGPT 里榨出更多价值？我敢说其中很大一部分是真的适用的，感觉这里头藏着一门有意思的课。那么 Wes，我们进入非常精彩的快问快答环节。"
+    },
+    {
+      "en": "Wes Kao (01:22:39):\nAll right,",
+      "zh": "Wes Kao (01:22:39)：\n好的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:22:40):\nAre you ready?",
+      "zh": "Lenny Rachitsky (01:22:40)：\n准备好了吗？"
+    },
+    {
+      "en": "Wes Kao (01:22:41):\nLet's do it.",
+      "zh": "Wes Kao (01:22:41)：\n来吧。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:22:42):\nOkay. First question, what are a couple books that you recommend most to other people?",
+      "zh": "Lenny Rachitsky (01:22:42)：\n好。第一个问题，你最常推荐给别人的两三本书是什么？"
+    },
+    {
+      "en": "Wes Kao (01:22:46):\nOne is High Output Management by Andy Grove, which is a classic. Another one is Your Brain At Work by Dr. David Rock. And that one is all about better understanding your own brain and attention span so that you can allocate your mental resources appropriately. So that one's great. Ever since reading that, I hide my phone from view because there have been studies that show that even seeing your phone in the corner of your eye, it's distracting. And I do the hardest things earlier in the day when you have more cognitive resources available. So that one's really good. Yeah, those two.",
+      "zh": "Wes Kao (01:22:46)：\n一本是安迪·格鲁夫（Andy Grove）的《高产出管理》（High Output Management），经典之作。另一本是 David Rock 博士的《大脑在工作》（Your Brain At Work）。这本讲的是如何更好地理解自己的大脑和注意力时长，从而合理分配你的脑力资源。这本特别好。自从读了它，我就把手机藏起来不让它出现在视野里，因为有研究表明，哪怕只是在眼角余光里看到手机，也会让人分心。另外我会把最难的事情放在一天中较早的时候做，那时你可用的认知资源更多。所以这本真的很不错。嗯，就这两本。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:23:31):\nThese are great. I completely get that phone thing. I'm just looking at my phone, I'm like, \"Dang, get out of here. Just go away.\"",
+      "zh": "Lenny Rachitsky (01:23:31)：\n都很棒。手机那点我完全懂。我这会儿正看着我的手机，心想：\"烦死了，走开，赶紧消失。\""
+    },
+    {
+      "en": "Wes Kao (01:23:36):\nI will stick it under my pillow on the couch or hide it under a notebook. It's huge. I'm always hiding my phone so it's not in my line of sight.",
+      "zh": "Wes Kao (01:23:36)：\n我会把它塞到沙发上的枕头底下，或者藏在一个笔记本下面。这个差别真的很大。我一直在藏手机，就为了不让它出现在我的视线里。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:23:47):\nI think Arianna Huffington has a product you can buy that's a little bed for your phone that you put to bed before you go to bed in a different room and it has a charger attached.",
+      "zh": "Lenny Rachitsky (01:23:47)：\n我记得阿里安娜·赫芬顿（Arianna Huffington）有个产品可以买，是给手机用的小床，你在自己睡觉之前先把它哄睡，放到另一个房间，上面还带着充电器。"
+    },
+    {
+      "en": "Wes Kao (01:23:54):\nOh, that's cute.",
+      "zh": "Wes Kao (01:23:54)：\n哦，挺可爱的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:23:55):\nSo cute, so cute.",
+      "zh": "Lenny Rachitsky (01:23:55)：\n超可爱，超可爱。"
+    },
+    {
+      "en": "Wes Kao (01:23:57):\nI don't know if I need a separate bed for my phone.",
+      "zh": "Wes Kao (01:23:57)：\n我不知道我是否需要给我的手机单独准备一张床。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:24:01):\nBut it's like a ritual, I guess, and there's some theory behind it. Okay, next question. Favorite recent movie or TV show you really enjoyed?",
+      "zh": "Lenny Rachitsky (01:24:01)：\n但这算是一种仪式感吧，背后也有点理论依据。好，下一个问题。最近有没有你特别喜欢的电影或电视剧？"
+    },
+    {
+      "en": "Wes Kao (01:24:08):\nI love Anything by Harlan Coben on Netflix. Basically, I don't even remember any specific movies or a TV series, but anything he puts out, he's an author and then they've turned a lot of his books into mystery thriller TV series, and anything he puts out becomes number one on Netflix. And I appreciate that he gives the people what they want, that he knows his craft, he knows his genre. And yeah, he just has so many bangers. And I don't remember any specific one, but if it's a Harlan Coben show, I know it's going to be good.",
+      "zh": "Wes Kao (01:24:08)：\nNetflix 上哈兰·科本（Harlan Coben）的任何作品我都爱。说实话我连具体哪部剧都记不住，但他出的东西我都看。他是个作家，很多书被改编成了悬疑惊悚剧集，而且他出的每一部都能冲到 Netflix 第一名。我很欣赏他这一点：他知道观众想要什么，他懂自己的手艺，懂自己的类型。真的，他爆款太多了。我说不出具体哪一部，但只要是哈兰·科本的剧，我就知道肯定好看。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:24:46):\nI'm looking at a list now I just Googled real quick. So it's all scary stuff, right?",
+      "zh": "Lenny Rachitsky (01:24:46)：\n我刚顺手 Google 了一下，正在看列表。所以全是那种吓人的东西，对吧？"
+    },
+    {
+      "en": "Wes Kao (01:24:49):\nYeah, they're mystery thrillers, and I think he does a good job playing with time and revealing information over time. It's usually something about someone's past that is now coming to haunt them, and so he'll skip between present day to the past and then slowly reveal stuff. And there's always a twist at the end.",
+      "zh": "Wes Kao (01:24:49)：\n对，都是悬疑惊悚。我觉得他很擅长玩时间线，也很擅长一点点释放信息。故事通常都是某个人的过去如今回来纠缠他，所以他会在当下和过去之间来回切换，然后慢慢揭开真相。而且结尾总有反转。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:25:11):\nThere's a page, the Harlan Coben Collection on Netflix. That we'll link to that has all this stuff. I've never heard of this, so this is great. Next question, do you have a favorite product you recently discovered that you really love?",
+      "zh": "Lenny Rachitsky (01:25:11)：\nNetflix 上有个页面叫\"哈兰·科本合集\"（the Harlan Coben Collection），我们会把链接放上去，里面全都有。我以前完全没听说过，太好了。下一个问题，最近有没有发现什么你特别喜欢的产品？"
+    },
+    {
+      "en": "Wes Kao (01:25:22):\nI recently started using an electric toothbrush and it's been life-changing. So my husband got one and then a couple weeks later he gifted me one, and I was like, \"Wow, this is actually really nice.\"",
+      "zh": "Wes Kao (01:25:22)：\n我最近开始用电动牙刷，简直改变了我的生活。我先生先买了一支，几周后他又送了我一支，我当时就想：\"哇，这东西真的挺好用的。\""
+    },
+    {
+      "en": "Lenny Rachitsky (01:25:34):\nAre you a Sonicare person, Oral-B person, or something else?",
+      "zh": "Lenny Rachitsky (01:25:34)：\n你是飞利浦 Sonicare 派、欧乐 B（Oral-B）派，还是别的什么牌子？"
+    },
+    {
+      "en": "Wes Kao (01:25:37):\nIt's Oral-B but I've not tried any other brand. That was one that our dentist gifted my husband this electric toothbrush because he did Invisalign. And I'm sure Invisalign is every dentist's dream.",
+      "zh": "Wes Kao (01:25:37)：\n是欧乐 B，不过我没试过别的牌子。那支是我们的牙医送给我先生的电动牙刷，因为他做了隐适美（Invisalign）。我敢说隐适美是每个牙医的梦想。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:25:51):\nMargins.",
+      "zh": "Lenny Rachitsky (01:25:51)：\n利润率啊。"
+    },
+    {
+      "en": "Wes Kao (01:25:52):\nI feel like every time I get a cleaning, the dentist is like, \"So have you thought about, are you interested in Invisalign?\" I'm like, \"No.\" And so when they get a yes, I'm sure they're really excited, and then they lock you in, the brand locks you in with these replacement toothbrush heads that are way more expensive than they should be. So it's a whole razor and blades, ink cartridge and printer model here. So I was horrified by how expensive these replacement heads were.",
+      "zh": "Wes Kao (01:25:52):\n我感觉每次去洗牙，牙医都会问：\"那你有没有考虑过、有没有兴趣做隐适美（Invisalign）？\"我都说：\"没有。\"所以一旦有人答\"有\"，我敢肯定他们特别兴奋，然后就把你锁住了——品牌用那些贵得离谱的替换刷头把你锁住。这就是典型的剃刀与刀片、墨盒与打印机的模式。那些替换刷头的价格把我吓到了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:26:18):\nBut you got a free toothbrush. I think the Oral-B is what I use, but I think that's what the Wirecutter recommended, but it's so loud. I don't know. One of them is just really loud. I think it's the Oral-B, but it's better, apparently. I went with Wirecutter, but it's so loud. I feel like there needs to be a Wirecutter for good design and experience...",
+      "zh": "Lenny Rachitsky (01:26:18):\n但你拿到了一支免费的牙刷啊。我用的好像是 Oral-B，我记得那是 Wirecutter 推荐的，但它太吵了。我也说不清，反正其中有一款特别吵，我觉得就是 Oral-B，但据说它效果更好。我是跟着 Wirecutter 选的，可它真的太吵了。我觉得应该有一个专门评\"好设计、好体验\"的 Wirecutter……"
+    },
+    {
+      "en": "Wes Kao (01:26:37):\nOoh.",
+      "zh": "Wes Kao (01:26:37):\n哦——"
+    },
+    {
+      "en": "Lenny Rachitsky (01:26:37):\n... versus just the optimal efficient version. Anyway, let's keep going. Do you have a life motto that you often find useful in work or in life that you repeat yourself and share with folks?",
+      "zh": "Lenny Rachitsky (01:26:37):\n……而不是只评\"最优效率版本\"的那种。总之，我们继续。你有没有什么人生格言，是你在工作或生活中经常觉得有用、会反复对自己说、也会分享给别人的？"
+    },
+    {
+      "en": "Wes Kao (01:26:51):\nYes. I actually have many, but I'll share two. One is everything takes longer than you think. So this applies whether you are calling customer support for something or running an errand or building your career, building skills. I find it's useful to add buffers for yourself. This applies for launches too. Just assume it will take longer than you think and you'll be less stressed.",
+      "zh": "Wes Kao (01:26:51):\n有。其实我有很多，但我分享两条。第一条是：凡事都比你以为的更花时间。不管你是打电话找客服解决什么问题、出门办件事，还是经营自己的职业生涯、打磨技能，都适用。我发现给自己留缓冲很有用。产品发布也一样。就假定它会比你预想的更久，你的压力就会小很多。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:27:18):\nThat connects to everything we've been talking about. Just spend a little more time upfront to make it. And maybe if you spend more time front, it'll take less time than you think.",
+      "zh": "Lenny Rachitsky (01:27:18):\n这跟我们前面聊的全都能串起来。就是在前期多花一点时间把它做好。而且说不定你前期多花了时间，后面反而比你以为的更快。"
+    },
+    {
+      "en": "Wes Kao (01:27:25):\nThe other one is a riff on always be closing, like Glengarry Ross. \"It's always be selling.\" This does not mean pawning your wares, but rather putting forth effort into convincing the other person of whatever your recommendation is.",
+      "zh": "Wes Kao (01:27:25):\n另一条是对\"永远在成交\"（always be closing，《拜金一族》里那句台词）的改写：\"永远在推销。\"这不是让你去兜售货品，而是要花心思去说服对方接受你的建议。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:27:42):\nLove them. Okay, final question. So you've been a long time, I hate this word operator, but I guess that's the way people describe this, where you've just been working at companies, building companies, and you recently left that just to become creative person. Started a course on Maven. You do executive coaching, things like that. Any just lessons or a lesson from that jump that might be helpful to folks that are maybe thinking about that?",
+      "zh": "Lenny Rachitsky (01:27:42):\n这两条我都喜欢。好，最后一个问题。你做了很久的——我讨厌\"operator\"这个词，但大家好像就这么叫——就是一直在公司里干活、把公司做起来。而你最近离开了这条路，转而做一个创作者：在 Maven 上开了课，做高管教练之类的事。从这一跳里，有没有什么经验，可能对正在考虑这么干的人有帮助？"
+    },
+    {
+      "en": "Wes Kao (01:28:07):\nI think when you are an in-house operator, there's a lot about your role that you have a little bit less control over, basically. There's just certain things you have to do because it comes with the territory. Whereas when you are a solo operator running your own business, doing your own thing, you have a lot of freedom to craft your work around only your strengths, only the part that you are really good at, that adds a lot of value for other people where there's market demand. And so, for me, there was a bit of a shift where when I realized that I could craft my business, my work around only the part that I'm best at, and that can be a narrow-ass slice, that's actually really, really freeing.",
+      "zh": "Wes Kao (01:28:07):\n我觉得当你在公司内部做 operator 时，你的角色里有很多东西是你控制不了的。有些事你必须做，因为那是这个位置自带的。而当你是一个独立经营者，自己开公司、做自己的事，你就有很大的自由，可以只围绕自己的长处来设计工作——只做你真正擅长、能为别人创造大量价值、且市场有需求的那部分。所以对我来说，有一个转变：当我意识到我可以只围绕自己最擅长的那部分来打造我的生意和工作，而且那可以是一个窄得要命的切片，那种感觉真的、真的很解放。"
+    },
+    {
+      "en": "(01:28:54):\nAnd so I would encourage folks to think about, what is the thing that you are extremely good at that people find super valuable, the part that you love doing most, if you could not do all the other stuff you don't want to do, and how can you think about doubling down on that?",
+      "zh": "(01:28:54):\n所以我会鼓励大家想一想：有什么事是你极其擅长、别人又觉得特别有价值的？如果可以不干那些你不想干的其他杂事，你最热爱做的到底是哪一部分？以及，你要怎么想着在这上面加倍投入？"
+    },
+    {
+      "en": "Lenny Rachitsky (01:29:12):\nThat's such an important point. And the Claude tip you shared of how to say no well is such an important ingredient into that, because so many things come at you and are interesting and enticing that it's hard to decline, that you realize, why the hell am I doing this? I can actually control where I spend time and why did I say yes to this?",
+      "zh": "Lenny Rachitsky (01:29:12):\n这一点太重要了。而你分享的那个 Claude 技巧——怎么把\"不\"说好——也是其中很关键的一环。因为有太多事情朝你涌来，既有趣又诱人，很难拒绝，结果你会突然意识到：我到底为什么要干这个？我其实是可以决定自己把时间花在哪的，那我当初为什么答应了？"
+    },
+    {
+      "en": "Wes Kao (01:29:33):\nI actually credit you with helping me come to this realization. I mentioned you on a podcast the other day about this because, do you remember when Maven was launching an important feature, I think it was our marketplace or something, and I had asked you if you wanted to go on Clubhouse to be part of the launch?",
+      "zh": "Wes Kao (01:29:33):\n其实我得把这个觉悟归功于你。前几天我在一个播客里还提到了你，就是因为这件事。你还记得吗，Maven 当时要上线一个重要功能，我记得是我们的 marketplace 之类的，我问你要不要上 Clubhouse 参与那次发布？"
+    },
+    {
+      "en": "Lenny Rachitsky (01:29:56):\nI remember that, but I am sure I said no.",
+      "zh": "Lenny Rachitsky (01:29:56):\n我记得这事，但我敢肯定我说了不。"
+    },
+    {
+      "en": "Wes Kao (01:29:59):\nOkay, yeah. You said no. You said no. And I was like, \"Wow. Out of curiosity, what's the thought behind it?\" And you said, I'm going to bastardize this, you could correct me, but you essentially said, \"I don't really like doing live public speaking type things and I've been fortunate enough to build a career where I can write, I do my podcasts, and work only on the part that I love doing. And so I'm okay saying no to these other really interesting opportunities.\" And I remember at that time thinking it was so groundbreaking that you could say no to something that was legitimately a cool opportunity and be really confident about it because it wasn't your core competency. It wasn't the thing you are best at. And I've really kept that in mind when opportunities come my way of, am I excited about this? Is this what I'm really good at? Can I shine in this setting? Because when you are solo, you get to choose the settings that you want to be in.",
+      "zh": "Wes Kao (01:29:59):\n对，是的。你说了不。你说了不。我当时就想：\"哇。好奇问一下，背后的考虑是什么？\"然后你说——我下面这段可能会转述得走形，你可以纠正我——但你大意是说：\"我不太喜欢做公开的现场演讲这类事，而我足够幸运，建立起了一份可以写作、可以做播客、只做自己热爱那部分的职业。所以对这些同样很有意思的机会，我可以坦然说不。\"我记得当时觉得这太颠覆了：你居然可以对一个确实很酷的机会说不，而且说得那么笃定，因为它不是你的核心能力所在，不是你最擅长的事。后来有机会找上门时，我一直记着这一点：我对这件事兴奋吗？这是我真正擅长的吗？在这个场合我能发光吗？因为当你独立做事时，你可以选择自己想处的场合。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:31:00):\nThat's such a cool story. I don't exactly remember that, but I am zero surprised at what I said. And the way I put it now, when folks invite me to stuff like this is I just find the ROI on my time is so not worth doing a talk, doing a fireside thing, doing another podcast. It's just like, if I can spend more time on this newsletter than the podcast, the leverage is so much higher than just doing a talk because that takes so much time. So I just have this template now that basically says what I sent you, that is, that it helps. But it's tough. It's so hard to say no. Sometimes these opportunities are so interesting and the person is like, \"Wait, what?\"",
+      "zh": "Lenny Rachitsky (01:31:00):\n这故事太棒了。我具体记不太清了，但我对自己说过这种话毫不意外。现在我遇到别人邀请我做这类事，我的说法是：我发现把时间投进去的 ROI 太不划算了——做个演讲、参加个炉边对谈、再上一档播客。就是，如果我能把这些时间多花在这份 newsletter 上而不是播客上，杠杆比去做一场演讲高太多了，因为演讲实在太耗时间。所以我现在有个模板，基本就是我当时发给你的那套说辞，确实管用。但也很难。说\"不\"真的太难了。有时候那些机会有意思得不行，对方还会说：\"等等，什么？\""
+    },
+    {
+      "en": "(01:31:37):\nBecause I don't think the people asking you for stuff know that I'm getting 10 of them a day, and they're like, \"Oh, he said no to my talk. He doesn't want to be on my podcast. What a jerk.\" That's what I think. I don't know if that's what they think. But anyway. Okay, that's great. Yes, and I think I just had a post about reaching a million subscribers to the newsletter, and actually had this image of the Ikigai concept, which is exactly what you just described, which is you want to try to find the thing that you love doing, that people value, and that you can make money doing. That's the dream. And that's exactly what you have done as well. So thank you for being here, Wes. I actually think we delivered on what I thought we would. I think this is going to be one of the most highest leverage conversations we've had.",
+      "zh": "(01:31:37):\n因为我觉得，来找你的人并不知道我每天会收到十个这样的请求，他们会想：\"哦，他拒了我的演讲。他不想上我的播客。真是个混蛋。\"我是这么猜的，不知道他们是不是真这么想。总之，好，这个话题很棒。对了，我刚发了一篇 newsletter 订阅数破一百万的帖子，里面正好放了一张 Ikigai（生之意义）概念的图，说的就是你刚才描述的那件事：你要努力找到那个你热爱做、别人也看重、而且你能靠它赚钱的东西。那就是理想状态。而你也正是这么做到的。所以谢谢你来做客，Wes。我真觉得我们兑现了我预期的东西。我想这会是我们做过的杠杆最高的对话之一。"
+    },
+    {
+      "en": "(01:32:21):\nSo two final questions. Where can folks find your course? I know you also do executive coaching. Where can folks learn more? And final question is just, how can folks be useful to you, Wes?",
+      "zh": "(01:32:21):\n最后两个问题。大家在哪儿能找到你的课程？我知道你也做高管教练，在哪儿能了解更多？最后一个问题是：大家能怎么帮到你，Wes？"
+    },
+    {
+      "en": "Wes Kao (01:32:33):\nYou can find out more at weskao.com. I linked my course to my coaching from my main page. I also post on LinkedIn as well, so you can follow me there. And I'm always looking to meet fellow operators who out about communication. So if you put any of these principles into practice, I would love to hear about it.",
+      "zh": "Wes Kao (01:32:33):\n可以去 weskao.com 了解更多。我在主页上放了课程和教练服务的链接。我也在 LinkedIn 上发内容，可以在那儿关注我。另外我一直在找同样痴迷于沟通的 operator 同行。所以如果你把这些原则中的任何一条付诸实践了，我特别想听你讲讲。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:32:53):\nAwesome. We'll do that in the comments. They can DM you. I don't know, what's the best way to reach you on the website or Twitter?",
+      "zh": "Lenny Rachitsky (01:32:53):\n太好了。我们会在评论区放上这些。他们可以私信你。我不确定，联系你最好的方式是什么，网站还是 Twitter？"
+    },
+    {
+      "en": "Wes Kao (01:32:59):\nYeah, bunch of platforms.",
+      "zh": "Wes Kao (01:32:59):\n嗯，好几个平台都行。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:33:02):\nAll the places. Okay, cool.",
+      "zh": "Lenny Rachitsky (01:33:02):\n哪儿都行。好，酷。"
+    },
+    {
+      "en": "Wes Kao (01:33:04):\nWebsite, email, LinkedIn, DM me.",
+      "zh": "Wes Kao (01:33:04):\n网站、邮件、LinkedIn，私信我就行。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:33:05):\nThere we go. There we go. Wes, thank you so much for being here.",
+      "zh": "Lenny Rachitsky (01:33:05):\n这就对了，这就对了。Wes，非常感谢你来这里。"
+    },
+    {
+      "en": "Wes Kao (01:33:08):\nYeah, thank you so much, Lenny.",
+      "zh": "Wes Kao (01:33:08):\n嗯，也非常感谢你，Lenny。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:33:09):\nVery cool.",
+      "zh": "Lenny Rachitsky (01:33:09):\n非常棒。"
+    },
+    {
+      "en": "Wes Kao (01:33:10):\nThis was fun.",
+      "zh": "Wes Kao (01:33:10):\n这次聊得很开心。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:33:14):\nThank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com. See you in the next episode.",
+      "zh": "Lenny Rachitsky (01:33:14):\n非常感谢你的收听。如果你觉得这期有价值，可以在 Apple Podcasts、Spotify 或你常用的播客应用上订阅本节目。也请考虑给我们打个分或留个评论，这真的能帮助更多听众找到这档播客。你可以在 lennyspodcast.com 上找到所有往期节目，或了解更多关于本节目的信息。下期再见。"
+    }
+  ]
+}

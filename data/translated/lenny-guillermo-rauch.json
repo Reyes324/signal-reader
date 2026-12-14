@@ -1,0 +1,950 @@
+{
+  "id": "lenny-guillermo-rauch",
+  "title": "Guillermo Rauch (Vercel CEO): v0, frontend AI & building fast",
+  "author": "Guillermo Rauch × Lenny Rachitsky",
+  "org": "Vercel / Lenny Podcast",
+  "category": "AI 工具与编程",
+  "type": "podcast",
+  "url": "https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/guillermo-rauch/transcript.md",
+  "wordCount": 14765,
+  "zhCharCount": 32763,
+  "audioFile": "/data/audio/lenny-guillermo-rauch.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:24:34.658Z",
+  "summaryData": {
+    "title_zh": "人人都是工程师：Vercel CEO Guillermo Rauch 谈 v0、前端 AI 与「一亿建造者」的野心",
+    "one_liner": "当 AI 让每个人都能把想法直接变成产品，真正的稀缺不再是写代码的能力，而是品味、意图与交付的勇气。",
+    "summary": "在 Lenny Rachitsky 的这期访谈中，Vercel 创始人兼 CEO Guillermo Rauch（Next.js、Socket.IO 作者）系统讲述了 v0 的由来与野心。他的推演很朴素：全球约有 500 万 React 开发者、2000 万 JavaScript 开发者，但「想做出产品的人」至少有一亿——他以 Slack 的一亿月活为参照，认为这些人每天都在讨论「我希望世界上有这样的东西」。v0 的使命就是把这群人从「说」变成「造」。ChatGPT 出现时，模型天然擅长 JavaScript、Tailwind 与 Next.js，开源多年积累的训练语料在此刻兑现红利，v0 由此诞生：一个「构建 Web 产品的 ChatGPT」。他进一步谈到 v0 Community 如何把 GitHub 的「社交化编程」升级为「社交化产品构建」，把 Git commit 的顺序倒转——先表达意图，再由模型完成实现。对从业者而言，最有价值的启发是两条：一是角色边界正在消融，设计师、PM、销售工程师都能端到端交付；二是品味不是天赋而是可训练的肌肉，靠「增加暴露时长」、大量试用产品与 dogfooding 练出来。他还提醒：功能如同领养小狗，说好之前要先说九个不。",
+    "key_points": [
+      "TAM 扩张是 v0 的底层逻辑：React 开发者约 500 万、JavaScript 开发者约 2000 万，而「有产品抱负的人」保守估计一亿（对标 Slack 一亿月活）。v0 要做的不是替代工程师，而是把可交付人群扩大一个数量级。",
+      "开源是提前埋下的复利：ChatGPT 一问世就极擅长 JavaScript、Tailwind 和 Next.js，因为这些开源项目早已进入互联网训练数据。v0 目前已有超 130 万用户使用，采用多模型流水线（OpenAI、Gemini、Claude 各司其职、相互交接），而非单一模型。",
+      "v0 Community 上线不到一个月即收到 2 万余份提交，热门作品被 fork 上千甚至六千次。Rauch 视其为 GitHub「social coding」的下一代——「social product building」，并把 Git commit 倒转：先在对话里声明意图，再由 AI 完成实现，形成可累积、可继承的创作资产。",
+      "组织层面的变化比工具更深：Vercel 600 人团队（约 150 名工程师）设立每周五的 Demo Friday，鼓励跨岗位交付——设计师用视频模型生成大会动画并做出解释计算基础设施的交互式 demo，销售工程 VP 用 v0 自建售前工具。关键是「给员工 permission to build and ship」的文化授权。"
+    ],
+    "quotes": [
+      "品味常被当成一种遥不可及的东西——「哦，那个人天生就有品味」。但我把它看作一项可以培养的技能。我们内部有一条 operating principle 叫「增加暴露时长」：试着量化你花了多少时间去观察别人如何使用你的产品，那块肌肉就会长出来。",
+      "一个好产品由一千个微小细节组成，所以你永远没有真正做完的时候。最好的产品构建者会为每一个「是」说出九个「不」——因为说「是」就像领养一只小狗，它会长成一头需要你照顾的巨兽，既 demanding 又可爱，但也到处拉屎。你必须有一种创造性的克制。",
+      "我们总得在某个时刻停止谈论 AI。我看到的未来是 AI 与软件成为同义词：我们构建软件，也用软件来构建软件。如果你能梦到它，你就能把它发布出去。"
+    ],
+    "tags": [
+      "v0",
+      "Vercel",
+      "AI 编程",
+      "前端开发",
+      "产品品味",
+      "Next.js",
+      "开源生态",
+      "AI 原生组织"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# Everyone’s an engineer now: Inside v0’s mission to create 100 million builders | Guillermo Rauch",
+      "zh": "# 现在人人都是工程师：走进 v0，看它如何打造一亿名构建者 | Guillermo Rauch"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 访谈实录"
+    },
+    {
+      "en": "Guillermo Rauch (00:00:00):\nOne of our users yesterday submitted feedback.",
+      "zh": "Guillermo Rauch (00:00:00):\n昨天我们有位用户提交了一条反馈。"
+    },
+    {
+      "en": "MUSIC (00:00:00):\n(instrumental music)",
+      "zh": "MUSIC (00:00:00):\n（纯音乐）"
+    },
+    {
+      "en": "Guillermo Rauch (00:00:02):\nThey were saying, \"v0 is like a super genius five-year-old PhD with ADHD.\" I'm not going to oversell this. It knows everything about everything, but it has these sparks of brilliance.",
+      "zh": "Guillermo Rauch (00:00:02):\n他说：\"v0 就像一个五岁就拿到博士学位、还患有 ADHD 的超级天才。\"我不想夸大其词。它对什么都了如指掌，同时又时不时迸发出灵光一闪的天才想法。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:14):\nHow do you think things are going to change for product managers, for product teams?",
+      "zh": "Lenny Rachitsky (00:00:14):\n你觉得产品经理、产品团队的工作会发生什么变化？"
+    },
+    {
+      "en": "Guillermo Rauch (00:00:18):\nPeople could be more full stack. Imagine a designer that can ship a fully baked product, a product manager that can prototype and ship to production. We shouldn't put limits on ourselves and what we can build, and what we can ship, and what we can dream about making possible on these web surfaces.",
+      "zh": "Guillermo Rauch (00:00:18):\n人们可以变得更全栈。想象一下，一个设计师能交付一款完整成熟的产品，一个产品经理能做出原型并直接上线到生产环境。我们不该给自己设限——不该限制我们能构建什么、能交付什么，也不该限制我们能梦想在这些 Web 界面上实现什么。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:34):\nA lot of people are wondering, \"What happens to engineers? Should I learn how to code?\"",
+      "zh": "Lenny Rachitsky (00:00:34):\n很多人都在想：\"工程师会怎么样？我还该不该学写代码？\""
+    },
+    {
+      "en": "Guillermo Rauch (00:00:37):\nA lot of the programming jobs to be done that used to be specializations, I think, are going away, in a way. They're translation tasks, but knowing how things work under the hood is going to be very important for you because you're going to be able to influence the model and make it follow your intention a lot better.",
+      "zh": "Guillermo Rauch (00:00:37):\n我觉得，过去需要专门分工才能完成的很多编程工作，某种意义上正在消失。它们本质上是翻译任务。但了解底层是怎么运作的，对你依然非常重要，因为这样你才能更好地影响模型，让它更准确地贯彻你的意图。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:52):\nWe hear this word taste all the time, in terms of building taste, people are always like, \"How the hell do I do that?\"",
+      "zh": "Lenny Rachitsky (00:00:52):\n我们总是听到\"品味\"这个词。说到培养品味，大家总会问：\"这到底该怎么练啊？\""
+    },
+    {
+      "en": "Guillermo Rauch (00:00:57):\nTaste, sometimes I think we think of as this inaccessible thing that, \"Oh, that person was born with taste.\" I see it as a skill that it can develop. I think is extremely important to try lots of products. We have one of our internal operating principles as increasing exposure hours. Try to quantify how much time you expose yourself to watching how people use your products and you'll develop that muscle.",
+      "zh": "Guillermo Rauch (00:00:57):\n品味这东西，有时我们会把它当成一种遥不可及的天赋——\"哦，那个人天生就有品味。\"但我把它看作一项可以培养的技能。我认为大量试用各种产品极其重要。我们内部有一条运营原则，叫\"增加暴露时长\"。试着量化你花了多少时间去观察别人如何使用你的产品，这块肌肉就会慢慢练出来。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:01:25):\nWhere do you think the biggest change is going to happen?",
+      "zh": "Lenny Rachitsky (00:01:25):\n你觉得最大的变化会发生在哪儿？"
+    },
+    {
+      "en": "Guillermo Rauch (00:01:26):\nWe need to stop talking about AI at some point. I just see a future where AI becomes synonymous with software. We build software and we use software to build software.",
+      "zh": "Guillermo Rauch (00:01:26):\n总有一天，我们得停止谈论 AI。我看到的未来是，AI 会成为软件的同义词。我们构建软件，也用软件来构建软件。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:01:38):\nToday my guest is Guillermo Rauch. Guillermo is the founder and CEO of Vercel, which, amongst other things, makes a product called v0, which has become one of the most popular AI website building tools in the world. He's also a legendary engineer and contributor to open source. He's created some of those popular JavaScript frameworks in the world like Next.js and Socket.IO. He's both a builder and is building a product that's going to change the way we all build products in the future. This episode is incredible. If you want to really understand how product development is going to change with the rise of AI and what skills you should be focusing on right now, I highly recommend you keep listening.",
+      "zh": "Lenny Rachitsky (00:01:38):\n今天的嘉宾是 Guillermo Rauch。Guillermo 是 Vercel 的创始人兼 CEO。Vercel 的产品之一叫 v0，如今已是全球最受欢迎的 AI 建站工具之一。他本人也是一位传奇工程师和开源贡献者，创造了 Next.js、Socket.IO 这些世界上最流行的 JavaScript 框架。他既是一名构建者，也在打造一款将改变我们所有人未来构建产品方式的产品。这期节目非常精彩。如果你想真正理解 AI 崛起后产品开发会如何变化，以及你现在应该重点打磨哪些技能，我强烈建议你继续听下去。"
+    },
+    {
+      "en": "(00:02:14):\nIf you enjoy this podcast, don't forget to subscribe and follow it in your favorite podcasting app or YouTube. Also, if you become a yearly subscriber of my newsletter, you get a year free of Linear, Notion, Superhuman, Perplexity Pro, and Granola. Check it out at lennysnewsletter.com. With that, I bring you Guillermo Rauch.",
+      "zh": "(00:02:14):\n如果你喜欢这档播客，别忘了在你常用的播客应用或 YouTube 上订阅关注。另外，如果你成为我 newsletter 的年度订阅者，还能免费获得一年的 Linear、Notion、Superhuman、Perplexity Pro 和 Granola。详情见 lennysnewsletter.com。下面，有请 Guillermo Rauch。"
+    },
+    {
+      "en": "(00:02:34):\nThis episode is brought to you by WorkOS. If you're building a SaaS app, at some point your customers will start asking for enterprise features like SAML authentication and SCIM provisioning. That's where WorkOS comes in, making it fast and painless to add enterprise features to your app. Their APIs are easy to understand so that you can ship quickly and get back to building other features. Today, hundreds of companies are already by WorkOS, including ones you probably know like Vercel, Webflow and Loom. WorkoOs also recently acquired Warrant, the fine-grained authorization service Warrant's product is based on a groundbreaking authorization system called Zanzibar, which was originally designed for Google to power Google Docs and YouTube. This enables fast authorization checks at enormous scale while maintaining a flexible model that can be adapted to even the most complex use cases. If you're currently looking to build role-based access control or other enterprise features like single sign-on, SCIM, or user management, you should consider WorkOS. It's a drop-in replacement for Auth0 and supports up to one million monthly active users for free. Check it out at WorkOS.com to learn more. That's workos.com.",
+      "zh": "(00:02:34):\n本期节目由 WorkOS 赞助。如果你在开发 SaaS 应用，迟早会有客户开始要求企业级功能，比如 SAML 认证和 SCIM 用户配置。这正是 WorkOS 的用武之地——它能让你快速、无痛地为应用加上企业级功能。他们的 API 简单易懂，你可以迅速上线，然后回去继续做别的功能。如今已有数百家公司在使用 WorkOS，其中不乏你可能听说过的名字，比如 Vercel、Webflow 和 Loom。WorkOS 最近还收购了细粒度授权服务商 Warrant。Warrant 的产品基于一套开创性的授权系统 Zanzibar，这套系统最初是为 Google 设计的，用来支撑 Google Docs 和 YouTube。它能在超大规模下完成快速鉴权，同时保持灵活的模型，连最复杂的场景也能适配。如果你正打算做基于角色的访问控制，或者单点登录、SCIM、用户管理这类企业级功能，不妨考虑 WorkOS。它可以无缝替换 Auth0，并且月活一百万以内免费。访问 WorkOS.com 了解更多，网址是 workos.com。"
+    },
+    {
+      "en": "(00:03:52):\nThis episode is brought to you by Vanta. When it comes to ensuring your company has top-notch security practices, things get complicated fast. Now you can assess risk, secure the trust of your customers, and automate compliance for SOC 2, ISO 27001, HIPAA, and more with a single platform, Vanta. Vanta's market-leading trust management platform helps you continuously monitor compliance alongside reporting and tracking risk. Plus, you can save hours by completing security questionnaires with Vanta AI. Join thousands of global companies that use Vanta to automate evidence collection, unify risk management, and streamline security reviews. Get $1,000 off Vanta when you go to vanta.com/lenny. That's V-A-N-T-A.com/lenny. Guillermo, thank you so much for being here. Welcome to the podcast.",
+      "zh": "(00:03:52):\n本期节目由 Vanta 赞助。要确保公司具备一流的安全实践，事情很快就会变得复杂。现在，你可以用 Vanta 这一个平台完成风险评估、赢得客户信任，并自动化 SOC 2、ISO 27001、HIPAA 等合规工作。Vanta 领先的信任管理平台帮你持续监控合规状态，同时生成报告、追踪风险。此外，借助 Vanta AI 填写安全问卷，还能省下好几个小时。全球已有数千家公司用 Vanta 自动收集证据、统一风险管理、简化安全审查。访问 vanta.com/lenny 可立减 1,000 美元，网址是 V-A-N-T-A.com/lenny。Guillermo，非常感谢你来做客，欢迎收听我们的播客——欢迎来到这档播客。"
+    },
+    {
+      "en": "Guillermo Rauch (00:04:50):\nThanks for having me. Longtime listener, first time, I guess participating in the podcast, and love being here.",
+      "zh": "Guillermo Rauch (00:04:50):\n谢谢你邀请我。我是老听众了，不过应该是第一次上节目，很高兴能来。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:04:57):\nOh, I appreciate that. Okay, I know you saw this, I did this survey recently where I asked my readers, \"What tools do you use most in your day-to-day work as a product builder, as or product manager?\" And in the category of engineering tools, v0 came in right below Cursor and GitHub for people's most used AI building tools. So clearly people love what you're doing.",
+      "zh": "Lenny Rachitsky (00:04:57):\n哦，太感谢了。好，我知道你看到了——我最近做了个调研，问读者：\"作为产品构建者或产品经理，你日常工作中用得最多的工具是什么？\"在工程工具这一类里，大家最常用的 AI 构建工具中，v0 紧随 Cursor 和 GitHub 之后。可见大家真的很喜欢你们做的东西。"
+    },
+    {
+      "en": "Guillermo Rauch (00:05:18):\nYeah, we're very happy to see that. And for us, we're at the very beginning of the journey in some ways, because v0 is a relatively new tool, but for Vercel, our company has been around for a while. The way that I explain to people is, \"Anytime you're using the internet, if there's a website or web application that's really fast, innovative, hopefully it's running on our platform.\" We're out there. We are running a lot of websites at scale. If you watched the Super Bowl recently, three different companies were promoting digital products that were built and delivered on Vercel. So not only can you deploy your ideas and build them on Vercel, they can scale to huge volumes of traffic and huge audiences.",
+      "zh": "Guillermo Rauch (00:05:18):\n是的，看到这个结果我们很开心。对我们来说，从某些角度看这段旅程才刚刚开始，因为 v0 是个相对较新的工具，而 Vercel 这家公司已经存在一段时间了。我常跟人这么解释：\"只要你上网，遇到某个特别快、特别有创新感的网站或 Web 应用，那它很可能就跑在我们的平台上。\"我们无处不在，大规模地承载着大量网站。如果你最近看了超级碗，会发现有三家不同的公司在推广各自的数字产品，而这些产品都是在 Vercel 上构建和交付的。所以你不仅能在 Vercel 上部署和实现自己的想法，它们还能扛住巨大的流量、面向庞大的用户群。"
+    },
+    {
+      "en": "(00:05:58):\nSo a lot of people know us because of a framework called Next.js. It's an open source framework based on the React technology, open source by Meta, and it powers some of the most innovative products on the internet. So when you use Claude, or Grok, or Midjourney, you're using Next.js. You're using Vercel's technologies. So with v0, what we're trying to do is, and it's funny, because you put us rightfully, I think, in the building or development category in that survey, but what we're trying to do with v0 is help more people participate in building software, increase the total addressable market of people that are actually shipping things, shipping real products. And at the same time, just like you would with ChatGPT, we want v0 to be just extremely, extremely easy, and the outputs that it generates, make them as refined and realistic as possible. The things that you created with v0 hopefully live up to that standard set by some of the best and largest websites on the internet.",
+      "zh": "(00:05:58):\n很多人认识我们，是因为一个叫 Next.js 的框架。它是基于 React 技术的开源框架——React 由 Meta 开源——支撑着互联网上一些最具创新性的产品。所以当你用 Claude、Grok 或 Midjourney 时，你就在用 Next.js，在用 Vercel 的技术。至于 v0，我们想做的事情——有意思的是，你在那份调研里把我们归到构建或开发类目，我觉得没错——但我们做 v0 的目标，是让更多人参与到软件构建中来，扩大真正能交付东西、交付真实产品的人群的总可触达市场（TAM）。与此同时，就像你用 ChatGPT 那样，我们希望 v0 极其、极其易用，而它生成的产物要尽可能精致、逼真。你用 v0 做出来的东西，希望能达到互联网上那些最优秀、最大型网站所树立的标准。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:07:04):\nI was going to ask you how v0 came out of Vercel, and my theory was it was like you guys are sitting around being like, \"How do we get more people building websites?\" And it's like, \"Okay, let's just help them do it really easily.\" It's like TAM expansion for Vercel. Is that?",
+      "zh": "Lenny Rachitsky (00:07:04):\n我正想问你 v0 是怎么从 Vercel 里长出来的。我的猜想是，你们几个人坐在一块儿琢磨：\"怎么让更多人来做网站？\"然后一拍脑袋：\"行，那就帮他们轻轻松松做出来。\"相当于给 Vercel 做 TAM 扩张。是这样吗？"
+    },
+    {
+      "en": "Guillermo Rauch (00:07:17):\nYeah.",
+      "zh": "Guillermo Rauch (00:07:17):\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:07:17):\nOr it-",
+      "zh": "Lenny Rachitsky (00:07:17):\n还是说——"
+    },
+    {
+      "en": "Guillermo Rauch (00:07:19):\nIn some ways what I've been doing for not only 10 years that I've been almost working on Vercel, but maybe my entire life because my strength as a developer is kind of meta. It's been to create developer tools. So I've created a bunch of open source frameworks that are really popular. So Next.js is one, but before that in a previous life, I created another tool called Socket.IO, which is a real-time communication mechanism that powers, for example, every time you use Notion, I think you interviewed Ivan, when Notion is to broadcast messages in real time to other collaborators, they use a real-time engine that I built for Socket.IO.",
+      "zh": "Guillermo Rauch (00:07:19):\n从某种意义上说，这不只是我做 Vercel 将近十年一直在做的事，可能是我这辈子一直在做的事——因为我作为开发者的长处，其实是一种\"元能力\"：创造开发者工具。我做过一堆非常流行的开源框架，Next.js 是其中之一；但在那之前的\"上一段人生\"里，我还做过一个叫 Socket.IO 的工具，它是一套实时通信机制。举个例子，你每次用 Notion（我记得你采访过 Ivan），当 Notion 要把消息实时广播给其他协作者时，用的就是我为 Socket.IO 打造的那套实时引擎。"
+    },
+    {
+      "en": "(00:07:59):\nSo the reason that startups and companies have used my products in the past is because I took something that was very difficult to do, but very compelling. It was with real-time in the past. It's building cutting-edge applications on the web with Next.js. And I try to make it as easy as possible. But you still needed to know development skills. For us and the opportunity was if there is maybe five million React developers, which is the the library engine that we use, and there's maybe 20 million JavaScript developers, how many product builders are people with aspirations of building products exist? My back of the napkin, minimum calculation is a hundred million.",
+      "zh": "(00:07:59):\n所以过去那些创业公司和大公司之所以用我的产品，是因为我把一件很难做、但又极具吸引力的事情变简单了。以前是实时通信，现在是用 Next.js 在 Web 上构建前沿应用。我尽可能把它做得容易上手，但你仍然得具备开发技能。对我们来说，机会在于：假设 React（我们使用的底层库）开发者大概有五百万，JavaScript 开发者大概有两千万，那么\"产品构建者\"——那些有志于做出产品的人——到底有多少？我在餐巾纸上粗略算了一下，最少一亿。"
+    },
+    {
+      "en": "(00:08:45):\nAnd I'll tell you, it's funny where I get that number from. Slack has about a hundred million monthly active users. And what you do on Slack is you go in IT and you talk to people. A lot of those people are building digital products. And they talk to one another about what they would want to see in the world. They talk to customers through shared channels. I love that feature. We talk to a lot of the Vercel customers and they tell us, like, \"I want to build this, I want to see that. I want this feature, I want that thing.\" So the opportunity with v0 was, it's not that you're going to stop talking to other people, but what if you could yap into the computer and see something happen, build a prototype, build your first version of a product, build a demo, build a full stack product, build it and ship it?",
+      "zh": "(00:08:45):\n我告诉你这个数字是从哪儿来的，挺有意思的。Slack 大约有一亿月活用户。你在 Slack 上做什么？你进去跟人聊天。这些人里有很大一部分在做数字产品，他们互相讨论自己希望在这个世界上看到什么东西，还通过共享频道跟客户交流——我特别喜欢这个功能。我们和很多 Vercel 客户聊，他们会说：\"我想做这个，我想看到那个，我想要这个功能、那个东西。\"所以 v0 的机会在于：并不是说你不用再跟别人交流了，而是——如果你能对着电脑一通说，然后眼看着东西就出来了呢？做个原型，做出产品的第一个版本，做个 demo，做一个全栈产品，做出来并且发布上线。"
+    },
+    {
+      "en": "(00:09:30):\nAnd so the inspiration for it was very natural to the mission of Vercel. But concretely, the genesis, the story was when ChatGPT came out, we noticed that it was very good at writing the code that our tools used. So ChatGPT, right out of the bat, was good at JavaScript, was good at Tailwind, which is a CSS styling technology, was good at Next.js, and again, the power of open source. Our tools were already in the training data of the internet. And so that long-term bet and vision in open source really paid off. So because the models were so good at writing this kind of code, the idea for v0 came naturally from, \"What if we could build a ChatGPT for building web products?\"",
+      "zh": "(00:09:30):\n所以这个灵感与 Vercel 的使命一脉相承，非常自然。但具体说到起源，故事是这样的：ChatGPT 出来的时候，我们发现它特别擅长写我们这套工具所用的代码。ChatGPT 一上来就很会写 JavaScript，很会写 Tailwind（一种 CSS 样式技术），也很会写 Next.js。这又一次体现了开源的力量——我们的工具本来就在互联网的训练数据里，所以在开源上的那份长期押注和愿景，真的得到了回报。正因为模型这么擅长写这类代码，v0 的想法也就自然而然地冒出来了：\"如果我们能做一个专门用来构建 Web 产品的 ChatGPT 呢？\""
+    },
+    {
+      "en": "Lenny Rachitsky (00:10:14):\nSpeaking of that, I didn't actually know. So I had Bolt's CEO on the podcast and he talked about how Claude kind of unlocked what they're doing and do you guys sit on ChatGPT and OpenAI's stuff?",
+      "zh": "Lenny Rachitsky (00:10:14):\n说到这个，我还真不知道。我之前请 Bolt 的 CEO 上过播客，他讲到 Claude 某种程度上解锁了他们正在做的事。那你们是靠 ChatGPT 和 OpenAI 的东西吗？"
+    },
+    {
+      "en": "Guillermo Rauch (00:10:25):\nWe started out on OpenAI. And we've always used a combination of models. It's funny, right now on Twitter there's thread with a million views of people trying to reverse engineer the prompt and the models they used.",
+      "zh": "Guillermo Rauch (00:10:25):\n我们一开始用的是 OpenAI，而且一直是多个模型组合着用。有意思的是，现在 Twitter 上有个浏览量上百万的帖子，一堆人在试图逆向工程出我们用的 prompt 和模型。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:10:25):\nI saw that on Reddit. Yeah.",
+      "zh": "Lenny Rachitsky (00:10:25):\n我在 Reddit 上看到了。是的。"
+    },
+    {
+      "en": "Guillermo Rauch (00:10:36):\nAnd they're all finding that there is all these kinds of different models that are specialists in different tasks. And there's a pipeline of models where a model could hand off work to another model. And so OpenAI, Gemini, Claude, but we predate Anthropic because I'll give credit to ChatGPT that the utility of it was so general purpose, but from the very first release, it was very good. In fact, by the way, if I'm not mistaken, the first prototype of v0 might have even predated ChatGPT, or at the very least I think we were running on GPT 3.5. So we've always had this vision of unlocking more power for the web through LLMs, and there's a lot of very interesting technical details of why, by the way, LMs happen to be so good at the task of web design and web development that we could get into. But it was the perfect timing for us.",
+      "zh": "Guillermo Rauch (00:10:36):\n他们都发现，这里有各种各样的模型，各自擅长不同的任务，而且存在一条模型流水线，一个模型可以把工作交接给另一个模型。所以是 OpenAI、Gemini、Claude 都有。但我们比 Anthropic 更早——这点我得归功于 ChatGPT，它的通用性太强了，从第一个版本发布起就非常好用。事实上顺便说一句，如果我没记错，v0 的第一个原型甚至可能比 ChatGPT 还早，至少我认为我们当时跑的是 GPT-3.5。所以我们一直有这样一个愿景：通过 LLM 为 Web 释放更多能力。顺便说，为什么 LLM 恰好这么擅长网页设计和 Web 开发这件事，背后有很多非常有意思的技术细节，我们可以展开聊。但对我们来说，那是完美的时机。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:11:34):\nI want to come back to that. That's actually a really good question. But let me ask a couple other questions here. In terms of v0, what's the scale at this point? We hear all these numbers about all the folks in the space. What can you share about what's happening with v0?",
+      "zh": "Lenny Rachitsky (00:11:34):\n这个我想回头再聊，确实是个很好的问题。不过先让我问几个别的。就 v0 而言，现在的规模有多大？这个赛道上各家的数字我们听得多了。关于 v0 的情况，你能透露些什么？"
+    },
+    {
+      "en": "Guillermo Rauch (00:11:45):\nI can share that it's growing exponentially, and that over 1.3 million users have interacted with v0 so far. We had our largest day ever yesterday and today, again, we're one of the largest customers of most of cloud providers at this point. We're hitting the limits of every GPU, LLM infrastructure out there in the planet. And the most exciting thing for me is what I'm seeing people build with v0. So we launched a feature about a month ago, maybe even less than a month ago, called v0 Community. It already has 20,000 submissions. I am sure people in your audience have used Figma, one of the things that I love about Figma is Figma files, that I can go and grab a starting point for something. It could be a logo, could be a menu, and you can start with something that someone has already contributed, like that spirit of open source.",
+      "zh": "Guillermo Rauch (00:11:45):\n我可以说的是，它在指数级增长，到目前为止已经有超过 130 万用户用过 v0。昨天是我们有史以来单日最高的一天，今天又是。我们现在已经是大多数云服务商最大的客户之一，把地球上每一处 GPU、每一套 LLM 基础设施的容量都顶到了上限。而最让我兴奋的，是我看到人们用 v0 做出来的东西。我们大约一个月前——可能还不到一个月——上线了一个叫 v0 Community 的功能，现在已经有了两万个提交作品。我相信你的听众里肯定有人用过 Figma。我喜欢 Figma 的一点是它的社区文件：我可以去拿来当某个东西的起点，可能是一个 logo，可能是一个菜单，你可以从别人已经贡献出来的东西开始——就是那种开源精神。"
+    },
+    {
+      "en": "(00:12:44):\nAnd so in less than a month, I think we've done over 20,000 community submissions. So we've learned so much about building AI products with this and we continue to open source and share our best practices. But one of the things that I've definitely learned is prompting it seems like the easiest interface in the world because it's just an input and you put text in it. But there's a little bit of a writer's block sometimes. So one of my favorite things that I've seen, and I'm even looking at the home page right now, and you can see a random assortment of community submissions. And they have 1,200 forks, and 1,500 forks, and 6,000 forks, and this is every time people saying like, \"Oh, instead of starting from scratch, I'll start from this application that someone else has built and I'm going to prompt it to modify it and make it my own.\"",
+      "zh": "(00:12:44):\n所以不到一个月，我想我们已经收到了两万多个社区提交。我们从中学到了大量关于如何构建 AI 产品的经验，也在持续开源、分享我们的最佳实践。但我确实学到的一件事是：prompt 看起来是世界上最简单的界面，因为它就是一个输入框，你往里打字就行。可有时候你会有一点\"写作障碍\"。所以我最喜欢看到的东西之一——我现在正看着首页——你能看到随机排列的一批社区提交作品，它们有 1200 次 fork、1500 次 fork、6000 次 fork。每一次 fork 都意味着有人在说：\"哦，与其从零开始，不如从别人做的这个应用开始，然后我用 prompt 去改它，把它变成我自己的东西。\""
+    },
+    {
+      "en": "Lenny Rachitsky (00:13:34):\nSo the community submissions are people building apps on v0 and sharing what they built?",
+      "zh": "Lenny Rachitsky (00:13:34):\n所以社区提交就是人们在 v0 上做应用，然后把自己做的东西分享出来？"
+    },
+    {
+      "en": "Guillermo Rauch (00:13:39):\nCorrect.",
+      "zh": "Guillermo Rauch (00:13:39):\n对。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:13:39):\nYou can look at the code and fork it?",
+      "zh": "Lenny Rachitsky (00:13:39):\n你可以查看代码并 fork 它？"
+    },
+    {
+      "en": "Guillermo Rauch (00:13:40):\nIt is becoming like a compounding investment. People share something, someone else grabs it, makes it better. Maybe you used it at that point. In many ways, I see this as the next evolution of GitHub, whereas GitHub, it was a marvel for software development because I don't know if you remember this, but the initial, little tagline underneath the GitHub logo was social coding. And it had this democratization effect of building software. But you still needed to know how to code. And so what we're after is social product building in many ways, everybody should be able to cook and share what they're building.",
+      "zh": "Guillermo Rauch (00:13:40):\n它正在变成一笔不断复利累积的投资。有人分享一个东西，另一个人拿去，把它做得更好，也许你就在那个节点上用上了它。在很多意义上，我把这看作 GitHub 的下一次进化。GitHub 对软件开发来说是个奇迹——不知道你还记不记得，最早 GitHub logo 下面那句小小的标语是\"social coding\"（社交化编程）。它对软件构建起到了民主化的作用，但你仍然得会写代码。而我们追求的，在很多意义上是\"社交化的产品构建\"：每个人都应该能下厨做菜，并分享自己正在做的东西。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:14:25):\nI hadn't thought of it this way, but I love that it connects so much to your open source roots, where people are building on v0, and then sharing what they're building and then people can build off those things. It's kind like an open source AI building experience.",
+      "zh": "Lenny Rachitsky (00:14:25):\n我以前没这么想过，但我很喜欢它和你的开源出身如此契合：人们在 v0 上构建，然后分享自己做的东西，别人又可以在这些成果之上继续构建。这有点像一种开源式的 AI 构建体验。"
+    },
+    {
+      "en": "Guillermo Rauch (00:14:36):\nIt's fascinating, right? In many ways, if you think about the Git commit, the Git commit is super interesting. If you watch how an engineer works, they look at a problem, they spend a lot of time in their code editor, and at the end they say, \"I think I got it. I think I've fixed it.\" And then they produce a Git commit. They summarize their intent and what they try to do after they've done the work. v0 inverts that. The Git commit is you go into the chat and say, \"Please change the color of this button. And when I click it, save this form to a database.\" And so you're starting with the intent and the output is the code.",
+      "zh": "Guillermo Rauch (00:14:36):\n这很妙，对吧？在很多意义上，你想想 Git commit——Git commit 特别有意思。如果你观察一个工程师怎么工作：他看着一个问题，在代码编辑器里花大量时间，最后说\"我觉得搞定了，我觉得修好了\"，然后产出一个 Git commit。他是在做完工作之后，才总结自己的意图和自己试图做的事。v0 把这个过程反过来了：Git commit 变成你走进对话框说\"请把这个按钮的颜色改一下，还有我点击它的时候，把这个表单保存到数据库\"。也就是说，你从意图出发，而产出是代码。"
+    },
+    {
+      "en": "(00:15:26):\nAnd as a side effect, we can also produce a Git commit for you. That feature's not online yet, but it's coming in the next couple of days. Spoiler alert for the group. And so I like this idea of we can create this super set of all software building with this platform. And that is true to my initial intention with Vercel. Our mission is to enable the world to build and ship the best products. And so enabling that for the largest possible group of people is very exciting to me.",
+      "zh": "(00:15:26)：\n而且作为附带效果，我们还能帮你生成一个 Git commit。这个功能还没上线，但接下来几天就会推出——算是给在座各位的一个剧透。所以我很喜欢这个想法：我们可以用这个平台，创造出涵盖所有软件开发方式的超集。这也契合我当初做 Vercel 的初衷。我们的使命是让全世界都能构建并发布最好的产品。能让尽可能多的人做到这一点，对我来说非常令人兴奋。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:15:55):\nSo let's go to this question of just the elephant in the room for a lot of people seeing these things happening, product builders that have been doing things a certain way for a long time with apps like this coming around, whether you could just type a thing in, and build it for you, and it's beautiful. How do you think things are going to change for product managers, for product teams? Where do you think the biggest change is going to happen? How do you think product will be built in the next few years?",
+      "zh": "Lenny Rachitsky (00:15:55)：\n那我们来聊聊那个对很多人来说房间里的大象吧。那些长期按某种固定方式做事的产品创造者，眼看着这类应用出现——你只要打一句话，它就帮你把东西做出来，而且很漂亮。你觉得产品经理、产品团队的工作会发生什么变化？最大的变化会出现在哪里？你认为未来几年产品会被怎样构建出来？"
+    },
+    {
+      "en": "Guillermo Rauch (00:16:19):\nThe most profound one that I alluded to is that conversations between product builders and their customers will be mediated by these zero links, these artifacts. I think when Claude came up with the name artifacts, I found it phenomenal, because we're all in this world, especially in this group of people, we're here to build awesome things and share them with the world. Steve Jobs said this awesome speech about, \"It's like our form of giving back to the world is to try and do the best possible job we can and share it with the world.\" And so the idea that when we talk, we would not have the power to make those ideas a reality, it seems like an L to me. I would love to see people constantly live in the product, be in the design, spend time tuning and trying out new ideas. And that's what the ideal work of the future should look like, and less about again, that abstraction, that being removed from the product or even sometimes I can feel powerless to not be able to change something.",
+      "zh": "Guillermo Rauch (00:16:19)：\n我前面提到的那个最深刻的变化是：产品创造者与客户之间的对话，将由这些\"零链接\"、这些 artifact 来承载。我觉得 Claude 给它们起名 artifact（造物）这个名字，起得实在太好了。因为我们都身处这样一个世界，尤其是在座这群人——我们聚在这里，就是为了做出很棒的东西，然后分享给全世界。Steve Jobs 有一段很精彩的演讲，大意是：\"我们回馈这个世界的方式，就是尽我们所能把事情做到最好，然后把它分享给世界。\"所以，如果我们交谈时却没有能力把那些想法变成现实，在我看来这就是一种损失（an L）。我很希望看到人们持续地活在产品里、待在设计里，花时间打磨、尝试新想法。这才是未来理想工作该有的样子，而不是再一次隔着一层抽象、远离产品，甚至有时候因为改不动某个东西而感到无能为力。"
+    },
+    {
+      "en": "(00:17:47):\nThis happens a lot when departments collaborate within an organization. Marketing wants design to do something, marketing wants engineering, engineering needs a design. It cuts always. One of the things that people got excited about that we published on the Vercel blog was about design engineering, because a lot of the people that we were noticing were being very successful at Vercel were people that had both the design and engineering skills. And that was actually another huge motivator and inspiration for v0, because we realized that people could be more full stack. We shouldn't put limits on ourselves, and what we can build, and what we can ship, and what we can dream about making possible on these web surfaces.",
+      "zh": "(00:17:47)：\n这种情况在组织内部各部门协作时经常发生。市场部想让设计部做点什么，市场部想找工程部，工程部又需要设计稿。这种割裂无处不在。我们在 Vercel 博客上发过一篇关于 design engineering（设计工程）的文章，让大家很兴奋，因为我们注意到，在 Vercel 做得特别成功的那批人，往往同时具备设计和工程两种能力。这其实也是 v0 的另一大动力和灵感来源：我们意识到，人可以变得更全栈。我们不该给自己设限——不该限制我们能构建什么、能发布什么、能梦想在这些 web 界面上实现什么。"
+    },
+    {
+      "en": "(00:18:36):\nAnd so you could imagine removing all those limitations, a designer that can ship a fully-baked product, a product manager that can prototype and shift to production. A lot of people that use v0 are back-end engineers that never had the ability to, they could ship an API, they could build a great low-level infrastructure system, but to actually bring their end-to-end vision to life, v0's completing that for them.",
+      "zh": "(00:18:36)：\n所以你可以想象，把这些限制统统去掉：设计师能独立交付一个完整成熟的产品，产品经理能做出原型并推上生产环境。很多 v0 的用户是后端工程师，他们过去从来没有这种能力——他们能交付一个 API，能搭建出色的底层基础设施系统，但要真正把端到端的完整构想落地，是 v0 帮他们补上了这一块。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:19:07):\nLet me follow the thread on engineers. A lot of people are wondering, \"Do we need engineers in the future? What happens to engineers? Should I learn how to code?\" Your long-time engineer thoughts for folks that are trying to decide the career for themselves?",
+      "zh": "Lenny Rachitsky (00:19:07)：\n顺着工程师这条线再问一下。很多人在想：\"未来还需要工程师吗？工程师会怎么样？我还该不该学写代码？\"作为一个资深工程师，你对那些正在为自己做职业选择的人有什么建议？"
+    },
+    {
+      "en": "Guillermo Rauch (00:19:21):\nYeah, I think knowing how things work is the most important skill in the world. I foresee a lot of people becoming incredibly impactful in building and shipping amazing products, and building gigantic companies, and everything you could imagine, where a single person can do the job of a hundred different people in a hundred different specializations. Take the example of one skill set that's really important to build a front-end product is you need to know how to use CSS or Tailwind to style it. And once upon a time, I would hire people that were truly specialists in this task, the task of there's a Figma design or there is some kind of sketch, and translating that into reality because they knew really well how to manipulate layouts, layout code, box model code, we call it, and borders, paddings, margins, flex box, all these technologies for styling.",
+      "zh": "Guillermo Rauch (00:19:21)：\n嗯，我认为懂得事物如何运作，是世界上最重要的技能。我预见到会有很多人变得极具影响力：构建并发布出色的产品，创办规模巨大的公司，各种你能想象的事情——一个人就能干一百个不同专业方向、一百个人的活。举个例子，做前端产品有一项非常关键的技能：你得会用 CSS 或 Tailwind 给它做样式。曾几何时，我会专门招那种在这件事上真正专精的人——有一份 Figma 设计稿，或者有某种草图，把它翻译成现实。因为他们非常清楚怎么操控布局、布局代码、我们所说的盒模型代码，以及边框、内边距、外边距、flex box，所有这些样式相关的技术。"
+    },
+    {
+      "en": "(00:20:32):\nAnd notice, I actually use the word translation very intentionally, because the origin of the LLM or the transform architecture at least, goes as far back as the architecture for systems like Google Translate. They were generative LLM techniques, basically. That's how they cross that chasm of, remember when translating tools were horrible and then one day the problem was just solved? And I look at a lot of the programming jobs to be done that used to be specializations, that I think are going away, in a way, or the tasks to be done, they're translation tasks. We were translating from a screenshot, or intent, or a design into a React, and Tailwind, and CSS implementation.",
+      "zh": "(00:20:32)：\n注意，我用\"翻译\"这个词其实是有意为之的。因为 LLM，或者至少说 Transformer 架构的源头，可以一直追溯到 Google Translate 这类系统的架构。它们本质上就是生成式 LLM 技术。正是靠这个，它们才跨越了那道鸿沟——还记得吗，翻译工具曾经烂得不行，然后某一天这个问题就被解决了？我看很多过去属于专门工种的编程工作，觉得它们正在以某种方式消失，或者说，那些待完成的任务本质上都是翻译任务。我们当时是在把一张截图、一个意图、一份设计，翻译成 React、Tailwind 和 CSS 的实现。"
+    },
+    {
+      "en": "(00:21:32):\nAnd right now, v0 is incredibly good at doing that. It's so good that every time we put a new generation of the model out, I run this test of converting my own website and try to generate it with v0. Last time I did it, it had taken me like 10 prompts to replicate it. Keep in mind I'm an expert front-end engineer that's been in the arena since I'm like 10 years old and I'm 35 now. And so I do that test because it's almost like a test of self-imposed humility of, like, \"I remember exactly how long it took me to build my website with Next.js, the framework that I created, and ship it.\" And so with the last model, it took me maybe 10, 15 prompts? With the most recent model, it took me two prompts.",
+      "zh": "(00:21:32)：\n而现在，v0 做这件事已经极其擅长了。好到什么程度呢？每次我们发布新一代模型，我都会做一个测试：把我自己的网站拿来，试着用 v0 重新生成一遍。上一次做的时候，我大概用了 10 条 prompt 就复刻出来了。要知道我是个前端专家，从大概 10 岁就在这个圈子里摸爬滚打，现在 35 岁了。我做这个测试，几乎是一种自我强加的谦卑练习：\"我可清楚地记得，当年用我自己创造的框架 Next.js 把这个网站做出来并发布，花了多长时间。\"用上一代模型，我大概花了 10 到 15 条 prompt？而用最新一代模型，我只用了两条。"
+    },
+    {
+      "en": "(00:22:22):\nAnd so that translation from the design intent into working implementation, another anecdote that I like to share with people is the model, because v0 tries to embed all of the best practices of the web, the model output more accessible code than what I wrote. It follows the accessibility guidelines that the web standards consortiums put out better than I did, because it just knows everything. And so those tasks where you can almost model it to a translation task, definitely going away. But knowing how things work under the hood, notice all the ... I'm using specific tokens in this conversation. I'm saying, \"CSS,\" I'm saying, \"Layout.\" I'm naming styles. Knowing those tokens is going to be very important for you because you're going to be able to influence the model and make it follow your intention a lot better.",
+      "zh": "(00:22:22)：\n所以说，从设计意图到可运行实现的这种翻译……我还喜欢跟人分享另一个小故事：因为 v0 试图把 Web 的所有最佳实践都嵌进去，模型输出的代码比我写的更符合无障碍标准。它对 Web 标准组织发布的无障碍指南的遵循程度比我还好，因为它什么都知道。所以那些你几乎可以建模成翻译任务的活儿，肯定是要消失的。但懂得底层是怎么运作的依然重要——注意，我在这段对话里一直在用一些特定的 token。我说\"CSS\"，我说\"布局\"，我在点名具体的样式。掌握这些 token 对你会非常重要，因为这样你才能更好地影响模型，让它更贴合你的意图。"
+    },
+    {
+      "en": "(00:23:22):\nAnd so the TLDR would be knowing how things work, the symbolic systems, and that will mean that you have to probably go into each subject with less depth. I have engineers at Vercel that know every single CSS property by heart. They know when they became available in a certain web browser, they've been tracking this specification. It's almost like you're an encyclopedia of knowledge of each CSS property. You probably won't need that in the future, and probably that's good, because you'll free up your mind for more ambitious things.",
+      "zh": "(00:23:22)：\n所以一句话总结就是：要懂事物如何运作，懂那些符号系统；而这意味着你在每个具体领域可能不需要钻那么深了。我在 Vercel 有些工程师能把每一条 CSS 属性都背下来。他们知道每条属性是从哪个版本的哪个浏览器开始支持的，一直在追踪这份规范。你简直就是一部 CSS 属性的百科全書。未来你大概不需要这样了，而这多半是好事，因为你能把脑子腾出来，去做更有野心的事情。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:23:59):\nNo, that's fascinating. So what I'm hearing is a skill that will continue to be valuable in the future, but I want to push on this a little bit, no matter how far AI gets, is understanding conceptually how software works, end-to-end-",
+      "zh": "Lenny Rachitsky (00:23:59)：\n不，这太有意思了。所以我听到的是：有一项技能在未来依然会很有价值——不管 AI 发展到什么程度——那就是从概念上理解软件是如何端到端运作的——"
+    },
+    {
+      "en": "Guillermo Rauch (00:24:14):\nYes. Absolutely.",
+      "zh": "Guillermo Rauch (00:24:14)：\n是的，完全同意。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:24:14):\n... systems, databases, CSS is a thing. So I don't know if you have kids, whether you have kids or not, just say they were trying to decide, \"What should I learn to be, to thrive in this future?\" Well, how would you summarize it? How far? Should they get into software engineering?",
+      "zh": "Lenny Rachitsky (00:24:14)：\n……系统、数据库、CSS 这些东西。我不知道你有没有孩子，不管有没有，就假设他们正在纠结：\"我该学点什么，才能在这个未来里过得好？\"你会怎么总结？要学到多深？他们该不该进入软件工程这一行？"
+    },
+    {
+      "en": "Guillermo Rauch (00:24:31):\nGreat question, because I have five kids, and I've already enrolled them in this school of G, myself, in the sense that I'm already guiding them towards the things I think are going to be very useful to them. So understanding how things work needs, I think the ability to understand the fundamental logic behind things, incredibly valuable. So I push them really hard on math. \"If you don't know math really well, you're out of my house.\" Just kidding. But it's a fundamental skill that I want them to know. Eloquence. I joke sometimes. Have you heard a meme of word cells versus-",
+      "zh": "Guillermo Rauch (00:24:31)：\n好问题，因为我有五个孩子，而且我已经把他们送进了我自己这所\"G 学校\"——意思是我已经在引导他们去做那些我认为对他们将来非常有用的事。懂得事物如何运作，我认为理解事物背后的底层逻辑的能力，极其宝贵。所以我在数学上逼他们逼得很紧。\"你要是数学学不好，就别进我家门。\"开玩笑的。但这是一项我希望他们掌握的基本功。还有表达能力。我有时候会开玩笑，你听过那个\"word cell（文字细胞）对抗……\"的梗吗——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:25:13):\nYeah- [inaudible 00:25:13]",
+      "zh": "Lenny Rachitsky (00:25:13)：\n听过——[听不清 00:25:13]"
+    },
+    {
+      "en": "Guillermo Rauch (00:25:13):\n... shape rotators?",
+      "zh": "Guillermo Rauch (00:25:13):\n……\"形状旋转者\"（shape rotators）？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:25:14):\nYeah.",
+      "zh": "Lenny Rachitsky (00:25:14):\n对。"
+    },
+    {
+      "en": "Guillermo Rauch (00:25:14):\nSo a shape rotator is someone that only has a math brain. You could argue the kings and queens of Silicon Valley have been the shape rotators, because those have been the jobs that have historically commanded the most status, respect, net worth, whatever. And then there's the word cells, which is communicating, more of the liberal arts. There's also the funny and awesome slide of Apple saying that they're at the intersection of liberal arts and technology. I've always had immense amounts of respect for both sides of the brain, so to speak. But I think developing great eloquence, and knowing and memorizing those tokens that I talked about, knowing how to refer to things in that global mental map of symbolic systems will be highly valuable. And we have some tools to help people prompt better, but prompt enhancement and embellishment cannot replace thinking and cannot replace your own creativity that you want to infuse into the world.",
+      "zh": "Guillermo Rauch (00:25:14):\n所谓 shape rotator，指的是只有数学脑的人。你可以说，硅谷的国王和王后一直是这些 shape rotators，因为历史上正是这类工作能带来最高的地位、尊重和身家，诸如此类。另一类人叫 word cells（词语细胞），擅长沟通，更偏文科。苹果有张既有趣又精彩的幻灯片，说他们站在人文与科技的交叉口，这也很有意思。可以说，我一直对大脑的这两侧都抱有极大的敬意。但我认为，练就出色的表达能力，掌握并记住我前面说的那些 token，知道如何在那张由符号系统构成的全球心智地图中指称事物，将会非常有价值。我们有一些工具能帮人把 prompt 写得更好，但 prompt 的增强和修饰替代不了思考，也替代不了你想注入这个世界的那份属于你自己的创造力。"
+    },
+    {
+      "en": "(00:26:18):\nSo one of the things that v0 does is it tries and it succeeds, I think, at creating very nice designs out of the box. We try to infuse what we've learned about what do people think is typically good web design? We've influenced the model in that direction. But still we also don't want the whole internet to look the same way. So your ability to steer the model with your words into those references, into those inspirations, is going to be very important.",
+      "zh": "(00:26:18):\nv0 做的一件事，是开箱即用地生成相当漂亮的设计——我觉得它做到了。我们试着把自己总结的经验注入进去：人们通常认为什么样的网页设计才算好？我们朝这个方向去影响模型。但我们也不希望整个互联网长得一模一样。所以，你能否用自己的语言把模型引向那些参照、那些灵感，会变得非常重要。"
+    },
+    {
+      "en": "(00:26:49):\nI actually have an amazing anecdote. We hosted a design demo night at the Vercel HQ in San Francisco last night. And we were showing off how Vercel uses v0 to build v0 and to build Vercel. And one of our designers showed this amazing animation that he built, actually two amazing animations that he built. And in one of them it was this amazing triangle that had an animation that I didn't think was possible to make, in that it was all built with v0. And he used the word turbulence to describe the effect that he wanted.",
+      "zh": "(00:26:49):\n我正好有个特别棒的例子。昨晚我们在旧金山的 Vercel 总部办了一场设计 demo 之夜，展示 Vercel 如何用 v0 来构建 v0、构建 Vercel。我们的一位设计师展示了他做的一个惊艳动画——其实是两个。其中一个是极其漂亮的三角形，那个动画效果我原本以为不可能做出来，而它完全是用 v0 生成的。他用来描述自己想要的那种效果的词，是 turbulence（湍流）。"
+    },
+    {
+      "en": "(00:27:30):\nSo I just want to call out that to people because the difference between knowing that word and not knowing it is getting that style into that beautiful triangle that he created that was interactive, and it's probably going to end up in some landing page soon that you're going to visit on vercel.com. And so developing eloquence and your linguistic ability I think is going to be very important. So I love my kids to know that. And I think that idea of sharing things, and putting yourself out there, and broadcasting to the world, so another thing that I do is I take my kids to hackathons, which just went to an awesome hackathon at University of San Francisco, USF. It was called the BLOOM Hackathon. And I took two of my kids and I wanted them to watch how people presented their ideas and we had a lot of fun. We also ate waffles and grilled sandwiches, which is a bonus.",
+      "zh": "(00:27:30):\n我之所以要特别提这一点，是因为知不知道这个词，差别就在于：他能不能把那种风格做进那个漂亮的、可交互的三角形里。而这个三角形很可能很快就会出现在你访问 vercel.com 时看到的某个落地页上。所以我认为，培养表达能力和语言能力会非常重要。我希望我的孩子们明白这一点。还有分享、把自己展示出来、向世界发声这件事——我做的另一件事，就是带孩子去参加黑客松。我们刚去了旧金山大学（USF）一场很棒的黑客松，叫 BLOOM Hackathon。我带了两个孩子去，想让他们看看别人是怎么 presentation 自己的想法的，我们玩得很开心。还吃了华夫饼和烤三明治，算是额外福利。"
+    },
+    {
+      "en": "(00:28:29):\nSo presenting and putting yourself out there. I mentioned in the beginning of the podcast when we were chatting, I've learned so much from you and your guests because you put out all these awesome little posts on X in these videos and these snippets of your interviews. And so the ability to present what you've built and put yourself out there, incredibly important skill in the future. Especially in a world where the marginal cost of producing software and new things are going down, you need to build an audience, you need to know how to talk to people, you need to build your own signature brand and style. And so maybe they're a little too young for that one, but I guess taking them into hackathons probably back, is influencing their neural networks or pre-training data for the future.",
+      "zh": "(00:28:29):\n所以说，做展示、把自己亮出来。播客开头我们聊天时我提到过，我从你和你的嘉宾身上学到了很多，因为你在 X 上发了那么多精彩的小帖子，还有那些视频、访谈片段。所以，把你做出来的东西讲清楚、把自己展示出去，是未来极其重要的一项技能。尤其是在一个生产软件、创造新事物的边际成本不断下降的世界里，你需要建立自己的受众，需要懂得怎么跟人沟通，需要打造属于自己的标志性品牌与风格。也许他们还太小，理解不了这一条，但我想，带他们去黑客松，大概是在影响他们的神经网络，或者说在为未来准备预训练数据。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:29:19):\nI love it. They're going to tell their friends, \"My dad took me to a hackathon.\" \"What's that?\" So are you encouraging to learn to code? Because it's interesting you mentioned-",
+      "zh": "Lenny Rachitsky (00:29:19):\n我太喜欢了。他们会跟朋友说：\"我爸带我去了一场黑客松。\"\"那是啥？\"那你会鼓励他们学编程吗？因为你刚才提到的这些挺有意思——"
+    },
+    {
+      "en": "Guillermo Rauch (00:29:29):\nYes.",
+      "zh": "Guillermo Rauch (00:29:29):\n会。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:29:29):\n... math, eloquence, presenting, and then, okay, so also learn to code.",
+      "zh": "Lenny Rachitsky (00:29:29):\n……数学、表达能力、做展示，然后，好吧，还要学编程。"
+    },
+    {
+      "en": "Guillermo Rauch (00:29:32):\nYeah, I think again, learning how to prompt, learning how to code. With v0, we show you the code when we build things. So if you can build that mapping of maybe not learning how to code necessarily as an abstraction, if you do have a knack for it, I'm a big believer also that my five kids have super diverse personalities and inclinations, and I don't want to be pushing for something that they wouldn't want to do or whatever. And so learning to code in the abstract might be good for some people, but it may not be the fun thing to do for other people. And so what I would recommend is try to understand how things work. So if you prompt v0 or any other tool and it generates some code, try to build an understanding of what that does at a high level. It's like actually maybe an extension even of eloquence.",
+      "zh": "Guillermo Rauch (00:29:32):\n是的，我还是那句话：学会怎么写 prompt，学会编程。用 v0 构建东西时，我们会把代码展示给你看。所以，如果你能建立起这种映射关系——倒不一定要把编程当成一门抽象学问去学，前提是你确实有这方面的天赋。我也很坚信一点：我五个孩子的性格和倾向差异极大，我不想逼他们去做自己不愿意做的事。所以，抽象地学编程可能对某些人是好事，但对另一些人来说未必有趣。我的建议是：试着理解事物是怎么运转的。如果你给 v0 或别的工具写 prompt，它生成了一些代码，那就试着从高层面理解这段代码在做什么。这其实甚至可以算是表达能力的一种延伸。"
+    },
+    {
+      "en": "(00:30:32):\nOne of the bets that I made early on with Vercel that really paid off is Vercel, maybe as a metaphor is like AWS in easy mode for a lot of people. We have a very large user base of people that would have otherwise not have been able to configure all of the ins and outs of the cloud, but do want the scale, flexibility, speed, et cetera. They want to create very high quality products and services. So I like to give the Super Bowl example because one of our customers, Ramp, had a 43X increase in traffic when their ad went live. The engineer that worked on that only needed to learn Next.js. Then they pushed their code to Vercel and now they can reach an audience of a hundred million people without a blip, a hundred percent uptime.",
+      "zh": "(00:30:32):\n我很早在 Vercel 下的一个赌注，后来回报巨大：对很多人来说，Vercel 打个比方就像是\"简单模式\"的 AWS。我们有非常庞大的用户群，这些人本来没能力把云上的各种细节配置明白，但他们确实想要规模、灵活性、速度等等，想做出高质量的产品和服务。我喜欢举超级碗的例子：我们的客户之一 Ramp，在广告播出的那一刻流量涨了 43 倍。负责这件事的工程师只需要学会 Next.js，然后把代码推到 Vercel，就能毫无波澜地服务一亿人的 audience，可用性 100%。"
+    },
+    {
+      "en": "(00:31:24):\nThat superpower comes from, we made it as easy as possible to get started, and the language that we choose is actually very relevant in this story. JavaScript, in my mind, has always been almost like the English of programming languages. It's a language that, if you learn it, you reach billions of devices. So it's not a coincidence that when you ask ChatGPT, or Anthropic, or Gemini to build you web app, it uses these tools. It uses JavaScript, it uses React. It's become the lingua franca of building products on the web. So I would say to my kids, \"Look, if you do want to go deeper into programming, start learning there.\" You can reach huge numbers of people. If you have a passion, I would say there's going to be a fundamental engineering skill that's going to be useful for decades or centuries to come, which is creating foundational infrastructure.",
+      "zh": "(00:31:24):\n这种超能力来自于：我们把上手门槛降到了尽可能低。而我们选择的语言，在这个故事里其实非常关键。在我看来，JavaScript 一直像是编程语言里的英语——只要你学会它，就能触达数十亿台设备。所以，当你让 ChatGPT、Anthropic 或 Gemini 帮你写一个 Web 应用时，它们用的就是这些工具，用 JavaScript、用 React，这绝非巧合。它已经成了在 Web 上构建产品的通用语（lingua franca）。所以我会对我的孩子说：\"如果你真想深入编程，就从这里开始学。\"你能触达海量的人。如果你有热情，我会说有一项基础工程技能在未来几十年甚至几百年里都会有用，那就是构建底层基础设施。"
+    },
+    {
+      "en": "(00:32:26):\nThink about LLMs in terms of, they're like Oracles that can go and write software for you, but there's a limit to how much software they can write. There's context windows, there is time and computational constraints. So it's very hard for an agent today to go and say, \"I'm going to write a cloud from scratch. I'm going to write all the foundational services. I'm going to write the framework from scratch. I'm going to write the compiler.\" No, the LM is orchestrating those tools and infrastructure. It's not writing the compiler from scratch. Otherwise, you get into the Newton thing, in order to create an Apple, you have to create the entire underlying universe. No, the elements are interoperating with the universe as it exists. And so the engineers that learn foundational infrastructure are probably going to be extremely empowered still, for years to come.",
+      "zh": "(00:32:26):\n可以这样理解 LLM：它们像是能替你去写软件的\"神谕\"（Oracle），但它们能写多少软件是有上限的。有上下文窗口的限制，有时间和算力的约束。所以今天的 agent 很难说：\"我要从零写一朵云出来，我要把所有基础服务都写一遍，我要从零写框架，我要写编译器。\"不，LLM 是在编排这些工具和基础设施，而不是从零重写编译器。否则你就掉进牛顿那个问题了：为了造出一个苹果，你得先造出整个底层宇宙。不是这样的，这些元素是在既有宇宙中彼此协作。所以，那些掌握了底层基础设施的工程师，在未来很多年里恐怕依然会被极大地赋能。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:33:23):\nThere's a world where you could argue ChatGPT will build the next version of ChatGPT. What I'm hearing from you is that's a long ways away, if ever.",
+      "zh": "Lenny Rachitsky (00:33:23):\n有一种可能的世界里，你可以说 ChatGPT 会造出下一版的 ChatGPT。而我从你这儿听到的是：那还很遥远，甚至未必会发生。"
+    },
+    {
+      "en": "Guillermo Rauch (00:33:30):\nAbsolutely. This is why the common, the running joke is that all of these companies have, you go to their careers page. It's like-",
+      "zh": "Guillermo Rauch (00:33:30):\n完全同意。这也是为什么有个流传的段子：所有这些公司，你打开它们的招聘页面，满屏都是——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:33:40):\nEngineers.",
+      "zh": "Lenny Rachitsky (00:33:40):\n工程师。"
+    },
+    {
+      "en": "Guillermo Rauch (00:33:41):\n... \"Engineer, engineer, engineer.\" The counterpoint of that is that at Vercel had, we have 150 engineers that can write code and 600 total headcount. Now we have 600 engineers. Some of the best things that I've seen created with v0 have not come from our engineering team. They've come from the marketing team, they've come from the sales team, they've come from the product management team. The product management team is fascinating, because now they're actually building the product. So last night I saw how we've specced out in v0, think of it as like a live PRD, we've specced out how the new functionality for deploying a v0 to Vercel is going to work.",
+      "zh": "Guillermo Rauch (00:33:41):\n……\"工程师、工程师、工程师\"。与之相对的一面是，Vercel 有 150 名会写代码的工程师，总人数 600。而现在，我们有了 600 名工程师。我用 v0 见过的最出色的一些作品，并不是出自我们的工程团队，而是来自市场团队、销售团队、产品管理团队。产品管理团队尤其有意思，因为他们现在是真的在构建产品了。昨晚我就看到，我们在 v0 里把规格写了出来——你可以把它理解成一份\"活的 PRD\"——写清楚了\"把 v0 部署到 Vercel\"这个新功能该怎么运作。"
+    },
+    {
+      "en": "(00:34:26):\nThe amount of detail that was contained in that v0, I mean, we're all just saying, \"Well, just ship it. There's nothing else to discuss.\" It was animated, it was interactive. We were demonstrating the error state, the success state, the slow stream state. So it really empowers product builders not only with technical skills, I think that does a disservice to the tool. It empowers them to explore and augment their thinking with a lot of things that perhaps they wouldn't have considered otherwise, a lot of states of the product they wouldn't have considered otherwise.",
+      "zh": "(00:34:26):\n那个 v0 里包含的细节之多，我们所有人都只会说：\"直接发布吧，没什么可讨论的了。\"它有动画，有交互，还演示了错误状态、成功状态、慢速流式加载状态。所以它真正赋能产品构建者的，不只是技术能力——我觉得只强调技术反而是低估了这个工具。它让这些人能够去探索、去拓展自己的思路，考虑到很多原本可能压根不会想到的东西，很多原本不会考虑到的产品状态。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:35:05):\nThe name v0 implies the product is for prototypes for the first attempt at stuff. And that's definitely where all these tools are finding product market fit prototypes, PMs showing a thing working versus just design. Do you expect v0 and other tools to get to a place where you can build salesforce.com and scale it to billions of dollars? Do you-",
+      "zh": "Lenny Rachitsky (00:35:05):\nv0 这个名字暗示它是用来做原型的，是做事的第一版尝试。而这些工具目前找到 PMF（产品市场契合）的地方确实就是原型：产品经理拿一个能跑的东西出来展示，而不只是设计稿。你觉得 v0 和其他这类工具，有没有可能发展到你能用它做出 salesforce.com、并把它做到几十亿美元规模的程度？你——"
+    },
+    {
+      "en": "Guillermo Rauch (00:35:05):\nAbsolutely.",
+      "zh": "Guillermo Rauch (00:35:05):\n绝对可以。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:35:27):\nYou do? Okay.",
+      "zh": "Lenny Rachitsky (00:35:27):\n你真这么认为？好吧。"
+    },
+    {
+      "en": "Guillermo Rauch (00:35:27):\nWe already have an enterprise customer of v0 that only works with v0. All of their products, all of their features, all of their client communications are v0 native. Two days ago, I just heard anecdotally on X, someone tells me, \"My brother just sold his first website to a client completely built in v0.\" Yesterday at an investor conference, an investor walks up to me and says, \"Two of my friends just got engaged on v0.\" I was like, \"Okay, v0 is a dating app now.\" So the engagement website, the proposal, the wedding, it's all v0 native.",
+      "zh": "Guillermo Rauch (00:35:27):\n我们已经有一家 v0 的企业客户，他们只用 v0。他们所有的产品、所有的功能、所有跟客户的沟通材料，全都是 v0 原生的。两天前我在 X 上偶然看到有人跟我说：\"我弟弟刚把第一个网站卖给客户，完全是用 v0 做的。\"昨天在一个投资人会议上，一位投资人走过来对我说：\"我有两个朋友刚在 v0 上订婚了。\"我当时想：\"行吧，v0 现在是个约会应用了。\"所以说，订婚网站、求婚、婚礼，全是 v0 原生的。"
+    },
+    {
+      "en": "(00:36:07):\nSo because we've integrated v0, the Vercel infrastructure, we can do that whole story that I just told you of like, \"I have a website to build and I can get it in front of a hundred million people.\" We can enable that for everybody now. And so the end-to-end full stack, v0 native, and built on this awesome fluid serverless infrastructure that scales to billions of people, all just from prompts, or screenshots, or just copying and pasting your PRDs into the tool.",
+      "zh": "(00:36:07):\n因为我们已经把 v0 和 Vercel 的基础设施打通了，所以我刚才讲的那整个故事——\"我要做一个网站，而且能让一亿人看到它\"——我们现在可以为所有人实现。端到端的全栈、v0 原生，跑在这套出色的 fluid serverless 基础设施上，能扩展到数十亿人的规模，而这一切只需要提示词、截图，或者把你的 PRD 复制粘贴进工具里。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:36:42):\nLet's help people be successful with v0. And then let's also do a demo. But before we get there, let me ask you this. Imagine you could magically sit next to someone who's about to use v0 for the first time and whisper a tip in their ear to be successful with v0. What would a couple tips be?",
+      "zh": "Lenny Rachitsky (00:36:42):\n我们来帮大家把 v0 用好，然后再做个演示。不过在那之前，我先问你一个问题。假设你有魔法，能坐在一个即将第一次使用 v0 的人旁边，在他耳边悄悄说一句让他用好 v0 的诀窍。你会说哪几条？"
+    },
+    {
+      "en": "Guillermo Rauch (00:36:59):\nNumber one is you can be as ambitious as you want in terms of what you ask the tool. If you can steer the tool towards some kind of inspiration that you have, you're always going to get better results. If you don't have ideas on what to build or what to prompt, I would recommend using the v0 community so that you can find something to fork to get started. I would say in some ways, if you have technical skills, this one is interesting, have some suspension of disbelief. It humbled me, I was saying about accessibility. So be open-minded about whether the tool actually knows some things that you might not know, and so focus more on the product description, focus more on what do you want the end user to experience? What do you want the product to do? And try to be open-minded about how well the tool can implement it. Those would be my main wants.",
+      "zh": "Guillermo Rauch (00:36:59):\n第一条是，你对这个工具提的要求可以有多大胆就多大胆。如果你能把工具引向你心里的某种灵感参照，结果总会更好。如果你不知道该做什么、该写什么提示词，我建议去逛 v0 社区，找个东西 fork 过来作为起点。还有一点挺有意思：如果你有技术背景，请适度放下你的怀疑。这件事让我自己都很谦卑，我之前还在讲无障碍访问的事。所以要保持开放心态，想想这个工具是不是真的知道一些你不知道的东西；把精力更多放在产品描述上，放在你希望最终用户获得什么体验上，放在你希望这个产品做什么上。至于工具能把它实现得多好，不妨抱着开放的心态去看。这些是我主要的几点建议。"
+    },
+    {
+      "en": "(00:38:04):\nYou also have to have a sense of iteration, I guess. Think of it this way, if you were working with a design firm or an agency that you've hired, you will go back and forth and say, \"Try something else.\" If you were coaching an engineer that's getting stuck in something, you would say, \"Try something else.\" It's amazing how many times I've gotten unstuck in v0 by just saying, \"Just try something else.\"",
+      "zh": "(00:38:04):\n我想你还得有迭代的意识。这么理解吧：如果你是在跟一家设计公司或者你雇的代理机构合作，你会来回沟通，说\"换个思路试试\"。如果你在指导一个卡住了的工程师，你也会说\"换个思路试试\"。神奇的是，我在 v0 里卡住的时候，有多少次仅仅靠一句\"换个别的试试\"就解开了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:38:35):\nJust saying that as the prompt, not even giving direct-",
+      "zh": "Lenny Rachitsky (00:38:35):\n就把这句话当提示词发过去，连具体方向都不给——"
+    },
+    {
+      "en": "Guillermo Rauch (00:38:37):\nJust saying that. I mean, the chat is like-",
+      "zh": "Guillermo Rauch (00:38:37):\n就说这一句。我是说，那个对话就像——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:38:37):\nWow.",
+      "zh": "Lenny Rachitsky (00:38:37):\n哇。"
+    },
+    {
+      "en": "Guillermo Rauch (00:38:43):\n\"v0, we need to have ... \" It's like, \"Yeah.\" Like you have a one-on-one performance review with a tool. \"Hey, way to talk, try something else. What you're doing so far is not working. And it's amazing.\" One fitness function that I'm keeping in my head is I really want to find the thing that it cannot build with v0. So as part of the v0 community, I have my own profile. We'll share the link with people. You can see six or seven things that I've built that I consider to be pretty impressive. So for example, I was flying from Tokyo to San Francisco. The internet was horrible. What I like to do during flights is I like to monitor our own flight while I'm on the flight. So I open Flightradar or whatever, and I was extremely bored as well.",
+      "zh": "Guillermo Rauch (00:38:43):\n\"v0，我们需要……\"它就回一句\"好的\"。就像你在跟一个工具做一对一的绩效面谈：\"嘿，说话方式不错，但换个思路试试。你到目前为止做的这些不行。\"效果惊人。我心里一直存着一个 fitness function（适应度函数）：我特别想找出 v0 做不出来的东西。所以在 v0 社区里我有自己的主页，我们会把链接分享给大家。你可以看到我做的六七样东西，我自己觉得相当惊艳。举个例子，有一次我从东京飞旧金山，机上网络烂得不行。我在飞机上喜欢干的一件事，就是一边飞一边盯着自己这趟航班。所以我会打开 Flightradar 之类的网站，而且当时我也无聊到了极点。"
+    },
+    {
+      "en": "(00:39:32):\nAnd I noticed that Flightradar, I don't know which one it was, Flightradar, there's like four or five of them. They were very bloated. They had ads. They were not what I wanted the flight radar to look like. So I built my own during the flight with the worst internet connection that you could imagine in the world, integrated into a flight data API called Edge Aviation. So this is what I told v0, \"You're going to build the best flight radar on the planet.\" I wasn't prescriptive at how, so it used a tool called Mapbox and a JavaScript library called Leaflet. I didn't tell him that, or her, I don't know, v0, what it is. And subsequently, once we cooked on the design, which looks, I would say beautiful, I then got more ambitious and I said, \"All right, let's make it real now.\"",
+      "zh": "(00:39:32):\n我发现 Flightradar——我不记得具体是哪一家了，这类航班雷达网站有四五个——它们都非常臃肿，还带广告，完全不是我想要的航班雷达该有的样子。于是我就在飞机上，用你能想象到的全世界最烂的网络连接，自己做了一个，接入了一个叫 Edge Aviation 的航班数据 API。我当时对 v0 说的是：\"你要做出地球上最好的航班雷达。\"我没有规定它怎么做，结果它用了一个叫 Mapbox 的工具和一个叫 Leaflet 的 JavaScript 库。这些我可没告诉它——他，或者她，我也不知道 v0 到底算什么。后来我们把设计打磨好了，我觉得挺漂亮的，接着我就更大胆了，我说：\"好，现在我们把它做成真的。\""
+    },
+    {
+      "en": "(00:40:30):\nAnd by the way, that's actually how I would work. So it's how I like to work. I like to work experience first, and that's also how Vercel was built. \"Let's start with the front end. Let's start with the planes on the screen.\" And by the way, there's a lot of subtleties, here. For example, there's so many flights going on at any given time that there's just too many. So I had to work with v0 on improving performance. And once again, I wasn't prescriptive. I just said, \"We have a lot of flights, chief. Let's- \"",
+      "zh": "(00:40:30):\n顺便说一句，这其实就是我做事的方式，我喜欢的方式：先做体验。Vercel 也是这么做出来的。\"先从前端开始，先把屏幕上的飞机搞出来。\"顺便说，这里有很多微妙的细节。比如同一时刻在飞的航班实在太多了，多到不行。所以我得跟 v0 一起优化性能。同样，我没有规定具体做法，我只是说：\"咱们航班太多了，老大。我们——\""
+    },
+    {
+      "en": "Lenny Rachitsky (00:41:02):\nDid you say, \"Chief?\"",
+      "zh": "Lenny Rachitsky (00:41:02):\n你真叫它\"老大\"？"
+    },
+    {
+      "en": "Guillermo Rauch (00:41:03):\nYeah, I do say that a lot. And this is, I think when I shared it on X, it blew a lot of engineers' minds, because it created a canvas-based, canvas is the sort of underlying rendering surface that very sophisticated products use like Figma. And it created this awesome overlay on top of the map that can render tens of thousands of flights at any given time. And then I told it, \"Let's make it a full stack application. Okay, plug into the flights' API.\" So that's an example of we cooked and there was no limit. And so I'm always in the lookout. The service that I'm providing to the v0 community is I'm part of the team that is really trying to break this and say, \"Can it not build something?\" And even when it does build it, we're very obsessed with quality and performance. It has to be real. That's our commitment to our users.",
+      "zh": "Guillermo Rauch (00:41:03):\n是啊，我经常这么说。我把这个分享到 X 上的时候，我觉得震撼了不少工程师，因为它做出了一个基于 canvas 的方案——canvas 就是 Figma 这类非常复杂的产品所使用的底层渲染画布——它在地图之上创建了一个很棒的叠加层，能在任意时刻渲染数万架航班。然后我又对它说：\"我们把它做成全栈应用吧，好，接上航班 API。\"这就是一个我们一起打磨、而且毫无上限的例子。所以我一直在留意。我为 v0 社区提供的服务，就是我属于那个真心想把它玩坏、追问\"有什么是它做不出来的吗\"的团队。而且即便它做出来了，我们对质量和性能也非常执着。它必须是真的能用。这是我们对用户的承诺。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:42:00):\nAnd how much did this cost, how much time does this take to make something like this?",
+      "zh": "Lenny Rachitsky (00:42:00):\n那这花了多少钱、多少时间，做出这样一个东西？"
+    },
+    {
+      "en": "Guillermo Rauch (00:42:06):\nSo the flight radar example or v0?",
+      "zh": "Guillermo Rauch (00:42:06):\n你是说航班雷达那个例子，还是 v0？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:42:08):\nYeah, the flight radar example specifically just like very-",
+      "zh": "Lenny Rachitsky (00:42:08):\n对，就具体说航班雷达那个例子，很——"
+    },
+    {
+      "en": "Guillermo Rauch (00:42:11):\nI mean, that one probably took less than two hours-",
+      "zh": "Guillermo Rauch (00:42:11):\n我是说，那个大概不到两小时——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:42:11):\nLess than two hours?",
+      "zh": "Lenny Rachitsky (00:42:11):\n不到两小时？"
+    },
+    {
+      "en": "Guillermo Rauch (00:42:13):\n... with the worst internet.",
+      "zh": "Guillermo Rauch (00:42:13):\n……还是用最烂的网络。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:42:14):\nYeah, what-",
+      "zh": "Lenny Rachitsky (00:42:14):\n是啊，什么——"
+    },
+    {
+      "en": "Guillermo Rauch (00:42:15):\nSorry, Japan Airlines, I love you, but you give me a hard time.",
+      "zh": "Guillermo Rauch (00:42:15):\n抱歉啊，日本航空，我爱你，但你真是让我够难受的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:42:18):\nAnd what did that cost? Like 10 bucks? What would you estimate?",
+      "zh": "Lenny Rachitsky (00:42:18):\n那花了多少钱？十美元左右？你估计呢？"
+    },
+    {
+      "en": "Guillermo Rauch (00:42:24):\nI mean, I pay for the $20 v0 subscription.",
+      "zh": "Guillermo Rauch (00:42:24):\n我是说，我付的是 20 美元的 v0 订阅费。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:42:25):\n20 bucks, okay, for a month. So it's like a month, but you used it for two hours, 20 bucks.",
+      "zh": "Lenny Rachitsky (00:42:25):\n20 美元，好，一个月。所以算是一个月的钱，但你只用了两小时，20 美元。"
+    },
+    {
+      "en": "Guillermo Rauch (00:42:31):\nYeah.",
+      "zh": "Guillermo Rauch (00:42:31):\n对。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:42:31):\nIf you had engineers building this, how much do you think that would cost? How long do you think that would take?",
+      "zh": "Lenny Rachitsky (00:42:31):\n如果换成工程师来做这个，你觉得要花多少钱？要多长时间？"
+    },
+    {
+      "en": "Guillermo Rauch (00:42:36):\nI mean, weeks, easily. Easily.",
+      "zh": "Guillermo Rauch (00:42:36):\n我是说，好几周，轻轻松松就好几周。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:42:40):\nAnd that's like tens of thousands of dollars.",
+      "zh": "Lenny Rachitsky (00:42:40):\n那就是好几万美元了。"
+    },
+    {
+      "en": "Guillermo Rauch (00:42:42):\nMaybe the most cracked engineer at Vercel could knock it out in ... without using any AI, could knock it out in a couple days. But then what about the design? What about me? Because I'm the bottleneck, not the engineer. And this is what's amazing about this collaboration because I'm providing the product guidance. I'm saying, \"Draw a dashed line between the ... \" And by the way, v0 just blew my mind so hard. I said, \"Draw a dashed line between the two destination airports.\" And v0 said, \"Well, I have to account for the spherical, or what is it, it's a pseudosphere, for the curvature of the earth.\" It's like, \"Okay, v0, super genius, whatever.\" And so that's what I mentioned about how you can go back and forth. It's like a product copilot, it's like an all-knowing being.",
+      "zh": "Guillermo Rauch (00:42:42):\nVercel 最厉害的那个工程师，不用任何 AI，大概几天就能把它做出来。但设计怎么办？我怎么办？因为瓶颈是我，不是工程师。这正是这种协作方式了不起的地方：我来提供产品层面的指引。我说：\"在这两个……之间画一条虚线。\"顺便说一句，v0 真的把我震住了。我说：\"在两个目的地机场之间画一条虚线。\"v0 说：\"那我得考虑球面——或者说那叫什么来着，伪球面——得考虑地球的曲率。\"我当时就想：\"行吧 v0，超级天才，随你。\"这就是我说的可以来回反复打磨的意思。它像一个产品副驾，像一个无所不知的存在。"
+    },
+    {
+      "en": "(00:43:40):\nOne of our users yesterday submitted feedback to the tool and it was positive feedback. They were very happy, what they were saying, \"v0 is a super genius five-year old PhD with ADHD.\" So you still have to, I'm not going to oversell this like, \"It knows everything about everything. It gives everything perfect,\" of course. But it has these sparks of brilliance. Really, truly, I think, I've been a big believer that AGI undersells what we are collectively building because we already have, all of this sparks of super intelligence. I don't believe that v0 is an AGI if it knows everything about how to draw a dashed line according to the curvature of the earth and this high-performance map of airplanes. That's just superhuman. And yeah, it's a joy to use.",
+      "zh": "(00:43:40):\n昨天我们有位用户给这个工具提交了反馈，是正面反馈。他非常满意，他说的是：\"v0 是一个患有多动症的五岁博士超级天才。\"所以你还是得……我不会把它吹成\"它对什么都了如指掌，给出的东西样样完美\"，当然不是。但它确实会时不时迸发出 brilliance。说真的，我一直坚信 AGI 这个词低估了我们正在共同构建的东西，因为我们已经拥有了这么多超级智能的火花。我不认为 v0 是 AGI——如果它连怎么按地球曲率、在这张高性能飞机地图上画一条虚线都懂，那就已经是超越人类了。而且，用起来真的很享受。"
+    },
+    {
+      "en": "MUSIC (00:44:39):\n(instrumental music)",
+      "zh": "MUSIC (00:44:39):\n（器乐）"
+    },
+    {
+      "en": "Lenny Rachitsky (00:44:40):\nToday's episode is brought to you by LinkedIn ads. One of the hardest and also most important parts of B2B marketing is reaching the right people. I'm constantly getting ads for products that I will never buy. And I almost feel sorry for the money that these companies are spending, pitching me on their spend management software or some kind of cybersecurity solution that my one-man business just does not need. When you're ready to reach the right professionals use LinkedIn ads. LinkedIn has grown to a network of over one billion professionals, including 130 million decision makers. And that's where it stands apart from other ad platforms. You can target your ad buyers by job title, industry, company, role, seniority, skills, even company revenue, all the professionals that you need to reach in one place. Stop wasting budget on the wrong audience and start targeting the right professionals only on LinkedIn ads. LinkedIn will even give you $100 credit on your next campaign so that you can try it for yourself. Just go to linkedin.com/podlenny, that's linkedin.com/podlenny. Terms and conditions apply only on LinkedIn ads.",
+      "zh": "Lenny Rachitsky (00:44:40):\n本期节目由 LinkedIn 广告赞助。B2B 营销中最难、同时也最重要的一环，就是触达对的人。我总是收到那些我永远不可能买的产品的广告。我几乎替这些公司花的钱感到心疼——他们向我推销支出管理软件，或者某种网络安全方案，而我这个一人公司根本用不上。当你准备好触达对的职场人群时，就用 LinkedIn 广告。LinkedIn 已经发展成一个超过十亿职场人的网络，其中包括 1.3 亿决策者。这正是它区别于其他广告平台的地方。你可以按职位头衔、行业、公司、职能、职级、技能，甚至公司营收来定向你的广告受众，所有你需要触达的职场人都在同一个地方。别再把预算浪费在错误的受众身上，只在 LinkedIn 广告上精准触达对的职场人。LinkedIn 还会给你下一次投放 100 美元的抵扣额度，让你亲自试一试。访问 linkedin.com/podlenny，也就是 linkedin.com/podlenny。须遵守相关条款与条件，仅限 LinkedIn 广告。"
+    },
+    {
+      "en": "(00:45:48):\nAs you talk, it's interesting, the way I'm thinking about this now, there's almost like three core skills in building apps with AI. There's figuring out what to build, there's making it look good, like design, and then there's getting it unstuck.",
+      "zh": "(00:45:48):\n听你这么讲，很有意思，我现在是这么想的：用 AI 做应用，差不多有三项核心技能。一是想清楚要做什么，二是让它好看，也就是设计，三是让它从卡住的状态里脱身。"
+    },
+    {
+      "en": "Guillermo Rauch (00:46:02):\nYeah,",
+      "zh": "Guillermo Rauch (00:46:02):\n对。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:46:03):\nAnd it's interesting how these are going to move.",
+      "zh": "Lenny Rachitsky (00:46:03):\n有意思的是，这几项技能的重心会怎么变化。"
+    },
+    {
+      "en": "Guillermo Rauch (00:46:05):\nAnd coaching.",
+      "zh": "Guillermo Rauch (00:46:05):\n还有引导它。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:46:07):\nCoaching it. Yeah. Or just like, \"Oh, here's the database error. I don't know. It's not figuring it out.\"",
+      "zh": "Lenny Rachitsky (00:46:07):\n引导它。对。或者就是那种：\"喏，这是数据库报错。我也不知道。它自己搞不定。\""
+    },
+    {
+      "en": "Guillermo Rauch (00:46:12):\nYeah.",
+      "zh": "Guillermo Rauch (00:46:12):\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:46:14):\nI guess does that resonate? I've never thought about [inaudible 00:46:16] before.",
+      "zh": "Lenny Rachitsky (00:46:14):\n这么说你觉得有共鸣吗？我以前从没想过 [听不清 00:46:16]。"
+    },
+    {
+      "en": "Guillermo Rauch (00:46:15):\nOh, absolutely. In fact, I'll tell you a little bit of a story of something. So even going way back in time, Next.js builds on React. React was this UI component library that Facebook created, actually with very similar goals. They had so many cracked engineers, and they had to help them collaborate on an enormous product surface. So they invented or at least pioneered, I would say the concept of this component as a unit of reusability, as a building block, as a Lego brick of how you build software. It's no coincidence that LLMs love to work with React components, by the way. And one of the things that always has stood out to me about that model is it basically enables people to scale in how they work together. And one of the key design principles that they embedded into this thing, is they called it escape hatch.",
+      "zh": "Guillermo Rauch (00:46:15):\n哦，完全有共鸣。其实我给你讲个小故事。往回追溯很久，Next.js 是建立在 React 之上的。React 是 Facebook 做的一个 UI 组件库，其实目标非常相似。他们有那么多顶尖工程师，必须帮这些人在一个极其庞大的产品界面上协作。于是他们发明了——或者至少我会说，率先实践了——组件这个概念：把组件当作可复用的单元、当作积木、当作搭建软件的乐高块。顺便说一句，LLM 特别喜欢跟 React 组件打交道，这绝非巧合。这套模式一直让我印象深刻的一点是，它从根本上让人们能够规模化地协作。而他们嵌进这套东西里的一个关键设计原则，叫做\"逃生舱口\"（escape hatch）。"
+    },
+    {
+      "en": "(00:47:17):\nThe API, when when React doesn't perfectly model your problem with its component system, they give you escape hatch. They say, \"Okay, engineer. You are on your own now. There's no guardrails.\" And in fact, one of these escape hatches is called dangerously set inner HTML. They want the developer to know uncharted territory. But they did give people the API. That is a profound systems design engineering principle. And throughout my life, I've always thought about escape hatches.",
+      "zh": "(00:47:17):\n这个 API 的意思是：当 React 的组件系统没法完美地建模你的问题时，他们给你一个逃生舱口。他们说：\"好吧，工程师，接下来靠你自己了，没有护栏了。\"事实上，其中一个逃生舱口就叫 dangerouslySetInnerHTML。他们想让开发者知道，这里是未知领域。但他们确实把这个 API 给了大家。这是一条深刻的系统设计工程原则。而在我的一生中，我一直在思考逃生舱口这件事。"
+    },
+    {
+      "en": "(00:47:54):\nOne amazing escape hatch that v0 has is that you're looking at the code that we're generating with Next.js. You can edit it, you can even have other experts look at it. One thing that one of our demos last night came from this awesome company, Lumalabs. They're creating one of the most amazing video models in the world, and they use v0 and Vercel extensively to build their application, their websites, et cetera. And the design engineer was talking about how he was on a v0 that had 120 or so iterations. So he was knee-deep into the latent space. He was in the matrix. And at one point he got stuck. But you know what he did? He copied and pasted the code that we generated and he gave it to ChatGPT o1 and ChatGPT o1 thought about the solution.",
+      "zh": "(00:47:54):\nv0 有一个很棒的逃生舱口：你能看到我们用 Next.js 生成的代码。你可以编辑它，甚至可以请别的专家来看。昨晚我们的一个演示就来自一家很棒的公司 Lumalabs。他们在打造世界上最出色的视频模型之一，并且大量使用 v0 和 Vercel 来构建他们的应用、网站等等。他们的设计工程师讲到，他有一个 v0 项目已经迭代了大约 120 次。也就是说他已经深入潜空间（latent space）腹地，身处矩阵之中。到某个节点他卡住了。但你知道他怎么做的吗？他把我们生成的代码复制粘贴出来，交给 ChatGPT o1，然后 ChatGPT o1 想出了解决方案。"
+    },
+    {
+      "en": "(00:48:51):\nHonestly, I'd never even thought about this myself. I was so blown away. And it does speak to, I love that your third point of, \"You need to learn a skill of how to get unstuck.\" It's like a profound life lesson. It's just more a generic life advice you need to get. Facebook actually had a principle, \"Don't get blocked. Seek to get unblocked, seek help from other people.\" What's fascinating is that you can seek help from other AIs to get unstuck. And those escape hatches of actually understanding and seeing the code underneath, and even being able to say, \"Okay, now let's use Git. Let's turn this into more of a hybrid project, not just prompts, but also traditional software engineering.\" The fact that that door is open to you is extremely valuable.",
+      "zh": "(00:48:51):\n说实话，我自己都从没想过这一招。我当时太震撼了。这也印证了——我特别喜欢你说的第三点：\"你得学会一项技能，就是怎么让自己脱困。\"这简直是一条深刻的人生道理，是那种更普适的人生建议。Facebook 其实有一条原则：\"不要被卡住。要主动去解除阻塞，去向别人求助。\"有意思的是，你可以向别的 AI 求助来脱困。而这些逃生舱口——真正理解并看到底层代码，甚至可以说：\"好，现在我们用 Git 吧。把它变成一个更混合的项目，不只是提示词，还有传统的软件工程。\"——这扇门对你敞开着，这件事本身就极有价值。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:49:44):\nLet's actually make the super concrete and show people what this actually looks like in v0. So pull up, we'll share screen, and then we'll do a little live demo. We'll keep it brief. I find people are like, \"Okay, I get it.\" But we'll make it fun and brief at the same time. There it is. I see it.",
+      "zh": "Lenny Rachitsky (00:49:44):\n我们干脆把它讲得特别具体，让大家看看在 v0 里到底是什么样。那就打开吧，我们共享屏幕，做一个小小的现场演示。我们会讲得很简短。我发现大家的反应通常是\"行，我懂了\"。但我们还是让它既有趣又简短。出来了，我看到了。"
+    },
+    {
+      "en": "Guillermo Rauch (00:49:59):\nBeautiful. Okay.",
+      "zh": "Guillermo Rauch (00:49:59):\n漂亮。好。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:50:00):\nHow can I help you ship?",
+      "zh": "Lenny Rachitsky (00:50:00):\n\"How can I help you ship?\"（我能帮你上线什么？）"
+    },
+    {
+      "en": "Guillermo Rauch (00:50:02):\nYeah, of course. We're all about shipping. Okay, so as I mentioned, you write in English, you yap into the tool. I'll say for a demo, let's create a contact sales form in the style of ... By the way, I had a typo. I don't care. Let's get it. It's Elf Supreme, the clothing company for an online store. Now, I mentioned that sometimes people get blocked, there is a writer paralysis at this step. So we added enhanced prompt. So now you're tapping into the latent space of the model, which has a random component to it.",
+      "zh": "Guillermo Rauch (00:50:02):\n对，当然。我们做的就是让东西上线。好，就像我说的，你用英文写，对着这个工具絮絮叨叨地说就行。演示的话，我就说：创建一个联系销售的表单，风格参照……顺便说一句，我打错字了，无所谓，继续。是 Elf Supreme，一家做网店的服装公司。刚才我提到，有时候人会被卡住，在这一步会有\"下笔瘫痪\"。所以我们加了增强提示词（enhanced prompt）。这样你就在调用模型的潜空间，而它带有随机的成分。"
+    },
+    {
+      "en": "(00:50:48):\nAnd by the way, this is still not a substitute. It doesn't contradict what I said earlier, knowing the meaningful tokens, knowing what the right style is, and what it's called, and whatever is still highly valuable. So the first thing you're going to notice is that as the model thinks, you can introspect its thinking. So we added this recently. It's been mostly inspired actually by the Deepseek revolution. I would say.",
+      "zh": "(00:50:48):\n顺便说一句，这仍然不是替代品。它跟我前面说的并不矛盾：知道那些有意义的 token，知道正确的风格是什么、它叫什么名字，这些依然非常有价值。所以你首先会注意到的是，模型在思考的时候，你可以窥见它的思考过程。这是我们最近加上的。我会说，这在很大程度上其实是受 DeepSeek 那场革命的启发。"
+    },
+    {
+      "en": "(00:51:17):\nSo the fact that when you tell it, \"Develop a contact sales form,\" what is it going to do? We talked about escape hatches. Okay, it's going to use shadcn/ui, it's going to use Tailwind CSS, it's going to use React. And this is your opportunity that if v0 is not doing exactly what you wanted, this is your opportunity to actually go and correct, or influence, or give feedback and so on. So you're going to notice it spits out a bunch of files, and it gives me the thing that I wanted. I'm going to zoom out a little bit, here. A couple of things that stand out here that again, as an experienced engineer, I can point out. The underlying component system that it uses is the same component system that the best tools on the planet are built with. This is called shadcn. If you go to grok.com today, they're using shadcn to build their UI. They're using Next.js. You're getting that caliber of code.",
+      "zh": "(00:51:17):\n所以当你告诉它\"做一个联系销售的表单\"时，它会怎么做？我们刚才聊过\"逃生舱口\"。好，它会用 shadcn/ui，会用 Tailwind CSS，会用 React。这就是你的机会——如果 v0 做出来的东西不完全符合你的预期，你可以趁这个时候去纠正、去影响、去给反馈等等。你会注意到它吐出一堆文件，然后把我想要的东西给了我。我把画面缩小一点。这里有几点值得注意，同样，作为一个有经验的工程师我可以指出来：它底层用的组件系统，和这个星球上最好的工具所用的是同一套。这套东西叫 shadcn。你今天打开 grok.com，他们的 UI 就是用 shadcn 搭的，用的是 Next.js。你拿到的就是这个水准的代码。"
+    },
+    {
+      "en": "(00:52:15):\nThe other thing that it did is people on social media talk about this a lot. When you use a global shared component system with the world, you don't want everything to look the same. So the fact that he was able to apply the style and he kind of knew what supreme looked like was kind of cool. But now I'm going to say, \"Actually, because I am building a financial institution, make it more serious, make it in the style of let's say Charles Schwab. Change typefaces.' So this is the iteration process of like, \"I'm going to go and give feedback to the model. I'm going to make it try different things.\" So once that initial generation was already created, now the model is actually acting more as an editor. It's going and making tweaks to what's already been built.",
+      "zh": "(00:52:15):\n它还做了另一件事，社交媒体上大家经常讨论这个：当你和全世界共用一套全局组件系统时，你不会希望所有东西看起来都一个样。所以它能套用那个风格、大致知道 Supreme 长什么样，这一点还挺酷的。但现在我要说：\"其实我做的是金融机构，把它做得更严肃一点，做成比如 Charles Schwab 那种风格，换掉字体。\"这就是迭代的过程——\"我去给模型反馈，让它尝试不同的东西。\"一旦初版已经生成出来，模型现在更像是一个编辑，在已经建好的东西上做微调。"
+    },
+    {
+      "en": "(00:53:08):\nAnd this actually scales to very large projects. You could have started with something much bigger. So in the meantime, I'm going to show you what Lumalabs created with v0, which is absolutely phenomenal. I learned about this last night. It already has 2,000 forks. I was telling you about the power of our community. So by the way, you can just click community here on the v0 sidebar. I'm going to fork it, because they generously shared it with the world. Notice all the incredible animations here? By the way, they shipped this to hire and attract talent to their company. I recommend them, by the way, you should, if you want to be a brand designer, take them into consideration. Notice that it's an interactive, everything is AI generated, they used their own AI image generation tool to create these beautiful frames. These are all AI generated as well.",
+      "zh": "(00:53:08):\n而且这套做法能扩展到非常大的项目。你完全可以从一个大得多的东西开始。趁这个空档，我给你看看 Luma Labs 用 v0 做的东西，简直惊艳。我昨晚才知道的，已经有 2000 个 fork 了。我之前跟你说过我们社区的力量。顺便说一句，你只要点 v0 侧边栏这里的 community 就行。我要 fork 一份，因为他们很大方地把它分享给了全世界。注意到这里那些不可思议的动画了吗？顺便说，他们上线这个东西是为了招人、吸引人才加入公司。我也推荐他们一下，如果你想做品牌设计师，可以考虑考虑他们。注意这是可交互的，所有东西都是 AI 生成的，他们用自己的 AI 图像生成工具做出了这些漂亮的画面。这些也全是 AI 生成的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:53:59):\nWow.",
+      "zh": "Lenny Rachitsky (00:53:59):\n哇。"
+    },
+    {
+      "en": "Guillermo Rauch (00:54:00):\nAnd it's interactive. So there is the autoplaying functionality. This is actually a complex layout in animation system that they built entirely in v0. I was telling you that at one point they even got some advice from O-Wan, so shout out to OpenAI. I'm going to say, \"Make it sepia style colors.\" So this is an example of like, \"Okay, I forked something. I already have a starting point.\" My bank grade contact form is ready. In the meantime, another fun thing to do is you can start with a screenshot. So I'll use another Next.js user as an example, which is fortune.com. Shout out to them. They built a slick website.",
+      "zh": "Guillermo Rauch (00:54:00):\n而且它是可交互的，有自动播放的功能。这其实是一套复杂的布局和动画系统，完全是在 v0 里搭出来的。我刚才说过，他们某个阶段甚至还从 OpenAI 那儿得到了些建议，所以给 OpenAI 点个赞。我要说：\"改成 sepia（棕褐色）风格的配色。\"这就是一个例子——\"好，我 fork 了一个东西，已经有了起点。\"我那个银行级别的联系表单已经就绪了。与此同时，还有一件好玩的事：你可以从一张截图开始。我再拿另一个 Next.js 用户举例，fortune.com。给他们点个赞，他们做了个很漂亮的网站。"
+    },
+    {
+      "en": "(00:54:48):\nBut let's say that I'm actually wanting to break into the news business, so I'm just going to paste a screenshot. I could have also attached the Figma file. And I'm going to have, v0 already knows, v0 can answer questions as well about the engineering design product world. So I can ask v0, \"What is a newsletter? Explain with a diagram. Use Lenny as an example.\" So v0 is also a knowledge seeking tool. But we do strongly like, \"Steer the tool to create things.\" So if I paste a screenshot, as you can see, it's cooking on creating a hopefully awesome news website. I specifically asked, because I think it's funny, to explain a newsletter with a diagram, so v0 can create again, explanations, content, knowledge. The creator is Lenny, you were a former Airbnb product lead. I guess I should-",
+      "zh": "(00:54:48):\n但假设我其实想进军新闻行业，那我就直接贴一张截图进去。我也可以附上 Figma 文件。而且 v0 本来就知道——v0 也能回答工程、设计、产品领域的问题。所以我可以问 v0：\"什么是 newsletter？用一张图解释一下，拿 Lenny 举例。\"所以 v0 也是一个求知的工具。但我们强烈倾向于\"引导这个工具去创造东西\"。你看，我贴了一张截图，它正在热火朝天地做一个 hopefully 很棒的新闻网站。我特意要求它用图解来解释 newsletter，因为我觉得这挺有意思，所以 v0 也能生成解释、内容、知识。创作者是 Lenny，你之前是 Airbnb 的产品负责人。我想我应该——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:55:55):\nIt's all- [inaudible 00:55:55]",
+      "zh": "Lenny Rachitsky (00:55:55):\n都没关系——[听不清 00:55:55]"
+    },
+    {
+      "en": "Guillermo Rauch (00:55:54):\n... have used some examples from Airbnb, by the way. But let's look at here-",
+      "zh": "Guillermo Rauch (00:55:54):\n……顺便用一些 Airbnb 的例子。不过我们来看看这里——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:55:54):\nIt's all good.",
+      "zh": "Lenny Rachitsky (00:55:54):\n没事的。"
+    },
+    {
+      "en": "Guillermo Rauch (00:55:59):\n... what it created with Fortune.",
+      "zh": "Guillermo Rauch (00:55:59):\n……看看它照着 Fortune 做出来的东西。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:56:01):\nWow.",
+      "zh": "Lenny Rachitsky (00:56:01):\n哇。"
+    },
+    {
+      "en": "Guillermo Rauch (00:56:03):\nSo notice that, I'm just noticing now the cyber should have been on the center. I'm going to zoom out a little bit. Let's use the refinement tool to center this. I call this, by the way, one of the hardest problems in computer science is actually centering things.",
+      "zh": "Guillermo Rauch (00:56:03):\n注意，我也是刚发现，这个 cyber 本来应该居中的。我把画面缩小一点。我们用精修工具把它居中。顺便说一句，我常说计算机科学里最难的问题之一，其实就是让东西居中。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:56:26):\nWith CSS.",
+      "zh": "Lenny Rachitsky (00:56:26):\n用 CSS 的话。"
+    },
+    {
+      "en": "Guillermo Rauch (00:56:28):\nThat's right, centering a div. And in fact, look at it. It was a div. So notice that I did a precise inline prompt? And the difference between v0 and a lot of other tools is that yes, you do have the code and code is very important, but I call it code last rather than code first. You're living in the product. So center that. Another website that I love also built with Next.js is Semaphore. So I really like their sepia style. So I'm going to say, \"Apply this style instead, including- \"",
+      "zh": "Guillermo Rauch (00:56:28):\n没错，让一个 div 居中。而且你看，它还真是个 div。注意到我刚才用的是一个精确的行内 prompt 吗？v0 和很多其他工具的区别在于：是的，你有代码，代码也非常重要，但我称之为 code last，而不是 code first。你是活在产品里的。所以，把那个居中。另一个我很喜欢的网站也是用 Next.js 做的，叫 Semaphore。我很喜欢他们那种 sepia 风格。所以我要说：\"改用这个风格，包括——\""
+    },
+    {
+      "en": "Lenny Rachitsky (00:57:09):\nSo you're sharing a screen. So you used a screenshot to design, to build a site, and now you're using a different screenshot to tell it, \"Make it look like this.\"",
+      "zh": "Lenny Rachitsky (00:57:09):\n你现在是在共享屏幕。你用一张截图来设计、来搭网站，现在又用另一张截图告诉它：\"做成这个样子。\""
+    },
+    {
+      "en": "Guillermo Rauch (00:57:16):\nYes.",
+      "zh": "Guillermo Rauch (00:57:16):\n对。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:57:17):\nVery cool.",
+      "zh": "Lenny Rachitsky (00:57:17):\n太酷了。"
+    },
+    {
+      "en": "Guillermo Rauch (00:57:21):\nAnd so the idea is that v0 can Grok different aspects of what it needs to build. It can be functional aspects, it can be layout aspects. And one of the things that's also very important to know is we influence the model. So a lot of the things that you would have had to prompt you might get for free. One that's important to call out is responsiveness. So as an example, if I notice that if I do this, it's going to make it work quite well on mobile, it's going to give me that hamburger menu. I can now tell it like, \"Apply that style to everything.\"",
+      "zh": "Guillermo Rauch (00:57:21):\n所以核心思路是，v0 能\"领会\"（grok）它要构建的东西的不同侧面：可以是功能层面的，也可以是布局层面的。还有一点很重要：我们会对模型施加影响。所以很多原本你得写 prompt 才能得到的东西，你可能免费就拿到了。有一个值得特别指出的是响应式。举个例子，我这么一操作就会发现，它在手机上也能跑得挺好，会给我那个汉堡菜单。我现在可以告诉它：\"把这个风格应用到所有地方。\""
+    },
+    {
+      "en": "(00:58:00):\nIn the meantime, I'll show you, this is actually to me very, very impressive. And I don't know why today I'm so fixated on the theme of sepia. But notice that not only did it change the background, I hope people can notice this. It applied it to the checkboxes and it applied a CSS. I'm assuming this is a CSS filter. Yeah, it applied a CSS filter. Just for the sake of it, because I'm a nerd, I'm going to look at it. But yes, it applied a CSS filter. Confession time, I actually didn't know that there was a sepia function in the filter property of CSS. There were many ways to accomplish this. You could have also written the images or the videos to a canvas, and apply all kinds of algorithms, and whatever.",
+      "zh": "(00:58:00):\n与此同时我给你看，这个对我来说真的非常非常厉害。我也不知道为什么今天这么执着于 sepia 这个主题。但注意，它不仅改了背景——希望大家能注意到这点——它还把效果应用到了复选框上，而且用了一段 CSS。我猜这是个 CSS filter。对，它用了 CSS filter。纯粹因为我是个技术宅，我要去看一眼。没错，它用的是 CSS filter。坦白时间：我其实并不知道 CSS 的 filter 属性里有个 sepia 函数。实现这个效果有很多办法，你也可以把图片或视频画到 canvas 上，再套各种算法之类的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:58:48):\nI like that it did more elegantly than you would have.",
+      "zh": "Lenny Rachitsky (00:58:48):\n我喜欢它做得比你还优雅。"
+    },
+    {
+      "en": "Guillermo Rauch (00:58:51):\nYeah, exactly. So that's why you can't be too opinionated with the tool. So another cool thing is I do like showing screenshots, but I do want to remind people that the idea is not to clone other people's websites, necessarily. Right? It's-",
+      "zh": "Guillermo Rauch (00:58:51):\n对，就是这样。所以你不能对这个工具抱太强的成见。另一件很酷的事是，我确实喜欢展示截图，但我想提醒大家，这个思路并不一定是要去克隆别人的网站。对吧？它——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:59:09):\nIt's just a cool demo. It's a simple way to show off what it can do.",
+      "zh": "Lenny Rachitsky (00:59:09):\n这只是个很酷的演示，是展示它能做什么的一种简单方式。"
+    },
+    {
+      "en": "Guillermo Rauch (00:59:11):\nExactly.",
+      "zh": "Guillermo Rauch (00:59:11):\n正是。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:59:12):\nYeah.",
+      "zh": "Lenny Rachitsky (00:59:12):\n嗯。"
+    },
+    {
+      "en": "Guillermo Rauch (00:59:12):\nTake screenshots of your own things. Take screenshots of your art boards, take screenshots of things that people post in Slack, and also don't hesitate add functionality.",
+      "zh": "Guillermo Rauch (00:59:12):\n给你自己的东西截图。给你的画板截图，给人们在 Slack 里发的东西截图，另外也别犹豫，尽管加功能。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:59:22):\nIncredible. Thank you for doing the demo. I'm just trying to imagine having an engineer I'm working with, asking them to do these things, and not only just how annoying that would be, like, \"Make it sepia.\"",
+      "zh": "Lenny Rachitsky (00:59:22):\n太不可思议了。谢谢你做这个演示。我在想象，如果是和一个共事的工程师提这些要求，不光是有多烦人——比如\"改成 sepia\"。"
+    },
+    {
+      "en": "Guillermo Rauch (00:59:23):\nYeah.",
+      "zh": "Guillermo Rauch (00:59:23):\n是啊。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:59:32):\nBut just how much time it would take from, \"Okay, do this thing, copy fortune.com.\" It'd be like days, weeks. Here, it's just-",
+      "zh": "Lenny Rachitsky (00:59:32):\n光是从\"好，去做这个，照着 fortune.com 抄一个\"到做出来要花多少时间。那得是好几天、好几周。而在这里，就是——"
+    },
+    {
+      "en": "Guillermo Rauch (00:59:32):\nMonths.",
+      "zh": "Guillermo Rauch (00:59:32):\n好几个月。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:59:39):\n... check it out here. Months.",
+      "zh": "Lenny Rachitsky (00:59:39):\n……你看这儿就出来了。好几个月。"
+    },
+    {
+      "en": "Guillermo Rauch (00:59:40):\nIf ever.",
+      "zh": "Guillermo Rauch (00:59:40):\n还不一定做得出来。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:59:41):\nYeah.",
+      "zh": "Lenny Rachitsky (00:59:41):\n是啊。"
+    },
+    {
+      "en": "Guillermo Rauch (00:59:41):\nMaybe it never ships.",
+      "zh": "Guillermo Rauch (00:59:41):\n说不定永远上不了线。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:59:44):\nThat's right. Well, something that I noticed that I loved at the beginning when you were doing the prompting and that prompt improvement feature is it basically is best practices to make it look good and look better. Which I think is one of the more interesting, I don't know, levers to working with AI is it just has best practices to help you build things that are beautiful and also feels like there's this opportunity of just helping you figure out if what you're building is at all a good idea. \"What is the problem you're trying to solve?\" It feels like there's a PM1 pager step that should exist. Like, \"How do you know this is a problem? What have users told you? How many people have told you this?\" Things like that.",
+      "zh": "Lenny Rachitsky (00:59:44):\n没错。有个细节我特别喜欢，就是开头你做提示词、还有那个\"提示词优化\"功能的时候——它本质上是把最佳实践塞进去，让东西看起来更好看。我觉得这是跟 AI 协作时最有意思的杠杆之一：它内置了最佳实践，帮你做出漂亮的东西。而且我感觉这里还有个机会，就是帮你搞清楚你要做的这件事到底是不是个好主意。\"你想解决的问题是什么？\"感觉应该有一个 PM 写一页纸文档的环节。比如\"你怎么知道这是个问题？用户跟你说了什么？有多少人跟你说过这个？\"诸如此类。"
+    },
+    {
+      "en": "Guillermo Rauch (01:00:24):\nYeah. There's something to be said about the fact that over time we're more and more peeking into the mind of the AI. That in itself is becoming a killer feature. So the Deepseek stream, the thinking tokens moment was a very big moment for our industry, I think. Because OpenAI did have the technology, but they decided that for competitive reasons, which, it's a reasonable think to think, no pun intended, they were going to withhold it. And also it wasn't clear that there was going to be product end user and product utility. But when Deepseek hit, it was very obvious that people really liked the idea of understanding how the AI thinks and influencing where it should go. We've gotten actually amazing feedback and bug reports where people actually specifically point out, \"Look, this is where the AI went wrong. Please fix it.\" So the more people we get on this product, the more thumbs up, thumbs down, the more user feedback we get.",
+      "zh": "Guillermo Rauch (01:00:24):\n是的。有一点值得说：随着时间推移，我们越来越多地能窥见 AI 的\"内心\"。这件事本身正在变成一个杀手级功能。所以 DeepSeek 把思考过程流式输出、把 thinking tokens 展示出来的那一刻，我认为对整个行业来说是个非常重要的时刻。因为 OpenAI 其实早就有这个技术，但他们出于竞争考虑决定不公开——这个想法也算合理，不是故意双关（no pun intended）。而且当时也不确定这对终端用户和产品到底有没有实用价值。但 DeepSeek 一出来，就非常明显了：人们真的很喜欢了解 AI 是怎么想的，并且能影响它往哪个方向走。我们收到过特别棒的反馈和 bug 报告，用户会明确指出：\"看，AI 就是在这里出错的，请修一下。\"所以用这个产品的人越多，点赞点踩越多，我们拿到的用户反馈就越多。"
+    },
+    {
+      "en": "(01:01:30):\nAnd by the way, I'll tell you for people out there building products, my number one guidance or piece of advice I would give to any startup founder was, \"Create a lot of opportunities for people to give you feedback inside the product.\" I drew inspiration from Stripe. And this was amazing for the early days of Vercel, there was a feedback button with a very slick inline form, with four emojis that would allow you to decide how you were feeling about the feature, the product at that very moment. And that would go straight into Slack. And we were building day in and day out, just streaming users' thoughts right into our consciousness. And maybe we would get, I don't know, tens, hundreds a day, especially the early days, maybe a couple a day and whatever. When you're building AI products, it's a constant stream of user feedback. So for people that are thinking about not building AI products, it's going to be hard to compete with something that has such a tight feedback loop with users.",
+      "zh": "(01:01:30):\n顺便说一句，我想告诉那些正在做产品的人：我给任何创业者的第一条建议就是\"在产品内部创造大量让用户给你反馈的机会\"。我的灵感来自 Stripe。这在 Vercel 早期起了很大作用——当时有个反馈按钮，点开是一个很精致的内嵌表单，上面有四个表情，让你表达此刻对这个功能、这个产品的感受。这些反馈会直接进 Slack。我们日复一日地做产品，用户的想法就这样源源不断地流进我们的意识里。可能一天收到几十条、上百条，早期也许一天就几条，无所谓。而当你做 AI 产品时，用户反馈是一条不间断的洪流。所以对于那些打算不做 AI 产品的人来说，要跟一个和用户之间有着如此紧密反馈闭环的东西竞争，会很难。"
+    },
+    {
+      "en": "(01:02:40):\nThe whole idea is to capture users' feedback so the next iteration of the model, the prompt, the fine-tuning, the examples, the rag is better. And one of the things that Vercel has done as a result of this insight is we've open-sourced a lot of what makes v0 work. So let's say that you wanted to create the v0 for doctors as an example. You can go to vercel.com/templates, and you can clone a ChatGPT template that basically follows all of the best practices in the world for really high-performance, awesome UIs, and now you can go out and build your own AI products. We've also open-sourced the AISDK, which is the foundational plumbing of v0. It allows you to connect any model and generate UI from its responses, not just output text, but actually generate UI. So maybe because I love showing stuff, I'll just really quickly show you this.",
+      "zh": "(01:02:40):\n整个思路就是把用户反馈收集起来，让下一版的模型、提示词、微调、示例、RAG 都变得更好。基于这个洞察，Vercel 做的一件事是把 v0 背后的很多东西开源了。举个例子，假设你想做一个\"医生版 v0\"。你可以去 vercel.com/templates，克隆一个 ChatGPT 模板，它基本上遵循了全世界所有关于高性能、出色 UI 的最佳实践，然后你就可以出去构建自己的 AI 产品了。我们还开源了 AI SDK，它是 v0 的底层管道。它能让你接入任意模型，并从模型的回复中生成 UI——不只是输出文本，而是真正生成界面。我这人就爱演示东西，所以我快速给你看一下。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:03:45):\nOkay, cool.",
+      "zh": "Lenny Rachitsky (01:03:45):\n好，来吧。"
+    },
+    {
+      "en": "Guillermo Rauch (01:03:45):\nBecause I'm excited about it.",
+      "zh": "Guillermo Rauch (01:03:45):\n因为我对这个太兴奋了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:03:46):\nLet's do it.",
+      "zh": "Lenny Rachitsky (01:03:46):\n那就开始吧。"
+    },
+    {
+      "en": "Guillermo Rauch (01:03:47):\nSo if you go to chat.vercel@ai super quick, you're going to see this is the open-source ChatGPT demo that we've built. You can ask questions like old-school LLM. But also, you can ask, let's actually finish this, let's ask, \"What is the weather in San Francisco?\" We call this generative UI. It's responding not with just plain text, it's creating components as a result. Last but not least, and this is a v0 style opportunity, let's ask it to help me write an essay about Silicon Valley. It's going to create a canvas or artifacts style experience, and everything is generative, but also users can edit, refine, et cetera, et cetera, et cetera.",
+      "zh": "Guillermo Rauch (01:03:47):\n你打开 chat.vercel@ai，很快就能看到，这是我们做的那个开源 ChatGPT demo。你可以像老派 LLM 那样问问题。但你也可以问——我们干脆把这个跑完，就问\"旧金山今天天气怎么样？\"我们把这个叫做生成式 UI（generative UI）。它回给你的不只是纯文本，而是顺手生成了组件。最后再看一个，这个是 v0 风格的能力：让它帮我写一篇关于硅谷的文章。它会创建一个类似 canvas 或 artifacts 的体验，所有内容都是生成的，同时用户还可以编辑、打磨，等等等等。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:04:36):\nThis actually reminds me of something I've been thinking about. There's all these startups that are building vertical AI tools. This is a little bit of a tangent, and there's always this AI stuff for lawyers, AI stuff for doctors, nurses, and the pitch there is that these are going to be founders that know a lot about the specific problem in this-",
+      "zh": "Lenny Rachitsky (01:04:36):\n这让我想起我一直在琢磨的一件事。现在有好多创业公司在做垂直 AI 工具。这算是稍微岔开一下话题——总有各种\"律师专用 AI\"\"医生、护士专用 AI\"，他们的说法是，这些创始人非常了解这个领域里的具体问题——"
+    },
+    {
+      "en": "Guillermo Rauch (01:04:53):\nTotally.",
+      "zh": "Guillermo Rauch (01:04:53):\n完全同意。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:04:53):\n... useless market, and so they'll build the tools that are very specific to them.",
+      "zh": "Lenny Rachitsky (01:04:53):\n……这个细分市场，所以他们会做出高度贴合这个群体的工具。"
+    },
+    {
+      "en": "Guillermo Rauch (01:04:58):\nYeah, I'm absolutely convinced that expert AI tools are the future. There's an amazing product being built on Vercel called chatprd.com. It's the v0 for writing PRDs and it's going to get a v0 integration soon so that you can write your PRD with AI and then you can create it with AI. That's just an example of a vertical that you can go after. There's also OpenEvidence. It's like the ChatGPT for doctors, actually. There is an amazing startup building x-ray AI tooling. So the ideas I think are infinite, and what I've seen from users of AI at Vercel, for example, our legal team loves this tool called Get GC.AI. They could in theory go to ChatGPT to ask legal questions, but someone out there decided, \"I'm going to build the best legal AI tool in the world.\" It's going to be up to date. I'm going to obsess about this problem.\" The CEO herself is a lawyer, so it's going to be hard to compete with that, I think.",
+      "zh": "Guillermo Rauch (01:04:58):\n对，我完全相信专家型 AI 工具就是未来。Vercel 上正在构建一个很棒的产品，叫 chatprd.com。它就是写 PRD 的 v0，而且很快会接入 v0 集成，这样你就能用 AI 写 PRD，再用 AI 把它做出来。这只是你可以切入的一个垂直方向的例子。还有 OpenEvidence，它其实就是医生版的 ChatGPT。另外还有一家很厉害的创业公司在做 X 光片的 AI 工具。所以我觉得想法是无穷的。就拿 Vercel 内部用 AI 的情况来说，我们法务团队特别喜欢一个叫 Get GC.AI 的工具。理论上他们完全可以去 ChatGPT 问法律问题，但有人下定决心：\"我要做全世界最好的法律 AI 工具。它必须是最新的，我要死磕这个问题。\"这家公司的 CEO 本人就是律师，所以我觉得要跟他们竞争会很难。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:06:03):\nBut here's what I'm thinking. This is almost the opposite and I'm curious to get your take, but let's not spend too much time on this, because this is a complete change in-",
+      "zh": "Lenny Rachitsky (01:06:03):\n但我是这么想的，几乎是个相反的角度，我很想听听你的看法。不过我们别在这上面花太多时间，因为这完全是另一个话题了——"
+    },
+    {
+      "en": "Guillermo Rauch (01:06:10):\nNo, I love it.",
+      "zh": "Guillermo Rauch (01:06:10):\n不不，我很喜欢这个话题。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:06:11):\nSo you showed me the weather widget that you just built, basically it's like a little mini app that the AI built as you're talking to it. Is there a world where when AI, when AGI is far enough and approaching super intelligence? Can it just build you a Harvey, for example, in real time? \"Here's the best experience for a lawyer. Here we go. We got it for you.\"",
+      "zh": "Lenny Rachitsky (01:06:11):\n你刚才给我看的那个天气小组件，本质上就是 AI 在你跟它对话的过程中顺手做出来的一个小应用。那有没有这样一种可能：当 AI、当 AGI 足够成熟、逼近超级智能的时候，它能不能实时给你造出一个 Harvey？\"这就是给律师用的最佳体验，来，给你做好了。\""
+    },
+    {
+      "en": "Guillermo Rauch (01:06:31):\nTotally, totally. I believe that eventually, yes, but humans will always want to have some guardrails. The reality is that Get GC is taking a double job. One is making the best tools for lawyers possible, but also putting their weight behind it, saying, \"We've actually used this and we believe that this is what the future should look like.\" There is a sense of direction and opinion about things and I think left to its own devices, AI, I don't know, this is the double-edged like prompt embellishment. AI doesn't always know exactly what we want or what we need. It's still very much a copilot, a partner, an assistant. It's not really running our lives, and I don't know that we even would want that, ultimately.",
+      "zh": "Guillermo Rauch (01:06:31):\n完全有可能，完全有可能。我相信最终是可以的，但人类始终会想要一些护栏。现实是，Get GC 承担的是双重职责：一是尽可能做出最好的律师工具，二是用自己的信誉为它背书，说\"我们自己真的在用，我们认为未来就该长这样\"。这里面有一种方向感和主张。而我觉得，如果完全放任 AI 自己来——我不知道，这就像提示词润色那件事一样，是把双刃剑。AI 并不总是清楚我们想要什么、需要什么。它在很大程度上仍然是副驾驶、伙伴、助手。它并没有在主导我们的生活，而且我也不确定我们最终是否真的希望它那样。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:07:23):\nOkay, I'm going to go in a whole different direction, which is taste. We hear this word taste all the time. It feels like a thing that people are always suggesting. This will continue to be an important skill, to know what is good, basically to know what people are likely to find valuable and good. And I know clearly you have great taste. You're building incredibly beautiful products, v0's clearly, it's like the most beautiful by default builder out there, as we've seen. So in terms of building taste, people are always like, \"How the hell do I do that? I have great taste. I know I do. I don't need to.\" How have you built taste? How do you think you build taste and any advice for folks that are trying to improve their taste?",
+      "zh": "Lenny Rachitsky (01:07:23):\n好，我要换个完全不同的方向了，那就是品味（taste）。我们老是听到\"品味\"这个词。感觉大家总在强调，这会是一项持续重要的能力：知道什么是好的，说白了就是知道人们大概率会觉得什么有价值、什么好。而且很明显你的品味很好，你做的产品漂亮得惊人，v0 显然是我们见过的默认审美最好的构建工具。所以说到培养品味，大家总会问：\"这玩意儿到底怎么练？我品味很好啊，我自己知道，我不需要练。\"你是怎么建立起自己的品味的？你觉得品味该怎么培养？对那些想提升品味的人，你有什么建议？"
+    },
+    {
+      "en": "Guillermo Rauch (01:08:03):\nYes, I think it's extremely important to try lots of products. You need to get yourself out there. I think it's very important to go back to that, get into the world, ship things. Don't be hesitant of self-promotion in a way. So being very honest with yourself, building something, getting it out there, see how people react. Go back to the drawing board. I think it's about exposure. At Vercel we have one of our internal operating principles as increasing exposure hours. Try to quantify how much time you expose yourself to watching how people use your products, even to watch how people use other products, and you'll develop that muscle. Taste, sometimes I think we think of as this inaccessible thing that, \"Oh, that person was born with taste.\" I see it as a skill that it can develop.",
+      "zh": "Guillermo Rauch (01:08:03):\n是的，我觉得大量试用各种产品极其重要。你得把自己放到外面去。我认为回到那一点很关键：走进真实世界，把东西发布出去。某种程度上，别羞于自我推广。对自己足够诚实，做出点东西，放出去，看看人们怎么反应，然后回到画板前重新来过。我觉得关键在于\"暴露\"。在 Vercel，我们有一条内部运营原则叫\"增加暴露时长\"（exposure hours）。试着量化一下：你花了多少时间去观察别人怎么用你的产品，甚至去观察别人怎么用其他人的产品——这块肌肉就会练出来。品味这件事，我们有时把它想成某种遥不可及的东西：\"哦，那个人天生就有品味。\"但我把它看作一种可以培养的技能。"
+    },
+    {
+      "en": "(01:09:07):\nAnd again, the AI will help you a lot here because we try and capture some of the universal principles of it. But there's also trends in the world. I'm not a super couture guy, but you can see that every year Paris Fashion Week has a theme to it and there is some innovations, there have some breakthroughs, whatever. And so trying to stay at the frontier or even try and define the frontier as well is certainly very exciting.",
+      "zh": "(01:09:07):\n再说一次，AI 在这方面能帮你很多，因为我们会尝试把其中一些普适原则提炼出来。但世界上也有潮流。我不是什么高级时装迷，但你能看到，每年的巴黎时装周都有一个主题，有一些创新、一些突破，诸如此类。所以，努力站在前沿，甚至试着去定义前沿，这本身就非常令人兴奋。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:09:42):\nI love how doable this is, increasing your exposure hours. Basically what I'm hearing is, \"Use the best apps.\"",
+      "zh": "Lenny Rachitsky (01:09:42):\n我很喜欢这件事的可操作性——增加你的暴露时长。我听下来 basically 就是一句话：\"去用最好的那些应用。\""
+    },
+    {
+      "en": "Guillermo Rauch (01:09:50):\nYes.",
+      "zh": "Guillermo Rauch (01:09:50):\n对。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:09:50):\nThere's a feedback cycle component to it. Just like, \"Show people the thing.\"",
+      "zh": "Lenny Rachitsky (01:09:50):\n这里面有一个反馈循环的成分。就是那句：\"把你做的东西拿给别人看。\""
+    },
+    {
+      "en": "Guillermo Rauch (01:09:54):\nAnd understand these nuances. Right?",
+      "zh": "Guillermo Rauch (01:09:54):\n并且理解其中的细微之处。对吧？"
+    },
+    {
+      "en": "Lenny Rachitsky (01:09:54):\nMm-hmm.",
+      "zh": "Lenny Rachitsky (01:09:54):\n嗯嗯。"
+    },
+    {
+      "en": "Guillermo Rauch (01:09:56):\nSo I actually recently created, I published it to my community, [inaudible 01:10:01] v0. I created a ChatGPT style interface inspired by Grok. And I captured a few things that Grok does that are just so smart. So on mobile web, when you press enter on their input, they default to creating a new line. Because they know that the way that people are used to submitting things on mobile is not by hitting enter, like we would do on a desktop computer. You can tap the little icon and your message goes out. On desktop, they inverted it. When you press enter, you're expected to submit. And I think if you got a new line, I think a lot of people would get frustrated that most people don't know that they can press command, enter to submit and whatever, and it slows everything down. And you can basically prompt for those things.",
+      "zh": "Guillermo Rauch (01:09:56):\n我最近其实做了一个东西，发布到了我的社区里，[听不清 01:10:01] v0。我做了一个受 Grok 启发的 ChatGPT 风格界面。我把 Grok 几个特别聪明的处理捕捉了下来。比如在移动端网页上，你在输入框里按回车，它默认是换行。因为他们知道，人们在手机上提交内容的习惯不是按回车——那是我们在桌面电脑上的做法。你可以点那个小图标，消息就发出去了。而在桌面端，他们把这个逻辑反了过来：按回车就是提交。我想如果你在桌面端按回车得到的是换行，很多人会很抓狂，因为大多数人并不知道可以按 Command + Enter 来提交之类的，整个流程都被拖慢了。而这些细节，你基本上是可以直接写进 prompt 里的。"
+    },
+    {
+      "en": "(01:10:48):\nBut you have to pay attention to the details and you have to decide what you want to see in the world. And sometimes that means either defining best practices, or seeking the best practices, and learning from others. Another aspect of exposure hours is that you tend to overrate how well your products work. It's very important to give your product to another person and watch them interact with it, expose yourself to the pain of reality. And the more you submerge yourself in the real deal, nitty-gritty of what happens when people use your interfaces and whatnot, I think you you'll come out stronger, more grounded, hopefully more humbled.",
+      "zh": "(01:10:48):\n但你必须关注细节，也必须决定你希望在这个世界上看到什么样的东西。有时候这意味着去定义最佳实践，有时候意味着去寻找最佳实践、向别人学习。暴露时长的另一面是：人往往会高估自己产品的好用程度。把你的产品交给另一个人，看着他操作，让自己直面现实的痛感，这非常重要。你越是把自己浸泡在真实场景里，浸泡在人们使用你的界面时那些琐碎具体的细节里，我觉得你出来时会更强、更脚踏实地，但愿也更谦逊一些。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:11:34):\nWe don't like pain, though, and I like that this is a push, \"Create some more pain in your life. Show people the thing you're building.\" Do you have a heuristic or number of how many exposure hours per week, per month you want your team to have or is it just more is always better?",
+      "zh": "Lenny Rachitsky (01:11:34):\n可我们都不喜欢痛苦啊。我喜欢的是，这相当于一种推动：\"在你的生活里多制造一点痛苦。把你正在做的东西拿给别人看。\"你有没有一个经验法则或者具体数字，比如希望团队每周、每月达到多少暴露时长？还是说永远越多越好？"
+    },
+    {
+      "en": "Guillermo Rauch (01:11:48):\nYeah, I'm more is always better. I mean, because the inertia is to get inside your head, and the inertia is to think that you know everything, and assume that everything is going good, and, \"There are no errors. Of course it's fast. It worked on my machine.\" I think it's always a push for more. I do sometimes little things like I asked my team to color my calendar. So I say I have to have a certain amount of one-on-ones with my team represented on my calendar, kind of like meetings so that I can sync with people and see how the company's doing. Then I want to have customer meetings. And during those customer meetings I push myself to use the products. In fact, with our enterprise customers, something that I do is I try to forget how things are built, what feature of [inaudible 01:12:41] or Vercel they use and whatever. I just frequently use their products. And I want the product to be great, that's all. And then I could try to work backwards.",
+      "zh": "Guillermo Rauch (01:11:48):\n对，我是\"越多越好\"派。因为惯性就是缩回自己的脑子里，惯性就是觉得自己什么都懂，假定一切都运转良好——\"没有报错啊。当然很快啊。在我机器上跑得好好的。\"所以我觉得永远要往更多的方向推一把。我有时会做些小事，比如让团队给我的日历上色。我会说，我的日历上必须体现出一定数量的、和团队的一对一，算是某种会议吧，这样我才能和大家同步，了解公司状况如何。然后我还想要有客户会议。在这些客户会议里，我逼自己去用产品。事实上，对我们的企业客户，我的一个做法是：尽量忘掉东西是怎么搭起来的，忘掉他们用的是 [听不清 01:12:41] 或 Vercel 的哪个功能之类的。我就是频繁地去用他们的产品。我只希望这个产品是好的，仅此而已。然后我再试着倒推回去。"
+    },
+    {
+      "en": "(01:12:49):\nSo a form of exposure hours for me is seeing what kind of success our customers are having in the real world. But again, it's just heuristic. Maybe one third of my meetings this week where customer meetings I tried and watched them do. Another really quick one is we invite people frequently to demo how they use the product live, sometimes to the executive team, sometimes to the whole company. And we always inevitably discover something interesting from the customer about maybe there is something that they're in pain about that we didn't know about, or maybe something was not as intuitive as we thought.",
+      "zh": "(01:12:49):\n所以对我来说，一种暴露时长就是去看我们的客户在真实世界里取得了什么样的成功。但这同样只是个经验法则。也许这周我有三分之一的会议是客户会议，我在里面尝试、观察他们怎么做。还有一个很快的办法：我们经常邀请别人现场演示他们怎么用产品，有时是给高管团队看，有时是给全公司看。而我们每次都不可避免地会从客户身上发现一些有意思的东西——也许他们有个我们此前并不知道的痛点，也许某个地方并不像我们以为的那么直观。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:13:31):\nAnd I find with these sorts of things, when you do them, when you talk to customers, you have them show how they use the product. You always like, \"Why have I not done this more often? What am I thinking?\" It's just so mind-blowing usually.",
+      "zh": "Lenny Rachitsky (01:13:31):\n我发现这类事情就是这样，等你真去做了，去和客户聊了，让他们演示怎么用产品，你总会想：\"我怎么没早点多做几次？我之前在想什么？\"通常都特别震撼。"
+    },
+    {
+      "en": "Guillermo Rauch (01:13:43):\nYes.",
+      "zh": "Guillermo Rauch (01:13:43):\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:13:44):\nI want to talk about limitations of v0 at this point. So what should people know about just what v0 can't do? If you have an existing code base, can you plug it in and start doing stuff? Or is that coming? What else should people know? Just like, \"Okay, it's not going to do this yet. But- \"",
+      "zh": "Lenny Rachitsky (01:13:44):\n我想聊聊 v0 现阶段的局限。关于 v0 做不到的事，大家应该知道些什么？如果你已经有一套现成的代码库，能接进去开始干活吗？还是说这个能力还在路上？还有什么大家该知道的？就是那种\"好吧，它现在还做不了这个，但是——\""
+    },
+    {
+      "en": "Guillermo Rauch (01:13:59):\nYeah, you can import code bases through zip files and Git is coming very soon. It can do full stack development, it can connect to APIs. In the next couple of days, maybe even before this podcast is out, we'll have these very tight integrations so that if you need a database, or if you need an AI model, or if the AI decides it needs that, it'll just seamlessly install it from the Vercel marketplace. And the Vercel marketplace has already curated some of the best infrastructure products in the world to store data, to search data, et cetera. So it's going to make the product even more powerful. I'll say again, I did that exercise, and I do that exercise every day of I have a wild idea and try to see if it can come to life. It's very powerful so far. AIs are still very much a work in progress. They can make mistakes. We have it as a little disclaimer underneath the input. You will find errors, our fitness function. And we've seen such a strong correlation between user love and retention.",
+      "zh": "Guillermo Rauch (01:13:59):\n嗯，你可以通过 zip 文件导入代码库，Git 支持很快就来。它能做全栈开发，能连接 API。接下来这几天，可能在这期播客上线之前，我们就会推出非常紧密的集成：如果你需要一个数据库，或者需要一个 AI 模型，或者 AI 自己判断它需要这些，它就会无缝地从 Vercel marketplace 里装上。而 Vercel marketplace 已经精选了世界上最好的一批基础设施产品，用来存数据、检索数据等等。所以这会让产品变得更强大。我再说一遍，我做过那个练习，而且我每天都在做：冒出一个疯狂的想法，然后看看它能不能变成现实。到目前为止它非常强大。AI 仍然处在不断演进的过程中，它们会犯错。我们在输入框下面放了一句小小的免责声明。你会遇到错误，这是我们的适应度函数（fitness function）。而我们看到，用户的喜爱和留存之间有着极强的相关性。"
+    },
+    {
+      "en": "(01:15:05):\nv0's actually their retentive product compared to other AI products that I've built in the past, or little demos that we've done, or whatever. People subscribe and use it every single day, and are very, if they notice a bug, they're very, very jittery about it because they're depending on it day in and day out. But I'll say errors are still possible. Every once in a while you might get a runtime error or whatever, but a lot of the technology that we've added is so that v0 is very agentic. It has a lot of agency in how to act. So you're going to see very frequently that if it runs into errors, v0 tries to solve them itself.",
+      "zh": "(01:15:05):\n和我过去做过的其他 AI 产品，或者我们做过的一些小 demo 之类相比，v0 其实是留存相当好的产品。人们订阅它，每天都在用；一旦发现 bug，他们会非常非常紧张，因为他们日复一日地依赖它。但我要说，出错仍然是可能的。偶尔你可能会碰到运行时报错之类的。不过我们加入的很多技术，都是为了让 v0 具备很强的 agentic 能力，它在如何行动上有相当大的自主权。所以你会经常看到，一旦遇到错误，v0 会自己尝试解决。"
+    },
+    {
+      "en": "(01:15:48):\nAnd then last I will say, when products get really big, AI today is just not as good at dealing with massive code bases. But going back to that idea of the React component, because we break down things into files and components, we tend to do quite well in that dimension. In fact, one thing that Next.js was known for is that in order to start a project, you just create a file, and Next.js will route to that page. If anyone is familiar with PHP, it's like how PHP worked. And so it's so good that LLMs are good at working with files now, because it fits very naturally into our world. And if you can scope down when things get really big, if you can give it a smaller task, to work on a specific component or a specific file, you decrease that likelihood of the LLM not being able to reason over very, very, very long context windows.",
+      "zh": "(01:15:48):\n最后我要说的是，当产品变得非常大时，今天的 AI 在处理庞大代码库上确实还不够好。但回到 React 组件那个思路——因为我们把东西拆分成文件和组件，我们在这个维度上往往表现相当不错。事实上，Next.js 出名的一个特点就是：要启动一个项目，你只要创建一个文件，Next.js 就会路由到那个页面。熟悉 PHP 的人会觉得，这就像 PHP 当年的工作方式。所以 LLM 现在擅长以文件为单位工作，这一点太好了，因为它和我们的世界天然契合。而当东西变得很大时，如果你能把范围收窄，给它一个更小的任务——只处理某个特定组件或某个特定文件——你就降低了 LLM 在超超超长上下文窗口里推理失败的概率。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:16:54):\nI want to go back to design. We talked about how v0 is really good at just great design by default. To lean into that more, if someone wants to improve the design of their product, most people are not designers, they don't really know how to make it look good. They don't know what to ask for. Any just tips and best practices for making their app even better, look even nicer?",
+      "zh": "Lenny Rachitsky (01:16:54):\n我想回到设计这个话题。我们聊过 v0 默认就能做出很棒的设计。顺着这一点再深入一些：如果有人想改进自己产品的设计——大多数人不是设计师，不太知道怎么让它好看，也不知道该提什么要求。有没有什么技巧或最佳实践，能让他们的应用更好看、更精致？"
+    },
+    {
+      "en": "Guillermo Rauch (01:17:15):\nYeah, it was really interesting. The other day I met with a CIO of a large bank who, on the side does a lot of coding, or tries out new technologies and whatnot. And I showed him v0. And he immediately became a v0 addict. He texts me every day with feedback. He moved two websites of his own from another website builder type provider to v0 and Vercel, deployed them, gave them a domain name, they're live in production. And then he said, \"Look, I have this challenge. I have this music festival that I organize with a couple of friends and this is what the designer gave us.\" And he had this brochure. It looked very much like a print style design. And so he gave that to v0 and the first result, he was dinging me for it. He's like, \"Look, this doesn't look good.\"",
+      "zh": "Guillermo Rauch (01:17:15):\n有件事挺有意思。前几天我见了一家大银行的 CIO，他业余会写很多代码，或者试用各种新技术之类的。我给他演示了 v0，他立刻就成了 v0 的重度用户，每天给我发消息反馈。他把自己的两个网站从另一家建站服务商迁到了 v0 和 Vercel 上，部署好、绑了域名，现在都跑在生产环境里。然后他说：\"你看，我遇到个难题。我和几个朋友一起办了一个音乐节，这是设计师给我们的东西。\"他手上是一份宣传册，看上去非常像印刷品风格的设计。他把这个丢给 v0，第一次出来的结果他就来吐槽我了，说：\"你看，这不好看。\""
+    },
+    {
+      "en": "(01:18:09):\nAnd then, because I have experience with the tool, I said, \"Why don't I just give it the feedback?\" Literally you were asking me yesterday, earlier, some of the things that I've learned with the product or the best practice, what would I recommend if it were sitting next to someone? Not only, you should not hesitate to give the AI feedback, it's so interesting, dude. Sometimes people will press a feedback button to tell us what they wanted v0 to do, and literally all we had to do, in many cases is just, \"Can you just tell v0 that?\" And so he sent me this message saying, \"Yeah, I just don't like the design.\" And I gave him back a prompt that I would've given. I don't know what I said specifically, but it's like, \"Make it more jazzy, make it more, make it pop.\"",
+      "zh": "(01:18:09):\n因为我用这个工具有经验，我就说：\"要不我来给它提点反馈？\"你昨天早些时候还问我，用这个产品学到了什么、有哪些最佳实践，如果我就坐在别人旁边会建议什么。首先，你完全不该犹豫要不要给 AI 反馈。这事儿特别有意思，兄弟。有时候用户会点反馈按钮告诉我们他们希望 v0 做什么，而很多时候我们要做的其实就一句话：\"你能不能直接跟 v0 说？\"所以他给我发消息说：\"我就是不喜欢这个设计。\"我就回了他一段我自己会用的提示词。具体说了什么我记不清了，大概是：\"做得更有爵士味一点，再……让它跳出来。\""
+    },
+    {
+      "en": "(01:18:56):\nAnd so trying, and again, it goes back to try to draw inspiration from variety that the AI already knows about. So in a couple of prompts, we ended up something that was in his mind, better than the original print design of that brochure, that concert lineup. And at that time, and again, I'm even learning about what v0 is capable of and the best ways to use it. But with design, I think unleashing its creativity, and seeing things, and playing with it is definitely super helpful.",
+      "zh": "(01:18:56):\n所以还是要去试，还是那句话：尽量从 AI 已经了解的各种风格里找灵感。几轮提示词之后，我们做出来的东西在他心里已经比那份宣传册、那份演出阵容表原本的印刷设计更好了。在这个过程中，我自己也在不断了解 v0 到底能做什么、怎么用最好。但在设计这件事上，我觉得释放它的创造力、多看多玩，绝对非常有帮助。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:19:35):\nSo one thing I'm hearing here is just tell it, \"Make this look better.\" Or, \"I don't like- \"",
+      "zh": "Lenny Rachitsky (01:19:35):\n所以我听到的一点就是，直接告诉它：\"把这个做好看点。\"或者\"我不喜欢——\""
+    },
+    {
+      "en": "Guillermo Rauch (01:19:40):\n\"Make it pop.\"",
+      "zh": "Guillermo Rauch (01:19:40):\n\"让它跳出来。\""
+    },
+    {
+      "en": "Lenny Rachitsky (01:19:41):\n\"Make it pop.\"",
+      "zh": "Lenny Rachitsky (01:19:41):\n\"让它跳出来。\""
+    },
+    {
+      "en": "Guillermo Rauch (01:19:42):\nYou can, totally. And if you can use tokens that are relevant, so, \"Neobrutalist, minimalist, newspaper-like, vintage, make it look like a telegram.\" You can try and reach for things that maybe would not naturally come to mind and you'll be surprised about how well it can transfer those ideas into reality.",
+      "zh": "Guillermo Rauch (01:19:42):\n完全可以。而且如果你能用上一些贴切的关键词，比如\"新粗野主义（Neobrutalist）、极简、报纸感、复古、做成电报的样子\"，你可以试着去够一些平时不会自然想到的东西，然后你会惊讶于它把这些想法变成现实的能力有多强。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:20:09):\nIncredible. Too easy. Maybe to close out our conversation, we'll see where this topic goes. I had this tweet that I loved, that I super resonate with, \"The secrets of product quality is blood, sweat, and tears.\" I completely agree. I think that's why I think my newsletter's been successful. I spend so much time on every newsletter post, more than I think anyone spends on a newsletter post, like 10, 20, 30 hours. And that's why I think it works. Is there anything more behind that tweet, anything you've learned in just the importance of working hard, I guess to great, great stuff?",
+      "zh": "Lenny Rachitsky (01:20:09):\n太厉害了。也太简单了。也许可以用这个来收尾我们的对话，看看这个话题会聊到哪儿。我特别喜欢一条推文，共鸣极强：\"产品质量的秘诀是血、汗和泪。\"我完全同意。我觉得这也是我的 newsletter 能成功的原因。我在每一期上花的时间，可能比任何人花在一期 newsletter 上的都多，10 小时、20 小时、30 小时。我觉得这就是它奏效的原因。那条推文背后还有别的什么吗？关于下苦功的重要性——为了做出真正伟大的东西——你还学到过什么？"
+    },
+    {
+      "en": "Guillermo Rauch (01:20:42):\nYeah, I mentioned exposure hours is a good example of like, \"Look, it can be painful. It can be painful to see your baby break in front of everyone and noticing all the ... \" The other thing is that a great product is made up of a thousand little details and so you're never really done. There's a humility that comes from the process also of why the best product builders will say nine nos for every yes. Because when you say yes, it's like adopting a puppy. A feature is like adopting a puppy. It grows into a beast that you have to take care of, and it's very demanding and loving. But also it's a lot, and poops everywhere. So you have to have a creative restraint. And while you also have to have a give, you have to withhold, sometimes with the respect of the real world complexity that emerges.",
+      "zh": "Guillermo Rauch (01:20:42):\n有。我提到的\"曝光时长\"就是个好例子：\"你看，这会很痛苦。看着自己的孩子在所有人面前出问题、注意到所有的……\"这很痛苦。另一点是，一个伟大的产品由上千个小细节组成，所以你永远没有真正做完的时候。这个过程还会带来一种谦卑，这也是为什么最好的产品打造者会对九个想法说不、只对一个说是。因为你说\"是\"的那一刻，就像领养了一只小狗。一个功能就像领养一只小狗，它会长成一头你必须照顾的巨兽，既黏人又难伺候。而且它是真的麻烦，还到处拉屎。所以你必须有创造性的克制。你既要给出，也要保留，有时候是出于对现实中涌现出的复杂性的敬畏。"
+    },
+    {
+      "en": "(01:21:42):\nA little thing that I kind of obsess about. I'll give kudos to the Midjourney team. I really love how Midjourney works on mobile web. I don't know if they have an app yet, like a native app, but their mobile website is phenomenal. And to get it to be that good, by the way, it's possible. It's actually possible to make great things on mobile web. But it needs that sense of love, and restraint, and obsession, and testing a lot, and using your own products a lot. Dogfooding is a great mechanism, obviously. So we use the heck out of Vercel and v0 to make Vercel and v0, and hopefully that helps us do better. But there is a lot of blood, sweat, and tears in the process.",
+      "zh": "(01:21:42):\n有个小细节我有点着迷。这里要夸一下 Midjourney 团队。我特别喜欢 Midjourney 在移动端网页上的表现。我不知道他们有没有原生 App，但他们的移动网站好得惊人。顺便说一句，做到这么好是可能的，在移动端网页上确实能做出很棒的东西。但它需要那种热爱、克制、执着，需要大量测试，需要大量使用自己的产品。Dogfooding（吃自家狗粮）显然是个很好的机制。所以我们疯狂地用 Vercel 和 v0 来做 Vercel 和 v0，希望这能让我们做得更好。但这个过程里确实有大量的血、汗和泪。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:22:30):\nYeah. You can tell how much you use the product. It comes through in everything you say. Let me actually ask about this. You talked about how you said you have 600 engineers?",
+      "zh": "Lenny Rachitsky (01:22:30):\n是的。你能感觉到你自己有多重度地在用这个产品，你说的每句话里都透着这一点。我正好想问问这个。你刚才说你们有 600 名工程师？"
+    },
+    {
+      "en": "Guillermo Rauch (01:22:38):\nNo, 600 people, total and a hundred-",
+      "zh": "Guillermo Rauch (01:22:38):\n不，是总共 600 人，其中一百——"
+    },
+    {
+      "en": "Lenny Rachitsky (01:22:40):\n600 people total?",
+      "zh": "Lenny Rachitsky (01:22:40):\n总共 600 人？"
+    },
+    {
+      "en": "Guillermo Rauch (01:22:41):\n... 150.",
+      "zh": "Guillermo Rauch (01:22:41):\n……150。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:22:42):\nHow is AI changing the way they work? Is there anything there? Because I feel like you guys are the cutting edge of how products are built. What's happening? Is it just everyone's on Cursor and v0 to build stuff?",
+      "zh": "Lenny Rachitsky (01:22:42):\nAI 在怎样改变他们的工作方式？这方面有什么变化吗？我感觉你们处在产品构建方式的最前沿。现在是什么情况？是不是所有人都用 Cursor 和 v0 来做东西？"
+    },
+    {
+      "en": "Guillermo Rauch (01:22:55):\nYeah. Yes, but actually it's more profound. I think it's the, everybody can ship, it's the, we build with AI principles in mind. I actually give a shout-out to the Lumalabs engineer who said, \"Well, I'll use AI for everything. I'll use AI also to generate the images for the website.\" And I'm seeing, for example, our designers that are working on our next conference generate all of the animations with video models. I'm looking at, our marketing team are creating demos of how the infrastructure works with v0 that are better than any static diagram or landing page that I've ever seen. One of my most viral xeets or X posts is something that one of our designers created, which explains how our compute infrastructure works with an interactive demo. And until he created that, by the way he designed, it and created, and we shipped it all in the tool, first of all, it wasn't part of his day-to-day job to do that.",
+      "zh": "Guillermo Rauch (01:22:55):\n是的。但其实比这更深刻。是\"人人都能交付\"，是\"我们从一开始就带着 AI 的原则去做东西\"。我要特别提一下 Lumalabs 的一位工程师，他说：\"我什么都用 AI，连网站上的图片也用 AI 生成。\"我还看到，比如负责我们下一届大会的设计师，用视频模型生成了所有动画。我们的市场团队在用 v0 做基础设施工作原理的演示，比我见过的任何静态示意图或落地页都好。我传播最广的一条 xeet（也就是 X 帖子），内容就出自我们一位设计师之手，用一个交互式演示解释了我们的计算基础设施是怎么运作的。顺带一提，在他做出那个东西之前——他自己设计、自己实现，我们全程都在这个工具里完成并发布了——做这种事本来根本不在他的日常工作范围内。"
+    },
+    {
+      "en": "(01:24:06):\nv0 is making you such a powerful generalist that you can step out of your comfort zone of like, \"Well, my job was to do only this.\" You can just create. We have a ritual every Friday, we had it this morning, called Demo Fridays. And so it's very important to create the space for people to step out of that comfort zone and use AI. So us giving permission to people to build and ship things is part of that cultural backdrop that makes these things possible.",
+      "zh": "(01:24:06):\nv0 让你成为一个能力极强的通才，你可以走出\"我的工作只是做这个\"的舒适区，直接去创造。我们每周五有个固定仪式，今天早上刚办过，叫 Demo Fridays（周五演示日）。为人们创造走出舒适区、去用 AI 的空间，非常重要。所以我们主动给大家\"许可\"去构建、去发布东西，这本身就是让这些事情得以发生的文化底色的一部分。"
+    },
+    {
+      "en": "(01:24:42):\nWe had a demo today as part of the Demo Friday of our VP of sales engineering also creating an amazing tool that he's going to use to help prospects understand Vercel with v0. So I've heard from DevOps and infrastructure engineers how much they use tools like Cursor to work on the low levels of the Vercel infrastructure. So I think very quickly we're seeing AI being embedded everywhere. I just heard a product request from a customer that was saying, \"Okay, Vercel, you sell domain names. Let me come up with new domain ideas with AI.\" So I just see a future where AI becomes synonymous with software. I do look forward to it because we need to stop talking about AI at some point. I foresee, it's probably not going to happen, but it is useful to remind people that AI equals software now, and we are a software company. We build software, and we use software to build software.",
+      "zh": "(01:24:42):\n今天的 Demo Friday 上，我们负责销售工程的 VP 也演示了一个他用 v0 做的很棒的工具，用来帮潜在客户理解 Vercel。我也从 DevOps 和基础设施工程师那里听说，他们大量使用 Cursor 这类工具来处理 Vercel 基础设施的底层部分。所以我觉得我们很快就看到 AI 嵌入到了每一个角落。我刚收到一个客户的产品需求，他说：\"好吧 Vercel，你们卖域名，那让我用 AI 来想新的域名点子吧。\"所以我看到的未来是，AI 会和软件成为同义词。我其实挺期待这一天的，因为我们总得在某个时刻不再谈论 AI。我预感这大概不会真的发生，但提醒大家一句是有用的：现在 AI 就等于软件，而我们是一家软件公司。我们做软件，也用软件来做软件。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:25:41):\nAnd AI is just a part of that.",
+      "zh": "Lenny Rachitsky (01:25:41):\n而 AI 只是其中的一部分。"
+    },
+    {
+      "en": "Guillermo Rauch (01:25:42):\nYeah.",
+      "zh": "Guillermo Rauch (01:25:42):\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:25:43):\nGuillermo, what a beautiful way to end it. Is there anything else you wanted to mention? Anything else that you want to leave listeners with before I let you go?",
+      "zh": "Lenny Rachitsky (01:25:43):\nGuillermo，这个收尾太漂亮了。还有什么你想提的吗？在我放你走之前，还有什么想留给听众的？"
+    },
+    {
+      "en": "Guillermo Rauch (01:25:53):\nI'll leave you with my vision of the future, which is we have this billboard in San Francisco, which is, \"Everybody Can Cook.\" It is also part of the Ratatouille film, one of my favorite movies. I look forward to a future where everybody can get their ideas out there. If you can dream it, you can ship it. And also that when you use products and when you see the creations of other people and the things that they put out into the world, that we are collectively making the world better. So anything you experience hopefully gets faster, higher quality, fewer bugs as we go along. And I think we're all contributing to that. And I look forward to that and I look forward to everyone's feedback on how Vercel can play a part in that future.",
+      "zh": "Guillermo Rauch (01:25:53):\n最后我想留给大家的，是我对未来的设想。我们在旧金山有一块广告牌，上面写着\"人人都能下厨\"（Everybody Can Cook）。这句话也出自电影《料理鼠王》（Ratatouille），那是我最喜欢的电影之一。我期待这样一个未来：每个人都能把自己的想法变成现实。只要你能想到，你就能把它发布出去。而且，当你使用各种产品、看到别人的创作和他们推向世界的东西时，我们其实是在共同把这个世界变得更好。所以，你所体验到的一切， hopefully 会随着时间推移变得更快、质量更高、bug 更少。我觉得我们每个人都在为此出力。我期待那一天的到来，也期待大家告诉我，Vercel 能在那个未来里扮演什么角色。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:26:45):\nSo to build on that, where can folks find you online? Should they just go to vercel.com, visit v0.com?",
+      "zh": "Lenny Rachitsky (01:26:45):\n顺着这个话题，大家在网上哪里能找到你？直接去 vercel.com，或者访问 v0.com 就行吗？"
+    },
+    {
+      "en": "Guillermo Rauch (01:26:45):\nYeah. And go to v0.dev-",
+      "zh": "Guillermo Rauch (01:26:45):\n对。还有去 v0.dev——"
+    },
+    {
+      "en": "Lenny Rachitsky (01:26:45):\n.dev.",
+      "zh": "Lenny Rachitsky (01:26:45):\n.dev。"
+    },
+    {
+      "en": "Guillermo Rauch (01:26:53):\n... to get started. I did mention if you want to build your own v0, this is more advanced, but check out our templates on vercel.com/templates. And also I'm BrouchG on X, so you can DM me or tweet at me at any time.",
+      "zh": "Guillermo Rauch (01:26:53):\n……就可以上手了。我刚才提到过，如果你想做一个自己的 v0，这个就进阶一些了，可以看看我们的模板，地址是 vercel.com/templates。另外我在 X 上的账号是 BrouchG，随时可以给我发私信或者 @ 我。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:27:11):\nAmazing. Guillermo, thank you so much for being here.",
+      "zh": "Lenny Rachitsky (01:27:11):\n太棒了。Guillermo，非常感谢你来参加节目。"
+    },
+    {
+      "en": "Guillermo Rauch (01:27:13):\nThank you, Lenny. It was so fun.",
+      "zh": "Guillermo Rauch (01:27:13):\n谢谢你，Lenny。聊得特别开心。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:27:15):\nBye, everyone.",
+      "zh": "Lenny Rachitsky (01:27:15):\n各位，再见。"
+    },
+    {
+      "en": "MUSIC (01:27:18):\n(instrumental music)",
+      "zh": "MUSIC (01:27:18):\n（纯音乐）"
+    },
+    {
+      "en": "Lenny Rachitsky (01:27:19):\nThank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcasts.com. See you in the next episode.",
+      "zh": "Lenny Rachitsky (01:27:19):\n非常感谢你的收听。如果你觉得这期内容有价值，可以在 Apple Podcasts、Spotify 或你常用的播客应用上订阅本节目。也请考虑给我们打个分或留个评论，这真的能帮助更多听众找到这档播客。你可以在 lennyspodcasts.com 上找到所有往期节目，或者了解更多关于本节目的信息。下期再见。"
+    }
+  ]
+}

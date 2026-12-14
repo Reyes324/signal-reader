@@ -1,0 +1,900 @@
+{
+  "id": "lenny-kim-scott",
+  "title": "Kim Scott (Radical Candor): Direct feedback without losing humanity",
+  "author": "Kim Scott × Lenny Rachitsky",
+  "org": "《激进坦诚》作者",
+  "category": "产品战略与思维",
+  "type": "podcast",
+  "url": "https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/kim-scott/transcript.md",
+  "wordCount": 16026,
+  "zhCharCount": 31454,
+  "audioFile": "/data/audio/lenny-kim-scott.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:38:07.744Z",
+  "summaryData": {
+    "title_zh": "Kim Scott《激进坦诚》：如何直接给反馈，又不丢掉人性",
+    "one_liner": "真正的坦诚不是敢怼人，而是在真心关怀的同时把难听的真话说清楚——沉默才是最大的残忍。",
+    "summary": "《激进坦诚》是 Lenny 播客史上被嘉宾推荐次数最多的书，销量超百万册、译成23种语言。作者 Kim Scott 曾在 Google 带 AdSense、YouTube 团队，任教 Apple University，也为 Dropbox、Twitter 等公司做高管教练。这次访谈她把框架落到可操作层面：纵轴「真心关怀」、横轴「直接挑战」，两者兼具才是激进坦诚；只挑战不关怀是「令人讨厌的攻击」，只关怀不挑战是「毁灭性同理心」，两者皆无则堕入「操纵性虚伪」。她指出约90%的人90%的错误都落在毁灭性同理心——我们因为怕伤人而闭嘴，反而害了对方。她用 Google 上司那句「你每三个词就说一次『嗯』，这让你听起来很蠢」的亲身经历，说明狠话背后恰恰是最深的关怀；也强调关系无法规模化，但文化可以。对产品、技术与设计从业者而言，这是一套可直接用于代码评审、设计评审与一对一沟通的语言工具：别问「你有反馈吗」，改问「我做什么或不做什么，能让你更容易和我共事」，并且必须用你自己的话说出来。",
+    "key_points": [
+      "激进坦诚=真心关怀×直接挑战。四象限中最常见的失败不是攻击，而是「毁灭性同理心」：Kim 估计90%的人90%的错误都发生在这一格——为了不伤感情而不说对方本该知道的事。",
+      "「以激进坦诚之名」行凶是最典型的误用。攻击性反馈会把对方推入战或逃状态，生理上根本听不进你说什么，因此既伤人又低效；更糟的是意识到自己像混蛋后，人往往退向假装同意的「操纵性虚伪」。",
+      "Google 时期的关键一课：上司先真诚肯定，再直指「你每三个词说一次『嗯』，让你听起来很蠢」。同样的话她不会对团队里更善于倾听的人说——措辞的锋利程度，恰恰来自对具体这个人的了解与在乎。",
+      "索取反馈要换问法：「你有任何反馈给我吗」等于白费口舌，对方只会说「都挺好」。改成「我可以做什么、或停止做什么，能让你更容易和我共事？」并且不要照抄 Kim 的原话——不像你自己说的，别人就不信你真想听答案。",
+      "关系无法规模化，文化可以。领导者对直属团队的真实关怀（如父亲确诊癌症时那句「你回家，我们替你写覆盖计划」）会向下传导，形成关怀的文化；框架应当作指引具体对话的指南针，而非评判自己和他人的标尺。"
+    ],
+    "quotes": [
+      "「不是刻薄，是清楚。」——曼哈顿街头一位陌生人对我说的话，也是《激进坦诚》的起源。",
+      "就像我突然意识到，自己整个职业生涯牙缝里都塞着一大片菠菜，却没有一个人有起码的礼貌告诉我它在那儿。"
+    ],
+    "tags": [
+      "激进坦诚",
+      "反馈文化",
+      "团队管理",
+      "领导力",
+      "Kim Scott",
+      "Lenny's Podcast"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# Inside Devin: The AI engineer that's set to write 50% of its company’s code this year | Scott Wu",
+      "zh": "# 走进 Devin：这位 AI 工程师今年将写下公司 50% 的代码 | Scott Wu"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 逐字稿"
+    },
+    {
+      "en": "Kim Scott (00:00:00):\nIf you say, \"Do you have any feedback for me?\" You're wasting your breath. The other person's going to say, \"Oh no, everything's fine.\" The question that I like to ask is, \"What could I do or stop doing that would make it easier to work with me?\" Do not write down my question because if you sound like Kim Scott and not like yourself, then other people are not going to believe you want the answer. It needs to sound authentic to you, and if everybody can write down their question, who they're going to ask it of and then pop it into their calendar right now, this will be one of the most productive podcasts in all of podcast land.",
+      "zh": "Kim Scott (00:00:00):\n如果你问\"你对我有什么反馈吗？\"，那就是白费口舌。对方一定会说：\"没有没有，一切都挺好的。\"我喜欢问的问题是：\"我可以做些什么、或者不再做什么，能让你和我共事更轻松？\"别照抄我这个问题——因为如果你听起来像 Kim Scott 而不像你自己，别人就不会相信你是真心想听答案。这个问题得用你自己的话说出来才真诚。如果每个人都能写下自己的问题、想好要问谁，然后现在就把它加进日历，那这期节目就会成为整个播客界最有产出的节目之一。"
+    },
+    {
+      "en": "Lenny (00:00:33):\nToday my guest is Kim Scott. Kim is the author of Radical Candor, which is the single most referenced book on this podcast. The book has sold over 1 million copies, has been translated into twenty-three languages. It was such an honor to have Kim on the podcast. Prior to this book, Kim was a CO coach at Dropbox, Qualtrics, Twitter and many other tech companies. She was a member of the faculty at Apple University. Before that, she led AdSense, YouTube and DoubleClick teams at Google. Prior to that, Kim managed a pediatric clinic in Kosovo and started a diamond cutting factory in Moscow. She's also working on a new book that you can pre-order now called Radical Respect. In our conversation, we get very practical and very tactical about practicing radical candor. Kim briefly describes the core idea, shares, language and phrases and words you can use to get better at practicing radical candor.",
+      "zh": "Lenny (00:00:33):\n今天的嘉宾是 Kim Scott。Kim 是《Radical Candor》（彻底坦率）的作者，这是本播客被引用最多的一本书。这本书销量超过 100 万册，已被翻译成 23 种语言。能请到 Kim 上节目，我深感荣幸。在写这本书之前，Kim 曾在 Dropbox、Qualtrics、Twitter 等多家科技公司担任 CO coach（首席运营官教练），也曾在 Apple University 任教。再往前，她在 Google 领导过 AdSense、YouTube 和 DoubleClick 团队。更早的时候，Kim 在科索沃管理过一家儿科诊所，还在莫斯科开办过一家钻石切割工厂。她目前正在写一本新书《Radical Respect》，现在已经可以预订。在这次对话中，我们非常务实、非常具体地聊了如何践行彻底坦率。Kim 简要介绍了核心理念，分享了能让你更好地践行彻底坦率的语言、句式和用词。"
+    },
+    {
+      "en": "(00:01:24):\nShe shares tips for people-pleasers like myself. Also, a lot of very concrete advice for how to get feedback. Also, what to do if your culture is on the ruinous empathy side of the spectrum, or even worse, obnoxious aggression and so much more. I guarantee listening to this episode will make you a better leader and a better employee. With that, I bring you Kim Scott after a short word from our one featured sponsor for this episode.",
+      "zh": "(00:01:24):\n她还为像我这样的\"讨好型人格\"提供了建议，也给出了大量关于如何获取反馈的具体方法。此外还聊到：如果你的文化偏向\"毁灭性同理心\"那一端，甚至更糟、偏向\"令人讨厌的攻击性\"，该怎么办，等等。我保证，听完这一期会让你成为更好的领导者，也成为更好的员工。接下来，先听本期唯一赞助商的一段简短介绍，然后就请出 Kim Scott。"
+    },
+    {
+      "en": "(00:01:50):\nYou fell in love with building products for a reason, but sometimes the day-to-day reality is a little different than you imagined. Instead of dreaming up big ideas, talking to customers and crafting a strategy, you're drowning in spreadsheets and roadmap updates, and you're spending your days basically putting out fires. A better way is possible. Introducing Jira Product Discovery, the new prioritization and road mapping tool built for product teams by Atlassian.",
+      "zh": "(00:01:50):\n你当初爱上做产品是有原因的，但日常现实有时和想象不太一样。你不是在构思大想法、和客户交流、打磨战略，而是被表格和路线图更新淹没，每天基本上都在救火。其实有更好的方式。隆重介绍 Jira Product Discovery——Atlassian 专为产品团队打造的优先级排序与路线图规划新工具。"
+    },
+    {
+      "en": "(00:02:17):\nWith Jira Product Discovery, you can gather all your product ideas and insights in one place and prioritize confidently, finally replacing those endless spreadsheets. Create and share custom product roadmaps with any stakeholder in seconds. And it's all built on Jira where your engineering team's already working. So true collaboration is finally possible. Great products are built by great teams, not just engineers, sales support, leadership, even Greg from finance. Anyone that you want can contribute ideas, feedback, and insights in Jira Product Discovery for free, no catch. And it's only $10 a month for you. Say goodbye to your spreadsheets and the never-ending alignment efforts. The old way of doing product management is over rediscover what's possible with Jira Product Discovery. Try it for free at atlassian.com/Lenny. That's atlassian.com/Lenny.",
+      "zh": "(00:02:17):\n有了 Jira Product Discovery，你可以把所有产品想法和洞察集中在一处，自信地排定优先级，终于摆脱那些没完没了的表格。几秒钟就能创建自定义产品路线图，并分享给任何相关方。而且它完全构建在 Jira 之上——你的工程团队本来就在那里工作，所以真正的协作终于成为可能。伟大的产品由伟大的团队打造，不只是工程师，还有销售、支持、管理层，甚至财务部的 Greg。你想邀请的任何人都能在 Jira Product Discovery 里免费贡献想法、反馈和洞察，没有任何附加条件。而你自己每月只需 10 美元。告别表格，告别永无止境的对齐工作。旧的产品管理方式已经过时了，用 Jira Product Discovery 重新发现可能性。访问 atlassian.com/Lenny 免费试用。网址是 atlassian.com/Lenny。"
+    },
+    {
+      "en": "(00:03:13):\nKim, thank you so much for being here and welcome to the podcast.",
+      "zh": "(00:03:13):\nKim，非常感谢你来参加，欢迎来到这个播客。"
+    },
+    {
+      "en": "Kim Scott (00:03:17):\nThank you for having me. I'm excited for our conversation.",
+      "zh": "Kim Scott (00:03:17):\n谢谢你邀请我。我很期待我们的对话。"
+    },
+    {
+      "en": "Lenny (00:03:20):\nYour book, Radical Candor is the single most recommended book on this podcast. I don't know if you know this podcast well, but at the end of the podcast, I ask every guest, \"What are two or three books you recommend most to other people?\" And your book has come up the most of any book mentioned on the podcast.",
+      "zh": "Lenny (00:03:20):\n你的书《Radical Candor》是本播客被推荐最多的一本书。我不知道你是否熟悉这个节目，但在每期结尾我都会问嘉宾：\"你最常向别人推荐的两三本书是什么？\"而你的书，是节目里提到过的所有书中出现次数最多的。"
+    },
+    {
+      "en": "Kim Scott (00:03:37):\nAmazing. Well, tell your listeners I love them and I'm grateful to them.",
+      "zh": "Kim Scott (00:03:37):\n太棒了。那请告诉你的听众，我爱他们，也很感谢他们。"
+    },
+    {
+      "en": "Lenny (00:03:45):\nOkay, they'll hear this. So I'm really excited to have you on chat about all the things that you teach and your book. For people that have heard the term Radical Candor, have maybe skimmed the book, maybe even read the book a while ago, but don't truly remember or understand the concept. Could you just spend just a few minutes giving a high level overview of the concept of Radical Candor?",
+      "zh": "Lenny (00:03:45):\n好的，他们会听到的。所以我特别兴奋能请你来聊聊你教的所有东西和你的书。有些人听过\"Radical Candor\"这个词，也许粗略翻过这本书，甚至很久以前读过，但并没有真正记住或理解这个概念。你能花几分钟，从整体上概述一下 Radical Candor 这个概念吗？"
+    },
+    {
+      "en": "Kim Scott (00:04:04):\nAbsolutely. Radical Candor is just what happens when you care personally and challenge directly at the same time. And I think it's probably best understood by what it's not because we all fail on one of those two dimensions or both of them multiple times a day. So you can think about it as a two by two framework. On the vertical axis is care personally, the horizontal axis is challenge directly. What happens when we remember to challenge directly, but we forget to show that we care personally. That is what I call obnoxious aggression, and it's really important to distinguish between radical candor and obnoxious aggression. I think one of the mistakes that people often make about, and I've gotten a lot, you write a book about feedback, you're going to get a lot of it, and I've heard a lot of feedback that sometimes teams will be rolling out the idea of Radical Candor and someone will charge into the room and say, \"In the spirit of Radical Candor,\" and then they act like a garden variety jerk.",
+      "zh": "Kim Scott (00:04:04):\n当然。Radical Candor 就是当你同时做到\"真心关怀\"（care personally）和\"直接挑战\"（challenge directly）时所发生的事。我觉得理解它最好的方式，可能是看它\"不是\"什么，因为我们每天都会在这两个维度中的一个、或者两个上多次失手。你可以把它想成一个二乘二的框架：纵轴是\"真心关怀\"，横轴是\"直接挑战\"。当我们记得直接挑战，却忘了表达真心关怀时，会发生什么？这就是我所说的\"令人讨厌的攻击性\"（obnoxious aggression）。区分 Radical Candor 和令人讨厌的攻击性非常重要。我想人们常犯的一个错误是——我收到过很多反馈，你写一本关于反馈的书，就一定会收到大量反馈——我听到很多反馈说，有时团队正在推行 Radical Candor 的理念，某个人冲进房间说：\"本着 Radical Candor 的精神……\"然后表现得像个再普通不过的混蛋。"
+    },
+    {
+      "en": "(00:05:00):\nAnd that is not the spirit of Radical Candor. That's the spirit of obnoxious aggression. And obnoxious aggression is a big problem. It's a problem because it hurts other people. It's also a problem because it's inefficient. If I'm a jerk to you Lenny, then I'm going to send you into fight or flight mode and then you literally cannot hear what I'm saying, so I'm wasting my breath. But I don't know if this is true for you, but for me, there's a third problem. And the third problem is that when I realize I've acted like a jerk, when I realize I've landed in obnoxious aggression, it's not actually my instinct to go the right way on care personally. Instead, it's my instinct to go the wrong way on challenge directly and to pretend that I agree when I disagree, and then I wind up in the worst place of all, manipulative insincerity.",
+      "zh": "(00:05:00):\n那不是 Radical Candor 的精神，那是令人讨厌的攻击性的精神。而令人讨厌的攻击性是个大问题。它是问题，因为它伤害别人；它也是问题，因为它低效。如果我对你态度恶劣，Lenny，我就会把你推入\"战斗或逃跑\"模式，那时你根本听不进我在说什么，所以我是在白费口舌。但我不知道你是不是也这样，对我来说还有第三个问题。第三个问题是：当我意识到自己表现得很混蛋、意识到自己落进了\"令人讨厌的攻击性\"象限时，我的本能其实并不是往\"真心关怀\"的正确方向走，而是往\"直接挑战\"的错误方向退——明明不同意，却假装同意。于是我最终落到了最糟糕的地方：操纵式虚伪（manipulative insincerity）。"
+    },
+    {
+      "en": "(00:05:48):\nAnd it's kind of fun to tell stories about obnoxious aggression and manipulative insincerity. If you watch The Office or any show about problems at work or problems in any kind of relationship really, you're going to see a lot of episodes about obnoxious aggression and manipulative insincerity. But I think the real rub comes and the fact that these, even though this is what we like to talk about, these two problems are what we like to talk about, these are not the most common problem. By far and away the most common problem occurs when we do remember to show that we care personally because you know what? Most people try to be nice people. So we do remember to show that we care personally, but we're so worried about not hurting someone's feelings or not offending them, that we fail to tell them something they'd be better off knowing in the long run. And that is what I call ruinous empathy. So that is Radical Candor in a nutshell. That's the TLDR. But please do read.",
+      "zh": "(00:05:48):\n讲\"令人讨厌的攻击性\"和\"操纵式虚伪\"的故事挺有意思。如果你看过《The Office》（办公室），或者任何讲职场问题、乃至任何关系中问题的剧，你会看到大量关于这两种情形的剧情。但我觉得真正棘手的地方在于：尽管这是我们最爱谈论的两个问题，它们却不是最常见的问题。远远最常见的情况是：我们确实记得表达真心关怀——因为你知道吗，大多数人都想做个好人。所以我们记得表达关怀，但我们太担心伤害对方的感情、太担心冒犯他们，以至于没能告诉他们一些长远来看知道了会更好的事。这就是我所说的\"毁灭性同理心\"（ruinous empathy）。这就是 Radical Candor 的简要概括，算是 TLDR（太长不看版）。但还是请务必读原书。"
+    },
+    {
+      "en": "Lenny (00:06:40):\nAmazing and we'll link to a diagram of this two by two for people that aren't visual thinkers and want to actually see it. So just to make it super clear, if you're challenging directly, basically being very candid with feedback, but it's not clear you care deeply about the person, you call that obnoxious aggression.",
+      "zh": "Lenny (00:06:40):\n太棒了。我们会附上这个二乘二框架的示意图链接，方便那些不擅长视觉化思考、想真正看到图的人。为了说得特别清楚：如果你在直接挑战，也就是给出非常坦率的反馈，但看不出你深切关心这个人，你把这种情况叫做\"令人讨厌的攻击性\"。"
+    },
+    {
+      "en": "Kim Scott (00:06:40):\nYes.",
+      "zh": "Kim Scott (00:06:40):\n是的。"
+    },
+    {
+      "en": "Lenny (00:06:57):\nAnd if you make it clear, you care a lot about the person but aren't actually giving them direct candid feedback, you call that ruinous empathy.",
+      "zh": "Lenny (00:06:57):\n而如果你明确表达了很关心这个人，却没有真正给出直接坦率的反馈，你把这种情况叫做\"毁灭性同理心\"。"
+    },
+    {
+      "en": "Kim Scott (00:07:05):\nYes, exactly.",
+      "zh": "Kim Scott (00:07:05):\n对，完全正确。"
+    },
+    {
+      "en": "Lenny (00:07:06):\nWhich of these buckets do you find most people fall into? Is there a percentage of people or companies?",
+      "zh": "Lenny (00:07:06):\n你觉得大多数人落在哪个象限？有没有关于人或公司的比例数据？"
+    },
+    {
+      "en": "Kim Scott (00:07:11):\nYeah, I mean, I would say 90% of us make 90% of our mistakes in that ruinous empathy bucket. It's by far and away the most common problem. But I think all of us make mistakes in the other quadrants as well. And very often we kind of, I think one of, if I'm going to offer some self-criticism of this framework, it's much easier to notice when one has been ruinously empathetic. It's almost like, give yourself some critical feedback. \"I work too hard.\" But it's much harder to notice when we've been manipulatively insincere and obnoxiously aggressive. And maybe I could have named those things because very often manipulative insincerity is sort of self-protective insincerity. Very often obnoxious aggression is just extreme frustration. So I want people to use this framework not to judge themselves or other people harshly, but like a compass to guide specific conversations with specific people to a better place and to help us understand when we're going in the wrong direction, which we are all bound to do on a daily basis.",
+      "zh": "Kim Scott (00:07:11):\n是的，我想说，我们90%的人，90%的错误都出在\"毁灭性同理心\"（ruinous empathy）这个象限里。这是最常见的问题，没有之一。但我觉得，我们每个人在其他几个象限里也都会犯错。而且常常是这样——如果要对这个框架做点自我批评的话，我会说：人更容易察觉自己什么时候陷入了毁灭性同理心。这有点像给自己一个听起来像批评的\"批评\"：\"我工作太拼了。\"但要察觉自己什么时候在\"操纵性虚伪\"（manipulative insincerity）和\"令人讨厌的攻击\"（obnoxious aggression）里，就难得多。也许我当初该换个叫法，因为操纵性虚伪往往只是一种自我保护式的虚伪，而令人讨厌的攻击往往只是极度的挫败感。所以我希望大家用这个框架，不是为了苛刻地评判自己或别人，而是把它当成一个指南针，指引你和某个具体的人的某次具体对话走向更好的方向，帮我们意识到自己什么时候走偏了——而这种走偏，我们每个人每天都在所难免。"
+    },
+    {
+      "en": "Lenny (00:08:26):\nI want to talk about all those things and also how to get better at these things. But before we do that, it's very hard to change. And it's also hard just to challenge directly innately, it's hard for people to be candid, just to give people a little motivation to invest in this skill. What sort of impact do you see when people develop the skill of being better at radical candor?",
+      "zh": "Lenny (00:08:26):\n这些我都想聊，也想聊聊怎么在这些方面做得更好。但在那之前——改变本身就很难，直接挑战他人这件事本身也很难，坦诚对人不容易。所以先给大家一点投入这项技能的动力吧：当一个人把 Radical Candor 练得更好之后，你会看到什么样的影响？"
+    },
+    {
+      "en": "Kim Scott (00:08:48):\nWhen we get better at radical candor? I mean, I'll tell you a story in fact about the impact it had on my life, some radical candor, but the sort of abstract answer to your question is we build better relationships and we do better work and we're more successful and we're happier. You ready for a story? Let's do it. Love stories. Okay. So shortly after I joined Google, this was now a very long time ago, 2004, I had to give a presentation to the founders and the CEO about how the AdSense business was doing. And I walked into the room and there in one corner of the room was one of the founders on an elliptical trainer wearing toe shoes and a bright blue spandex unitard, super tight, not what I was expecting or frankly wanting to see in the room. And there in the other corner of the room was the CEO doing his emails like his brain had been plugged into the machine.",
+      "zh": "Kim Scott (00:08:48):\n当我们把 Radical Candor 做得更好之后？我给你讲个故事吧，讲讲一次 Radical Candor 对我人生的影响。不过抽象一点回答你的问题是：我们会建立更好的关系，把工作做得更好，更成功，也更快乐。准备好听故事了吗？那就来吧，我喜欢听故事。好。我加入 Google 后不久——那是很久以前了，2004年——我要向两位创始人和 CEO 汇报 AdSense 业务的情况。我走进会议室，房间的一个角落里坐着一位创始人，正在踩椭圆机，穿着五指鞋和一件亮蓝色的氨纶连体紧身衣，绷得紧紧的，完全不是我预期、坦白说也不是我想在会议室里看到的画面。另一个角落里，CEO 正在处理邮件，那架势就像他的大脑被直接插进了机器里。"
+    },
+    {
+      "en": "(00:09:49):\nSo probably like you in such a situation, I felt a little bit nervous. How was I supposed to get these people's attention? Luckily for me, the AdSense business was on fire. And when I said how many new customers we had added, the CEO almost fell off his chair. \"What did you say? This is incredible. Do you need more engineers? Do you need more marketing dollars?\" So I'm thinking the meeting's going all right. In fact, I now believe that I am a genius. And I walked out of the room, I walked past my boss and I was expecting a high five a pat on the back. And instead she said to me, \"Why don't you walk back to my office with me?\" And I thought, Oh gosh, I screwed something up in there and I'm sure I'm about to hear about it. And she began not by telling me what I had done wrong, but what had gone well in the meeting, not in the feedback sandwich.",
+      "zh": "(00:09:49):\n所以，大概和你在那种场合一样，我有点紧张。我要怎么才能吸引这些人的注意力？幸运的是，AdSense 业务当时火得不行。当我说出我们新增了多少客户时，CEO 差点从椅子上摔下来。\"你说什么？太不可思议了。你需要更多工程师吗？需要更多市场预算吗？\"我心想，这会开得挺顺利啊。事实上，那一刻我觉得自己是个天才。我走出会议室，经过我老板身边，本以为会迎来一个击掌、一句拍肩膀的夸奖。结果她对我说：\"要不要跟我回我办公室一趟？\"我心想，完了，我在里面肯定搞砸了什么，这下要挨批了。但她开口不是先说我哪里做错了，而是先说会上哪些地方做得好——而且不是那种\"反馈三明治\"。"
+    },
+    {
+      "en": "(00:10:37):\nI think there's a less polite term for that. I'm not sure how you feel about cussing on your podcast.",
+      "zh": "(00:10:37):\n我觉得那玩意儿有个不太客气的叫法。不知道你的播客能不能说脏话。"
+    },
+    {
+      "en": "Lenny (00:10:37):\nIt's acceptable, fully acceptable.",
+      "zh": "Lenny (00:10:37):\n可以，完全可以。"
+    },
+    {
+      "en": "Kim Scott (00:10:43):\nNot in the shit sandwich since the word, but really seeming to mean what she said. But of course, all I wanted to do was hear about what I had done wrong. And eventually she said to me, \"You said um a lot in there, were you aware of it?\" And with this, I braved a huge sigh of relief if that was all I had done wrong who really cared. And I kind of made this brush off gesture with my hand. I said, \"Yeah, I know, it's a verbal tech. It's no big deal, really.\" And then she said to me, \"I know this great speech coach. I bet Google would pay for it. Would you like an introduction?\" And once again, I made this brush off gesture with my hand.",
+      "zh": "Kim Scott (00:10:43):\n不是那种\"狗屎三明治\"（shit sandwich）——既然这个词都能说了——她是真心实意在说那些话。但我当然只想听自己到底哪儿做错了。最后她对我说：\"你在里面说了很多个'嗯'，你自己意识到了吗？\"听到这儿，我长舒一口气：要是我就错在这儿，谁在乎啊。我还用手做了个不以为然的挥开动作，说：\"是啊我知道，口头禅嘛，真没什么大不了的。\"然后她对我说：\"我认识一位很棒的演讲教练，我敢说 Google 愿意出这笔钱。要不要我帮你引荐一下？\"我又一次挥手打发了她。"
+    },
+    {
+      "en": "(00:11:14):\nI said, \"Oh, I'm busy. I don't have time for a speech coach. Didn't you hear about all these new customers?\" And then she said to me, \"I can tell when you do that thing with your hand, then I'm going to have to be a lot more direct with you. When you say um every third word, it makes you sound stupid.\" Now she's got my full attention. And some people might say it was mean of her to say I sounded stupid, but in fact, it was the kindest thing that she could have done for me at that moment in my career because she knew me well enough to know that if she didn't use just those words with me, and by the way, this is a really important point, she never would've used those words with other people on her team who were perhaps a better listener than I was.",
+      "zh": "(00:11:14):\n我说：\"哎呀我很忙，没时间找什么演讲教练。你没听见我们新增了多少客户吗？\"这时她对我说：\"我能看出来，你一旦做出那个挥手的动作，我就得对你更直接一点了。你每三个词就说一个'嗯'，这让你听起来很蠢。\"这下我的注意力全被她抓住了。有人可能会说，她说我听起来很蠢，太刻薄了。但事实上，在我职业生涯的那个节点上，这是她能为我做的最善意的事。因为她足够了解我，知道如果不用这样的措辞，我根本听不进去。顺便说一句，这一点非常重要：她绝不会对团队里其他人用这样的措辞，那些人也许比我更善于倾听。"
+    },
+    {
+      "en": "(00:11:56):\nBut she knew me well enough. She cared personally enough to know that if she didn't use those words with me, I never would've gone to visit the speech coach and I wouldn't have learned that she was not exaggerating. And this was news to me because I had raised millions of dollars for two different startups giving presentations. I thought I was pretty good at it. And it really got me to thinking sort of why had no one told me. It was almost like I suddenly realized I'd been marching through my whole career with a giant hunk of spinach in between my teeth and nobody had had the common courtesy to tell me it was there. So why had no one else told me. But what was it about her leadership style that made it so seemingly easy for her to tell me? And as I thought about that, I realized it really came down to those two things.",
+      "zh": "(00:11:56):\n但她足够了解我，也足够真心在意我，知道如果不这么说，我永远不会去找那位演讲教练，也就不会发现她一点都没夸张。这对我来说是个新闻，因为我可是靠做演示为两家不同的创业公司融到过几百万美元的人，我一直觉得自己挺擅长这个。这件事真的让我开始琢磨：为什么之前没人告诉过我？就好像我突然意识到，自己整个职业生涯一路走来，牙缝里一直卡着一大片菠菜叶，却没有一个人出于起码的礼貌提醒我一声。所以，为什么别人都没告诉我？她的领导方式里到底有什么，让她能这么轻松地对我说出口？想着想着，我意识到，归根结底就是那两件事。"
+    },
+    {
+      "en": "(00:12:41):\nShe cared personally and she challenged directly. She cared about me not just as an employee but as a human being. For example, when my father was diagnosed with late stage cancer, I was devastated and she could tell that I was devastated. And she said, \"Kim, look, you go to the airport, fly home to Memphis, you need to be with your family. Your team and I will sit down and write your coverage plan.\" That's what great teams do for one another. And those were the kinds of things, that was the kind of thing that she did. She couldn't do, of course, for all 5,000 people in her organization, no matter how talented you are, relationships don't scale. But she did do those things for her direct reports and the people who she worked most closely with, all of us.",
+      "zh": "(00:12:41):\n她真心关怀，同时直接挑战。她在意的不只是作为员工的我，而是作为一个人的我。举个例子，我父亲被确诊为癌症晚期时，我整个人都垮了，她看得出来我垮了。她说：\"Kim，听着，你去机场，飞回孟菲斯，你需要和家人在一起。你的团队和我会坐下来，把你的工作接管方案写好。\"这就是优秀的团队会为彼此做的事。她做的就是这类事。当然，她不可能对组织里全部5000人都这么做——无论你多有才华，关系是无法规模化的。但她对自己的直接下属，以及那些和她共事最紧密的人，也就是我们所有人，确实做到了这些。"
+    },
+    {
+      "en": "(00:13:27):\nAnd when a leader treats their team, the people who they interact with on a day-to-day basis with that kind of real care, then it's much more likely that their direct reports in turn are going to treat their teams with real care. And that creates a culture of caring. And even though relationships don't scale, culture does scale. So that was part of it. But of course there's also this challenge directly part which is equally as important. And I learned very quickly beyond a shadow of a doubt that if I screwed up, she was going to tell me and she was going to keep telling me until it penetrated my sometimes thick skull.",
+      "zh": "(00:13:27):\n当一个领导者用这种真实的关怀去对待自己的团队、对待每天打交道的人，那么他的直接下属也更有可能用真实的关怀去对待他们各自的团队。这就形成了一种关怀的文化。虽然关系无法规模化，但文化可以。这是其中一部分。当然还有\"直接挑战\"这一部分，同样重要。我很快就确信无疑地明白了一件事：只要我搞砸了，她一定会告诉我，而且会一直说，直到这话穿透我那颗有时相当迟钝的脑袋为止。"
+    },
+    {
+      "en": "Lenny (00:14:07):\nI had a manager that was also very good at this. He was very good at just giving me very direct feedback, and I knew that he was only doing it because he cared about my future. To kind of follow this thread and get a little tactical, is there language or phrases or ways of communicating that you recommend people use to either challenge directly and avoid people getting defensive or make it clear you care deeply?",
+      "zh": "Lenny (00:14:07):\n我也遇到过一位很擅长这个的管理者。他特别擅长给我非常直接的反馈，而我知道他这么做只是因为他在乎我的未来。顺着这条线往下聊，稍微落地一点：有没有什么你推荐大家使用的措辞、句式或沟通方式，既能直接挑战又不至于让对方起防御心，或者能清楚地传达出你是真心在意的？"
+    },
+    {
+      "en": "Kim Scott (00:14:31):\nPeople always want me to give them a script. And the problem with the script is that if I write it, you're going to sound like Kim Scott and not like yourself. And then people won't really think you mean what you're saying. But I do think there are some important things to consider when having these conversations. I think you want to go into the conversation, and by the way, everything I'm about to say applies to praise as much as it does to criticism. And I want to pause for a moment. That story is helpful because that's the kind of thing that has happened to so many of us, that's not unique to me. However, praise is even more important than criticism in terms of radical candor. Radical candor is not all about the boss giving the employee criticism. It should always start with soliciting feedback and it should include more praise and criticism, but anyway, way without offering up shit sandwiches.",
+      "zh": "Kim Scott (00:14:31):\n人们总希望我给他们一套话术。话术的问题在于：如果是我写的，你说出来就会像 Kim Scott，而不像你自己。那样别人就不会真的相信你是发自内心的。不过我确实认为，进行这类对话时有一些重要的东西值得考虑。我觉得你在进入对话时——顺便说一句，我接下来要说的一切，对表扬和对批评同样适用。我想在这里停一下。刚才那个故事之所以有用，是因为它是发生在我们很多人身上的一类事，并不是我独有的经历。但就 Radical Candor 而言，表扬其实比批评更重要。Radical Candor 绝不是老板一味批评员工。它应该永远从主动征求反馈开始，而且应该包含比批评更多的表扬——总之，别端出\"狗屎三明治\"。"
+    },
+    {
+      "en": "(00:15:31):\nSo anyway, I think that the important thing for these conversations, these sort of two-minute impromptu moments of management, is to go into the conversation being humble. To me, I call it candor and not truth because if I march into a room and I say, \"Lenny, I'm going to tell you the truth.\" I'm kind of implying I've got a pipeline to God and you don't know anything. And that's not what this is all about. This is a dialogue, not a monologue. So to me, candor implies here's how I understand the situation. I'm also curious to know how you understand the conversation. So you want to go in being humble, you might be wrong, and that's totally fine. Omniscience is not a requirement for radical candor, thank heavens. So you want to be humble. You want to state your intention to be helpful. You want to remember in your own head and you want to make it explicit to the other person that you're telling them this to help them.",
+      "zh": "(00:15:31):\n总之，我觉得这类对话——这种两分钟的即兴管理时刻——最重要的是带着谦逊进入对话。我把它叫做\"坦诚\"（candor）而不是\"真相\"（truth），因为如果我大步走进房间说：\"Lenny，我要告诉你真相。\"那我其实是在暗示自己有一条通向上帝的专线，而你什么都不懂。这不是我们要做的事。这是对话，不是独白。所以对我来说，坦诚意味着：这是我理解的情况，我也很好奇你是怎么理解这件事的。你要带着谦逊进去，你可能是错的，这完全没问题。谢天谢地，彻底坦率并不要求你无所不知。所以你要谦逊，要表明你想帮忙的意图。你自己心里要记住，也要明确告诉对方：我说这些是为了帮你。"
+    },
+    {
+      "en": "(00:16:25):\nYou're not trying to be dominant or kick them in the shins or anything like that. You're telling them this because you care about them. So you want to state your intention to be helpful. You want to have these conversations right away, almost immediately. I mean, there's exceptions to everything I'm saying. None of this is absolute. But usually if I'm telling myself and Lenny, you can tell me if you have the same problem, but if I tell myself, Oh, I'm going to wait for a better moment to tell this person this thing, what I'm really saying is I'm never going to say. So if the purpose of praise is to tell people what to do more of, and the purpose of criticism is to tell them what to do less of, why wait. So you want to do it immediately unless you are so upset that you're going to say it in a terrible way or the other person is so upset that they can't hear you. But usually that's not the case.",
+      "zh": "(00:16:25):\n你不是想压人一头，也不是想踹人家小腿之类的。你说这些是因为你在乎他们。所以要表明你想帮忙的意图。而且这些对话要马上进行，几乎是立刻。当然，我说的每一条都有例外，没有什么是绝对的。但通常来说，如果我对自己说——Lenny，你可以告诉我你有没有同样的毛病——如果我对自己说\"哦，我等个更好的时机再跟这个人说这件事\"，我真正的意思其实是\"我永远都不会说\"。既然表扬的目的是告诉别人哪些事要多做，批评的目的是告诉他们哪些事要少做，那还等什么呢？所以要立刻去做，除非你气到会用很糟糕的方式说出来，或者对方情绪激动到根本听不进去。但通常不是这种情况。"
+    },
+    {
+      "en": "(00:17:16):\nYou also want, and in the before times I used to say have these conversations in person. Now I say have these conversations synchronously and I'm going to recommend phone over video. There's a lot of evidence coming out of University of Chicago and probably other places, but that's the article I've read that there's more noise than signal in facial expressions and body language, especially if somebody is just a little square on a computer screen. But it also may be true in real life, like the phone actually may be one of our best communication innovations of all time because when you're talking to someone on the phone, you're listening to the words that they are saying to you, and that is really what you want to do in this moment. So make sure that you're having these conversations synchronously, because what you want to do next is gauge how it's landing.",
+      "zh": "(00:17:16):\n还有一点，在\"从前\"我会说这些对话要当面进行。现在我说要同步进行，而且我更推荐打电话而不是视频。芝加哥大学（可能还有其他机构）出了很多研究证据，我读过的那篇文章就来自那里：面部表情和肢体语言里的噪音多于信号，尤其是当对方只是电脑屏幕上的一个小方块时。不过这在现实中可能也成立。电话也许是我们有史以来最好的沟通发明之一，因为当你和某人通电话时，你在听他们说出来的话，而这正是此刻你最该做的事。所以一定要同步进行这些对话，因为接下来你要判断对方的反应。"
+    },
+    {
+      "en": "(00:18:15):\nSo I'll talk about that in a minute. And you can't gauge how something is landing if you're sending an email or a text, and Slack is just a feedback train wreck waiting to happen. I once coached someone who kept giving feedback over Slack and I finally just quit coaching him. I was like, \"If you keep making this mistake, I can't be your coach.\" So don't do that. Take a moment to pick up the phone and call the person. Go back to those old AT&T commercials when I was a kid. Reach out and touch someone. You want to show you care.",
+      "zh": "(00:18:15):\n这个我一会儿再讲。如果你发邮件或发短信，你根本没法判断对方的反应，而 Slack 简直是一场随时会发生的反馈车祸。我曾经辅导过一个人，他老是在 Slack 上给反馈，最后我干脆不辅导他了。我说：\"如果你一直犯这个错误，我就没法当你的教练了。\"所以别这么干。花点时间拿起电话打给对方。回到我小时候那些 AT&T 的老广告——伸出手，触碰某个人（Reach out and touch someone）。你要让对方看到你在乎。"
+    },
+    {
+      "en": "(00:18:52):\nSo let's review. You want to be humble, you want to be helpful, you want to do it immediately. You want to do it in person or at least synchronously. If you can't do it in person. You also want to praise in public and criticize in private, and you don't want to give people either praise or criticism about their personality. So if you want to remember all that, it's HHIIPPP, two H's, two I's, kind of three P's depending on how you count.",
+      "zh": "(00:18:52):\n我们回顾一下。你要谦逊（humble），要有帮助之心（helpful），要立刻去做（immediately）。要当面做，如果做不到当面，至少要同步做（in person）。还要公开表扬、私下批评（praise in public, private criticism），而且无论表扬还是批评，都不要针对别人的性格（personality）。如果你想把这些都记住，那就是 HHIIPPP：两个 H，两个 I，还有大概三个 P，看你怎么数了。"
+    },
+    {
+      "en": "(00:19:21):\nAnd so let's double-click though on this not about personality point. I think it's really important to remember that for both praise and criticism, you want to use sort of context, observation, result, next step. So context, in the meeting, observation, when you said um every third word, result, it made you sound stupid. Next step, go to the speech coach. Also is important for praise, in the meeting context, when you offered both sides of the argument, observation, result is it earned you credibility. Next step is do more of that. So you can call it CORE, you can think about that as CORE. I used to call it CORN, but I got some feedback that corn is like some shorthand for porn on TikTok. So I call it CORE instead, HIP CORE.",
+      "zh": "(00:19:21):\n我们再深入聊聊\"不要针对性格\"这一点。我觉得很重要的一点是，无论表扬还是批评，都要用这样一个结构：情境（context）、观察（observation）、结果（result）、下一步（next step）。比如情境：在会上；观察：你每三个词就说一个\"嗯\"；结果：这让你听起来很蠢；下一步：去找演讲教练。表扬也一样重要：情境是在会上，观察是你把争论双方的观点都摆了出来，结果是这为你赢得了可信度，下一步是这样的事多做。所以你可以把它叫做 CORE，就按 CORE 来记。我以前叫它 CORN，但有人给我反馈说，corn 在 TikTok 上好像是 porn 的某种简写。所以我改叫 CORE 了，HIP CORE。"
+    },
+    {
+      "en": "Lenny (00:20:16):\nWow, that is amazing. Thank you for sharing all that. So the E at the end stands for?",
+      "zh": "Lenny (00:20:16):\n哇，太棒了。谢谢你分享这些。那最后那个 E 代表什么？"
+    },
+    {
+      "en": "Kim Scott (00:20:20):\nNext step, big E.",
+      "zh": "Kim Scott (00:20:20):\n下一步（next step），大写的 E。"
+    },
+    {
+      "en": "Lenny (00:20:21):\nOh, I see the E is the next, you skipped the N, clever.",
+      "zh": "Lenny (00:20:21):\n哦，我明白了，E 是 next 里的那个，你跳过了 N，真 clever。"
+    },
+    {
+      "en": "Kim Scott (00:20:26):\nYes. I don't know, clever or ridiculous. Maybe I should just call it HIP CORN,",
+      "zh": "Kim Scott (00:20:26):\n是啊。我也不知道这算聪明还是荒唐。也许我该干脆就叫 HIP CORN，"
+    },
+    {
+      "en": "Lenny (00:20:31):\nRight? No, I think either one's great. So you share this example of the speaking example. Maybe if we can do another example just to reinforce this framework.",
+      "zh": "Lenny (00:20:31):\n对吧？不，我觉得两个都挺好。你刚才举了演讲的例子。要不我们再来一个例子，把这个框架再巩固一下。"
+    },
+    {
+      "en": "Kim Scott (00:20:43):\nLet's do a little ruinous empathy.",
+      "zh": "Kim Scott (00:20:43):\n那我们来讲讲\"毁灭性同理心\"（ruinous empathy）吧。"
+    },
+    {
+      "en": "Lenny (00:20:47):\nOkay, great. Let's do it.",
+      "zh": "Lenny (00:20:47):\n好，太好了。开始吧。"
+    },
+    {
+      "en": "Kim Scott (00:20:47):\nHow about that? That is the mistake. I think that I am really focused in the book Radical Candor and also in my next book Radical Respect. That's the mistake I really want to eliminate.",
+      "zh": "Kim Scott (00:20:47):\n怎么样？这就是那个错误。我在《Radical Candor》这本书里，还有我的下一本书《Radical Respect》里，都非常关注这个问题。这是我最想消除的错误。"
+    },
+    {
+      "en": "Lenny (00:21:00):\nLet's do it.",
+      "zh": "Lenny (00:21:00):\n那就讲吧。"
+    },
+    {
+      "en": "Kim Scott (00:21:00):\nBecause ruinous empathy creates this false harmony, which is really bad. So here's my ruinous empathy story. I had just hired this guy, we'll call him Bob, and I liked Bob a lot. He was smart, he was charming, he was funny. He would do stuff like we're at a manager offsite playing one of those endless get to know you games. And everybody was getting more and more and more stressed out. So start up, we've got a lot going on. And Bob was the guy who had the courage to raise his hand and to say, \"I can tell everyone is getting stressed. I want to get to know all of you. I've got an idea. It'll help us do that and it'll be really fast.\"",
+      "zh": "Kim Scott (00:21:00):\n因为毁灭性同理心会制造一种虚假的和谐，这非常糟糕。下面是我的毁灭性同理心故事。我刚招了一个人，我们就叫他 Bob 吧，我很喜欢 Bob。他聪明、有魅力、幽默。他会做这样的事：我们在一次管理层外出会上玩那种没完没了的相互认识游戏，所有人都越来越焦虑。毕竟是创业公司，事情一大堆。而 Bob 就是那个有勇气举手的人，他说：\"我看得出大家都压力很大。我很想认识你们所有人。我有个主意，能帮我们做到这一点，而且很快。\""
+    },
+    {
+      "en": "(00:21:41):\nWhatever his idea was, if it was really fast, we were down with it. And Bob says, \"Let's just go around the table and confess what candy our parents used when potty training us.\" Really weird but really fast. And then for the next 10 months, every time there was a tense moment in a meeting, Bob would whip out just the right piece of candy for the right person at the right moment. And we all remember that was the weirder thing. Like Hershey Kisses right here. That was what my parents used to potty train me.",
+      "zh": "(00:21:41):\n不管他的主意是什么，只要真的快，我们都愿意。然后 Bob 说：\"我们就绕着桌子轮流坦白一下，小时候父母训练我们上厕所时用的是什么糖。\"真的很怪，但也真的很快。接下来十个月里，每次会议上出现紧张时刻，Bob 都会在恰当的时刻，为恰当的人掏出恰到好处的那颗糖。我们都记得那是最怪的一件事。比如这儿的好时之吻（Hershey Kisses），我父母当年就是用这个训练我上厕所的。"
+    },
+    {
+      "en": "(00:22:16):\nAnd so Bob was quirky, but he brought a little levity to the office. Everybody kind of loved working with Bob. There was one problem with Bob. He was doing terrible work. He would hand stuff into me and there was shame in his eyes. He kind of knew it wasn't good enough. He was very creative, but riddled with sloppy mistakes. And I would say something to Bob along the lines of, \"Oh Bob, this is such a great start. You're so awesome. We all love working with you. Maybe you can make it just a little bit better.\" So let's pause for a moment. Why did I say such a banal thing to Bob? I think part of the problem was that I liked Bob and I really didn't want to hurt his feelings.",
+      "zh": "(00:22:16):\n所以 Bob 是有点古怪，但他给办公室带来了一点轻松气氛。大家差不多都挺喜欢和 Bob 一起工作。但 Bob 有一个问题：他的工作做得很糟。他把东西交给我时，眼里带着羞愧。他其实心里知道这不够好。他很有创意，但满是粗心的错误。而我会对 Bob 说类似这样的话：\"哦 Bob，这个开头太棒了。你太厉害了。我们都喜欢和你共事。也许你可以再稍微改进一点点。\"我们在这里停一下。我为什么会对 Bob 说这么平庸无用的话？我想一部分原因是我喜欢 Bob，真的不想伤他的感情。"
+    },
+    {
+      "en": "(00:23:05):\nSo that was the ruinous empathy part of why I said that. But also part of the problem was something more insidious, a little bit of manipulative insincerity, because Bob was popular and Bob was also sensitive kind of. And there was part of me that was afraid if I told Bob in no uncertain terms that his work wasn't nearly good enough, he would get upset. He might even start to cry and then everybody would think I was a big, you know what? So the part of me that was worried about my reputation as a leader, that was the manipulative insincerity part, the part of me that was worried about Bob's feelings, that was the ruinous empathy part. And this went on for 10 months, 10 long months, and I was so puzzled the whole time I couldn't understand what was going on. I learned much later that one of the issues perhaps was that Bob was smoking pot in the bathroom three times a day, which maybe explained all that candy that he had at all times.",
+      "zh": "(00:23:05):\n这就是我那么说的毁灭性同理心那一面。但另一部分原因更阴暗一些，是有点操纵式虚伪（manipulative insincerity）：因为 Bob 很受欢迎，而且也算比较敏感。我心里有一部分害怕，如果我毫不含糊地告诉 Bob 他的工作远远不够好，他会难过。他甚至可能会哭，然后所有人都会觉得我是个大混蛋。所以我担心自己作为领导者的声誉的那部分，是操纵式虚伪；担心 Bob 感受的那部分，是毁灭性同理心。这种状况持续了十个月，漫长的十个月，而我全程都很困惑，搞不懂到底发生了什么。很久以后我才知道，其中一个问题也许是 Bob 每天要在洗手间抽三次大麻——这或许也解释了他为什么随时都揣着那么多糖。"
+    },
+    {
+      "en": "(00:24:11):\nBut I didn't know any of that at the time. All I knew is that Bob was consistently doing bad work, but I wasn't really dealing with it. And eventually the inevitable happened. I realized that if I didn't fire Bob, I was going to lose all my best performers because not only had it been unfair to Bob not to tell him, I also had been unfair to everyone on the team. And they were frustrated. Their deliverables were late because his deliverables were late. They weren't able to do their best work because they were having to spend so much time redoing his work.",
+      "zh": "(00:24:11):\n但当时我对此一无所知。我只知道 Bob 的工作一直做得很差，而我并没有真正去处理这件事。最终，不可避免的事情还是发生了。我意识到，如果我不开除 Bob，我就会失去团队里所有最优秀的人——因为不告诉他真相，不仅对 Bob 不公平，对团队里的每个人也都不公平。他们很沮丧。他们的交付物延期，是因为他的交付物延期；他们没法做出最好的工作，因为他们不得不花大量时间返工他做的东西。"
+    },
+    {
+      "en": "(00:24:46):\nAnd the people who were best at their jobs were going to quit because they wanted to be able to do their best work. They were going to go to a different company where they could do their best work. And so I sat down to have a conversation with Bob that I should have begun frankly 10 months previously. And when I finished explaining to him where things stood, he kind of pushed his chair back from the table. He looked me right in the eye and he said, \"Why didn't you tell me?\" And as that question was going around in my head with no good answer, he looked at me again and he said, \"Why didn't anyone tell me? I thought you all cared about me.\" And now I realized that by not telling Bob, thinking I was being so nice, I'm having to fire him as a result. Not so nice after all. But it was too late to say Bob because at this point even he agreed he should go because his reputation on the team was just shot.",
+      "zh": "(00:24:46):\n而那些工作做得最好的人打算辞职，因为他们想做出自己最好的成果。他们会去另一家能让他们发挥所长的公司。于是我坐下来，跟 Bob 进行了一场坦白说十个月前就该开始的对话。当我把情况向他解释完，他把椅子往后推了推，直视着我的眼睛说：\"你为什么不告诉我？\"这个问题在我脑子里打转，我找不到一个好答案。他又看着我说：\"为什么没有人告诉我？我以为你们都在乎我。\"这时我才明白，我一直以为自己是在做好人、不告诉 Bob，结果却不得不开除他。原来这一点也不好。但对 Bob 来说已经太晚了，因为到这个时候连他自己都同意该走了——他在团队里的声誉已经彻底毁了。"
+    },
+    {
+      "en": "(00:25:46):\nAll I could do in the moment was make myself a very solemn promise that I would never make that mistake again, and that I would do everything in my power to help other people avoid making that mistake. It was so painful. It was painful for me. It was painful for Bob, much more painful for Bob actually, and it was bad for the whole team and it was bad for our investors. We weren't getting results because of my ruinous empathy and ruinous empathy slash manipulative insincerity. It's much harder to admit the manipulative insincerity part. And that is really why I'm here talking to you because I want all of your listeners to avoid making that mistake because it's the most painful and the most common mistake that I think leaders and not just leaders, I mean all of us make this mistake in all of our relationships.",
+      "zh": "(00:25:46):\n那一刻我唯一能做的，就是对自己许下一个非常郑重的承诺：绝不再犯同样的错误，并且尽我所能帮助别人避免犯这个错误。那太痛苦了。对我很痛苦，对 Bob 也很痛苦——其实对 Bob 要痛苦得多；这对整个团队都不好，对我们的投资人也不好。我们拿不出成果，就是因为我的毁灭性同理心（ruinous empathy），以及毁灭性同理心加操纵性虚伪（manipulative insincerity）。承认操纵性虚伪的那一部分要难得多。这也正是我今天来跟你聊的原因：我希望你的所有听众都能避免犯这个错误，因为它是我认为领导者——不只是领导者，我是说我们所有人，在我们所有的关系中——会犯的最痛苦、也最常见的错误。"
+    },
+    {
+      "en": "Lenny (00:26:41):\nI love that this also gives an example of the impact of getting better at this point of you'll lose not just the people that are not necessarily great, but also other high performers on the team because they're seeing people slip through the cracks that aren't amazing. And if you're not practicing this early, your team basically becomes not high performing.",
+      "zh": "Lenny (00:26:41):\n我很喜欢这一点，它还举了一个例子，说明在这方面做得更好会带来什么影响：你不只会失去那些不一定出色的人，还会失去团队里其他高绩效者，因为他们看到那些表现不佳的人被放任不管。如果你不尽早实践这件事，你的团队基本上就不再是高绩效团队了。"
+    },
+    {
+      "en": "Kim Scott (00:27:00):\nYeah, exactly. You're going to lose your top performers. And I think very often people are afraid to tell someone on their team when their work isn't good enough because they're afraid of losing them. But that's not a good reason. You should be helping this person to improve. This person deserves to have a job where they can excel and you either help them excel on this team or you help them find a different job where they can excel, because everyone can do great work somewhere. And Bob could have done great work. Maybe I would've helped him keep it to the weekends because he's very creative and very smart, but the floppy mistakes just got in the way of his ability to do his best work.",
+      "zh": "Kim Scott (00:27:00):\n对，就是这样。你会失去最顶尖的人。我觉得很多时候，人们不敢告诉团队成员他们的工作不够好，是因为怕失去这个人。但这不是个好理由。你应该帮助这个人进步。这个人值得拥有一份能让他出色的工作，你要么帮他在这个团队里做到出色，要么帮他找到另一份能让他出色的工作，因为每个人都能在某个地方做出很棒的工作。Bob 本来是可以做出很棒的工作的。也许我会帮他把那些事控制在周末——因为他很有创造力，也很聪明——但那些粗心大意的错误妨碍了他做出最好的工作。"
+    },
+    {
+      "en": "Lenny (00:27:50):\nSo following that thread, I imagine the reason you didn't tell him early, and most people don't do this well, is many people are, you can maybe call them people pleasers. I'm a recovering people pleaser, I'll say. It's just hard to give people hard feedback. You want people to like you. It's not a natural state for a lot of people. What do you find helps people get over this kind of need to be liked as a leader and helps them be more candid?",
+      "zh": "Lenny (00:27:50):\n顺着这条线索，我猜你没有早点告诉他、以及大多数人做不好这件事的原因，是很多人可以说是\"讨好型人格\"。我自己就是个正在戒掉的讨好型人格者。给别人尖锐的反馈真的很难。你希望别人喜欢你。对很多人来说，这不是自然而然的状态。你发现有什么办法能帮助人们克服作为领导者这种\"想被喜欢\"的需求，让他们更坦诚？"
+    },
+    {
+      "en": "Kim Scott (00:28:15):\nI think that one of the things that was helpful for me anyway, so you can tell me if it's helpful for you, was realizing that my job was not to be liked. My job was to care about other people and to get out of my own head and to become others focused is what helped me kind of let go of the need to be liked. I think that also as a woman, I think there was something extra, as my teenage children would say, there was something extra for me because the sort of likability- competence bias that a lot of women face pushed me, especially early in my career, in the wrong direction on challenge directly.",
+      "zh": "Kim Scott (00:28:15):\n我觉得至少对我有帮助的一件事——你可以告诉我对你有没有用——是意识到我的工作不是被人喜欢。我的工作是关心他人，是从自己的脑子里走出来，把注意力转向别人，这才帮我放下了\"想被喜欢\"的需求。我还觉得，作为一个女性，用我那十几岁孩子的话说，我身上还多了点\"额外的东西\"，因为很多女性面临的那种\"讨喜度—能力偏见\"（likability-competence bias），尤其在我职业生涯早期，把我往\"直接挑战\"的反方向推。"
+    },
+    {
+      "en": "(00:29:04):\nAnd it made it much harder for me to, because often I would say something and I would say it even more gently than my colleagues who were men, but people would say, \"Ah, Kim is a real whatever.\" And they weren't saying, Kim is obnoxious. I was being unjustly accused of obnoxious aggression and it wasn't obnoxious or they were accusing me of being bossy or or abrasive or whatever. And it's really hard. I would also say when it comes to eliciting feedback, it's really important to be open to it and it's really important to separate the wheat from the chaff from the feedback you're getting.",
+      "zh": "(00:29:04):\n这让我难上加难，因为我常常说一件事时，比男性同事说得更委婉，可人们还是会说：\"唉，Kim 真是个什么什么样的人。\"他们并不是在说 Kim 令人讨厌。我被不公正地指责为\"令人讨厌的攻击性\"（obnoxious aggression），可我并不令人讨厌；或者他们说我霸道、说话冲，诸如此类。这真的很难。我还想说，在 solicit 反馈这件事上，保持开放的心态非常重要，而且把你收到的反馈里的麦子和糠分开，也非常重要。"
+    },
+    {
+      "en": "Lenny (00:29:41):\nSo in this example of Bob, say you were to do it now, what would you do differently other than give him feedback earlier? Is there something you've learned about just how you would've phrased it or approached it?",
+      "zh": "Lenny (00:29:41):\n那么在 Bob 这个例子里，假设你现在再来一次，除了更早给他反馈之外，你会有什么不同的做法？关于措辞或处理方式，你有没有学到什么？"
+    },
+    {
+      "en": "Kim Scott (00:29:58):\nI think probably what I would do, and I would love to hear what you would've said to Bob too, I certainly don't have all the answers, but probably what I would've said is let's go back to the first time Bob handed work into me with shame in his eyes. I would've said, \"Bob, maybe I'm misinterpreting the expression on your face, but it looks to me like you are not happy with this. What's going on?\" And so I would've asked him to diagnose it himself and I want to pause on that because that can be very risky. He might have said to me, \"I think this is awesome. This is my best work,\" and now I've kind of made my job of giving him feedback a little bit harder. So it's not always the right thing to ask questions, but I would've tried to ask it before I had examined the work when I noticed that he looked uncomfortable himself.",
+      "zh": "Kim Scott (00:29:58):\n我想我大概会这么做——我也很想听听你会对 Bob 说什么，我当然没有全部答案——但我大概会这么说：让我们回到 Bob 第一次眼里带着羞愧把工作交给我的那一刻。我会说：\"Bob，也许是我误读了你脸上的表情，但在我看来，你好像对这个不太满意。是怎么回事？\"这样我就让他自己去诊断问题。我想在这里停一下，因为这可能很有风险。他可能会对我说：\"我觉得这很棒啊，这是我最好的作品。\"那我给他反馈这件事反而变得更难了一点。所以提问并不总是正确的做法，但我会试着在自己还没看过那份工作之前、在我注意到他自己看起来不自在的时候就问出来。"
+    },
+    {
+      "en": "(00:30:47):\nAnd I think also another thing I've learned about noticing, I said earlier that there's a lot of evidence that we often misinterpret each other's facial expressions and body language. So I would've tried to say that with some humility, it seems like you're not, maybe I'm wrong, but you don't look to me like you're happy with this. And I would've given him an opportunity to say, \"Yeah, maybe I need to do it again.\" Let's imagine though that he said, \"Oh no, it's awesome. It's ready.\" So then I get it and I look at it. I would have not been shy about pointing out very specifically every problem that I saw in that piece of work, every single one. Sometimes it can be tempting when you're giving someone feedback to say, \"Oh, there's a number of careless mistakes here. Can you go back and look at it again,\" and the person will notice a few of them and then you got to go, sometimes it's useful to show someone a pattern.",
+      "zh": "(00:30:47):\n另外我还学到一点关于\"观察\"的事。我前面说过，有大量证据表明我们经常误读彼此的面部表情和肢体语言。所以我会试着带着一点谦逊去说：看起来你好像……也许我错了，但在我看来你并不满意这份东西。这样我就给了他一个机会说：\"是啊，也许我得重做一遍。\"不过我们假设他说的是：\"哦不，这很棒，可以交了。\"那我就接过来看。我会毫不含糊地、非常具体地指出我在那份工作里看到的每一个问题，一个都不漏。有时候给人反馈时，你会忍不住说：\"哦，这里有一些粗心的错误，你能回去再看一遍吗？\"对方会发现其中几个，然后你还得再来一轮。有时候，把一种模式指给对方看是有用的。"
+    },
+    {
+      "en": "(00:31:53):\nAll of the careless mistakes, especially if someone is defensive or if you think they're likely to be defensive, if you think they're likely to do to you what I did to my boss, oh no, everything's fine. It's no big deal. You need to move out on the challenge directly dimension. You need to be prepared to keep going until you have communicated with a person. And that was really the problem with Bob. He probably would not have started to cry. I think my fear around his tears was probably more about my fear than what was actually likely to happen. But I think we do fear someone else getting upset more often than they actually get upset. We have kind of a negativity bias when it comes to part of the reason why we're reluctant to give feedback.",
+      "zh": "(00:31:53):\n把所有粗心的错误都指出来，尤其是当对方有防御心理，或者你觉得他们很可能会有防御心理的时候——如果你觉得他们很可能会像我对我的老板那样对你说\"哦不，一切都好，没什么大不了的\"。那你就需要在\"直接挑战\"这个维度上往前推进。你要做好准备，一直说下去，直到真正跟这个人沟通到位。这才是 Bob 这件事真正的问题所在。他大概不会哭出来。我想我对他眼泪的恐惧，更多是出于我自己的恐惧，而不是实际可能发生的事。但我觉得，我们害怕别人难过的频率，确实高于他们真正难过的频率。在某种程度上，我们有一种负面偏差，这也是我们不愿意给反馈的部分原因。"
+    },
+    {
+      "en": "Lenny (00:32:42):\nAnd I think to your point, that we want to be liked, like you said, that you should get over that. I think that's obviously very hard just to be like, \"Nah, I'm not going to worry about that.\" But I think your point is really important that you'll be liked later if you don't do the hard thing now. It'll only get worse if you just let it continue happening.",
+      "zh": "Lenny (00:32:42):\n我想接着你说的那点——我们都想被喜欢，而你说应该放下这个。显然，光是说一句\"算了，我不操心这个了\"是很难做到的。但我觉得你有一点特别重要：如果你现在不做这件难事，以后也不会被喜欢。你要是任由它继续发生，情况只会变得更糟。"
+    },
+    {
+      "en": "Kim Scott (00:33:01):\nAnd I think also for me to say to myself going into that conversation, it's more important for me to demonstrate care, that I care about Bob than it is for Bob to like me, and if I demonstrate that I care about Bob, then I'm going to do the right thing that will ultimately create the conditions for a good relationship with Bob. Me pulling my punches did not create the conditions for a good relationship with Bob.",
+      "zh": "Kim Scott (00:33:01):\n而且我觉得，走进那场对话之前，我对自己说的是：比起让 Bob 喜欢我，更重要的是让他看到我在乎他。如果我能表现出我真的在乎 Bob，那我就会去做正确的事，而这最终会为我和 Bob 之间的良好关系创造条件。我之前手下留情、不敢把话说透，并没有为这段关系创造任何好的条件。"
+    },
+    {
+      "en": "Lenny (00:33:31):\nI actually did that and I learned this from a manager of mine is just almost work backwards from ask them, what do you want to achieve in your career? Where do you want to go in this company and make sure they know you know what they want, and then basically work backwards from to get there. Here's the things you need to get, and here's the thing you did recently that isn't necessarily on the track and here's what we should be working on if you want to get to the skull that you have.",
+      "zh": "Lenny (00:33:31):\n我确实这么做过，这是从我的一位经理那里学来的：几乎就是倒推——先问他们，你在职业生涯里想达成什么？你想在这家公司走到哪一步？并且确保他们知道，你清楚他们想要什么。然后基本上就从那个目标往回倒推：要走到那儿，你需要具备这些东西；而你最近做的这件事，未必在这条轨道上；如果你真想达到自己设定的那个目标，我们接下来该在这些地方下功夫。"
+    },
+    {
+      "en": "Kim Scott (00:33:57):\nYeah, I think one of the really important things that all managers can do for their direct reports to show that they care is to have real meaningful career conversations, where you talk about their life story, sort of their past, whatever part of it they're comfortable talking to you about so that you understand what motivates them at work. And I would have three separate 45 minute conversations, so one about their past, one about their future, their dreams for the future, and it's not just the next couple of years. It's like imagine at the height of your career you have everything you want. What does it look like? And give me three or four different pictures of that because very few of us know what we want to do when we grow up.",
+      "zh": "Kim Scott (00:33:57):\n对，我觉得所有管理者能为下属做的、最能体现\"我在乎你\"的一件重要事情，就是进行真正有意义的职业对话。在对话里，你会聊到他们的人生故事，也就是他们的过去——他们愿意跟你聊的那部分——好让你理解是什么在驱动他们工作。我会安排三场各自独立的 45 分钟对话：一场聊过去，一场聊未来，聊他们对未来的梦想，而且不只是接下来这几年。而是设想一下：在你职业生涯的巅峰，你拥有了自己想要的一切，那会是什么样子？请给我三四个不同的画面，因为我们中很少有人真正知道自己长大后想做什么。"
+    },
+    {
+      "en": "(00:34:40):\nThen the third conversation is to sort of sit down with your director report and come up with a career action plan. So given what motivates you and where you want to go, what are the skills that it would be useful for you to develop so that you can get where you want to go and who can I introduce you to? What are the educational opportunities? Can we tweak your job so that you're gaining those skills so you're at least taking a step in the direction of your dreams, even if you're not there yet?",
+      "zh": "(00:34:40):\n第三场对话，则是和你的下属坐下来，一起制定一份职业行动计划。既然知道了什么在驱动你、你想去哪里，那么为了到达那儿，发展哪些技能对你有用？我可以把你介绍给谁？有哪些学习机会？我们能不能微调一下你的工作内容，让你能练到这些技能，这样即便你还没抵达梦想，至少也在朝那个方向迈出一步？"
+    },
+    {
+      "en": "Lenny (00:35:11):\nAwesome. I have a post about this. I'll link to in the show notes that gives people a guide to having these conversations, and there's a spreadsheet I share with people like, here's an action plan you can come up with your teammate and here's what you're going to work on these next six months.",
+      "zh": "Lenny (00:35:11):\n太棒了。我写过一篇相关的文章，会在节目笔记里放上链接，给大家一份进行这类对话的指南。我还分享了一个表格，大意是：这是你可以和团队成员一起制定的行动计划，这是接下来六个月你们要着手做的事。"
+    },
+    {
+      "en": "Kim Scott (00:35:24):\nDid you read the book When they Win, You Win by Russ Laraway?",
+      "zh": "Kim Scott (00:35:24):\n你读过 Russ Laraway 写的《When They Win, You Win》吗？"
+    },
+    {
+      "en": "Lenny (00:35:24):\nNo.",
+      "zh": "Lenny (00:35:24):\n没有。"
+    },
+    {
+      "en": "Kim Scott (00:35:29):\nOh, he has a hundred pages on career conversations and he's also built sort of some tools that help people. So check that out.",
+      "zh": "Kim Scott (00:35:29):\n哦，他这本书里有整整一百页讲职业对话，而且还做了一些配套工具来帮助大家。可以去看看。"
+    },
+    {
+      "en": "Lenny (00:35:39):\nAnd it's called When You Win... When They Win, You Win.",
+      "zh": "Lenny (00:35:39):\n书名是叫 When You Win……When They Win, You Win。"
+    },
+    {
+      "en": "Kim Scott (00:35:41):\nWhen They Win, You Win.",
+      "zh": "Kim Scott (00:35:41):\n《When They Win, You Win》。"
+    },
+    {
+      "en": "Lenny (00:35:42):\nAmazing.",
+      "zh": "Lenny (00:35:42):\n太好了。"
+    },
+    {
+      "en": "Kim Scott (00:35:42):\nYes, by Russ Laraway, he and I worked together at Google and then we started a company together.",
+      "zh": "Kim Scott (00:35:42):\n是的，作者是 Russ Laraway。我和他在 Google 共事过，后来我们还一起创办了一家公司。"
+    },
+    {
+      "en": "Lenny (00:35:48):\nOh wow. Okay, cool. We'll link to them in the show notes. Maybe I'll get him on the podcast too. Great.",
+      "zh": "Lenny (00:35:48):\n哇，好吧，很酷。我们会在节目笔记里放上链接。说不定我也把他请来上播客。太好了。"
+    },
+    {
+      "en": "Kim Scott (00:35:51):\nYeah, he'd be great.",
+      "zh": "Kim Scott (00:35:51):\n嗯，他会是很棒的嘉宾。"
+    },
+    {
+      "en": "Lenny (00:35:53):\nOkay, so we've been chatting about ways individually to get better at some of these skills. Another area that I think people struggle with is the company culture often isn't welcoming of direct feedback. So there's a question, so you probably saw this on Twitter. I asked people, what should I ask you? And a lot of people came in with a lot of questions and there's one that came in from Pete, so I'm just going to read it along these lines. So this question is just how do you practice being radically candid in a culture? And most cultures are like this where people aren't ready for direct feedback. Since company culture is often closer to ruinous empathy and being radically candid is more of a long-term good than a short-term good. You could potentially risk retention with your employees if you're too direct with them. So how do you think about finding this balance of being candid but not pissing people off, or do you just hire people that are open and ready for direct feedback and that's kind of how you solve that problem?",
+      "zh": "Lenny (00:35:53):\n好，我们刚才一直在聊个人如何把这些技能练得更好。另一个我觉得大家常常卡住的地方是：公司文化往往并不欢迎直接反馈。这里有个问题——你可能在 Twitter 上看到过，我问大家\"我该问她什么\"，很多人提了很多问题，其中有一个来自 Pete，我就照着这个思路念一下。这个问题是：在一种文化里，你要怎么践行彻底坦率？大多数文化都是这样——人们并没有准备好接受直接反馈。因为公司文化通常更接近\"毁灭性的同理心\"（ruinous empathy），而彻底坦率带来的更多是长期收益而非短期收益。如果你对员工太直接，可能会有留不住人的风险。所以你怎么看这个平衡：既坦诚，又不把人惹毛？还是说，你就干脆只招那些开放、能接受直接反馈的人，用这种方式来解决问题？"
+    },
+    {
+      "en": "Kim Scott (00:36:45):\nI don't think you can only hire people who are open and ready for direct feedback because it's hard for all of us. I just want to acknowledge that, it's hard for me. I mean, I wrote the book, I believe in it to my core and sometimes it's still hard for me. It's hard for me to hear it and it's hard for me to deliver it. This is a really difficult thing to do. The good thing about that two by two is it makes it look easy, which is useful, but it's not easy. So anyway, I think there are, to answer Pete's question, I think there are a few things that can help. There's really an order of operations to radical candor, and if you begin with soliciting criticism, then you take the first and most important step to improving your relationship with that person enough that it becomes easier for you to give it as well as to get it.",
+      "zh": "Kim Scott (00:36:45):\n我不认为你可以只招那些开放、能接受直接反馈的人，因为这件事对我们所有人都很难。我想先承认这一点：这对我来说也很难。我是写这本书的人，我从骨子里相信它，但有时候我还是会觉得难。听别人给我反馈很难，给别人反馈也很难。这真的是一件很难做到的事。那个 2×2 矩阵的好处在于，它让这件事看起来很简单，这很有用，但它其实并不容易。总之，回到 Pete 的问题，我觉得有几件事会有帮助。彻底坦率其实是有一套操作顺序的：如果你从主动征求批评开始，你就迈出了改善与对方关系的第一步，也是最重要的一步——关系改善到一定程度后，你给出反馈和接受反馈都会变得更容易。"
+    },
+    {
+      "en": "(00:37:35):\nSo I want to leave folks with some sort of steps on how to solicit feedback, and this is true, especially if you're a boss, but it's true in all your relationships. You can use this at home as well. So if you say, \"Do you have any feedback for me?\" You're wasting your breath. The other person's going to say, \"Oh no, everything's fine.\" Nobody in your life accepts your teenage children. If you have teenage children, they'd really want to give you some criticism, but nobody else in your life really wants to give you criticism. And so you want to think about how you're going to ask the person that's going to be most likely to elicit a response. The question that I like to ask is, \"What could I do or stop doing that would make it easier to work with me?\" But do not write down my question because if you sound like Kim Scott and not like yourself, then other people are not going to believe you want the answer. It needs to sound authentic to you.",
+      "zh": "(00:37:35):\n所以我想给大家留下一些征求反馈的具体步骤。如果你是老板，这一点尤其适用，但它适用于你所有的关系，在家里也能用。如果你只是问\"你对我有什么反馈吗？\"，那你就是在白费口舌。对方会说：\"没有啊，一切都挺好的。\"你生活里没有人真的想给你批评——除了你十几岁的孩子。如果你有青春期的孩子，他们可是真的很想批评你几句，但除此之外，没人真心想给你提意见。所以你得琢磨，怎么问才最可能得到回应。我喜欢问的问题是：\"我可以做点什么，或者停止做点什么，能让和我共事变得更轻松？\"但千万别照抄我这句话，因为如果你听起来像 Kim Scott 而不像你自己，别人就不会相信你是真的想要答案。它必须听起来是你自己的话。"
+    },
+    {
+      "en": "(00:38:33):\nI was working with Christa Quarles when she was CEO of OpenTable and she said, \"Kim, I could never imagine those words coming out of my mouth.\" She said, \"The way I like to ask is tell me why I'm wrong.\" Okay, that's fine too. It demands an answer to her question. But of course there were a couple of people on her team who felt that that was too aggressive, that shut them down, so she had to adjust her question. Being authentic does not mean ignoring the impact you're having on others. So you want to think about your question, you want to think about who you're going to ask that question of, and if everybody can write down their question, who they're going to ask it of and then pop it into their calendar right now, this will be one of the most productive podcasts in all of podcast land.",
+      "zh": "(00:38:33):\nChrista Quarles 担任 OpenTable CEO 的时候，我和她合作过。她说：\"Kim，我完全无法想象这些话从我嘴里说出来。\"她说：\"我喜欢这么问：告诉我，我哪里错了。\"好吧，这也行。她那个问法是在要求对方必须给出回答。但当然，她团队里有几个人觉得这样太咄咄逼人，反而让他们闭嘴了，所以她还得调整自己的问法。做真实的自己，并不意味着可以无视你对别人造成的影响。所以你要想清楚自己的问题，也要想清楚你要向谁提这个问题。如果每位听众都能把自己的问题、要问的对象写下来，然后现在就把它塞进日历里，那这期节目就会成为整个播客世界里最有产出的节目之一。"
+    },
+    {
+      "en": "Lenny (00:39:22):\nLet's spend more time on this actually. So what is it you recommend, that they pick? How many people would you recommend they pick, and ask feedback from?",
+      "zh": "Lenny (00:39:22):\n我们其实可以在这里多花点时间。你建议他们怎么选？你建议挑多少人去征求反馈？"
+    },
+    {
+      "en": "Kim Scott (00:39:28):\nWell, I think if you are a manager, you need to be soliciting every week feedback from each of your direct reports, and you need to sort of, I would budget five minutes at the end of your one-on-one to solicit feedback. So mostly a one-on-one should be your employees setting the agenda and your employee's time and don't by the way, save up when you have to give feedback. Don't save it up for your one-on-one and definitely don't save it up for a performance review. You want to give that in the moment. We can talk more about that in a second, but when you're soliciting feedback, save five minutes at the end of your one-on-one and ask that go-to question. And you also want to ask that go-to question of your cross-functional peers who you work most closely with and of your boss. And I think you don't want to ask the same question every single time. It'll start to sound like you don't really want the answer, but you want to make this part of your daily weekly routine with the people who you interact most closely with.",
+      "zh": "Kim Scott (00:39:28):\n我觉得，如果你是管理者，你需要每周都向每一位直接下属征求反馈。我会在一对一会议的最后预留五分钟来征求反馈。一对一的大部分时间应该由员工来定议程，那是员工的时间。顺便说一句，当你需要给别人反馈时，别攒着。别攒到一对一的时候再说，更绝对不要攒到绩效评估的时候。你要当场就给。这个我们待会儿可以再展开。但在征求反馈这件事上，就在一对一的最后留出五分钟，问那个你常用的问题。你也应该把这个常用问题拿去问与你合作最紧密的跨部门同事，以及你的老板。而且我觉得，不要每次都问一模一样的问题，那样会让人觉得你其实并不想要答案。你要做的是，把这件事变成你和那些日常打交道最密切的人之间每天、每周的固定动作。"
+    },
+    {
+      "en": "Lenny (00:40:34):\nSo you added to the end of this your one-on-one agenda, and two versions of this question are, what am I doing wrong? Which is that one I guess you iterated.",
+      "zh": "Lenny (00:39:22):\n所以你把它加在一对一议程的最后。这个问题有两个版本，一个是\"我哪里做错了？\"，我猜那就是你迭代出来的那一版。"
+    },
+    {
+      "en": "Kim Scott (00:40:43):\nTell me why I'm wrong or what am I doing wrong or what could I do or stop doing that would make it easier to work with me? Or what should I stop doing? What should I start doing? What should I continue doing? Those are some common ones. What do you like to ask Lenny?",
+      "zh": "Kim Scott (00:40:43):\n告诉我我哪里错了，或者我做错了什么，或者我可以做点什么、停止做什么，能让别人跟我共事更轻松？或者我该停止做什么？该开始做什么？该继续做什么？这些都是常见的问法。Lenny，你喜欢怎么问？"
+    },
+    {
+      "en": "Lenny (00:41:00):\nI think it was something along the lines of like, what's one thing I could be doing better or what's one way I could be helping you be more successful?",
+      "zh": "Lenny (00:41:00):\n我记得大概是这样的：有哪一件事我可以做得更好？或者有哪一种方式，我能帮你更成功？"
+    },
+    {
+      "en": "Kim Scott (00:41:07):\nThat's a really good one. What's one way I could help you be more successful? Or Jason Rosoff, my co founder at Radical Candor likes to ask, \"What could I have done this week?\" So he time, he time bounds it. \"What could I have done this week to better support you in your work?\" In fact, Jason told me after we had worked together for about a month, he was like, \"Kim, I really hate your go-to question.\" He said, \"It's too open-ended for me. If you can tell me what you're working on and ask me at the end of a meeting specifically what I noticed then that is much better.\"",
+      "zh": "Kim Scott (00:41:07):\n这个问法很好。有哪一种方式，我能帮你更成功？我在 Radical Candor 的联合创始人 Jason Rosoff 喜欢问：\"这周我本来可以做点什么？\"他给问题加了时间限定。\"这周我本来可以做点什么，来更好地支持你的工作？\"其实我们共事大约一个月后，Jason 跟我说：\"Kim，我真的很讨厌你那个常用问题。\"他说：\"对我来说太开放了。如果你能告诉我你在做什么，然后在会议结束时具体问我注意到了什么，那样好得多。\""
+    },
+    {
+      "en": "Lenny (00:41:48):\nHow often do you accept no answer? Just like, no everything's great.",
+      "zh": "Lenny (00:41:48):\n对方说\"没有，一切都挺好\"的时候，你多久会接受这种\"没答案\"的回答？"
+    },
+    {
+      "en": "Kim Scott (00:41:52):\nNever,",
+      "zh": "Kim Scott (00:41:52):\n从不。"
+    },
+    {
+      "en": "Lenny (00:41:53):\nNever,",
+      "zh": "Lenny (00:41:53):\n从不。"
+    },
+    {
+      "en": "Kim Scott (00:41:53):\nNever. I mean, there are some people who really don't like to be put on the spot. So if I can tell that I'm inflicting a cruel and unusual punishment on the person, I'll say, \"Look, you know I'm not perfect. I know I'm not perfect. Next time we meet, I want you to think of something, notice something. It's the thing that you can do that would help me more than anything else that you could do is to tell me when I'm wrong because I need to know that.\" In fact, Andy Grove, who was the CEO of Intel said he used to at the end of his one-on-ones say to people, \"There's one more thing. And he explained to me that that was coded Intel for like this is the most important thing.\" I was working at Apple at the time and I said, \"Oh, did you get that from Steve Jobs?\"",
+      "zh": "Kim Scott (00:41:53):\n从不。我是说，有些人真的很不喜欢被当场逼问。所以如果我能看出来，这对对方来说简直是一种残酷而不寻常的刑罚，我会说：\"听着，你知道我并不完美。我知道我不完美。下次我们见面时，我希望你想出一件事、注意到一件事。你能为我做的最有帮助的事，莫过于在我错的时候告诉我，因为我需要知道。\"其实英特尔的 CEO Andy Grove 说过，他以前在一对一会议结束时会对人说：\"还有一件事。\"他向我解释说，这在英特尔是一句暗语，意思是\"这才是最重要的事\"。我当时在苹果工作，就说：\"哦，这是从 Steve Jobs 那儿学来的吗？\""
+    },
+    {
+      "en": "(00:42:47):\nThat was always how he introduced, \"Just one more thing, the iPad.\" And Andy got immediately very grumpy and very offended, and he said, \"No, we both got it from Colombo. The detective show.\" You can get tips from anywhere. So you want to make sure that you're though letting the person know that you really do care about what they say and that it's really when they give you this critical feedback that you're going to reward it. But that's not the end. Asking that question is only the first step, the bad news about your question, no matter how hard you think about it, and no matter how good a question it is, the other person is still going to feel uncomfortable. There's no such thing as emotional Novocaine. That's why I don't believe in scripts. People believe if I just say the magic words like the door will open, that's not how it works. It's a give and take. So you want to sort of be prepared to embrace that discomfort. The only way out is through. Simplest way to embrace the discomfort is to close your mouth and count to six.",
+      "zh": "(00:42:47):\n那正是他每次的开场方式——\"就还有一件事，iPad。\"Andy 立刻很不高兴，觉得被冒犯了，他说：\"不是，我们俩都是从《神探科伦坡》（Columbo）那部侦探剧里学来的。\"技巧可以从任何地方学。所以你要确保让对方知道，你是真的在意他们说的话，而且当他们给你这种批评性反馈时，你会给予回报。但这还没结束。问出那个问题只是第一步。关于你这个问题的坏消息是：无论你把问题琢磨得多用心、无论这个问题多好，对方仍然会觉得不舒服。世上没有情绪上的奴佛卡因（Novocaine，一种局部麻醉剂）。这也是我不相信话术脚本的原因。人们以为只要念出那句魔法咒语，门就会打开——事情不是这样运作的。这是一场来回的互动。所以你得准备好拥抱那种不适。唯一的出路是穿过去。拥抱不适最简单的办法，就是闭上嘴，数到六。"
+    },
+    {
+      "en": "(00:43:59):\nOnly made it to three just there, and your eyes were popping out.",
+      "zh": "(00:43:59):\n刚才才数到三，你的眼睛就已经瞪出来了。"
+    },
+    {
+      "en": "Lenny (00:44:03):\nThat is so long.",
+      "zh": "Lenny (00:44:03):\n那也太久了。"
+    },
+    {
+      "en": "Kim Scott (00:44:04):\nSix seconds is a really long time. Almost nobody can endure six full seconds of silence. So they'll probably tell you something. So now you've dragged this poor soul out on a conversational limb that they never wanted to go on. They're probably going to say something. The third step is to make sure that you listen with the intent to understand not to respond, because you're probably going to feel defensive and that's okay. It doesn't mean you're a lesser mortal or that you're shut down the feedback. All it means is that you're human. And that's all part of this. You want to figure out how to manage your natural defensive reaction to critical feedback, which you're probably going to have. The simplest tactic I can offer folks there is to think of some follow-up questions.",
+      "zh": "Kim Scott (00:44:04):\n六秒真的很长。几乎没人能忍受整整六秒的沉默。所以他们大概会告诉你点什么。现在你已经把这个可怜人拽到了他压根不想去的对话险境上，他们很可能会说点什么。第三步是确保你倾听的目的是理解，而不是回应，因为你很可能会产生防御心理，而这没关系。这不意味着你低人一等，也不意味着你把反馈的门关上了。这只意味着你是个人。这都是过程的一部分。你要想办法管理自己面对批评性反馈时那种天然的防御反应——你很可能会有。在这方面我能给大家的最简单的招数，就是想几个追问的问题。"
+    },
+    {
+      "en": "(00:44:56):\nSo at breakfast, my daughter not too long ago said to me, \"Mom, I wish you weren't the Radical Candor lady.\" And immediately this wave of parental guilt washed over me and I thought, ah, I'm spending too much time at work. She wants more of my time. I shouldn't be traveling so much. But then I thought, well, I should ask her, make sure I understood. I'm jumping to conclusions here. I'm not listening with the intent to understand. So I asked a follow-up question. I said, \"Well, who do you wish I were?\" And she said, \"I wish you were the lady who minded her own business,\" so I could go spend a little more time at work as far as she was concerned. So you want to make sure you really understand what a person is telling you. And once you feel certain that you really do understand and that you've been open to it, the last and most important step is to reward the candor.",
+      "zh": "(00:44:56):\n不久前吃早饭时，我女儿对我说：\"妈妈，我真希望你不是那个 Radical Candor 女士。\"一股为人母的愧疚感立刻涌上来，我心想，啊，我在工作上花的时间太多了。她想要我多陪她。我不该出那么多差。但接着我想，我应该问问她，确认自己理解对了。我这是在妄下结论。我没有带着理解的意图去倾听。于是我追问了一句，我说：\"那你希望我是谁呢？\"她说：\"我希望你是那个'管好自己事'的女士。\"——也就是说，在她看来，我完全可以再多花点时间在工作上。所以你要确保自己真正理解了对方在告诉你什么。而当你确信自己真的听懂了、也真的保持了开放，最后也是最重要的一步，就是奖励这份坦诚。"
+    },
+    {
+      "en": "(00:45:46):\nA person takes a huge risk, especially if this person is your employee. A person takes a huge risk to give you critical feedback. And if you do not reward that risk richly, you're never going to get any feedback again. So if you agree with the feedback, fix the problem and make your listening tangible, be loud. So-and-so told me that the tea in the break room is terrible, and now we have thirty-five different kinds of tea. Thank you for telling me. And that can demonstrate to people that they're not wasting their breath to come to you. That if you become aware of a problem, you'll fix it. And you also want to, by the way, you want to ask for feedback after you fixed it. Did I over-correct or did I under-correct?",
+      "zh": "(00:45:46):\n一个人要冒很大的风险，尤其当这个人是你的下属。给你批评性反馈，是要冒很大风险的。如果你不丰厚地回报这份冒险，你就再也得不到任何反馈了。所以如果你同意这条反馈，就去把问题解决掉，并且让你的\"倾听\"变得看得见、听得着，要高声说出来。某某告诉我休息室的茶很难喝，现在我们有三十五种不同的茶了。谢谢你告诉我。这能向大家证明，来找你不是白费口舌；只要你意识到问题，你就会去解决。另外顺便说一句，改完之后你还得再要一次反馈：我是矫正过头了，还是矫正不够？"
+    },
+    {
+      "en": "(00:46:31):\nMy boss at Google, the same boss from the um story also told me when she gave me some feedback that I tended to move too fast. And she said, \"Kim, until people and giving you feedback that you're going too slow. You won't have corrected this problem.\" So you kind of want to shoot to over-correct if you get some critical feedback. I also want to though pause on what to do when you get some critical feedback that you disagree with because it can be easy to feel wedged here. And if all you do is say thank you for the feedback, the other person is going to hear something much less polite than a brush off or worse.",
+      "zh": "(00:46:31):\n我在 Google 的上司——就是\"嗯\"那个故事里的同一位上司——给我反馈时也说过，我往往走得太快。她说：\"Kim，除非有人开始反馈说你走得太慢了，否则你就不算把这个问题纠正过来。\"所以收到批评性反馈时，你要瞄准\"矫正过头\"。不过我也想停一下，谈谈当你收到自己并不认同的批评性反馈时该怎么办，因为这里很容易陷入两难。如果你只说一句\"谢谢你的反馈\"，对方听到的东西会比敷衍打发更不客气，甚至更糟。"
+    },
+    {
+      "en": "(00:47:10):\nAnd so what you want to do is you want to look for that five or 10% of whatever the person said that you can agree with, and you want to give voice to that. And then what you want to do is you want to say, \"As for the rest of it, I want to think about it and get back to you.\" And then you've got to get back to them. You got to offer a respectful explanation of why you disagree. And it's tempting to feel like a disagreement poses a risk to our relationships, but it's not disagreement that poses a risk to our relationships. It's unspoken disagreement. Many, I don't know about you Lenny, but a lot of my best professional relationships began with a good respectful disagreement.",
+      "zh": "(00:47:10):\n所以你要做的，是在对方说的话里找出那 5% 或 10% 你能认同的部分，并且把它说出来。然后你要说：\"至于其余的部分，我想再想一想，之后回复你。\"接着你必须真的回复他们。你得给出一个尊重对方的解释，说明你为什么不同意。我们很容易觉得分歧会危及关系，但危及关系的不是分歧，而是没说出口的分歧。我不知道你怎么样，Lenny，但我很多最好的职业关系，都是从一场良好而彼此尊重的分歧开始的。"
+    },
+    {
+      "en": "Lenny (00:47:51):\nInteresting. That reminds me of just watching Squid Games, the reality show on Netflix. Yeah. Have you seen this at all?",
+      "zh": "Lenny (00:47:51):\n有意思。这让我想起最近在看 Netflix 上的真人秀《鱿鱼游戏》（Squid Games）。对，你看过一点吗？"
+    },
+    {
+      "en": "Kim Scott (00:47:56):\nI haven't watched it, but it's on my list.",
+      "zh": "Kim Scott (00:47:56):\n我还没看，但在我的清单上。"
+    },
+    {
+      "en": "Lenny (00:47:59):\nThere's this guy who makes a huge bad decision on behalf of his whole team and they hate him in the show. And then on TikTok, he shared that they're best friends now, even though they called him a big idiot.",
+      "zh": "Lenny (00:47:59):\n里面有个人替整个团队做了一个非常糟糕的重大决定，节目里大家都恨他。后来他在 TikTok 上说，他们现在成了最好的朋友，尽管当时大家骂他是个大傻瓜。"
+    },
+    {
+      "en": "Kim Scott (00:48:09):\nYeah, no.",
+      "zh": "Kim Scott (00:48:09):\n是啊，没错。"
+    },
+    {
+      "en": "Lenny (00:48:09):\nSo funny.",
+      "zh": "Lenny (00:48:09):\n太好笑了。"
+    },
+    {
+      "en": "Kim Scott (00:48:10):\nIt can happen for sure.",
+      "zh": "Kim Scott (00:48:10):\n这完全有可能。"
+    },
+    {
+      "en": "Lenny (00:48:12):\nYou fell in love with building products for a reason, but sometimes the day-to-day reality is a little different than you imagined. Instead of dreaming up big ideas, talking to customers and crafting a strategy, you're drowning in spreadsheets and roadmap updates, and you're spending your days basically putting out fires. A better way is possible. Introducing Jira Product Discovery, the new prioritization and road mapping tool built for product teams by Atlassian. With Jira Product Discovery, you can gather all your product ideas and insights in one place and prioritize confidently. Finally, replacing those endless spreadsheets create and share custom product roadmaps with any stakeholder in seconds. And it's all built on Jira where your engineering team's already working. So true collaboration is finally possible. Great products are built by great teams, not just engineers, sales support, leadership, even Greg from finance. Anyone that you want can contribute ideas, feedback, and insights in Jira Product Discovery for free.",
+      "zh": "Lenny (00:48:12):\n你爱上做产品是有原因的，但有时候日常的现实和你想象的不太一样。你不是在构思大想法、跟客户交流、打磨战略，而是被表格和路线图更新淹没，每天基本上都在救火。其实有更好的方式。介绍 Jira Product Discovery——Atlassian 为产品团队打造的全新优先级排序与路线图工具。有了 Jira Product Discovery，你可以把所有产品想法和洞察集中在一处，自信地排定优先级，终于摆脱那些没完没了的表格；几秒钟内就能创建自定义产品路线图，并分享给任何相关方。而且它全都构建在 Jira 之上——你的工程团队本来就在那儿工作，真正的协作终于成为可能。伟大的产品由伟大的团队打造，不只是工程师，还有销售、客服、管理层，甚至财务部的 Greg。任何你想邀请的人，都可以在 Jira Product Discovery 里免费贡献想法、反馈和洞察。"
+    },
+    {
+      "en": "(00:49:11):\nNo catch. And it's only $10 a month for you. Say goodbye to your spreadsheets and the never ending alignment efforts. The old way of doing product management is over, rediscover what's possible with Jira Product Discovery. Try it for free at atlassian.com/Lenny. That's atlassian.com/Lenny.",
+      "zh": "(00:49:11):\n没有任何附加条件。而且对你来说每月只要 10 美元。跟那些电子表格和无休止的对齐工作说再见吧。旧的产品管理方式已经结束了，用 Jira Product Discovery 重新发现可能性。到 atlassian.com/Lenny 免费试用。网址是 atlassian.com/Lenny。"
+    },
+    {
+      "en": "(00:49:32):\nSo to recap the steps roughly for how to get feedback from people, it's ask your question like what's one thing I could have done this week to make you more successful? Wait six seconds potentially or try to, it's very hard. Ask a few follow-up questions to make sure you understand what they're saying and then find a way to reward them. Say thank you.",
+      "zh": "(00:49:32):\n那么大致的步骤总结一下，怎么从别人那里拿到反馈：先问出你的问题，比如\"这周我做的哪一件事，能让你更成功？\"然后等六秒——尽量做到，这非常难。再追问几个问题，确认你真的听懂了对方在说什么。最后想办法奖励他们，说声谢谢。"
+    },
+    {
+      "en": "Kim Scott (00:49:53):\nDo more than say thank you.",
+      "zh": "Kim Scott (00:49:53):\n光说谢谢还不够。"
+    },
+    {
+      "en": "Lenny (00:49:55):\nEspecially if you disagree, which is a really interesting nuance of this. I had Jules Walter on the podcast. I always think of him when I think of getting feedback. He shared this advice. When you get feedback, just be so appreciative so that people keep giving me just like, \"Thank you so much for that feedback.\" The way he phrases it. Even if you're melting inside and really hate this feedback, just like, \"thank you, I really appreciate it.\" But I think your nuance there is really key is if you do disagree, I really like this tip of just like, let me think about this element of it and then actually follow up.",
+      "zh": "Lenny (00:49:55):\n尤其是当你不同意的时候，这一点特别微妙。我请过 Jules Walter 上播客，每次想到\"获取反馈\"这件事，我都会想起他。他分享过一条建议：收到反馈时，一定要表现得非常感激，这样别人才会持续给你反馈。他的原话就是：\"太感谢你给我这个反馈了。\"哪怕你内心已经在崩溃、极其讨厌这条反馈，也要说：\"谢谢，我真的很感激。\"但我觉得你补充的那个细节才是关键：如果你确实不同意，我特别喜欢那个做法——先说\"让我想一想这部分\"，然后真的去跟进。"
+    },
+    {
+      "en": "Kim Scott (00:50:25):\nEven if you're melting inside, if you say thank you and you're melting inside, I mean maybe it's a terrible actor, but usually people know. And that's why I say it's not enough to say thank you. You got to fix the problem and then show what you did to fix the problem and get more feedback. Did I over-correct? Did I under-correct. And if you disagree, you got to say that you disagree, but you got to say, so respectfully.",
+      "zh": "Kim Scott (00:50:25):\n就算你内心在崩溃——如果你嘴上说谢谢、心里却在崩溃，除非你演技极差，否则对方通常是能看出来的。这就是为什么我说光说谢谢不够。你得把问题解决掉，然后把你怎么解决的展示出来，再继续要反馈：我是不是矫枉过正了？还是改得不够？如果你不同意，你就得说出你不同意，但必须说得足够尊重对方。"
+    },
+    {
+      "en": "Lenny (00:50:48):\nAs a leader, this sounds like a lot of work to be doing every week. If you have a one-on-one following up correcting things. Is there anything you'd recommend there? Or is it just, this is really important, you got to make time.",
+      "zh": "Lenny (00:50:48):\n作为领导者，每周都做这些听起来工作量很大：一对一、跟进、纠正。这方面你有什么建议吗？还是说，这件事就是很重要，你必须挤出时间？"
+    },
+    {
+      "en": "Kim Scott (00:50:58):\nIt's not as much work as failing to do this as we saw from the Bob story. So I think that the important thing that I have found is that this is part of why it's so important to do it immediately. It's important for the other person, but it's also important for you. If you're doing this in a one-on-one, which you should be having anyway. So you're saving some time in a one-on-one. So it's not adding time necessarily to your day. And when you hear about problems, you should fix them. Yes, it takes time, but that is your job. And when you disagree with something, you can disagree in your next regularly scheduled one-on-one. So I'm not talking about adding meetings to your calendar, so it doesn't actually take more time. I have found that in fact, it saves tremendous amounts of time, but it does take emotional discipline.",
+      "zh": "Kim Scott (00:50:58):\n这比不做这件事所要付出的代价小得多——Bob 那个故事已经说明了。我发现关键在于，这也是为什么\"立刻做\"如此重要：它对对方重要，对你自己也重要。如果你是在一对一里做这件事——反正你本来就该开一对一——那你其实是在为一对一省时间，并不一定给你的一天增加额外时间。而当你听到问题时，你就该去解决它。是的，这要花时间，但那本来就是你的工作。当你不同意某件事时，你可以在下一次例行的一对一里表达异议。所以我说的不是往你日历里加会议，实际上并不占用更多时间。我的经验是，它反而省下大量时间——但它确实需要情绪上的自律。"
+    },
+    {
+      "en": "(00:51:52):\nAnd I think it also requires you, especially when it comes to giving it, which we talked about before, where the humble, helpful, those are impromptu two-minute conversations, giving the feedback that you should be having in between your meetings. In the um story, walk to my meeting with me, it didn't take any extra time for my boss to give me that feedback. She had to walk to her meeting anyway, and I had to go in the same direction. So it didn't even take extra time from me. But it is, I think one of the most common reasons why people don't do this in addition to fear of retaliation and just sort of existential dread, which are both factors, which hopefully we've helped alleviate, but is that you're scheduled back to back to back and you don't have those two minutes in between meetings.",
+      "zh": "(00:51:52):\n而且我觉得这也要求你——尤其是在\"给反馈\"这件事上，我们前面聊过——保持谦逊、提供帮助，那些都是即兴的两分钟对话，是你应该在两场会议之间给出的反馈。在那个\"嗯\"的故事里，\"陪我走去开会吧\"，我老板给我那条反馈没有花任何额外时间。她反正要走去开会，我也正好同路，所以连我的时间都没多占。但我想，除了害怕被报复、以及那种说不清的 existential dread（存在性恐惧）——这两个因素都在起作用，希望我们已经帮着缓解了一些——人们不做这件事最常见的原因之一，就是你的日程一场接一场排得满满当当，根本没有会议之间那两分钟。"
+    },
+    {
+      "en": "(00:52:42):\nAnd that's why I think it's important either to schedule slack time in your calendar, make your 30 minute meetings, 25 minute meetings, make your hour-long meetings, 50 minute meetings, maybe give yourself a few breaks in the day. But if it's not possible, and often it was not possible for me in my career to sort of schedule my time that way, I just decided that these moments of management were more important than being on time to my next meeting. And so I was just late sometimes. So I wish I had a better answer than either control your time, which is really annoying advice because it's impossible to follow or be willing to be late to your next meeting. But those were the things that I tried to do.",
+      "zh": "(00:52:42):\n所以我认为，要么在日历里留出缓冲时间：把 30 分钟的会议改成 25 分钟，把一小时的会议改成 50 分钟，也许给自己一天里留几个喘息的机会。但如果做不到——在我的职业生涯里，我常常没法那样安排自己的时间——那我就干脆认定：这些管理的瞬间，比我准时赶到下一场会议更重要。所以我有时就是会迟到。我真希望能给出比这更好的答案：要么掌控你的时间（这条建议特别烦人，因为根本做不到），要么愿意在下一场会议上迟到。但这就是我当年尝试的做法。"
+    },
+    {
+      "en": "Lenny (00:53:34):\nThat was super helpful. I think your point of just, if you're not making two minutes to do this thing now, it'll be a lot more time intensive later.",
+      "zh": "Lenny (00:53:34):\n这太有帮助了。我觉得你说的那点很到位：如果你现在不肯花两分钟做这件事，之后就要花多得多的时间。"
+    },
+    {
+      "en": "Kim Scott (00:53:40):\nOh yeah. It's stitch in time takes nine on all these two minute, and really it should be brushing and flossing. This is not like a root canal. These are like, this is relationship hygiene that you should be doing all the time.",
+      "zh": "Kim Scott (00:53:40):\n没错。这就是\"及时一针，省去九针\"，而这些都只该是两分钟的事。说真的，它更像刷牙和用牙线，而不是根管治疗。这是关系的日常卫生，你应该一直做。"
+    },
+    {
+      "en": "Lenny (00:53:55):\nI was just reading Charlie Munger's book and there's a quote that he references of just the classic, an ounce of prevention is worth a pound of cure.",
+      "zh": "Lenny (00:53:55):\n我刚在读查理·芒格的书，里面引用了一句经典的话：一分预防胜过十分治疗。"
+    },
+    {
+      "en": "Kim Scott (00:54:03):\nYes, absolutely.",
+      "zh": "Kim Scott (00:54:03):\n对，完全正确。"
+    },
+    {
+      "en": "Lenny (00:54:04):\nSame idea. So we've talked about a leader getting feedback. What if you're the employee? Do you also recommend the same thing in the one-on-one, have an agenda item and ask this question? Or is there a different approach you'd recommend?",
+      "zh": "Lenny (00:54:04):\n一个道理。我们刚才聊的是领导者获取反馈。那如果你是员工呢？你也建议同样的做法吗——在一对一里设一个议程项，问这个问题？还是你会推荐别的方式？"
+    },
+    {
+      "en": "Kim Scott (00:54:16):\nI think yes, if you're the employee, you should also be soliciting feedback on a regular basis from your boss. So there's sort of an order of operations you want to solicit at first, no matter who you are, it's the same up, down, and sideways, even though it feels very different, the order of operations is the same. So start by soliciting feedback. Then you want to give both praise and criticism. I think sometimes it feels like you're kissing up if you give your boss praise, but bosses need praise too. And if there are things that your boss does that you appreciate and you want your boss to do more of those things, praise is a better tool for that than criticism. When it comes time to offering your boss some critical feedback, you want to make sure, and by the way, this is also true when it comes time to give your employee critical feedback or your spouse or anybody else in your life, you want to be sure that you are prepared to gauge how it lands.",
+      "zh": "Kim Scott (00:54:16):\n我觉得是的，如果你是员工，你也应该定期向老板征求反馈。这里有一套操作顺序：一开始先征求反馈，不管你是谁，向上、向下、平级都一样——尽管感受上差别很大，但操作顺序是相同的。所以先从征求反馈开始。然后你要给出表扬和批评。有时候你会觉得夸老板像是在拍马屁，但老板也需要表扬。如果老板做的某些事你很欣赏、希望他多做，那表扬比批评更好用。等到要给老板提批评性反馈的时候，你要确保——顺便说一句，给员工、给伴侣、给生活中任何人提批评性反馈时也一样——你要确保自己做好了准备，去判断对方接收得怎么样。"
+    },
+    {
+      "en": "(00:55:09):\nSo you want to start in kind of a neutral place. You don't want to go to the outer edge of challenge directly because then you're going to wind up in obnoxious aggression. So if we go back to that story, my boss started, \"You said um a lot, were you aware of it?\" \"Nah.\" That was my response. And then \"I know this great speech coach, would you like an introduction?\" \"Nah,\" was my response. So she had to keep going out on that challenge directly. She didn't start out by saying, \"When you say um I'm every third word, it makes you sound stupid.\" But she realized she had to go that far. So you want to keep going out if you think they're brushing you off. But if you find that your boss looks either sad or mad, that is your cue to move up on the care personally dimension.",
+      "zh": "(00:55:09):\n所以你要从一个相对中性的位置起步。不要一上来就冲到\"直接挑战\"的最外端，否则你会落进\"令人讨厌的攻击\"。回到那个故事：我老板一开始说的是\"你说了很多'嗯'，你自己意识到了吗？\"\"没有。\"这是我的回答。然后是\"我认识一位很棒的演讲教练，要不要我介绍你们认识？\"\"不用。\"这是我的回答。所以她不得不沿着\"直接挑战\"这条轴继续往外走。她并没有一开口就说：\"你每三个词就夹一个'嗯'，这让你听起来很蠢。\"但她意识到自己必须走到那一步。所以如果你觉得对方在敷衍你，你就要继续往外推。但如果你发现老板看起来难过或者生气，那就是信号：你该在\"真诚关心\"这个维度上往上走了。"
+    },
+    {
+      "en": "(00:55:51):\nAnd so to take a moment, and if you find your employee looks sad or mad, if they look sad, pause and say, \"I feel like maybe I didn't say that in the best possible way. How could I have said it differently?\" And so that means you're going up on the care personally, dimension, but you're not going the wrong way on challenge directly. I don't know about you Lenny, but if I say something to someone and they look sad, it's so tempting for me to try to pull the words back. \"Oh no, it's no big deal. I didn't mean it,\" but it is a big deal, and I did mean it, that's why I just said it. And so if you go the wrong way on challenge directly, you wind up in ruinous empathy, and then you leave the person both sad and confused, so you make it worse.",
+      "zh": "(00:55:51):\n所以要停一下。如果你发现员工看起来难过或生气——如果是难过，就暂停，然后说：\"我感觉我可能没把这话说到最好。我怎么说会更合适？\"这意味着你在\"真诚关心\"维度上往上走，但没有在\"直接挑战\"上走错方向。Lenny，我不知道你是不是也这样：如果我对某人说了什么，对方看起来很难过，我会特别想把话收回来——\"哦不，没什么大不了的，我不是那个意思。\"可那确实是大事，我也确实是那个意思，不然我刚才为什么要说。所以如果你在\"直接挑战\"上走错了方向，你就会掉进\"毁灭性的同理心\"，结果让对方既难过又困惑，把事情弄得更糟。"
+    },
+    {
+      "en": "(00:56:34):\nSo you want to take a beat to pay attention to the emotions in the moment, but not to go the wrong way on challenge directly. Same thing if they're mad, although if somebody's mad, that maybe is even harder. If somebody starts yelling at me, it's tempting for me either to start yelling back and wind up in obnoxious aggression or to crawl off to a self-protective, manipulative insincerity. And so instead, what I try to do is get curious, not furious, and why is this person so mad? So say like, Look, maybe I didn't say that in the right way, but this is an important issue and we need to resolve it.",
+      "zh": "(00:56:34):\n所以你要停顿一拍，留意当下的情绪，但不要在\"直接挑战\"上走错方向。对方生气时也是一样，不过如果有人在气头上，可能更难。如果有人开始冲我吼，我很容易要么吼回去、掉进\"令人讨厌的攻击\"，要么缩回自我保护的壳里、滑向\"操纵性的虚伪\"。所以我试着做的是：好奇，而不是发怒——这个人为什么这么生气？比如你可以说：\"听着，也许我这话说得不太对，但这是个重要的问题，我们需要把它解决掉。\""
+    },
+    {
+      "en": "Lenny (00:57:14):\nThis comes back to the point you made about when you're giving feedback to try to do it in person or on a phone call to do exactly what you're saying, to read them as you're giving this feedback and figure out which axis you want to go down.",
+      "zh": "Lenny (00:57:14):\n这又回到你刚才说的那一点：给反馈的时候，尽量当面说，或者打电话说，就是为了做到你说的这件事——一边给反馈，一边观察对方的反应，判断该往哪个方向走。"
+    },
+    {
+      "en": "Kim Scott (00:57:25):\nYeah, you want to gauge it. I mean, when we communicate with other people, we communicate on an emotional level and on an intellectual level at the same time. And if we ignore the emotional signals that are coming at us or say don't take it personally, then we're just not going to communicate very well.",
+      "zh": "Kim Scott (00:57:25):\n对，你得随时判断。我是说，我们和别人沟通时，是同时在情感层面和理智层面进行的。如果我们忽略对方传来的情绪信号，或者说一句\"别往心里去\"，那沟通就不可能顺畅。"
+    },
+    {
+      "en": "Lenny (00:57:43):\nAlong these same lines, another question that came in is from a coach of yours that works I think for you or somehow with the program. She asked this question of many top leaders have very low self-awareness. They believe obnoxious aggression is the only way to give feedback, or they just ignore the problem and fire people with no feedback. Is there something you've learned about how to change their mind about this is the way to operate?",
+      "zh": "Lenny (00:57:43):\n顺着这个思路，还有一个提问来自你的一位教练，我记得她是为你工作，或者以某种方式参与你的项目。她的问题是：很多高层管理者的自我觉察非常低。他们要么认为令人讨厌的攻击性是唯一的反馈方式，要么干脆无视问题，不给任何反馈就把人开掉。关于怎么改变他们这种\"就该这么干\"的想法，你有什么心得？"
+    },
+    {
+      "en": "Kim Scott (00:58:05):\nYeah, I think the most important thing with leaders like that, that you can do is to explain to them the impact that they're having and to also show them that there is another way that is going to help them succeed. Very often the leaders who are low on the care personally dimension, they do care about their results and they do care about their own careers. And so when you sort of explain this to them in terms of enlightened self-interest, they tend to get better at it. And also, I mean there I can think of maybe one or two people I've worked with who are truly low on care, who truly don't care. Very often people are bad at showing they care, but they do actually care. And also sometimes there are leaders who think they're not supposed to care. And so unleashing that capacity that they innately have to care and telling them this is actually part of the job can make them a much better, more effective leader. But look, if someone is a psychopath and they truly don't care, they shouldn't be a manager. That's the solution.",
+      "zh": "Kim Scott (00:58:05):\n我觉得面对这类领导者，最重要的一件事，是把他们造成的影响讲清楚，同时让他们看到还有另一条路，而且那条路能帮他们成功。那些在\"真诚关心\"这一维度上得分很低的领导者，往往非常在意业绩，也非常在意自己的职业发展。所以当你从\"开明的自利\"这个角度把事情讲给他们听，他们通常就会有所改善。另外，我共事过的人里，真正缺乏关心、真的不在乎的，我想大概只有一两个。更常见的情况是，人们不擅长表达关心，但心里其实是在乎的。还有些领导者认为，自己不该去关心别人。所以，把他们天生就有的那份关心释放出来，告诉他们这本来就是工作的一部分，就能让他们成为更好、更有成效的领导者。不过话说回来，如果一个人是精神变态者，真的毫不在乎，那他就不该当管理者。这才是解决办法。"
+    },
+    {
+      "en": "Lenny (00:59:27):\nI totally get that one. So I really like that takeaway. Just basically show them the impact they're having because to your point, they want the company to succeed. They want their team to succeed. And if they're not realizing there's downsides to the way they're operating.",
+      "zh": "Lenny (00:59:27):\n这点我完全理解。所以我特别喜欢这个结论：基本上就是把他们造成的影响摆给他们看。因为正如你所说，他们希望公司成功，希望团队成功。只是他们没意识到，自己那套做法是有副作用的。"
+    },
+    {
+      "en": "Kim Scott (00:59:38):\nAnd they want themselves to succeed. That's why I say part of the problem with obnoxious aggression is that you harm other people, but it's also inefficient because when you act like that, people can't hear what you're saying, so you're wasting your breath.",
+      "zh": "Kim Scott (00:59:38):\n而且他们也希望自己成功。这就是为什么我说，令人讨厌的攻击性的问题之一在于：你伤害了别人，同时效率还很低——因为你那样说话，别人根本听不进你在说什么，等于白费口舌。"
+    },
+    {
+      "en": "Lenny (00:59:56):\nAnd the way you show them that impact. Do you recommend interviewing people, getting stories, seeing, I don't know, how do you collect this impact so that they're like, oh, wow, I didn't realize this.",
+      "zh": "Lenny (00:59:56):\n那你怎么把这种影响呈现给他们？你会建议去访谈员工、收集故事吗？我不太清楚，你要怎么把这些影响搜集起来，让他们恍然大悟：\"哦，天哪，我之前真没意识到。\""
+    },
+    {
+      "en": "Kim Scott (01:00:07):\nI think that the best thing to do is, for me anyway, is I start by sharing stories from my career and stories when I was a jerk. I've acted like a jerk too, plenty of times, unfortunately. And I show the impact that I've had and then I ask them for a similar story. And usually sort of me holding up the mirror to myself is useful for them to be able to hold the mirror up to themselves to realize you want to help these people adopt a growth mindset around this stuff. I am not telling you that you're an asshole. I'm telling you that we all behave like assholes sometimes. And it's a big problem for us as well as for the people around us. And here's my story, when I acted like a jerk, what's yours? And people, that kind of self-awareness, sometimes people talk about inflicted insight like it's some kind of burden, but usually that kind of self-awareness makes people feel lighter. They're like, \"Ah, now I know what's wrong and now I know what I can do about it.\"",
+      "zh": "Kim Scott (01:00:07):\n至少对我来说，最好的办法是先讲我自己职业生涯里的故事，讲我当混蛋的那些时候。很遗憾，我也当过很多次混蛋。我会把自己造成的影响摊开来讲，然后请他们也讲一个类似的故事。通常，我先给自己照镜子，会帮助他们也给自己照照镜子，从而意识到——你要做的是帮这些人在这件事上建立成长型心态。我不是在说你是个混蛋，我是在说我们所有人都有像混蛋一样行事的时候。这对我们自己、对身边的人来说都是个大问题。这是我当混蛋时的故事，你的呢？说到这种自我觉察，有人把\"被迫看清自己\"（inflicted insight）说得像是某种负担，但通常这种自我觉察反而让人轻松下来。他们会想：\"啊，现在我知道问题出在哪儿了，也知道能做点什么了。\""
+    },
+    {
+      "en": "Lenny (01:01:14):\nYeah, I've definitely noticed that about your stories. They always are you making the mistake, which I think is very disarming.",
+      "zh": "Lenny (01:01:14):\n是的，你讲的故事我确实注意到了这一点：犯错的主角总是你自己。我觉得这特别能让人放下防备。"
+    },
+    {
+      "en": "Kim Scott (01:01:20):\nWe all make mistakes.",
+      "zh": "Kim Scott (01:01:20):\n谁都会犯错。"
+    },
+    {
+      "en": "Lenny (01:01:22):\nYeah. Maybe the extreme of this obnoxious aggressiveness is Bridgewater. Their whole approach is like theirs.",
+      "zh": "Lenny (01:01:22):\n是啊。也许这种令人讨厌的攻击性的极端版本就是桥水（Bridgewater）。他们整套做法就是那样。"
+    },
+    {
+      "en": "Kim Scott (01:01:31):\nOh my gosh. Did you read the book The Fund?",
+      "zh": "Kim Scott (01:01:31):\n我的天。你读过《The Fund》那本书吗？"
+    },
+    {
+      "en": "Lenny (01:01:34):\nNo, not yet.",
+      "zh": "Lenny (01:01:34):\n还没读。"
+    },
+    {
+      "en": "Kim Scott (01:01:35):\nYou must read it. It's all about Bridgewater. I always thought it was problematic. I had no idea just how problematic it is. Put that book in the show notes one of the best business books I've read in the last decade.",
+      "zh": "Kim Scott (01:01:35):\n你一定要读。整本书讲的就是桥水。我一直觉得它有问题，但完全没想到问题有这么大。把这本书放进节目笔记里吧——这是我过去十年读过的最好的商业书之一。"
+    },
+    {
+      "en": "Lenny (01:01:48):\nWow, that is high praise. Yes, I will read that. And so I guess for people that aren't familiar, like Bridgewater, they encourage, they have a system called Dots where they tell people, you must give hard critical feedback after every meeting, publicly.",
+      "zh": "Lenny (01:01:48):\n哇，这评价可真高。好，我会去读的。那我想，对不了解的人来说：桥水鼓励——他们有一套叫 Dots 的系统——要求每个人在每次会议结束后，公开给出尖锐的批评性反馈。"
+    },
+    {
+      "en": "Kim Scott (01:02:01):\nNot after the meeting, in the meeting, publicly. And it's recorded on, it was, I think they changed it since, but it was recorded for posterity on video. And sometimes, in fact, true story, shortly after I left Google, I was approached to work at Bridgewater in a management capacity, not in an investment capacity. And so I called someone I knew who worked there and he said, \"Let me give you an anecdote.\" He said, \"The other day there was a meeting and there was a woman who in the meeting who had made a mistake and everybody just piled on. The criticism was very personal. There was no core about the criticism. It was like, these are your personality attributes that make you a useless human being. Kind of terrible feedback until she started to cry and the whole meeting was recorded and then they emailed a recording of the meeting out to the whole company, including all the people who were not in the meeting saying, this is an example of how to have...\" So I would say that is deep, dark, obnoxious aggression. That is not radical candor. That is horrible.",
+      "zh": "Kim Scott (01:02:01):\n不是会后，是在会上，公开进行。而且会被录下来——我记得后来他们改过，但当时是用视频记录下来存档的。有时候……其实是真事：我刚离开 Google 不久，桥水找过我，让我去做管理岗，不是投资岗。于是我给一个在那儿工作的熟人打了电话，他说：\"我给你讲个事儿。\"他说：\"前几天开了个会，会上有位女士犯了个错，所有人一拥而上。批评完全是针对个人的，没有任何'关心'打底。大意就是：正是你这些性格特质，让你成了一个毫无用处的人。这种反馈已经很糟糕了，直到她哭出来。整个会议都被录了下来，然后他们把录像发给了全公司，包括所有没参会的人，说：这是一个示范，教你怎么做……\"所以我会说，那是深不见底的、黑暗版的令人讨厌的攻击性。那不是彻底坦率，那太可怕了。"
+    },
+    {
+      "en": "Lenny (01:03:24):\nSo it's safe to say you're not a fan of that approach?",
+      "zh": "Lenny (01:03:24):\n那可以肯定地说，你不喜欢这种做法？"
+    },
+    {
+      "en": "Kim Scott (01:03:26):\nNo. In fact, I did an analysis of Dalio's book Principles and it's like a, I don't know, 3 or 400 page book. And there were I think four or five pages about caring about people. There's very low care personally.",
+      "zh": "Kim Scott (01:03:26):\n不喜欢。事实上，我分析过达利欧（Dalio）的《原则》（Principles），那书大概有三百还是四百页吧。而其中讲到关心人的，我记得只有四五页。\"真诚关心\"的程度非常低。"
+    },
+    {
+      "en": "Lenny (01:03:44):\nI imagine many people see that, they see Elon, they see Steve Jobs, and the perception is they're very challenge directly people, they're not clearly care about you people, but they're very successful. What do you say to people that are like, but it works. Why wouldn't I be that if that's the way I want to do it?",
+      "zh": "Lenny (01:03:44):\n我想很多人看到这些，再看看马斯克、乔布斯，会觉得：他们显然是\"直接挑战\"型的人，明显不是那种在乎你的人，但他们非常成功。对那些说\"可它就是管用啊，如果我想这么干，为什么不这么干\"的人，你怎么回应？"
+    },
+    {
+      "en": "Kim Scott (01:04:00):\nWell, first of all, I would not put Steve Jobs in the same category as Ray Dalio and Elon Musk. I mean, Steve Jobs could be obnoxiously aggressive, but mostly I would say he built such good relationships with his direct reports that when he got cancer, Tim Cook offered to give him half his liver. And I don't know of a word to describe that other than love. These were real human relationships. When I worked at Apple, you could see Steve and Johnny talking. You could tell these people cared about each other. Now, radical candor gets measured not at the speaker's mouth, but at the listener's ear. And I think that Steve had built a team around him of people who didn't mind rather what other people would consider obnoxious aggression. But I think in the context of their relationship, it was understood as care.",
+      "zh": "Kim Scott (01:04:00):\n首先，我不会把乔布斯和瑞·达利欧、埃隆·马斯克归为一类。乔布斯有时确实会表现出令人讨厌的攻击性，但总体上我要说，他和直接下属建立了非常好的关系——好到他得癌症时，蒂姆·库克主动提出捐一半肝脏给他。除了\"爱\"，我想不出别的词来形容这件事。那是真实的人与人之间的关系。我在 Apple 工作时，能看到 Steve 和 Johnny 在一起聊天，你能看出来这两个人是真的在乎彼此。而彻底坦率的衡量标准不在说话者的嘴上，而在听话者的耳朵里。我觉得 Steve 在身边聚起了一支团队，这些人并不介意别人眼中那种令人讨厌的攻击性。但在他们彼此的关系语境里，那被理解为关心。"
+    },
+    {
+      "en": "(01:05:03):\nI'll give you an example of that from my own career, not that I am comparing myself to Steve Jobs, I think I'm a much gentler person, but sometimes I develop relationships with people. And part of that relationship is that we push each other pretty hard. So there was a person who I had worked with for a long time, for many years. He had followed me from one company to another, and we were localizing a product and he kept conflating Slovakia and Slovenia, and I corrected him once. I corrected him twice the third time, I was like, did Slovakia, not Slovenia dumb ass.",
+      "zh": "(01:05:03):\n我拿自己职业生涯里的一个例子来说明——倒不是把自己跟乔布斯比，我觉得我温和得多——但有时候我和某些人建立起一种关系，这种关系的一部分就是我们互相逼得很紧。有个人跟我共事了很久，很多年，他从一家公司跟着我到另一家公司。当时我们在做一个产品的本地化，他老是把斯洛伐克（Slovakia）和斯洛文尼亚（Slovenia）搞混。我纠正了他一次，纠正了两次，到第三次我就说：\"是斯洛伐克，不是斯洛文尼亚，你个蠢货。\""
+    },
+    {
+      "en": "(01:05:44):\nAnd he started laughing, and that was fine in the context of our relationship, but I realized that the people around me, I was silencing them. They were like, \"Oh my gosh, I don't want to make a mistake. Kim's going to call me a dumb ass.\" So I had to pause and say, \"Look, I respect this person enormously, and I like this person enormously. We work very well together.\" And so I think that sometimes people have relationships with others and they have those relationships in public and other people misinterpret those relationships.",
+      "zh": "(01:05:44):\n他笑了出来。在我们俩的关系里，这没问题。但我意识到，我把周围其他人给噤声了。他们心想：\"天哪，我可不能出错，不然 Kim 要骂我蠢货。\"所以我不得不暂停下来，跟大家说：\"听着，我非常尊重这个人，也非常喜欢这个人，我们合作得非常好。\"所以我觉得，有时候两个人之间有某种关系，而这种关系是在公开场合展现的，旁人就会误读它。"
+    },
+    {
+      "en": "(01:06:19):\nSteve Jobs was not perfect. He made all kinds of mistakes, but he was no Ray Dalio or Elon Musk, who I would say make far more and worse and more egregious mistakes. And I think you're raising a really important point. You're raising a point, which is that there's this false dichotomy. In fact, the new biography of Elon Musk falls into this category. I like Walter Isaacson's work a lot, but he falls prey to this in his biography of Elon Musk, which is there's this notion that we have to choose between being a total jerk but really competent or really nice but incompetent. And those are not our two choices. That's the whole point of radical candor is that there's this other way that works better and doesn't hurt people.",
+      "zh": "(01:06:19)：\nSteve Jobs 并不完美。他犯过各种各样的错误，但他不是 Ray Dalio，也不是 Elon Musk——在我看来，后两位犯的错要多得多、严重得多，也离谱得多。我觉得你提出了一个非常重要的问题。你指出的是一种虚假的二元对立。事实上，Elon Musk 的新传记就落进了这个窠臼。我很喜欢 Walter Isaacson 的作品，但他在写 Elon Musk 传记时也没能免俗：书里透着一种观念，好像我们只能在\"混蛋但特别能干\"和\"人很好但不能干\"之间二选一。可这根本不是仅有的两个选项。Radical Candor（彻底坦率）的全部意义就在于：还有另一条路，效果更好，而且不伤人。"
+    },
+    {
+      "en": "Lenny (01:07:13):\nI think that's the key takeaway there is you can be even more successful if you lean into the care deeply. In theory, they could have gotten more out of their people if they made it clear they really care about them.",
+      "zh": "Lenny (01:07:13)：\n我觉得这里最关键的收获是：如果你真正做到\"深切关心\"，你反而能更成功。理论上说，如果他们明确表达出自己是真心在乎下属的，他们本可以从团队身上获得更多。"
+    },
+    {
+      "en": "Kim Scott (01:07:26):\nAnd there's plenty of counter examples of incredibly successful people who are very caring leaders, and it's not as much fun to tell stories about that. And so we don't as often.",
+      "zh": "Kim Scott (01:07:26)：\n其实反例多得是——很多极其成功的人，同时也是非常关心他人的领导者。只是讲这种故事没那么有意思，所以我们讲得也就少。"
+    },
+    {
+      "en": "Lenny (01:07:40):\nAlong the same lines, there's someone that you worked with that suggested I ask you about investing in your authentic leadership style, Melissa Tan. I don't know if you remember her.",
+      "zh": "Lenny (01:07:40)：\n顺着这个话题，有位和你共事过的人建议我问问你\"投资于自己真实的领导风格\"这件事，她叫 Melissa Tan。不知道你还记不记得她。"
+    },
+    {
+      "en": "Kim Scott (01:07:50):\nYes.",
+      "zh": "Kim Scott (01:07:50)：\n记得。"
+    },
+    {
+      "en": "Lenny (01:07:51):\nOkay, great. And she was on the podcast in the past, and she just said how when she met you, she was a very people-pleasery person and just wanted to be like, and you helped her develop her natural leadership style. Can you just talk about what you suggest to people to figure this out and how to find that for yourself?",
+      "zh": "Lenny (01:07:51)：\n好，太好了。她之前也上过这个播客。她说她刚认识你的时候，是个特别讨好型的人，只想做个老好人，是你帮她发展出了属于自己的、天然的领导风格。你能不能讲讲，你会建议大家怎么把这件事想清楚，怎么找到属于自己的风格？"
+    },
+    {
+      "en": "Kim Scott (01:08:06):\nI mean, I wonder what Melissa would say, but my memory of conversations with her, and this is an issue that I talk about a lot because a people pleaser too. I grew up in the South and I'm a woman. I was not brought up to challenge directly. That was not part of the culture that I was brought up in. I was brought up to be polite but also brought up to be kind. And for me, the thing that is most important to hang on to is that fundamental kindness and to realize that it's actually unkind not to say the thing. And so that is part of the reason why I encourage people. I tell the Bob story so often and I encourage other leaders who I work with to think about what their Bob story is that you realize it's not nice in the long run.",
+      "zh": "Kim Scott (01:08:06)：\n我倒挺好奇 Melissa 会怎么说。就我记忆里和她的那些对话而言——这也是我经常谈的一个话题，因为我自己也是个讨好型的人。我在美国南方长大，又是个女性。我从小受到的教育不是\"直接挑战别人\"，那不属于我成长的文化。我被教导要有礼貌，也被教导要善良。对我来说，最需要守住的就是那份根本的善意，同时要意识到：该说的话不说，其实才是不善良。这也是我鼓励大家的原因之一。我之所以反复讲 Bob 的故事，也鼓励和我合作的其他领导者去想想自己的\"Bob 故事\"是什么，就是为了让你意识到：从长远看，那样做一点都不好。"
+    },
+    {
+      "en": "(01:09:00):\nIt's unkind in the long run, not to tell someone if they're making a mistake. There's nothing nice about that in the long run. And so that I think at least for me, that's been helpful. And then another thing that is helpful is again, to get others focused, to focus not on pleasing people, but on doing the right thing for those people, on truly caring about those people more than you care about your own discomfort in the moment. And that is something that is easier for people to do than just to challenge directly. I think in many ways it's about what is getting in the way. That's why I call it ruinism. Empathy is a good thing, but sometimes empathy can paralyze at least me because I'm so acutely aware of how what I'm going to say might impact the other person, might hurt their feelings that I don't say it.",
+      "zh": "(01:09:00)：\n从长远看，别人犯了错你却不告诉他，这才是不善良。长远来看，这里面没有任何\"好\"可言。至少对我自己来说，这么想很有帮助。另一个有用的办法还是：把注意力放到对方身上，别想着讨人喜欢，而想着为这些人做正确的事，真正关心他们，胜过关心自己此刻的那点不自在。相比单纯地\"直接挑战\"，这件事对人来说更容易做到。我觉得很多时候关键在于：到底是什么在挡路。这就是我把它叫做 \"ruinism\"（过度共情之害）的原因。共情是好事，但有时候共情会让人动弹不得——至少对我是这样，因为我太清楚地意识到我要说的话可能会怎样影响对方、可能会伤到对方的感情，结果就不说了。"
+    },
+    {
+      "en": "(01:10:01):\nAnd so when I push myself to be, and you can call it compassionate candor if you like that better than radical candor. But when I push myself not to feel so acutely what I think the other person might feel, and by the way, I could be wrong about what I think the other person might often, they're like, it's no big deal. They're like, oh, thank you for letting me know. But when I can let go of that and think about the other person and what I care about and what they care about for their future, going back to your point, if you know that it's really important for someone to get promoted and they won't get promoted if they keep talking to people in a particular way, then you're focused on what they want. That is really helpful to move past that.",
+      "zh": "(01:10:01)：\n所以当我逼着自己……如果你觉得\"compassionate candor\"（有同理心的坦率）比\"radical candor\"更顺耳，你完全可以那么叫它。但当我逼着自己别那么强烈地去感受我以为对方会有的感受时——顺便说一句，我对对方感受的判断经常是错的，很多时候他们会说\"这没什么大不了的\"\"哦，谢谢你告诉我\"——当我能放下这些，转而去想对方这个人，想我关心什么、他们为自己的未来关心什么……回到你刚才那个点：如果你知道升职对某个人真的很重要，而他继续用某种方式跟人说话就升不了职，那你关注的就是他自己想要的东西。这对跨过那道坎非常有帮助。"
+    },
+    {
+      "en": "Lenny (01:10:47):\nJust a few more questions before we wrap up. Your book sold something like half a million copies.",
+      "zh": "Lenny (01:10:47)：\n收尾前再问几个问题。你的书大概卖了五十万册吧。"
+    },
+    {
+      "en": "Kim Scott (01:10:47):\nA million now.",
+      "zh": "Kim Scott (01:10:47)：\n现在是一百万了。"
+    },
+    {
+      "en": "Lenny (01:11:00):\nA million copies.",
+      "zh": "Lenny (01:11:00)：\n一百万册。"
+    },
+    {
+      "en": "Kim Scott (01:11:00):\nMillion copies. Million in 23 languages. Yes.",
+      "zh": "Kim Scott (01:11:00)：\n一百万册。一百万册，23 种语言。是的。"
+    },
+    {
+      "en": "Lenny (01:11:00):\n23 languages. I had a stat of 20 languages. Jesus Christ. So a lot of people have read it, a lot of people have been using it. What's something that people often just get wrong that super frustrates you about the system, the recommendations that you just wish people come on, here's what I really wanted to say, or here's what you should change.",
+      "zh": "Lenny (01:11:00)：\n23 种语言。我手上的数据还是 20 种语言。天哪。所以有这么多人读过它，这么多人在用它。关于这套体系、这些建议，有没有什么是人们经常搞错、让你特别抓狂的？就是你很想说\"拜托，我真正想表达的是这个\"，或者\"你应该改的是这里\"的那种。"
+    },
+    {
+      "en": "Kim Scott (01:11:17):\nThere's two things. I mean, as I mentioned earlier, when you write about a book about feedback, you're going to get a lot of it. One is this, in the spirit of Radical Candor and then the person acts like a jerk. That is not the spirit of Radical Candor. That is the spirit of obnoxious aggression. But shortly after the book came out, I was giving a talk at a tech company in San Francisco and I got some feedback from the CEO of that company that was so impactful that it caused me to write my next book, which is called Radical Respect. And in many ways, Radical Respect is kind of the prequel to Radical Candor because if you don't respect the other person, it's impossible to care about them and you're not going to bother challenging them directly. So what happened in this meeting? I walked in, I was really excited to give this talk.",
+      "zh": "Kim Scott (01:11:17)：\n有两件事。就像我前面说的，你写一本关于反馈的书，就会收到大量反馈。第一件是：有人打着\"本着 Radical Candor 的精神\"的旗号，然后表现得像个混蛋。那不是 Radical Candor 的精神，那是 obnoxious aggression（令人讨厌的攻击性）的精神。第二件事发生在书出版后不久，我在旧金山一家科技公司做分享，从那家公司的 CEO 那里收到了一条反馈，冲击力大到让我写出了下一本书，叫《Radical Respect》（彻底尊重）。从很多角度看，《Radical Respect》算是《Radical Candor》的前传：因为如果你不尊重对方，你就不可能真正关心他，也就懒得去直接挑战他。那次会上发生了什么？我走进会场，特别兴奋地准备做这场分享。"
+    },
+    {
+      "en": "(01:12:04):\nThe CEO had been a colleague of mine for the better part of a decade. She's a person I like and respect enormously, and she's one of too few black women CEOs in tech or in any other sector. And when I finished giving the talk, she pulled me aside and she said, \"Kim, I'm excited to roll out Radical Candor. I think it's really going to help me build the kind of career I want.\" But she said, \"I got to tell you, it's much harder for me to roll it out than it is for you.\" And she went on to explain to me that as soon as she would offer folks even the most gentle, compassionate criticism, they would call her an angry black woman. And I knew this was true as soon as she said it, and I knew how unfair it was because she's like one of the most even keeled, cheerful people I've ever worked with.",
+      "zh": "(01:12:04)：\n那位 CEO 和我做过将近十年的同事。我非常喜欢她、也非常尊重她，而她是科技行业——乃至任何行业——中为数不多的黑人女性 CEO 之一。分享结束后，她把我拉到一边说：\"Kim，我特别期待推行 Radical Candor。我觉得它真的能帮我打造出我想要的职业生涯。\"但她接着说：\"我得告诉你，对我来说推行它，比对你来说难得多。\"然后她跟我解释：只要她给出哪怕最温和、最有同理心的批评，别人就会给她扣上\"愤怒的黑人女人\"的帽子。她一说出口，我就知道这是真的，也知道这有多不公平——因为她是我共事过的人里情绪最平稳、最开朗的人之一。"
+    },
+    {
+      "en": "(01:12:49):\nAnd I realized a bunch of things at the same time when she told me that, the first was that I had not been the kind of colleague that I aspire to be, that I imagined myself to be. I had failed even to notice the extent to which she had to show up unfailingly, cheerful and pleasant in every meeting we had ever been in together even though she had what to be ticked off about as we all do at work. So I had failed to be an upstander, a good colleague. The second thing I realized was that I had also failed to acknowledge when I was experiencing different versions of bias, prejudice and bullying. And I think part of the reason it's kind of hard for the author of a book called Radical Candor to admit she was in denial. But I had been in denial about a bunch of experiences I had had in the workplace.",
+      "zh": "(01:12:49)：\n她跟我说这些的时候，我同时意识到好几件事。第一，我并没有成为自己想成为、也自以为已经是的那种同事。我甚至都没注意到，在我们一起开过的每一场会里，她都必须始终如一地表现得开朗、和气——尽管她和我们所有人一样，在工作里也有理由生气。所以我没能做一个 upstander（挺身而出的人），没做一个好同事。第二件我意识到的是，当我自己遭遇各种形式的偏见、成见和霸凌时，我也同样没有正视它们。我想，部分原因在于：让一本叫《Radical Candor》的书的作者承认自己一直在自我否认，实在有点难。但我确实对自己在职场上的一系列经历选择了视而不见。"
+    },
+    {
+      "en": "(01:13:41):\nI had pretended that a whole host of things were not happening, that were in fact happening. And I think part of the reason why I did that was that I never wanted to think of myself as a victim, but even less than wanting to think of myself as a victim did I want to think of myself as the culprit. So I'd been even more deeply in denial about the times that I had said or done things that hurt other people who I worked with, said or done things that were biased or worse. I had bullied people before. And by the way, when you become a leader, you're much more prone to bullying even if you don't think of yourself as a bully, which I certainly don't think of myself as a bully, but that doesn't mean I never bullied anyone. And then the last thing I realized was that as a leader, I imagined that I was creating these BS free zones, but I had allowed all manner of BS to pass. So that was what prompted me to write the next book, Radical Respect, which you can pre-order right now and please do.",
+      "zh": "(01:13:41)：\n我假装一大堆事情没有发生，而它们其实正在发生。我想部分原因是，我从来不想把自己看成受害者；但比\"不想当受害者\"更强烈的，是我不想把自己看成加害者。所以对于那些我说过、做过、伤害了同事的时刻——那些带着偏见甚至更糟的言行——我否认得更深。我以前霸凌过别人。顺便说一句，当你成为领导者，你就更容易做出霸凌行为，哪怕你并不认为自己是个霸凌者。我当然不觉得自己是霸凌者，但这不代表我从没霸凌过任何人。最后我意识到的一点是：作为领导者，我以为自己在打造\"无废话区\"（BS-free zone），可我实际上放任了各种 bullshit 通行无阻。这就是促使我写下一本书《Radical Respect》的原因，这本书现在就可以预订，请大家务必去订。"
+    },
+    {
+      "en": "Lenny (01:14:41):\nThat was my next question. Talk more about this book. What is it about? Where people find it?",
+      "zh": "Lenny (01:14:41)：\n这正好是我下一个问题。多讲讲这本书吧。它讲的是什么？大家在哪儿能找到它？"
+    },
+    {
+      "en": "Kim Scott (01:14:46):\nRadical Respect comes out in May. You can pre-order it now. Anywhere you buy books, at your local independent bookstore, I'm speaking at a conference of independent bookstore owners soon you can pre-order it on Amazon or Barnes Noble or anywhere else you buy buy books.",
+      "zh": "Kim Scott (01:14:46):\n《Radical Respect》五月出版，现在就可以预订。任何买书的地方都行——你本地的独立书店（我很快要去一个独立书店店主的会议上演讲）、亚马逊、Barnes & Noble，或者别的什么渠道。"
+    },
+    {
+      "en": "Lenny (01:15:05):\nAnd who would you say it's most for?",
+      "zh": "Lenny (01:15:05):\n你觉得这本书最适合谁读？"
+    },
+    {
+      "en": "Kim Scott (01:15:08):\nSo there are chapters in that book about things leaders can do. There are chapters in the book about things you can do if you're harmed by bias, prejudice, or bullying. There are chapters in the book about how to be a great upstander, how to be a better colleague, and there are chapters in the book about how to become part of the solution, not part of the problem when you're the culprit. And I think we all find ourselves in all four of those roles at different moments in time, and I don't think there's any one group who can solve this problem. Everyone is responsible for creating a more respectful work environment.",
+      "zh": "Kim Scott (01:15:08):\n书里有几章讲领导者可以做什么；有几章讲如果你被偏见、成见或霸凌伤害了，你可以做什么；有几章讲怎么做一个挺身而出的旁观者、怎么做一个更好的同事；还有几章讲当你自己就是那个肇事者时，如何成为解决方案的一部分，而不是问题的一部分。我觉得我们每个人都会在不同时刻扮演这四种角色，我不认为靠某一个群体就能解决这个问题。营造一个更尊重人的工作环境，是每个人的责任。"
+    },
+    {
+      "en": "Lenny (01:15:48):\nAwesome. We'll link to that in the show notes.",
+      "zh": "Lenny (01:15:48):\n太好了。我们会在节目笔记里放上链接。"
+    },
+    {
+      "en": "Kim Scott (01:15:50):\nAmazing.",
+      "zh": "Kim Scott (01:15:50):\n太棒了。"
+    },
+    {
+      "en": "Lenny (01:15:51):\nTo leave people with a very tactical next step. What's one thing they could do this week today to get better at Radical Candor, to start building that muscle?",
+      "zh": "Lenny (01:15:51):\n最后给大家留一个非常具体的下一步：这周、甚至今天，他们可以做哪一件事，让自己在 Radical Candor 上更进一步，开始练出这块肌肉？"
+    },
+    {
+      "en": "Kim Scott (01:16:00):\nI would love it if everyone would write down their go-to question what are the words that will come out of your mouth and practice it. Practice it in front of the mirror and then practice it with a friend and refine it. Just figure out what, because it is uncomfortable to solicit feedback from others. They don't want to give it to you and you don't really want to hear it. So if everybody can write down their go-to question and then put five minutes in your calendar of someone you're going to ask that question of.",
+      "zh": "Kim Scott (01:16:00):\n我特别希望每个人都能把自己的\"常用问题\"写下来——就是你张口会说出的那句话——然后练习它。先对着镜子练，再找个朋友练，不断打磨。就是想清楚该怎么问，因为向别人征求反馈这件事本身就不舒服：他们不想给你，你也不太想听。所以，如果每个人都能写下自己的常用问题，然后在日历上留出五分钟，指定一个你要去问的人。"
+    },
+    {
+      "en": "Lenny (01:16:31):\nAnd that calendar entry, I was going to come back to it actually. So you do the one-on-one agenda, adding the question, the calendar entry is for people you don't have a one-on-one with, pick someone that you're going to ask that you're not meeting with regularly.",
+      "zh": "Lenny (01:16:31):\n说到这个日历安排，我其实正想回头问一句。一对一的议程里加上这个问题是一种做法，那日历上的这条安排，是给那些你没有固定一对一的人准备的？挑一个不常见面的人来问？"
+    },
+    {
+      "en": "Kim Scott (01:16:42):\nAbsolutely. Or add it to the bottom of your next one-on-one agenda. That's fair too. Either one.",
+      "zh": "Kim Scott (01:16:42):\n完全正确。或者把它加到你下一次一对一共议程的最后，也完全可以。两种都行。"
+    },
+    {
+      "en": "Lenny (01:16:44):\nAmazing. Kim, is there anything else you want to leave folks with before we get to our very exciting lightning round?",
+      "zh": "Lenny (01:16:44):\n太好了。Kim，在进入我们激动人心的快问快答之前，还有什么想留给大家的吗？"
+    },
+    {
+      "en": "Kim Scott (01:16:52):\nI think just remember, you do not have to choose between being successful and being a jerk. You can be a successful kind person.",
+      "zh": "Kim Scott (01:16:52):\n我想就一句：记住，你不必在\"成功\"和\"混蛋\"之间二选一。你可以做一个既成功又善良的人。"
+    },
+    {
+      "en": "Lenny (01:17:00):\nOh, I love that. Amazing. Okay, well with that, we've reached a very exciting lightning round. Are you ready?",
+      "zh": "Lenny (01:17:00):\n哦，我太喜欢这句话了。太棒了。好，那就进入我们激动人心的快问快答环节。准备好了吗？"
+    },
+    {
+      "en": "Kim Scott (01:17:07):\nI'm ready.",
+      "zh": "Kim Scott (01:17:07):\n准备好了。"
+    },
+    {
+      "en": "Lenny (01:17:08):\nWhat are two or three books you've recommended most to other people? You've already mentioned a few but what do you want to share?",
+      "zh": "Lenny (01:17:08):\n你最常推荐给别人的两三本书是什么？你已经提过几本了，但还想分享哪些？"
+    },
+    {
+      "en": "Kim Scott (01:17:14):\nYes, I've mentioned a couple. Please do buy Radical Respect, I believe that the more novels people read, the better. People often ask me, what can I do to move up on the care personally dimension of Radical Candor and read more novels? This is the best way I know of to build compassion for other people, to understand the emotional signals that might be coming at you. I mean, some of my favorite novels are Middlemarch. I try to reread that all the time. Anything that Toni Morrison wrote, the Bluest Eye is one of my favorite, but also Song of Solomon. It just such a brilliant writer and will help you enter into the lives of people that you haven't entered into. I think that Orlando by Virginia Woolf is another one of my favorites. And Robertson Davies, the Deptford Trilogy is an incredible set of novels to read. I'm cheating now and giving you three.",
+      "zh": "Kim Scott (01:17:14):\n是的，我提过两本。请一定买《Radical Respect》。另外我相信，人读的小说越多越好。经常有人问我：怎样才能提升自己在 Radical Candor \"真诚关心\"这个维度上的表现？我的回答是多读小说。这是我所知道的最好的办法，能培养你对他人的共情，帮你读懂别人向你发出的情绪信号。我最喜欢的一些小说，比如《米德尔马契》，我一直想反复重读。托妮·莫里森写的任何一本都好，《最蓝的眼睛》是我的最爱之一，《所罗门之歌》也是。她真是才华横溢的作家，能带你走进你从未走进过的人生。弗吉尼亚·伍尔夫的《奥兰多》也是我特别喜欢的一本。还有罗伯逊·戴维斯的\"德特福德三部曲\"，是一套非常了不起的小说。我这算作弊了，一下给了你三本。"
+    },
+    {
+      "en": "Lenny (01:18:27):\nThe more the merrier.",
+      "zh": "Lenny (01:18:27):\n多多益善。"
+    },
+    {
+      "en": "Kim Scott (01:18:27):\nYes, Alice Walker, the Color Purple is another one of my very favorite books, so I recommend reading more novels.",
+      "zh": "Kim Scott (01:18:27):\n对，还有艾丽斯·沃克的《紫色》，也是我最爱的书之一。所以我推荐大家多读小说。"
+    },
+    {
+      "en": "Lenny (01:18:34):\nI love this leaning into fiction that doesn't come up often on this podcast, so this is great. What is a favorite recent movie or TV show that you really enjoyed?",
+      "zh": "Lenny (01:18:34):\n我很喜欢这个偏向虚构作品的建议，这档播客里很少聊到，太好了。最近有没有哪部电影或剧集是你特别喜欢的？"
+    },
+    {
+      "en": "Kim Scott (01:18:47):\nI watched all 19 seasons of Grey's Anatomy with my daughter during and after COVID. That was really fun.",
+      "zh": "Kim Scott (01:18:47):\n疫情期间和疫情之后，我和女儿一起看完了《实习医生格蕾》全部 19 季。真的很有意思。"
+    },
+    {
+      "en": "Lenny (01:18:55):\nActually. I did the same thing with my wife. We didn't do all the seasons, but we watched a lot of Grey's Anatomy.",
+      "zh": "Lenny (01:18:55):\n巧了，我和我太太也干了同样的事。我们没看完所有季，但也看了不少《实习医生格蕾》。"
+    },
+    {
+      "en": "Kim Scott (01:18:59):\nWe watched every single one. It's still coming out.",
+      "zh": "Kim Scott (01:18:59):\n我们是一集不落全看完了。而且它还在更新。"
+    },
+    {
+      "en": "Lenny (01:19:04):\nYeah, it's funny to see which characters continue and which I die off, leave.",
+      "zh": "Lenny (01:19:04):\n是啊，看哪些角色一直留着、哪些死掉或者离开，还挺有意思的。"
+    },
+    {
+      "en": "Kim Scott (01:19:07):\nYeah, exactly.",
+      "zh": "Kim Scott (01:19:07):\n对，就是这样。"
+    },
+    {
+      "en": "Lenny (01:19:09):\nOh man. Okay. Funny",
+      "zh": "Lenny (01:19:09):\n天哪。好吧，挺有意思。"
+    },
+    {
+      "en": "Kim Scott (01:19:10):\nAnd Shonda Rhimes, I mean, watch her TED Talk, amazing person.",
+      "zh": "Kim Scott (01:19:10):\n还有珊达·莱梅斯，去看看她的 TED 演讲吧，非常了不起的人。"
+    },
+    {
+      "en": "Lenny (01:19:14):\nAll right, we'll link to that in the show notes. Do you have a favorite interview question that you like to ask when you're interviewing people that might be helpful to folks interviewing?",
+      "zh": "Lenny (01:19:14):\n好，我们会在节目笔记里放链接。面试别人的时候，你有没有特别喜欢问的问题？也许对正在做面试官的人有帮助。"
+    },
+    {
+      "en": "Kim Scott (01:19:22):\nThe question that I like to ask is just tell me the story of your career. And I know that's kind of, maybe it's a hard, it seems like a softball, but it's actually can be unfairly hard or not. I don't know, unfairly hard, but I always learn a lot about people from how they tell the story of their life and their career. And then what I try to do is they'll say a couple of things that really interest me and I sort of double-click down into the details of a couple of aspects. I love people's life stories, so that makes it a more fun conversation for me. Often people like talking about themselves so it's not too painful for them, but you also learn all kinds of unexpected things.",
+      "zh": "Kim Scott (01:19:22):\n我喜欢问的就是：\"讲讲你的职业经历吧。\"我知道这听起来像是个送分题，但其实可能难得不太公平——也可能不算，我也说不准。不过从一个人怎么讲述自己的人生和职业故事里，我总能了解到很多。接下来我会做的是：他们会提到几件让我很感兴趣的事，我就挑其中一两个点\"双击\"进去，追问细节。我喜欢听别人的人生故事，所以这样的对话对我来说更有意思。人们通常也乐意谈自己，所以对他们来说不算太难受，而你还能听到各种意想不到的东西。"
+    },
+    {
+      "en": "Lenny (01:20:13):\nAnd is there anything you're looking for in an answer that's like, this is a good person to hire or is it mostly information? I'm just gathering a lot of background.",
+      "zh": "Lenny (01:20:13):\n那你在回答里会找什么信号吗？比如\"这个人值得招\"，还是说主要就是在收集背景信息？"
+    },
+    {
+      "en": "Kim Scott (01:20:22):\nI find that I learn how the person approaches setbacks from a story, from the way they tell a story. I learn whether a person is able to identify mistakes they made. I mean, if you say, \"Tell me the story of your career,\" if there's not a couple of mistakes in there, I also find that when they talk about accomplishments and then I double click on it, I learn a lot about what a person really did. Sometimes a person will claim credit for something that just happened that they had very little to actually to do with, and I learn about very often. I find that a good way to learn about people's skills and depth of knowledge.",
+      "zh": "Kim Scott (01:20:22):\n我发现，从一个人讲故事的方式里，我能看出他面对挫折的态度，也能看出他能不能承认自己犯过的错。我是说，如果你问\"讲讲你的职业经历\"，里面居然一个错误都没有……另外，当他们讲到某项成就、我再\"双击\"追问下去时，我能了解到这个人到底做了什么。有时候一个人会把某件恰好发生的事归功于自己，其实跟他关系不大。我经常发现，这是了解一个人的能力和知识深度的好办法。"
+    },
+    {
+      "en": "Lenny (01:21:10):\nIs there a favorite product you've recently discovered that you really like?",
+      "zh": "Lenny (01:21:10):\n最近有没有发现什么特别喜欢的产品？"
+    },
+    {
+      "en": "Kim Scott (01:21:14):\nYes. I love my new it's called Attitude, and they're shampoo bars and conditioner bars, so it comes in cardboard, wrapped in paper. There's no plastic. It's much more environmentally friendly, and I have long hair. It gets very tingly and the conditioner works, so I recommend.",
+      "zh": "Kim Scott (01:21:14):\n有。我特别喜欢我的新宠，叫 Attitude，他们做的是洗发皂和护发皂，用纸板包装、纸包裹，完全没有塑料，环保得多。我头发很长，用完头皮会有点酥麻的感觉，护发素也确实管用，所以我推荐。"
+    },
+    {
+      "en": "Lenny (01:21:35):\nVery unique suggestion. Is there a favorite motto that you often repeat to yourself, share with people, find useful to come back to in work or in life?",
+      "zh": "Lenny (01:21:35):\n非常独特的推荐。有没有哪句座右铭，是你经常对自己重复、也分享给别人，在工作或生活中反复回想都觉得有用的？"
+    },
+    {
+      "en": "Kim Scott (01:21:46):\n\"It's not mean. It's clear.\" This is something someone told me on the streets of Manhattan. It's actually the origin story of Radical Candor. I was walking my dog, almost got hit by a cab, and this man, a perfect stranger, looked at me and he said, \"I can tell you love that dog.\" That was all he had to do to move up on the care personally dimension, but he says, \"You're going to kill that dog if you don't teach her to sit.\" And he pointed at the ground this kind of harsh gesture. He said, \"Sit.\" The dog sat, had no idea she even knew what that meant. And I kind of looked up at him in amazement and he said, \"It's not mean. It's clear.\" And then the light changed and he walked off leaving me with words to live by. So I think about that stranger all the time.",
+      "zh": "Kim Scott (01:21:46):\n\"这不是刻薄，这是清晰。\"这是一个人在曼哈顿街头对我说的话，其实就是 Radical Candor 的起源故事。当时我在遛狗，差点被一辆出租车撞到。一个素不相识的男人看着我说：\"我看得出来你很爱这条狗。\"就这一句，他在\"真诚关心\"这个维度上就已经到位了。但接着他说：\"你要是不教它坐下，迟早会害死它。\"他指着地面，手势有点严厉，说了声：\"坐。\"狗真就坐下了——我都不知道它听得懂这个词。我惊讶地抬头看他，他说：\"这不是刻薄，这是清晰。\"然后绿灯亮了，他就走了，留给我一句可以受用一生的话。所以我常常想起那个陌生人。"
+    },
+    {
+      "en": "Lenny (01:22:30):\nSuch a good story. Final question. I read online that you started a diamond cutting factory in Moscow at some point in your life. Can you please explain this part of your life?",
+      "zh": "Lenny (01:22:30):\n这个故事太好了。最后一个问题。我在网上看到，你人生某个阶段在莫斯科开过一家钻石切割厂。能讲讲这段经历吗？"
+    },
+    {
+      "en": "Kim Scott (01:22:41):\nYes. So I studied Russian literature in college, very practical major. And then I moved to what was then the Soviet Union in 1990 when I graduated from college, and I wound up taking a job with, first of all, I was with an investment company and then they pulled out of Russia and put the money in China. And so I wanted to stay in Russia and through a friend of a friend, I got a job working for this diamond company called Lazare Kaplan, new York-based diamond company, and they were trying to figure out what they should do in Russia. And I found out there was an opportunity to start this diamond cutting factory. And it was actually my first management job because I had to hire these diamond cutters and I had to hire them away from these Russian diamond cutting factories and I knew nothing about management or business or anything.",
+      "zh": "Kim Scott (01:22:41):\n是的。我大学读的是俄罗斯文学，非常\"实用\"的专业。1990 年大学毕业时，我搬到了当时的苏联。后来阴差阳错找了份工作——起初我在一家投资公司，但他们撤出了俄罗斯，把钱投到了中国。我想留在俄罗斯，于是通过朋友的朋友，进了一家叫 Lazare Kaplan 的钻石公司，总部在纽约。他们当时正在琢磨该在俄罗斯做点什么。我发现有个机会，可以办一家钻石切割厂。这其实是我第一份管理工作，因为我得招一批钻石切割师，而且得从俄罗斯那些钻石切割厂里把人挖过来。可我对管理、对生意，什么都一无所知。"
+    },
+    {
+      "en": "(01:23:44):\nI'd studied Russian literature. I knew a lot about Dostoyevsky, so I thought it was going to be easy though. I was like, well, the ruble is collapsing. I'm going to pay them in dollars. Of course they'll come work for me. But they didn't take the job right away. To my surprise, they wanted to have a picnic. And at the picnic we brought a bottle of vodka, and there's a rule in Russia, if you open a bottle, you got to finish the bottle.",
+      "zh": "(01:23:44):\n我学的是俄罗斯文学，对陀思妥耶夫斯基了解得很透，所以我以为这事会很简单。我心想，卢布都在崩盘了，我用美元付工资，他们当然愿意来给我干活。可他们并没有马上答应。让我意外的是，他们想先去野餐。野餐时我们带了一瓶伏特加，而俄罗斯有个规矩：瓶子一旦开了，就得喝光。"
+    },
+    {
+      "en": "(01:24:07):\nSo by the end of the bottle of vodka, I realized that what I could offer that the state could not offer them was to give a damn about them. They wanted to know that I would be a manager who would get them out of Russia if things went sideways there. And as you can imagine, I've been thinking a lot about, they were all men, about these men because I haven't been able to get them out. And I'm devastated by what Russia has done to Ukraine, but that was the moment when I realized that management really matters, and that to be good at it, you have to care about other people. And that was what made it interesting to me.",
+      "zh": "(01:24:07):\n所以那瓶伏特加喝完的时候，我明白了：我能给他们、而国家给不了的东西，是真心在乎他们。他们想知道，如果俄罗斯局势失控，我这个老板会不会把他们带出去。你可以想象，这段时间我一直在想着他们——他们全是男人——因为我没能把他们带出来。俄罗斯对乌克兰所做的一切让我痛心不已。但正是那一刻让我意识到，管理真的很重要，而要做好管理，你必须关心他人。这也是管理让我着迷的地方。"
+    },
+    {
+      "en": "Lenny (01:24:53):\nMan, that is a heavy first job as a manager.",
+      "zh": "Lenny (01:24:53):\n天哪，作为管理者的第一份工作，这担子可真重。"
+    },
+    {
+      "en": "Kim Scott (01:24:56):\nYeah. Yes, it was.",
+      "zh": "Kim Scott (01:24:56):\n是啊，确实如此。"
+    },
+    {
+      "en": "Lenny (01:24:58):\nWow, Kim, this was awesome. I think we're going to help a lot of people become better leaders. I think we're going to help a lot of companies change their culture. I'm so honored that you agreed to do this. Two final questions. Where can folks find you online if they want to follow up and learn more about your stuff? And then two, how can listeners be helpful to you?",
+      "zh": "Lenny (01:24:58):\n哇，Kim，这期太棒了。我想我们会帮很多人成为更好的领导者，也会帮很多公司改变自己的文化。你愿意来做这期节目，我特别荣幸。最后两个问题。第一，如果大家想进一步了解你的东西，可以在网上哪里找到你？第二，听众能为你做些什么？"
+    },
+    {
+      "en": "Kim Scott (01:25:18):\nRadicalcandor.com is our website, and I'm not much on Twitter slash X anymore, but you can find us. We do a lot of posting on LinkedIn. I think that the thing that people can help me do is to send us a note. You can also email us radicalcandor@radicalcandor.com and let us know what could we do in podcasts like this or in our materials? What could we do that would make it easier for you to put these ideas into practice? Because Radical Candor is, it's about behavior change, and it sounds easy, but it's really hard, and we're always trying to figure out how to help people walk the talk here.",
+      "zh": "Kim Scott (01:25:18):\n我们的网站是 Radicalcandor.com。我现在不太用 Twitter/X 了，但你还是能找到我们。我们在 LinkedIn 上发很多东西。我觉得大家能帮我做的事，就是给我们写封信。你也可以发邮件到 radicalcandor@radicalcandor.com，告诉我们：在这样的播客里，或者在我们的材料里，我们还能做些什么，让你更容易把这些理念付诸实践？因为 Radical Candor 讲的是行为改变，听起来简单，做起来真的很难。我们一直在琢磨，怎么帮大家真正做到言行一致。"
+    },
+    {
+      "en": "Lenny (01:26:02):\nI think doing this podcast is going to make a dent in that goal.",
+      "zh": "Lenny (01:26:02):\n我觉得这期播客就能在这个目标上撬开一道口子。"
+    },
+    {
+      "en": "Kim Scott (01:26:05):\nOh, good.",
+      "zh": "Kim Scott (01:26:05):\n哦，那太好了。"
+    },
+    {
+      "en": "Lenny (01:26:06):\nKim, thank you so much for being here.",
+      "zh": "Lenny (01:26:06):\nKim，非常感谢你来参加。"
+    },
+    {
+      "en": "Kim Scott (01:26:08):\nThank you. I really enjoyed it.",
+      "zh": "Kim Scott (01:26:08):\n谢谢你。我聊得很开心。"
+    },
+    {
+      "en": "Lenny (01:26:11):\nSame. Bye everyone.",
+      "zh": "Lenny (01:26:11):\n我也是。各位再见。"
+    },
+    {
+      "en": "Kim Scott (01:26:12):\nTake care everyone.",
+      "zh": "Kim Scott (01:26:12):\n大家保重。"
+    },
+    {
+      "en": "Lenny (01:26:15):\nThank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lenny'spodcasts.com. See you in the next episode.",
+      "zh": "Lenny (01:26:15):\n非常感谢你的收听。如果你觉得这期内容有价值，可以在 Apple Podcasts、Spotify 或你常用的播客 App 上订阅本节目。也请考虑给我们打个分或留个评论，这真的能帮助更多听众找到这个播客。你可以在 lennyspodcast.com 上找到所有往期节目，或了解更多关于本节目的信息。下期再见。"
+    }
+  ]
+}

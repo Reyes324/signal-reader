@@ -1,0 +1,787 @@
+{
+  "id": "lenny-chip-huyen",
+  "title": "Chip Huyen (AI Engineering): Practical AI systems, evals & production LLM lessons",
+  "author": "Chip Huyen × Lenny Rachitsky",
+  "org": "AI Engineering 作者",
+  "category": "AI 工具与编程",
+  "type": "podcast",
+  "url": "https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/chip-huyen/transcript.md",
+  "wordCount": 15523,
+  "zhCharCount": 31465,
+  "audioFile": "/data/audio/lenny-chip-huyen.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:34:58.252Z",
+  "summaryData": {
+    "title_zh": "《AI Engineering》作者 Chip Huyen：真正让 AI 产品变好的，不是追新模型",
+    "one_liner": "别再追最新模型和框架了——和用户对话、打磨数据与提示词，才是 AI 产品真正的胜负手。",
+    "summary": "Chip Huyen 是斯坦福机器学习课程讲师、NVIDIA NeMo 核心开发者、Netflix AI 研究员，也是 O'Reilly 平台上阅读量最高的《AI Engineering》作者。在与 Lenny Rachitsky 的这场偏技术的深谈中，她从一张在 LinkedIn 上疯传的对照表切入：人们以为改进 AI 应用靠追新闻、换 agent 框架、纠结向量数据库、比谁更聪明、微调模型；而真正有效的却是和用户聊、把平台做稳、把数据备好、优化端到端流程、写好提示词。她进一步拆解预训练与后训练的差别（语言模型本质是对语言统计信息的编码，可追溯到 Shannon 1951 年的论文与福尔摩斯破译小人密码的故事），指出采样策略被严重低估，并提醒开源蒸馏只是模仿好模型、与真正训出好模型隔着一大步。关于生产力，她给出一个犀利的诊断题：给团队买昂贵的 coding agent 订阅，还是多一个 headcount？一线经理几乎都选后者，VP 才选前者——因为考核指标不同。对产品、技术与设计从业者的启发很直接：先问「最优方案比次优方案能多带来多少提升」「切换成本有多高」，再决定要不要为新技术投入注意力。",
+    "key_points": [
+      " viral 对照表的核心反差：人们以为提升 AI 应用要靠追最新 AI 新闻、换最新 agentic 框架、纠结向量数据库、比较模型智商、微调；实际有效的是与用户对话、构建更可靠的平台、准备更好的数据、优化端到端工作流、写更好的提示词。",
+      "技术选型两问：最优方案相比非最优方案究竟能带来多少性能提升？若答案「其实不多」，就不值得花时间争论；再问切换成本——一项尚未被大量验证、一旦采用就难以替换的新技术，值得三思。",
+      "语言模型的本质是编码语言的统计信息（「我最喜欢的颜色是」后面接 blue 的概率远高于其他词），思路可追溯至 Claude Shannon 1951 年关于英语熵的论文；token 是字符与单词之间的折中，能把 podcasting 拆成 podcast + ing。采样策略被严重低估，却能大幅提升表现。",
+      "生产力悖论的诊断题：给全团队买昂贵的 coding agent 订阅，还是多一个 headcount？几乎所有一线经理选 headcount，而 VP 及更高层选 AI 助手——因为经理仍在扩张团队，高管看的是业务指标。",
+      "开源社区常用蒸馏（让强模型生成答案再训小模型模仿）做监督微调，但「能训出模仿现有好模型的模型」与「能训出好模型本身」之间，是很不一样的一大步。"
+    ],
+    "quotes": [
+      "被问得最多的问题是「怎么跟上最新的 AI 新闻？」我会反问：你为什么需要跟上最新的 AI 新闻？如果你去和那些清楚自己想要什么、不想要什么的用户聊，去看反馈，你其实能把应用改进得多得多得多。",
+      "我们正处在一场理想的危机里：手上有这么多酷炫工具，可以从零开始做新设计、写代码、搭网站。理论上我们应该看到更多东西被造出来，但人们却不知怎么卡住了——他们不知道该做什么。"
+    ],
+    "tags": [
+      "AI工程",
+      "LLM产品实践",
+      "模型评估与微调",
+      "AI生产力",
+      "Chip Huyen"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# OpenAI researcher on why soft skills are the future of work | Karina Nguyen",
+      "zh": "# OpenAI 研究员谈为什么软技能是工作的未来 | Karina Nguyen"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 访谈逐字稿"
+    },
+    {
+      "en": "Chip Huyen (00:00:00):\nA question that get asked a lot and a lot is, \"How do we keep up to date with the latest AI news?\" Why do you need to keep up to date with the latest AI news? If you talk to the users who understand what they want or they don't want, look into the feedback, then you can actually improve the application way, way, way more.",
+      "zh": "Chip Huyen (00:00:00):\n有一个问题被反复问到：\"我们怎么才能跟上最新的 AI 资讯？\"可你为什么需要跟上最新的 AI 资讯呢？如果你去和那些清楚自己想要什么、不想要什么的用户聊聊，认真看看他们的反馈，你其实能把应用改进得好得多、好得多、好得多。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:15):\nA lot of companies are building AI products. A lot of companies are not having a good time building AI products.",
+      "zh": "Lenny Rachitsky (00:00:15):\n很多公司在做 AI 产品。也有很多公司做 AI 产品的过程并不顺利。"
+    },
+    {
+      "en": "Chip Huyen (00:00:19):\nWe are in an ideal crisis. Now, we have all this really cool tools to do everything from scratch and have new design. It can have you write code. You can have new website. So in theory, we should see a lot more, but at the same time, people are somehow stuck. They don't know what to build.",
+      "zh": "Chip Huyen (00:00:19):\n我们正处在一场理想的危机之中。现在我们有这么多特别酷的工具，可以从零开始做任何东西、做出全新的设计。它能帮你写代码，你能做出新网站。所以理论上，我们应该看到更多东西涌现出来，但与此同时，人们却不知怎么卡住了。他们不知道该做什么。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:33):\nAll this AI hype, the data is actually showing most companies try it, doesn't do a lot. They stop. What do you think is the gap here?",
+      "zh": "Lenny Rachitsky (00:00:33):\nAI 炒得这么热，数据却显示大多数公司试过之后并没起到多大作用，然后就停了。你觉得这中间的落差在哪儿？"
+    },
+    {
+      "en": "Chip Huyen (00:00:38):\nIt's really hard to measure productivity. So, I do ask people to ask their managers, \"Would you rather give everyone on the team very expensive coding agent subscriptions or you get an extra head count?\" Almost every one, the managers will say head count. But if you ask VP level or someone who manage a lot of teams, they would say, \"Want AI assistant.\" Because as managers, you are still growing, so for you having one HR head count is big. Whereas for executives, maybe you have more business metrics that you care about. So you actually think about what actually drive productivity metrics for you.",
+      "zh": "Chip Huyen (00:00:38):\n生产力真的很难衡量。所以我常让人去问自己的经理：\"你是愿意给团队里每个人配上很贵的 coding agent 订阅，还是多要一个 headcount（人头编制）？\"几乎每一位经理都会选 headcount。但如果你去问 VP 级别、或者管着很多团队的人，他们会说：\"我要 AI 助手。\"因为作为经理，你的团队还在扩张，多一个人头对你来说意义重大。而对高管来说，他们在意的可能是更偏业务的指标，所以他们真正会去想的是：到底什么才能拉动我关心的生产力指标。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:01:11):\nToday, my guest is Chip Huyen. Unlike a lot of people who share insights into building great AI products and where things are heading, Chip has built multiple successful AI products, platforms, tools. Chip was a core developer on NVIDIA's NeMo platform, an AI researcher at Netflix. She taught machine learning at Stanford. She's also a two-time founder and the author of two of the most popular books in the world of AI, including her most recent book called AI Engineering, which has been the most read book on the O'Reilly platform since its launch.",
+      "zh": "Lenny Rachitsky (00:01:11):\n今天我的嘉宾是 Chip Huyen。很多人都在分享关于如何打造优秀 AI 产品、以及行业走向何方的见解，但 Chip 不一样——她亲手做出过多个成功的 AI 产品、平台和工具。她曾是 NVIDIA NeMo 平台的核心开发者，也做过 Netflix 的 AI 研究员。她在斯坦福教过机器学习。她还是两次创业者，写过 AI 领域最受欢迎的两本书，其中包括她最新的那本《AI Engineering》——自上线以来，它一直是 O'Reilly 平台上阅读量最高的书。"
+    },
+    {
+      "en": "(00:01:41):\nShe's also gotten to work with a lot of enterprises on their AI strategies, and so she gets to see what's actually happening on the ground inside a lot of different companies. In our conversation, Chip explains a lot of the basics like, what exactly does pre-training and post-training look like? What is RAG? What is reinforcement learning? What is RLHF? We also get into everything she's learned about how to build great AI products, including what people think it takes and what it actually takes. We talk about the most common pitfalls that companies run into, where she's seeing the most productivity gains and so much more.",
+      "zh": "(00:01:41):\n她还和很多企业一起打磨过它们的 AI 战略，因此能看到各家公司的真实一线情况。在这次对话中，Chip 讲清了很多基础概念：预训练和后训练到底是怎么回事？什么是 RAG？什么是强化学习？什么是 RLHF？我们也聊到了她在打造优秀 AI 产品这件事上学到的全部经验，包括人们以为需要什么、以及实际上需要什么。我们谈了公司最常踩的坑、她在哪些地方看到了最大的生产力提升，等等。"
+    },
+    {
+      "en": "(00:02:12):\nThis episode is quite technical, more technical than most conversations I've had, and is meant for anyone looking for a more in-depth conversation about AI. If you enjoy this podcast, don't forget to subscribe and follow it in your favorite podcasting app or YouTube. And if you become an annual subscriber of my newsletter, you get a year free of 16 incredible products, including Devin, Lovable, Replit, Bolt, n8n, Linear, Superhuman, Descript, Wispr Flow, Gamma, Perplexity, Warp, Granola, Magic Patterns, Raycast, ChatPRD, and Mobbin. Head on over to lennysnewsletter.com and click product pass. With that, I bring you Chip Huyen after a short word from our sponsors.",
+      "zh": "(00:02:12):\n这一期相当技术向，比我以往大多数对话都更硬核，适合所有想更深入聊 AI 的人。如果你喜欢这个播客，别忘了在你常用的播客 App 或 YouTube 上订阅关注。另外，如果你成为我 newsletter 的年度订阅者，就能免费用一年共 16 款出色的产品，包括 Devin、Lovable、Replit、Bolt、n8n、Linear、Superhuman、Descript、Wispr Flow、Gamma、Perplexity、Warp、Granola、Magic Patterns、Raycast、ChatPRD 和 Mobbin。访问 lennysnewsletter.com，点击 product pass 即可。接下来，在一段简短的赞助商信息之后，就请出 Chip Huyen。"
+    },
+    {
+      "en": "(00:02:47):\nThis episode is brought to you by Dscout. Design teams today are expected to move fast but also to get it right. That's where Dscout comes in. Dscout is the all-in-one research platform built for modern product and design teams. Whether you're running usability tests, interviews, surveys, or in the wild field work, Dscout makes it easy to connect with real users and get real insights fast. You can even test your Figma prototypes directly inside the platform. No juggling tools, no chasing ghost participants, and with the industry's most trusted panel, plus AI-powered analysis, your team gets clarity and confidence to build better without slowing down.So if you're ready to streamline your research, speed of decisions, and design with impact, head to dscout.com to learn more. That's D-S-C-O-U-T.com, the answers you need to move confidently.",
+      "zh": "(00:02:47):\n本期节目由 Dscout 赞助。今天的设计团队既要跑得快，又要做得对。这正是 Dscout 的用武之地。Dscout 是为现代产品与设计团队打造的一体化研究平台。无论你是在做可用性测试、用户访谈、问卷调研，还是真实场景中的实地研究，Dscout 都能让你轻松触达真实用户，快速拿到真实洞察。你甚至可以直接在平台里测试 Figma 原型。不用在多个工具之间来回折腾，不用追着\"失联\"的受访者跑；再加上业内最值得信赖的样本库和 AI 驱动的分析能力，你的团队既能获得清晰的判断和信心，又不必放慢节奏。所以，如果你想让研究流程更顺畅、决策更快、设计更有影响力，就去 dscout.com 了解更多。也就是 D-S-C-O-U-T.com——给你所需的答案，让你有底气往前走。"
+    },
+    {
+      "en": "(00:03:39):\nDid you know that I have a whole team that helps me with my podcast and with my newsletter? I want everyone on my team to be super happy and thrive in their roles. Justworks knows that your employees are more than just your employees. They're your people. My team is spread out across Colorado, Australia, Nepal, West Africa, and San Francisco. My life would be so incredibly complicated to hire people internationally, to pay people on time and in their local currencies, and to answer their HR questions 24/7. But with Justworks, it's super easy. Whether you're setting up your own automated payroll, offering premium benefits or hiring internationally, Justworks offers simple software and 24/7 human support from small business experts for you and your people. They do your human resources right so that you can do right by your people. Justworks, for your people. Chip, thank you so much for being here, and welcome to the podcast.",
+      "zh": "(00:03:39):\n你知道吗？我有一整个团队在帮我做播客和 newsletter。我希望团队里的每个人都过得开心，在自己的岗位上如鱼得水。Justworks 明白，你的员工不只是\"员工\"，他们是你的人。我的团队分布在科罗拉多、澳大利亚、尼泊尔、西非和旧金山。要在国际上招人、按时用当地货币发薪、还要 7×24 小时回答他们的 HR 问题，我的生活本来会复杂到难以想象。但有了 Justworks，这一切都变得非常简单。无论你是要搭建自动化薪酬发放、提供高端福利，还是跨国招聘，Justworks 都为你和你的团队提供简洁的软件，以及来自小企业专家的 7×24 小时真人支持。他们把人力资源这件事做对，好让你能善待你的人。Justworks，为你的人。Chip，非常感谢你来，欢迎来到这个播客。"
+    },
+    {
+      "en": "Chip Huyen (00:04:34):\nHi, Lenny. I've been a big fan of the podcast for a while, so I'm really excited to be here. Thank you for having me.",
+      "zh": "Chip Huyen (00:04:34):\n嗨，Lenny。我做这个播客的忠实听众已经有一段时间了，所以今天能来真的很兴奋。谢谢你邀请我。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:04:40):\nI want to start with this table/chart that you shared on LinkedIn a while ago that went super viral, and I think it went super viral because it hit a nerve with a lot of people. Let me just read this and we'll show this on YouTube for people that are watching. So it's this very simple table you shared of what people think will improve AI apps and what actually improves AI apps. What people think will improve AI apps, staying up to date with the latest AI news, adopting the newest agentic framework, agonizing about what vector databases to use, constantly evaluating what model is smarter, fine-tuning a model. And then you have what actually improves AI apps, talking to users, building more reliable platforms, preparing better data, optimizing end-to-end workflows, writing better prompts. Why do you think this hit such a nerve with people? If you had to boil it down, what do you think people are missing about building successful AI apps?",
+      "zh": "Lenny Rachitsky (00:04:40):\n我想从你前段时间在 LinkedIn 上分享的那张表格/图说起，它传播得非常广。我觉得之所以这么火，是因为它戳中了很多人的痛处。我先念一遍，看视频的朋友我们会在 YouTube 上把它放出来。这是一张很简单的表，对比\"人们以为能改进 AI 应用的事\"和\"真正能改进 AI 应用的事\"。人们以为能改进 AI 应用的：跟上最新的 AI 资讯、采用最新的 agentic 框架、纠结该用哪个向量数据库、不停评测哪个模型更聪明、微调模型。而真正能改进 AI 应用的：和用户聊、搭建更可靠的平台、准备更好的数据、优化端到端的工作流、写更好的 prompt。你觉得这为什么这么戳人？如果要归结成一句话，你认为人们在打造成功的 AI 应用这件事上，忽略了什么？"
+    },
+    {
+      "en": "Chip Huyen (00:05:30):\n[inaudible 00:05:30] question that get asked a lot and a lot is that, \"How do we keep up to date with the latest AI news?\" I'm like, \"Why? Why do you need to keep up to date with the latest AI news?\" I know it sound very counter-intuitive, but there's just so much news out there. A lot of people also ask me questions like, \"How do I choose between two different technologies?\" Maybe like recently, MCP versus agent-to-agent protocol? And it was like, \"Which one is better or this or that?\" I think it's a [inaudible 00:05:59] question you should ask them is like, \"First, how much of the improvement could you get from optimal solutions versus non-optimal solutions?\" Right? And sometimes they were like, \"Actually, it's not much.\" Right?",
+      "zh": "Chip Huyen (00:05:30):\n[听不清 00:05:30] 有个问题被反复问到：\"我们怎么才能跟上最新的 AI 资讯？\"我就想：\"为什么？你为什么需要跟上最新的 AI 资讯？\"我知道这听起来很反直觉，但外面的资讯实在太多了。还有很多人问我类似的问题：\"两种不同的技术之间我该怎么选？\"比如最近可能是 MCP 和 agent-to-agent 协议之间的选择，\"哪个更好，这个还是那个？\"我觉得 [听不清 00:05:59] 你应该先反问他们一个问题：\"首先，最优方案和非最优方案之间，能带来多大的改进？\"对吧？有时候他们会说：\"其实差别不大。\""
+    },
+    {
+      "en": "(00:06:10):\nI was like, \"Okay, if it's not much improvement, then why do you want to spend so much time debating something that doesn't make that much difference to your performance?\" Another question they ask is like, \"If you adopted a new technology, how hard it could be to switch that out to another?\" And sometimes they will like, \"Oh, I think it could be a lot of work switching it out.\" And I'm just like, \"Hmm, let's say here's a new technology. It hasn't been tested by a lot of people, and if you would adopt it, you would be stuck with it forever. Do you actually want to adopt it?\" Maybe you want to think twice about over commit to new technologies that hasn't been better tested.",
+      "zh": "(00:06:10):\n我就会说：\"好吧，如果改进不大，那你为什么要花那么多时间去争一件对你的性能影响并不大的事？\"另一个可以问的问题是：\"如果你采用了某项新技术，将来换成另一项会有多难？\"有时他们会说：\"哦，我觉得换掉会很费劲。\"那我就说：\"嗯，假设现在有一项新技术，还没多少人验证过，一旦你用上就得永远绑在它上面。你还真想用吗？\"所以，对于那些还没经过充分检验的新技术，也许你该再三考虑，别过度投入。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:06:49):\nI love your just broader advice is just simple like, to build successful AI apps, talk to users, build better data, write better prompts, optimize the user experience, versus just like, what is the latest and greatest? What's the best model to use right now? What's happening in AI? Let me follow this thread of this idea of fine-tuning and basically post-training. There's all these terms that people hear in AI, and I think this is going to be a really good opportunity for people to learn what we're actually talking about, since you actually do these things, you build these things, you work with companies doing these things. There's a few terms I want to sprinkle in through the conversation, but let's start with this one. What's the simplest way for someone to understand? What is the difference between pre-training and post-training and then just how fine-tuning fits into that, just what fine-tuning actually is?",
+      "zh": "Lenny Rachitsky (00:06:49):\n我很喜欢你这种更宏观的建议，其实都很朴素：想做出成功的 AI 应用，就去跟用户聊、把数据做得更好、把 prompt 写得更好、优化用户体验——而不是整天追问\"最新最强的是什么？现在该用哪个模型最好？AI 圈又发生了什么？\"我想顺着微调（fine-tuning）和后训练（post-training）这条线往下聊。AI 领域有一堆术语大家天天听到，我觉得这是个很好的机会，让大家搞清楚我们到底在说什么——毕竟你是真正动手做这些事的人，你构建这些系统，也和做这些事的公司合作。有几个术语我想在对话中穿插进来，我们先从这个开始：对普通人来说，最简单的理解方式是什么？预训练（pre-training）和后训练有什么区别？微调又是怎么嵌进这个流程的，它到底是什么？"
+    },
+    {
+      "en": "Chip Huyen (00:07:34):\nChip disclaimer, I don't have full visibility on what this big secretive frontier labs are doing. But right from what I heard, so I think it's like one is, supervised fine-tuning when you have demonstration data, and you have a bunch of experts, \"Okay, here's a prompt, and here is what the answer should be like.\" You just train it to emulate what the human expert could be like. That's also what a lot of people would like, so open-source models are doing as they do it by distillation. So instead of having human experts to write really great answers to prompts, they get very popular, famous good models to generate a response to it and getting this train smaller models to emulate.",
+      "zh": "Chip Huyen (00:07:34):\n先声明一下，那些保密程度很高的大型前沿实验室具体在做什么，我并没有完整的了解。但就我听到的情况来说，其中一种是监督微调（supervised fine-tuning）：你有示范数据，有一批专家，\"好，这是一个 prompt，答案应该长这样。\"你就训练模型去模仿人类专家的表现。很多开源模型也是这么做的，只不过用的是蒸馏（distillation）：不请人类专家来给 prompt 写出优质答案，而是让那些很流行、很有名的好模型来生成回答，再用这些数据训练小模型去模仿。"
+    },
+    {
+      "en": "(00:08:23):\nSometimes you see people just like... So, that's because I really appreciate open source community by the way, but going from being able to train models that can emulate a existing good model. It's very different from being [inaudible 00:08:38] trained good models, like an output for existing good model. So, it's a big step there. Yeah, we have my supervised fine-tuning, and another thing that's very big, I'm not sure you have guests talking about it already, but reinforcement learning is everywhere.",
+      "zh": "(00:08:23):\n有时候你会看到有人就是……顺便说一句，我是真的很欣赏开源社区。但从\"能训练出模仿现有优秀模型的模型\"，到 [听不清 00:08:38] 训练出真正好的模型——比如现有优秀模型的输出——这中间差别很大，是一大步跨越。好，这是监督微调。另一件非常热门的事——不确定你之前的嘉宾有没有聊过——就是强化学习（reinforcement learning），现在到处都是。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:08:52):\nLet's pause on that because I definitely want to spend time on that, and that's such cool topic that's merging more and more in my conversations. But just to even summarize the things you just shared, which I think is really, really important stuff. So, the idea here is a model, essentially this algorithm piece of code that someone writes and say the frontier models are feeding it just like the entire internet of content, and basically, it's trying to test itself on predicting across all that data the next word, essentially. Token is the correct way of thinking about it, but a simpler way to think about it is the next word in text. As it gets it wrong, it adjusts these things called weights, essentially. Just like, is that a simple way to think about it, even that's just very surface level?",
+      "zh": "Lenny Rachitsky (00:08:52):\n这个先停一下，因为我肯定想专门花时间聊，这是个特别酷的话题，在我的对话里出现得越来越频繁。不过先把你刚才讲的东西总结一下，我觉得这些内容真的非常重要。这里的核心是：模型本质上就是某个人写出来的一段算法代码，比如那些前沿模型，喂给它的基本上就是整个互联网的内容，然后它试着在所有这些数据上检验自己预测下一个词的能力。严格说应该叫 token，但更简单的理解方式就是文本里的下一个词。预测错了，它就调整那些叫做\"权重\"（weights）的东西。这样理解算简单准确吗？哪怕只是很表层的说法。"
+    },
+    {
+      "en": "Chip Huyen (00:09:35):\nSo, I think of language modeling as a way of encoding statistical information about language, right? So, let's say that we both speak English, so we get a sense of what is more statistically likely. If I say my favorite color is, then you would say, \"Okay, that should be another color.\" The word blue would be much more likely to appear than the word like [inaudible 00:09:59], right? Because statistically, blue is more likely to [inaudible 00:10:02] my favorite color is. So, it's a way of encoding statistical information.",
+      "zh": "Chip Huyen (00:09:35):\n我把语言建模理解为一种编码语言统计信息的方式，对吧？比如我们都说英语，所以对什么在统计上更可能出现是有感觉的。如果我说\"我最喜欢的颜色是\"，你就会想\"好，接下来应该是某种颜色\"。\"蓝色\"这个词出现的概率，会远高于像 [听不清 00:09:59] 这样的词，对吧？因为从统计上看，\"蓝色\"更可能接在 [听不清 00:10:02]\"我最喜欢的颜色是\"后面。所以这就是一种编码统计信息的方式。"
+    },
+    {
+      "en": "(00:10:07):\nSo when language modeling, when you train a large amount of data, you see a lot of languages, a lot of domains. So it can tell, okay, your basic size is standard. Then the user do the prompts and it could come with the next most likely token. So by the way, it's not a new idea actually. So it's the idea comes very, very old, from the 1951 papers like English entropy. I think it's by Claude Shannon, it's a great paper. And I think it reveals a story I really like is from... Did you read Sherlock Holmes by the way?",
+      "zh": "(00:10:07):\n所以在做语言建模、用海量数据训练时，模型见过大量语言、大量领域，它就能判断：好，你的基本 [听不清] 是标准的。然后用户给出 prompt，它就能接着生成下一个最可能的 token。顺便说，这其实不是个新想法，这个思路非常非常古老，可以追溯到 1951 年的论文，比如讲英语熵的那篇，我记得作者是 Claude Shannon，是篇很棒的论文。它还让我想起一个我特别喜欢的故事……对了，你读过《福尔摩斯》吗？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:10:39):\nYeah, I read a few Sherlock Holmes books. Yeah.",
+      "zh": "Lenny Rachitsky (00:10:39):\n读过，我看过几本福尔摩斯。"
+    },
+    {
+      "en": "Chip Huyen (00:10:41):\nYeah. So this is story of when Sherlock Holmes says using this statistical information to help solve a case. So this is his story. There is somebody left a message with a lot of stick figures. So Sherlock Holmes was like, okay, he knows that in English, the most common letter is E. Then the most common stick figure must be E. And then he goes, he stopped like that, [inaudible 00:11:07]. So the code... So I think there's language. So in a way, it's simple language modeling, but instead of at a work level, he does this as character level and token is something in between, right? A token is not quite a word, but it's bigger than a character. So let's say we say token because it would help us reduce vocabulary because which character is smallest amount of vocabulary right now. So alphabet has 26 character, but words can have millions and millions, right? Whereas tokens, you can be able to get the sweet spot between the two.",
+      "zh": "Chip Huyen (00:10:41):\n那就好。这个故事讲的是福尔摩斯如何用统计信息来破案。故事是这样的：有人留下了一段用很多小人图形写成的信息。福尔摩斯就想，好，他知道英语里最常见的字母是 E，那么出现频率最高的那个小人图形一定代表 E。然后他就顺着这个思路推下去，[听不清 00:11:07]，把密码破译了。所以从某种意义上说，这就是简单的语言建模，只不过他是在字符层面做的，而不是词层面；token 则介于两者之间，对吧？token 不完全等于一个词，但比一个字符要大。我们之所以用 token，是因为它能帮我们压缩词表规模：字符的词表最小，字母表只有 26 个字符，但词可以有千千万万个，而 token 能在两者之间找到一个最佳平衡点。"
+    },
+    {
+      "en": "(00:11:44):\nSo let's say that we have the new word, how to say it, like podcasting, right? Let's say it's a new word, but it can divide a podcast and ing. So people understand, okay, podcast, we know the meaning. We know that ing is a verb, gerund, whatever it is. So we even know the word podcasting so that's why the token comes in. But yeah, the pre-tuning is basically encoding statistical informations of language to have you predict what is most likely. I think that most likely is the most simple way of doing it because it's more building a distribution of, okay, so the next token could be more 90% of the the time it could be a color, 10% of the time could be something else. So it basically distribution so language could pick, depending on your sampling strategy. Do you want it to always pick the most likely token or do you want it to pick something more creative? So I think my sampling strategy, I think is something extremely important. It can have you boost a performance in a huge way and very, very underrated.",
+      "zh": "(00:11:44):\n举个例子，假设有个新词，怎么说呢，比如 podcasting。假设它是个新词，但可以拆成 podcast 和 ing。这样大家就懂了：podcast 我们知道意思，ing 我们知道是动词的动名词形式之类的，所以即便没见过 podcasting 这个词，我们也能理解它——这就是 token 的价值所在。总之，预训练基本上就是把语言的统计信息编码进去，让你能预测什么最可能出现。我觉得\"最可能\"是最简化的说法，因为它实际上是在构建一个分布：比如接下来的 token，90% 的情况下可能是某种颜色，10% 的情况下可能是别的东西。它本质上是个分布，语言模型可以根据你的采样策略（sampling strategy）来挑选：你是想让它每次都选最可能的 token，还是想让它选得更有创意一点？所以我认为采样策略极其重要，它能大幅提升性能，却被严重低估了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:12:49):\nOkay, awesome. So essentially, a model is just code with this whole set of weights, essentially the statistical model that has learned to predict what comes next after certain words and phrases?",
+      "zh": "Lenny Rachitsky (00:12:49):\n好，太棒了。所以本质上，模型就是一段代码加上一整套权重，也就是一个统计模型，它学会了预测某些词和短语之后会出现什么？"
+    },
+    {
+      "en": "Chip Huyen (00:13:03):\nYeah.",
+      "zh": "Chip Huyen (00:13:03):\n对。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:13:03):\nAnd then post-training and fine-tuning, specifically, is doing that same thing. So pre-training you get GPT5. Fine-tuning is someone taking GPT5 and doing the same sort of thing, adjusting these weights a little bit for specific use cases on data that they find is necessary to do their very specific use case. Is that a simple way to think about it?",
+      "zh": "Lenny Rachitsky (00:13:03):\n然后后训练、具体说是微调，做的是同一件事。预训练之后你得到 GPT-5；微调就是有人拿 GPT-5，做同样的操作，针对特定用例稍微调整这些权重，用的数据是他们认为完成自己那个非常具体的用例所必需的。这样理解简单准确吗？"
+    },
+    {
+      "en": "Chip Huyen (00:13:24):\nYeah, I think weights is functions, right? So let's say you have... Maybe it has a functions of maybe Lenny's height is maybe 1X plus something or 2X [inaudible 00:13:38] and plus something is the weights, right? So you change it until you fit the correct data, which is my height and your height. So you can think it's a weight, as just a weight, say function. So you train, adjust the weights so they can fit the data, which is the training data.",
+      "zh": "Chip Huyen (00:13:24):\n对。我觉得权重就是函数里的参数，对吧？比如说你有一个函数……可能是\"Lenny 的身高 = 1X + 某个数\"或者\"2X [听不清 00:13:38] + 某个数\"，那个\"某个数\"就是权重。你不断调整它，直到拟合正确的数据，也就是我的身高和你的身高。所以你可以把权重就理解成函数里的系数。训练就是调整权重，让它们能拟合数据，也就是训练数据。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:13:54):\nAwesome. Okay. So we're talking about pre-training, post-training, fine-tuning. Is there anything else here that's important to share about just what this is exactly? What people need to understand about these parts of training?",
+      "zh": "Lenny Rachitsky (00:13:54):\n太好了。好，我们聊了预训练、后训练、微调。关于这些到底是什么、大家需要理解训练的哪些环节，还有什么重要的东西值得补充吗？"
+    },
+    {
+      "en": "Chip Huyen (00:14:06):\nSo the vast majority of time, we don't touch on pre-training model. As users, we don't use it at all.",
+      "zh": "Chip Huyen (00:14:06):\n绝大多数情况下，我们不会去碰预训练模型。作为使用者，我们完全用不到那一层。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:14:12):\nRight. It's already done for us.",
+      "zh": "Lenny Rachitsky (00:14:12):\n对，那部分已经有人替我们做好了。"
+    },
+    {
+      "en": "Chip Huyen (00:14:13):\nYeah. So I think my [inaudible 00:14:15] is a bit of fun process when my friend's training model is they try to play with their pre-training model and they're horrendous. They're saying things like [inaudible 00:14:23] \"Oh, my gosh.\" Yeah, it's crazy. So it's very interesting to look at how much of post-training can change the model behavior and I think that's where a lot of time, is a lot of people are spending energy on nowadays, their frontier lab, is on post-training. Because pre-training, I think... So pre-training have been used to increase the general capacity of capabilities of a model. And it needs a lot of data and model size to increase the model capabilities. And at some point, we are actually have kind of maxed out on the internet data. And people text data max out. I think a lot of people are doing with other data like audios and videos, and everyone's trying to think of what is the new source of data, but where like post-trading, but middle course of this is more of everyone have very similar pre-training data, is that post-training is where they make a big difference nowadays.",
+      "zh": "Chip Huyen (00:14:13):\n对。所以我觉得我那个[听不清 00:14:15]算是个挺有意思的过程：我朋友在训练模型的时候，会去跟他们的预训练模型玩一玩，结果那些模型糟糕得不行。它们会说些像[听不清 00:14:23]\"哦，我的天\"这样的话。是啊，太疯狂了。所以看后训练能在多大程度上改变模型行为，是件非常有意思的事。我觉得现在很多人——尤其是前沿实验室——把大量时间和精力都花在后训练上。因为预训练嘛，我觉得……预训练一直是用来提升模型的通用能力的，而这需要海量数据和更大的模型规模。但到了某个节点，互联网上的数据其实已经被我们榨得差不多了，文本数据基本用尽了。我知道很多人在尝试其他类型的数据，比如音频和视频，大家都在想新的数据来源在哪里。但后训练——这中间的关键在于——大家的预训练数据其实都差不多，真正拉开差距的地方，如今是后训练。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:15:21):\nThis is a good segue to, you talked about supervised learning versus unsupervised learning. I love, we're getting into this, by the way. This is super interesting. So you talk about labeled data. Basically, supervised learning is AI learning on data that somebody has already labeled and told it, here's correct versus incorrect. For example, this is spam versus not spam. This is a good short story. This is not a good short story. We've had the CEOs of a lot of these companies that do this for labs, Mercor and Scale, Handshake, there's Micro, there's a few others. So is that essentially what these companies are doing for labs, giving them labeled data, high-quality data to train on?",
+      "zh": "Lenny Rachitsky (00:15:21):\n这正好接上你之前讲的监督学习和无监督学习。顺便说一句，我很喜欢我们聊到这一层，太有意思了。你提到了标注数据。基本上，监督学习就是让 AI 在已经有人标注好的数据上学习，告诉它什么是对的、什么是错的。比如，这是垃圾邮件、这不是垃圾邮件；这是一篇好的短篇小说、这不是一篇好的短篇小说。我们请过不少给实验室做这类服务的公司 CEO 上节目，Mercor、Scale、Handshake，还有 Micro，以及其他几家。所以这些公司为实验室做的，本质上就是这件事吗——给它们提供标注好的高质量数据来训练？"
+    },
+    {
+      "en": "Chip Huyen (00:15:57):\nIt is in a way, but I think it's more like a product of big equations. So there are a lot more different components than that. So that's why I was talking about reinforcement learning. I'm not sure if your CEO [inaudible 00:16:09] interview bring up that term. So the idea is that once you [inaudible 00:16:14]... So let's say you have a model, give the model a prompt and it produce an output. You want to buy, once you reinforce, encourage the model to produce an output that is better. So now it comes to how do we know that the answer is good or bad? So usually, people relies on signals. So one way to get a first one good or bad is human feedback. They happen to be have two responses. You can, okay, this one one's better than the other. And we do that is because as humans, we tend to, it's very hard to give a concrete score, but it's easier to do comparisons.",
+      "zh": "Chip Huyen (00:15:57):\n某种程度上是，但我觉得它更像是一个大方程的产物，里面的组成部分远不止标注数据这一项。这也是我为什么会讲到强化学习。我不确定你采访的那些 CEO[听不清 00:16:09]有没有提到这个词。它的思路是，一旦你[听不清 00:16:14]……这么说吧，你有一个模型，给它一个 prompt，它产出一个输出。你想通过强化的方式，鼓励模型产出更好的输出。那问题就来了：我们怎么知道一个答案是好还是坏？通常人们依赖各种信号。判断好坏的一种方式是人类反馈：手里有两个回答，你可以说，这个比那个好。之所以这么做，是因为对人类来说，给出一个具体的分数很难，但做比较要容易得多。"
+    },
+    {
+      "en": "(00:16:53):\nIf you ask me, okay, give this song a score, I'm not a musician and don't know how hard it is. It's like yeah, I don't know what, out of 10 I going to remove six. And if you ask me again a month from now and I completely forgotten, okay, maybe now seven, only four, I don't know. But then if you ask me, okay, here are two songs and which one would you prefer to play for the birthday party? I was like, \"Okay, I can prefer this song.\" So comparisons a lot easier. So [inaudible 00:17:18] have a human, you have human feedback and then you use this human feedback to treat a reward model to tell which and then the reward model help you like, okay, it's a model that produce this response.",
+      "zh": "(00:16:53):\n如果你让我给一首歌打分，我不是音乐人，也不知道该从哪儿判断难度。我就会说，呃，我也不知道，满分 10 分的话我给 6 分吧。要是一个月后你再问我，我早忘光了，可能这次给 7 分，或者 4 分，说不准。但如果你问我，这儿有两首歌，生日派对上你更想放哪首？我会说：\"这个我更愿意选。\"所以比较要容易得多。于是[听不清 00:17:18]你找人来做人类反馈，再用这些人类反馈去训练一个奖励模型，让它来判断，然后这个奖励模型就能帮你评估：好，这是模型产出的这个回答。"
+    },
+    {
+      "en": "(00:17:28):\nIt's [inaudible 00:17:30] can score, is this good or bad? And you try to bias toward producing better model, the better responses. Another ways you can, instead of using a human, so you can use AI because the response and say good or bad, right? Or in fact the thing is that people are very big on nowadays, verifiable rewards, which it's natural. So basically, they give it a math problem and then math solutions is a model app a solution. Okay, it's expected response should be 42 and if it doesn't provide 42, then it's wrong. Now it's not a good response. So yes, a lot of time, people using this human laborer, human laborers should produce, how to say, expert questions and I say expected answers and in the ways that [inaudible 00:18:16] systems that verifiable so that the models can be trained on. Yeah.",
+      "zh": "(00:17:28):\n它[听不清 00:17:30]可以打分，判断这是好还是坏，然后你就把模型往产出更好回答的方向去引导。另一种做法是不用人，而是用 AI 来看回答、判断好坏，对吧？事实上现在大家非常看重的是可验证奖励（verifiable rewards），这很自然。基本上就是给模型一道数学题，模型给出一个解答，预期答案应该是 42，如果它没给出 42，那就是错的，就不是一个好回答。所以很多时候，人们会用人工——由人来出专家级的问题，以及我说的预期答案，并且以某种方式[听不清 00:18:16]构建成可验证的系统，让模型可以在上面训练。是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:18:19):\nOkay, I'm really glad you went there. This is essentially RLHF reinforcement learning with human feedback, which is exactly what I wanted to also talk about, right?",
+      "zh": "Lenny Rachitsky (00:18:19):\n好，我很高兴你聊到这里。这本质上就是 RLHF，基于人类反馈的强化学习，也正是我想聊的话题，对吧？"
+    },
+    {
+      "en": "Chip Huyen (00:18:29):\nYeah. So I think it's general, it's a way of learning. It's training is [inaudible 00:18:33] learning and whether it learn from human feedback or AI feedback or verifiable rewards, I think I say it's just different way of collating signals.",
+      "zh": "Chip Huyen (00:18:29):\n对。我觉得它是一种通用的学习方式。训练就是[听不清 00:18:33]学习，至于它是从人类反馈、AI 反馈还是可验证奖励中学，我认为只是收集信号的不同方式而已。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:18:44):\nAwesome. Yeah. We had the CEO of Anthropic on the podcast and he talked about their version of RLHF, which is AI driven reinforcement learning. I love the way you phrased it where basically you want to help the model, you want to reinforce correct behavior and correct answers, and this is the method to do it, whether it's say an engineer seeing an output from a model being like, \"No, here's how I would code it differently.\" And it's training a different model that the original model works with to tell it, am I correct or not correct? Is that right, roughly?",
+      "zh": "Lenny Rachitsky (00:18:44):\n太好了。我们请过 Anthropic 的 CEO 上节目，他讲了他们那一版的 RLHF，也就是由 AI 驱动的强化学习。我很喜欢你刚才的表述：本质上你是想帮模型，强化正确的行为和正确的答案，而这就是实现的方法——不管是一位工程师看到模型的输出后说\"不对，我会这样改写这段代码\"，还是训练另一个模型来配合原模型，告诉它对还是不对。大致是这样吗？"
+    },
+    {
+      "en": "Chip Huyen (00:19:15):\nYeah.",
+      "zh": "Chip Huyen (00:19:15):\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:19:16):\nOkay.",
+      "zh": "Lenny Rachitsky (00:19:16):\n好。"
+    },
+    {
+      "en": "Chip Huyen (00:19:16):\nI think that's a way of looking into it. I think that's a space is so exciting nowadays because there are so many domain expert task that the model developers want models to do well on, right? Let's say you're accountant. Maybe you want to use a model to have accounting task and need a lot of accounting data examples from accountant. So you need to hire a lot of them, should I do it or everyone [inaudible 00:19:41] physics problems, everyone should do, I don't know, legal questions and stuff or engineering questions or somebody was telling me they want to do, using coding to source scientific problems and not just coding to build product, which is another different whole realm of things. And I also using very specific toolings. I'm not sure what apps you use, but maybe like a [inaudible 00:20:04] app or QuickBooks or Google Excel. They have very specific tools, specific expertise. So you want the model [inaudible 00:20:13] learn.",
+      "zh": "Chip Huyen (00:19:16):\n我觉得这是一种理解方式。我认为这个领域现在特别令人兴奋，因为有太多领域专家级的任务，是模型开发者希望模型能做好的，对吧？比方说你是会计，你可能想用模型来处理会计工作，那就需要大量来自会计师的会计数据样例，所以你得雇很多会计师来做这件事；或者每个人[听不清 00:19:41]物理题，或者法律问答、工程问题之类的。还有人跟我说，他们想用写代码的方式去解决科学问题，而不只是写代码来做产品——那完全是另一个领域的事了。而且还会用到非常特定的工具。我不知道你用什么应用，但可能是某个[听不清 00:20:04]应用，或者 QuickBooks、Google Excel。它们有非常具体的工具、具体的专业知识。所以你希望模型[听不清 00:20:13]能学会这些。"
+    },
+    {
+      "en": "(00:20:13):\nSo they need a lot of humans expert in this area should create data to train them and it's a massive thing people because everyone wants a lot of data and wants [inaudible 00:20:25] unlimited budget. But whether, I think this is also a little bit of low-key, interesting economics. I'm not sure you've talked to the guests about, I thought it's very interesting [inaudible 00:20:35] think about because it's very lopsided, right? Because they're only a very small numbers of frontier labs and they want a lot of data and there's a massive amount of startups or company providing related data. So you can see these companies like this startup doing data labeling. They have maybe some massive AR, but if you ask them, \"Okay, so how many customers you have?\" And they could be very small numbers, I'm not sure. I'm not sure you... I saw you smiling.",
+      "zh": "(00:20:13):\n所以他们需要大量这个领域的人类专家来生产数据、训练模型，这是一件规模巨大的事，因为每家都想要海量数据，而且[听不清 00:20:25]预算几乎不设上限。不过我觉得这里还藏着一点低调但有意思的经济学。不知道你跟嘉宾们聊过没有，我觉得[听不清 00:20:35]很值得琢磨，因为这个结构非常失衡，对吧？前沿实验室只有很少的几家，它们需要大量数据，而提供相关数据的创业公司或企业却有一大堆。所以你会看到这些做数据标注的创业公司，营收规模可能很大，但你要是问它们\"那你们有多少客户？\"，数字可能小得可怜。我不确定。我不确定你是不是……我看到你在笑。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:21:03):\nYeah, yeah, yeah, we chatted about that.",
+      "zh": "Lenny Rachitsky (00:21:03):\n对对对，我们聊过这个。"
+    },
+    {
+      "en": "Chip Huyen (00:21:05):\nYeah, so I'm a little bit like [inaudible 00:21:08] uneasy. I have a company's growing crazy, but it's heavily dependent on two or three companies. And at the same time, if I was this company, frontier labs, what could be the right economical things for me to do? Now I want a lot of startups. I want to have a lot of providers so I can pick and choose, and as this providers can also to compete each other to lower the price and it's so dependent on [inaudible 00:21:34] regardless. So I feel like, yeah, so this whole economics is very interesting to me and I'm curious to see and how it plays out.",
+      "zh": "Chip Huyen (00:21:05):\n是啊，所以我有点[听不清 00:21:08]不太踏实。一家公司增长得飞快，却高度依赖两三家客户。同时反过来想，如果我是这些前沿实验室，从经济角度看什么才是对我最有利的做法？我当然希望有很多创业公司、很多供应商，这样我可以挑挑拣拣，而这些供应商之间还会互相竞争、把价格压下来，反正它们又那么依赖[听不清 00:21:34]。所以我觉得，这整套经济学对我来说非常有意思，我很好奇最后会演变成什么样。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:21:42):\nWhat I'm hearing is you're bearish on the future of these data labeling companies because as you said, they don't have a lot of leverage over pricing because they have so few customers and there's so many people getting into the space. So basically, even though there's some of the fastest growing companies in the world, you're feeling like there's a challenge up ahead.",
+      "zh": "Lenny Rachitsky (00:21:42):\n我听下来的意思是，你对这些数据标注公司的未来偏悲观。因为正如你所说，它们在定价上没有多少话语权——客户太少，而涌进这个赛道的人又太多。所以基本上，即便它们中有些是全世界增长最快的公司，你还是觉得前面有一道坎。"
+    },
+    {
+      "en": "Chip Huyen (00:22:00):\nI'm not sure if I'm bearish on it. I think I'm curious because I think things has a way of work out in ways that I don't expect. So I think that maybe these companies, they have a lot of data, maybe they wouldn't be able to use that to have some insight that helps them stay ahead of the curve. So I don't know.",
+      "zh": "Chip Huyen (00:22:00):\n我不确定自己是不是看衰。我更多是好奇，因为事情往往会以我意想不到的方式发展。所以我想，也许这些公司手里有大量数据，说不定能从中挖出一些洞察，帮他们保持领先。我也说不准。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:22:22):\nA very fair answer. Okay, while we're on this topic, I want to chat about evals, which is a very recurring topic in this podcast. This is the other piece of data content these companies share that AI labs really need. Can you just talk about what an eval is, the simplest way to understand it and then how this helps models get smarter?",
+      "zh": "Lenny Rachitsky (00:22:22):\n很中肯的回答。好，既然聊到这儿，我想谈谈 eval（评估），这是本播客反复出现的话题。这也是这些数据公司提供的、AI 实验室真正需要的另一类内容。你能不能讲讲什么是 eval，用最简单的方式解释一下，以及它怎么帮助模型变得更聪明？"
+    },
+    {
+      "en": "Chip Huyen (00:22:41):\nSo I think people approach eval, I think they're two very different problems. One is a app builder and can I say have an app that do maybe a chatbot? Very simple answer first thing that came to my mind and I want you to know if chatbot is good or bad. So it needs to come away with evaluate the chatbot. Another thing is, I think of this as a task-specific eval design. So let's say I'm a model developer and I want to make my model better at code writing. And it was like, \"Okay, but how do I even measure code writing?\"",
+      "zh": "Chip Huyen (00:22:41):\n我觉得人们做 eval，其实面对的是两个非常不同的问题。一个是应用开发者：假设我做了个应用，比如一个聊天机器人——这是我脑子里冒出来的最简单的例子——我想知道这个聊天机器人是好是坏，所以我得想办法评估它。另一个，我把它称为面向特定任务的 eval 设计。比如说我是模型开发者，我想让模型更擅长写代码。那问题就来了：\"可是，我到底该怎么衡量写代码这件事？\""
+    },
+    {
+      "en": "(00:23:19):\nSo I need someone to understand code writing and think about what makes a story good and then design the whole dataset and then criteria to evaluate code writing. So yeah, I think there's that. I think it's more like eval design that is very interesting [inaudible 00:23:39] work criteria, [inaudible 00:23:42] work guidelines, how to do it and then also train people how to do it effectively. So I guess, [inaudible 00:23:49], I think eval is really, really fun because it's extremely creative. I was looking at different eval people built and it was like, \"Wow.\" It's not dry at all. It's just super, super, super fun.",
+      "zh": "(00:23:19):\n所以我需要有人真正懂写代码，想清楚什么样的代码才算好，然后设计整套数据集和评估代码能力的标准。对，我觉得就是这类工作。更有意思的其实是 eval 设计本身：[听不清 00:23:39] 制定标准，[听不清 00:23:42] 制定指南，怎么做，还要培训别人怎么有效地做。所以我想说，[听不清 00:23:49]，我觉得 eval 真的特别有意思，因为它极其需要创造力。我看过别人做的各种 eval，感觉就是\"哇\"。一点都不枯燥，真的超级超级好玩。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:24:01):\nWe had a whole podcast on evals with Hamel and Shreya. That's exactly what they talked about is just, it's actually really fun to create evals for companies, especially. So let's still dig into that one a little bit more. There's this kind of debate online that, I don't know how big of a deal this debate is, but it feels like people spend a lot of time thinking about this, this idea of, do we need evals for AI products? Some of the best companies say they don't really do evals, they just go on vibes. They're just like, \"Is this working well? Can I feel it or not?\" What's your take on just the importance of building evals and the skill of evals for AI apps, not the model companies?",
+      "zh": "Lenny Rachitsky (00:24:01):\n我们和 Hamel、Shreya 做过一整期关于 eval 的播客。他们讲的正是这个：为公司做 eval 其实很有意思。那我们再往深挖一点。网上有种争论——我不知道这场争论到底有多重要，但感觉大家花了不少时间琢磨——就是：AI 产品到底需不需要 eval？有些做得最好的公司说他们其实不做 eval，全凭感觉。就是那种\"这东西好用吗？我能不能感觉出来？\"你怎么看构建 eval 的重要性，以及做 eval 这项技能——我说的是 AI 应用，不是模型公司？"
+    },
+    {
+      "en": "Chip Huyen (00:24:39):\nYou don't have to be absolutely perfect, I think, to win. You just need to be good enough and being consistent about it. Okay, this is not a philosophy I follow, but I have worked with enough companies to see that play out. So when I say, why a company don't eval? Let's say you are an executive and you want to have a new use case. So here's a use case you started out, built and it's like it works well. The customers are somewhat happy. You don't have the exact metric for it.",
+      "zh": "Chip Huyen (00:24:39):\n我觉得你不必做到绝对完美才能赢，只要足够好，而且能稳定地保持这个水准就行。这不是我信奉的哲学，但我合作过足够多的公司，见过这种情况真实发生。所以当我说\"为什么一家公司不做 eval\"时——假设你是高管，想上一个新的用例。你起步做了这么个用例，效果还不错，客户也算满意，但你并没有精确的指标去衡量它。"
+    },
+    {
+      "en": "(00:25:05):\nSo the traffic keeps increasing, people seem happy, people keep buying stuff and now here's our engineer coming like, \"Okay, we need eval for it.\" And it was like, \"Okay, how much effort do we need to go into eval?\" And they were like, \"Okay, maybe two engineers, this much, this much.\" And it could maybe would improve that and it was like, \"Okay, so how much expected gain can I get from it?\" And the engineer would be like, \"Oh, maybe you can improve it from 80% to 82%, 85%.\"",
+      "zh": "(00:25:05):\n流量一直在涨，用户看起来挺满意，东西也一直在卖。这时候工程师跑过来说：\"我们得给它做 eval。\"你问：\"那要投入多少精力？\"他们说：\"大概两个工程师，这么多这么多的工作量。\"你说这也许能带来改进，于是问：\"那我预期能拿到多大收益？\"工程师说：\"哦，也许能从 80% 提到 82%、85%。\""
+    },
+    {
+      "en": "(00:25:33):\nAnd it was like, \"Okay, but [inaudible 00:25:35] that two engineers and we going to launch a new feature, then it could give me so much more improvement.\" So I think it's one of them is eval. Sometimes people think of eval as like okay, this is good enough, just don't touch it. If you do spend a lot of energy on eval, it would only incremental improvement where it spends the energy on another use case and maybe [inaudible 00:25:55] good enough that you can vibe check it.",
+      "zh": "(00:25:33):\n你就会想：\"可是 [听不清 00:25:35]，同样这两个工程师，如果去上线一个新功能，带来的提升可能大得多。\"所以我觉得这是一种情况：有时候人们觉得 eval 嘛，现在够好了，就别动它了。你在 eval 上花大量精力，换来的只是增量式的改进；而把同样的精力投到另一个用例上，也许 [听不清 00:25:55] 那个用例本来就够好，凭感觉检查一下就行。"
+    },
+    {
+      "en": "(00:25:57):\nSo I do think maybe that's a debate is about. I do think that a lot of time people just get things to the place where it's like, okay, good enough, people run. But in the end, but of course there's a lot of risk associated with it because if you don't have a clear metric, you have a good visibility to [inaudible 00:26:17] applications or models performing it might do something very dumb or it can cause you, I know something crazy can happen. So yeah, so I do think eval is very, very important if you have, if you operate a scale and where failures can have catastrophic consequences.",
+      "zh": "(00:25:57):\n所以我觉得那场争论大概就是在争这个。确实很多时候，人们把东西做到\"行，够用了\"，就让它跑起来。但说到底，这么做当然伴随着很大风险：如果没有清晰的指标，你就没法清楚地看到 [听不清 00:26:17] 应用或模型的表现，它可能会干出很蠢的事，或者给你惹麻烦——我知道，什么离谱的事都可能发生。所以，如果你是在大规模场景下运营，而且失败可能带来灾难性后果，那 eval 就真的非常非常重要。"
+    },
+    {
+      "en": "(00:26:38):\nThen you do need to be very tyrannical about what you put in front of the users, understand different failure modes, what could go wrong and also maybe in a space when that it's a feature, the product is a competitive advantage. You want to be the best at it. So you want to have a very strong understanding of where you are and where you are with the competitors. But it's just something that's more a low-key, okay, this is like something is like, okay, that's not the core but it helps with our users.",
+      "zh": "(00:26:38):\n那你就必须对放到用户面前的东西极其严苛，理解各种失败模式、可能出什么问题。另外，如果某个功能本身就是产品的竞争优势，你想做到最好，那你就得非常清楚自己处在什么位置、和竞争对手相比又如何。但如果只是个比较低调的功能——\"行吧，这不是核心，但对用户有帮助\"——"
+    },
+    {
+      "en": "(00:27:04):\nThen maybe you don't need to be so obsessed or theoretical about it. It's like, okay, that's good enough for now and if it fails, then it fails. Okay, I know it's so terrifying. But yeah, I think it's all about the question of return investment. I'm a big fan of eval, I love reading eval. And I says, I understand why some people would choose to not focus on eval right away and choose bringing on new functionalities instead.",
+      "zh": "(00:27:04):\n那你也许就不必那么执着、那么讲究理论。就是\"目前够用了，出问题就出问题吧\"。我知道，这话听着挺吓人的。但归根结底，这是个投资回报的问题。我是 eval 的忠实拥护者，我特别爱读各种 eval。不过我也理解，为什么有些人会选择先不急着做 eval，而是先去上新功能。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:27:32):\nAwesome. That is a really pragmatic answer. What I'm hearing is evals are great, very important, especially if you're operating at scale, but pick your battles. You don't need to write evals for every little feature. Something that Hamel and Shreya shared is that people need just, I don't know, five or seven evals for the most important elements of their product. Is that what you see or do you see a lot more in production that people build and need?",
+      "zh": "Lenny Rachitsky (00:27:32):\n太棒了，这是个非常务实的回答。我听下来的意思是：eval 很好、很重要，尤其是在大规模运营的时候，但要挑重点打。你不需要为每一个小功能都写 eval。Hamel 和 Shreya 分享过一个说法：针对产品最重要的那些部分，人们大概只需要五到七个 eval。你看到的也是这样吗？还是说在实际生产中，人们构建和需要的 eval 要多得多？"
+    },
+    {
+      "en": "Chip Huyen (00:27:54):\nI don't think of just a fixed number on the evals. What was the goal of eval? The goal of eval is to guide the product development. So you see eval, because I think I'm a big fan of eval, is that it helps you uncover opportunities where the progress are doing well. So sometimes, we've seen a very obvious [inaudible 00:28:15] where you look at the eval and we realize it's like, okay, it performed really poorly on this specific segment of users and then we look into it's like, okay, what's wrong with it? And it turns out, it's like we just don't have a good messaging to it. So people should just focus on the things that we're doing poorly, can improve significantly. Yeah, so I kind of like the number of eval is really depends. We have seen product with hundreds of different metrics.",
+      "zh": "Chip Huyen (00:27:54):\n我不会给 eval 定一个固定数量。eval 的目标是什么？是指导产品开发。我是 eval 的忠实拥护者，原因之一就是它能帮你发现机会，看清哪些地方做得好、哪些不好。有时候我们会看到很明显的 [听不清 00:28:15]：你看 eval 结果，发现\"好吧，它在这一特定用户群体上表现特别差\"，然后深入去看\"到底哪儿出了问题？\"结果发现，只是我们的提示信息没写好。所以大家应该聚焦在那些做得差、且有明显改进空间的地方。是的，eval 的数量真的要看情况。我们见过有几百个不同指标的产品。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:28:40):\nOh, wow.",
+      "zh": "Lenny Rachitsky (00:28:40):\n哇哦。"
+    },
+    {
+      "en": "Chip Huyen (00:28:41):\nPeople going crazy, this is because that product is general, have different names, have one eval for, I don't know, verbosity, have one eval for user sensitive data and another is for length but has a number of, okay, let's just give a good example, concrete example, like deep research. So you have the application, you have views and model to do deep research for you. Okay, have a prompt. Let me say, okay, do me a comprehensive research on only Lenny's Podcast and help me propose, show me report on what kind of topics he's interested in, what kind of videos could get the most views or what topics that he's missing on that he should be covering, right? Have that prompt. Then how do you evaluate the result? I don't think there's one metrics that would help. Maybe it's like maybe you have a hundred, I think somebody has a benchmark and is get a hundred expert, write a bunch of prompts and they go through, on the answers on AI and do it. And it's extremely costly and slow.",
+      "zh": "Chip Huyen (00:28:41):\n人们会做到很夸张的程度，因为那个产品很通用，方方面面都要覆盖：一个 eval 管冗长度，一个 eval 管用户敏感数据，还有一个管长度，等等。举个具体的好例子吧，比如 deep research（深度研究）。你有这么一个应用，用模型来帮你做深度研究。好，你给它一个 prompt，比如说：\"帮我全面研究一下 Lenny's Podcast，出一份报告，告诉我他关注哪些话题、哪类视频最可能获得高播放量、还有哪些他漏掉但其实该覆盖的话题。\"有了这个 prompt，你怎么评估结果？我不认为有哪一个指标能搞定。也许你得有一百个。我记得有人做过一个 benchmark，找了一百位专家写一堆 prompt，然后逐条审阅 AI 给出的答案。这种做法成本极高，而且很慢。"
+    },
+    {
+      "en": "(00:29:46):\nBut [inaudible 00:29:47] might have something else. First of all, one way I was thinking about it, I was talking to a friend about it and one way it's like, how would you produce the result of the summary? At first you need to, what you do, gather informations and to gather informations you need to do a lot of search queries. You gather, grab the search results and then some of the search results you aggregate and then maybe say, okay, I'm still missing on this. You have to go another route and on another route, [inaudible 00:30:17] have the summary. So every step of the way, you need evaluations. You don't [inaudible 00:30:21] end-to-end. Maybe it was a search query in my first thing about, okay, now I write five search queries. I might look into how good are the search queries? Do they as they similar to each other because you need five search queries are very similar? Okay, Lenny Podcast, Lenny Podcast last month, Lenny Podcast two months ago.",
+      "zh": "(00:29:46)：\n但[听不清 00:29:47]可能还有别的办法。首先，我思考这个问题的一种方式是——我跟一个朋友聊过——就是：你会怎么生成这份摘要的结果？一开始你得先收集信息，而收集信息就得做大量搜索查询。你抓取搜索结果，把其中一部分汇总起来，然后可能会说，好，这块我还缺东西，得换个路子再查一遍，换个路子之后，[听不清 00:30:17]才拿到摘要。所以每一步都需要评估。你不能[听不清 00:30:21]只做端到端的评估。也许第一步是搜索查询，我会想，好，现在我写了五条搜索查询，那我可能要看看这些查询质量如何？它们彼此是不是太像了？因为如果你要五条查询，结果都很相似——好吧，Lenny Podcast、Lenny Podcast 上个月、Lenny Podcast 两个月前。"
+    },
+    {
+      "en": "(00:30:39):\nIt's not very exciting. But if the query is a podcast, the keywords are more diverse and then look at the results of the search query and then say you enter the search query. Lenny Podcast data labeling and they come up with 10 pages, 10 results. And then you come up with like, oh, Lenny Podcast on, I don't know, frontier labs, and you have 10 results. [inaudible 00:31:06] different webpages. Okay, how much of them overlapping... Are we doing both the breadth, getting a lot of page, but also, do we have depth and also do you have relevance because if we come up with a search query, it's completely irrelevant to the original prompt. So I feel like every aspect of it, it would need a way of evaluating. So I don't think it's how many eval should I get, but how many eval do I need to get a good coverage, a high confidence in my application's performance and also to help me understand where it is not performing well so that I can fix it.",
+      "zh": "(00:30:39)：\n这就没什么意思了。但如果查询的关键词更多样，那就再看搜索结果。比如你输入一条查询\"Lenny Podcast 数据标注\"，出来 10 个页面、10 条结果；再来一条\"Lenny Podcast\"关于——我不知道——前沿实验室的，又是 10 条结果。[听不清 00:31:06]是不同的网页。好，这些结果之间有多少重叠……我们既要有广度，抓到足够多的页面，也要有深度，还要有相关性——因为如果某条搜索查询跟最初的 prompt 完全不相关，那就没用了。所以我感觉这件事的每一个环节都需要一套评估方法。因此我认为问题不是\"我该做多少个 eval\"，而是\"我需要多少个 eval，才能覆盖得足够全面、对应用的表现有足够高的信心，同时帮我搞清楚它在哪里表现不好，好让我去修\"。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:31:43):\nAwesome. And I'm hearing also just especially for the very core use case, the most common path people take in your product is where you want to focus.",
+      "zh": "Lenny Rachitsky (00:31:43)：\n太棒了。我听下来的另一点是，尤其要盯住最核心的用例，也就是用户在你产品里最常走的那条路径，那才是你该聚焦的地方。"
+    },
+    {
+      "en": "Chip Huyen (00:31:51):\nYeah, yeah.",
+      "zh": "Chip Huyen (00:31:51)：\n对，对。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:31:54):\nOkay. There's one more term I want to cover and I want to go a somewhat different direction. RAG? People see this term a lot, R-A-G. What does it mean?",
+      "zh": "Lenny Rachitsky (00:31:54)：\n好。还有一个术语我想聊聊，也想稍微换个方向。RAG？大家经常看到这个词，R-A-G。它是什么意思？"
+    },
+    {
+      "en": "Chip Huyen (00:32:04):\nSo RAG stands for Retrieval-Augmented Generations [inaudible 00:32:08] not a specific true generative AI. So the idea is just for a lot of questions, we need context to answer. So I think it came pretty, I think it's from the paper 2017. So someone was like, so they realized it's for a bunch of benchmark. When the question answering benchmarks, they realized it's like, okay, if we give the model informations about the questions, the next answer can be much, much better. So what they do with that is try to retrieve information from Wikipedia. So for question [inaudible 00:32:39], just retrieve that and then put it into the context and answer. It does much better. So I feel like it sounds like a no-brainer, right? I mean, obviously. So I think that's what RAG is, as a simplest sense, it's just providing the model with a relevant context so that it can answer the questions. And it's where things get really more interesting because traditionally, when it started out, RAG is mostly text.",
+      "zh": "Chip Huyen (00:32:04)：\nRAG 是 Retrieval-Augmented Generation（检索增强生成）的缩写，[听不清 00:32:08]并不是某种特定的生成式 AI 技术。它的想法很简单：很多问题我们需要上下文才能回答。我记得这个概念出现得挺早，应该是来自 2017 年的一篇论文。当时有人发现，在一批问答类的 benchmark 上，如果我们把跟问题相关的信息喂给模型，答案质量能好得多。于是他们的做法就是从维基百科里检索信息，针对某个问题[听不清 00:32:39]把相关内容检索出来，放进上下文里再回答，效果就好很多。我觉得这听起来简直是理所当然的事，对吧？我是说，这不显然嘛。所以我认为 RAG 最简单的理解就是：给模型提供相关的上下文，让它能回答问题。而真正有意思的地方在于，早期 RAG 处理的基本都是文本。"
+    },
+    {
+      "en": "(00:33:03):\nSo we talk about a lot of way of how to prepare data so that the model can retrieve effectively. Let's say that not everything is a Wikipedia page. A Wikipedia page is pretty contained and you know, okay, everything about it is about a topic. But a lot of time, you have documents of like [inaudible 00:33:19] and they have a weird way of structures of documents. Let's say that you had documents about Lenny Podcast and in the future, in the beginning a document it's like, from now on, podcast wouldn't refer to Lenny's Podcast. So let's say somebody in the future is like, \"Okay, tell me about Lenny. Lenny's work.\" And because as a [inaudible 00:33:40] document does not have the term Lenny, you just don't know, you might not retrieve it. And if the document is long enough that it's chunked into a different part, so the second part doesn't have the word Lenny, so you cannot reach it. So you have to find a way to process data. So that makes sure it's like... It can retrieve, the information is just relevant to the query even though it might not immediately obvious that it's related.",
+      "zh": "(00:33:03)：\n所以我们讨论了很多如何准备数据、让模型能有效检索的方法。要知道，不是所有东西都像维基百科页面那样。维基百科页面相当自成一体，你知道整页讲的都是同一个主题。但很多时候你拿到的文档是[听不清 00:33:19]那种，结构很古怪。举个例子，假设你有一份关于 Lenny Podcast 的文档，开头写着\"从现在起，本文中的 podcast 均指 Lenny's Podcast\"，后面就不再重复了。那么将来有人问\"给我讲讲 Lenny，Lenny 的作品\"，因为[听不清 00:33:40]这份文档里根本没出现 Lenny 这个词，你就检索不到它。而且如果文档很长、被切成了不同的块，第二块里没有 Lenny 这个词，你也够不着。所以你必须想办法处理数据，确保检索出来的信息确实跟查询相关，哪怕这种相关性并不是一眼就能看出来的。"
+    },
+    {
+      "en": "(00:34:02):\nSo people come up with only thing of, I think, contextual visual, like giving X chunk of the data, the relevant, maybe in a summary metadata so that it knows or some people use as hypothetical questions. It's very interesting for even the chunk of documents, I must generate a bunch of questions that the chunks can help answer so that when I have a query, it's like okay, does it match any of the hypothetical questions? It can fetch it. So it's very interesting approach. Okay, so maybe before I go to the next thing, I just want to say this data preparations for RAG is extremely important. And I would say this in a lot of the companies that I have seen, that's the biggest performance, in their RAG solutions coming from better data preparations, not agonizing over what [inaudible 00:34:51] databases to use because [inaudible 00:34:53] database, of course is very important to care about things like latency or if you have very specific access patterns like read-heavy or write-heavy, of course, it's like it matters. But in term of pure quality answers, I think the data preparation is just [inaudible 00:35:07].",
+      "zh": "(00:34:02)：\n于是人们想出了一些办法，比如上下文补充：给每个数据块加上相关的摘要、元数据，让模型知道它是什么；还有人用\"假设性问题\"，这个很有意思——针对每一个文档块，先生成一批这个块能回答的问题，这样来了一个查询时，就看它是否匹配其中某个假设性问题，匹配上就把这块取出来。这是个很有意思的思路。好，在往下讲之前我想强调一点：RAG 的数据准备极其重要。在我见过的很多公司里，RAG 方案性能提升最大的来源就是更好的数据准备，而不是纠结该用哪个[听不清 00:34:51]数据库。当然，[听不清 00:34:53]数据库本身很重要，你要关心延迟，或者你有很特定的访问模式，比如读多写少还是写多读少，这些当然要紧。但单就答案质量而言，我觉得数据准备才是[听不清 00:35:07]关键。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:35:06):\nWhen you say data preparation, what's an example to make that real and concrete for us to understand?",
+      "zh": "Lenny Rachitsky (00:35:06)：\n你说的数据准备，能举个例子吗？让我们有个具体、实在的理解。"
+    },
+    {
+      "en": "Chip Huyen (00:35:16):\nSo one way is mentioned as in you have chunks of data. So we have think about how big of each chunk should be. Because if it's sort of think about it's a context you want to maximize, maybe you can, it's very simple example. You want to retrieve a thousand words. So if a data chunk is long, then it's more likely to contain more relevant metadata so it can retrieve more. But if it's too long then you have a thousand word. And so chunk is like a thousand words, you can reach one chunk. So it's not very useful. But if it's too short, then you can retrieve more relevant information also. It can retrieve a wider range of documents and chunks, but at the same time each chunk is too small to contain relevant information.",
+      "zh": "Chip Huyen (00:35:16)：\n一种就是我刚提到的数据分块。我们得考虑每一块该多大。可以这么想：你想最大化利用上下文窗口。举个很简单的例子，你想检索一千个词。如果数据块比较长，它就更可能包含更多相关信息，能检索到更多内容。但如果太长，比如一块就有一千个词，那你只能取回一块，这就没什么用了。可如果太短，你虽然能检索到更多相关的信息、覆盖更广的文档和块，但每一块又太小，装不下足够的有效信息。"
+    },
+    {
+      "en": "(00:36:02):\nSo we have very nice chunk design, how big each chunk should be. You add contextual informations like summary, metadata, hypothetical questions. Somebody was telling me just a very big performance they got is that from rewriting their data in the question-answering format. Instead of having... So they have a podcast instead of just chunking the podcast, you just reframe, rewrite it into here's a question, here's answers and produce a lot of them. It can use AI for that as well. So that's one example of data processing. A lot of example I see is for people helping, using AI to help specific [inaudible 00:36:40] use and documentations. And we write documentation. Usually a lot of documentation today is written for human reading and AI reading is different because it's different because humans, we have common sense and we kind of know what it is. So one things are, even for human experts, they have the context that AI doesn't quite have.",
+      "zh": "(00:36:02)：\n所以要把分块设计好，确定每块多大合适；再加上摘要、元数据、假设性问题这类上下文信息。有人跟我说，他们获得的一次很大的性能提升，来自把数据改写成问答格式。他们手里有播客内容，与其直接把播客切块，不如重新组织、改写成\"这是一个问题，这是答案\"，生成大量这样的问答对——这一步也可以用 AI 来做。这就是数据处理的一个例子。我见到的另一类常见例子是，人们用 AI 来辅助处理特定[听不清 00:36:40]用途的文档。我们写文档，今天大多数文档都是写给人看的，而给 AI 读不一样，因为人有常识，大概知道那是怎么回事。所以有些东西，即便是人类专家，也自带 AI 并不具备的上下文。"
+    },
+    {
+      "en": "(00:36:59):\nSo somebody told me that what's a big change they have is let's say, that you have a function. The documentation for this, maybe the library. As a library said okay, the output of this one is maybe talking for, I don't know, some crazy term, maybe some temperature or something on the graph. It should be like one zero or minus one. And as a human expert maybe understand the scale, what one in the scale mean, but for AI, just really doesn't understand what that means. So actually, have another annotation layer for AI. It's like, okay, good temperatures equal one means like that. It's not like it's a actual temperature. It's associated with the scale over there. So just saving all this data processing to make it easier for AI to retrieve the relevant information to answer the questions.",
+      "zh": "(00:36:59)：\n有人告诉我，他们做的一个很大改动是这样的：假设你有一个函数，它的文档——可能是某个库的文档——写着这个函数的输出是某个很奇怪的量，比如图上某种 temperature 之类的东西，取值应该是 1、0 或 -1。人类专家可能懂这个刻度，知道 1 在这个刻度里意味着什么，但 AI 真的不明白那是什么意思。所以他们专门加了一层给 AI 看的注释：好，temperature 等于 1 表示的是这个意思，它不是真实的温度，而是对应那边那个刻度上的值。所有这些数据处理，都是为了让 AI 更容易检索到相关信息来回答问题。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:37:45):\nThis episode is brought to you by Persona, the verified identity platform, helping organizations onboard users fight fraud and build trust. We talk a lot on this podcast about the amazing advances in AI, but this can be a double-edged sword. For every wow moment, there are fraudsters using the same tech to wreak havoc, laundering money, taking over employee identities and impersonating businesses. Persona helps combat these threats with automated user business and employee verification. Whether you're looking to catch candidate fraud, meet age restrictions or keep your platform safe, Persona helps you verify users in a way that's tailored to your specific needs. Best of all, Persona makes it easy to know who you're dealing with without adding friction for good users. This is why leading platforms like Etsy, LinkedIn, Square and Lyft trust Persona to secure their platform. Persona is also offering my listeners 500 free services per month for one full year. Just head to withpersona.com/lenny to get started. That's withpersona.com/lenny. Thanks again to Persona for sponsoring this episode.",
+      "zh": "Lenny Rachitsky (00:37:45):\n本期节目由身份验证平台 Persona 赞助。Persona 帮助各类机构完成用户入驻、打击欺诈、建立信任。我们在这档播客里聊了很多 AI 的惊人进展，但这其实是一把双刃剑：每一个让人惊叹的时刻背后，都有骗子在用同样的技术搞破坏——洗钱、盗用员工身份、冒充企业。Persona 通过对用户、企业和员工的自动化验证来应对这些威胁。无论你是想识别求职者造假、满足年龄限制要求，还是保障平台安全，Persona 都能按你的具体需求提供量身定制的身份验证方案。最棒的是，Persona 让你轻松搞清楚自己在跟谁打交道，同时不会给正常用户增加任何摩擦。这也是 Etsy、LinkedIn、Square、Lyft 这些头部平台都信任 Persona、用它来保障平台安全的原因。Persona 还为我的听众提供每月 500 次免费服务，为期整整一年。访问 withpersona.com/lenny 即可开始使用，网址是 withpersona.com/lenny。再次感谢 Persona 赞助本期节目。"
+    },
+    {
+      "en": "(00:38:51):\nAwesome. Okay. So you've talked a bit about how you work with companies on these sorts of things, on their AI strategies, on their AI products, how they build, which tools they build, all these things. I want to spend a little time here because a lot of companies are building AI products. A lot of companies are not having a good time building AI products. Let me ask a few questions along these lines of what you've learned working with companies that are doing this well. One is just, I guess, in terms of AI tool adoption and adoption in general within companies, there's all this talk recently of just all this AI hype. The data is actually showing most companies try it. Doesn't do a lot, they stop. And so there's all this just maybe this isn't going anywhere. So in terms of just adoption of tools in AI within companies, what are you seeing there?",
+      "zh": "(00:38:51):\n太好了。好，你前面讲了一些你怎么跟企业合作做这些事——他们的 AI 战略、AI 产品、怎么搭建、用哪些工具，等等。我想在这里多花点时间，因为很多公司都在做 AI 产品，但很多公司做 AI 产品的体验并不好。我想围绕你在那些做得不错的公司身上学到的东西问几个问题。第一个问题是关于 AI 工具在公司内部的采用，或者说更广义的工具采用。最近大家都在谈 AI 有多热，但数据其实显示：大多数公司试了一下，发现没什么用，就不用了。于是就有了一种声音——这东西可能成不了气候。所以就公司内部采用 AI 工具这件事，你观察到的是什么情况？"
+    },
+    {
+      "en": "Chip Huyen (00:39:32):\nFor GenAI in company, I think there are two types of GenAI toolings that have been, I've seen ones is to internal productivity, like have coding tools, Slack chatbot, internal knowledge. A lot of big enterprises have some a wrapper around models, so with access to maybe some different type of a RAG solution. I think we talk about data or kind of like text-based RAG. We haven't talked about agentic RAG or I haven't talked about multi-modal RAG yet. But this, yes, it's a whole very exciting area around that. So basically, it should allow the employee to access internal document. Somebody ask, okay, I'm having a baby. What could be the maternal or paternal policy or am I having these operations with the health benefit cover that or I want you to interview, I want to refer my friend. What will be the process for that? So a lot of this having chatbot, internal chatbot to help with internal operations.",
+      "zh": "Chip Huyen (00:39:32):\n就企业里的生成式 AI 来说，我觉得我见过的 GenAI 工具大致分两类。一类是对内提效的，比如编程工具、Slack 聊天机器人、内部知识库。很多大企业会在模型外面套一层壳，再接上某种 RAG 方案。我们之前聊的是基于文本的 RAG，还没聊到 agentic RAG（智能体式 RAG），也还没聊多模态 RAG。但这确实是一个非常令人兴奋的领域。基本上，这类工具让员工能查阅内部文档。比如有人问：我要生孩子了，产假或陪产假政策是怎样的？我要做的这个手术，医疗福利能不能覆盖？我想推荐我的朋友来面试，流程是什么？所以很多这类内部聊天机器人，是用来支撑内部运营事务的。"
+    },
+    {
+      "en": "(00:40:35):\nAnd another things, another category is more customer facing or partner facing. So product customers support chatbot is a big one. If you're a hotel chain, you might have a booking chatbot, which is somehow massive. A lot of booking chatbot because I guess it's... I do have this theory of a lot of applications companies pursue because they can't measure the concrete outcome. And I feel like booking or a sales chatbot, it's very clear. There was a conversion rate right now with that chatbot with human operators and what could be conversion rate with a chatbot and certain, somehow I think it's very clear outcomes and companies are easier to buy into these solutions. So a lot of companies have that customer facing chatbot.",
+      "zh": "(00:40:35):\n另一类则更偏面向客户或面向合作伙伴。产品客服聊天机器人就是很大的一块。如果你是连锁酒店，可能会有一个预订聊天机器人——这类应用数量非常庞大。为什么预订类聊天机器人这么多？我有一个理论：很多公司之所以选择某类应用，是因为它们没法衡量具体的产出结果。而预订或销售类聊天机器人的效果就很清楚：现在人工客服的转化率是多少，换成聊天机器人之后转化率能到多少。我觉得正因为结果足够清晰，公司更容易接受这类方案。所以很多公司都有这种面向客户的聊天机器人。"
+    },
+    {
+      "en": "(00:41:20):\nSo that is another category of tool and I think that for customers or external facing tools, because people are driven to choose applications with clear outcomes. So the questions of adopting them is really based on whether they see the outcome or not. Of course, it's not perfect because sometimes the outcome can be bad not because the idea or the application's idea [inaudible 00:41:52] is bad. It's just because the process of building it is not that great. Yeah. So it's tricky. For the internal adoptions of toolings or internal productivities, that's where it gets tricky. I would say a lot of companies [inaudible 00:42:08] think of AI strategy. I think of AI strategies usually have two key aspects. It's like use cases and the second is talent. You might have great data for great use cases, but you don't have talents and you cannot do it.",
+      "zh": "(00:41:20):\n这是另一类工具。我觉得对于面向客户、面向外部的工具，大家倾向于选那些结果清晰的应用，所以要不要采用，本质上取决于他们能不能看到结果。当然这也不完美，因为有时候结果不好，并不是因为这个想法或者应用的思路 [听不清 00:41:52] 有问题，而只是搭建的过程做得不够好。是啊，所以这事挺微妙的。至于内部工具的采用、内部提效，那才是真正棘手的地方。我会说很多公司 [听不清 00:42:08] 在思考 AI 战略。在我看来，AI 战略通常有两个关键方面：一是用例，二是人才。你可能有很好的数据、很好的用例，但没有人才，照样做不成。"
+    },
+    {
+      "en": "(00:42:23):\nSo a lot of time at the beginning with GenAI and sometimes I'm really admire a lot of companies for that, it's just like [inaudible 00:42:28] was like, okay, we need our employees to be very GenAI aware, very AI literate. So what I do is I start maybe adopting a bunch of tools for the team to use. They have a lot of up-skilling workshops, they encourage learning and then it's a really, really good thing. And it's also willing to spend a lot of money into adopting, giving people chargeability, subscriptions, purchase subscriptions, [inaudible 00:42:56] subscriptions to get the employees to be more AI literate. And that's the thing is a lot of... There's a [inaudible 00:43:05] may say, okay, we spend a ton of money on this tooling, but then we don't see because you can see the usage, but people don't seem to use them as much and what is the issue. So yeah, so I think that is tricky. Yeah.",
+      "zh": "(00:42:23):\n所以在生成式 AI 刚起步的时候，很多公司的做法是——说实话我有时挺佩服他们的——[听不清 00:42:28] 就是：好，我们得让员工对 GenAI 有充分的认知，具备很高的 AI 素养。于是他们先给团队引入一堆工具，办大量技能提升工作坊，鼓励学习。这真的是件非常好的事。他们也愿意花很多钱去采购、给大家开通 ChatGPT 订阅、买各种订阅 [听不清 00:42:56]，就为了让员工的 AI 素养更高。但问题在于，很多……有人 [听不清 00:43:05] 会说：我们在这些工具上花了一大笔钱，可看不到效果——使用数据是能看到的，但大家似乎并没有那么频繁地用，问题出在哪儿？所以是的，我觉得这就是棘手的地方。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:43:20):\nWhat do you think is the issue? Is it just they don't know how to use them? What do you think is the gap here? Do you think we'll get to a place of just like, wow, work is completely different because of AI for a lot of companies?",
+      "zh": "Lenny Rachitsky (00:43:20):\n你觉得问题出在哪儿？就是他们不知道怎么用吗？你认为这里的落差是什么？你觉得我们会走到那一天吗——很多公司的工作方式因为 AI 而彻底改变，让人感叹\"哇\"？"
+    },
+    {
+      "en": "Chip Huyen (00:43:32):\nThe main thing is it's really hard to measure productivity again. So I talk to a lot of people on their website. First of all, [inaudible 00:43:40] is coding. A lot of companies not using coding agents or coding [inaudible 00:43:45] coding. And I was asking, I was like, \"Do you think that it helps with your productivity?\" And a lot of times, the questions are very [inaudible 00:43:56] okay, I feel like it's [inaudible 00:43:59] better. And I said, okay, because we have more PRs, we see more code and then immediate [inaudible 00:44:04]. Okay, but of course, code, number of live code is not a good metric for that. So it's really, really tricky and it's something funny. So I do ask people to ask their managers because I work with usually VP level, so they have multiple teams under them. So I asked them, okay, do you ask some managers, okay, would you rather have access...",
+      "zh": "Chip Huyen (00:43:32):\n核心问题还是：生产力真的很难衡量。我跟很多人聊过，在他们的网站上。首先 [听不清 00:43:40] 是编程。很多公司并没有在用 coding agent 或者编程 [听不清 00:43:45] 编程。我就问：\"你觉得它对你的生产力有帮助吗？\"很多时候回答都很 [听不清 00:43:56]，就是\"我感觉好像 [听不清 00:43:59] 更好了\"。我说，那是因为我们提交的 PR 更多了、看到的代码更多了吗？然后马上 [听不清 00:44:04]。好吧，但代码行数显然不是个好指标。所以这真的非常棘手，而且有件挺有意思的事。我会让他们去问自己的经理，因为我通常对接的是 VP 级别的人，他们下面管着好几个团队。我就问他们：你有没有问过下面的经理——你更愿意拥有……"
+    },
+    {
+      "en": "(00:44:28):\nWould you rather give everyone on the team very expensive coding agent subscriptions or you get an extra headcount? Let's say maybe and almost everyone could say the managers could say headcount. But if you ask VP level or someone who manage a lot of teams, they would say just like [inaudible 00:44:48] good one, AI, a system as tools. And the reason is that we could say okay, because as manager is right, because you are still growing. You're not as a level when you manage hundreds of thousands of people. So for you, having one HR headcount is big. So you want that not for productivity reasons, but because you just want to have more people working for you. Whereas for executives, you care more about, maybe you have more business metrics that you care about. So you actually think about what actually drive productivity metrics for you. So it is tricky and I think that the question of productivity. I'm not sure it's fundamentally is the [inaudible 00:45:32] more productive, but it's just like we don't have a good way of measuring productivity improvement.",
+      "zh": "(00:44:28):\n你更愿意给团队里每个人配上很贵的 coding agent 订阅，还是多要一个 headcount（人头编制）？假设可以二选一的话，几乎每个经理都会选 headcount。但如果你问的是 VP 级别、或者管着很多团队的人，他们会说 [听不清 00:44:48] 还是要好的 AI 系统和工具。原因在于，经理的选择其实没错，因为你还在成长阶段，还没到管理成百上千人的那个层级。对你来说，多一个 HC 是件大事。你想要它，不是出于生产力的考虑，而只是想有更多人为你干活。而对高管来说，你更在意的是业务指标，你会真正去思考什么才能拉动你关心的生产力指标。所以这事很微妙。关于生产力这个问题，我不确定根本症结是不是 [听不清 00:45:32] 更有生产力，而是我们压根没有一个好办法来衡量生产力的提升。"
+    },
+    {
+      "en": "(00:45:37):\nAnother thing is also very [inaudible 00:45:40]. And I think it's like people do tell me that they notice different buckets of employees, different reactions to AI assist tools. First of all, I keep going back to coding because coding is big and it's easier to reason somehow. So it says I have different reports. One team would tell me that... One of people tell me, okay, amongst on his engineers, he thinks senior engineers would get the most output, would be more productive because it's like, okay, so that person's very interesting. So he actually divided his team to three buckets, but he didn't tell them, obviously. He was like, okay, here's more currently best performing, average performing and lowest performing. And then there's a randomized trial. So they give half of each group access to Cursor. And then [inaudible 00:46:31] noticed over time it was like, okay, something funny. The group that get the biggest performance boost, in his opinion, he was very close to his team.",
+      "zh": "(00:45:37)：\n还有一点也很[听不清 00:45:40]。我觉得是这样，确实有人跟我说，他们观察到不同类型的员工对 AI 辅助工具的反应不一样。首先，我还是不断回到写代码这件事上，因为编程这块规模大，而且某种程度上更容易讲清楚。所以我听到过不同的说法。有个团队告诉我……有个人跟我说，在他手下的工程师里，他认为资深工程师产出最多、效率提升最大，因为——这个人挺有意思的。他实际上把团队分成了三档，当然他没告诉团队成员。他就是心里划分：目前表现最好的、中等的、最差的。然后做了一次随机对照试验，给每一组里的一半人开通 Cursor 的使用权限。接着[听不清 00:46:31]，随着时间推移他发现，有点意思。在他看来，绩效提升最大的那一组——他跟自己团队非常贴近。"
+    },
+    {
+      "en": "(00:46:39):\nThe biggest performance boost [inaudible 00:46:41] the senior engineer, the highest performing. So the highest performing engineer get the biggest boost out of it. And then the second group is the average performing. So his opinion is like, okay, the highest performing engineers is also normal practice. They also know how to solve problems. So they have some solved problem better. Whereas the people who have the lowest performing, they only don't care much about work. So it's easier to just go on autopilot, get it to generate that code and just do it or just don't know how to do it. Another company, however, they tell me just actually, senior engineers are the one most resistant to using AI as this tooling because they said it's like, okay, but AI, because they are more opinionated and they have very high standard. It was like, okay, but AI code, [inaudible 00:47:30] code just sucks. So just very, very resistant in using it. So I don't know, I haven't quite been able to reconcile very different reports on that yet.",
+      "zh": "(00:46:39)：\n提升最大的[听不清 00:46:41]是资深工程师，也就是表现最好的那批人。表现最好的工程师从中获益最大。排在第二的是中等水平的那组。他的看法是，表现最好的工程师本来就有良好的工程习惯，也知道怎么解决问题，所以他们能把问题解决得更好。而表现最差的那些人，要么就是不太在乎工作，容易直接开自动驾驶模式，让 AI 生成代码然后就这么交上去；要么就是压根不知道怎么做。但另一家公司告诉我的情况恰恰相反：资深工程师反而是最抗拒用 AI 工具的，因为他们更有主见，标准也更高。他们的态度是，AI 写的代码，[听不清 00:47:30]，这代码就是烂。所以非常非常抵触。我也说不好，这些截然不同的反馈，我目前还没能调和起来。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:47:39):\nThis is so interesting. So just to make sure I'm hearing what the story, so there's a company you work with, that did a three bucket test with their engineering team where they created three sorts of groups, the highest performing engineers, mid-performing engineers, lowest performing engineers, and gave some of them, so they gave some of them access to say, Cursor. Was it Cursor or what did they give them access to? It was Cursor, right?",
+      "zh": "Lenny Rachitsky (00:47:39)：\n这太有意思了。我确认一下我有没有听明白这个故事：有一家跟你合作的公司，在工程团队里做了个三档测试，把人分成三组——表现最好的工程师、中等的、最差的，然后给其中一部分人开通了比如 Cursor 的权限。是 Cursor 吗？还是别的什么工具？是 Cursor 对吧？"
+    },
+    {
+      "en": "Chip Huyen (00:48:03):\nI think it was Cursor.",
+      "zh": "Chip Huyen (00:48:03)：\n我记得是 Cursor。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:48:04):\nOkay, cool. And so within-",
+      "zh": "Lenny Rachitsky (00:48:04)：\n好，明白了。那么在每一组内部——"
+    },
+    {
+      "en": "Chip Huyen (00:48:05):\nI didn't work with them. This is more like a friend company.",
+      "zh": "Chip Huyen (00:48:05)：\n我没跟他们合作过，更像是朋友的公司。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:48:08):\nOkay. It's a friend's company.",
+      "zh": "Lenny Rachitsky (00:48:08)：\n哦，是朋友的公司。"
+    },
+    {
+      "en": "Chip Huyen (00:48:09):\nYeah.",
+      "zh": "Chip Huyen (00:48:09)：\n对。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:48:09):\nSo did they give half of the higher performing engineers Cursor and half not or how did they do the split there?",
+      "zh": "Lenny Rachitsky (00:48:09)：\n那他们是给表现最好的工程师里一半人用 Cursor、另一半不用吗？具体怎么分的？"
+    },
+    {
+      "en": "Chip Huyen (00:48:14):\nYeah, so they give half of the entire company but half of each bucket. Yeah.",
+      "zh": "Chip Huyen (00:48:14)：\n对，是给全公司一半的人，也就是每一档里各一半。是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:48:18):\nWhoa.",
+      "zh": "Lenny Rachitsky (00:48:18)：\n哇。"
+    },
+    {
+      "en": "Chip Huyen (00:48:19):\nAnd then they observe the difference in productivity.",
+      "zh": "Chip Huyen (00:48:19)：\n然后他们观察生产力上的差异。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:48:21):\nI see. So how do they even do that? They're just like, \"Okay, you get cursor, you don't get cursor.\" How did they do that? That's so interesting.",
+      "zh": "Lenny Rachitsky (00:48:21)：\n懂了。可他们具体怎么操作的？就是直接说\"你能用 Cursor，你不能用\"？他们是怎么做到的？太有意思了。"
+    },
+    {
+      "en": "Chip Huyen (00:48:31):\nYeah, I didn't get into the mechanics of it, but I was like, \"I respect you for doing a randomized trial on that.\"",
+      "zh": "Chip Huyen (00:48:31)：\n是啊，我没细问具体机制，但我当时的反应是：\"你们真敢在这件事上做随机对照试验，我服。\""
+    },
+    {
+      "en": "Lenny Rachitsky (00:48:33):\nThat is so cool.",
+      "zh": "Lenny Rachitsky (00:48:33)：\n太酷了。"
+    },
+    {
+      "en": "Chip Huyen (00:48:33):\nYeah. Yeah.",
+      "zh": "Chip Huyen (00:48:33)：\n是啊，是啊。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:48:34):\nOkay. Wow. How large was this engineering team? Was it like hundreds of people?",
+      "zh": "Lenny Rachitsky (00:48:34)：\n好吧，哇。这个工程团队多大？有上百人吗？"
+    },
+    {
+      "en": "Chip Huyen (00:48:38):\nIt's not that large. It's about maybe 30 to maybe 40. Yeah.",
+      "zh": "Chip Huyen (00:48:38)：\n没那么大，大概三十到四十人吧。对。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:48:43):\n30 to 40. Okay.",
+      "zh": "Lenny Rachitsky (00:48:43)：\n三十到四十人。好的。"
+    },
+    {
+      "en": "Chip Huyen (00:48:44):\nYeah.",
+      "zh": "Chip Huyen (00:48:44)：\n嗯。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:48:44):\nWow. Okay. So they found that the highest performing engineers had the most benefit from using AI tools and then behind them was the middle tier engineers and the worst performers or the lowest performers. Okay.",
+      "zh": "Lenny Rachitsky (00:48:44)：\n哇，好。所以他们发现，表现最好的工程师从 AI 工具中获益最大，其次是中间那档，最后是最差的那批。明白了。"
+    },
+    {
+      "en": "Chip Huyen (00:48:59):\nBut it's also not the same everywhere.",
+      "zh": "Chip Huyen (00:48:59)：\n但这也不是哪儿都一样。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:48:59):\nRight. Right. Right, right.",
+      "zh": "Lenny Rachitsky (00:48:59)：\n对，对，对对。"
+    },
+    {
+      "en": "Chip Huyen (00:48:59):\nSome companies are different.",
+      "zh": "Chip Huyen (00:48:59)：\n有些公司情况就不一样。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:49:03):\nRight. This other example you shared of just senior engineers in this one example are most resistant to changing the way they work, which I get. I do feel like the most valuable people right now other than ML researchers and AI researchers like yourself, are senior engineers because it feels like junior engineers are just, so much of this is now done by AI, but an engineer that knows what they're doing that understands how things work at a large scale with AI tools, just basically infinite junior engineers doing their bidding, feels like an extremely valuable and powerful asset.",
+      "zh": "Lenny Rachitsky (00:49:03)：\n对。你说的另一个例子里，资深工程师反倒最不愿意改变工作方式，这我能理解。我确实觉得，现在除了 ML 研究员和像你这样的 AI 研究者之外，最有价值的就是资深工程师。因为初级工程师的活儿现在很大一部分都被 AI 干了；而一个真正懂行、理解系统在大规模场景下如何运转的工程师，配上 AI 工具，基本上等于有无穷多个初级工程师听他调遣——这感觉是极其有价值、极其强大的资产。"
+    },
+    {
+      "en": "Chip Huyen (00:49:39):\nYeah, I definitely really appreciate, as you see companies, we appreciate engineers who have a good understanding of the whole systems and be able to have good problem solving skill are thinking holistically instead of locally. Or when our company have seen the way they work, as they told me is we're completely different now. So they actually restructured engineering org so that they get more senior engineers should be more in the peer review because they get writing guidelines on what is a good engineering practices, what is the process would be like.",
+      "zh": "Chip Huyen (00:49:39)：\n是的，我特别认同。你看那些公司，我们都很看重那种对整个系统有良好理解、具备扎实解决问题能力、能从全局而非局部思考的工程师。我接触过的一些公司，他们跟我说现在的工作方式已经完全变了。他们实际上重组了工程组织，让资深工程师更多地去做代码评审，由他们来撰写规范：什么是好的工程实践，流程应该是什么样。"
+    },
+    {
+      "en": "(00:50:12):\nOr maybe like okay, so they write a lot of processes on how to work well. And then they have more junior engineers just produce code and submit PR, but senior engineer more in the reviewing case. So I think it might be prepared for the future. So another company actually told me something very similar. So preparing for the future once they only need a very small group of very, very strong engineers to create processes and reviewing code to get into production but get AI or junior engineers to produce code. But then the question becomes just like, how does one become a very strong senior engineer.",
+      "zh": "(00:50:12)：\n或者说，他们写了大量关于\"怎么把事情做好\"的流程文档。然后让更多初级工程师去写代码、提 PR，资深工程师则更多待在评审这一端。我觉得这可能是在为未来做准备。另一家公司跟我说的也非常类似：为未来做准备，将来只需要一小撮非常非常强的工程师来制定流程、评审代码、把东西推上生产环境，而让 AI 或初级工程师去产出代码。但问题随之而来：一个人要怎么才能成长为非常强的资深工程师？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:50:54):\nRight. That's right. That's right. That's the problem. Yeah.",
+      "zh": "Lenny Rachitsky (00:50:54)：\n对，就是这样，就是这样。这就是问题所在。是啊。"
+    },
+    {
+      "en": "Chip Huyen (00:50:57):\nYeah. So I don't know what's the process I was thinking about, yeah.",
+      "zh": "Chip Huyen (00:50:57)：\n嗯。所以我也不知道这条路径是什么，我一直在想这个问题，是啊。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:51:01):\nNo one's thinking about it. It's a problem. We won't have any more in 10, 20 years. There'll be no more engineers because no one's hiring junior engineers. Although I could make the case. Junior engineers, people just getting into computer science right now, are just AI native. And in theory, you could argue they will become really good really fast if they're curious, aren't just delegating, learning and thinking to AI, but learning how to actually, using it to learn how to code well and architect correctly. You could argue they'll be the most successful engineers in the future.",
+      "zh": "Lenny Rachitsky (00:51:01)：\n没人在想这件事，这是个问题。再过十年二十年我们就没有工程师了，因为没人招初级工程师。不过我也能提出反面的论证：现在刚进入计算机科学领域的这批初级工程师，本身就是 AI 原住民。理论上你可以说，只要他们有好奇心，不是把学习和思考都甩给 AI，而是用 AI 去真正学会怎么写好代码、怎么正确地做架构设计，他们会成长得非常快、非常好。你完全可以说，他们将来会是最成功的那批工程师。"
+    },
+    {
+      "en": "Chip Huyen (00:51:33):\nI do think that what I mentioned said relating to architect. I think I grouped that in my system thinking. I do think it's very important skill because I think AI can help automate a lot of disjointed skills, but knowing how to utilize the skills together to solve problems is hard. So that's a webinar between Mehran Sahami who is one my favorite professors. He was a chair of the curriculum at the CS Department at Stanford. So he spent a lot of time thinking about CS educations, what should students learn nowadays in the area of AI coding. And then the other person is Andrew Ng, which is of course, is a legend in the AI space. And Mehran Sahami, Professor Sahami, said something very interesting. He said a lot of people think that CS is about coding, but it's not. Coding is just a means to an end.",
+      "zh": "Chip Huyen (00:51:33)：\n我确实觉得，我刚说的这些跟架构有关，我把它归到系统性思维里了。我认为这是非常重要的能力，因为 AI 可以帮你自动化很多零散的技能，但知道怎么把这些技能组合起来解决问题，是很难的。有一场网络研讨会，嘉宾之一是 Mehran Sahami，他是我最喜欢的教授之一，曾任斯坦福计算机系课程委员会主席，所以他花了大量时间思考计算机教育：在 AI 编程的时代，学生到底该学什么。另一位是 Andrew Ng，当然是 AI 领域的传奇人物。Sahami 教授说了句很有意思的话：很多人以为计算机科学就是写代码，其实不是，写代码只是达成目的的手段。"
+    },
+    {
+      "en": "(00:52:27):\nCS is about system thinking, using coding to solve actual problem and problem solving will never go away because what AI can automate more stuff. The problem is just get bigger. But as a process of understanding what caused the issue and how to design step-by-step solution to it, will always be there. So I think an example of, I actually have a lot of issues with AI for in the way of it's debugging. So I'm not sure you use a lot of AI for coding, but something I have noticed and also seen from my friends, it's like it is pretty good when you have very clear, well-defined tasks. Maybe write documentations, fix specific features or build an app from scratch. Doesn't have to interact with a large access in code base, but you added something a little bit more complicated, maybe required interaction with other components and stuff. It's usually not that good.",
+      "zh": "(00:52:27)：\n计算机科学讲的是系统性思维，是用代码去解决真实问题。而解决问题的能力永远不会消失，因为 AI 能自动化的东西越多，问题本身反而变得越大。但理解问题的成因、并一步步设计出解决方案的这个过程，永远都在。举个例子，我用 AI 调试时其实碰到很多问题。我不知道你是不是大量用 AI 写代码，但我自己注意到、也从朋友那儿看到的一点是：当任务非常清晰、定义明确时，它表现相当不错，比如写文档、修某个具体功能，或者从零搭一个不需要跟庞大既有代码库打交道的应用。可一旦你加上稍微复杂一点的东西，比如需要跟其他组件交互之类的，它通常就没那么行了。"
+    },
+    {
+      "en": "(00:53:21):\nAnd for example, I was using AI to deploy an applications and it was testing out a new hosting service I was not familiar with. It was like, okay. Usually they inform me, so working AI does give me is confidence to try a new tool. Before what AI is like trying new tools has written, not documentations for the beginning, but I was like, okay, just try it out and learn. So I was testing out this new hosting service and it kept getting a bug, so was very, very annoying. And it was like, okay, I asked [inaudible 00:53:51], fix it. And it kept changing the way, maybe change the environment variable, fix the code, maybe not change from the function to this function, maybe change the language, maybe it doesn't process JavaScript, I don't know, whatever. And it didn't work. And it was like, okay, that's it.",
+      "zh": "(00:53:21)：\n举个例子，我当时在用 AI 部署一个应用，顺便试用一个我不熟悉的新托管服务。感觉就是，行吧。通常它们会给我提示，所以 AI 确实给了我尝试新工具的信心。在有 AI 之前，试新工具意味着得先从头读文档，但当时我想的是，算了，直接上手试，边做边学。于是我就试这个新的托管服务，结果一直碰到一个 bug，非常非常烦人。我就说，好吧，我问它[听不清 00:53:51]，让它修。它就不停换思路：也许改改环境变量，也许改改代码，也许把这个函数换成那个函数，也许换个语言——说不定它处理不了 JavaScript，我也不知道，反正什么都试。结果都没用。我就说，行了，到此为止。"
+    },
+    {
+      "en": "(00:54:07):\nI'm just going to read documentation myself and see what's wrong. And it turns out, it's like I'm on another tier, the [inaudible 00:54:16] I want did not, is not available in this tier, right? So I feel like, okay, so the issue with [inaudible 00:54:22] was just trying to focus on fixing things from a different component versus the issue is from a different component. So I think of, okay, be understanding how different components work together and where the source of issue might come from. You need to give a holistic view of it. And it's made think is like, okay, how do we teach AI system thinking that I have all the human experts having very much [inaudible 00:54:46] scaffold just like, okay, for this kind of problem, look into this, look into that, look into that, and then stuff. So [inaudible 00:54:53] that could be one way, but that's also made me think is, how do we teach humans, system thinking? Yeah. So yeah, I think it's very interesting skill. I do think it's very important.",
+      "zh": "(00:54:07)：\n我还是自己去读文档，看看到底哪儿出了问题。结果发现，是我所在的套餐档位不对，[听不清 00:54:16]我想要的那个功能在这个档位里根本不提供，对吧？所以我的感受是，[听不清 00:54:22]的问题在于，它一直盯着从某个组件里去修，而真正的问题出在另一个组件上。所以我觉得，关键在于理解不同组件之间是怎么协同工作的、问题的根源可能在哪里。你得给它一个全局视角。这也让我开始想：我们该怎么教 AI 系统性思考？我接触的人类专家都有很强的[听不清 00:54:46]脚手架式的思路，就是\"遇到这类问题，先看这个，再看那个，再看那个\"，诸如此类。所以[听不清 00:54:53]这可能是一条路。但这也让我想到另一个问题：我们是怎么教人类系统性思考的？是啊。所以我觉得这是一项非常有意思的能力，也确实非常重要。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:55:04):\nThat's exactly the same insight Bret Taylor shared on the podcast. He's the co-founder of Sierra. He created Google Maps. He was CEO of Salesforce, Quip, a few other things. And I asked him just like, should people learn to code? And his point is exactly what you said, which is taking computer science classes is not about learning Java and Python. It's learning how systems work and how code operates and how software works broadly, not just, here's a function to do a thing.",
+      "zh": "Lenny Rachitsky (00:55:04)：\n这跟 Bret Taylor 在播客里分享的洞察一模一样。他是 Sierra 的联合创始人，创造了 Google Maps，做过 Salesforce、Quip 以及其他几家公司的 CEO。我当时问他，人们还该不该学编程？他的观点跟你说的完全一致：上计算机科学的课，不是为了学 Java 和 Python，而是学系统是怎么运作的、代码是怎么运行的、软件整体上是怎么工作的，而不只是\"这儿有个函数能干这件事\"。"
+    },
+    {
+      "en": "(00:55:32):\nOne thing that I wanted to help people understand, you wrote this book called AI Engineering, which is essentially helping people understand this new genre of engineer and you have this really simple way of thinking about the difference between an ML engineer and an AI engineer, which has a really good corollary to product managers now, of just an AI product manager versus a non-AI product manager. The way you describe it and fill in what I'm missing is just ML engineers built models themselves. AI engineers use existing models to build products. Anything you want to add there?",
+      "zh": "(00:55:32)：\n有件事我想帮大家理解一下。你写了一本书叫《AI Engineering》，本质上是在帮大家理解这类新型工程师。你有一个特别简洁的方式来区分 ML 工程师和 AI 工程师，而这个区分放到今天的产品经理身上也特别贴切——AI 产品经理和非 AI 产品经理的区别。你的说法大概是：ML 工程师自己构建模型，AI 工程师用现成的模型来做产品。我漏了什么你补充一下，还有什么想加的吗？"
+    },
+    {
+      "en": "Chip Huyen (00:56:05):\nOne thing I really dislike about writing books is that it has to define this and I think it's like no definitions would be perfect because they always be edge cases. But yeah, in general, I think it's just like GenAI as a service, more as a service, when somebody build the models for you and the base model performance is a pretty [inaudible 00:56:26]. So it's like it's enabled people to just like, okay, now I want to integrate AI into my product. I don't need to learn [inaudible 00:56:34] even though knowing that could really help. But yeah, it makes an entry barrier really low for people who want to use AI to build product and at the same time, AI capabilities are so strong. It's also increased the possibilities, the type applications that AI can be used for. So I think yes, both entry barriers' is super low and a demand for AI applications a lot bigger. So it feels, it's very, very exciting. It's opens up a whole new ball of possibilities.",
+      "zh": "Chip Huyen (00:56:05)：\n写书让我特别不喜欢的一点，就是必须给这些东西下定义。而我觉得没有哪个定义是完美的，因为总会有边缘情况。不过总体来说，我觉得就是 GenAI 作为一种服务，更像是服务化了：有人替你把模型建好，而基座模型的性能已经相当[听不清 00:56:26]。所以这就让人可以直接说，好，现在我想把 AI 集成进我的产品，我不需要去学[听不清 00:56:34]——尽管懂这些确实很有帮助。总之，它把想用 AI 做产品的人的入门门槛压得非常低；与此同时，AI 的能力又这么强，这也拓展了可能性，拓展了 AI 能用上的应用类型。所以我觉得，是的，入门门槛极低，而对 AI 应用的需求又大得多。这感觉非常非常令人兴奋，它打开了一整片全新的可能性空间。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:57:04):\nYeah. It's like now you don't have the time, now you don't have to spend time building this AI brain. Now you can just use it to do stuff, such an unlock. Okay. Maybe just a final question. You get to see a lot of what's working, what's not working, where things are heading. I'm curious just if you had to think about in the next two or three years, just where things are heading, how do you think building products will be different? How do you think companies working will be different if you had to think of maybe the biggest change we expect to see in the next few years, in terms of how companies work?",
+      "zh": "Lenny Rachitsky (00:57:04)：\n是啊。现在你不用再花时间去造这个 AI 大脑了，可以直接拿它来干活，这真是一种解放。好，也许最后一个问题。你能看到大量什么在起作用、什么不起作用、事情往哪儿走。我很好奇，如果让你想想未来两三年，事情的走向会怎样：你觉得做产品会有什么不同？你觉得公司的运作方式会有什么不同？如果要说未来几年我们预期会看到的、在公司运作方式上最大的变化，你会怎么想？"
+    },
+    {
+      "en": "Chip Huyen (00:57:40):\nI think in a lot of organizations they don't move that fast, but at the same time, they move faster than I expected because again, I think it's like bias and don't work with dinosaur companies who don't care. I think a lot of executives who come to me are very forward-looking. So maybe for me, I'm very biased towards organizations is move fast. So yeah, I think one big change I see just in organizational structure. I think this a lot of value plays in... So before we have a lot of disjointed teams. We have very clear engineering team, product team, but then there's a question of who should write eval? Who should own the metrics? And it turns out, eval, it's not a separate problem. It's a system problem because you need to look into different components, how they interact with each other. You need user behaviors because you need to know what users care about so that you can write eval reflect what users care about.",
+      "zh": "Chip Huyen (00:57:40)：\n我觉得很多组织并没有动得那么快，但同时，它们又比我预期的要快——还是那句话，我有偏差，因为我不跟那些不在乎的恐龙型公司合作。来找我的很多高管都非常有前瞻性。所以对我来说，我天然偏向那些行动快的组织。是的，我觉得我看到的一个大变化就在组织结构上。我觉得这里有很多价值……以前我们有很多彼此割裂的团队，工程团队、产品团队分得很清楚。但接着就有个问题：eval 该谁来写？指标该谁来负责？结果发现，eval 不是一个孤立的问题，它是一个系统性的问题，因为你得去看不同组件、看它们之间怎么交互。你还需要了解用户行为，因为你得知道用户在意什么，才能写出反映用户真实关切的 eval。"
+    },
+    {
+      "en": "(00:58:44):\nSo all of that you can sort it from you look into different component architectures, place guardrails and stuff. So it's just engineering, but understanding users is what product. So because of a lot of things and eval is extremely important. So the kind of bring product team and engineering team, even marketing team like user acquisition, very close to each other. So yes, since in a ways if people are structuring, so that's more communications between previously very distinct functions. Another thing is I also see as teams, of course, I think about what can be automated in the next few years and what work cannot be automated. And I seen that people already shedding, actually it's a little bit scary to think about it, but I also think it's the teams, they would've told me, it's just like okay, this is good and you and me, but we have got rid of these functions for a lot of things like previously outsourced, for example.",
+      "zh": "(00:58:44)：\n所有这些，你都得从审视不同组件的架构、在哪儿放护栏之类的事情入手。这部分就是工程。而理解用户，那是产品的活儿。正因为这么多环节交织在一起，eval 才极其重要。所以它把产品团队、工程团队，甚至营销团队（比如用户增长）拉得非常近。是的，从某种意义上说，人们正在这样重组结构，于是原本界限分明的职能之间有了更多沟通。另一件事是，我也看到团队当然会去想：未来几年哪些工作能被自动化，哪些不能。我看到人们已经在裁减了——其实想起来有点吓人，但我也觉得，那些团队会跟我说，就是这样，这个不错，你和我留着，但我们把这些职能砍掉了，很多事情比如以前外包出去的，就砍掉了。"
+    },
+    {
+      "en": "(00:59:37):\nTraditionally, it's a business outsourcing that's not core to them and can be in a more systematized. So with that, you can actually use AI to automate a lot of that. And so as a separation people thinking more of what is the value of junior engineers or senior engineers, how should we restructure engineering org for that? Yeah, so I do definitely think that is one thing to successful organization. People are just moving pieces around and thinking about use cases, whether you need to spin out new use cases and who would lead a new effort. That is one big change. Another thing in terms of AI, I think there's, I'm not sure how true this is. I guess, I'm also on the camp of thinking that it has merit, is a camp of okay, base models we have probably not quite maxed out, but we're unlikely to see really, really strong, crazily strong model.",
+      "zh": "(00:59:37)：\n传统上，企业会把非核心的、可以更加体系化的业务外包出去。而这类事情，你其实可以用 AI 自动化掉很大一部分。于是随之而来的，是人们更多地思考：初级工程师、资深工程师的价值分别是什么？我们该怎么据此重构工程组织？是的，所以我确实认为这是成功组织的一个特征：大家就是在挪动这些棋子，思考用例，思考要不要开辟新的用例、由谁来牵头新的方向。这是一个大变化。另一件关于 AI 的事，我不确定这个判断有多准。我想我也算是站在认为它有道理的那一派：基座模型大概还没完全触顶，但我们不太可能再看到那种真的真的强、强到离谱的模型了。"
+    },
+    {
+      "en": "(01:00:44):\nSo you remember when we have GPT, right? And then GPT2, which is a big step up, an [inaudible 01:00:49] better than GPT and then GPT3, which much, much bigger than GPT4, much, much bigger. And then of course, GPT5, but it's GPT5, that scale of much bigger step jump compared to the previous, I think it's debatable. So I think that we had disappointment, the base model performance improvement is not going to be mind-blowing. It was in the last three years. So I think there's a lot of improvements when I see in the post-training phase, in the application building phase. And yes, also I think that's where I feel I would see a lot of improvement there. I also very interest in multimodality. So we've seen a lot of text base, but I think there's a lot of audio, videos use cases that is very, very exciting.",
+      "zh": "(01:00:44)：\n你还记得吧，我们先有了 GPT，然后是 GPT-2，那是一次大跨越，[听不清 01:00:49]比 GPT 好得多；然后是 GPT-3，比 GPT-4 大得多得多，GPT-4 又大得多得多。当然还有 GPT-5，但 GPT-5 相比前一代的那种量级上的巨大跳跃，我觉得是有争议的。所以我认为我们会失望：基座模型的性能提升不会再像过去三年那样令人震撼。我觉得我看到的很多改进发生在后训练阶段、在应用构建阶段。是的，我也觉得那是我会看到大量进步的地方。我对多模态也非常感兴趣。我们已经看到了很多基于文本的东西，但我觉得音频、视频方面还有大量非常非常令人兴奋的用例。"
+    },
+    {
+      "en": "(01:01:45):\nAnd I think audios is not quite as solved. Well, I think because I do work with a couple of voice startups and when it comes to, think about voice, it's an entirely different beast. So let's say have chatbot. We go from a text chatbot to voice chatbot. It's like the consoles are completely different because now with voice chatbot, we need to think about latency because I think multiple steps, first have voice to text, text to text, text question into text answer and then text to voice answer. So you have multiple hops and latency become very important. And there's a question, what does it make you sound natural? So for example, people think of in AI and humans, when humans talk to each other, if I say, you try to interrupt me and say, Chip [inaudible 01:02:36]. I would pause and I try to hear you out.",
+      "zh": "(01:01:45):\n我觉得音频这块还远没有被解决。因为我确实和几家语音创业公司有合作，说到语音，那完全是另一回事。比如我们有一个聊天机器人，从文字聊天机器人变成语音聊天机器人，要考虑的东西就完全不一样了。因为做语音聊天机器人，你必须考虑延迟——它有好几个步骤：先把语音转成文字，再文字到文字，把文字问题变成文字答案，然后再把文字答案转成语音。中间有好几跳，延迟就变得非常重要。还有一个问题是：怎样才算听起来自然？举个例子，想想 AI 和人之间的差别。人和人对话时，如果我说着话，你想打断我，说\"Chip……\"[听不清 01:02:36]，我会停下来，听你把话说完。"
+    },
+    {
+      "en": "(01:02:38):\nBut sometime even if I just like say some word, like acknowledge when I, mm-hmm, mm-hmm, that I shouldn't stop. It's just continue. So the question of forced interruption and whether it's, should I stop or not, it's a big in what perceived as natural conversations. And that's also regulations because a lot of time, people want to build AI chatbot, voice chatbots that sound like humans, try to trick users into thinking that they're talking to humans, but also maybe potential regulation saying okay, you have to disclose to users when you talk, if the bot is talking to is human or AI. So I think this a whole space, I think it's not quite as solved as you think. But it's not quite like an AI foundation model problem because a human interruption detection, it's actually a classical machining problem.",
+      "zh": "(01:02:38):\n但有时候我只是发出一些表示\"我在听\"的词，比如\"嗯嗯、嗯嗯\"，这时候我不该停下来，应该继续说。所以，怎么处理打断、判断该不该停，这在\"对话是否自然\"这件事上是个大问题。这里面还涉及监管，因为很多时候人们想做听起来像真人的 AI 语音聊天机器人，试图让用户以为自己在跟真人说话；但也可能会有相应的规定，要求你必须向用户披露：跟你说话的到底是人还是 AI。所以我觉得这整个领域，并没有大家想的那么成熟。而且它也不完全是 AI 基础模型的问题，因为检测人类打断，其实是个经典的机器学习问题。"
+    },
+    {
+      "en": "(01:03:32):\nIt's a different framing, but you can give classifier for that. Or the question of latency, actually a massive engineering challenge, not an AI challenge. Of course, it can be an AI challenge because people are trying to build voice-to-voice model. So instead of having to firstly transcribe the voice from me into text and then get a model [inaudible 01:03:54] text answer and get another model should turn from text to speech, you can just do voice-to-voice directly. So that is something we're working on, but it's very hard. Yeah. So yeah, so even audio, I think of it's the easier than video because video have both image and voice. It's already pretty hard. So I think there's a lot of challenges in that space.",
+      "zh": "(01:03:32):\n只是换了一种问题表述，你可以用分类器来做。至于延迟，那其实是个巨大的工程挑战，不是 AI 挑战。当然它也可以变成 AI 挑战，因为有人在尝试做端到端的语音到语音模型。这样就不用先把我的语音转写成文字，再让一个模型[听不清 01:03:54]生成文字答案，再让另一个模型把文字转成语音，而是直接语音进、语音出。这是我们正在做的方向，但非常难。是的。所以即便是音频，我也觉得它比视频容易，因为视频同时有图像和声音，光是音频就已经挺难了。所以我觉得这个领域还有很多挑战。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:04:16):\nThat was an awesome list of things. Let me mirror them back real quick. So what you're predicting in the next few years, things that will change in the way we work, and these actually resonate with so many conversations I've had on this podcast. So says, just kind of doubling down on where things are heading. One is the blurring of lines between different functions instead of just design engineering. Everyone's going to be doing a lot of different things now. Two is, just more of work being automated with agents and all these AI tools and just in theory, productivity going up. Third is, a shifting from pre-training models to post-training, fine-tuning and things like that because to your point, models maybe are slowing down in how smart they're getting.",
+      "zh": "Lenny Rachitsky (01:04:16):\n这份清单太棒了。我快速复述一遍。你预测未来几年会改变我们工作方式的这些事，其实和我在这档播客里聊过的很多话题都高度呼应，等于是在给这些趋势再加一层印证。第一，不同职能之间的界限会越来越模糊，不再只是设计和工程，每个人都要做很多不同的事。第二，更多工作会被 Agent 和各种 AI 工具自动化，理论上生产力会提升。第三，重心从预训练模型转向后训练、微调等等，因为正如你所说，模型变聪明的速度可能在放缓。"
+    },
+    {
+      "en": "(01:04:57):\nAlthough, I'll point folks to the, I had a chat with the co-founder of Anthropic. He made a really good point here. He's like, we're really bad at understanding what exponentials feel like when we're in the middle of that. And also, models are being released more often. So the difference between them we may not notice because they're just happening more often versus GPT3 came out a year before after GPT2. Maybe true, maybe not. And then the fourth point you made is this idea of multimodal, investing in multimodal experiences. I cannot wait for ChatGPT voice mode to get better at interruption, exactly what you're saying. I'm just talking to it and then someone makes a little sound and it's like [inaudible 01:05:33]. Okay. And then you have to, and then it's like, and then it stops talking. It's so annoying.",
+      "zh": "(01:04:57):\n不过这里我要给大家推荐一期节目，我和 Anthropic 的联合创始人聊过，他提出了一个很好的观点。他说，当我们身处指数增长之中时，我们其实很不擅长感知指数是什么感觉。而且现在模型发布得更频繁了，所以我们可能注意不到它们之间的差距，因为迭代太快了；不像 GPT-3 是在 GPT-2 之后一年才出来的。也许是这样，也许不是。你说的第四点是多模态，投入做多模态体验。我真是迫不及待希望 ChatGPT 的语音模式能把打断处理得更好，就是你说的那个问题。我正跟它说着话，旁边有人发出一点声音，它就[听不清 01:05:33]\"好的\"，然后你得……然后它就不说话了。太烦人了。"
+    },
+    {
+      "en": "Chip Huyen (01:05:36):\nI'm shocked that we don't have better voice assistant at home yet. I think I have been testing out a bunch, honestly. I keep hoping, oh my God, that could be the one and then I know how many of them I just had to give away because they're not that good.",
+      "zh": "Chip Huyen (01:05:36):\n我很惊讶，到现在家里居然还没有一个更好用的语音助手。说实话，我试过一大堆。我一直抱着期待：天啊，说不定就是这个了。结果你知道我送出去多少个吗？因为它们实在不够好。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:05:49):\nI think it's coming. I hear it's coming. Anthropic's working with someone that, I don't know if it's launched or not yet.",
+      "zh": "Lenny Rachitsky (01:05:49):\n我觉得快了，听说快来了。Anthropic 正在和某家公司合作，我不知道发布了没有。"
+    },
+    {
+      "en": "Chip Huyen (01:05:54):\nYeah, [inaudible 01:05:55] want to bring back to what you mentioned about your guest from Anthropic, mentioned about the performance improvement. I think there's a big change, I think this difference between a model-based capability. So I'm talking about the pre-trained model versus the perceived performance perform. So let's say, I'm not sure you thought about, are you familiar with the term test time compute?",
+      "zh": "Chip Huyen (01:05:54):\n是啊。[听不清 01:05:55]我想回到你刚才提到的那位 Anthropic 嘉宾说的性能提升。我觉得这里有个很大的变化，就是模型本身的能力和实际感知到的表现之间的差别。我说的是预训练模型的能力， versus 你感受到的性能。这么说吧，我不确定你有没有想过——你熟悉 test-time compute（测试时计算）这个词吗？"
+    },
+    {
+      "en": "Lenny Rachitsky (01:06:20):\nI don't think so. Help us understand.",
+      "zh": "Lenny Rachitsky (01:06:20):\n应该不熟悉。给我们讲讲。"
+    },
+    {
+      "en": "Chip Huyen (01:06:26):\nSo this idea is like okay, you have a fixed amount of compute. So you're going to spend a lot of compute on pre-training or training the model. Pre-training and then I've spent a lot of some compute fine-tuning and the ratio of pre-training to the post-training compute is crazy, varies between different lab. And also, since then has a spend compute on generate inference. When I have a trends and fine-tuning model and now you want to serve it to users. So I might type a question in a prompt and if generate, do inference and that requires a compute. And I guess, I feel about discussion of should I spend more compute on pre-training or fine-training or inference because inference and people thought I was just like test time compute. So spending more compute on inference is like calling test time compute as a strategy of just allocating more resources, compute resource to generate inference when I shouldn't bring better performance and how does that do it?",
+      "zh": "Chip Huyen (01:06:26):\n这个概念是这样的：你手上的算力是固定的。你会在预训练、也就是训练模型上花掉大量算力，然后再花一部分算力做微调。预训练和后训练的算力配比，各家实验室差别大得惊人。此外，还要在生成推理上花算力。当我有了训练和微调好的模型，现在要把它提供给用户，我可能会输入一个问题作为 prompt，模型生成回答、做推理，这也需要算力。我觉得现在大家在讨论的是：我该把更多算力花在预训练、微调，还是推理上？说到推理，人们讲的就是 test-time compute。所谓在推理上花更多算力，也就是 test-time compute，本质上是一种策略：把更多资源、更多算力分配给生成推理，从而带来更好的表现。它是怎么做到的呢？"
+    },
+    {
+      "en": "(01:07:22):\nLet's say you have a math questions and maybe instead of just generate one answer again generate four different answers and say okay, whichever is the best according to some standard or okay, I have four answers and then maybe three of them say 42 and one of them says 20. You say okay, three of them in agreement. So the answer should be 42. So just people shouldn't generate a bunch of it. Or another thing is a lot of time like reasoning, thinking, it just be able to generate more thinking tokens, like spend more time thinking before showing the final answers. It's like require more compute but also give more better performance. So yeah, so I think it's like from the ease of perspective when the model spend more time exploring different potential answers, thinking longer, it can give you much better final answers. But the base model itself does not change.",
+      "zh": "(01:07:22):\n比如你有一道数学题，与其只生成一个答案，不如生成四个不同的答案，然后按某种标准挑出最好的那个；或者说，我有四个答案，其中三个说是 42，一个说是 20，那我就判断：三个答案一致，所以答案应该是 42。就是让它多生成几个。另一种做法是推理、思考，也就是让它生成更多的思考 token，在给出最终答案之前花更多时间思考。这需要更多算力，但也能带来更好的表现。所以从直觉上讲，当模型花更多时间去探索不同的可能答案、思考得更久，它就能给出好得多的最终答案。但基础模型本身并没有变。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:08:16):\nAwesome.",
+      "zh": "Lenny Rachitsky (01:08:16):\n太好了。"
+    },
+    {
+      "en": "Chip Huyen (01:08:17):\nDoes it make sense?",
+      "zh": "Chip Huyen (01:08:17):\n这样讲清楚了吗？"
+    },
+    {
+      "en": "Lenny Rachitsky (01:08:18):\nYes, that does. Absolutely.",
+      "zh": "Lenny Rachitsky (01:08:18):\n清楚了，完全清楚。"
+    },
+    {
+      "en": "Chip Huyen (01:08:18):\nYeah?",
+      "zh": "Chip Huyen (01:08:18):\n是吗？"
+    },
+    {
+      "en": "Lenny Rachitsky (01:08:19):\nThat is a good corollary to Ben Man's point.",
+      "zh": "Lenny Rachitsky (01:08:19):\n这正好是对 Ben Mann 那个观点的一个很好的补充。"
+    },
+    {
+      "en": "Chip Huyen (01:08:23):\nYeah.",
+      "zh": "Chip Huyen (01:08:23):\n嗯。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:08:23):\nChip, we covered a lot of ground. I've gone through everything I was hoping to learn and more. Before we get to a very exciting lightning round, is there anything else that you wanted to share? Anything else you want to leave listeners with?",
+      "zh": "Lenny Rachitsky (01:08:23):\nChip，我们聊了很多内容。我想了解的问题都问到了，而且还不止。在进入非常令人期待的快问快答环节之前，你还有什么想分享的吗？还有什么想留给听众的？"
+    },
+    {
+      "en": "Chip Huyen (01:08:34):\nSo I do work with a few companies that does these things of they want employees to come up with ideas. So there's a big debate on what is a better way for AI strategy, should they be top out or bottom up, should executives come up with one or two killer use case and everyone allocate resource to that, should you give engineers and PMs and smart people come up with ideas. And I think it's a mixture of both. So some companies it was like, okay, we hire a bunch of smart people, let's see what they come up with and they organize more hackathons or internal challenge to get people to build product. And one thing that I noticed, a lot of people just don't know what you built. And it shocked me why I feel like we are in some kind of an idea crisis, right?",
+      "zh": "Chip Huyen (01:08:34):\n我和一些公司合作，他们希望员工能自己提出想法。关于 AI 战略哪种方式更好，一直有很大争论：该自上而下还是自下而上？是让高管定出一两个杀手级用例，然后把资源都投进去；还是让工程师、PM 和这些聪明人自己去想点子？我觉得两者要结合。有些公司的做法是：好，我们招了一群聪明人，看看他们能想出什么，于是组织更多黑客松或内部挑战赛，让大家去做产品。但我注意到一件事：很多人根本不知道该做什么。这让我很震惊，我感觉我们正处在某种\"想法危机\"里，对吧？"
+    },
+    {
+      "en": "(01:09:21):\nNow, we have all this really cool tools to have. You do everything from scratch, can have you design, it can have you write code, it can build website. So in theory, we should see a lot more, but at the same time, people are somehow stuck. They don't know what to build. And I think it's like, maybe you see a lot of had to do with maybe society expectations because we have gone into this phase of specializations, people very highly specialized and people are supposed to focus on one thing really well instead of being a big picture. And we don't have a big picture view. It's hard to come up with ideas of what you build.",
+      "zh": "(01:09:21):\n现在我们手上有这么多酷炫的工具，什么都能从零开始做：帮你设计、帮你写代码、帮你搭网站。理论上我们应该看到更多东西被造出来才对，但与此同时，人们却好像卡住了，不知道该做什么。我觉得这可能跟社会期待有关——我们已经进入了一个高度专业化分工的阶段，每个人都非常专精，大家被期待把一件事做到极致，而不是去看全局。可一旦没有全局视野，你就很难想出该做什么。"
+    },
+    {
+      "en": "(01:09:58):\nSo I know what, when I work with this company on this hackathon, we do work on come up with a guideline, how to come up with ideas. And usually what we think of is like, okay, one tip is go look from the last week. For a week, just pay attention to what you do and what frustrates you. And when something frustrates you, think about, is there anything we can do? Can it be done a different way? So it's not frustrating and you can talk, people can swap to accept [inaudible 01:10:27] or teams, and I even see they come on frustrations. Maybe there's something you can think about just to build something around that. So yeah, so I feel like just notice how we work, thinking of ways, constantly ask questions, how can this be better? And then I just build something to address the frustrations, I think it's a good way to learn and adopt AI.",
+      "zh": "(01:09:58):\n我之前跟一家公司合作办黑客松时，我们确实专门整理过一份\"如何找点子\"的指南。通常我们会给的一个建议是：回顾过去一周。花一周时间，留意自己在做什么、什么事让你烦躁。当某件事让你烦躁时，就想一想：有没有别的办法？能不能换一种方式做，让它不再那么烦人？你可以跟大家交流，大家可以互相吐槽 [听不清 01:10:27]，或者在团队里聊，我甚至看到有人把这些烦恼列出来。也许你就能围绕其中某个痛点做点什么。所以我的感觉是：留意我们平时是怎么工作的，不断问自己\"这件事怎么能做得更好？\"然后动手做点东西去解决那些让你抓狂的地方——我觉得这是学习和上手 AI 的好方法。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:10:46):\nI think people have felt exactly what you're describing every time they open up one of these vibe coding tools where you could just describe anything you want. I'm like, \"I don't know, what do I want?\" And I love this very tactical piece of advice, just like what frustrates you, just pay attention to where you're frustrated. For example, I just built a very cool little vibe coded app. I was working on a newsletter post inside Google Docs and I pasted all these images into the Google Doc, from screenshots and stuff and then I forgot, oh yeah, you can't take images out of Google Docs. It's like this Hotel of California experience where you can paste stuff into it, very hard to get images back out. So I just went to all the vibe coded tools and just built an app that I can give you a Google Doc URL and it let me download all the images automatically. And it worked amazingly well and I made it really cute. And I'll link to it in the show notes.",
+      "zh": "Lenny Rachitsky (01:10:46):\n我觉得每次打开这类 vibe coding 工具、可以随便描述你想要什么的时候，大家的感受跟你说的完全一样。我心里想的是：\"我不知道啊，我到底想要什么？\"所以我特别喜欢这条非常具体的建议：留意什么让你烦躁。举个例子，我刚做了一个很酷的小应用，就是 vibe coding 出来的。我当时在 Google Docs 里写一篇 newsletter，往文档里贴了一堆图片、截图之类的，然后才想起来——对哦，Google Docs 里的图片是导不出来的。简直就是\"加州旅馆\"的体验：东西可以贴进去，但想把图片弄出来就难了。于是我就跑去用那些 vibe coding 工具做了个小应用，给它一个 Google Doc 链接，它就能自动把所有图片下载下来。效果好得惊人，我还把它做得挺可爱的。我会在节目笔记里放上链接。"
+    },
+    {
+      "en": "Chip Huyen (01:11:33):\nOH, I would love to see that. I'm very bullish on using AI, just create micro tools. It's just something just make your life a bit easier.",
+      "zh": "Chip Huyen (01:11:33):\n哦，我好想看看。我非常看好用 AI 去做这种微型小工具，就是那种能让你生活轻松一点点的东西。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:11:41):\nA hundred percent. I feel like that's one of the main ways people are using these tools, just a little niche problem they have. With that, Chip, we've reached our very exciting lightning round. I've got five questions for you. Are you ready?",
+      "zh": "Lenny Rachitsky (01:11:41):\n百分之百同意。我觉得这就是大家使用这类工具的主要方式之一：解决自己遇到的某个小众问题。说到这里，Chip，我们进入了激动人心的快问快答环节。我有五个问题要问你，准备好了吗？"
+    },
+    {
+      "en": "Chip Huyen (01:11:54):\nYeah, always. No, no, no. It depends on how hard the questions are.",
+      "zh": "Chip Huyen (01:11:54):\n当然，随时都行。不不不，还得看问题有多难。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:11:58):\nThey're very consistent across every guest. So I imagine you've heard them before. First question, what are two or three books that you find yourself recommending most to other people?",
+      "zh": "Lenny Rachitsky (01:11:58):\n这些问题对每位嘉宾都一样，所以我猜你应该已经听过了。第一个问题：有哪两三本书是你最常推荐给别人的？"
+    },
+    {
+      "en": "Chip Huyen (01:12:10):\nI'm really terrified of book recommendations because I feel like what books [inaudible 01:12:15] you should read really depends on what they want and where they're in life and where they want to get to. But just several books that I do think's have really changed the way I think and see the world. So one thing is The Selfish Gene, that's to understand, it actually helped me with the question whether I want to have kids or not because it's understanding more of a lot of our functions, the way we operate is the functions of our genes and genes want to do one thing, to procreate.",
+      "zh": "Chip Huyen (01:12:10):\n我其实特别怕推荐书，因为我觉得一个人该读什么书 [听不清 01:12:15]，真的取决于他想要什么、处在人生的哪个阶段、想去到哪里。不过确实有几本书，我认为真正改变了我思考和看待世界的方式。第一本是《自私的基因》（The Selfish Gene）。它帮我理解了很多事，甚至帮我回答了\"我要不要生孩子\"这个问题——因为它让我明白，我们的很多机能、我们的运作方式，其实都是基因的函数，而基因只想做一件事：繁衍。"
+    },
+    {
+      "en": "(01:12:46):\nSo yes, in a way, the book also proposed another thing is so everyone wants to live forever and maybe it's not consciously, but subconsciously, we do want that. And there are two ways. One is via genes. Genes [inaudible 01:13:00] want to continue forever, but [inaudible 01:13:03] two ideas. I think there's something [inaudible 01:13:05]. It's just like being able, if you have some ideas out there and then it's last for a long time, it's going to live on. I know it's a little bit abstract, but I thought it's very interesting.",
+      "zh": "(01:12:46):\n所以是的，从某种意义上说，这本书还提出了另一个观点：每个人都想永生，也许不是有意识地，但在潜意识里我们确实想要。而实现永生有两条路。一条是通过基因，基因 [听不清 01:13:00] 想要永远延续下去；另一条 [听不清 01:13:03] 是通过思想。我觉得这里有点意思 [听不清 01:13:05]：如果你把一些想法留在了世上，它们能流传很久，那你就以另一种方式活了下去。我知道这有点抽象，但我觉得非常有意思。"
+    },
+    {
+      "en": "(01:13:16):\nThe other books I really, really like is from the book from Singaporean previous, I think he is [inaudible 01:13:24] as a Father of Singapore, I don't know, Lee Kuan Yew. I'm not sure what's the title is, but he was the one who led Singapore from, he's changed Singapore from a Third World country to a first world country within 25 years. And I have never seen any country leaders spent so much effort into putting down his thought of how to build a country like that.",
+      "zh": "(01:13:16):\n另一本我特别特别喜欢的书，来自新加坡的前领导人，我想他被称为 [听不清 01:13:24] 新加坡国父吧，李光耀。我不太确定书名，但他就是那个带领新加坡、在 25 年内把新加坡从第三世界国家变成第一世界国家的人。我从没见过哪个国家领导人花这么多心力，把自己关于如何建设一个国家的思考写下来。"
+    },
+    {
+      "en": "(01:13:47):\nAnd as I talk a lot about public policy, how to create policies that encourage people to do the right things that is good for the nations and also talking about foreign affairs, foreign policies, the liberation of the country, but other. So it's a really good book to think about. For me, it's a system thinking, but it's a different kind of system which a country, which a lot of us don't get a chance to ever experiment in our life. So it's good to learn about that.",
+      "zh": "(01:13:47):\n书里大量谈到公共政策：怎么设计出能激励人们去做正确的事、对国家有益的政策；也谈外交、对外政策、国家的解放等等。所以这是一本非常值得读的书。对我来说，它讲的是系统思维，只不过是一种不一样的系统——一个国家，而我们大多数人一辈子都没有机会去做这种实验。所以了解一下很有价值。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:14:13):\nWhat was the name of that second book?",
+      "zh": "Lenny Rachitsky (01:14:13):\n第二本书叫什么名字？"
+    },
+    {
+      "en": "Chip Huyen (01:14:15):\nIt's called From Third to First World. Actually, I think I have it somewhere here. Yeah.",
+      "zh": "Chip Huyen (01:14:15):\n叫《从第三世界到第一世界》（From Third World to First）。其实我这儿好像就有一本，我找找。找到了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:14:20):\nThere it is.",
+      "zh": "Lenny Rachitsky (01:14:20):\n在那儿呢。"
+    },
+    {
+      "en": "Chip Huyen (01:14:21):\nIt's a very heavy book.",
+      "zh": "Chip Huyen (01:14:21):\n特别厚的一本。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:14:21):\nShow and tell.",
+      "zh": "Lenny Rachitsky (01:14:21):\n现场展示环节。"
+    },
+    {
+      "en": "Chip Huyen (01:14:23):\nYeah.",
+      "zh": "Chip Huyen (01:14:23):\n是啊。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:14:23):\nThat's awesome. I definitely want to read that. That's a really good [inaudible 01:14:26]. I've heard a lot about just the impact he's had and I've seen all these videos on Twitter of just his really wise insights into how to build a thriving society. And clearly, it works.",
+      "zh": "Lenny Rachitsky (01:14:23):\n太棒了。我一定要读读这本。这是个很好的 [听不清 01:14:26]。我听过很多关于他影响力的说法，也在 Twitter 上看过不少视频，讲他对如何建设一个繁荣社会的洞见，真的很有智慧。而且显然，那套方法是奏效的。"
+    },
+    {
+      "en": "Chip Huyen (01:14:34):\nYeah. Can you believe, how does he time to write such a thick book? It's insane.",
+      "zh": "Chip Huyen (01:14:34):\n是啊。你敢信吗，他哪来的时间写出这么厚一本书？太不可思议了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:14:39):\nThat is. Claude, please summarize. I'm just joking. By the way, Selfish Gene, I also absolutely love that book. That is such a good choice. It's such an under the radar kind of book that really changed the way I see the world as well. So really good pick. Okay, next question. Do you have a favorite recent movie or TV show you really enjoyed?",
+      "zh": "Lenny Rachitsky (01:14:39):\n确实。Claude，帮我总结一下——开个玩笑。顺便说一句，《自私的基因》我也超级喜欢，这个选择太好了。它是那种不太被人提起、却真正改变了我看世界方式的书。选得真好。好，下一个问题：最近有没有你特别喜欢的电影或电视剧？"
+    },
+    {
+      "en": "Chip Huyen (01:14:56):\nSo I watched a lot of movie and TV shows as a research because I working on my first novel and I recently sold it. So I'm interested what makes, it's a drama. It's not a science fiction or anything that tech people usually read. So it very, I know it's a very out of left field and very, so it's almost like reading, watching TV to see what kind of stories become popular, trying to understand the trope and stuff like that. So I'm not sure if the audience will like...",
+      "zh": "Chip Huyen (01:14:56):\n我最近看了很多电影和电视剧，其实是当作调研在看，因为我在写我的第一部小说，而且最近刚把稿子卖出去了。我感兴趣的是什么让故事好看。它是一部剧情类作品，不是科幻，也不是科技圈的人通常会读的那类东西。所以我知道这有点出乎意料……我看电视几乎就是在研究什么样的故事会火，试着理解那些套路之类的。所以我不确定听众会不会喜欢……"
+    },
+    {
+      "en": "Lenny Rachitsky (01:15:28):\nWell, what's one? What's one that taught you something about writing?",
+      "zh": "Lenny Rachitsky (01:15:28):\n那举一个吧？有哪一部让你在写作上学到了东西？"
+    },
+    {
+      "en": "Chip Huyen (01:15:35):\nI think like Yanxi Palace. It's a Chinese TV show.",
+      "zh": "Chip Huyen (01:15:35):\n我想是《延禧攻略》吧，一部中国电视剧。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:15:37):\nCool. Okay. I haven't heard that one on the podcast before. Okay, cool.",
+      "zh": "Lenny Rachitsky (01:15:37):\n酷。好的，这个答案在我们播客上还是头一次听到。挺好。"
+    },
+    {
+      "en": "Chip Huyen (01:15:37):\nYeah.",
+      "zh": "Chip Huyen (01:15:37):\n嗯。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:15:43):\nNext question. Do you have a life motto that you often think about, come back to when you're dealing with something hard, whether it's in work or in life?",
+      "zh": "Lenny Rachitsky (01:15:43):\n下一个问题：有没有一句人生格言，是你在工作或生活中遇到难题时，常常会想起、反复回到的？"
+    },
+    {
+      "en": "Chip Huyen (01:15:51):\nThis sounds very nihilist. I think to say, in the end, nothing really matters. Usually, I think of in the grand scheme of things, in a billion years, nothing will, no one would ever be there. I think okay, someone will argue with me about that. [inaudible 01:16:05]. So my theory's like, in a billion years, none of us would ever exist. So whatever messy things, like crazy things we do or how bad we do it, I mean, no one would be remember, wouldn't be there to remember it. And I think in a way, it sounds scary, but it's very liberating because it just allows me say, okay, let's just try things out, right? Why does it matter? And there's a story of recently, so I have some family member who passed away recently. And I was talking to my dad because I couldn't be home for that.",
+      "zh": "Chip Huyen (01:15:51):\n这话听起来很虚无主义。我想说的是：到头来，什么都不重要。我通常会想，放在足够大的尺度上看，十亿年之后，什么都不会剩下，没有人会在那里。我想肯定有人会跟我争论这一点 [听不清 01:16:05]。但我的想法是：十亿年后，我们谁都不存在了。所以不管我们做了什么乱七八糟、疯狂的事，或者做得多糟糕，都不会有人记得，因为根本没人还在。我觉得这在某种意义上听起来挺吓人，但其实非常解放——它让我可以说：好吧，那就试试看呗，有什么关系呢？最近还发生了一件事：我有个家人前不久去世了。我当时跟我爸通电话，因为我没能赶回家。"
+    },
+    {
+      "en": "(01:16:36):\nI was asking my dad like, \"Okay, os there anything I can do to make the person...\" Something like comfort. So anything that you can get the persons. And my dad was just like, \"What can he possibly want at this moment?\" It just made me feel at the end of life, there's nothing that can bring you, like material can bring you joy. There's no money, no product, nothing. And in way, it makes me feel like, okay, what really do I really care about at the end of the day? So I guess it's like I think about it. It's just like, okay, maybe I fail it, maybe I don't get that contract. Maybe those things, but in the end of life, I don't think that actually really matters. So in a way, it's quite liberating.",
+      "zh": "(01:16:36)：\n我问我爸：\"好吧，有没有什么我能做的，让那个人……\"就是让他舒服一点之类的。有没有什么东西可以买给他。我爸就说：\"他这个时候还能想要什么呢？\"这让我觉得，到了生命的尽头，没有任何物质的东西能带给你快乐。钱也好，产品也好，什么都不行。某种程度上，这让我开始想：说到底，我真正在乎的是什么？所以我想，也许我失败了，也许我没拿到那份合同，可能会有这些事，但到了生命的尽头，我不觉得这些真的重要。所以从某种意义上说，这挺让人解脱的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:17:15):\nI know you said it might be nihilistic. This is what Steve Jobs shared too in one of his most famous speeches. Just we all die someday day, so don't take things so seriously and it is freeing. Absolutely. It just makes you appreciate every moment, every day you have. Just like, yeah, let's just do something hard and scary. Okay, final question. You talked about how you're writing a novel. Most people in tech have never written something creative and fiction. What's just one thing you learned in the process about how to write better stories, better fiction?",
+      "zh": "Lenny Rachitsky (01:17:15)：\n我知道你说这可能有点虚无主义。Steve Jobs 在他最有名的演讲之一里也讲过同样的意思：我们总有一天都会死，所以别把事情看得那么重——这反而让人自由。确实如此。它会让你珍惜拥有的每一刻、每一天。就像，是啊，那就去做点又难又吓人的事吧。好，最后一个问题。你提到你在写一部小说。科技圈的大多数人从没写过创意类的虚构作品。在这个过程中，关于怎么写出更好的故事、更好的小说，你学到的最重要的一点是什么？"
+    },
+    {
+      "en": "Chip Huyen (01:17:46):\nA lot of time when we read, we get tripped up by some small things. So I think I want to do creative writing because I just want to go a better writer and it tells us maybe try a different audience could have me become better at anticipating what this different type of audience would want to hear and what they care about. So it's a way for me to get a... So I think if I write it or even any kind of content creations is about predicting the user's reactions, right?",
+      "zh": "Chip Huyen (01:18:46)：\n很多时候我们读东西，会被一些小细节绊住。我想做创意写作，是因为我想成为一个更好的写作者。换一类读者，也许能让我更擅长预判这类读者想听什么、在乎什么。所以对我来说这是一种……我觉得不管是写作还是任何形式的内容创作，本质上都是在预测用户的反应，对吧？"
+    },
+    {
+      "en": "Lenny Rachitsky (01:18:14):\nThe next token.",
+      "zh": "Lenny Rachitsky (01:18:14)：\n预测下一个 token。"
+    },
+    {
+      "en": "Chip Huyen (01:18:15):\nYou do a podcast.",
+      "zh": "Chip Huyen (01:18:15)：\n你做播客也一样。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:18:15):\nJust kidding.",
+      "zh": "Lenny Rachitsky (01:18:15)：\n开玩笑的。"
+    },
+    {
+      "en": "Chip Huyen (01:18:17):\nYeah. Yeah, so you do a podcast, it's like, okay, what kind things that the users could find engaging, right? And I find this a little bit and a lot of companies you have launch a product, you have a narrative coming out and say, okay, how do we position this product in a way that users would want? So I feel like I have done technical writing for a while and I felt like I had some experience trying to predict what engineers would want to hear or care about. But then I don't have any experience like this, completely different type of audience. So that's what I want to, creative writing, writing a story. And that's why I was doing a lot of research [inaudible 01:18:55]. I mean, doing research [inaudible 01:18:56] enjoyed a lot, watching a lot of dramas. I just see what people like. So one thing that I care about is, I think I learned what emotional journey was from a editor.",
+      "zh": "Chip Huyen (01:18:17)：\n对，对。你做播客的时候也会想：什么样的内容用户会觉得有意思，对吧？我发现这有点像很多公司发布产品时要配一套叙事：我们该怎么定位这个产品，才能让用户想要它？我做技术写作有一段时间了，觉得自己积累了一些经验，能预判工程师想听什么、在乎什么。但面对完全不同类型的读者，我就毫无经验了。这就是我想做创意写作、想写故事的原因。所以我做了大量调研 [听不清 01:18:55]。我是说，做调研 [听不清 01:18:56] 的过程我很享受，看了很多剧，就是想看看人们喜欢什么。有一点我很在意——我从一位编辑那里学到了什么叫\"情绪旅程\"。"
+    },
+    {
+      "en": "(01:19:05):\nSo when we write something we care about how users would feel across a story. We want something in the beginning, we want something, we need to have a hook so that people continue reading. But we also don't want too much of drama because we'll get too tired because you're emotionally exhausted because it's like you're being emotionally manipulated a lot of time. So it gave a emotional journey, maybe have some climax or something more chill, maybe like... And also care about another thing I didn't realize is, for me, for technical writing, you entirely focus on the content, the argument. It's very impersonal. For example, people like ML compilers, doesn't matter if they like the person telling them about compiler or not because it's just objective [inaudible 01:19:56]. But for a novel, people care about character likeability.",
+      "zh": "(01:19:05)：\n写东西的时候，我们会关心读者在整个故事中的感受变化。开头要有钩子，让人愿意继续读下去。但也不能戏剧冲突太密集，否则读者会太累，情绪上被耗干，因为感觉一直被情绪操控。所以要设计一条情绪旅程，有高潮，也有相对平缓的部分。另外还有一点是我之前没意识到的：做技术写作时，你完全聚焦在内容和论证上，非常\"去个人化\"。比如喜欢 ML 编译器的人，并不在乎讲解编译器的那个人讨不讨喜，因为内容是客观的 [听不清 01:19:56]。但小说不一样，读者在乎角色是否讨人喜欢。"
+    },
+    {
+      "en": "(01:20:00):\nSo in the first version of my story, it makes the characters a little bit more, very logical, very rational, and just does everything just very rationally. And then the feedback I got is, I have a very good friend read it and he was like, he's an amazing person, he's a great person. And he was like, \"Chip, I'll be honest, I hate that person.\" So it doesn't matter as a story, it's just like the person is so unlikeable, that's why he doesn't want to continue. So is a second version. It makes that person, the character more likable. How she makes that character more likable is that you put in some vulnerability sometimes it's like okay maybe it's person have setback because sometimes we can relate to it. So in a lot of ways, it's very interesting. A lot of it is about understand the emotional bit, like how the users feel, not just about the story but also about the characters.",
+      "zh": "(01:20:00)：\n我故事的第一版里，角色写得特别讲逻辑、特别理性，做什么事都极其理性。然后我收到的反馈是——我一个很好的朋友读了，他人特别好，真的很不错——他说：\"Chip，说实话，我讨厌这个角色。\"所以故事本身怎么样已经不重要了，就是这个角色太不讨喜，他不想再读下去。于是有了第二版，我把这个角色写得更讨人喜欢。怎么做到的呢？就是给她加入一些脆弱的时刻，比如让她遭遇挫折，因为这样读者才能产生共鸣。所以在很多层面上这都很有意思。很大一部分是在理解情绪层面的东西：读者的感受，不只是对故事的感受，也包括对角色的感受。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:20:50):\nThat is so interesting. Wow. I learned a lot more there than I thought. That was awesome. Really good example. Chip, two final questions. Where can folks find you online, if they want to reach out and maybe work with you or maybe even just share the stuff that you offer if folks want to reach out. And then how can listeners be useful to you?",
+      "zh": "Lenny Rachitsky (01:20:50)：\n太有意思了。哇，我从这个回答里学到的比预想的多得多。太棒了，真是个好例子。Chip，最后两个问题。如果大家想联系你，或者想跟你合作，甚至只是想分享你产出的内容，可以在网上哪里找到你？还有，听众们能怎么帮到你？"
+    },
+    {
+      "en": "Chip Huyen (01:21:08):\nI'm on social media, LinkedIn, Twitter. I don't post a lot, but I keep telling myself that I should do more because I kind of like the conversation with readers. So I'm actually about to I start a Substack. So I have a placeholder for Substack right now and I'm thinking of doing it for more system thinking because I think it's a very interesting skill. I'm also thinking of doing a YouTube channel on book reviews and basically books than help you think better. So I think it's the first book I'm a review is probably like this book because it's my favorite book growing up and I've been keep on reading it. So yeah, so how can you be helpful? Send me books that you like, books that help you have changed the way you think or change you the way you do anything. So I would appreciate it.",
+      "zh": "Chip Huyen (01:21:08)：\n我在社交媒体上，LinkedIn、Twitter 都有。我发得不多，但我一直告诉自己应该多发一点，因为我挺喜欢和读者交流的。我其实马上要开一个 Substack，现在已经占好了位置，打算写更多关于系统性思考（system thinking）的内容，因为我觉得这是一项非常有意思的能力。我还想做一个 YouTube 频道做书评，主要评那些能帮你更好地思考的书。第一本要评的可能就是这本，因为它是我从小到大最喜欢的书，我一直在反复读。所以，大家能怎么帮我呢？给我推荐你喜欢的书，那些改变了你思考方式、或者改变了你做事方式的书。我会非常感激。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:22:00):\nAmazing. I'm excited to read that book.",
+      "zh": "Lenny Rachitsky (01:22:00)：\n太好了。我很期待读那本书。"
+    },
+    {
+      "en": "Chip Huyen (01:22:02):\nMm-hmm.",
+      "zh": "Chip Huyen (01:22:02)：\n嗯嗯。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:22:03):\nChip, thank you so much for being here.",
+      "zh": "Lenny Rachitsky (01:22:03)：\nChip，非常感谢你来参加节目。"
+    },
+    {
+      "en": "Chip Huyen (01:22:05):\nThank you so much, Lenny, for having me.",
+      "zh": "Chip Huyen (01:22:05)：\n非常感谢你邀请我，Lenny。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:22:07):\nBye everyone. Thank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com. See you in the next episode.",
+      "zh": "Lenny Rachitsky (01:22:07)：\n各位再见。非常感谢收听。如果你觉得这期内容有价值，可以在 Apple Podcasts、Spotify 或你常用的播客应用上订阅本节目。也请考虑给我们打分或留下评论，这能帮助更多听众发现这个播客。你可以在 lennyspodcast.com 找到所有往期节目，或了解更多关于本节目的信息。下期再见。"
+    }
+  ]
+}

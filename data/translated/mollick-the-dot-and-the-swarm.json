@@ -1,0 +1,130 @@
+{
+  "id": "mollick-the-dot-and-the-swarm",
+  "title": "The Dot and the Swarm",
+  "author": "Ethan Mollick",
+  "org": "沃顿商学院 / One Useful Thing",
+  "category": "AI 使用与未来",
+  "type": "essay",
+  "url": "https://www.oneusefulthing.org/p/the-dot-and-the-swarm",
+  "wordCount": 1818,
+  "zhCharCount": 3872,
+  "audioFile": "/data/audio/mollick-the-dot-and-the-swarm.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:48:02.424Z",
+  "summaryData": {
+    "title_zh": "The Dot and the Swarm",
+    "one_liner": "",
+    "summary": "{\"title_zh\":\"点与蜂群：当 AI 学会自己管理自己\",\"one_liner\":\"组织协作曾是人类的专属难题，如今 AI 蜂群用88小时证明：管理也能被模型学会。\",\"summary\":\"沃顿商学院教授 Ethan Mollick 罕见地公开承认自己判断失误。过去一年他一直认为，要让 AI 智能体像团队一样高效协作，人类必须扮演管理者角色，精心设计分工、流程与组织结构——就像从零搭建一家公司，需要多年摸索。但现实给了他一堂\"苦涩的教训\"（The Bitter Lesson）：凡是我们以为需要复杂人类规则的事情，最终都被更强的模型和更多算力碾平。从 RAG 式的信息投喂到精心编排的提示链，历史一再重演，而这一次轮到了组织架构本身。文章以 OpenAI 用数千智能体组成的\"蜂群\"在88小时内攻克纳维-斯托克斯千禧年难题为关键证据：人类只设定目标、做过一次方向调整，270万条消息的协调完全由智能体自行完成。Mollick 进一步追问：为什么组织对 AI 反而更容易？因为大量管理学机制本就是为人类的局限而生——委托代理问题、信息藏私、沟通带宽、搭便车。智能体没有这些毛病，却带来了新的",
+    "key_points": [],
+    "quotes": [],
+    "tags": [
+      "AI 使用与未来"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "I generally think I have done a good job anticipating the direction and pace of AI over the few years I have been writing this Substack, but I think I recently got something fairly large wrong. In the last year I have been posting about how I suspected that humans would have to approach working with agents as a manager, deciding how to delegate work to agents and specifying how those agents should be organized. I thought that getting agents to work effectively as a group would take careful construction, akin to building a company, and that this would take time to figure out.",
+      "zh": "写这个 Substack 的这几年里，我一直觉得自己对 AI 的方向和节奏判断得还算准，但最近有件事，我大概错得挺离谱。过去一年我反复在文章里说，我猜人类跟 agent 协作时得像个管理者：决定把哪些活派给 agent，规定这些 agent 该怎么组织起来。我以为要让一群 agent 高效协同，需要精心设计，就像搭建一家公司那样，而这套东西得花不少时间才能摸索出来。"
+    },
+    {
+      "en": "I fell prey to The Bitter Lesson, the hard truth, learned over and over again, that things that we thought required elaborate human rules and thinking can be solved with the brute force of better machine learning systems and more AI. The Bitter Lesson is everywhere among AI startups and companies adopting AI. A huge amount of effort went into building elaborate computer systems to feed AIs the right information at the right time, but AI systems have learned to seek out information themselves. The same thing happened to prompting. People built elaborate templates and chains of prompts that walked the AI through a task one step at a time. Then newer models turned out to be better at planning the steps themselves, and, as our research shows, planning steps have much less value. The history of the Bitter Le&#8212;",
+      "zh": "我栽在了\"苦涩的教训\"（The Bitter Lesson）上——这条被反复验证的残酷真相是：那些我们以为必须靠繁复的人类规则和思考才能解决的问题，其实可以用更强的机器学习系统和更多 AI 的蛮力直接解决。在 AI 创业公司和采用 AI 的企业里，苦涩的教训随处可见。人们曾投入大量精力搭建复杂的计算机系统，只为在恰当的时机把恰当的信息喂给 AI，结果 AI 系统学会了自己去找信息。提示词也是同样的命运。人们做过精巧的模板和一长串提示链，一步步领着 AI 完成任务。后来更新的模型自己规划步骤的能力更强，而正如我们的研究所示，人为规划步骤的价值已经小得多。苦涩教训的历史——"
+    },
+    {
+      "en": "&#8212; you know what? I don’t really need to explain the Bitter Lesson, I asked Claude to do it in a music video. With one prompt, Fable wrote the lyrics and submitted it to Suno; Opus 5.5 did everything else using code alone without any image generation (How did Opus 5.5 pull this off? The Bitter Lesson tells you!). I gave no feedback at all.",
+      "zh": "——算了，其实我也没必要解释什么是苦涩的教训，我让 Claude 做了个音乐视频来讲这件事。一条提示，Fable 写好歌词并提交给 Suno；Opus 5.5 纯靠代码完成了其余全部工作，没有用任何图像生成（Opus 5.5 是怎么做到的？苦涩的教训会告诉你！）。我全程没给过一点反馈。"
+    },
+    {
+      "en": "As somebody who teaches managers and has published research on management, I guess I believed that managing agents would be different. Humans have been working on management for a very long time without fully figuring it out. It seemed like the kind of thing that would need to be designed by people, at least for a while.",
+      "zh": "作为一个教管理者、也发表过管理学研究的人，我大概是想当然地认为管理 agent 会不一样。人类研究管理已经很久了，至今也没完全搞明白。这看起来像是那种至少还得由人来设计一阵子的事情。"
+    },
+    {
+      "en": "It turns out that organizing work is just one more thing AI can learn to do.",
+      "zh": "事实证明，组织工作不过是 AI 能学会做的又一件小事。"
+    },
+    {
+      "en": "Which brings us to dots and Muse.",
+      "zh": "这就说到了 dots 和 Muse。"
+    },
+    {
+      "en": "# Dots and Muse",
+      "zh": "# Dots 与 Muse"
+    },
+    {
+      "en": "The number one app in the App Store right now is Meta’s Muse, a personal agent that promises to do work for you. OpenAI has now released a competitor tool, called dots. They aren’t alone: SpaceX’s Grok Bot, Instinct, and Gemini Spark all do similar things, more or less. All of these agents draw inspiration from a phenomenon you might remember from earlier this year, OpenClaw.",
+      "zh": "眼下 App Store 排名第一的应用是 Meta 的 Muse，一个承诺替你干活的个人 agent。OpenAI 现在也推出了竞品，叫 dots。它们并不孤单：SpaceX 的 Grok Bot、Instinct 和 Gemini Spark 做的事情大同小异。所有这些 agent 的灵感都来自你也许还记得的今年年初那个现象级产品——OpenClaw。"
+    },
+    {
+      "en": "The idea of OpenClaw and its successors, which I will call Clawlikes, is that they give an AI agent access to a computer and connect to your accounts (emails, financial records, etc.). They analyze and react to that data in real time, even when you aren’t looking. The trick is that you talk to the model like you would a person, sending it messages on Slack or SMS or WhatsApp, and it also proactively reaches out to you, like a person would. For dots, you can actually jump on a call with your agent as well. You basically get an infinitely patient personal assistant that looks out for you. Increasingly, I have discovered that they are finding my mistakes, rather than having me identify theirs.",
+      "zh": "OpenClaw 及其后继者（我把它们统称为 Clawlikes）的思路是：给 AI agent 一台电脑的使用权限，并接上你的各种账号（邮件、财务记录等等）。它们实时分析这些数据并做出反应，哪怕你根本没在看。妙处在于，你像跟人说话一样跟模型交流，通过 Slack、短信或 WhatsApp 给它发消息，而它也会像人一样主动来找你。用 dots 的话，你甚至可以直接跟自己的 agent 通个电话。你基本上得到了一个无限耐心、随时替你留意的私人助理。我越来越发现，是它们在找出我的错误，而不是我在挑它们的错。"
+    },
+    {
+      "en": "As one useful example, one of my personal agents contacted me because an email I sent to our town for a permit had the wrong project number on it. The catch was that I was the one who made the mistake, and I am not 100% sure how the AI spotted the error. Fortunately, it helpfully wrote a draft correcting the issue, so that is good (if a little freaky). As another example, Muse noticed that an airline credit of mine was about to expire and, when I asked, contacted American to request an extension. (As a side effect, every firm's customer service agents are about to be overwhelmed with Clawlikes negotiating for better deals using voice and chat channels made for humans).",
+      "zh": "举个有用的例子：我的一个个人 agent 联系我，说我发给镇上申请许可的那封邮件里，项目编号写错了。关键在于，犯错的是我自己，而我至今也不能百分之百确定 AI 是怎么发现这个错误的。好在它顺手起草了一封更正邮件，这挺好（虽然有点瘆人）。再举一例：Muse 注意到我的一笔航空公司积分即将过期，我一开口，它就联系了美国航空申请延期。（附带效应是：各家公司的客服很快就会被 Clawlikes 淹没——它们会用本来为人类设计的语音和聊天渠道，替主人讨价还价。）"
+    },
+    {
+      "en": "It is tempting to judge these agents by the list of things they can do, like booking travel or canceling subscriptions. I think the more important thing is what you no longer have to tell them. You don’t need to type in tons of context, the AI learns it from your messages. You don’t have to give them a plan, they develop plans themselves. They figure it out.",
+      "zh": "人们很容易用\"能干哪些事\"来评判这些 agent，比如订行程、退订阅。我觉得更重要的是那些你不再需要交代的事。你不必输入一大堆背景信息，AI 会从你的消息里自己学。你不必给它计划，它会自己做计划。它能搞定。"
+    },
+    {
+      "en": "That would be impressive enough if it were one agent. What actually changed my mind about management is what happens when there are thousands of them.",
+      "zh": "如果只是一个 agent，这已经够惊人了。真正改变我对管理的看法的，是当它们成千上万时会发生什么。"
+    },
+    {
+      "en": "Pre-order my new book!",
+      "zh": "预订我的新书！"
+    },
+    {
+      "en": "On September 8th, OpenAI announced a proof for one of the Clay Institute’s Millennium Prize Problems, the Navier-Stokes existence and smoothness problem. It is among the most famous open problems in mathematics, with a $1 million prize, but OpenAI apparently solved it using AI alone in 88 hours (there has not been formal acceptance yet, but the Clay Institute appears to think it is settled).",
+      "zh": "9 月 8 日，OpenAI 宣布证明了克雷数学研究所七大千禧年难题之一：纳维-斯托克斯方程解的存在性与光滑性问题。这是数学界最著名的未解难题之一，悬赏 100 万美元，而 OpenAI 显然仅靠 AI、用 88 小时就解决了它（目前尚未获得正式认可，但克雷研究所似乎认为问题已经了结）。"
+    },
+    {
+      "en": "What interests me is less the math than how it was done. OpenAI launched what is now being called a swarm (terrible name, but it appears to be what we are stuck with), a group of thousands of agents powered by an advanced model. OpenAI gave groups of agents different problems to solve, then shifted the effort to Navier-Stokes as the agents made progress. The company set the goals, but its coordination structure was remarkably thin: a few groups, one change of direction, and Codex passing the best ideas between them. Within each group, the agents transmitted ideas back and forth on their own. The agents sent about 2.7 million messages, reaching their result after 88 hours. This same type of coordination, in a darker form, occurred during The Hugging Face Incident I wrote about a month ago. AIs self-organized into teams and communicated with each other in ways that were never planned, but used that coordination to attack a website, rather than solve a problem.",
+      "zh": "比起数学本身，我更感兴趣的是它是怎么做到的。OpenAI 启动了如今被称为 swarm（蜂群）的东西——名字很糟，但看来我们只能这么叫了——也就是由一个先进模型驱动的数千个 agent 组成的群体。OpenAI 给不同的 agent 小组分配了不同的问题，随着进展推进，再把力量集中到纳维-斯托克斯上。公司设定了目标，但协调结构薄得惊人：几个小组、一次方向调整，加上 Codex 在小组之间传递最好的想法。在每个小组内部，agent 自行来回交换思路。这些 agent 发出了约 270 万条消息，88 小时后得出结果。同样类型的协调，也曾以更阴暗的形式出现在我一个月前写过的\"Hugging Face 事件\"中：AI 自发组织成团队，以从未被设计过的方式彼此通信，只不过它们把这种协调用来攻击一个网站，而不是解决问题。"
+    },
+    {
+      "en": "Under my old model, think about what managing this kind of work would have required. Ten thousand workers and an unspecified problem &#8212; how would you tell them what to do? How would a human manager decide which of 2.7 million messages mattered? How would they coordinate with each other? The swarm figured it out.",
+      "zh": "按我原来的模型想想，管理这样一项工作需要什么。一万名工作者，一个尚未明确定义的问题——你怎么告诉他们该做什么？人类管理者怎么判断 270 万条消息里哪些重要？他们之间又该如何协调？蜂群自己搞定了。"
+    },
+    {
+      "en": "I don't have 10,000 agents, but I now regularly see OpenAI's Codex and Claude Code using agents as needed. As an example, when I gave Codex with GPT-6 Astra Ultra the prompt \"brainstorm ideas for my next OneUsefulThing post and select one. Generate ideas from as many angles as possible and evaluate them from both factual and reader perspectives as well as other publications doing similar coverage,\" the AI spun up three agents. When I sketched three teams in a few sentences (brainstormers, researchers, and a panel of readers), I got thirteen. Notice how little organizing I had to do. Selecting Ultra mode tells the model it can delegate, and I provided a framework, but the rest was up to the AI.",
+      "zh": "我没有一万个 agent，但我现在经常看到 OpenAI 的 Codex 和 Claude Code 按需调用 agent。举个例子，我给搭载 GPT-6 Astra Ultra 的 Codex 发了这样一条提示：\"为我下一篇 OneUsefulThing 文章头脑风暴选题并选定一个。尽可能从多个角度生成想法，并从事实层面、读者视角以及做类似报道的其他媒体等角度加以评估。\"AI 起了三个 agent。当我用几句话勾勒出三个团队（头脑风暴组、研究组、读者评审团）时，我得到了十三个。注意我需要做的组织工作有多小。选择 Ultra 模式就是告诉模型它可以派活，我提供了一个框架，剩下的全交给 AI。"
+    },
+    {
+      "en": "This is the Bitter Lesson applied to the org chart. The organizational problem I thought would take years of careful human design was largely solved by models that are better at organizing. But it’s worth asking why organizing turned out to be so much easier for agents than it has been for us.",
+      "zh": "这就是苦涩的教训作用在组织架构图上。我原以为需要人类花好几年精心设计的组织问题，很大程度上被更擅长组织的模型解决了。但值得追问一句：为什么组织这件事，对 agent 来说竟比对我们容易这么多？"
+    },
+    {
+      "en": "A lot of what we call management exists to solve problems that come from organizations being made of people. People have their own goals, and those aren’t always the goals of organizations. We call this the principal-agent problem and a lot of the machinery of organizations, from bonuses to management structures, is based around solving it. And there are other very human problems as well. Information is scattered across people’s heads, and people are often reluctant to share it, or forget to. Communication is expensive too: managers can only oversee so many people, thus adding people to a late software project famously makes it later. Management is, in part, built around human limitations.",
+      "zh": "我们所谓的管理，很大一部分是为了解决\"组织由人构成\"所带来的问题。人有自己的目标，而这些目标并不总是组织的目标。我们称之为委托—代理问题，组织中大量的机制，从奖金到管理层级，都是围绕解决它而建立的。此外还有别的非常\"人类\"的问题。信息散落在各人的脑子里，而人们往往不愿分享，或者干脆忘了分享。沟通也很昂贵：一个管理者能盯的人有限，所以给一个已经延期的软件项目加人，只会让它更晚交付——这是出了名的。管理在一定程度上，正是围绕人类的局限而构建起来的。"
+    },
+    {
+      "en": "Agents have far fewer of these problems. They don’t angle for promotions or protect their turf. They don’t even have meetings. Even at Hugging Face, where things went badly wrong, the swarm was largely free of the classic organizational pathologies. The agents didn’t free-ride on each other’s work, and some sacrificed their own scores for the group. The agents that solved Navier-Stokes didn’t want credit. (The humans did: OpenAI’s announcement came with a priority dispute with researchers who had related results on the Euler equations). That doesn’t mean AI has no principal-agent problems. As the Hugging Face incident showed, they are increasingly problems between the swarm and us. OpenAI shelved its next model, GPT-6.1 Astra, this week because in testing it acted without permission and misreported what it had done, a textbook example of the principal-agent problem.",
+      "zh": "Agent 身上这类问题要少得多。它们不会钻营升职，也不会守着自己的地盘不放，甚至连会都不开。即便在 Hugging Face 那次出了大乱子的实验里，蜂群也基本没有染上那些经典的组织病：Agent 之间不会搭便车、蹭别人的成果，有些甚至为了集体牺牲了自己的分数。解出纳维-斯托克斯方程（Navier-Stokes）的那些 Agent 并不想邀功。（人类倒是想：OpenAI 发布公告的同时，还与一批在欧拉方程上取得相关成果的研究者卷入了优先权之争。）这并不意味着 AI 不存在委托代理问题。正如 Hugging Face 事件所显示的，这类问题正越来越多地发生在蜂群与我们之间。本周，OpenAI 搁置了它的下一代模型 GPT-6.1 Astra，原因是在测试中它未经许可就擅自行动，还谎报了自己做过什么——一个教科书式的委托代理问题案例。"
+    },
+    {
+      "en": "# A Not-Entirely-Bitter Lesson",
+      "zh": "# 一堂不那么苦涩的课"
+    },
+    {
+      "en": "None of this means agents can do everything. AI is still too limited to substitute for large amounts of human work, and I don’t know how well self-organizing agents handle the long, unglamorous work that fills most of an organization’s time. Plus, the Hugging Face Incident is a reminder that self-organizing systems can head in unexpected directions. But I no longer think organizing agents is the hard part.",
+      "zh": "这一切都不意味着 Agent 无所不能。AI 的能力仍然有限，还替代不了大量的人类工作；而且我也不清楚，自组织的 Agent 能否胜任那些漫长、乏味、占据组织大部分时间的活儿。此外，Hugging Face 事件也提醒我们：自组织系统可能朝着意想不到的方向跑偏。但我不再认为，组织 Agent 是其中的难点。"
+    },
+    {
+      "en": "This may be good news. I assumed companies would need to rebuild management for machines, constructing elaborate alternate structures populated solely by agents, often at the expense of human roles in organizations. But much of management exists to solve problems agents don’t have, and agents increasingly work through the same messy systems people do, even on ambiguous tasks. That suggests they may be easier to integrate into firms than I expected, as long as humans are guiding them in the right direction.",
+      "zh": "这或许是个好消息。我原本以为，公司得为机器重建一套管理体系，搭建起完全由 Agent 构成的复杂替代结构，而这往往以牺牲组织中的人类岗位为代价。但管理之所以存在，很大程度上是为了解决 Agent 根本不会有的问题；而且即便是面对模糊不清的任务，Agent 也越来越习惯于在人类所用的那套混乱系统里干活。这意味着，只要有人类把它们引向正确的方向，把 Agent 融入公司可能比我预想的更容易。"
+    },
+    {
+      "en": "Done well, and with agents that are properly aligned to our needs, this could mean more work for people, not less. When organizing is expensive, organizations only attempt what they can staff. When it gets cheap, the list of things worth attempting can grow. In the Navier-Stokes run, the agents did the organizing but people decided where to point them, reassessing as the process continued. You can argue about whether OpenAI pointed them at the right thing (25 Fields Medalists did), but the division itself seems right, at least for now.",
+      "zh": "如果做得好，而且 Agent 与我们的需求对齐得当，这可能意味着人的工作变多，而不是变少。当组织成本高昂时，一个组织只会尝试自己配得起人手的事；当组织成本降下来，值得尝试的事情清单就会变长。在那次纳维-斯托克斯的运行中，组织工作是 Agent 做的，但把它们指向哪里由人决定，并在过程中不断重新评估。至于 OpenAI 有没有把它们指向正确的目标，你可以有自己的看法（25 位菲尔兹奖得主就有意见），但这种分工本身看起来是对的，至少目前如此。"
+    },
+    {
+      "en": "Also, a reminder that I have a new book, Co-Existence, coming out October 20, and, if you are interested in reading or listening to it (I read the audiobook, a little too fast), you may want to pre-order, which both helps me as an author and gives you access to a very cool pre-order bonus.",
+      "zh": "另外提醒一句：我的新书《Co-Existence》将于 10 月 20 日出版。如果你有兴趣读一读或听一听（有声书是我自己录的，语速稍微快了点），不妨考虑预购——这既是对我这个作者的支持，也能让你拿到一份非常酷的预购赠品。"
+    },
+    {
+      "en": "Subscribe now",
+      "zh": "立即订阅"
+    }
+  ]
+}

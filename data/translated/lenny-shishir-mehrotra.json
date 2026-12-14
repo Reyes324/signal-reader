@@ -1,0 +1,834 @@
+{
+  "id": "lenny-shishir-mehrotra",
+  "title": "Shishir Mehrotra (Coda CEO / ex-YouTube): Rituals, eigenquestions & product craft",
+  "author": "Shishir Mehrotra × Lenny Rachitsky",
+  "org": "Coda / 前 YouTube",
+  "category": "Figma & 产品设计",
+  "type": "podcast",
+  "url": "https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/shishir-mehrotra/transcript.md",
+  "wordCount": 19089,
+  "zhCharCount": 38938,
+  "audioFile": "/data/audio/lenny-shishir-mehrotra.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:38:14.460Z",
+  "summaryData": {
+    "title_zh": "Coda CEO Shishir Mehrotra：黑蓝双循环、本征问题与伟大团队的仪式",
+    "one_liner": "把增长拆成两条循环，把决策收敛成一个本征问题，把团队文化沉淀为可复用的仪式。",
+    "summary": "这是 Lenny 播客首次破例邀请创始人/CEO——Coda 联合创始人 Shishir Mehrotra（曾在 Google 主导 YouTube 产品、工程与设计六年，此前在微软六年，现任 Spotify 董事）。整场对谈围绕他标志性的「第一性原理式」思维展开：先用一张生态图讲清 Coda 的两条增长循环——Black Loop（创建—分享—再创建，源自 Office/微软）与 Blue Loop（发布到公开画廊，被陌生人发现，源自 YouTube），并由此推导出反行业惯例的 Maker Billing 定价：只对创建者收费，让分享环节「不出现美元符号」。接着他把话题引向 Eigenquestions（本征问题）——找到那个一旦答对就能顺带回答其余问题的关键问题；再谈到他花两年时间向顶级科技领导者采集、即将成书的《伟大团队的仪式》，以及他评估产品人才的方法：背景调查优于面试信号，用「传送机」和「一页仪表盘—砍到四分之一资源—只在一处差异化」的连环追问检验判断力。对产品、增长与组织设计从业者而言，这是一份把增长机制、决策框架与团队习惯打通思考的罕见样本。",
+    "key_points": [
+      "增长要画成图：Black Loop 是「创建—分享—再创建」的协作病毒循环（微软式），Blue Loop 是把文档像网站一样公开发布、由内容反向带来用户（YouTube 式）；Coda 近三分之一用户来自 Blue Loop，他们先遇到的是「怎么开好 offsite」「怎么算 Ticket to Ride 分数」这类具体解法，而非一个空白文档。",
+      "定价服务于循环：所有文档类产品都有查看者、编辑者、创建者三种角色，行业惯例对前两者收费；Coda 只对创建者收费（Maker Billing），因为「我不希望分享对话框里出现美元符号」——正如 YouTube 若按分享对象收费，就没人会分享视频。",
+      "用户分两类：少数「积木型思考者」享受从零搭建的空白画布，多数人其实是「问题解决者」，从痛点出发再选工具；因此横向产品必须靠公开内容与模板承接后者，否则空白界面只会让人望而生畏。",
+      "识人靠信号排序与结构化追问：他把背景调查排在面试信号之上（共事数年 vs. 30 分钟人造场景）；面试题包括「传送机」，以及选一个自己没做过、没竞争过的产品，说明为何喜欢它、设计 CEO 一页仪表盘、做最小可行的 me-too 版本、再把时间与人力砍到四分之一、最后只允许在一处差异化。"
+    ],
+    "quotes": [
+      "我给团队的底线是：分享对话框里不能出现美元符号。每个产品都有属于自己的增长时刻——想想如果 YouTube 要你为分享对象付费，谁还会分享任何东西？",
+      "我通常更看重背景调查而非面试信号。那些人和候选人共事了几年，他们的了解，是你用 30 分钟人造场景永远换不来的。"
+    ],
+    "tags": [
+      "产品增长",
+      "团队仪式",
+      "Coda",
+      "面试与招聘",
+      "第一性原理"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# The rituals of great teams | Shishir Mehrotra, Coda, YouTube, Microsoft",
+      "zh": "# 优秀团队的仪式 | Shishir Mehrotra，Coda、YouTube、微软"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 访谈逐字稿"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:00):\nI generally value the reference check over interview signals. If I had to stack rank in interviews, what is the best signal? The reference check is the top of the list. Those people, they worked with this person sometimes for years, their knowledge, what you're going to get out of 30 minutes of artificial scenarios it's just like never going to compare what a good reference check will give you.",
+      "zh": "Lenny Rachitsky (00:00:00):\n总体来说，我更看重背景调查（reference check），而不是面试中的信号。如果非要给面试环节排个序，哪个信号最有价值？背景调查排在第一位。那些人和这个人共事过，有时长达数年，他们了解的东西，跟你从三十分钟的人为设定场景里能挖出来的东西，根本没法比——一次好的背景调查给你的信息，是面试永远比不上的。"
+    },
+    {
+      "en": "(00:00:25):\nShishir Mehrotra is the co-founder and CEO of Coda. Before starting Coda Shishir led the YouTube product engineering and design teams at Google, where he spent over six years. Before that, he spent six years at Microsoft. He's also on the board of Spotify. As you'll hear in this episode, Shishir is an incredibly deep and very first principles thinker on all kinds of topics. And in this episode we cover growth strategy, specifically a framework that he calls Blue Loops and Black Loops.",
+      "zh": "(00:00:25):\nShishir Mehrotra 是 Coda 的联合创始人兼 CEO。在创办 Coda 之前，Shishir 在 Google 领导 YouTube 的产品、工程和设计团队，在那里待了六年多。再往前，他在微软工作了六年。他还是 Spotify 的董事会成员。你会在这期节目里听到，Shishir 对各种话题的思考都极其深入，而且非常遵循第一性原理。这期我们聊到了增长策略，具体来说是他称之为\"蓝色循环（Blue Loops）与黑色循环（Black Loops）\"的一套框架。"
+    },
+    {
+      "en": "(00:00:51):\nWe talk about the rituals of great teams, something that Shishir has been passionate about and has been collecting from all of the best leaders in tech for the past two years, and which will soon turn into a book. We talk about Eigenquestions, which is not a German game show. He shares how he evaluates product talent and gives some really great advice on doing reference checks. We go into so many other topics, this is the longest episode that I've recorded yet, and you'll see why. Shishir is so full of wisdom and we could have kept going for at least another hour. And so with that, I bring you Shishir Mehrotra. Hey Casey Winters, what do you love about Coda?",
+      "zh": "(00:00:51):\n我们聊了优秀团队的仪式——这是 Shishir 一直热衷的事，过去两年他从科技圈最优秀的一批领导者那里不断收集，很快还会写成一本书。我们聊了 Eigenquestions（本征问题），这可不是什么德国电视竞猜节目。他分享了自己如何评估产品人才，还给出了几条关于做背景调查的绝佳建议。我们还聊了很多别的话题——这是我至今录制过的最长一期节目，听完你就明白为什么了。Shishir 满脑子都是洞见，我们本来至少还能再聊一个小时。那么接下来，就请出 Shishir Mehrotra。嘿 Casey Winters，你喜欢 Coda 的哪一点？"
+    },
+    {
+      "en": "Casey (00:01:29):\nCoda is a company that's actually near and dear to my heart because I got to work on their launch when I was at Greylock. But in terms of what I love about it, I love loops and Coda has some of the coolest and most useful content loops I've seen. How the loop works is someone can create a coda and share it publicly for the world. This can be how you create OKRs, run annual planning, build your roadmap, whatever. Every one of those codas can then be easily copied and adapted to your organization without knowing who originally even wrote it. So they're embedding the sharing of best practices of scaling companies into their core product and growth loops, which is something I'm personally passionate about.",
+      "zh": "Casey (00:01:29):\nCoda 这家公司对我来说其实有着特殊的感情，因为我在 Greylock 的时候参与过他们的产品发布。至于我喜欢它什么——我喜欢\"循环（loops）\"，而 Coda 拥有我见过的最酷、最实用的一批内容循环。这个循环是这样运转的：有人创建一份 Coda 文档，然后公开分享给全世界。内容可以是你怎么制定 OKR、怎么做年度规划、怎么搭建路线图，什么都行。每一份这样的 Coda 文档都能被轻松复制、改造成适合你自己组织的版本，你甚至不需要知道最初是谁写的。所以他们把\"扩张期公司最佳实践的分享\"这件事，嵌进了自己的核心产品和增长循环里——而这正是我个人特别热衷的方向。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:02:05):\nI actually use Coda myself every day. It's the center of my writing and podcasting operation. I use it for first drafts to organize my content calendar, to plan each podcast episode on so many more things. Coda is giving listeners this podcast, $1,000 in free credit off their first statement. Just go to coda.io/lenny. That's coda.io/lenny. Hey Ashley, head of marketing and flat file. How many B2B SaaS companies would you estimate need to import CSV files from their customers?",
+      "zh": "Lenny Rachitsky (00:02:05):\n我自己每天都在用 Coda。它是我写作和播客工作的中枢。我用它写初稿、整理内容日历、规划每一期播客，还有许许多多别的事。Coda 给本播客的听众提供了 1,000 美元的免费额度，可用于抵扣首张账单。只要访问 coda.io/lenny 就行。也就是 coda.io/lenny。嘿 Ashley，Flatfile 的市场负责人。你估计有多少 B2B SaaS 公司需要从客户那里导入 CSV 文件？"
+    },
+    {
+      "en": "Ashley (00:02:38):\nAt least 40%.",
+      "zh": "Ashley (00:02:38):\n至少 40%。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:02:40):\nAnd how many of them screw that up and what happens when they do?",
+      "zh": "Lenny Rachitsky (00:02:40):\n其中有多少家把这件事搞砸了？搞砸之后会发生什么？"
+    },
+    {
+      "en": "Ashley (00:02:43):\nWell based on our data, about a third of people will consider switching to another company after just one bad experience during onboarding. So if your CSV importer doesn't work right, which is super common considering customer files are chock-full of unexpected and formatting, they'll leave.",
+      "zh": "Ashley (00:02:43):\n根据我们的数据，大约三分之一的人只要在 onboarding（新用户上手）过程中有一次糟糕体验，就会考虑换用别家的产品。所以如果你的 CSV 导入器不好用——考虑到客户文件里塞满了各种意料之外的内容和格式问题，这种情况极其常见——他们就会流失。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:03:02):\nI am 0% surprised to hear that. I've consistently seen that improving onboarding is one of the highest leverage opportunities for both signup conversion and increasing long-term retention. Getting people to your aha moment more quickly and reliably is so incredibly important.",
+      "zh": "Lenny Rachitsky (00:03:02):\n听到这个我一点都不意外（0% 意外）。我一直观察到，改善 onboarding 是杠杆率最高的机会之一，既能提升注册转化，也能提高长期留存。让用户更快、更稳定地抵达他们的\"啊哈时刻\"，实在太重要了。"
+    },
+    {
+      "en": "Ashley (00:03:17):\nTotally. It's incredible to see how our customers like Square, Spotify and Zuora are able to grow their businesses on top of flat file. It's because flawless data onboarding acts like a catalyst to get them and their customers where they need to go faster.",
+      "zh": "Ashley (00:03:17):\n完全同意。看到 Square、Spotify、Zuora 这些客户能借助 Flatfile 把业务做大，真的很了不起。原因就在于， flawless 的数据导入就像一剂催化剂，让他们和他们的客户更快抵达目的地。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:03:34):\nIf you'd like to learn more or get started, check out Flatfile at flatfile.com/lenny. Shishir, welcome to the podcast.",
+      "zh": "Lenny Rachitsky (00:03:34):\n如果你想了解更多或者开始试用，可以访问 flatfile.com/lenny 看看 Flatfile。Shishir，欢迎来到播客。"
+    },
+    {
+      "en": "Shishir Mehrotra (00:03:48):\nThank you for having me.",
+      "zh": "Shishir Mehrotra (00:03:48):\n谢谢你邀请我。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:03:49):\nI don't think I've actually shared this with you, but you're actually the very first CEO that I've had on this podcast. I actually have a rule of no founders or CEOs on the podcast, at least at this point. And you're the first person that I've let break this rule. And so how does that feel?",
+      "zh": "Lenny Rachitsky (00:03:49):\n我好像还没跟你说过这件事：你其实是我这档播客请来的第一位 CEO。我有一条规矩，不上创始人或 CEO——至少目前是这样。而你是第一个被我破例放进来的人。感觉如何？"
+    },
+    {
+      "en": "Shishir Mehrotra (00:04:04):\nI've always been a rule breaker.",
+      "zh": "Shishir Mehrotra (00:04:04):\n我一向都是打破规矩的人。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:04:08):\nPerfect. So bio for listeners just briefly. So you're the founder and CEO of Coda. You spend six years at Google where you're a VP of product and engineering for YouTube, basically leading the YouTube product team. Spent six years at Microsoft, you're on Spotify as board of directors, you're also a prolific online writer. And that leads to my first question, which is I hear that at Coda there's a contest internally for people who actually... So maybe a little context, you encourage people to write a lot of stuff externally within Coda. You want people to be writing and you have this contest of who gets the most views and likes of people internally. And so is that true and who's winning?",
+      "zh": "Lenny Rachitsky (00:04:08):\n完美。先给听众简单介绍一下你的履历。你是 Coda 的创始人兼 CEO。你在 Google 待了六年，担任 YouTube 的产品与工程 VP，基本上就是带 YouTube 的产品团队。在微软待过六年，还是 Spotify 的董事会成员，同时也是一位高产的网络写作者。这就引出了我的第一个问题：我听说 Coda 内部有个比赛，是给那些真的……先补充点背景吧，你鼓励大家在 Coda 里写大量对外发布的内容。你希望大家都动笔写，然后你们搞了个比赛，看谁在内部拿到的浏览量和点赞最多。这是真的吗？现在谁领先？"
+    },
+    {
+      "en": "Shishir Mehrotra (00:04:47):\nBy the way, yes, it's true. We did a similar thing at YouTube and YouTube creators. I mean obviously kicked our butts, but we made a good way to make sure we understood our tools and learned how it worked. And I think for a while at YouTube I had one of the top videos, it was a really cute video of my daughter taking everybody's orders when she was like three or four years old.",
+      "zh": "Shishir Mehrotra (00:04:47):\n顺便说一句，是真的。我们在 YouTube 也搞过类似的事，跟 YouTube 创作者比。显然他们把我们打得落花流水，但这是个很好的办法，能确保我们真正搞懂自己的工具、摸清它是怎么运作的。我记得有一段时间，我在 YouTube 上还有个视频排在前列——那是我女儿三四岁时给每个人点单的一段特别可爱的视频。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:05:11):\nThat's not fair.",
+      "zh": "Lenny Rachitsky (00:05:11):\n这不公平。"
+    },
+    {
+      "en": "Shishir Mehrotra (00:05:12):\nYeah, super cute kid is an easy trick for YouTube, but I get to learn all the tools and so on here, the equivalent at Coda is you can publish Coda Docs, they show up in the gallery coda.com/gallery, you can see lots of them. And at this point, thousands of docs when published from lots of different people, it gets millions of views. And like at YouTube, the most popular ones are not ours, but it is sometimes helpful for us to make sure that we understand how the whole system works in order to do it. So I think that the current winning doc at Coda is one in a pretty deep niche. It's from a guy named Kenny Wong on our data team, and it's an orange theory workout doc. So it turns that orange theory has this deep subculture that they all hang out together on Reddit and so on. And this doc just took off as... I don't really understand the doc, I'm not in that subculture, but it's similar to YouTube in some ways. It's like the niches are actually much bigger than people think.",
+      "zh": "Shishir Mehrotra (00:05:12):\n是啊，有个超萌的小孩在 YouTube 上就是个作弊神器。但我因此把所有工具都摸了一遍。在 Coda 这边对应的做法是，你可以发布 Coda 文档，它们会出现在展示库里，coda.com/gallery，你能看到很多。到现在已经有来自各种各样的人发布的数千份文档，累计浏览量数百万。跟 YouTube 一样，最受欢迎的并不是我们自己做的，但为了搞清楚整个系统是怎么运转的，自己动手做一遍有时确实很有帮助。我想目前 Coda 上排名第一的文档，属于一个相当小众的领域。作者是我们数据团队一个叫 Kenny Wong 的人，是一份 Orangetheory 健身训练文档。原来 Orangetheory 有一个很深的亚文化圈子，他们都在 Reddit 之类的地方扎堆。这份文档一下就火了……我其实看不太懂那份文档，我不在那个圈子里，但这在某些方面很像 YouTube：那些细分领域的体量，其实远比人们以为的要大。"
+    },
+    {
+      "en": "(00:06:17):\nOf the ones that are more work related, I think Lane Stock on two-way writeup still outranks all of mine, but I have a couple of good ones on there too. And I would say this competition exists in my family too. I don't usually even win with that in my own family, my older daughter, Annika, who also had that great video on YouTube has two docs that do really well. One is Family Quarantine Olympics, which is a thing she put together at the beginning of COVID, like a fun game for families to play. And the other one is a score tracker for a game called Ticket to Ride, which I don't know if you've ever played the game, but it's...",
+      "zh": "(00:06:17):\n在偏工作类的文档里，我想 Lane Stock 那份讲双向 writeup（双向书面沟通）的文档，排名仍然高于我所有的作品，不过我也有几份不错的在上面。而且我得说，这种比赛在我家里也存在。我通常连在自己家里都赢不了——我大女儿 Annika，就是 YouTube 上那个可爱视频的主角，她有两份文档表现特别好。一份是《家庭隔离奥运会》（Family Quarantine Olympics），是她在疫情刚开始时攒出来的，一个供家庭一起玩的趣味游戏。另一份是一款叫《Ticket to Ride》（铁路之旅）的桌游计分器，不知道你玩过没有，但它……"
+    },
+    {
+      "en": "Lenny Rachitsky (00:06:51):\nHeard of it.",
+      "zh": "Lenny Rachitsky (00:06:51):\n听说过。"
+    },
+    {
+      "en": "Shishir Mehrotra (00:06:51):\nIt's about the most complicated scoring system on the planet because you play the whole game and you spend 10 minutes scoring it. And she built this whole scoring calculator and that turns out to be super popular too. Anyway, but my docs do okay. But yeah, the interesting variety of what people end up doing.",
+      "zh": "Shishir Mehrotra (00:06:51):\n它大概是地球上最复杂的计分系统了，因为你玩完整局游戏，还得花十分钟算分。她做了一整套计分计算器，结果也超级受欢迎。总之，我的文档表现还行。不过大家最后做出来的东西五花八门，这一点挺有意思。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:07:07):\nI love that. Which of your docs has been the most successful? Hopefully we end up talking about it.",
+      "zh": "Lenny Rachitsky (00:07:07):\n我很喜欢这个。你自己的哪份文档最成功？希望我们后面能聊到它。"
+    },
+    {
+      "en": "Shishir Mehrotra (00:07:12):\nI think it goes back and forth between two docs I've written one called Eigenquestions, which I think you intend to talk about, so we will get back to that.",
+      "zh": "Shishir Mehrotra (00:07:12):\n我想是在我写的两份文档之间来回轮换。一份叫《Eigenquestions》（本征问题），我记得你打算聊这个，所以我们稍后再回到它。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:07:20):\nYeah, absolutely.",
+      "zh": "Lenny Rachitsky (00:07:20):\n对，一定会聊。"
+    },
+    {
+      "en": "Shishir Mehrotra (00:07:21):\nAnd the other one is one I wrote a while back called Four Mitzvot Bundling. That's all about how subscriptions work and it's how I ended up on the board of Spotify with Daniel and I geeking out on bundling theory, which is a super weird hobby, but I have normal hobbies too. But I liked it. I like to explore bundling as a fun hobby and people enjoy that doc as well.",
+      "zh": "Shishir Mehrotra (00:07:21):\n另一份是我早些时候写的，叫《Four Mitzvot Bundling》（捆绑的四条诫律）。整篇讲的是订阅制怎么运作，也正是因为我跟 Daniel 一起沉迷于捆绑理论——这是个特别古怪的爱好，不过我也有正常的爱好——我才最终进了 Spotify 的董事会。但我挺喜欢的。我喜欢把研究捆绑当作一种有趣的消遣，大家也很喜欢那份文档。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:07:41):\nYeah, you've shared a lot of good thoughts on that and we're not going to cover that because covered that in depth in many places. But just to clarify, did you write that doc and then led you to being on the board of Spotify or is that after the fact?",
+      "zh": "Lenny Rachitsky (00:07:41):\n是的，你在这方面分享过很多好想法，我们就不展开聊了，因为你在很多地方都深入讲过。不过我想确认一下：是你先写了那篇文档，然后才因此进了 Spotify 董事会，还是反过来？"
+    },
+    {
+      "en": "Shishir Mehrotra (00:07:52):\nThe conversation led to... It was a napkin sketch at YouTube that turned into a really fun lunch I had with Daniel, Daniel at the Spotify founder and CEO. And then he encouraged me to write it down. And for me, you write prolifically and writing for me is actually surprisingly hard. I feel like I have to think about it.",
+      "zh": "Shishir Mehrotra (00:07:52):\n是那次对话引出来的……最早只是我在 YouTube 时随手画在餐巾纸上的草图，后来变成了我和 Daniel——Spotify 的创始人兼 CEO——一顿特别有意思的午餐。之后他鼓励我把它写下来。对你来说写作是信手拈来、产量很高，但对我来说其实出乎意料地难。我总觉得得先想清楚。"
+    },
+    {
+      "en": "(00:08:22):\nYou make it seem really easy. For me he's like, \"Could you write that down?\" It's like, \"Great. Now I'm going to take a year to write this thing down.\" Because you think through each part of it and you kind of come up with the right framing. I have a little review process I use for my docs that allows other people to help me make it better, which is always really helpful. But yeah, so that's how that started. So it got written down after. Yeah.",
+      "zh": "(00:08:22):\n你却让这件事看起来毫不费力。他当时说：\"你能把这个写下来吗？\"我心里想的是：\"太好了，接下来我得花一年时间才能把这东西写出来。\"因为你得把每个部分都想透，慢慢找到合适的框架。我给自己的文档设了一套小小的评审流程，让别人帮我把它改得更好，这总是很有帮助。总之，事情就是这么开始的。所以文档是后来才写的。对。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:08:47):\nSo we were talking about writing and content and things like that, and that's a really good segue to the first thing I wanted to talk about, which is Black Loops and Blue Loops, which to folks that haven't heard this before might sound like some ultimate fighting nightmare scenario, but it's something that is really important to you and Coda. And so to set it up, can you just talk about what Black Loops and Blue Loops are?",
+      "zh": "Lenny Rachitsky (00:08:47):\n我们刚才在聊写作和内容之类的话题，这正好可以引出我想聊的第一件事：Black Loop 和 Blue Loop（黑环与蓝环）。没听过这个说法的人，可能会以为是什么终极格斗的噩梦场景，但它对你和 Coda 来说其实非常重要。先做个铺垫吧，你能讲讲 Black Loop 和 Blue Loop 到底是什么吗？"
+    },
+    {
+      "en": "Shishir Mehrotra (00:09:08):\nYeah, and it's probably worth mentioning. I think a lot of businesses have a diagram that describes their ecosystem and how it works. Sometimes it happens a little later in a company's journey. For us, we're probably three or four years in before Matt Hudson's runs our data finance teams here. He came up with this diagram and it really stuck for people. But I highly encourage drawing a diagram like this for your business. I'll flash it up on screen for a second and I'll describe it, but this is what the diagram looks like, black loop, blue loop, and it's basically the two different ways that our product spreads. The Black Loop is someone comes in, they make a doc, they share with a group of people, some subset of the people turn around and make another doc, and the process repeats itself over and over again.",
+      "zh": "Shishir Mehrotra (00:09:08):\n好，有件事值得一提：我觉得很多公司都会有一张图，用来描述自己的生态系统以及它是怎么运转的。有时候这张图出现得比较晚，是在公司发展了一段时间之后。对我们来说，大概是成立三四年后，Matt Hudson——他现在负责我们的数据和财务团队——画出了这张图，而且它在大家心里真正扎下了根。我非常建议你也为自己的业务画一张这样的图。我先把它放到屏幕上停一会儿，边看边讲。这就是那张图的样子：black loop、blue loop，本质上是我们产品扩散的两条不同路径。Black Loop 是这样：有人进来，创建一篇文档，分享给一群人，其中一部分人回过头来又创建了另一篇文档，这个过程一遍遍重复。"
+    },
+    {
+      "en": "(00:09:53):\nThe blue loop is someone comes in, makes a doc, and instead of sharing it with a team or with the collaborators, they publish it to the world. And in that process expose it to, they can choose how it should appear. What publishing in Coda is a lot like building a website. So you pick a URL, you tell us whether or not Google should be able to find it show up in the gallery and so on. And what ends up happening from that is they turn into broad promotion of Coda, but really it's about that person what they're trying to get done. And I'll stop sharing so I can talk a little about the dynamics. So I sometimes refer to them as the Microsoft Loop and the YouTube Loop because those are two inspirations for it. The Black Loop feels a lot like how documents naturally spread.",
+      "zh": "(00:09:53):\nBlue Loop 则是：有人进来，创建一篇文档，但不是分享给团队或协作者，而是发布给全世界。在这个过程中，它可以被更多人看到，而且发布者能自己决定它以什么形式呈现。在 Coda 里发布内容，很像建一个网站：你选一个 URL，告诉我们 Google 能不能搜到它、要不要出现在 gallery（模板库）里，等等。这样做的结果是，它变成了对 Coda 的广泛传播，但真正的核心其实是那个人自己想做成什么事。我先停止共享屏幕，好讲讲背后的机制。我有时把它们叫做 Microsoft Loop 和 YouTube Loop，因为这两个正是灵感来源。Black Loop 很像文档天然扩散的方式。"
+    },
+    {
+      "en": "(00:10:36):\nThe viral actions of a document platform are shared, create, share, create. It happens over and over and over again. The best way you learn about Office or Google Docs or so on is somebody shares one with you and you're like, \"Oh, that's pretty cool. I bet I could create one.\" And that loop can happen very, very quickly and it really drives for us a lot of how we think about how we work mostly within companies and teams, but sometimes across them as well. And so for an example, it led to our pricing model. So our pricing model is a little different than most companies in the space that we do a thing called Maker Billing. So basically all document products, all products with the document metaphor have three personas, people who can see things, people who can change things, and people who can create new things.",
+      "zh": "(00:10:36):\n文档平台的病毒式动作就是：分享、创建、分享、创建，一遍又一遍地循环。你了解 Office 或 Google Docs 这类产品，最常见的方式就是有人分享了一份给你，你心想：\"哦，挺酷的，我应该也能做一份。\"这个循环可以转得非常非常快，它在很大程度上决定了我们思考工作的方式——主要是在公司和团队内部，有时也跨公司、跨团队。举个例子，它直接影响了我们的定价模式。我们的定价和这个领域大多数公司有点不一样，我们采用一种叫 Maker Billing（按创建者计费）的做法。基本上所有文档类产品、所有以\"文档\"为隐喻的产品，都有三种角色：能查看内容的人、能修改内容的人，以及能创建新内容的人。"
+    },
+    {
+      "en": "(00:11:18):\nBasically everybody charges for the top two. They charge for editors and makers. If you can make changes then you have to pay. And that's like every document product you can think of, including ones do drawing or so on. They all do the same thing. And we decided that we're only going to chart for people when they make a document. So you think about it, you get a Coda doc, you only need one If you are using any of our paid features, you only need one paid license for doing it. And the reason we do that in terms of that diagram is I wanted no friction on the share edge. I mean the share edge for us is like that's the moment of, \"Hey look, I'm doing this thing, it's so cool.\" And that's the moment where the line I gave to the team is I want no dollar signs in the share dial going into that, every product has its moment of how he's for growth.",
+      "zh": "(00:11:18):\n基本上所有人都对前两类收费——对编辑者和创建者收费。只要你能改动内容，就得付钱。你能想到的每一款文档产品都是这样，包括画图类的工具，做法都一样。而我们决定，只在用户创建文档时才收费。你可以想一想：你拿到一份 Coda 文档，如果要用到我们的任何付费功能，只需要一个付费席位就够了。之所以这么做，回到那张图上，是因为我希望\"分享\"这条边上没有任何摩擦。对我们来说，分享这条边就是那个时刻——\"嘿你看，我在做这个东西，太酷了。\"我给团队定的那句话是：我不希望分享这个环节里出现任何美元符号。每款产品都有属于自己的增长关键时刻。"
+    },
+    {
+      "en": "(00:12:04):\nAnd going back to YouTube, imagine you had to pay for people you shared with. Nobody would ever share anything. But that's how basically every productivity product works is the moment they charge you is when you share with somebody. The Blue Loop, I often call the YouTube loop because the emotions of publishing a doc are incredibly close to that of publishing a YouTube video. And people have all sorts of reasons why they do it. I mean sometimes people do it, there are people who do it for money, but a lot of people do it for exposure, for brand building. They just want to get an idea out in the world. They want to get feedback. Some people do it for fun, some people do it as a charitable contribution. There's lots of reasons why people do it, but the net effect of what happens is for YouTube, the vast majority of how people found out about YouTube was through a video that was shared with them.",
+      "zh": "(00:12:04):\n再回到 YouTube：想象一下，如果你分享给别人还得为此付费，那就没人会分享任何东西了。可基本上所有生产力产品都是这么运作的——它们向你收费的时刻，恰恰就是你分享给别人的时刻。Blue Loop 我常叫它 YouTube Loop，因为发布一篇文档时的情绪，和发布一条 YouTube 视频极其接近。人们发布的理由五花八门：确实有人是为了赚钱，但很多人是为了曝光、为了建立个人品牌；他们只是想把一个想法传播出去，想得到反馈；有些人纯粹觉得好玩，有些人把它当作一种公益贡献。理由有很多，但最终产生的效果是：对 YouTube 来说，绝大多数人知道 YouTube，都是通过别人分享给他们的一条视频。"
+    },
+    {
+      "en": "(00:12:51):\nThat's sort of the impact, but it changes the dynamic that allows everyone who publishes a Coda doc, now it's a very natural incentive to go share it with the right population. If you're an orange theory, you share it with the orange theory population. If you're into plane ticket to ride, you share it with the ticket to ride population. But if you're into bundling, you try to find a small group of people that care about bundling, tell them all about that. And what happens for us is that then becomes a loop. That means that most people's exposure and almost a third of our users come through this loop. They're not actually exposed to Coda, they're exposed to a great idea for how to run an offsite or how to win ticket to ride or whatever it might be. And in that process, they learn about the product. And so then they come in through this vehicle.",
+      "zh": "(00:12:51):\n这大致就是它的影响，但它改变了整个机制：现在每一个发布 Coda 文档的人，都有一种非常自然的动力，去把它分享给对的人群。如果你玩 Orangetheory（橙理论健身），你就分享给 Orangetheory 的人群；如果你迷《Ticket to Ride》（铁路大亨桌游），你就分享给玩这款游戏的人群；而如果你研究 bundling（捆绑销售），你就会去找一小群同样关心 bundling 的人，把这套东西讲给他们听。对我们来说，这就形成了一个循环。这意味着大多数人的初次接触——差不多三分之一的用户——是通过这个循环进来的。他们接触到的其实不是 Coda，而是一个很棒的想法：怎么组织一次 offsite（异地团建会议）、怎么在《Ticket to Ride》里赢，或者别的什么。在这个过程中，他们顺带认识了这个产品，然后经由这个载体走进来。"
+    },
+    {
+      "en": "(00:13:45):\nAnd one reason it's very important is because for products like ours that are very horizontal, you get different types of users. There's some users that I call the building block thinkers, they like to build up from scratch and the blank surface of Coda is really amazing for them, but for most people that's intimidating. I don't really know what to do. Most people in the world are problem solvers. And so they start not by, \"Do I need a new document?\" They start with, \"I've got a problem, we don't make decisions fast enough at our company,\" or, \"My family can't figure out what to do on the weekend,\" or whatever it might be. And then when they find a solution to that problem, they then pick the right tool. And so the blue Loop allows us to go after that and it changes how the motion of the ecosystem works as well. But that's what Blue Loop and Blue Loop is.",
+      "zh": "(00:13:45):\n这一点之所以重要，还有一个原因：像我们这种非常横向的产品，会吸引不同类型的用户。有一类用户我称之为\"积木型思考者\"，他们喜欢从零开始搭建，Coda 那张空白的画布对他们来说棒极了；但对大多数人而言，空白反而让人望而生畏——我真不知道该从哪儿下手。世界上大多数人是问题解决者。他们的起点不是\"我需不需要一份新文档？\"，而是\"我有个问题：我们公司做决策太慢了\"，或者\"我们家周末总不知道干什么\"，诸如此类。等他们找到了这个问题的解决方案，才会去挑合适的工具。Blue Loop 让我们能够抓住这批人，它也改变了整个生态系统的运转方式。这就是 Black Loop 和 Blue Loop。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:14:31):\nAwesome. I have a bunch of questions I want to ask. The first is for founder listening to this and they're like, \"Oh man, what am I loops? What's my flywheel? How do I think about my business?\" Can you talk a bit about how you came upon this way of thinking about the company? And then also how do you structure your teams to work in this way if this is the way you're thinking about growth?",
+      "zh": "Lenny Rachitsky (00:14:31):\n太棒了。我有一堆问题想问。第一个是给正在听的创始人们的，他们可能会想：\"天哪，我的 loop 是什么？我的飞轮是什么？我该怎么思考自己的业务？\"你能讲讲你是怎么形成这套看待公司的思路的吗？另外，如果你就是用这种方式思考增长的，你又是怎么搭建团队结构来配合它的？"
+    },
+    {
+      "en": "Shishir Mehrotra (00:14:50):\nMaybe on the first part, and I think you just hosted Casey Winters, he is pretty famous for talking about loops, not funnels. And I do think there's a very natural thing when you're building a product or building a business to think about your funnel and you think about things as being linear, that somebody comes in, they go up to your signup process and then they see your onboarding and then they get exposed to the first magic moment in your product and the second magic moment, so on.",
+      "zh": "Shishir Mehrotra (00:14:50):\n先说第一部分吧。我记得你刚请过 Casey Winters 上节目，他就以\"讲 loops，而不是 funnels（漏斗）\"而闻名。我确实觉得，当你在做一款产品或一门生意时，很自然地会去想自己的漏斗，把事情看成线性的：有人进来，走到注册流程，然后看到新手引导，接着体验到产品的第一个 magic moment（惊喜时刻）、第二个 magic moment，以此类推。"
+    },
+    {
+      "en": "(00:15:13):\nBut the truth is, it doesn't really work that way. Almost all products have some form of loop. That person turns around and maybe sharing is built right in your product or maybe it's not, or maybe there's a way that it happens through advocacy, but understanding that the way products actually grow and spread happen through some type of loop not funnel, is I think pretty fundamental. So first piece of advice I'd give is you probably do have a loop. Whatever the product is, there's probably something about it that causes that loop and understanding how that works really important. I mean in terms of what it is. In our case, I'd say if you take Black Loop and Blue Loop, the Black Loop is every product in our category has that. We didn't invent it. You build a document, you put a share button on it, every product has that.",
+      "zh": "(00:15:13):\n但事实是，产品并不是这么运转的。几乎所有产品都有某种形式的循环。那个人会回过头来——也许分享功能就内置在你的产品里，也许没有；也许它是通过口碑推荐发生的。但理解产品真正的增长和扩散是通过某种循环、而不是漏斗实现的，我觉得这是相当根本的一点。所以我要给的第一条建议是：你很可能确实有一个循环。不管是什么产品，总有某个东西在驱动那个循环，搞清楚它是怎么运作的非常重要。我是说，得先搞清楚它到底是什么。拿我们来说，如果你看黑色循环和蓝色循环，黑色循环是我们这个品类里每个产品都有的。这不是我们发明的：你建一个文档，在上面放个分享按钮，每个产品都这样。"
+    },
+    {
+      "en": "(00:16:01):\nSometimes it's just recognizing what's there. It's not that interesting. The Blue Loop on the other hand, is not something that every product in our category has. It's not really a thing that you expect to do with Google Docs or Office or so on. It's our unique take on, \"Hey, we're going to build a publishing platform that isn't just for sharing ideas and building things with your team, therefore putting things out in the world.\" I mean, one of the best compliments we hear about the Coda Gallery is I had this user tell me, this line I really love is said that the Coda Gallery feels halfway between Medium and an app store. And you can come and you can read about anything interesting in the world and you can go shopping and say, \"I need one of those. I need one of those and I need one of those.\"",
+      "zh": "(00:16:01):\n有时候只是认出已经存在的东西而已，没什么特别的。而蓝色循环就不是我们这个品类里每个产品都有的了。你不会指望用 Google Docs 或 Office 之类的东西去做这件事。这是我们独有的思路：\"嘿，我们要做一个发布平台，不只是用来分享想法、和团队一起搭建东西，而是把成果推向世界。\"我们听到的关于 Coda Gallery 最好的评价之一，是有个用户跟我说的一句话，我特别喜欢：他说 Coda Gallery 感觉介于 Medium 和应用商店之间。你可以过来读到世界上任何有意思的东西，也可以像逛商店一样挑：\"我需要一个这个，我需要一个那个，我还需要一个那个。\""
+    },
+    {
+      "en": "(00:16:40):\nAnd it's my view that this category, we call the all-in-one doc category, I think this is going to be critical. I don't think that there's enough people out there that are looking for a horizontal new blinking cursor. I mean, they exist and you can get through your first million users that way. But I think to get to the level of impact we want to have, we've got to find this problem, see here. So you probably have a loop, not a funnel, and it might be hiding in plain sight or it might require invention. That's the bounder dance and the fun of it, but finding it, writing it down I think is really helpful. Second part... Oh, how do we organize team?",
+      "zh": "(00:16:40):\n在我看来，这个品类——我们称之为\"一体化文档\"（all-in-one doc）品类——这一点会是关键。我不觉得外面有足够多的人在寻找一个横向通用的、新的闪烁光标。我是说，这样的人确实存在，靠他们你能拿到最初的一百万用户。但要达到我们想要的那种影响力，我们必须找到这个问题，看这里。所以，你很可能有的是循环而不是漏斗，它可能就明摆在那儿，也可能需要你去发明。这就是其中的边界之舞和乐趣所在，但把它找出来、写下来，我觉得真的很有帮助。第二部分……哦，我们怎么组织团队？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:17:18):\nYeah, but let me ask one quick question. You said this, I think it was a data scientist that first imagined and diagram this out because I'm curious, as a founder listening, they're like, \"Oh, how do I find something like this?\" I imagined part of this was, \"Oh, this person brought you this interesting way of thinking.\" And there's this process of, \"Oh wow, this is cool. Let's think about this.\" What was that like? Just over high level, that process.",
+      "zh": "Lenny Rachitsky (00:17:18):\n好，不过让我先问一个小问题。你说这是一位数据科学家最先构想并画出来的，我很好奇——作为正在听的创始人，他们会想：\"哦，我怎么才能找到这样的东西？\"我猜其中一部分是：\"哦，这个人给你带来了这种有意思的思考方式。\"然后有个过程是：\"哇，这很酷，我们来琢磨琢磨。\"那是种什么体验？大致讲讲那个过程。"
+    },
+    {
+      "en": "Shishir Mehrotra (00:17:41):\nHe currently runs data and finance for us. He's actually one of the early founding members of the team, Matt Hudson. So he is getting every job here around the go to market team. Very insightful. But honestly, the idea can come from anywhere. I mean there's a really famous loop diagram for Uber that I think one of the board members drew it or Travis drew it.",
+      "zh": "Shishir Mehrotra (00:17:41):\n他现在负责我们的数据和财务。他其实是团队最早的创始成员之一，Matt Hudson。他在 go-to-market 团队这边几乎什么活儿都干过。非常有洞察力。但说实话，这种想法可以来自任何地方。比如 Uber 有一张非常有名的循环图，我记得是某位董事会成员画的，或者是 Travis 画的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:17:59):\nBuilt early.",
+      "zh": "Lenny Rachitsky (00:17:59):\n早期就画出来了。"
+    },
+    {
+      "en": "Shishir Mehrotra (00:18:01):\nYeah, right. Yeah, that napkin sketch, who knows how true that is. Probably lots of dispute on that. I think Airbnb had a similar diagram. I'm trying to remember.",
+      "zh": "Shishir Mehrotra (00:18:01):\n对，没错。是啊，那张餐巾纸草图，谁知道有几分真实。这方面大概争议不少。我记得 Airbnb 也有一张类似的图。我想想啊。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:18:12):\nWe tried, we had some sketches.",
+      "zh": "Lenny Rachitsky (00:18:12):\n我们试过，我们画过一些草图。"
+    },
+    {
+      "en": "Shishir Mehrotra (00:18:15):\nRight. So it can come from anywhere. I do find that the most natural place to see it is just when you're talking about your business to someone, when you're pitching a customer or a candidate, I actually think candidate... I think we're going to talk a little bit about energy, but I think talking to candidates is one of the best ways to hone what your business is about. Because those people are in some ways even more critical than investors. I mean they're investing their time, not just their money. And so your ability to get across to them why this thing is going to be interesting and how it'll grow.",
+      "zh": "Shishir Mehrotra (00:18:15):\n对。所以它可以来自任何地方。我确实发现，最自然能看清它的场合，就是你向别人介绍自己业务的时候——向客户或者候选人做推介的时候。其实我觉得候选人……我们待会儿会聊一点关于\"能量\"的话题，但我觉得跟候选人聊，是打磨\"你的业务到底是怎么回事\"最好的方式之一。因为这些人在某种意义上比投资人更挑剔。我是说，他们投入的是自己的时间，不只是钱。所以你能不能让他们明白，这件事为什么会有意思、它会怎么增长。"
+    },
+    {
+      "en": "(00:18:50):\nAnd they're the most discerning investors out there in a lot of ways. And they're actually not that easily confused by metrics and so on that could be temporary. And they put themselves in that picture like, \"Can I see that happening?\" And so for us, the black loop part is pretty obvious, but the blue loop part, you had to squint a little bit to think, \"Will people really do that? Will people come and publish these documents like some hybrid between websites and blog posts and templates? What are they going to going to do and why?\" And so it required a little bit of creativity, which forced me to get better and better at pitching why that's going to happen and what that role is going to feel like. And this analogy of halfway between Medium and an app store is that helped people crystallize what that promise has to feel like. So I think that... And this idea can come from anywhere, but if you want mine for your own loops, go look at what you told the last few candidates you talked to.",
+      "zh": "(00:18:50):\n而且在很多方面，他们是市面上最挑剔的投资人。他们其实不太会被那些可能只是暂时的指标之类的东西糊弄住。他们会把自己放进那幅图景里：\"我能看到这事发生吗？\"对我们来说，黑色循环那部分挺明显的，但蓝色循环那部分，你得眯着眼想一想：\"人们真的会这么做吗？人们真的会来发布这些文档吗——某种介于网站、博客文章和模板之间的混合体？他们要拿它干什么，为什么？\"所以这需要一点创造力，也逼着我把\"为什么这会发生\"\"那个角色会是什么感觉\"讲得越来越好。而\"介于 Medium 和应用商店之间\"这个类比，帮人们把那个承诺该有的感觉具体化了。所以我觉得……这个想法可以来自任何地方，但如果你想为自己的循环挖掘素材，去看看你跟最近几位候选人是怎么讲的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:19:48):\nI like that. And then just take some attempts at drawing some kind of diagrams. That's how I thought about that when I was thinking about it. Do you find that the quality of user is different amongst the loops? I imagine one is like 80% of the growth, but maybe the other is a different type of user, maybe higher quality. I think about a little bit with Airbnb referrals drove higher quality hosts, even though it was still a small portion of all hosts. And so it was a really lucrative and interesting channel. Do you find anything like that?",
+      "zh": "Lenny Rachitsky (00:19:48):\n我喜欢这个说法。然后就动手试着画几张图。我当时琢磨这事的时候就是这么想的。你有没有发现，不同循环带来的用户质量不一样？我猜其中一个贡献了 80% 的增长，但另一个可能带来的是另一类用户，也许质量更高。我会想到 Airbnb 的一点：推荐机制带来的房东质量更高，尽管他们在全部房东里仍然只占很小一部分。所以那是个非常划算、也很有意思的渠道。你有类似的发现吗？"
+    },
+    {
+      "en": "Shishir Mehrotra (00:20:14):\nSo I mean quality and activation are a little bit different. I mean the Blue Loop definitely, there's actually three entry points on that diagram. Those people come through the Blue Loop, those people get shared through the Black Loop and those people come through the top of the funnel. There has to be like your seat population, somebody starts with blinking cursor. Nobody shared anything with them. Either a Blue Loop, a template to document or Black Loop a way the team is running. If you look at activation, retention, so on, certainly the highest is the black share. Somebody shares the document and says, \"Hey, this is how we're running the staff meeting.\" You're just going to use it. So the job or retention there is a all different, and actually one thing that is... Actually, let me come back to that evolution. Second best is through the blue loop and then the third, the worst, the hardest is activating through the very top. And from there, roughly one in five people make it to what we think of as our activation moment, which is hard.",
+      "zh": "Shishir Mehrotra (00:20:14):\n质量和激活其实是两回事。蓝色循环那边——那张图上其实有三个入口：通过蓝色循环进来的人、通过黑色循环被分享进来的人，以及从漏斗顶端进来的人。总得有那么一批\"从零开始\"的用户，有人一上来面对的就是闪烁的光标，没人分享任何东西给他，既没有蓝色循环那种从模板到文档的路径，也没有黑色循环那种团队运作方式的带入。如果看激活、留存这些指标，最高的肯定是黑色分享：有人把文档分享给你，说\"嘿，我们的员工会议就是这么开的\"。你自然就会用起来。所以那里的转化或留存完全是另一个量级。其实有一点……算了，这个演变我待会儿再说。第二好的是通过蓝色循环进来的，第三、也就是最差最难的，是从最顶端激活。而从那里进来的人，大约每五个里有一个能走到我们认为的\"激活时刻\"，这很难。"
+    },
+    {
+      "en": "(00:21:14):\nIt's like you're going to hand somebody a new product that they didn't start with a problem on and nobody handed them a document to say, \"Just work in.\" That's hard now. Now all our flows are really important and so on. But if you think about these three different dynamics from how you asked about how you struck your team, they're incredibly different mindsets. Because coming to the top of that diagram, we get to own the conversation. We have our opportunity to tell you what the product's about, what you should do with it, here's the minimal set of things you need to know in order to be productive and gradually reveal the other things that you might need to know, meaning the order of those things wrong, real trouble. But it's actually a minority of how people get exposed to Coda because in the black loop, the person who owns that conversation, the person sharing the document with you. If that person does it and mispositions it or doesn't just makes a crappy document or so we have to help them onboard their users, which become our users.",
+      "zh": "(00:21:14):\n这就好比你要把一个新产品交到某人手上，他一开始并没有带着某个具体问题而来，也没有人递给他一份文档说\"直接在这儿干活就行\"。这就难了。当然，我们所有的流程都很重要，等等。但如果你想想这三种不同的机制——回到你问的\"团队怎么搭\"这个问题——它们对应的是截然不同的心态。因为对于从那张图顶端进来的人，对话是由我们主导的。我们有机会告诉你这个产品是干什么的、你应该拿它做什么，这是你要上手所需知道的最小信息集，然后再逐步展开其他你可能需要知道的东西——也就是说，这些信息的顺序一旦搞错，就真麻烦了。但这其实只占人们接触 Coda 的一小部分。因为在黑色循环里，主导那场对话的人，是把文档分享给你的那个人。如果那个人分享时定位讲错了，或者干脆做了个糟糕的文档，诸如此类，我们就得帮他去 onboard 他的用户——而那些人也就成了我们的用户。"
+    },
+    {
+      "en": "(00:22:11):\nSame thing in the Blue Loop, that conversation is now owned by the publisher. They're really not that interested in teaching anybody about Coda. They're mostly interested in here's this really cool way to do Orange Theory, or here's this interesting way to run a meeting. And so, one of the interesting things about building platforms, which I think is a little bit different than products that get to be direct. For better or worse, most of the products I've gotten to work on are platform products. And I find that there's two very different kinds of people that like that challenge. So some people, and I think Steve Jobs was the quintessential example, if he didn't really like being a platform, the iPhone ship without an app store, they locked down the screws on the back on all the devices that nobody could open them. And his viewpoint was, \" I'm going to control every element of what my users see.\" And on...",
+      "zh": "(00:22:11)：\n蓝色循环里也是一样，只不过这次对话的主导权在发布者手里。他们其实并不太关心怎么教别人用 Coda，他们更在意的是：这是一种玩 Orange Theory 的超酷方式，或者这是一种开会的新奇方法。所以，做平台有一件很有意思的事，我觉得它和那些可以直接触达用户的产品有点不一样。不管好坏，我做过的大多数产品都是平台型产品。我发现喜欢这种挑战的人分成截然不同的两类。一类人——我觉得 Steve Jobs 是最典型的例子——他其实并不喜欢做平台。iPhone 发布时没有 App Store，他们还把所有设备背面的螺丝都锁死了，谁都打不开。他的观点是：\"我要控制用户看到的每一个元素。\"而另一方面……"
+    },
+    {
+      "en": "Shishir Mehrotra (00:23:00):\nI'm going to control every element of what my users see. And on the other hand, platform thinkers, you sort of assume that my connection to my eventual user is through someone else. Like YouTube, regularly they come to work at YouTube and somebody would say, \"Well, here's what happened last night.\" And sometimes it's heartwarming, like, oh, my gosh, this kid bit this other kid's finger and it took off like crazy and this Korean pop star just broke through the billion view mark before everybody else did. And sometimes it was not heartwarming and you don't get to control that because that's part of being a platform.",
+      "zh": "Shishir Mehrotra (00:23:00)：\n\"我要控制用户看到的每一个元素。\"而另一方面，平台型思考者会默认：我和最终用户之间的连接，是通过别人完成的。比如 YouTube，大家来上班时经常有人说：\"昨晚发生了这么件事。\"有时候很暖心，比如天哪，这个小孩咬了另一个小孩的手指，视频一下子火得一塌糊涂；又比如这位韩国流行歌手抢在所有人之前突破了十亿播放量。有时候就不那么暖心了。而这些你控制不了，因为这就是做平台的一部分。"
+    },
+    {
+      "en": "(00:23:37):\nAnd so it does change how you think about the way you run the team because if you have a loop where your community ecosystem users on control that narrative, then you have to incorporate that. Another close analogy I think is Airbnb and the famous story of them taking pictures of people's apartments. It's like they had to reach out and try to control that and eventually you can't do that. You had to sit back and let people market their hotels. And thankfully the ecosystem got good at it, but they kind of had a similar dynamic, I think.",
+      "zh": "(00:23:37)：\n所以这确实会改变你带团队的思路。因为如果你的循环里，叙事是由社区、生态里的用户主导的，那你就必须把这一点纳入考虑。我觉得另一个贴切的类比是 Airbnb，以及他们那个著名的故事——亲自去给房东的公寓拍照。他们当时不得不主动伸手去把控这件事，但最终你没法一直这么做，你得退到后面，让人们自己去推销自己的房子。好在生态后来自己学会了这套本事。我觉得他们的机制其实很相似。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:24:12):\nAbsolutely. With Airbnb, pricing is even more of a challenge where a lot of hosts don't really know what to price. They think their place is worth a lot more and we can't tell them the price. There's laws around that. And so it's like, hey, maybe you want to price it at this rate if you know what's good for you. So it's a lot of encouraging. So yeah, I've seen that in action. So you talked about teams and how you think about structuring them a bit and that's a good segue to our second topic, which is around a book that I hear you're writing called The Rituals of Great Teams.",
+      "zh": "Lenny Rachitsky (00:24:12)：\n完全同意。Airbnb 的定价问题甚至更棘手，很多房东根本不知道该定什么价，他们觉得自己的房子值更多钱，而我们又不能直接告诉他们价格——这方面有法律限制。所以只能变成：\"嘿，如果你懂行的话，也许可以定这个价。\"全靠引导和鼓励。是的，这种事我亲眼见过。你刚才聊到团队，以及你怎么考虑团队结构，这正好过渡到我们的第二个话题：我听说你在写一本书，叫《The Rituals of Great Teams》（伟大团队的仪式）。"
+    },
+    {
+      "en": "(00:24:40):\nAnd I think what you're doing there is exploring rituals that have emerged at some of the more successful companies. And so just a question there, one, how'd you get interested in rituals, so much so that you decided to write a book, which is such a trudge and endless amount of work? And just yeah, where is it at, how's it going? And then I'll ask you a few more questions there.",
+      "zh": "(00:24:40)：\n我理解你在书里探索的是，一些比较成功的公司里自发长出来的那些仪式。所以我想问几个问题：第一，你是怎么对\"仪式\"产生兴趣的，以至于决定写一本书——写书可是件苦差事，工作量没完没了？现在进展到哪一步了，写得怎么样？之后我再问你几个相关问题。"
+    },
+    {
+      "en": "Shishir Mehrotra (00:24:59):\nThe writing a book, so I'm writing this book, it's called Rituals of Great Teams. And when I signed up to do it, I thought it was going to take six months. I'm now almost two years in [inaudible 00:25:11] my manuscript in four months and I am probably half done. So there's a lot of work ahead of us in building, but it's one of the most fun projects I've ever done. So the history behind this was, as in many cases, is a lot of sort of odd luck and happenstance. I got hosted right at the start of the pandemic. I was interviewed for a different podcast called Masters of Scale by Reid Hoffman. And the way Reid records, which I'm not sure I would recommend this, but he does it a little bit differently than you do. You sit down with no idea what you're going to talk about and you talk for three hours.",
+      "zh": "Shishir Mehrotra (00:24:59)：\n说到写书，我正在写这本书，叫《Rituals of Great Teams》。当初答应写的时候，我以为六个月就能搞定。现在已经快两年了 [听不清 00:25:11]，我打算四个月内交出手稿，而目前大概只完成了一半。所以前面还有一大堆活要干，但这是我做过的最有意思的项目之一。这件事的来龙去脉，跟很多事一样，靠的是一连串奇怪的运气和巧合。疫情刚开始那会儿，我接受了另一档播客的采访，是 Reid Hoffman 主持的《Masters of Scale》。Reid 的录制方式跟你不太一样——我不确定我会不会推荐这种方式——你坐下来，完全不知道要聊什么，然后聊上三个小时。"
+    },
+    {
+      "en": "(00:25:49):\nAnd then he has a group of editors, the same group that actually at its head, and they come in and they pick 20 minutes of it and they turn and one episode. And you have no idea what it's going to be, so you talk and talk and talk and gets 20 minutes out and they're pretty good at getting to a nugget. So they picked out of this whole discussion this part that I thought was really small and it was Reid had asked me for one of my favorite quotes and I talked about this quote from a guy named Bing Gordon. People don't know Bing. Bing was one of the founders of Electronic Arts. He's a famous investor, Amazon, Zynga, so owns lots of great companies. And I happened to sit on a board with Bing and he used this line. I think Bing's one of the best non-linear thinkers in The Valley. Always learned something with Bing.",
+      "zh": "(00:25:49)：\n然后他有一组编辑，其实就是同一批人在牵头，他们进来从里面挑出 20 分钟，做成一期节目。你完全不知道最后会剪成什么样，所以你就不停地聊、不停地聊，他们从中抽出 20 分钟，而且他们很擅长挖出那个精华点。他们从整场对话里挑出来的，是我原本觉得很小的一段：Reid 让我说一句自己最喜欢的话，我就引用了一个叫 Bing Gordon 的人的说法。很多人不认识 Bing。Bing 是 Electronic Arts 的创始人之一，也是知名投资人，投了 Amazon、Zynga，手里有一堆好公司。我恰好和 Bing 同在一家公司的董事会，他说过这么一句话。我觉得 Bing 是硅谷最擅长非线性思考的人之一，每次跟他聊都能学到东西。"
+    },
+    {
+      "en": "(00:26:29):\nAnd he used this line that really stuck with me. He said great companies has a very small list of golden rituals. And there are three rules of golden rituals. Number one, they're named. Number two, every employee knows them by their first Friday and, number three, they're templated. And he has great examples. Amazon has six pagers and Google has OKRs and Salesforce has V2MOM and there's all these different rituals that people do. And I ended up sharing on the podcast a little bit about what Coda's golden ritual is. If you were to ask a set of Coda employees on their first Friday what Coda's golden ritual is, they would almost certainly tell you about this thing we do called Dory/Pulse. It's sort of the key of how we run meetings and do write-ups and so on. It's a pretty simple idea, is that in our write-ups and in our meetings, instead of going around the room and hearing what everybody thinks, we do this thing called Pulse.",
+      "zh": "(00:26:29)：\n他说的那句话让我印象特别深。他说，伟大的公司都有一张很短的\"黄金仪式\"清单。黄金仪式有三条规则：第一，它有名字；第二，每个员工在入职的第一个周五就知道它；第三，它有模板。他举的例子都很棒：Amazon 有六页纸备忘录，Google 有 OKR，Salesforce 有 V2MOM，各家公司都有各自不同的仪式。我在播客里也稍微讲了讲 Coda 的黄金仪式是什么。如果你在第一个周五去问一批 Coda 员工，Coda 的黄金仪式是什么，他们几乎一定会告诉你我们那个叫 Dory/Pulse 的东西。它算是我们开会、写文档的核心方法。想法很简单：在我们的书面文档和会议里，不是挨个绕一圈听每个人怎么想，而是用一个叫 Pulse 的做法。"
+    },
+    {
+      "en": "(00:27:26):\nEverybody writes down what they think and we hide everybody else's until you're done writing. So you force yourself to be eloquent about your opinion, on the record about it, and unbiased. And then the second thing we do is called Dory, which is instead of randomly asking questions, we ask people to put the questions on the table and then we take a round of up quoting and down voting them to actually figure out what we're going to talk about. Dory's named after the fish who asks all the questions. It's a tool we use a lot at Google that we kind of turned into this mini tool. If you were to ask a set of Coda employees on the first Friday about Coda's golden rituals with Bing's three tests, they'll certainly talk about Dory and Pulse. And it's not because they're meeting wonks. It's because it's indicative of the culture of the team.",
+      "zh": "(00:27:26)：\n每个人把自己的想法写下来，在你写完之前，其他人的内容都是隐藏的。这样你就被迫把自己的观点表达清楚、留下书面记录，而且不受他人影响。第二件事叫 Dory：不是随机提问，而是让大家把问题都摆到桌面上，然后通过一轮点赞和点踩投票，来决定我们到底要讨论什么。Dory 的名字来自那条总在问问题的鱼。这是我们在 Google 常用的一个工具，我们把它做成了一个小工具。如果你在第一个周五去问一批 Coda 员工，用 Bing 那三条标准来看 Coda 的黄金仪式，他们一定会讲到 Dory 和 Pulse。这不是因为他们都是开会迷，而是因为它体现了这个团队的文化。"
+    },
+    {
+      "en": "(00:28:08):\nAnd so I'll regularly hear employees say things like, \"I just joined Coda. It's been a week. It's amazing. The culture is so open that I got to ask a question in a meeting and it outvoted the CEOs.\" Or they'll say, \"I got asked for my contribution to this really hard decision we're making and it was thoughtfully presented. I had space to be able to do it well without bias and it was actually read and considered as part of the decision making process.\" Reid's podcast did pretty well and I got all these questions about rituals and so I decided to do a dinner which turned into a dinner series. And basically every third Wednesday we would host a group of people to share the rituals with each other. And I learned a bunch of stuff in this process.",
+      "zh": "(00:28:08)：\n所以我经常听到员工说：\"我刚加入 Coda，才一周，太棒了。这里文化特别开放，我在会上提了个问题，票数居然超过了 CEO。\"或者他们会说：\"我们在做一个很难的决策，有人来征求我的意见，材料呈现得很用心，我有充分的空间不带偏见地表达，而且我的意见真的被读了、被纳入了决策过程。\"Reid 那期播客反响挺好，我收到一堆关于仪式的问题，于是决定办一场晚餐会，后来变成了一系列晚餐会。基本上每隔一个周三，我们就请一群人来互相分享各自的仪式。这个过程里我学到了不少东西。"
+    },
+    {
+      "en": "(00:28:54):\nI've now interviewed over 1,000 people for this book and There's lots of really interesting rituals that come out of it, but first thing I learned is people love sharing their rituals. I've interviewed people from many companies that everybody's heard of, Nike, Disney, New York Times. It's all the way down to many startups that maybe people haven't heard of or companies in industries that people don't talk a lot about. Book authors, pundits, lots of different people that have come through this process. Everybody loves sharing their rituals. Everybody has little secrets to how they run their business, but for some reason the how we work part everybody's very willing to share. People also love hearing about them. And I was like, \"Is this going to be interesting for a dinner, geeking out about how a team works?\" And it turns out not only do people like hearing about it, it's the littlest details that matter. It's like, yeah, we kind of do that, too, but we have this issue.",
+      "zh": "(00:28:54)：\n为这本书我已经采访了超过 1000 人，从中冒出来很多特别有意思的仪式。但我学到的第一件事是：人们特别爱分享自己的仪式。我采访过很多大家都听说过的公司的人，Nike、Disney、《纽约时报》，也一路采访到很多可能没什么人听说过的创业公司，或者一些大家很少谈论的行业里的公司。还有书的作者、评论人，各种各样的人都参与过这个过程。每个人都爱分享自己的仪式。每个人对自己怎么做生意都藏着点小秘密，但不知为什么，\"我们是怎么工作的\"这部分，大家都非常愿意讲。人们也特别爱听这些。我当时还想：\"在一场晚餐会上聊某个团队怎么运作，这种极客话题会有人感兴趣吗？\"结果发现，大家不但爱听，而且最在意的恰恰是那些最细的细节。就像：\"对，我们好像也这么干，不过我们会遇到这个问题。\""
+    },
+    {
+      "en": "(00:29:46):\nHow'd you get past this? And you start discovering that actually those little details are what would make or break a thing, that you can't quite do it the exact same way. And then the other thing I realized, which is probably the most important point, is that rituals are, I like to say that they are, a mirror of culture. That one of the attendees, Dharmesh Shah, founder of HubSpot and very thoughtful person, he talked a lot about this thing that is virtually presented as something called flash tags, which is a really cool example. But Dharmesh talked about how when we're building companies, we actually build two products. We build one for our customers and we build another one for our employees. That's actually how we work part of it. That's the term he uses for that, is culture. That's the product we build for our employees.",
+      "zh": "(00:29:46)：\n你是怎么迈过这道坎的？聊着聊着你就会发现，恰恰是那些小细节决定了成败，你没法完全照搬别人的做法。后来我还意识到另一件事，这可能是最重要的一点：仪式是文化的一面镜子——我喜欢这么说。参加晚宴的人里有一位 Dharmesh Shah，HubSpot 的创始人，一个非常有思想的人。他讲了很多他们内部的一个东西，对外叫 flash tags（闪电标签），是个特别酷的例子。但 Dharmesh 说的是：我们在创建公司的时候，其实是在打造两个产品。一个给客户，另一个给员工。后者就是\"我们如何工作\"的那部分。他用的词是\"文化\"——文化就是我们为员工打造的那个产品。"
+    },
+    {
+      "en": "(00:30:29):\nI think it's a very interesting way to define what culture is. Interestingly, when you ask people about their culture, hey, what's the culture of Google, or Airbnb, or so on, the way they'll answer the question is through rituals. They'll say here's what we do and the way you know this is what we do is through this ritual that's in place. So I thought that was pretty interesting. Started off just building a little listicle of here's all the great rituals and then I started realizing that actually the comparison between them is kind of interesting. And so I started sort of filling in the gaps between them of like when would you do X versus Y and what did I learn through that process? Publisher asked if I would turn it into a book and I agreed without really contemplating how hard it would be. And it's become what most of my evenings end up being on this.",
+      "zh": "(00:30:29)：\n我觉得这是定义文化的一个非常有意思的角度。有意思的是，当你问别人他们的文化是什么——比如 Google 的文化是什么，Airbnb 的文化是什么——他们回答的方式就是通过仪式。他们会说\"我们是这么做事的\"，而你之所以知道他们这么做，靠的就是那个已经成型的仪式。所以我觉得这挺有意思。一开始我只是攒了一个小清单，罗列各种很棒的仪式；后来我发现，把它们放在一起比较才更有意思。于是我开始填补它们之间的空白：什么时候该用 X 而不是 Y？我在这个过程中学到了什么？出版社问我愿不愿意把它写成一本书，我没细想这事儿有多难就答应了。结果现在我的大多数晚上都花在了这上面。"
+    },
+    {
+      "en": "(00:31:17):\nI have a wonderful co-writer, Erin Dame, who's incredibly gracious with her time and helping me sort through the best ideas and the worst ideas, but it's a really fun project.",
+      "zh": "(00:31:17)：\n我有一位很棒的合著者 Erin Dame，她非常慷慨地投入时间，帮我梳理哪些想法最好、哪些最糟。这是个特别有趣的项目。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:31:29):\nWhat are some of the more wacky and/or impactful rituals that you've come across that you can share?",
+      "zh": "Lenny Rachitsky (00:31:29)：\n你遇到过哪些比较离奇、或者影响力比较大的仪式，可以分享一下？"
+    },
+    {
+      "en": "Shishir Mehrotra (00:31:36):\nBoy. I'd sort it down the list. I'll tell you some that are interesting and recognizable. One of the most fun ones is from Arianna Huffington and she shared a ritual called Reset. And there's a bit of background on Arianna, she's well known for Huffington Post. She now runs Thrive. She had an accident a few years back and ended up going through a period of doing a lot of research on how the brain works and ended up coming to this set of conclusions about how you can affect your own brain chemistry. And one of the things she does as a sort of personal ritual is I think called a reset.",
+      "zh": "Shishir Mehrotra (00:31:36)：\n天哪。我得把清单捋一捋。我说几个有意思、大家也认得出来的吧。最好玩的一个来自 Arianna Huffington，她分享了一个叫 Reset（重置）的仪式。先说点 Arianna 的背景：她因为《赫芬顿邮报》而广为人知，现在经营 Thrive。几年前她出过一次意外，之后花了一段时间大量研究大脑是怎么运作的，最后得出了一套结论：你可以怎样影响自己的大脑化学状态。她作为个人习惯做的事情之一，我记得就叫 reset。"
+    },
+    {
+      "en": "(00:32:13):\nIt's basically the ritual is you make a one minute video that is personal. And they have a little template for doing it, but it's a breathing exercise. It's like you are supposed to play it while you do this breathing exercise, but it's personal. So it's like her video, you go search YouTube for Arianna's reset, you'll find it. It has pictures of her kids, it has quotes she loves, it has videos of her hometown in Greece and so on, but the way she brought it to the team was they start meetings by randomly picking someone. They call it spin the wheel. They randomly pick someone and they play their reset. And the idea is you get this two for one where everybody gets a little bit the brain chemistry rewiring of 60 second breathing exercise. Everybody gets back into that sort of zen state a little bit and you learn a little bit about each other.",
+      "zh": "(00:32:13)：\n这个仪式 basically 就是：你做一段一分钟的、属于你自己的视频。他们有个小模板，本质上是个呼吸练习——你应该在做这个呼吸练习的时候播放它，但内容是私人的。比如她的视频，你去 YouTube 搜 \"Arianna reset\" 就能找到，里面有她孩子的照片、她喜欢的语录、她希腊老家的影像等等。而她把它带进团队的方式是：开会时随机挑一个人，他们管这叫\"转转盘\"（spin the wheel），随机选中谁，就播放谁的 reset。妙处在于一举两得：每个人都通过这 60 秒的呼吸练习，稍微重塑了一下自己的大脑化学状态，回到那种禅定的状态；同时你也多了解了一点彼此。"
+    },
+    {
+      "en": "(00:33:05):\nAnd she was saying that the pictures people pick and so are interesting, but actually the music people pick is probably the most interesting. A lot of people pick calm music, some people will pick something they rock out to, but everybody does their reset a little bit differently. So that was a really fun one. Another really fun one that I was surprised by, Gusto does this thing in their hiring calls. So you get an offer from Gusto and apparently when you get on the offer call of congratulations, you got an offer, instead of just meeting the recruiter, which is what most companies do, they have the entire group of people that interviewed you join the call and they all say something about why you're amazing and you should join Gusto.",
+      "zh": "(00:33:05)：\n她说，大家选的照片很有意思，但其实最有意思的是大家选的音乐。很多人选舒缓的音乐，也有人会选让自己嗨起来的曲子，每个人的 reset 都有点不一样。所以这个特别好玩。还有一个让我很意外的、也特别好玩的：Gusto 在发 offer 的电话里做了一件事。你拿到 Gusto 的 offer，接通那通\"恭喜你，你被录取了\"的电话时，对面不只是招聘官——大多数公司都只有招聘官——而是所有面试过你的人都在电话里，每个人都会说一句你为什么很棒、为什么应该加入 Gusto。"
+    },
+    {
+      "en": "(00:33:46):\nAnd it's such an interesting ritual in so many ways. For the candidate, obviously what an amazing experience. To use an Airbnb term, that's like a level 11 experience of what that feels like, but also for the company. One of the questions I get asked, \"What if I voted no? What if I'd said this person is a no hire?\" And I said, \"It doesn't matter. You're on the call, you're going to work with this person, you're going to help them feel welcome and you're going to help them understand where they stand.\" I think it obviously takes a bunch of time, but it also is a signal to the company of how important hiring is and something that obviously we all prioritize. Those are maybe a couple of the maybe different ones that people might not have heard of before.",
+      "zh": "(00:33:46)：\n这个仪式在很多层面上都特别有意思。对候选人来说，显然是极棒的体验。借用 Airbnb 的说法，这就是那种\"11 分体验\"。但对公司也一样。有人问过我：\"如果我投了反对票呢？如果我说过这个人不该录用呢？\"我说：\"没关系。你在电话里，你以后要和这个人共事，你要帮他感到被欢迎，也要帮他搞清楚自己的位置。\"这显然要花不少时间，但它同时也是在向公司传递一个信号：招聘有多重要——这本来就是我们都优先对待的事。这大概是几个别人可能没听说过的、比较特别的例子。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:34:31):\nThose are amazing examples. Have you integrated any of these rituals from other companies doing this research into Coda?",
+      "zh": "Lenny Rachitsky (00:34:31)：\n这些例子太棒了。做这些研究的过程中，你有没有把其他公司的某些仪式引入 Coda？"
+    },
+    {
+      "en": "Shishir Mehrotra (00:34:37):\nAll the time and it's the cheapest form of research. I mean, I get to borrow all these great ideas from all these companies. We just added one to our decision making process. This is a good example of a little detail that really matters, is Coinbase has a ritual that's formed around ... This is a decision-making ritual they call ... It's actually amazing how many companies have a decision-making ritual with a name, with a bur. So at Square, Vocal called them Spades. He kind of verbified it. There's a template, but you use Bing's three tenants. It's got to be named, every employee knows it by the first Friday and it's templated.",
+      "zh": "Shishir Mehrotra (00:34:37)：\n一直在做，而且这是成本最低的调研方式。我是说，我可以把这些公司的所有好点子直接借过来。我们刚刚往决策流程里加了一条。这就是\"小细节真的很关键\"的好例子：Coinbase 有一个围绕……形成的仪式。这是一个决策仪式，他们叫它……说实话，有那么多公司给自己的决策仪式起了名字，还挺让人惊讶的。比如在 Square，Vocal 把它们叫做 Spades，他还把这个词动词化了。有模板，用的是 Bing 的三条准则：必须有名字、每个员工在第一个周五之前就知道它、而且有模板。"
+    },
+    {
+      "en": "(00:35:18):\nSo Coinbase does a thing they call rapids and rapid is a framing around what the roles in it are, the responsible approver, participating, informed and decider, but their technique of doing it was really interesting. They have this subtle nudge thing that we weren't doing that I've now incorporated at Coda. So at Coda we have Dory and Pulse, like a very common ritual. It spread through a lot of different companies that use Coda. You don't really have to use Coda to do it, but I think Coda is pretty good at it. But one of the things we were facing was that you would do this pulse and so you'd have a meeting. And if you did it wrong, it could feel like voting and it could feel like consensus building.",
+      "zh": "(00:35:18)：\nCoinbase 的做法叫 RAPIDS，RAPID 是对其中各个角色的一套界定：responsible（负责人）、approver（审批人）、participating（参与者）、informed（被告知者）和 decider（决策者）。但他们具体怎么操作，才是真正有意思的地方。他们有一个很微妙的\"轻推\"设计，是我们原来没做的，我现在把它引入了 Coda。在 Coda 我们有 Dory 和 Pulse，这是个很常见的仪式，已经在很多使用 Coda 的公司里传开了。其实你不一定非得用 Coda 才能做，但我觉得 Coda 做这件事挺顺手。不过我们遇到的一个问题是：你做这个 pulse，于是开了个会。如果做法不对，它会像是在投票，像是在寻求共识。"
+    },
+    {
+      "en": "(00:36:04):\nAnd so we would get this, people would talk about it and every ritual has its pro and con, but people would look at it and say very open culture, you're allowed to share whatever you want. But on the other side for the person that's trying to make a decision, it can feel like, oh, my God, I now have 30 pieces of feedback. Am I supposed to wait for all 30 of them to be yes? Am I supposed to wait for it to be a majority and how do I know? What am I supposed to do here? And so Coinbase had this really simple idea that we sort of smushed together, which was at the top of their rapids they named who all the people were and then next to each one they put a little box that said what is the decision from that person?",
+      "zh": "(00:36:04)：\n于是就出现了这种情况——大家会议论它，任何仪式都有利有弊——人们看着它会说：文化非常开放，你想说什么都可以说。但另一方面，对那个要做决定的人来说，感觉可能是：天啊，我现在收到了 30 条反馈。我是不是要等这 30 个人全部说\"同意\"？还是等到多数同意就行？我怎么判断？我到底该怎么办？Coinbase 有个特别简单的想法，我们把它揉进了自己的做法里：在他们的 RAPIDS 文档顶部，列出所有相关的人是谁，然后在每个人旁边放一个小框，写明\"这个人的决定是什么\"。"
+    },
+    {
+      "en": "(00:36:44):\nThey just organized. It's very similar to Pulse, but they kind of organized them and said everybody that's in the inform bucket, they can comment, that's totally fine, but we really care about the approvers, the responsible and then of course the decider, the one that really matters. And so we just added a column to our Pulse, which is what is the role? And we grouped the table by that. And the other thing that Coinbase does, which it sounds really subtle and small, but really in detail it really matters, is the person running the meeting pre-fills that with what they want from that person. You are an approver. Maybe I have three approvers because I have a budget approver and I have a marketing approver and I have a sales approver, whatever it might be, and I need you to give me this answer. I don't need you to comment on everything I'm doing, but I need you to tell me do we have the budget or not?",
+      "zh": "(00:36:44)：\n他们只是做了个归类。这和 Pulse 很像，但他们把人分了组，说：所有落在\"被告知\"这一档的人，可以评论，完全没问题；但我们真正在意的是审批人、负责人，当然还有决策者——那个真正说了算的人。于是我们就在 Pulse 里加了一列：\"角色是什么？\"然后按这一列给表格分组。Coinbase 还有一件事，听起来非常细微、非常小，但落到细节上真的很关键：主持会议的人会预先把这一栏填好，写上他希望从这个人那里得到什么。你是审批人。也许我有三个审批人，因为我有预算审批人、市场审批人、销售审批人，诸如此类，而我需要你给我这个答案。我不需要你对我在做的每件事都发表评论，我需要你告诉我：预算到底有没有？"
+    },
+    {
+      "en": "(00:37:31):\nOr I need you to tell me am I authorized to make this change in this part of the product that we generally don't change, or can I change the onboarding flow, or whatever it might be? And we took a process that I think was doing a pretty good job of getting rid of groupthink, which is really the heart of what we were doing with Pulse, but had this danger of being overly leaning towards consensus building to a fault. I think consensus building is a good thing, but consensus building to a fault is not. And we sort of stole this one from Coinbase and we switched it in and it got better. And that's a good example very recently.",
+      "zh": "(00:37:31):\n或者我需要你告诉我，我有没有权限改动产品里这个通常不动的部分？我能不能改注册引导流程？诸如此类。我们原本那套流程，我觉得在消除群体思维这件事上做得相当不错——这本来就是 Pulse 的核心目的——但它有个隐患：过度倾向于达成共识，甚至到了过头的地步。我认为达成共识是好事，但过头就不是了。于是我们从 Coinbase 那儿\"偷\"了这一招，替换进去，效果就变好了。这是个很近的例子。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:38:05):\nI feel like you have a clear bestseller on your hands here and I can't wait to read this. I almost feel like you have an unfair advantage right now having all these insights before you share them, being able to execute so much more efficiently.",
+      "zh": "Lenny Rachitsky (00:38:05):\n我感觉你手上这本书妥妥是本畅销书，我都等不及要读了。我甚至觉得你现在占了个不公平的优势——这些洞察还没公开分享出去，你自己先拿着用，执行效率能高出一大截。"
+    },
+    {
+      "en": "Shishir Mehrotra (00:38:17):\nWell, yeah, it's interesting. I'm obviously not trying to keep any of it a secret, so the whole point of publishing it is because I think other people will enjoy it and can get benefit out of it. But if people are interested, one of the other choices I made in writing this book is I decided to do it somewhat in the open. So there's what I call the rituals of great teams brain trust. And so if you just search for me and Rituals of Great Teams, you'll find it. And I'm sure we can add the link to the show notes, but you can sign up. And basically, as I finish a chapter, I put it out to the group and there's now a few hundred people that are helping me co-edit this thing.",
+      "zh": "Shishir Mehrotra (00:38:17):\n嗯，是啊，挺有意思的。我显然没打算把这些藏着掖着，出版的全部意义就在于我觉得别人会喜欢、也能从中受益。不过如果大家有兴趣，我写这本书时还做了另一个选择：我决定某种程度上公开地写。所以我搞了个叫\"卓越团队仪式智囊团\"（rituals of great teams brain trust）的东西。你只要搜我的名字加上 Rituals of Great Teams，就能找到。链接我们肯定可以放到节目笔记里，你可以报名加入。基本上，我每写完一章就发给这个小组，现在已经有几百人在帮我一起编辑这本书了。"
+    },
+    {
+      "en": "(00:38:55):\nSome of them just because some of them come in and give me help on storytelling, grammar, so on, but a lot of them are contributing where they show up and they say, \"Hey, you missed this one. We actually do that, but we do this other thing a little bit differently and you should really talk about that.\" Because I kind of view it as it started as a dinner series. It started with everybody's going to give to each other. And so I kind of wanted to bring that into the writing process. It's also a cheap way to get some pretty good editors and it pretty helpful.",
+      "zh": "(00:38:55):\n有些人加入只是帮我在叙事、语法之类的地方提提意见，但很多人贡献的是这样的内容：他们跑出来说，\"嘿，你漏了这个。我们确实这么做，但另外那件事我们的做法有点不一样，你真该讲讲那个。\"因为在我看来，这件事最初就是一个晚餐系列，起点是每个人都要给别人一些东西。所以我想把这种氛围带进写作过程里。这也是个低成本请到相当不错的编辑的办法，确实很有帮助。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:39:23):\nI love that. That is really smart. This episode is brought to you by Eppo. Eppo is a next generation AB testing platform built by Airbnb alums for modern growth teams. Companies like Netlify, Contentful and Cameo rely on Eppo to power their experiments. Wherever you work, running experiments is increasingly essential, but there are no commercial tools that integrate with a modern grow team stack. This leads to wasted time building internal tools or trying to run your experiments through a clunky marketing tool. When I was at Airbnb, one of the things that I loved about our experimentation platform was being able to easily slice results by device, by country and by user stage. Eppo does all that and more, delivering results quickly, avoiding annoying prolonged analytic cycles and helping you easily get to the root cause of any issue you discover.",
+      "zh": "Lenny Rachitsky (00:39:23):\n我很喜欢这个做法，真的很聪明。本期节目由 Eppo 赞助。Eppo 是新一代 A/B 测试平台，由 Airbnb 前员工打造，面向现代增长团队。Netlify、Contentful 和 Cameo 等公司都靠 Eppo 来支撑它们的实验。无论你在哪儿工作，跑实验都越来越不可或缺，但市面上没有哪款商业工具能和现代增长团队的技术栈打通。结果就是，你要么浪费时间自建内部工具，要么试着用一个笨重的营销工具来跑实验。我在 Airbnb 的时候，特别喜欢我们实验平台的一点，就是能轻松地按设备、按国家、按用户所处阶段来切分结果。Eppo 不仅能做到这些，还能做得更多：快速给出结果，避免烦人的漫长分析周期，帮你轻松定位任何问题的根因。"
+    },
+    {
+      "en": "(00:40:14):\nEppo lets you go beyond basic click-through metrics and instead use your north star metrics like activation, retention, subscriptions and payments. And Eppo supports tests on the front end, the backend, email marketing and even machine learning clients. Check out Eppo at geteppo.com, get E-P-P-O.com and 10X your experiment velocity.",
+      "zh": "(00:40:14):\nEppo 让你不再局限于基础的点击率指标，而是可以用激活、留存、订阅、付费这类北极星指标。而且 Eppo 支持前端、后端、邮件营销，甚至机器学习客户端上的测试。去 geteppo.com 看看 Eppo，也就是 get E-P-P-O.com，把你的实验速度提升十倍。"
+    },
+    {
+      "en": "(00:40:36):\nAnd How have you found these rituals form for someone that's listening and are like, \"We need some rituals, we need to move more effectively.\" How do these come up? Are they just organically organized? Do they come in from other and they evolve? Is it founder driven? What have you found so far? I know you're still working on the book, but curious.",
+      "zh": "(00:40:36):\n那么，对于正在听、心里想着\"我们需要一些仪式，我们得让运转更高效\"的人，你观察到这些仪式是怎么形成的？它们是自然长出来的吗？是从别处引进然后演化的吗？还是创始人推动的？到目前为止你发现了什么？我知道书还在写，但很好奇。"
+    },
+    {
+      "en": "Shishir Mehrotra (00:40:53):\nThere's a whole section of the book on ... I get this question a lot of how do I find the rituals we have? How do I adjust the rituals to match? Are they supposed to change? There's lots of things you see because some rituals are great when you're 100 people and they're terrible when you're 1,000. And you should actively change those things. Some are great in what sometimes people call peacetime versus wartime. You should do this during this time, but you should actively not do it when you're in this other time. And actually, that in itself is a ritual. I mean, every company has some form of a war room ritual that is ... I guess Facebook I was learning. We did a dinner last night, so I learned a little bit about it. Facebook apparently calls them lockdowns, which is a term I hadn't heard before, but apparently it's well understood. When they say lockdown, everybody knows exactly what it means.",
+      "zh": "Shishir Mehrotra (00:40:53):\n书里有一整节讲这个……这个问题我经常被问到：怎么找到适合我们的仪式？怎么调整仪式让它匹配现状？它们该不该变？这里头有很多讲究，因为有些仪式在 100 人的时候很好用，到 1000 人就糟糕透顶，你就应该主动去改。有些仪式则是在人们常说的\"和平时期\"与\"战争时期\"表现不同——这个阶段你该做，另一个阶段你就该主动不做。而这本身其实就是一种仪式。我是说，每家公司都有某种形式的\"作战室\"仪式……我猜 Facebook 那边我是在了解中。我们昨晚办了场晚餐，所以我学到了一点。Facebook  apparently 管这叫 lockdown（封锁），这个词我以前没听过，但显然在那儿人人都懂。一说 lockdown，所有人都清楚是什么意思。"
+    },
+    {
+      "en": "(00:41:37):\nIt's like we no longer do the goal setting process, you drop this type of work and everybody just knows this is what it means. But I would say that when we talk to people about rituals, a set of rituals that happen organically. I mean, those are the easiest. Dory and Pulse for us was one of the product managers running a meeting just thought it was we're a distributed first culture, but hadn't really adapted to it properly. And this product manager is just annoyed at waiting around on Zoom for everybody to go around and say their piece and it just took forever. And by the end everybody's like, \"Can we just pause? Everybody just write down what you think.\" And he just happened to do it in this thoughtful way and it just took off. And so some rituals grow organically and you just got to wait for them to do it.",
+      "zh": "(00:41:37):\n意思就是：我们不再走目标设定那套流程了，这类工作先放下，大家一听就知道是怎么回事。但我要说的是，我们跟人聊仪式的时候，会发现有一类仪式是自然发生的。这类是最省事的。对我们来说，Dory 和 Pulse 就是这么来的：一位产品经理主持会议，觉得我们明明是\"分布式优先\"的文化，却没能真正适配这种工作方式。这位 PM 就是受不了在 Zoom 上干等着每个人轮流发言，实在太耗时间。到最后大家都说：\"能不能先停一下？所有人把自己的想法写下来。\"他恰好用了个很周到的方式来做这件事，然后就火起来了。所以有些仪式是自然生长出来的，你只需要等它出现。"
+    },
+    {
+      "en": "(00:42:24):\nBut there are cases where companies actively form a ritual to drive a certain behavior. And the best advice I've given on this topic is to read one of my other favorite books. It's a book called Switch. It's by Chip and Dan Heath. All their books are amazing, but they also wrote Decisive and Made to Stick and Moments and so on. But this one is, if I could recommend five books, this would take two slots on the list. And the subtitle of the book is How to Change Things When Change is Hard. And the basic idea of the book is they use this analogy of a writer on an elephant on a path. And when you're trying to change things, you have three options for what you can do and it actually kind of maps to Bing's analogy. So you can direct the writer, so you can tell people what to do.",
+      "zh": "(00:42:24):\n但也有一些情况，是公司主动设计一个仪式来驱动某种行为。关于这个话题，我给出的最好建议是去读我另一本很喜欢的书，叫《Switch》（瞬变），作者是 Chip Heath 和 Dan Heath。他们所有的书都很棒，还写过《Decisive》（决断力）、《Made to Stick》（让创意更有黏性）、《Moments》（行为设计学）等等。但如果让我推荐五本书，这一本能占两个名额。它的副标题是\"如何在改变很难的时候促成改变\"（How to Change Things When Change is Hard）。这本书的基本思路是用了一个类比：骑在大象上的骑象人，走在一条路上。当你想推动改变时，你有三个选项，而这其实和 Bing 的那个类比有点对应。第一，你可以指挥骑象人，也就是告诉人们该做什么。"
+    },
+    {
+      "en": "(00:43:13):\nYou can motivate the elephant, so you can give this thing a kick in the butt and it's going to move. You don't know exactly where it's going to move, but it's going to move. And you can shape the path. Shape the path is I'm going to set this way up so that you can only do these things. The way I think about it is direct the writer, tell people what to do. That's why if you look at Bing's tests, that's why you teach employees this before the first writing. You tell people this is what we do. And so some rituals, how do you get this ritual to work? You put it in your new hire onboarding and you make it work that way. Motivate the elephant, a lot of that's about branding. So what do you do with rituals? It's an amazing number of rituals where I'll tell people that seems like a great ritual.",
+      "zh": "(00:43:13):\n第二，你可以激励大象，也就是给这家伙屁股上来一脚，它就会动。你不知道它具体往哪儿走，但它会动起来。第三，你可以规划路径。规划路径的意思是，我把这条路设置成这样，让你只能做这几件事。我的理解是：指挥骑象人，就是告诉人们该做什么。所以你去看 Bing 的那些测试，就会明白为什么要在员工第一次写作之前就教他们这套东西——你告诉大家，我们就是这么干的。所以有些仪式，你怎么让它跑起来？把它放进新员工入职流程里，用这种方式让它落地。激励大象，很大程度上关乎品牌塑造。那么仪式该怎么处理？有数量惊人的仪式，我会跟人说，这看起来是个很棒的仪式。"
+    },
+    {
+      "en": "(00:43:51):\nI would highly encourage you to give it a name. Give it something that lets people anchor ideas to. Names a very powerful thing. If I said, \"Yeah, at Coda we do voting and sentiment writing or something,\" I don't even know what you would say. It would sound boring. It wouldn't sound like something you could brag about, something you could form identity around. And so it's very important to give it a name. And then finally, why do you shape the path or you set things up? You templatize, make it as easy as possible to follow this ritual. And make it just a part of what we do enough, then if you're at Gusto and you're like, \"I don't really understand that hiring cult thing,\" where it's like guess what? You're going to be invited to one soon.",
+      "zh": "(00:43:51):\n我强烈建议你给它起个名字。给它一个能让人把想法挂靠上去的东西。名字是非常有力量的。如果我说\"是啊，我们在 Coda 会做投票和情绪书写之类的\"，我都不知道你会怎么反应。听起来很无聊，不像是什么你能拿出去炫耀、能围绕它建立身份认同的东西。所以起名字非常重要。最后，为什么要规划路径、为什么要把事情设置好？你要把它模板化，让遵循这个仪式变得尽可能容易。让它足够成为\"我们本来就这么做事\"的一部分，那么如果你在 Gusto，心想\"我不太懂那个招聘文化的东西\"——猜怎么着？你很快就会被邀请去参加一场。"
+    },
+    {
+      "en": "(00:44:28):\nYou're going to see it and then you're going to have to do it. Or if you're at Square, you're going to see the spade template and you're going to learn how to do it. So I think Switch is ... I recommend this book for lots of purposes, but as you're thinking about rituals for your teams, it's a particularly relevant frame.",
+      "zh": "(00:44:28):\n你会亲眼看到它，然后你就得自己上手做。或者如果你在 Square，你会看到 SPADE 模板，然后学会怎么用。所以我觉得《Switch》这本书……我出于很多理由推荐它，但当你在为团队思考仪式的时候，它是一个特别贴切的框架。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:44:45):\nAwesome. By the way, that's a little plug for the YouTube version of this podcast, which is now a thing we do. So if you're like, hey, I don't see what you're talking about, just search for Lenny's podcast, YouTube, and I think you'll find it and we'll probably link to the ad in the show notes. I'm also reminded of Airbnb's rituals, which you probably already know about, but they're kind of all hilarious and weird. One is formal Friday, where people dress up in suits and gowns on Fridays. Another is a human tunnel for all new employees, where every new employee has to run through a human tunnel and jump into a beanbag or something. And then there's a new hire tea time, where new hires drink some tea with some veterans and chat about where they're from and things like that. There's a bunch more, but those are the ones that are my favorite.",
+      "zh": "Lenny Rachitsky (00:44:45):\n太好了。顺便说一句，这也算是给我们这档播客的视频版打个小广告——我们现在确实有视频版了。所以如果你在想\"诶，你说的东西我看不到啊\"，那就去搜 Lenny's podcast YouTube，应该就能找到，我们大概也会在节目笔记里放上链接。我还想起了 Airbnb 的那些仪式，你可能已经知道了，但它们都挺搞笑、挺古怪的。一个是\"正装星期五\"（formal Friday），大家周五要穿西装和礼服。另一个是给所有新员工的\"人肉隧道\"，每个新员工都得从一条人搭成的隧道里跑过去，然后跳进懒人沙发之类的东西里。还有一个是新人茶话会，新员工和老员工一起喝喝茶，聊聊自己从哪儿来之类的事。类似的还有一大堆，不过这几个是我最喜欢的。"
+    },
+    {
+      "en": "Shishir Mehrotra (00:45:27):\nThose are great. I also included some of the level 11 thinking as well. I think that's also a good Chesky favorite. Brian also has another one that's in the book that's about how to rank your to-do list by finding leverage. That's a really fun one as well. They're like don't rank your to-do list, but a lot of people do importance versus urgency or so on. And I guess he sorts his by which of these is most likely to create leverage of getting rid of the rest of my lists, which I thought was very ... I started doing that in my to- do list and it's very interesting and impactful.",
+      "zh": "Shishir Mehrotra (00:45:27):\n这些都很棒。我还收录了一些\"11 级思维\"（level 11 thinking）的内容。我觉得那也是 Brian Chesky 的心头好。Brian 还有另一条也写进了书里，讲的是怎么通过寻找杠杆来给待办清单排序。那条也特别有意思。大意是别按常规方式排你的待办清单——很多人是按重要性和紧急性来排的，诸如此类。而他好像是按\"哪件事最有可能产生杠杆效应，把清单上剩下的事都消掉\"来排序的。我觉得这个思路非常……我开始在自己的待办清单上这么做了，效果很有意思，也很有影响力。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:46:02):\nThat's actually an incredible segue ...",
+      "zh": "Lenny Rachitsky (00:46:02):\n这其实是个绝妙的过渡……"
+    },
+    {
+      "en": "Shishir Mehrotra (00:46:00):\n... you listen, it's very interesting and impactful.",
+      "zh": "Shishir Mehrotra (00:46:00):\n……你听我说，这真的很有意思，也很有影响力。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:46:02):\nThat's actually an incredible segue to our next topic, which are eigenquestions.",
+      "zh": "Lenny Rachitsky (00:46:02):\n这其实是个绝妙的过渡，正好引到我们下一个话题：eigenquestions（本征问题）。"
+    },
+    {
+      "en": "Shishir Mehrotra (00:46:06):\nAh, yes.",
+      "zh": "Shishir Mehrotra (00:46:06):\n啊，对。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:46:08):\nAnd so eigenquestions, one of your most classic posts, you mentioned this at the top, maybe your one of the most liked posts, other than maybe bundling. It sounds like some kind of German game show, eigenquestions. Can you tell us what eigenquestions are, and then I'm going to ask you a few more questions around that?",
+      "zh": "Lenny Rachitsky (00:46:08):\n说到 eigenquestions，这是你最经典的文章之一，你开头也提到了，可能是除了 bundling（捆绑）那篇之外最受欢迎的文章之一。这名字听起来像某种德国游戏节目——eigenquestions。你能跟我们讲讲什么是 eigenquestions 吗？之后我还会围绕它再问几个问题。"
+    },
+    {
+      "en": "Shishir Mehrotra (00:46:22):\nI've thought about the German game question.",
+      "zh": "Shishir Mehrotra (00:46:22):\n我还真想过\"德国游戏节目\"这个说法。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:46:26):\nYeah, sorry [inaudible 00:46:27].",
+      "zh": "Lenny Rachitsky (00:46:26):\n是啊，抱歉 [听不清 00:46:27]。"
+    },
+    {
+      "en": "Shishir Mehrotra (00:46:29):\nI didn't know this would be a very interesting game, but we could try to create one. Okay, so I'll describe what eigenquestions are, but maybe I'll start by telling you a little bit about where the concept came from. And, this is actually a YouTube-ism that... Maybe just to place ourselves in history, so in 2008 I joined YouTube. And many people don't remember this, but YouTube at the time was seen as a mistake. It was seen as Google's first bad acquisition, everything else had worked, but this thing kind of seemed like a disaster. It was grainy videos, we were losing lots of money, we had billions of dollars in lawsuits, none of it really seemed that obvious. There's lots of discussion on how to reorient it, fix it, and so on. And so everybody outside, that's what they saw.",
+      "zh": "Shishir Mehrotra (00:46:29):\n我不知道这会是个多有意思的游戏，不过我们可以试着做一个出来。好，我来解释什么是 eigenquestions，但也许先讲讲这个概念是怎么来的。这其实是 YouTube 时期的产物……先把时间坐标定一下：我是 2008 年加入 YouTube 的。很多人已经不记得了，但当时 YouTube 被视为一个错误，被认为是 Google 第一笔糟糕的收购——之前每笔收购都成功了，唯独这笔看起来像是场灾难。视频画质粗糙，我们在大量亏钱，还背着数十亿美元的诉讼，一切看起来都不那么明朗。外界有大量讨论，说要怎么重新定位它、怎么修复它，等等。所以在外面的人眼里，看到的就是这些。"
+    },
+    {
+      "en": "(00:47:14):\nIf you stepped inside a YouTube staff meeting in 2008, actually one of the toughest questions we were answering was this question we called the Modern Family question. And it may sound small, but it actually was very perplexing. And the question was pretty simple, the question was if you looked at our search traffic at YouTube, one of the top five queries basically every week was for a show called Modern Family. And Modern Family was number one show on television at the time, by far the most popular. And we were second-biggest search engine in the world behind our parent company Google, so search traffic was very important. There was one big problem, people would come search for Modern Family, one big problem, we didn't have Modern Family on YouTube. And so we'd give them some pretty crappy responses. And the question was... And by the way, ABC.com had decided to post every episode of Modern Family live on their website.",
+      "zh": "(00:47:14):\n但如果你在 2008 年走进一场 YouTube 的员工会议，会发现我们当时最难回答的问题之一，是一个我们称之为\"《摩登家庭》问题\"（Modern Family question）的问题。听起来像是小事，但它实际上极其棘手。问题本身很简单：如果你看 YouTube 的搜索流量，几乎每周排名前五的搜索词里都有一个叫《摩登家庭》（Modern Family）的剧。而《摩登家庭》当时是电视上排名第一的剧集，受欢迎程度遥遥领先。我们又是全球第二大搜索引擎，仅次于母公司 Google，所以搜索流量非常重要。但有一个大问题：人们来搜《摩登家庭》，而我们 YouTube 上没有《摩登家庭》。于是我们只能给出一些相当糟糕的结果。那么问题就是……顺便说一句，ABC.com 当时决定把《摩登家庭》的每一集都放到自己网站上播出。"
+    },
+    {
+      "en": "(00:48:06):\nWhich nowadays is kind of typical, but in 2008 that was not typical, no is it kind of a big gamble they made, and they're going to post all these shows. So the question was, should we answer the query Modern Family by linking off to ABC.com? Do we link out or not? And the company basically divided. And so there's half the company, mostly the product team, vantage team and so on kind of aligned around a viewpoint that was, \"That's what the user wants, link them off to ABC.com. We're not owned by Google, Google tries hard to prioritize, do right by the user, the rest will follow. That seems like the right thing to do, so let's do that.\" And then the other half of the company, most of the business function, sales, marketing, especially content partnership said, \"Please, please, please don't do that. If you do that and you start linking off to all these other places, nobody's ever going to put good content on YouTube, and we're just going to get the stuff that doesn't deserve to live anywhere else. And that's not a very good path to be.\"",
+      "zh": "(00:48:06):\n放在今天这挺常见的，但在 2008 年并不常见，这是他们下的一步大赌注——把所有这些剧集都放上去。所以问题是：面对\"Modern Family\"这个搜索词，我们该不该把用户链接到 ABC.com？到底要不要往外导流？公司基本上分裂成了两派。一半人，主要是产品团队、优势团队等等，大致认同这样一个观点：\"用户想要的就是这个，把他们导到 ABC.com 去。我们可是 Google 旗下的，Google 一直努力优先考虑用户、做对用户正确的事，其余的自然会跟上。这看起来才是正确的做法，那就这么做吧。\"另一半人，主要是业务职能部门——销售、市场，尤其是内容合作团队——则说：\"求求你们，千万千万别这么干。你要是这么做，开始往各种外部站点导流，就再也不会有人把好内容放到 YouTube 上了，我们最后只会拿到那些在别处都没地方待的东西。那可不是条好路。\""
+    },
+    {
+      "en": "(00:48:59):\nAnd you can imagine that those two mindsets, it's almost like it was good versus evil debate, which is do right by the user or the business. These are all almost impossible to solve problems. And this would happen meeting after meeting after meeting, did we make a decision yet? Modern Family, what are we going to do? So we had this offsite, we said we're going to spend the whole day, and we're going to figure this problem. And we went up to this hotel in Half Moon Bay, and the executive team all sat down, and I was asked to frame the discussion, go collect everybody's opinions, and collect all the data, and just ground it all in facts. And then we're going to have a discussion, we're going to reach a decision. And so the night before I'm sitting and thinking about, how the hell we going to have this discussion not just be a shouting match of this good versus evil position?",
+      "zh": "(00:48:59):\n你可以想象，这两种心态几乎变成了一场善与恶的辩论：到底是对用户负责，还是对生意负责。这类问题几乎无解。于是一场会接一场会地开：我们做决定了吗？《摩登家庭》到底怎么办？后来我们组织了一次外出闭门会，说要花一整天把这个问题解决掉。我们去了半月湾（Half Moon Bay）的一家酒店，高管团队全都坐下来，我被要求来搭建讨论框架：去收集每个人的观点，收集所有数据，把一切都建立在事实之上。然后我们再展开讨论，做出决定。于是在前一晚，我坐在那儿琢磨：这场讨论到底该怎么开，才不会变成\"善恶两派\"的对骂？"
+    },
+    {
+      "en": "(00:49:46):\nAnd I happened to read a analysis that was being done by a different team at Google, the Google shopping team, where they were facing this interesting challenge of they were in this deep fight with Amazon, and they were getting their butts kicked, and they were trying to figure out why. And the walking in theory was, the Google shopping team's view was why would anybody ever go in to Amazon? You could come to Google, and we had indexed all of Amazon and the entire internet, why would you ever pick Amazon? And the feedback that was coming back from users was they'd say, \"I picked Amazon because I value consistency over comprehensiveness.\" They would say things like, \"I really value that I go to amazon.com and I understand how the reviews work and how the ratings work, and I know that the returns work the way I want and I understand the shipping is going to work. And it just felt consistent. I know it doesn't have everything, but it has enough. And I value consistency over comprehensiveness.\"",
+      "zh": "(00:49:46):\n碰巧我读到了一份分析，来自 Google 另一个团队——Google Shopping 团队。他们当时面临一个有意思的挑战：正在和 Amazon 激烈缠斗，而且被打得落花流水，他们想搞清楚为什么。他们原本的假设是——Google Shopping 团队的看法是——为什么会有人去 Amazon？你完全可以来 Google 啊，我们已经把 Amazon 和整个互联网都索引了，你干嘛还要选 Amazon？但用户反馈回来的是：\"我选 Amazon，是因为我更看重一致性，而不是全面性。\"他们会说类似这样的话：\"我真的很看重这一点：我上 amazon.com，我知道评价是怎么回事、评分是怎么回事，我知道退货流程符合我的预期，我也清楚配送会怎么走。整体感觉就是一致的。我知道它不是什么都有的，但它有的已经够用了。我更看重一致性，而不是全面性。\""
+    },
+    {
+      "en": "(00:50:43):\nAnd so the night before this YouTube meeting, I decided to reframe the question and say, let's not have the discussion about linking out at all. We're going to start by having a theoretical discussion about, in a decade from now, is the online video market more likely to be about consistency or about comprehensiveness? And that is a question that you can have a very reasonable debater. What are the reasons why a market evolves towards consistency over comprehensiveness? And we basically have this discussion and we all came to the conclusion this market is going to value consistency over comprehensiveness.",
+      "zh": "(00:50:43):\n于是在那场 YouTube 会议的前一晚，我决定重新框定这个问题：我们干脆不讨论要不要往外导流。我们先来做一场理论层面的讨论——十年之后，在线视频市场更可能是一个讲究一致性的市场，还是一个讲究全面性的市场？这是个可以正经辩论的问题：一个市场为什么会朝一致性而非全面性演化，理由有哪些？我们就这样展开了讨论，最后所有人得出同一个结论：这个市场会更看重一致性，而不是全面性。"
+    },
+    {
+      "en": "(00:51:17):\nAnd by the way, I think, I mean now almost 15 years later, I think we're right. If you go look at video market obviously it exploded. There's so many great video properties out there, none of them are comprehensive. There is no one-stop shop or a place where all the video exists. And so I think we were right. But what happened was by answering that question, the link out question all of a sudden became super easy. We value consistency over comprehensive. We definitely don't need to link out. In fact, we should make a whole bunch of other decisions as well. So we went and at the time we used to, this was the days of flashed players and so on, we embedded other people's players on YouTube. We stopped doing that as well. Probably the most famous decision we made was with the iPhone.",
+      "zh": "(00:51:17):\n顺便说一句，现在差不多 15 年过去了，我觉得我们当初是对的。你去看看今天的视频市场，显然它已经爆炸式增长了。市面上有那么多优秀的视频平台，但没有一个是全面的。不存在一个一站式的地方，能把所有视频都装进去。所以我认为我们判断对了。而当时的结果是：一旦回答了那个问题，导流与否的问题突然变得极其简单。我们更看重一致性而非全面性，那我们当然不需要往外导流。事实上，我们还应该顺带做出一大堆别的决定。于是我们回去动手了——那时候还是 Flash 播放器之类的年代，我们会在 YouTube 上嵌入别人的播放器，这件事我们也停掉了。而我们做过的最有名的一个决定，大概是关于 iPhone 的那个。"
+    },
+    {
+      "en": "(00:51:56):\nAs I mentioned earlier, the iPhone when it first shipped had no app store. And so they built all the first few apps including YouTube. And so here we were a few years later, iPhone the most popular phone on the planet and the YouTube app on the iPhone was built by a team at Apple and they had not been able to keep up with what we were doing. Almost half the catalog didn't play back on the iPhone, they were missing a bunch of features and so on.",
+      "zh": "(00:51:56):\n前面提到过，iPhone 刚发布时还没有 App Store。所以最早的那几个应用都是苹果自己做的，YouTube 也在其中。几年之后，iPhone 成了全球最热门的手机，而 iPhone 上的 YouTube 应用却是由苹果的一个团队开发的，他们跟不上我们的节奏。将近一半的视频库在 iPhone 上播不了，还缺了一大堆功能，诸如此类。"
+    },
+    {
+      "en": "(00:52:17):\nSo I drove down to Cupertino and I sat down with Scott and Phil and said, \"Hey, we're going to have to take back the YouTube app.\" And they said, \"I don't understand. Why would you do that? You have default distribution on, as far as they were concerned, the most important operating system in the world. Why would you do that? You're going to have to rebuild all this from scratch and it just seems like a really bad choice.\" And I said, \"No, no, it's actually quite an easy choice. We value consistency over comprehensiveness. We would much rather be on fewer phones with a more consistent experience than be on all of them with an inconsistent experience.\" So what, this is a choice we're making and it worked out fairly well.",
+      "zh": "(00:52:17):\n于是我开车去了库比蒂诺，坐下来跟 Scott 和 Phil 说：\"我们得把 YouTube 应用收回自己做。\"他们说：\"我不理解，你为什么要这么做？在他们看来，你在全世界最重要的操作系统上拥有默认分发渠道。为什么要放弃？你得从零重建这一切，这看起来是个非常糟糕的选择。\"我说：\"不不，其实这是个很容易的选择。我们看重一致性胜过覆盖面。我们宁愿只覆盖更少的手机、但提供一致的体验，也不愿覆盖所有手机、却给出不一致的体验。\"这就是我们做出的选择，结果相当不错。"
+    },
+    {
+      "en": "(00:52:51):\nSo this decision, the Modern Family question ended up becoming named as the example for a term called eigenquestion. So eigenquestions, it's not a German game show, it is a made up word and it's named after a math concept called eigenvectors. And the math is not really necessary, but for people who are curious, go back to linear algebra, eigenvectors are in a multidimensional space. They're the most discriminating vectors of the vectors in that space, the dimensions of that space, it's a concept that gets used a lot in machine learning and so on, but actually the math doesn't really matter. The eigenquestion, the simplest definition of eigenquestion, it's the question that when answered also answers the most subsequent questions.",
+      "zh": "(00:52:51):\n这个决定——也就是《摩登家庭》那个问题——后来成了一个术语的范例，叫 eigenquestion（本征问题）。eigenquestion 不是什么德国综艺节目，它是个生造词，取自数学里的一个概念：特征向量（eigenvector）。数学部分其实没必要讲，但好奇的人可以回去翻翻线性代数：在多维空间里，特征向量是那个空间的各个维度中最具区分度的向量，这个概念在机器学习等领域用得很多。不过数学本身并不重要。eigenquestion 最简单的定义是：回答了它，就能顺带回答最多后续问题的那个问题。"
+    },
+    {
+      "en": "(00:53:35):\nAnd it's a very simple idea that when you sit down and you say, hey, here's all these questions we ought to answer, how do we all usually rank them? Sometimes we rank them just by what order we came up with them. Sometimes we rank them by importance, which is the most impactful decision we're going to make. But this methodology says don't rank them that way. Rank them, like you said, [inaudible 00:53:53] thing about about leverage, same idea, rank them by which ones would eliminate the most other questions of the list. So you take that list and you said, should we link out to Modern Family? Should we own the YouTube iPhone app? Should we do... mind you, those were really hard questions to answer. But turns out if you answered just one question, do we value consistency over comprehensiveness, you answer all the others. They all of a sudden become very simple.",
+      "zh": "(00:53:35):\n这是个很简单的想法。当你坐下来，面前摆着一堆该回答的问题，我们通常怎么排序？有时就按想到的先后顺序排；有时按重要性排，看哪个决定影响最大。但这套方法论说，别这么排。要像你刚才说的 [听不清 00:53:53] 那样，从杠杆的角度去想——同一个道理——按\"哪个问题能消掉清单上最多的其他问题\"来排序。于是你看着那份清单：我们要不要外链到《摩登家庭》？我们要不要自己掌控 iPhone 版 YouTube 应用？我们要不要……要知道，这些原本都是极难回答的问题。但事实证明，只要回答一个问题——我们是否看重一致性胜过覆盖面——其余的就全都有答案了，一下子变得非常简单。"
+    },
+    {
+      "en": "(00:54:13):\nAnd so this idea of eigenquestion became part of our vocabulary, became a clear ritual for YouTube, that is, what is the eigenquestion, here at Dish for Coda as well, it sort of spread through other places, but that's the basic idea.",
+      "zh": "(00:54:13):\n于是 eigenquestion 这个概念成了我们词汇表的一部分，成了 YouTube 的一项明确仪式：这件事的 eigenquestion 是什么？在 Dish、在 Coda 也一样，它还扩散到了别的地方。基本思路就是这样。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:54:26):\nAmazing. What a baller move with Apple.",
+      "zh": "Lenny Rachitsky (00:54:26):\n太厉害了。跟苹果这么干，真是够硬气的一步棋。"
+    },
+    {
+      "en": "Shishir Mehrotra (00:54:30):\nPretty scary move, yeah.",
+      "zh": "Shishir Mehrotra (00:54:30):\n是啊，其实是挺吓人的一步棋。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:54:31):\nYeah. But I was just going to say, I think YouTube's probably in the top five, 10 most downloaded apps. So it worked out.",
+      "zh": "Lenny Rachitsky (00:54:31):\n嗯。我正想说，YouTube 现在大概能排进下载量前五、前十的应用吧。所以结果是好的。"
+    },
+    {
+      "en": "Shishir Mehrotra (00:54:38):\nWe'd go for that meeting and I bring along the product manager for the iPhone app named Andrey Doronichev, and he's the one having to explain what we're going to do and so on. And it's a hard contentious meeting. And as we're leaving the meeting, he says, \"Hey, can I get a selfie with Bill and Scott?\" Andrey, what are you doing? There's this great picture of him with us asking for, take this back. And clearly he's very starstruck. There's a lot of people with view as like, Apple would do a better job of building the YouTube app than us. Who are we to tell them to not do that? Of course, in retrospect, that was a silly way to think about it.",
+      "zh": "Shishir Mehrotra (00:54:38):\n我们去开那个会，我带上了 iPhone 应用的产品经理 Andrey Doronichev，由他来解释我们打算怎么做等等。那是场艰难、充满争执的会议。散会往外走的时候，他说：\"我能跟 Bill 和 Scott 合个影吗？\"Andrey，你在干嘛？有张很棒的照片，就是我们正要求把应用收回来，他却在旁边求合影，显然是被明星光环震住了。当时很多人觉得，苹果做 YouTube 应用会比我们做得更好，我们凭什么让人家别做？当然，事后回头看，这种想法挺傻的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:55:17):\nWow. I would do the same thing. That's amazing. Who's this person? Because that's awesome. I love that as a leader you bring the PM of the team working on it versus just the big shots at the top.",
+      "zh": "Lenny Rachitsky (00:55:17):\n哇，换我我也会这么干，太有意思了。这人是谁？真的很棒。我很欣赏你作为领导者，带的是负责这块业务的产品经理，而不是只带高层大佬。"
+    },
+    {
+      "en": "Shishir Mehrotra (00:55:29):\nYeah, Andrey, he's now a founder. He started a company called OPTIC, basically building content ID for NFTs, which is a much needed thing in the Web3 world. But yeah, I mean the team building it, I mean, that meeting I brought my partnerships lead and I brought the ENCH lead that was covering the area too. And yeah, I think that some of it is, if I had to be honest, some of it is like they really wanted to come and meet with Apple. Some of it is like, for my own sake, I kind of wanted some backup. I'm about to make this kind of bold ass... And to Apple's credit, I mean they could have been pretty bad about it. I mean they could have not allowed us on the store and so on.",
+      "zh": "Shishir Mehrotra (00:55:29):\n是的，Andrey 现在自己创业了。他办了家公司叫 OPTIC， basically 是在给 NFT 做内容识别（content ID），这在 Web3 世界里非常需要。不过说回团队——那次会我还带了合作业务的负责人，以及负责这块区域的工程负责人。老实说，一部分原因是他们真的很想来见见苹果；另一部分是为了我自己，我想要点后援，毕竟我马上要做这么一个大胆的决定……也得说句公道话，苹果本来完全可以做得很难看，比如不让我们上架 App Store 之类的。"
+    },
+    {
+      "en": "(00:56:09):\nAnd they said, \"Okay, well we don't like it, but we understand your choice. You have to know that you're going to start from zero. We're not giving you a single download for free. You're going to have to start from zero and we will brick the current app right on the agreed upon date.\" And the negotiation was can you please just tell those people that there's a new app? And so that's what we negotiated out of it and they eventually did that and that was fine. And in the end, YouTube is now one of the top downloaded apps on iPhones I think. I mean, it was like six months after launch, we had like 80% share. Everybody downloaded the app. And so it kind of ended up not being that much of a comprehensiveness choice, but it was a clearly hard decision made much easier by asking the right eigenquestion first.",
+      "zh": "(00:56:09):\n但他们说：\"好吧，我们不喜欢这个决定，但我们理解你的选择。你要清楚，你得从零开始。我们不会白送你一次下载。你必须从零起步，而且我们会在约定日期当天直接停用现有应用。\"我们谈判争取的是：能不能至少告诉那些用户，有个新应用了？最后谈下来的就是这个，他们后来也确实做了，这就够了。最终，YouTube 现在应该是 iPhone 上下载量最高的应用之一。上线大约六个月后，我们就拿到了差不多 80% 的份额，所有人都下载了这个应用。所以到头来，这其实算不上什么\"牺牲覆盖面\"的选择——但它确实是个艰难的决定，因为先问对了 eigenquestion，才变得容易许多。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:56:55):\nWow. Speaking of eigenquestions, are there other examples of eigenquestions that come to mind to make this even more concrete in people's minds? I don't know if that's the right way to frame it or is it more just when you have a list of questions, look for the one that'll answer the most. How do you operationalize this concept?",
+      "zh": "Lenny Rachitsky (00:56:55):\n哇。说到 eigenquestion，还有别的例子能让大家对这个概念更有实感吗？我不知道这么问对不对——还是说，它其实就是：当你面前有一串问题时，找出那个能回答最多其他问题的？你怎么把这个概念落地操作？"
+    },
+    {
+      "en": "Shishir Mehrotra (00:57:13):\nThere's lots of them. I mean for Coda, the sort of most conceptual eigenquestion for Coda was, we use a line a lot for Coda, that Coda allows anyone to make a doc as powerful as an app. You can reverse that statement and say, allow anyone to make an app as easily as a doc. And those two sound similar, but they're not. They're actually quite different statements. And so our most commonly debated eigenquestion is, are we more committed to being a doc or being an app? And which way do we want people, if people are going to misunderstand Coda, would we rather them perceive it as a document or perceive it as an app? And we decided on doc, which is actually... And the way I cemented that decision when we made it was I named the company that way, where Coda is a doc backwards.",
+      "zh": "Shishir Mehrotra (00:57:13):\n例子很多。对 Coda 来说，最具概念性的那个 eigenquestion 是这样的：我们经常用一句话形容 Coda——Coda 让任何人都能做出像应用一样强大的文档。你也可以把这句话说反过来：让任何人都能像做文档一样轻松地做出应用。这两句听着相似，其实不然，它们是相当不同的表述。所以我们争论最多的 eigenquestion 就是：我们更致力于做一个文档，还是一个应用？如果人们注定会误解 Coda，我们宁愿他们把它当成文档，还是当成应用？我们选了文档。而我固化这个决定的方式是——我用它给公司命了名：Coda 就是 doc 倒过来写。"
+    },
+    {
+      "en": "(00:57:56):\nI said, \"Well, we're definitely not revisiting this one. Coda is a doc first.\" That's a good example. I mean, another one, by the way, I would say eigenquestions is a term that a guy could resonance itself, but it's a hard technique. It's not always easy to know how to do it. And one of the things I get asked a lot it's like, is it a skill you can learn? I absolutely think it's a skill you can learn. It's a thing that once you observe it, you get better at it, you can learn it, but it's not easy to learn it. And one of my observations by learning skills like these is, you want to learn them in non-pressure filled environment. To use an analogy, if you were trying to learn a sport or learn an instrument or so on, imagine if you never did practice, every time you played basketball was in a real basketball game and every time you played the piano was in a recital, you probably would never get better.",
+      "zh": "(00:57:56):\n我说：\"这一条我们绝不会再回头讨论。Coda 首先是文档。\"这是个好例子。另外我想说，eigenquestion 这个词本身会引起共鸣，但这项技巧并不容易，不是随时都知道该怎么用。经常有人问我：这是能学会的技能吗？我完全认为是。一旦你留意观察，就会越用越好，是可以学的，但学起来不容易。我在学习这类技能时有个体会：你要在没有压力的环境里学。打个比方，如果你想学一项运动或一门乐器，假设你从不练习，每次打篮球都是正式比赛，每次弹钢琴都是登台演出，那你大概永远也不会进步。"
+    },
+    {
+      "en": "(00:58:50):\nAnd I think one of the troubles with the concept like eigenquestions is, we tend to only practice it in real world scenarios that are high stakes. And so one of the things I encourage people to do is to practice eigenquestion in completely almost frivolous situations. So I have an interview question I ask, which I think, and maybe we'll get to this a little bit later as well, but it's a very simple question and it's a coded eigenquestion test. And the question is, a group of scientists have invented a teleportation device. They've hired you, Lenny, to be their sort of business counterpart, bring this to market product... Well, this question actually worked well for any role. But say you could be a product manager for this thing, bring it to market and what do you do? That's the whole question.",
+      "zh": "(00:58:50)：\n我觉得\"本征问题\"这个概念有个麻烦：我们往往只在高风险的真实场景里练习它。所以我鼓励大家做的，是在一些几乎无关紧要的情境里练习找本征问题。我有一道面试题——也许待会儿还会聊到——非常简单，本质上是一道伪装过的本征问题测试。题目是这样的：一群科学家发明了瞬移装置，他们雇了你，Lenny，来做商业上的搭档，把这个产品推向市场……其实这道题对任何岗位都适用。就说你是这个产品的产品经理，要把它推向市场，你会怎么做？整道题就这么多。"
+    },
+    {
+      "en": "(00:59:40):\nUsually people will start asking a bunch of questions and say, \"Well, tell me more about this device. What does it do? How does it work? And is it big? Is it small? Is it vast? Does it disintegrate things or not? Does it need a receiver and a sender? It's safe?\" And all these different questions come out and at some point I'll just let those questions come out and at some point I'll say, \" Okay, nice job generating all the questions.\" Turns out these scientists, they kind of hate talking to people and they're kind of annoyed by all your questions. And so they've decided that they will answer only two of your questions and after that they expect a plan. What two questions do you ask?",
+      "zh": "(00:59:40)：\n通常人们会开始抛出一大堆问题：\"再多讲讲这个装置吧。它能干什么？原理是什么？体积大还是小？覆盖范围广吗？会不会把东西分解掉？需要接收端和发送端吗？安全吗？\"各种各样的问题冒出来。我会先让他们问，问到某个时候我说：\"好，问题生成得不错。不过这些科学家其实挺不爱跟人打交道，被你这一连串问题问烦了。所以他们决定只回答你两个问题，之后就要看到方案。你问哪两个？\""
+    },
+    {
+      "en": "(01:00:16):\nAnd interestingly, all of a sudden the sharp product managers, engineers, so basically every role, they very quickly find what are the one or two eigenquestions on this topic. And there's no right answer, but I'll tell you one of my favorite ones is as a product manager said, \"Okay, if I had to ask two questions, the two question I would ask, one is, is it safe enough for humans or not?\"",
+      "zh": "(01:00:16)：\n有意思的是，那些敏锐的产品经理、工程师——基本上各个岗位都一样——会很快找出这个话题上的一两个本征问题。这题没有标准答案，但我最喜欢的一位产品经理是这么说的：\"如果只能问两个问题，第一个是：它对人来说足够安全吗？\""
+    },
+    {
+      "en": "(01:00:39):\nAnd I would say a very crisp way to get to just safety, how reliable it is, they didn't ask how reliable it is, how many bits in middle, just tell me is it safe enough for humans or not? And the second one is, is it more expensive CapEx or OpEx? Is it more expensive to buy them or to run them? And then he took those two questions and he said, \"Just with those two questions, I can form these quadrants.\" And you can say, oh, it's safe enough for humans and they're very cheap to buy, but expensive to run. Then you probably run them like human fax machines. You put them everywhere you can and you say, \"Hey look, it's expensive to use, but you'll have the ability to teleport anywhere you want and this is how we're going to run it.\"",
+      "zh": "(01:00:39)：\n我觉得这是个非常干脆的切法，直接落到安全性上。他没问可靠性有多高、中间会丢多少比特，就问一句：对人来说够不够安全？第二个问题是：资本支出（CapEx）和运营支出（OpEx）哪个更高？是买它更贵，还是用它更贵？然后他拿这两个问题说：\"光靠这两个问题，我就能划出几个象限。\"比如，对人足够安全，买起来很便宜但用起来很贵——那你大概会像人类传真机那样来运营它：尽可能到处铺，然后告诉大家：\"用一次是不便宜，但你能瞬移到任何想去的地方，我们就这么做。\""
+    },
+    {
+      "en": "(01:01:17):\nOn the other hand, they're very expensive to buy, but cheap to run. You probably have to place them very strategically, in which case what you'd probably do is replace airports. Because airports are pretty strategically placed in places where people are trying to get around places. If it's not safe enough for humans, then you've got a whole different class of use cases where you go value what goods are transported in very costly ways. And people come up with, do you do the most expensive things or is teleporting people's replacement hearts, is that a really demanding thing? But these two questions kind of get to the heart of it. The question's totally made up. No teleportation device exists, at least not yet. And I find that people's ability to learn the method is significantly higher if it's low stakes.",
+      "zh": "(01:01:17)：\n反过来，如果买起来很贵、用起来很便宜，你就得非常有策略地选点位。这种情况下你大概会去替代机场——因为机场本来就布在人们出行需求集中的关键位置上。如果对人不够安全，那就完全是另一类用例了：去看哪些货物今天的运输成本高得离谱。人们会想出各种方向，是做最贵的那些东西，还是运送待移植的心脏——那是不是个需求极强的场景？但这两个问题基本就切到了要害。这道题完全是编的，瞬移装置并不存在，至少现在还没有。而我发现，在低风险的情境里，人们学会这套方法的能力明显更强。"
+    },
+    {
+      "en": "(01:02:05):\nThat question by the way, if you ask a kid that question, the hey new teleportation device, you get to ask two questions, almost every kid will quickly get to two pretty good eigenquestions. Again, kids are incredibly good at simplifying these things down. It's actually a skill we remove from ourselves. I'll hear candidates tell me things like, well, I guess I would ask them what size it is. And they're like, \"Why would you ask them what size, what decision is that going to allow you to make, to know what size it is?\" And sometimes I can explain it, but sometimes not, don't get hired.",
+      "zh": "(01:02:05)：\n顺便说一句，这道题你要是拿去问小孩——嘿，有个新的瞬移装置，你可以问两个问题——几乎每个小孩都能很快找到两个相当不错的本征问题。再说一次，孩子极其擅长把事情简化到本质。这其实是一种被我们自己弄丢掉的能力。我会听到候选人说，我大概会问它有多大。我就反问：\"你为什么要问尺寸？知道尺寸能帮你做出什么决策？\"有时候他们能解释清楚，有时候解释不了——那就没被录用。"
+    },
+    {
+      "en": "(01:02:36):\nBut then actually the thing I'd say about it is there are eigenquestions everywhere. You can take any product out there. I'll do it with my kids a lot and they'll say, I was just riding with my younger daughter and she said, \"How come there's three gas stations in the same corner? Why do people do that?\" That's a really insightful observation. What's the eigenquestion? How do you place a gas station? And it's like a bread nose. And you can almost take anything and say, what is the question that really drives this answer?",
+      "zh": "(01:02:36)：\n我想说的是，本征问题无处不在。任何一个产品你都可以这么拆。我经常跟我的孩子们玩这个。刚才我开车带着小女儿，她说：\"为什么同一个路口有三家加油站？大家为什么要这么干？\"这是个很有洞察力的观察。本征问题是什么？加油站该怎么选址？这就像面包的香气一样，顺着味儿就能找过去。几乎任何东西你都可以拿来问一句：真正决定这个答案的那个问题是什么？"
+    },
+    {
+      "en": "Lenny Rachitsky (01:03:08):\nI love that. Do you actually still ask this question because you're sharing it in all the answers?",
+      "zh": "Lenny Rachitsky (01:03:08)：\n我很喜欢这个。你现在还在用这道题吗？毕竟你把答案都公开讲出来了。"
+    },
+    {
+      "en": "Shishir Mehrotra (01:03:13):\nNo, I don't. And I have a new one that I can't share, but we've written about it. In fact, one of big debates about publishing the eigenquestions thing is, in order to bring this to life, I needed to answer your question, how do I test this? How do I practice this? And it is much easier, nobody can repeat the YouTube one. Nobody has that choice sitting in front of them. So it's kind of a useless, it's entertaining, but as a teaching tool, it's kind of useless because you can't really go reinvent history and decide consistent versus comprehensive.",
+      "zh": "Shishir Mehrotra (01:03:13)：\n不用了。我换了一道新题，那道不能公开，但我们写过相关的文章。其实当初要不要发表本征问题那篇东西，最大的争论点就在于：要让它真正落地，我得回答你刚才那个问题——怎么测？怎么练？而练习题容易得多。YouTube 那个案例没人能重演，谁面前都不会摆着那样的选择。所以它作为教学工具其实没什么用，听着有意思，但你没法真的回到历史里，重新去决定要一致性还是要全面性。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:03:40):\nYeah, had to sacrifice one.",
+      "zh": "Lenny Rachitsky (01:03:40)：\n是啊，总得牺牲一个。"
+    },
+    {
+      "en": "Shishir Mehrotra (01:03:42):\nWe sacrifice one, yeah.",
+      "zh": "Shishir Mehrotra (01:03:42)：\n牺牲了一个，对。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:03:44):\nSo pull on that threat further and dive a little deeper into evaluating talent and product talent. I hear this is one of your superpowers and so I'd love to learn from you and what you've seen around how to evaluate talent. So you talked a little about interview questions you ask, so maybe we could either go in that direction or just what do you look for in people that you're hiring, interviewing that maybe other people aren't?",
+      "zh": "Lenny Rachitsky (01:03:44)：\n那就顺着这条线再往下挖一点，深入聊聊怎么评估人才，尤其是产品人才。我听说这是你的超能力之一，所以很想跟你学学你在识人上的心得。你刚提到了一些面试题，我们可以往那个方向走，或者就聊聊：你在招人、面试时看的东西，有哪些是别人不看的？"
+    },
+    {
+      "en": "Shishir Mehrotra (01:04:05):\nI have a technique for it. I'll show a quick picture.",
+      "zh": "Shishir Mehrotra (01:04:05)：\n我有一套方法。我快速展示一张图。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:04:09):\nYouTube plug?",
+      "zh": "Lenny Rachitsky (01:04:09)：\n给 YouTube 打个广告？"
+    },
+    {
+      "en": "Shishir Mehrotra (01:04:10):\nYeah, YouTube plug. I mentioned it before the call, you can put video on Spotify now too, but the-",
+      "zh": "Shishir Mehrotra (01:04:10)：\n对，给 YouTube 打个广告。开播前我提过，现在 Spotify 也能放视频了，不过——"
+    },
+    {
+      "en": "Lenny Rachitsky (01:04:16):\nSpotify plug. All your platforms that you've worked on now can plug my videos.",
+      "zh": "Lenny Rachitsky (01:04:16)：\n那就是给 Spotify 打广告。你待过的所有平台现在都能给我的视频打广告了。"
+    },
+    {
+      "en": "Shishir Mehrotra (01:04:21):\nThat's right. So I'll talk through this diagram that has two axes scope, this acronym, PSHE, and this line. So I'll stop sharing and describe it and we can come back to it. But I'll tell a little bit of this technique sort of changed how I think about evaluating not only product talent, but it actually turns out you can use the same set of rules for evaluating basically every role. But I'll tell it from how you asked it about product talent.",
+      "zh": "Shishir Mehrotra (01:04:21)：\n没错。我来讲这张图：两条坐标轴，一条是职责范围（scope），还有一个缩写 PSHE，以及这条线。我先停止共享，口头描述一下，回头我们再回来看。这套方法某种程度上改变了我评估人才的思路——不只是产品人才，实际上同一套规则几乎可以用来评估任何岗位。不过我还是按你问的，从产品人才讲起。"
+    },
+    {
+      "en": "(01:04:44):\nSo 2011, Larry Page took over at Google and he made a bunch of changes to the company, mostly quite positive. And one of the ones he did was he moved us from being a functional organization to being a business unit organization. We call them product units, but roughly the same thing. And there were eight product units set at Google, YouTube and Search and Ads and Chrome and Maps and so on. And that's very positive. It's hard to believe that we were already like 20,000 people were still functional, like all of engineering, all the products on reported into the CEO just seems like totally crazy with the breadth of products that we covered.",
+      "zh": "(01:04:44)：\n2011 年，Larry Page 接手 Google，对公司做了一堆调整，大多都挺正面。其中一项是把我们从职能型组织改成事业部型组织，我们内部叫\"产品单元\"，大体是一回事。当时 Google 设了八个产品单元：YouTube、搜索、广告、Chrome、地图等等。这是件很正面的事。很难相信我们那时候已经两万人了，却还是职能型——所有工程、所有产品都直接向 CEO 汇报。以我们覆盖的产品广度来看，这简直不可思议。"
+    },
+    {
+      "en": "(01:05:16):\nOne of the downsides of it was, like in any functional to business unit switch, as you lose some of that what does the function mean. And in particular things like what is a good product manager was a question we were at risk of losing. So at the time I was running product for YouTube, the group of the eight product leaders around the company got together and said, \"Hey, we need to keep some level of consistency amongst how we think about what's a great product manager or it's all going to diverge and it's not going to mean anything anymore.\"",
+      "zh": "(01:05:16)：\n downside 也有，跟任何从职能型转向事业部的过程一样：你会丢掉一部分\"这个职能到底意味着什么\"的共识。具体来说，\"什么样才算好的产品经理\"这个问题，我们就有丢失的风险。当时我负责 YouTube 的产品，公司里八位产品负责人聚到一起说：\"我们得在'什么是优秀产品经理'这件事上保持某种程度的一致，否则各家的标准就会越走越散，最后这个词就没有意义了。\""
+    },
+    {
+      "en": "(01:05:48):\nActually, as a fun aside, we did a ritual that I've repeated a few times, but it isn't done often enough is, we said, \"So who's going to drive this process?\" And we did it in an election. I don't know why we do elections in the public world, but not in the private world, but it's actually quite effective. We used to do them on YouTube where we would elect into certain roles and you got a one-year term, you gave a little speech you like [inaudible 01:06:08]. We did an election. Anyway, so I got chosen to be the first sort of leader of this challenge, keeping the product management function together at Google. And the most obvious job we had to do was come up with a speech for the Calibration Committee. So Google does calibration a little bit different or promotion a little bit different than most companies.",
+      "zh": "(01:05:48)：\n说个有意思的插曲。我们当时搞了一个仪式，后来我又重复过几次，但用得还不够多。我们问：\"那谁来牵头这件事？\"然后我们用选举来决定。我不知道为什么公共领域里搞选举，私营公司里却不搞——其实这招相当有效。我们在 YouTube 就常这么干，某些角色是选出来的，任期一年，当选的人还要发表一小段演讲，就像 [听不清 01:06:08]。总之我们选了举，我被选为第一个牵头人，负责在 Google 把产品经理这个职能维系在一起。而我们要做的最显而易见的一件事，就是给校准委员会（Calibration Committee）准备一篇开场演讲。Google 做校准、或者说做晋升的方式，跟大多数公司有点不一样。"
+    },
+    {
+      "en": "(01:06:32):\nMost companies your boss decides you get promoted or not. At Google, there's a committee that decides, and it's supposed to be a committee that doesn't actually work directly with the person, so it can be a little unbiased and so on. And it gets done. The ritual was to do it in a hotel near the airport here in San Francisco and everybody get in these different rooms. And there was always a speech given at the beginning that used to be given by Jonathan Rosenberg who ran product for Google for many years. And now it had to be given by somebody. So I'm going to give this speech, now I've got to figure out what the hell am I going to say, what's a good product manager.",
+      "zh": "(01:06:32)：\n大多数公司是你的老板决定你能不能升职。在 Google，是由一个委员会来决定的，而且这个委员会按理说不该跟当事人有直接的工作关系，这样才能相对客观一些。流程就是这么走的。这个仪式是在旧金山机场附近的一家酒店里进行的，所有人分头进不同的房间。开场总有一篇演讲，过去很多年都是由 Jonathan Rosenberg 来讲的，他长期负责 Google 的产品。现在得换个人来讲了。那就我来讲吧——于是我得琢磨，我到底该说点什么，什么样才算好的产品经理。"
+    },
+    {
+      "en": "(01:07:02):\nAnd as I was going through this, I decided to run this little exercise. So this group of eight product leaders, we took the level guides, we had a level guide for product managers, every company does, and we took it, we printed out a sheet of paper, cut it into little slices, one per level, and we cut off the title and the number and I handed them out and I said, \"Can you reverse identify what level you're holding?\"",
+      "zh": "(01:07:02)：\n在准备的过程中，我决定做个小实验。我们这八个产品负责人，拿出了职级指南——每家公司都有产品经理的职级指南——打印在一张纸上，按职级剪成一条条小纸片，一级一条，再把标题和级别数字剪掉，然后发给大家，我说：\"你们能不能反过来认出，自己手里拿的是哪一级？\""
+    },
+    {
+      "en": "(01:07:22):\nThen turns out nobody could do it. And it's not easy to do. The level guide had been kind of added to over time and not really that refined. And so it's full of all sorts of things that were whatever at that time was the priority of the team, they stuck it in a level guide. And so it would say things like, this person can manage a medium-sized project and they interview at least three people a week and they always send the notes out on time and their expense reports are always filed. And it'd be like, oh, that's a director. And it's just whatever we were trying to incent was sort of stuck in this thing. But we noticed that if you took all these sheets of paper and laid them out side by side, you could order them by exactly one statement, which was one that corresponded to scope.",
+      "zh": "(01:07:22)：\n结果没人认得出来。这确实不容易。那份职级指南是长年累月一点点加上去的，从来没真正打磨过。里面塞满了各种东西——当时团队优先关注什么，就往职级指南里塞什么。于是上面会写着：这个人能管一个中等规模的项目，每周至少面试三个人，总是按时发出会议纪要，报销单也从不拖欠。然后你会想，哦，这是总监级别。反正就是我们当时想激励什么，就往里头塞什么。但我们注意到，如果把这些纸条并排摊开，只凭其中一句话就能把它们排出顺序，那就是描述职责范围（scope）的那句。"
+    },
+    {
+      "en": "(01:08:12):\nAnd so there's some word in there that was an escalating adjective that mostly correlated to how big is the thing you run. And so we decided, okay, well we're going to standardize. We're just going to focus on making that clear. And so we said we're going to define scope and so that we all use it the same way. And we came up with some stopping points and basically said, you own a feature, you own a group of features, you own a sub area of a product. You own multiple sub areas of product, you own an entire product, or you own multiple products, you own a product line. And that's going to be how we think about scope, go forth and evaluate your teams. We had the next meeting a couple weeks later and everybody comes back upset. It's like, this didn't work at all. Why? What happened? And said, \"Well, the search team is super mad at the ads team because search is one product, the entire thing is one product. The ads team, they went and invented all these products, because it's like every little thing.",
+      "zh": "(01:08:12)：\n也就是说，里面总有某个逐级递增的形容词，大致对应着你负责的东西有多大。于是我们决定：好，那就标准化，我们就专注把这一点讲清楚。我们说要定义 scope，让所有人用同一套口径。我们设了几个分界点，基本上就是：你负责一个功能，你负责一组功能，你负责一个产品的某个子领域，你负责一个产品的多个子领域，你负责一整个产品，或者你负责多个产品、一条产品线。这就是我们理解 scope 的方式，去吧，去评估你们的团队。几周后开了下一次会，所有人回来都一脸不爽。这根本行不通。为什么？出什么事了？他们说：\"搜索团队快被广告团队气死了，因为搜索是一个产品，整个东西就是一个产品。而广告团队呢，他们跑去发明了一大堆产品，因为在广告平台上你做的每一个小东西……"
+    },
+    {
+      "en": "Shishir Mehrotra (01:09:00):\n... the ads team, they went and invented all these products, because it's like every little thing you do in the ads platform has a SKU, has a P&L, has a... Because you have lots of products, so [inaudible 01:09:11] worked. The second issue was they said the scope is actually an input, not an output. We're talking to our manager and said, \"Well, this person should get promoted. They've managed this huge scope.\" And then they would say, \"But you gave them that scope. We should be judging you, not the person. How do we judge what they're doing with the scope?\" It's actually very different. And the third issue was in almost every team, some of our best people were working on things with odd scope. They were risky projects. We didn't yet know is this thing going to work or not work, is Mike canceled. And if we put in place a system that only rewarded scope, we would heavily disincent people from working on these riskier, more creative things.",
+      "zh": "Shishir Mehrotra (01:09:00)：\n……广告团队跑去发明了一大堆产品，因为广告平台上你做的每一个小东西都有自己的 SKU、自己的损益表（P&L）、自己的……因为你产品多嘛，所以 [听不清 01:09:11] 这套就不管用了。第二个问题是，他们说 scope 其实是输入，不是产出。我们跟经理谈，说：\"这个人应该升职，他管了这么大的 scope。\"对方就会说：\"可那个 scope 是你给他的啊。该被评判的是你，不是他。我们怎么评判他拿这个 scope 做了什么？\"这完全是两回事。第三个问题是，几乎每个团队里，我们一些最优秀的人都在做 scope 很奇怪的事情。那些是有风险的项目，我们还不知道这东西到底能不能成，会不会被砍掉。如果我们建立一套只奖励 scope 的体系，就会严重打击大家去做这些更有风险、更有创造性的事情的积极性。"
+    },
+    {
+      "en": "(01:09:52):\nSo we were stuck. And then we ended up set... We went through lots of frameworks. We ended up settling on this one called PSHE, and it comes from old mentor of mine, [inaudible 01:10:01] Clark, who's my boss at Microsoft for a number of years. And it stands for Problem, Solution, How, Execution, PSHE. And I will say it's a... I've tried many times to come up with a better acronym and I have not been able to come up with one. So it's push. That's the word. That's as good as I can get. But here's how... It works good enough. So push, that's all you have to remember. It doesn't roll off the tongue, but maybe... I did better with [inaudible 01:10:28] questions I think, but... So here's how it works. So if you're a junior product manager, what happens? You get handed a problem. You get handed a solution. You get handed the how. \"Go talk to this person. Write this document. Run this meeting,\" so on. And all you have to do is execute, run that playbook, and that's all we expect out of you. You can become a little more senior. We hand you a problem. We hand you a rough solution. You figure out the how. You figure out the, \"How are we going to organize this? What are the milestones? How are we going to get it to market? How are we going to do the meetings? What are the rituals?\" All those things show up in the H.",
+      "zh": "(01:09:52)：\n于是我们卡住了。后来我们……我们试过很多框架，最终定在了一个叫 PSHE 的东西上。它来自我的一位老导师，[听不清 01:10:01] Clark，他在我在微软的那几年里是我的老板。PSHE 代表 Problem（问题）、Solution（方案）、How（怎么做）、Execution（执行）。我得说，这是个……我试过很多次想凑出一个更好的缩写，一直没成功。所以就念成 \"push\"，就这么个词，我只能做到这一步了。不过它是这么……用起来够好了。所以你只要记住 push 就行。念起来是不太顺口，但也许……我觉得我在 [听不清 01:10:28] questions（eigenquestions，本征问题）那个命名上做得更好一点，不过……总之它是这么运作的。如果你是个初级产品经理，会怎样？别人给你一个 problem，给你一个 solution，还给你 how。\"去找这个人聊，写这份文档，主持这个会\"，诸如此类。你要做的就是执行，照着这套 playbook 跑，我们对你的期待就这些。再往上走一点，我们给你一个 problem，给你一个粗略的 solution，how 由你来想。你得想清楚：\"我们怎么组织这件事？里程碑怎么定？怎么推向市场？会怎么开？有哪些仪式？\"这些都落在 H 里。"
+    },
+    {
+      "en": "(01:11:03):\nAt some point you become a little more senior. We hand you a problem and you come back with the solutions. You come up and we judge you on the creativity and the effectiveness of the solutions. And at some point you're senior enough that you tell us the problems and you say, \"Hey. I know you told me to go work on activation, but actually I think our issue is brand,\" or, \"I think our issue is quality,\" or, \"I think our issue is...\" whatever it might be. And that's the pinnacle of this way of thinking about it.",
+      "zh": "(01:11:03)：\n到某个阶段你又更资深一些。我们给你一个 problem，你带着 solution 回来。你自己提出方案，我们评判的是方案的创造力和有效性。再到某个阶段，你已经足够资深，可以由你来告诉我们问题是什么，你会说：\"嘿，我知道你让我去做用户激活，但我认为我们真正的问题在品牌\"，或者\"我认为问题在质量\"，或者\"我认为问题在……\" whatever。这就是这套思考方式的顶点。"
+    },
+    {
+      "en": "(01:11:27):\nNow just back to this picture for a moment, one of the interesting things that happened was that the teams went and they evaluated their teams on these two axes and they end up with this curved line between them. It's not linear as you work your way through. And what happens is early in people's career, they mostly sit at that E point. You get handed a problem and handed a solution, handed a how and you just execute, and they gradually grow in scope. Later in people's careers, similarly, you're at that P level. You just do bigger and bigger products. And the job of being an entrepreneur or CEO or an owner or so on is just do bigger and bigger projects. But in the middle, the slope changes and all of a sudden, it's not really about scope. It's about PSHE. And there's a circle drawing in here for what I like to call the trough of dissolution.",
+      "zh": "(01:11:27)：\n回到这张图上看一会儿。有件很有意思的事发生了：各团队沿着这两个维度评估了自己的成员，最后画出来的是两者之间的一条曲线，并不是一条直线。实际情况是，职业生涯早期，人大多停在 E 那个点上：别人给你 problem、给你 solution、给你 how，你只管执行，然后职责范围逐步扩大。到了职业生涯后期也类似，你处在 P 那个层级，只是做的产品越来越大。当创业者、当 CEO、当 owner，本质上就是做越来越大的项目。但在中间那段，斜率变了，突然之间衡量的就不再是 scope，而是 PSHE。这里我画了一个圈，标的是我喜欢称之为\"幻灭低谷\"（trough of dissolution）的地方。"
+    },
+    {
+      "en": "(01:12:14):\nAnd the reason... I'll stop sharing so we can talk about it, but what happens in that phase, and I was talking to the calibration committees about this, the reason we call it the trough of dissolution meant is for the employee, for the person, this is a confusing time. Everything about leading up to this moment from high school and college has been about scope. And at this point you're all of a sudden told, \"We're not judging you on scope anymore. We're judging you on this PSHE thing that's very confusing.\" To the calibrator or to the manager, it's also very confusing because all of a sudden, the difference... The way I would put it is the difference between a level three and a level seven may not be scope. They may do the exact same job. It's how they do the job that matters and here's some language for how they do the job.",
+      "zh": "(01:12:14)：\n原因是……我先停止共享屏幕，这样我们可以聊聊。在那个阶段会发生什么——我当时也跟校准委员会讲过这个——我们之所以叫它\"幻灭低谷\"，是因为对员工、对当事人来说，这是一段令人困惑的时期。从高中到大学，走到这一刻之前的一切，讲的都是 scope。而到了这个节点，你突然被告知：\"我们不再用 scope 来评判你了，我们用 PSHE 这套很让人摸不着头脑的东西来评判你。\"对校准委员、对经理来说，同样很困惑，因为突然之间，差别……我会这么说：三级和七级之间的差别，可能不在 scope。他们做的可能是一模一样的工作，重要的是他们怎么做这份工作——而这里给出的，正是描述\"怎么做\"的一套语言。"
+    },
+    {
+      "en": "(01:12:56):\nAnd so PSHE became a very sticky way of thinking about it. It turns out that this way of evaluating people is actually not that specific to product management. It's really easy to see why you do the exact same thing for engineers and designers and so on, but to pick one that may not be as obvious, I'll pick salespeople. A very common thing people do with salespeople is they evaluate them based on quota attainment. It's the easiest thing to do is take the salespeople and rank them by who hit their quota and who didn't. You go ask the sales team who's the best salesperson, and what you'll realize is they'll say quota attainment is just a signal for how good you negotiated your quota and picked the right territory. Really, you want to know who's a best salesperson, they say, \"Well, so and so, I mean she can sell anything and she can be in the region that's growing or the region that's shrinking or the new product or the old product or...\"",
+      "zh": "(01:12:56):\n于是 PSHE 成了一种非常\"粘得住\"的思考方式。后来发现，这套评估人的方法其实并不专属于产品管理。你很容易看出，同样的逻辑完全适用于工程师、设计师等等。但我挑一个不那么显而易见的例子——销售。人们评估销售最常见的做法，就是看配额完成率。最省事的方式就是把销售拉出来排个序，谁完成了配额，谁没完成。可你要是去问销售团队谁是最厉害的销售，你会发现他们会说：配额完成率只说明你谈配额的谈判水平高、选对了地盘。真想知道谁是最好的销售，他们会说：\"嗯，某某人吧，我是说她什么都能卖出去，不管是在增长的区域还是萎缩的区域，不管是新产品还是老产品，或者……\""
+    },
+    {
+      "en": "(01:13:45):\nAnd if you think about that terminology, it's very similar to PSHE thinking. This is the person who can come into a new space, identify the right problems and solve them. That's what makes a really great salesperson. So it could become my framework for evaluating talent in all sorts of ways. And you might recognize a pattern of being a great P thinker is very correlated with being good with [inaudible 01:14:06] questions. Can you spot the right problems? It's very similar to can you spot the right questions? Can you decide what's important? And so that's been my main framework for value.",
+      "zh": "(01:13:45):\n如果你琢磨一下这套说法，会发现它和 PSHE 的思路非常接近。这就是那种能进入一个全新领域、识别出正确的问题并把它解决掉的人。这才是一个真正出色的销售。所以它可以成为我在各种场景下评估人才的框架。你可能还会注意到一个规律：擅长 P 的人，往往也很擅长[听不清 01:14:06]问题。你能不能找到对的问题？这和你能不能找到对的提问非常相似。你能不能判断什么是重要的？所以这一直是我衡量价值的主要框架。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:14:15):\nWow. There's so much there. A couple quick questions. Is this basically your calibration ladder framework for PMs at this point? And then is this also just like your interview guide, just interview at each of these pieces to level the person?",
+      "zh": "Lenny Rachitsky (01:14:15):\n哇，这里面信息量太大了。快速问两个问题。这基本上就是你现在给 PM 用的校准阶梯框架吗？还有，这是不是也就是你的面试指南——针对每一项分别面试，来给这个人定级？"
+    },
+    {
+      "en": "Shishir Mehrotra (01:14:29):\nYeah. So it's definitely how we do. Our version of leveling is PSHE, and we use a set of Radford levels. Radford has this really interesting way of describing that as you grow in a profession... He uses the analogy of someone, of a sailor and that a junior sailor is learning to tie knots and then you gradually can tie all the standard knots and then you can tie the advanced knots and so on, and so you work your way up and at some point the way you're judged is you invented nylon and there's list between there. It's like a way to evaluate every role. It's very similar to PSHE. And so we look at a similar list. But yeah, basically all of our roles are evaluated on something that corresponds with PSHE.",
+      "zh": "Shishir Mehrotra (01:14:29):\n是的，我们确实就是这么做的。我们的定级方式就是 PSHE，同时套用一套 Radford 职级体系。Radford 描述职业成长的方式很有意思……他用的是水手的比喻：初级水手在学打绳结，然后你逐渐会打所有标准绳结，接着会打高阶绳结，如此一路往上，到了某个阶段，评判你的标准变成了\"你发明了尼龙\"，中间还有一长串台阶。这是一种可以评估任何岗位的方式，和 PSHE 非常相似。所以我们看的也是一份类似的清单。总之，我们所有岗位的评估，基本都对应着 PSHE 的某套变体。"
+    },
+    {
+      "en": "(01:15:17):\nAnd in terms of interviews, yeah, you look for the same thing. And by the way, I should say interviewing is one part of this. And you talk about interviewing. You talk about calibration. There's one other really important one which is reference checking. And I think the best way to assess PSHE is actually through references. And so the most important guide we write isn't the interview guide. When we call this person's references, what do you ask to actually get at these questions? Because people can often confuse them.",
+      "zh": "(01:15:17):\n至于面试，没错，你找的是同样的东西。顺便说一句，我得强调，面试只是其中一环。你提到了面试，提到了校准，还有另一件同样重要的事——背景调查（reference check）。我认为评估 PSHE 最好的方式其实是做背调。所以我们写的最重要的一份指南，不是面试指南，而是：当我们打电话给这个人的证明人时，该问什么才能真正问到这些点上？因为人们常常会把它们混为一谈。"
+    },
+    {
+      "en": "(01:15:46):\nJust to pick product managers as an example. We all know some really amazing H level product managers. And one of the reasons, one of the hallmarks, of an H level product manager is that their counterparts usually love them and they'll say things like, \"Oh, my gosh. The person runs such efficient meetings and all the communication is always clear. [inaudible 01:16:07] always buttoned up. Execs know what we're doing. The market knows what we're doing. Sales team know what we're doing.\" That's great H. And then you'll ask them a question about, \"Okay. So when you're deciding which problem to solve, who is the leader of that? And are they picking the right problems? Or when there's a hard problem, who is regularly coming up with the best solutions for them? Who do you turn to? Who is the most obvious person to turn to say, 'This is really hard problem. What's the right solution?'?\"",
+      "zh": "(01:15:46):\n就拿产品经理举例。我们都认识一些 H 层面极其出色的产品经理。H 型产品经理的一个标志性特征，就是他们的合作方通常都很喜欢他们，会说：\"天哪，这人开会效率太高了，所有沟通永远清清楚楚。[听不清 01:16:07]一切都安排得妥妥当当。高管知道我们在干什么，市场知道我们在干什么，销售团队也知道我们在干什么。\"这是很棒的 H。然后你再问一个问题：\"那么，当你们决定要解决哪个问题时，是谁在主导？他挑的问题对不对？或者遇到难题时，通常是谁拿出最好的解法？你会去找谁？遇到'这个问题真的很难，正确的解法是什么'的时候，最显而易见会求助的那个人是谁？\""
+    },
+    {
+      "en": "(01:16:31):\nAn amazing number of people will tell you, \"No, they run a great meeting but actually solving the problem, designer does that,\" or, \"What are the problems? No. The CEO tells us what to do. That's not what this person's really good at. Yeah. I'm not sure we're solving the right problem, but boy, we run a great meeting.\" And it's not meant to diminish any of that. I mean, we spent a while talking about rituals, which mostly happen at that H level, so I don't think it's unimportant, but it's actually quite hard to assess in an interview but incredibly easy to assess in a reference check. And I think getting good at that is really important.",
+      "zh": "(01:16:31):\n会有相当多的人告诉你：\"不，他会议开得是很好，但真正解决问题的是设计师。\"或者：\"问题？没有啊，CEO 告诉我们做什么。这不是这个人真正擅长的地方。是啊，我也不确定我们在解决的问题对不对，不过话说回来，我们会议开得真不错。\"这并不是要贬低那些能力。我们前面花了很长时间聊仪式（rituals），而仪式大多发生在 H 这一层，所以我不认为它不重要。只是它在面试里其实很难评估，在背调里却极其容易评估。我觉得把这件事做好非常重要。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:17:01):\nYou may have mentioned this, but what's the question there? Is there a question that you could recommend?",
+      "zh": "Lenny Rachitsky (01:17:01):\n你可能已经提过了，但具体那个问题是什么？有没有一个你可以推荐的问题？"
+    },
+    {
+      "en": "Shishir Mehrotra (01:17:05):\nThe absolute ideal case is you get to the person that you're doing the reference check with and you don't even tell them who you're asking about and you just say, \"When you think of your teams, who is best at...\" And this obviously only works in cases where you have a pretty deep relationship with the person you're getting referenced from and so on. So you can't always do that. But ideally you want to mimic that behavior. One of the things I think that's hard about reference checks is people have... They have perverse incentives in a reference check. They're not really... Some of it is for good reason. Some of it is for bad reason. People generally don't like criticizing people and they also feel judged themselves and they don't want... There's legal reasons that things can blow back and so on.",
+      "zh": "Shishir Mehrotra (01:17:05):\n最理想的情况是，你找到那位提供背调的人，甚至不告诉他你在问谁，直接说：\"回想你带过的这些团队，谁最擅长……\"当然这只在你和这位证明人关系足够深的情况下才行得通，所以并不是每次都能这么做。但理想状态下，你要尽量模拟这种方式。我觉得背调难做的一个原因在于，人们在背调里存在扭曲的激励。他们并不真的……有些原因说得过去，有些则不然。人一般不喜欢批评别人，同时也觉得自己会被评判，他们不想……还有法律层面的顾虑，说了可能会反噬到自己身上，等等。"
+    },
+    {
+      "en": "(01:17:55):\nAnd so what I try really hard to do is to draw contrasts. So you try to say things... There's a couple of techniques I've used for this. In the best case you say, \"I'm not going to even tell you who I'm asking about, but when you think about this team who regularly identifies what problems they should focus on? Who is most reliable at coming up with the solutions to the hardest problems?\" And you work your way through it. The other way I like to do it is to provide contrast to give the person an out to not make it obvious to them that I have this ranking. And so I'll say things like, \"When you think about this person, and I'll give you four different personas. Someone who's regularly coming up with the problems that the team should be focused on. Someone who given a set of problems is constantly solving them in this really creative way. The person that is just really good at getting a team moving. Or the person who can take a playbook and execute it with high precision and high quality and stuff.\"",
+      "zh": "(01:17:55):\n所以我特别努力去做的一件事，是制造对比。你会试着这样措辞……我用过几种技巧。最好的情况是你说：\"我甚至不打算告诉你我在问谁，但你回想这个团队，通常是谁在识别团队应该聚焦哪些问题？谁最靠得住，能给出最难问题的解法？\"然后就这样一路问下去。另一种我喜欢的方式，是给出对照选项，让对方有个台阶下，不让他察觉到我心里有一套排序。所以我会这样说：\"你想到这个人的时候，我给你四种不同的画像。一种是经常提出团队应该聚焦哪些问题的人；一种是给定一堆问题后，总能用极有创意的方式把它们解决掉的人；一种是特别擅长推动团队往前走的人；还有一种是能拿到一本 playbook，就高精度、高质量地把它执行到位的人。\""
+    },
+    {
+      "en": "(01:18:47):\nAnd I won't tell them that I have a qualitative judgment that one is better than the other, but you want them... Because you just want your reference check to talk and you want them to say what's on their mind of... You want to give them an opening to not feel like they're judging. Obviously, another question I always ask people is, \"Would you hire this person again? Or how excitedly would you hire this person again?\" I always ask them, \"What questions should I have asked that I didn't?\" Another key technique for reference checks is you just need people to... Once they start talking, they'll reveal what they really feel and often the little things will come out. But for this particular thing, if I want to know where they stand on this axis, don't tell people what you value. By the way, I will say I value P over S over H over E. I've seen many companies that would reverse that scale. And by the way, there's industries where it's very required. You don't want a bunch of people running around and constantly telling you to solve some different problem. I just need people that can do this job that we give them super, super well. And it depends a bit what your personality is and what your company's culture is and so on. So it's not actually that unbelievable that I might value the E over the P. Anybody who knows me, that's probably not true, but for a reference check, you can probably not give that away.",
+      "zh": "(01:18:47):\n我不会告诉他们我心里有一个\"哪种比哪种更好\"的价值判断，但你要让他们……因为你只是想让背调对象开口说话，想让他们说出心里真实的想法……你要给他们一个开口，让他们不觉得自己在评判别人。当然，我还有一个必问的问题：\"你还会再雇这个人吗？或者说，你会多积极地再雇他一次？\"我也总会问：\"有什么我该问却没问到的问题？\"背调的另一个关键技巧是，你只需要让人……一旦他们开始说，就会流露出真实感受，很多细节会自己冒出来。但就这件具体的事而言，如果我想知道他们在这条轴上的位置，就别告诉对方你看重什么。顺便说一句，我自己的排序是 P 高于 S、S 高于 H、H 高于 E。我见过很多公司把这个顺序完全倒过来。而且有些行业确实必须如此。你不希望一群人到处乱跑、不停让你去解决别的问题。我需要的就是能把我们交给他的活儿干得极其、极其漂亮的人。这多少取决于你的性格、公司的文化等等。所以，如果我说我更看重 E 而不是 P，其实也没那么难以置信。任何了解我的人都知道这大概不是真的，但在做背调时，你完全可以不把这个偏好透露出去。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:20:04):\nWow. That was gold. I hadn't heard these reference check insights. And so I'm really happy we got to that. Maybe one last question on reference checks. How often do you find that a reference check leads to you not hiring someone, just ballpark? Or is that hard to say?",
+      "zh": "Lenny Rachitsky (01:20:04):\n哇，这真是干货。这些背调的洞察我以前从没听过，很高兴我们聊到了这儿。关于背调也许最后一个问题：大致来说，你多久会遇到一次因为背调结果而决定不录用某个人的情况？还是说这个不好讲？"
+    },
+    {
+      "en": "Shishir Mehrotra (01:20:19):\nAll the time. And I will say I try to do them as early in the process as practical if it's possible. Because I think it's actually the worst feeling for an interviewee to go through a process and then get dinged at the reference check stage. It's a really crappy experience for the candidate. And obviously you have to be careful about not ruining anything for them. You can't always do the reference check as early as you can. When you're inside a company, when you're inside Google or Facebook or so on, you can generally do them even before you enter. It's an expectation of we're going to hear a little bit about people in that process. And I generally value the reference check over interview signals. If I had to stack rank in interviews what is the best signal, the reference check is the top of the list. Those people, they worked with this person sometimes for years, their knowledge, what you're going to get out of 30 minutes of artificial scenarios, it's just never going to compare with what a good reference check will give you.",
+      "zh": "Shishir Mehrotra (01:20:19):\n经常发生。而且我得说，只要条件允许，我会尽量把背景调查安排在流程尽可能早的阶段。因为我觉得，对候选人来说最糟糕的感受，就是走完整个流程，最后在背景调查这一关被刷掉。那种体验真的很糟。当然你也得小心，别把人家的处境搞砸了。所以并不是总能想做多早就做多早。如果你还在职，还在 Google、Facebook 这类公司内部，通常可以在正式入职前就做——大家默认我们会在这个过程中打听一下这个人。而我总体上更看重背景调查，而不是面试信号。如果要我把面试中的各种信号排个序，看哪个最有价值，背景调查排在第一位。那些人跟这位候选人共事过，有时是好几年，他们了解的东西，跟你从三十分钟的人造情境里能得到的东西，根本没法比——一次好的背景调查给你的信息，是后者永远比不上的。"
+    },
+    {
+      "en": "(01:21:12):\nAnd then the second best thing I value is anything that feels like a real work exercise, which is also... Even that is hard because some people, their skillset doesn't naturally lead to a compressed time work exercise. But we do a thing for basically all our roles where at the start of the interview loop, the candidate presents to everyone on the loop and we invite some other people in the company to attend too. For a while it was open the whole company. Now we're big enough where that's not practical. But the original is very simple. At the beginning of the loop, the person presents. And generally for most roles, there's a exercise that they do, but about half the time is spent on them presenting whatever they want. They can talk about themselves. They can teach us something and then another half is we've given them a prompt, something that we want to direct.",
+      "zh": "(01:21:12):\n我第二看重的，是任何接近真实工作的练习。不过这也……即便是这个也不容易，因为有些人的能力结构，天然就不适合压缩在很短时间内完成的工作练习。但我们基本上对所有岗位都会做一件事：在面试轮次开始时，让候选人向参与这一轮的所有面试官做一次演示，我们还会邀请公司里的其他人来旁听。有一段时间是全公司开放的，现在公司规模大了，这么做已经不现实。但最初的设计很简单：在这一轮开始时，候选人先做演示。大多数岗位都会有一个练习环节，但大约一半时间是让他们讲自己想讲的任何东西。他们可以介绍自己，可以教我们点东西；另一半时间则是我们给一个题目，一个我们希望引导方向的任务。"
+    },
+    {
+      "en": "(01:21:58):\nOne of the things that I think when you're doing interviewing, one way to think about it, I call it home court, away court, neutral court, you want interviews to balance in all those different spheres. So a common mistake people make is they do all questions in home court. \"Hey. If you're joining Airbnb, what would you do about X?\" And what is the candidate going to say? They clearly can't be as thoughtful as you. They haven't thought about it nearly as much as you have. So really what you're testing is, \"Did they come to the same answer that we did?\" which is a pretty crappy way to judge someone. Home court questions tend to be tough. You have to be very careful about how you do them. Away court questions can also be tough. This person, you say, \"How did you solve this problem?\" And they say, \"Well, we did this thing.\" And you don't really know was that problem actually hard? Was it somebody else was telling them what to do? Are they just not telling you the whole story of what happened and so on?",
+      "zh": "(01:21:58):\n关于面试，我有一种思考方式，我把它叫做主场、客场、中立场——你希望面试在这几个不同的场域之间保持平衡。人们常犯的一个错误，是所有问题都在主场问。\"嘿，如果你加入 Airbnb，你会怎么处理 X？\"候选人能说什么呢？他显然不可能想得比你更深，他在这个问题上花的时间远不如你多。所以你实际在测的是：\"他有没有得出跟我们一样的答案？\"这是相当糟糕的评判方式。主场问题往往很难把握，你必须非常小心地设计。客场问题也可能很难。你问对方：\"这个问题你是怎么解决的？\"他说：\"我们做了这么件事。\"但你其实并不知道：那个问题真的难吗？是不是别人告诉他该怎么做的？他是不是没把事情的全貌告诉你？等等。"
+    },
+    {
+      "en": "(01:22:50):\nSo you try really hard to make... Most of our interviews are done neutral court. So the vast majority [inaudible 01:22:54] teleporter question is a very neutral question. You don't have to know anything about Coda. I don't have to know anything about Airbnb or wherever. I can just ask you this question. But this one thing, the presentation is the away court question. You now have an opportunity to talk about yourself in this new way. And it's super interesting what people do. I mean, I've seen people use that time... I often tell people it's the brag session, but this is like... And for product managers... We do it for every role, but it's like recruiters, salespeople, marketers.",
+      "zh": "(01:22:50):\n所以你会很努力地去做……我们大部分面试都是在中立场进行的。绝大多数[听不清 01:22:54]传送门问题就是一个非常中立的问题。你不需要了解 Coda，我也不需要了解 Airbnb 或者别的什么公司，我直接问你这个问题就行。但有一件事例外——那个演示环节是客场问题。你现在有机会用一种新的方式来讲你自己。而人们的做法特别有意思。我见过有人把那段时间用来……我常跟大家说这是\"自夸环节\"，但这就像……对产品经理来说……我们每个岗位都这么做，招聘、销售、市场也一样。"
+    },
+    {
+      "en": "(01:23:23):\nWe tell them, \"We're going to go through this whole interview process. And at most companies you talk to six different people and six little segments. And at the end of the day you say, 'Gosh. I really wish they had learned this about me.'\" And I tell them, \"Don't leave this with that feeling. What do you want us to know about you? All our questions are... In some cases we're trying to lower bound you, like, 'How bad could this be?' I want you to upper bound us. I want you to tell us what's really amazing here.\" And so we'll have the presenter go through that process. And what they choose to talk about is very important. How they choose to present it is very important. But I do it as upper bounding. But if I had to stack rank in interviewing, what do I look for? Reference check at the top, work, product and presentation next, and then all the interviews. When they disagree, that's the order we judge.",
+      "zh": "(01:23:23):\n我们会告诉他们：\"我们要走完整个面试流程。在大多数公司，你跟六个不同的人聊，分成六个小段。到最后你会说：'唉，我真希望他们了解到我的这一面。'\"我跟他们说：\"别带着这种感觉离开。你希望我们了解你的什么？我们所有的问题……有些情况下我们是在探你的下限，比如'最差能差到什么程度？'我希望你来给我们展示上限。我希望你告诉我们，你真正厉害的地方在哪里。\"所以我们让演示者走完这个过程。他们选择讲什么，非常重要；他们选择怎么讲，也非常重要。但我把它当作探上限的手段。如果要我给面试中我看重的东西排序：背景调查排第一，工作练习、产品能力和演示排第二，然后才是各种面试。当它们结论不一致时，我们就按这个顺序来判断。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:24:12):\nShishir, I feel like you have five books in you that you need to write on so many of these topics. This is such good stuff. I wish I could keep going. I know you have to run. So we have this final lightning round. So I'm going to ask you five questions. There's one at the end I didn't tell you about ahead of time, so it's going to be a surprise. And so I'm just going to ask you these quick questions. Let me know what comes to mind. Okay. First question, just what are two, three books that you find that you recommend most to other people? Oh, pulling out the bookshelf.",
+      "zh": "Lenny Rachitsky (01:24:12):\nShishir，我感觉这些话题里，你至少藏着五本书该写出来。这些内容太棒了。真希望能一直聊下去，但我知道你得走了。所以我们进入最后的快问快答环节。我会问你五个问题，最后有一个是我事先没告诉你的，算是个惊喜。我就快速问这几个问题，你想到什么就说什么。好，第一个问题：有哪两三本书是你最常推荐给别人的？哦，直接把书架搬出来了。"
+    },
+    {
+      "en": "Shishir Mehrotra (01:24:40):\nPull up [inaudible 01:24:40]. One I already said and we talked about. So this would take two of the slots. The next one on my list is Switch by Chip and Dan Heath, How to Change Things When Change Is Hard. The other one, this is probably a surprising one, it's called Understanding Comics by Scott McCloud.",
+      "zh": "Shishir Mehrotra (01:24:40):\n把[听不清 01:24:40]调出来。有一本我已经说过、我们也聊过了，所以它会占掉两个名额。我清单上的下一本是 Chip Heath 和 Dan Heath 的《Switch》（瞬变），副标题是《How to Change Things When Change Is Hard》（改变很难时，如何促成改变）。另一本可能会让你意外，是 Scott McCloud 的《Understanding Comics》（理解漫画）。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:24:53):\nWow.",
+      "zh": "Lenny Rachitsky (01:24:53):\n哇。"
+    },
+    {
+      "en": "Shishir Mehrotra (01:24:54):\nSuper fun book. It's a comic book about comic books and you don't have to like comic books at all to love this book. It's basically... The starting point is over time communication has drifted at two extremes. So one is we've gotten very good at written form and the other is we've gotten very good at art, single pieces of art. And comics are the hybrid. They are drawing mixed with writing. Sometimes I think he calls it... Oh, God. He had a good term for it that I'm now forgetting, but he describes comics really well and he goes through the actual reasoning of why comics are structured the way they are. And one of the reasons it's so important to me is, and you could probably tell from how we talked about different things, is often a diagram that crystallizes something. The art of storytelling, diagramming, so on, I think is so critical for basically any part of life. And this book, it's so thought-provoking on how to do it. Understanding Comics by Scott McCloud.",
+      "zh": "Shishir Mehrotra (01:24:54):\n特别有意思的一本书。它是一本讲漫画的漫画书，而你完全不需要喜欢漫画，也会爱上这本书。它基本上是……出发点是：随着时间推移，沟通方式漂向了两个极端。一是我们在文字形式上变得非常擅长，二是我们在艺术、单幅艺术作品上变得非常擅长。而漫画是两者的混合体，是绘画与文字的结合。有时候我记得他把它叫做……天哪，他有个很好的说法，我现在想不起来了。但他把漫画描述得非常好，还完整推演了漫画为什么会是现在这种结构。它对我如此重要的一个原因是——从我们刚才聊各种事情的方式你大概也能看出来——常常是一张图把某件事凝练清楚了。讲故事的艺术、画图的艺术等等，我认为对生活中几乎任何领域都极其关键。而这本书在\"怎么做\"这件事上，特别发人深省。Scott McCloud 的《Understanding Comics》。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:25:48):\nUnderstanding Comics. Wow. Good choice. Okay. Favorite recent movie or TV show?",
+      "zh": "Lenny Rachitsky (01:25:48):\n《Understanding Comics》。哇，选得好。好，最近最喜欢的电影或剧集是什么？"
+    },
+    {
+      "en": "Shishir Mehrotra (01:25:52):\nOkay. Couple that come to mind. Only Murders in the Building is a really fun one. And my family got really into the Marvel series during the pandemic. And so WandaVision, if anybody hasn't seen that. If you're not into superhero stuff and so on, which I'm not really that... I'm actually more of a DC comics person. I like Superman. But WandaVision is one of the best pieces of art that I've seen done in a very long time. Very well done show.",
+      "zh": "Shishir Mehrotra (01:25:52):\n好，脑子里冒出几部。《Only Murders in the Building》（大楼里只有谋杀）特别有趣。还有，疫情期间我们全家迷上了漫威的剧集。所以《WandaVision》（旺达幻视），如果有人还没看的话——就算你不喜欢超级英雄那类东西，我其实也没那么喜欢……我实际上更偏 DC 漫画，我喜欢超人。但《WandaVision》是我很久以来看过的最好的艺术作品之一。做得非常出色的一部剧。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:26:19):\nI feel with that show I had to... I gave up initially. I'm like, \"What the hell is this? What is going on?\"",
+      "zh": "Lenny Rachitsky (01:26:19):\n那部剧我一开始……我最初放弃了。我心想：\"这什么鬼？到底在演什么？\""
+    },
+    {
+      "en": "Shishir Mehrotra (01:26:19):\nI know.",
+      "zh": "Shishir Mehrotra (01:26:19):\n我懂。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:26:23):\nAnd then it gets good.",
+      "zh": "Lenny Rachitsky (01:26:23):\n然后它就好看起来了。"
+    },
+    {
+      "en": "Shishir Mehrotra (01:26:24):\nIt gets good. Yeah.",
+      "zh": "Shishir Mehrotra (01:26:24):\n后面就好看了。是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:26:25):\nAnd on the flip side, Only Murders in the Building. I don't know if you've seen the second season yet, but I'm just like... I'm done with it. I'm just tired of it now. I don't know what they're doing.",
+      "zh": "Lenny Rachitsky (01:26:25):\n反过来，《Only Murders in the Building》，我不知道你看第二季了没有，但我就是……我不想追了。我现在已经腻了。不知道他们在搞什么。"
+    },
+    {
+      "en": "Shishir Mehrotra (01:26:33):\nOh, yeah? We're only one episode into the second season, so we'll see. Maybe we'll give up too.",
+      "zh": "Shishir Mehrotra (01:26:33):\n哦，是吗？我们第二季才看了一集，再看看。说不定我们也会弃剧。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:26:33):\nGood luck. Okay.",
+      "zh": "Lenny Rachitsky (01:26:33):\n祝你好运。好。"
+    },
+    {
+      "en": "Shishir Mehrotra (01:26:40):\nThe preseason was so good. [inaudible 01:26:43]. And it's all about podcasters.",
+      "zh": "Shishir Mehrotra (01:26:40):\n第一季太好了。[听不清 01:26:43]。而且整部剧都是围绕播客主播展开的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:26:45):\nIt's like so meta around podcasters. Oh, man. Okay. Good segue. Okay. Favorite interview question/ you may have already answered this.",
+      "zh": "Lenny Rachitsky (01:26:45):\n围绕播客主播，特别 meta。哎呀。好，正好接上。好，最喜欢的面试问题——你可能已经回答过这个了。"
+    },
+    {
+      "en": "Shishir Mehrotra (01:26:53):\nThe teleporter one is definitely my favorite. My second favorite one, if I was going to give you a different one, is I have a series of questions around... Let me pull it here so I give you what the real question is, but is basically around a dashboard prompt. And the starting point of the question is, \"Pick a product.\" I [inaudible 01:27:15] say, \"Your favorite technical product.\" And the constraint is, \"It can't be something that you built, worked on or competed with. It's got to be in the space that you're not an expert in.\" And I generally ask people why, which is actually a really interesting passion test. And then I'll ask people, \"Design the one- page dashboard for that product. If you're the CEO, general manager, whatever, you run that product, what's on the dashboard? Why?\" It's an interesting [inaudible 01:27:39] question, E type question of like, \"Can you tell what's important for this product or not?\"",
+      "zh": "Shishir Mehrotra (01:26:53):\n传送门那道题肯定是我最喜欢的。如果要换一个，我第二喜欢的是一组围绕……我把它调出来，好把原题准确地念给你听，基本上是围绕一个仪表盘（dashboard）的命题展开的。问题的起点是：\"挑一个产品。\"我 [听不清 01:27:15] 会说：\"你最喜欢的技术类产品。\"限制条件是：\"不能是你自己做的、参与过的，或者跟它竞争过的产品。必须是你并不擅长的那个领域里的东西。\"然后我一般会问他们为什么选它——这其实是个特别有意思的热情测试。接着我会问：\"给这个产品设计一页纸的仪表盘。如果你是 CEO、总经理，随便什么角色，反正是你在管这个产品，仪表盘上会放什么？为什么？\"这是个很有意思的 [听不清 01:27:39] 问题，属于 E 型问题：你能不能判断出，对这个产品来说什么是重要的、什么不重要？"
+    },
+    {
+      "en": "(01:27:43):\nAnd then I ask them to basically redesign the product. And the way I do it is, \"You've been hired by a competitor to design a me too version of product. I'm going to leave aside for a moment that why you would want to build a me too version. What is the bare minimum of what you need to build?\" And then I tell them, \"You ran out of resources. You get a quarter of the scope and a quarter of the...\" Or, \"You get quarter of the time and a quarter of the team. What do you actually build?\" And then I get down to the other side of, \"You've decided you can differentiate in only one place. What do you do to differentiate?\" And so there are a series of questions that are basically a form of PSHE, but just formed around a new problem space that lets people wander a little bit. I've seen some really amazing answers to that.",
+      "zh": "(01:27:43):\n然后我让他们重新设计这个产品。我的问法是：\"一家竞争对手把你挖过去，让你做一个跟风版（me too）的产品。我们先不讨论你为什么想做一个跟风版这件事。你必须做出来的最小集合是什么？\"接着我告诉他们：\"资源不够了。你只有四分之一的范围，和四分之一的……\"或者说：\"你只有四分之一的时间、四分之一的团队。你实际会做什么？\"然后再走到另一头：\"你决定只在一个地方做差异化。你会怎么做出差异？\"所以这是一连串问题，本质上是 PSHE 的一种变体，只不过换到了一个新的问题空间里，让人可以稍微放开一点去想。我见过一些非常精彩的回答。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:28:27):\nThere's also a lot of [inaudible 01:28:28] question elements to this sequence. Wow. Excellent. Okay. Who else in the industry do you respect as a thought leader? Who comes to mind?",
+      "zh": "Lenny Rachitsky (01:28:27):\n这一串问题里也有很多 [听不清 01:28:28] 问题的成分。哇，太棒了。好，行业里还有谁是你敬重的思想领袖？你脑子里会冒出谁？"
+    },
+    {
+      "en": "Shishir Mehrotra (01:28:37):\nOther than you? I have to ask. Present company excluded?",
+      "zh": "Shishir Mehrotra (01:28:37):\n除了你之外？我得先问一句。在座的不算？"
+    },
+    {
+      "en": "Lenny Rachitsky (01:28:40):\nYeah. That's great. [inaudible 01:28:41].",
+      "zh": "Lenny Rachitsky (01:28:40):\n对，太好了。[听不清 01:28:41]。"
+    },
+    {
+      "en": "Shishir Mehrotra (01:28:43):\nBy the way, your newsletter is one of my top reads.",
+      "zh": "Shishir Mehrotra (01:28:43):\n顺便说一句，你的 newsletter 是我最常读的几个之一。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:28:45):\nOh, wow.",
+      "zh": "Lenny Rachitsky (01:28:45):\n哦，哇。"
+    },
+    {
+      "en": "Shishir Mehrotra (01:28:45):\nI think that yours and Ben Thompson from Stratechery are two of the ones that... I think you both have a very natural instinct for writing and synthesizing things that people are feeling with a clarity that's really helpful. So I really appreciate that.",
+      "zh": "Shishir Mehrotra (01:28:45):\n我觉得你的，还有 Stratechery 的 Ben Thompson，是两个……我觉得你们俩都有一种很天然的本能，能把大家心里模模糊糊感觉到的东西写出来、梳理清楚，而且清晰得特别有用。所以我真的很欣赏这一点。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:29:05):\nAppreciate that.",
+      "zh": "Lenny Rachitsky (01:29:05):\n谢谢，很感激。"
+    },
+    {
+      "en": "Shishir Mehrotra (01:29:06):\nI mean, I think the rituals process has exposed me to some really amazing leaders. Talked about Ariana. I always learn a lot when I talk to Ariana. [inaudible 01:29:14] has contributed a bunch. I think he's really helpful and is... And I can't believe he basically had no Twitter followers at the beginning of the pandemic. And his tweet are just total gold and so insightful and well put together. Fidji Simo is someone that I learned a lot from. She now runs Instacart. Daniel from Spotify, Daniel Ek. I think he's got this really unique way of thinking about the world, and he's also one of the few people that can hold a very long-term view and a very short-term view at the same time. Fantastic ethics. I'd also say my entire board, Reid, Reid Hoffman, [inaudible 01:29:51], Mamoon Hamid, Quentin Clark, Sarah Guo. I think they're all amazing and I'm super lucky to have a group of people I can call with questions.",
+      "zh": "Shishir Mehrotra (01:29:06):\n我是说，我觉得 rituals 这个过程让我接触到了一些非常了不起的领导者。前面说过 Ariana。每次跟 Ariana 聊，我都能学到很多。[听不清 01:29:14] 也贡献了不少内容。我觉得他特别有帮助，而且……我简直不敢相信，疫情刚开始的时候他基本上没有 Twitter 粉丝。他的推文全是干货，洞察力强，组织得也好。Fidji Simo 是我从她身上学到很多的一个人，她现在管 Instacart。Spotify 的 Daniel，Daniel Ek。我觉得他看世界的方式非常独特，而且他是少数几个能同时持有超长期视角和超短期视角的人。职业操守也非常出色。我还要说我的整个董事会：Reid，Reid Hoffman，[听不清 01:29:51]，Mamoon Hamid，Quentin Clark，Sarah Guo。我觉得他们都很了不起，能有这么一群人让我随时带着问题打电话过去，我实在太幸运了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:30:00):\nAwesome. Someone's going to have a lot of work on these show notes. That list. Okay. Final question. What's your go-to karaoke song or dance move at a wedding?",
+      "zh": "Lenny Rachitsky (01:30:00):\n太棒了。整理这期节目笔记的人可有得忙了，就这份名单。好，最后一个问题。你在婚礼上的必点卡拉 OK 曲目或者招牌舞步是什么？"
+    },
+    {
+      "en": "Shishir Mehrotra (01:30:09):\nKaraoke song is If I Had $1000000 by the Barenaked Ladies, and it's a... If people don't remember the song, part of the reason it's my favorite is I'm a very mediocre singer and you don't have to be that good a singer and everybody can sing along so you can bring everybody into it. And it's just such a fun song, If I Had $1000000.",
+      "zh": "Shishir Mehrotra (01:30:09):\n卡拉 OK 曲目是 Barenaked Ladies 的《If I Had $1000000》，它是……如果有人不记得这首歌，我之所以最喜欢它，一部分原因是我唱歌水平很一般，而这首歌不需要你唱得多好，所有人都能跟着一起唱，你可以把全场都带进来。它就是一首特别欢乐的歌，《If I Had $1000000》。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:30:28):\nYou're as thoughtful about your karaoke songs as you are about everything else you're doing. Shishir, thank you so much for being on this podcast. You've set a really high bar for CO guests, so we'll see who comes up next. Two final questions. Where can folks find you online if they want to reach out or learn more? And how can listeners be useful to you?",
+      "zh": "Lenny Rachitsky (01:30:28):\n你连选卡拉 OK 曲目都跟你做其他所有事情一样深思熟虑。Shishir，非常感谢你来上这档播客。你把 CO 类嘉宾的标准拉得很高，我们看看接下来谁能接得住。最后两个问题。如果大家想联系你或者了解更多，在网上哪里能找到你？以及听众能怎么帮到你？"
+    },
+    {
+      "en": "Shishir Mehrotra (01:30:44):\nOkay. I'll give the same answer to both. Well, I'm easy to find, one of the benefits of having a not very common name. It's easy to find me on basically every platform so you can find me on Twitter. It's easy to DM me, Shishir@Coda.io. It'll get to right to me. But in terms of being useful to me and also finding me, I would highly recommend joining the Rituals of Great Teams Braintrust. And I think it's a pretty fun experience to get a chance to contribute to a book like that. And hopefully if you've made it this far in the episode, then you probably are interested. And so I think you'll find it interesting. And I'm having a lot of fun with the people in that Braintrust.",
+      "zh": "Shishir Mehrotra (01:31:44 之前的 01:30:44):\n好，这两个问题我给同一个答案。首先我很好找，名字不太常见的好处之一就是这个。基本上每个平台上都能找到我，Twitter 上就有。给我发私信也很方便，Shishir@Coda.io，直接就能到我这儿。但说到怎么帮到我、同时也怎么找到我，我强烈推荐加入 Rituals of Great Teams Braintrust。我觉得能有机会为这样一本书出一份力，是件挺有意思的事。如果你已经听到节目的这个位置了，那你大概是有兴趣的，所以我想你会觉得它有意思。我跟那个 Braintrust 里的人相处得非常开心。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:31:18):\nAmazing. I'm definitely going to join. Thank you, Shishir.",
+      "zh": "Lenny Rachitsky (01:31:18):\n太好了。我肯定要加入。谢谢你，Shishir。"
+    },
+    {
+      "en": "Shishir Mehrotra (01:31:22):\nYeah. All right. Thank you so much, Lenny. That was really fun.",
+      "zh": "Shishir Mehrotra (01:31:22):\n嗯，好的。太感谢你了，Lenny。这次聊得真开心。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:31:24):\nThank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com. See you in the next episode.",
+      "zh": "Lenny Rachitsky (01:31:24):\n非常感谢你的收听。如果你觉得这期内容有价值，可以在 Apple Podcasts、Spotify 或你常用的播客 App 上订阅本节目。也请考虑给我们打个分或留个评论，这对其他听众找到这档播客真的很有帮助。你可以在 lennyspodcast.com 上找到所有往期节目，或者了解更多关于本节目的信息。下期见。"
+    }
+  ]
+}

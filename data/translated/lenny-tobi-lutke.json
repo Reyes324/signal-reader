@@ -1,0 +1,711 @@
+{
+  "id": "lenny-tobi-lutke",
+  "title": "Tobi Lütke (Shopify CEO): First-principles leadership & AI-first company",
+  "author": "Tobi Lütke × Lenny Rachitsky",
+  "org": "Shopify",
+  "category": "AI 前沿访谈",
+  "type": "podcast",
+  "url": "https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/tobi-lutke/transcript.md",
+  "wordCount": 16377,
+  "zhCharCount": 32253,
+  "audioFile": "/data/audio/lenny-tobi-lutke.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:33:30.798Z",
+  "summaryData": {
+    "title_zh": "Shopify CEO Tobi Lütke：第一性原理、无限游戏，与把人的潜能逼到极致",
+    "one_liner": "领导者的职责不是维持和气，而是压缩时间、注入热量，把人推到他们自己都不敢想的潜能上限。",
+    "summary": "这是 Lenny Rachitsky 对 Shopify 创始人兼 CEO Tobi Lütke 的一次长谈。Lenny 从两个反复出现的主题切入——第一性原理思考与最大化人的潜能——并绕开正面提问，从员工口中的「Tobi 龙卷风」谈起：他会在极短时间内推翻一个项目、重组团队，让原班人马成为下一版本的创始人。Tobi 的辩护逻辑很硬：要么我错了，那我必须尽快搞懂为什么；要么我对了，那让人继续做注定失败的事就是不公平；而装作没看见，是对 CEO 责任的弃守。他把职业生涯视为有限的四十年，目标是「在终点回望时，能列出最多让自己骄傲的作品」。由此延伸出他对教育、指标与产品的一整套类比：机器学习的过拟合就是商业里的古德哈特定律，学校用固定时间给可变理解打分，恰恰微调掉了孩子天生的好奇心。对产品与技术从业者最有价值的两点：一是把自己当产品经营，在几个细分交叉点上做到「好到无法被忽视」；二是产品质量最终只反映创作者有多在乎它——这件事无法量化，却能带来十倍差距。",
+    "key_points": [
+      "「Tobi 龙卷风」的本质是压缩时间：发现方向不对就立刻停项、重组，原团队成为新版本的创始人。他的三选一推理是——我错了就得赶紧弄懂原因，我对了就不能让人白干，而视而不见等于放弃 CEO 职责。职业生涯幸运的话只有四十年，不该耗在注定不成的事上。",
+      "没有人接近自己的潜能上限。Tobi 认为世界关于人的潜能「充满谎言」，学校用固定时长给可变的理解程度打分，与真实学习规律无关；他把持续提醒他人潜能、并按潜能而非当前水平相互问责，视为领导者最有价值的工作，也承认这让他常常失望——包括对自己。",
+      "过拟合 = 古德哈特定律：任何变成目标的指标就不再是好指标。他用机器学习类比教育——孩子有一个「基础模型」，学校对其进行微调，结果丢失了好奇心的神经元。他家择校的目标函数不是分数，而是保住好奇心。跨领域学习能挖出这些「隐藏的和谐」，即 enduring 的正确洞察。",
+      "把自己当产品经营：雇佣本质是一次双向订阅（talent as a service），关键不是导师或升职，而是「你在什么上好到无法被忽视」。他主张在三到五个细分领域的交叉点上做到极致，并以 Shopify 招来动态语言 GC/JIT 方向的博士把 Ruby 提速、再合并回 Ruby Core 为例。"
+    ],
+    "quotes": [
+      "我真真切切地认为，这个星球上没有任何一个人接近自己的潜能上限。每个人都比自己以为的要强得多得多。不断提醒人们他们自身的潜能，其实是一件极其美好的事。",
+      "世界上每一个产品，其质量最终只是一面镜子，映照出创造它的人到底有多在乎它。如果做产品的人不在乎，就不可能做出伟大的产品。"
+    ],
+    "tags": [
+      "第一性原理",
+      "领导力与人才管理",
+      "Shopify",
+      "产品哲学",
+      "创始人模式",
+      "个人成长"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# Tobi Lütke's leadership playbook: First principles, infinite games, and maximizing human potential",
+      "zh": "# Tobi Lütke 的领导力手册：第一性原理、无限游戏，以及最大化人的潜能"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 访谈逐字稿"
+    },
+    {
+      "en": "Tobi Lütke (00:00:00):\nYour podcast is a podcast by a builder for other builders. Here's the most interesting question I think people can ask builders, what is your energy source? My energy source is dissatisfaction with status quo. There are so many books are about this ... Technology leading to dystopia. Like no one who really thinks about this would want to be born into a world 20 years before today. I think today is the dystopia of the future. It behooves us to try to build the kinds of products that leads in ... Towards progress.",
+      "zh": "Tobi Lütke (00:00:00)：\n你的播客是一个由 builder（创造者）做给其他 builder 听的播客。我觉得人们能向 builder 提出的最有意思的问题是：你的能量来源是什么？我的能量来源是对现状的不满。有太多书都在讲这个……技术通向反乌托邦。可真正认真想过这件事的人，没有一个会愿意出生在比今天早 20 年的世界里。我认为，今天就是未来的那个反乌托邦。我们有责任去努力做出那种能把事情引向……引向进步的产品。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:28):\nThere's a couple quotes along these lines I've seen that describe the way you think about this stuff. \"If most people are doing it a certain way I by default don't want to do it that way.\"",
+      "zh": "Lenny Rachitsky (00:00:28)：\n我见过几句类似的话，正好描述了你对这类事情的思考方式。\"如果大多数人都在用某种方式做事，我默认就不想那么做。\""
+    },
+    {
+      "en": "Tobi Lütke (00:00:34):\nThere's an aesthetic in the world that exists which is that business people dress in suit and tie, they are speaking much more sophisticated than I do, usually without an accent. They usually have a stick and show dramatically at the chart that is behind them. How much is that aesthetic overlapped with outperformance? Pessimism sounds extremely sophisticated. Optimism always sounds dumb or at least naive. The most powerful unquantifiable things in the word of business are fun and delight.",
+      "zh": "Tobi Lütke (00:00:34)：\n世界上存在一种审美定式：生意人穿西装打领带，说话比我讲究得多，通常还没有口音。他们手里往往拿根指示棒，戏剧化地指向身后的图表。这套审美和真正的超额表现，重合度到底有多高？悲观主义听上去极其深刻。乐观主义听起来总是很蠢，至少也很天真。商业世界里最强大、却无法量化的东西，是乐趣和愉悦。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:01:04):\nI don't know of any other company that operates where the founder has this 100-year vision of where the product needs to go and working backwards from that.",
+      "zh": "Lenny Rachitsky (00:01:04)：\n我不知道还有哪家公司是这样运转的：创始人对产品该走向哪里有一个百年愿景，然后从那里倒推回来做事。"
+    },
+    {
+      "en": "Tobi Lütke (00:01:11):\nI talk about look in the future and then think backwards a lot, right? It's like what would we want to have done 20 years ago on this? We have very long-term plans. At 100 years you can't talk about this software project but you can talk about the mission itself, whatever things that will survive for 80 years that are left on this particular timeframe. Entrepreneurship is just precious. Shopify exists, basically, to make entrepreneurship more common.",
+      "zh": "Tobi Lütke (00:01:11)：\n我经常说，先看向未来，再倒推回来思考，对吧？就像是在问：这件事上，我们希望 20 年前就已经做了什么？我们有非常长期的规划。放到 100 年的尺度上，你没法谈某个软件项目，但你可以谈使命本身——在这个特定时间跨度里，还剩下的那些能存续 80 年的东西。创业精神实在太珍贵了。Shopify 存在的意义，基本上就是让创业变得更普遍。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:01:35):\nIs there anything you want to leave listeners with?",
+      "zh": "Lenny Rachitsky (00:01:35)：\n有什么话是你想留给听众的吗？"
+    },
+    {
+      "en": "Tobi Lütke (00:01:37):\nI really, really, really think that there is not a single person on this planet who is even close to being at their maximum potential. Reminding people of their own potential constantly is actually a wonderful thing to do.",
+      "zh": "Tobi Lütke (00:01:37)：\n我真的、真的、真的认为，这个星球上没有一个人接近发挥出自己的最大潜能。不断提醒人们他们自身的潜能，其实是一件特别美好的事。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:01:54):\nToday my guest is Tobi Lütke. Toby is a man who needs no introduction so I'm going to keep this very short and get you right to this jam-packed conversation. If you enjoy this podcast don't forget to subscribe and follow it in your favorite podcasting app or YouTube, it's the best way to avoid missing future episodes and it helps the podcast tremendously. With that I bring you Tobi Lütke. This episode is brought to you by Sinch, the customer communications cloud. Here's the thing about digital customer communications. Whether you're sending marketing campaigns, verification codes, or account alerts you need them to reach users reliably, that's where Sinch comes in. Over 150,000 businesses including eight of the top 10 largest tech companies globally use Sinch's API to build messaging, email, and calling into their products.",
+      "zh": "Lenny Rachitsky (00:01:54)：\n今天的嘉宾是 Tobi Lütke。Tobi 是个不需要介绍的人，所以我就长话短说，直接带你进入这场信息量满满的对话。如果你喜欢这档播客，别忘了订阅，并在你常用的播客应用或 YouTube 上关注它，这是避免错过后续节目最好的方式，也对播客帮助极大。下面，有请 Tobi Lütke。本期节目由客户通信云平台 Sinch 赞助。数字客户通信是这么回事：无论你发送的是营销活动、验证码还是账户提醒，你都需要它们可靠地送达用户，这正是 Sinch 的用武之地。超过 15 万家企业——包括全球十大科技公司中的八家——都在用 Sinch 的 API，把消息、邮件和通话能力构建进自己的产品。"
+    },
+    {
+      "en": "(00:02:42):\nAnd there's something big happening in messaging that product teams need to know about, Rich Communication Services or RCS. Think of RCS as SMS 2.0. Instead of getting texts from a random number your users will see your verified company name and logo without needing to download anything new. It's a more secure and branded experience. Plus, you get features like interactive carousels and suggested replies. And here's why this matters. US carriers are starting to adopt RCS. Sinch is already helping major brands send RCS messages around the world. And they're helping Lenny's Podcast listeners get registered first before the rush hits the US market. Learn more at getstarted@sinch.com/Lenny. That's S-I-N-C-H.com/Lenny. Today's episode is brought to you by Liveblocks, the platform that turns your product into a place that users want to be. With ready-made collaborative features you can supercharge your product with experiences that only top=tier companies have been able to perfect until now. Think AI copilots like Notion, multiplayer like Figma, comments and notifications like Linear, and even collaborative editing like Google Docs. And all of that with minimal configuration or maintenance required. Companies from all kinds of industries and stages count on Liveblocks to drive engagement and growth in their products. Join them today and give your users an experience that turns them into daily active users. Sign up for a free account today at Liveblocks.io/Lenny. Tobi, thank you so much for being here. Welcome to the podcast.",
+      "zh": "(00:02:42)：\n消息领域正在发生一件大事，产品团队需要知道：Rich Communication Services，也就是 RCS。你可以把 RCS 理解成 SMS 2.0。用户收到的不再是一个陌生号码发来的短信，而是经过验证的公司名称和 logo，而且不需要下载任何新东西。这是一种更安全、更有品牌感的体验。此外，你还能用上交互式轮播卡片、推荐回复等功能。这件事之所以重要，是因为美国运营商已开始采用 RCS。Sinch 已经在帮助各大品牌在全球发送 RCS 消息，并且在帮助 Lenny's Podcast 的听众抢在美国市场爆发之前率先完成注册。了解详情请联系 getstarted@sinch.com/Lenny，也就是 S-I-N-C-H.com/Lenny。本期节目还由 Liveblocks 赞助，这个平台能把你的产品变成用户愿意待着的地方。借助现成的协作功能，你可以为产品注入此前只有顶尖公司才打磨得出来的体验：像 Notion 那样的 AI copilot，像 Figma 那样的多人协同，像 Linear 那样的评论与通知，甚至像 Google Docs 那样的协作编辑。而这一切只需要极少的配置和维护。各行各业、各个阶段的公司都依靠 Liveblocks 来推动产品的参与度与增长。今天就加入他们，给你的用户一种能让他们变成日活用户的体验。现在就到 Liveblocks.io/Lenny 注册免费账号。Tobi，非常感谢你来这里。欢迎来到这档播客。"
+    },
+    {
+      "en": "Tobi Lütke (00:04:24):\nI'm glad to be here. I'm excited for our conversation.",
+      "zh": "Tobi Lütke (00:04:24)：\n很高兴来到这里。我很期待我们这场对话。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:04:26):\nI've listened to so many of your other interviews, I've talked to a bunch of people that work for you. I want to try to do something a little different. There's basically two themes that emerged over and over and over as I've listened to you share advice, and interview, and in talking to people that work for you. One is thinking from first principles, the other is maximizing human potential. I'm just going to plant these seeds for now. I'm going to not ask about these directly, I'm going to come at these from the side with the many questions that I have for you. Something that I've heard people describe at Shopify called the Tobi tornado.",
+      "zh": "Lenny Rachitsky (00:04:26)：\n我听过你很多其他访谈，也和不少在你手下工作的人聊过。我想试着做点不太一样的事。在我听你分享建议、接受采访，以及和你的员工交谈的过程中，基本上有两个主题反复、反复、反复地出现。一个是从第一性原理出发思考，另一个是最大化人的潜能。我先在这儿埋下这两颗种子。我不会直接问这些，而是会用我准备的一堆问题，从侧面切入。有个说法我听 Shopify 的人提起过，叫\"Tobi 龙卷风\"。"
+    },
+    {
+      "en": "Tobi Lütke (00:05:01):\nOh, wow. Okay, that's a start. I like it.",
+      "zh": "Tobi Lütke (00:05:01)：\n哦，哇。好吧，这个开场不错。我喜欢。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:05:06):\nWhat is the Tobi tornado?",
+      "zh": "Lenny Rachitsky (00:05:06)：\n什么是 Tobi 龙卷风？"
+    },
+    {
+      "en": "Tobi Lütke (00:05:08):\nA Tobi tornado, I would say, is a whole lot of change management or a conversation or conflict or real talk compressed into a very short timeframe. I see something it doesn't ... It's not good, I have a conversation. I have learned something very quickly about hey, I need to update my priors, or cool, let's do it differently. At which point a project might be stopped and we get back together in a room and then we start a new version of a product. And everyone who's currently on the team, of that particular project, is no longer on the project but they are the founders of the next version which is built differently. And that might be a bit whiplashy for people. I mean, I certainly hope that's true, it's certainly what people tell me. It's also what they appreciate about the company. It's like what is best ends up mattering a lot.",
+      "zh": "Tobi Lütke (00:05:08)：\n所谓 Tobi 龙卷风，我会说，就是把一大堆变革管理、或者一场对话、冲突、掏心窝子的实话，压缩进极短的时间里。我看到某件事……它不太对劲，我就发起一场对话。我很快就搞明白了一件事：要么\"嘿，我得更新我的先验判断\"，要么\"很好，咱们换个做法\"。到这一步，某个项目可能就被叫停，我们重新聚到一个房间里，开始做产品的新版本。当下在那个项目团队里的所有人，都不再待在原项目上了，但他们成了下一个版本的创始团队，而这个版本会用不同的方式来构建。这对大家来说可能有点让人晕头转向。我是说，我当然希望确实如此，人们也确实是这么跟我说的。但这同时也是他们欣赏这家公司的地方。就像是，什么才是最好的，最终变得非常重要。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:06:08):\nBasically, it's you going into a chat room being like \"Hey, this\" ... \"We're going to end this project we're\" ... \"Let's try something else\" because you've discovered or realized this is a bad idea. Some people complain about this practice of like \"Oh, Tobi kills the we've been working on.\" My lens is, you realize we're just wasting time on this thing that is not going to work and we shouldn't do it. Is there anything there along those lines?",
+      "zh": "Lenny Rachitsky (00:06:08)：\n基本上就是你走进一个聊天室，说\"嘿，这个……\"\"我们要把这个项目停掉，我们……\"\"换个别的试试\"，因为你发现或意识到这是个馊主意。有些人会抱怨这种做法，比如\"唉，Tobi 把我们一直在做的东西砍了\"。我的视角是：你意识到我们只是在一件注定行不通的事情上浪费时间，不该再做下去。是不是大致就是这么回事？"
+    },
+    {
+      "en": "Tobi Lütke (00:06:32):\nNo. This is everything. Again, once I imagine something might be not the right thing to work on I'm either incorrect at which point this is super important that I understand why or I'm correct at which point it's super unfair for letting people work on something that isn't going to make it. There's a third wave which is I could also ignore it but that's an abjection of my CEO and founder responsibility that I'm absolutely not willing to make so that's just not a path forward that I see valid. I understand that's what a lot of people choose to do. So yeah, compressing time is important. We have a fairly limited time in our careers, right? Our careers are not that long. If you're lucky you have 40 years in the industry. Most people spent more time in school and then maybe leave later if they're so lucky that they can. So it's not even that.",
+      "zh": "Tobi Lütke (00:06:32)：\n不。这就是全部。再说一遍，一旦我觉得某件事可能不值得做，那要么是我错了——这时候搞清楚我为什么错就极其重要；要么是我对了——这时候还让大家继续做一件注定成不了的事，就极其不公平。还有第三种选择，就是我也可以视而不见，但那是对我作为 CEO 和创始人责任的背弃，我绝对不愿意这么做，所以在我看来那根本不是一条可行的路。我知道很多人会选择那么做。所以，是的，压缩时间很重要。我们职业生涯里的时间是相当有限的，对吧？我们的职业生涯没那么长。运气好的话，你能在这个行业干 40 年。大多数人在学校待的时间更久，之后如果足够幸运、能晚点退场，或许还能多干一阵。所以实际上连 40 年都不到。"
+    },
+    {
+      "en": "(00:07:33):\nI think you want to do the maximum amount of things you can be proud of at the end of your career. When you look back you want to be saying, \"Hey, holy shit, we shipped this thing which was absolutely an incredible contribution to a mission I cared about at a company that was full of other people who cared as much as I did.\" And also are very proud of working. And maybe even thinking of working with me and being really, really glad that we spent time on projects together. Yeah, none of this happens if everyone's sort of optimizing a thing that probably shouldn't be there, right? And, therefore, I think it's the better thing to do.",
+      "zh": "(00:07:33):\n我觉得，你会希望在职业生涯结束时，能让自己引以为豪的事情尽可能多。回头看的时候，你希望能说：\"嘿，太牛了，我们做出了这个东西，它对我在意的使命是一份了不起的贡献，而且是在一家满是和我一样在意这件事的人的公司里做出来的。\"他们也为自己的工作感到自豪，甚至会觉得跟我共事是件好事，会真心庆幸我们一起在某些项目上花过时间。是啊，如果每个人都在优化一个本来就不该存在的东西，这一切都不会发生，对吧？所以我认为，这才是更值得做的事。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:08:16):\nAnd, by the way, I love this way of describing ... Of compressing it in time to just make a decision, not focus on making it come across the most kind, nicest, sweetest way. When you give feedback to people when something is not the way that you think it could be or as good as you could be it's often very direct and often hard to hear. To me this comes across as you're trying to maximize their potential, you're trying to push them to do something better. Is there anything there that you think is a way of approaching feedback?",
+      "zh": "Lenny Rachitsky (00:08:16):\n顺便说一句，我很喜欢你这种描述方式……把时间压缩，直接做决定，而不是把心思放在怎么把话说得最体贴、最客气、最温柔上。当你给别人反馈，指出某件事没达到你认为它应有的样子、或者不够好的时候，往往非常直接，也往往很难听进去。在我看来，这传达出的意思是：你在尽力激发他们的潜能，你在推着他们把事情做得更好。关于对待反馈的方式，你有什么想补充的吗？"
+    },
+    {
+      "en": "Tobi Lütke (00:08:49):\nI really, really, really think that there is not a single person on this planet who is even close to being at their maximum potential. I just think everyone is way, way, way, way, way better than they think. And the reason why we're not performing at this level is a series of ideas, maybe certain approaches for cultivating our skills and our crafts that have not yet been discovered and, therefore, we could not take advantage of them. It's an environment that just narrows the focus on fairly unambitious things at which point you get stuck competing with literally everyone else in the world because everyone's unambitious.",
+      "zh": "Tobi Lütke (00:08:49):\n我真的、真的、真的认为，这个星球上没有任何一个人接近发挥出自己的最大潜能。我就是觉得，每个人都比自己以为的要强得多得多得多得多。而我们之所以没有在那个水平上表现，是因为有一系列想法、也许还有一些培养技能和手艺的方法尚未被发现，所以我们无从利用它们。还有一个原因是，环境把注意力收窄到了一些相当没有雄心的事情上，这时候你就陷入了和世界上所有其他人的竞争——因为所有人都没有雄心。"
+    },
+    {
+      "en": "(00:09:33):\nI have found that reminding people of their own potential constantly is actually a wonderful thing to do. And I have a history of being right about people's potential more than they are themselves. Now, in a way, this dooms me fairly often to be disappointed, right, in myself. By the way, I'm talking about myself here too. I think I have way more potential than what I bring to bear and I hate that so I'm trying to cultivate the skills that I need for tomorrow and constantly challenge myself. I'm harder on myself than on anyone else. By some discount rate act equally to the people around me, especially the ones who just so, obviously, are brilliant.",
+      "zh": "(00:09:33):\n我发现，不断提醒别人他们自身的潜能，其实是件很棒的事。而且在判断别人的潜能这件事上，我一向比他们自己判断得更准。当然，从某种意义上说，这也让我注定要经常失望，对吧，对自己失望。顺便说一句，我这里说的也包括我自己。我觉得自己的潜能远远超过我实际发挥出来的部分，我很讨厌这一点，所以我在努力培养明天需要的技能，不断挑战自己。我对自己比对任何人都严苛。按某种折算率算下来，我对身边的人也一样，尤其是那些明摆着才华出众的人。"
+    },
+    {
+      "en": "(00:10:23):\nSpending time and longer time in careers with people and then holding them to a high standard means that they accomplish very often things that just they didn't imagine they could. To me this is the most wonderful thing to see. And frankly this is a throughline for all of my career because this ... My product is that. I want my product to cause people to be more successful than they thought they could. And, in fact, become more ambitious about what they are building with their online stores and their businesses than they are actually initially set out to do.",
+      "zh": "(00:10:23):\n在职业生涯中与人长期共事，同时对他们保持高标准，意味着他们常常能完成一些自己原本想象不到能做到的事。对我来说，这是最值得看到的事。坦白说，这也是贯穿我整个职业生涯的一条主线，因为……我的产品就是这个。我希望我的产品能让人们比自己以为的更成功，事实上，让他们在用网店和自己的生意去构建东西时，变得比最初设想的更有雄心。"
+    },
+    {
+      "en": "(00:10:56):\nBecause something like this happened to me, right? I started a snowboard store at some point. I didn't set out to build Shopify. If you are committed to following your curiosity as to the next step, and optimize for maximum amount of learning when you choose these steps, it takes you from one place to another and you actually realize the world's full of lies about human potential and progress. Maybe people are not malicious about it but they're definitely confused about it. School teaches you that you have to learn this particular piece of math in this 12 month period, and it doesn't matter how much you understand it. It's like the outcome can be variable and will grade you on a variable outcome for a fixed amount of time which has nothing to do with anything I've ever seen or learned or see ... Or witnessed about how to actually learn things. You follow that thread and you just find that there is no speed limit for personal growth. In a way Shopify has been a wonderful experimental lab for this sort of conviction. I've just seen this to come to be true. And, of course, hearing from someone that you respect that \"Hey, I think you had it in you to do this thing significantly better because I think you probably saw fairly early in the project this sort of path A path B. You chose path B potentially out of convenience even though you knew that wasn't the right thing. And I actually expected better of you and I expected\" ... \"I think the next time this happens in your career you should go path A because\" ... \"Based on your conviction.\" And, therefore, that's hard to hear, right, because it's right. But it's also extremely valuable, right? What I love is an environment of people who are holding each other accountable to the actual potential rather than sort of their current level plus or ... Plus some, I don't know, a little bit extra.",
+      "zh": "(00:10:56):\n因为我自己就经历过这样的事，对吧？我当初开了一家滑雪板店，并没有打算做出 Shopify。如果你决心跟着好奇心走下一步，并且在选择这些步骤时以最大化学习量为目标，它会把你从一个地方带到另一个地方，然后你会真正意识到：关于人的潜能和进步，这个世界充满了谎言。也许人们并非出于恶意，但他们对此确实是糊涂的。学校教你必须在某个 12 个月的周期里学会某一块特定的数学，而你到底理解了多少并不重要。结果可以是浮动的，它用一个固定的时长去给你那个浮动的结果打分——这跟我见过、学过、或者说亲眼见证过的任何真正学会东西的方式都毫无关系。顺着这条线索走下去，你会发现个人成长根本没有限速。从某种意义上说，Shopify 一直是验证这类信念的绝佳实验室。我只是眼见它一次次成真。当然，从一个你尊重的人那里听到这样的话：\"嘿，我觉得你本来有能力把这件事做得好得多，因为我觉得你可能在项目很早的时候就看到了路径 A 和路径 B。你选了路径 B，可能只是图省事，尽管你知道那不对。我其实对你有更高的期待，我觉得\"……\"我觉得下次在你职业生涯里再遇到这种情况，你应该走路径 A，因为\"……\"基于你的信念。\"所以，这话很难听进去，对吧，因为它是对的。但它也极其有价值，对吧？我喜欢的，是这样一种环境：人们彼此督促，对标的是真实的潜能，而不是当前水平再加上……再加上一点，我也说不清，一点点额外的量。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:13:19):\nThere's so many threads I want to follow here. The example of the school is such a pertinent one. To me right now we're looking at preschools for our son and I'm ... They're describing their education philosophy I'm like, I don't know why I should believe this is the right approach. And it makes me just want to spend all this time researching what education approach works. I know it's just preschool and maybe not as critical yet.",
+      "zh": "Lenny Rachitsky (00:13:19):\n这里有太多线索我想顺着聊下去。学校那个例子太贴切了。我现在正在给儿子看幼儿园，他们在介绍自己的教育理念，我心里想的是：我不知道为什么我该相信这是对的路子。这让我只想花大量时间去研究到底哪种教育方式有效。我知道这只是幼儿园，也许还没那么关键。"
+    },
+    {
+      "en": "Tobi Lütke (00:13:38):\nDid you have a bet yet? I have three kids too and this is sort of a decision that every parent faces, right? So many of your listeners are probably product managers of machine learning products that maybe this resonates. So there's a funny thing about machine learning which you're just like ... You train on a lot of data, and, hopefully, you get something that predicts the thing you want it to predict correctly out of it. The biggest problem of this is overfitting, right? What does good look like, a loss function? Which is a heuristic because it's not the actual task that the thing will do in the future it's something that proxies to the task that you want the thing to do in the future. Predict fraud, predict the next word, whatever. So overfitting is basically model learning how to cheat on the benchmark or on the fitness function.",
+      "zh": "Tobi Lütke (00:13:38):\n你定下来了吗？我也有三个孩子，这是每个家长都要面对的决定，对吧？你的听众里应该有很多是做机器学习产品的产品经理，也许这个类比会引起共鸣。机器学习里有件很有意思的事，就是……你用大量数据去训练，希望最后得到的东西能正确预测你想让它预测的东西。这里最大的问题是过拟合，对吧？什么算\"好\"？损失函数。而它只是个启发式的替代物，因为它并不是这个东西将来要做的真实任务，而是那个未来任务的一个代理指标。预测欺诈、预测下一个词，等等。所以过拟合本质上就是模型学会了如何在基准测试或适应度函数上作弊。"
+    },
+    {
+      "en": "(00:14:39):\nSo there's a business analogy of this which is that ... It's called Goodhart's law. It's literally the same thing as overfitting just for businesses. Goodhart's law just says, \"Any metric that becomes a goal ceases to be a good metric.\" Same exact thing. The universal truths are things that almost any competitive field will invent for itself by different terminology often. And I think this is also, by the way, why it's so interesting to focus on personal growth and learning a lot about a lot because you end up finding these sort of hidden harmonies behind things, the things that are clearly enduring correct insights. So overfitting, Goodhart's law are the same thing. School optimizes for what? Marks supposedly, right? In fact, overfitting in school is literally the kids cheating to get marks, right? You get another analogy. What is however the right loss function for children? Have you made a decision yet?",
+      "zh": "(00:14:39):\n商业世界里有个对应的说法……叫古德哈特定律（Goodhart's law）。它就是商业版的过拟合，一模一样。古德哈特定律说的是：\"任何一旦变成目标的指标，就不再是好指标。\"完全同一回事。那些普适真理，几乎任何一个竞争性领域都会自己重新发明一遍，只是常常换个术语。顺便说，我觉得这也是为什么专注于个人成长、广泛地学习各种东西如此有趣——你最终会发现事物背后那些隐藏的和谐，那些显然经得起时间考验的正确洞见。所以过拟合和古德哈特定律是同一件事。学校优化的是什么？据说是分数，对吧？事实上，学校里的过拟合，就是孩子为了拿分而作弊，对吧？又多了一个类比。那么，对孩子来说，正确的损失函数是什么？你定下来了吗？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:15:53):\nNo, I have not we just started down this path. You told me-",
+      "zh": "Lenny Rachitsky (00:15:53):\n没有，我们才刚开始走这条路。你跟我说——"
+    },
+    {
+      "en": "Tobi Lütke (00:15:55):\nIt's the kind of thing [inaudible 00:15:57]. You have to actually go fairly deep in philosophy to figure this out. And then again afterwards you can build, you can find the schools that you like. For us it was just maintaining curiosity. This is a completely different goal from being good at marks. But I just think everyone's born extremely curious and school has a habit of getting it out of kids. Literally, there's a foundation model of a child, and you fine-tune it at school, and it just loses the neurons of curiosity because it's actually discouraged to meander into other topics and explore them just because they're interesting. I don't know. This is sort of not the beat of a podcast but I just think about this a lot. It's funny how these things just recur constantly.",
+      "zh": "Tobi Lütke (00:15:55):\n这种事[听不清 00:15:57]。你得真的往哲学里钻得挺深，才能想明白。想明白之后你才能去挑，去找你喜欢的学校。对我们来说，标准就是保持好奇心。这跟\"分数好\"是完全不同的目标。我就是觉得，每个人生来都极其好奇，而学校有个习惯，就是把好奇心从孩子身上弄没了。真的，孩子就像一个基础模型（foundation model），你在学校里对它做微调，结果它丢掉了好奇心那些神经元，因为跑去别的话题里瞎逛、仅仅因为有趣就去探索，实际上是不被鼓励的。我也不知道。这大概不太符合一档播客的调性，但我确实经常想这些。有意思的是，这些东西总是反复出现。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:16:48):\nSo when Archie was on the podcast, he's the head of growth at Shopify ... I don't know if that's his official role. Basically drives a lot of the growth. He talked about how the core product team, outside of the growth team, operates without KPIs, without specific goals. And decisions are driven by taste and intuition primarily you, and Glen, and some other leaders. And a lot of people heard that and they're like \"I\" ... \"First, I don't believe that. Second of all, how does one operate that way when there's no data to tell us exactly what is right and good?\" So the question I have is just how does one operate in that way successfully? What does it take for a company to work that way because a lot of people will try it and fail?",
+      "zh": "Lenny Rachitsky (00:16:48):\nArchie 上我们播客的时候——他是 Shopify 的增长负责人……我不确定这是不是他的正式头衔，反正增长这块很大程度是他在推动。他讲到，核心产品团队（增长团队之外）是不设 KPI、不设具体目标来运作的，决策主要靠品味和直觉，靠你、Glen，还有其他几位领导者。很多人听完的反应是：\"第一，我不信。第二，没有数据告诉我们到底什么是对的、什么是好的，这样怎么运作？\"所以我的问题就是：一家公司要怎么才能把这种方式跑通？需要什么条件？因为很多人试了，都失败了。"
+    },
+    {
+      "en": "Tobi Lütke (00:17:25):\nThis is very close to what I just talked about before with [inaudible 00:17:28]. Goodhart's law is real. The moment a metric becomes a goal it's no longer a useful metric, right? I think that's more or less a precise wording. Why? Because no metric by itself is a complete heuristic for a complex business because business are complex. There's a million of different tensions in a company and you can't all keep them in harmony by optimizing for one fix. It's true that we don't have KPIs and we don't have at least OKRs in the Silicon Valley sense but we are extremely data-informed. We have invested enormous amounts of money and time into systems that give us basically everything at our fingertips. I sent this demo to other founders and they're completely bowled over by the way we can dig into basically every constituent atomic bit part that makes up the cohort that just got formed 15 minutes ago by the end of a ... At the end of a quarter or month or week.",
+      "zh": "Tobi Lütke (00:17:25):\n这跟我刚才讲的 [听不清 00:17:28] 非常接近。古德哈特定律是真实存在的：一个指标一旦变成目标，它就不再是个有用的指标了，对吧？我记得原话大致就是这么说的。为什么？因为商业本身是复杂的，没有任何单一指标能构成一套完整的判断标准。一家公司内部有上百万种彼此拉扯的张力，你不可能靠优化某一个点就让它们全都和谐。我们确实没有 KPI，至少没有硅谷意义上的 OKR，但我们极其重视数据。我们投入了巨额的资金和时间去建系统，让几乎所有信息都触手可及。我把这套东西的演示发给其他创始人看，他们完全被震住了：我们能一路下钻到构成某个用户群的每一个原子级细节，而这个群体可能是十五分钟前才刚刚形成的……在一个季度、一个月或一周结束的时候。"
+    },
+    {
+      "en": "(00:18:39):\nIn a lot of different places, this is one of them but also in its products, it's just not overfitting for the quantifiable. Everyone competes for everything but it's highly quantifiable because it's ... It's fun, it's like a game. You tweak a number and 0.1 more is better than 0.1 less. That's an immediate gratification thing. But I just think the overlap of most valuable things you can do with a product, and for things that happen to be fully quantifiable, it's like maybe 20% which leaves 80% of a value space unaddressable by the people who will only look at quantifiable things. Shopify is comfortable with the unquantifiable things such as tastes, quality, passion, love, hate. It's with the strong emotions that people have.",
+      "zh": "(00:18:39):\n这一点体现在很多地方，这只是其中之一，也体现在产品里——说白了就是不对可量化的东西过拟合。所有东西都有人竞争，但可量化的那部分特别好玩，像打游戏一样：你调一个数字，多 0.1 就是比少 0.1 好，即时反馈、即时满足。可我一直觉得，你对一个产品能做的最有价值的那些事，和恰好能被完全量化的那些事，重叠部分大概只有 20%。也就是说，还有 80% 的价值空间，是那些只盯着可量化指标的人根本触及不到的。Shopify 能坦然面对不可量化的东西：品味、品质、热情、爱、恨，以及人们心里那些强烈的情绪。"
+    },
+    {
+      "en": "(00:19:49):\nThe sort of deep satisfaction that a craftsperson feels when they've done a job well is actually better proxy if you allow it to be then the ... Do a unit test pass. A unit tests might not pass. And the unit tests will pass 15 minutes later because we already fix them or adjust the one or two things so they support us. We have systems that tell us exactly if something goes the wrong way. There's an extremely sophisticated rollout system in Shopify that forever holdouts and correlates everything with everything for ... In every experiment and so on and so on and so on. But if you think about it as a cockpit for a pilot. The decisions are still made by pilots and we think this leads to better results. It's just the same with our product. There's plenty of A/B testing tools and all these things for commerce, and it's, of course, really important to figure out what your conversion rates are. But are you representing your brand is an unquantifiable question? Are you proud of the thing that you have built? Do you feel it's your own, right?",
+      "zh": "(00:19:49):\n一个手艺人把活儿干漂亮之后那种深层的满足感，如果你愿意承认它的效力，它其实是比\"单元测试有没有通过\"更好的代理指标。单元测试可能没通过，但十五分钟后就通过了，因为我们已经把它修好了，或者调整了一两个地方让它支持我们的做法。我们有系统能精确告诉我们什么时候事情走偏了。Shopify 有一套极其精密的发布系统，会永久保留对照组（holdout），在每个实验里把所有变量和其他所有变量做相关性分析，等等等等。但你可以把它想象成飞行员的驾驶舱：决定终究还是飞行员做的，我们认为这样结果更好。产品也是一样的道理。电商领域有大把 A/B 测试工具，搞清楚自己的转化率当然非常重要。但\"你有没有呈现出你的品牌\"，这是个不可量化的问题。你为自己做出来的东西感到骄傲吗？你觉得它是属于你的吗？"
+    },
+    {
+      "en": "(00:21:03):\nAnd so I think there needs to be more acceptance in businesses or for unquantifiable things. The most powerful, not unquantifiable things in the world of business are fun and delight. If people have fun when they're doing something that is just upstream from so ... Sorry, downstream from so many other things. I think that if all the metrics are pointing down but everyone says, \"My God, I'm having so much more fun,\" I think that the very next thing that will happen with some time delay is all metrics will start going up. And if that doesn't happen then we adjust course.",
+      "zh": "(00:21:03):\n所以我觉得，商业世界需要对不可量化的东西多一些接纳。商业世界里最强大的、不可量化的东西，是乐趣和愉悦。如果人们在做一件事的时候是开心的，那它就处在太多其他事情的……抱歉，是下游，是太多其他事情的下游。我认为，哪怕所有指标都在往下走，但每个人都说\"天哪，我做得比以前开心多了\"，那么接下来必然会发生的事——只是有一点时间延迟——就是所有指标开始往上走。如果没发生，那我们再调整方向。"
+    },
+    {
+      "en": "(00:21:51):\nThe reason why we specifically don't have OKRs and these things is because ... If you want to hold the unquantifiable as things that are stable and exist ... That people actually do really defer to them and really actually learn to be okay with someone just saying, \"Hey, this is actually just really great and they're shipping this\" then you need to make certain edits to a business that don't remind everyone too much of the companies they might have come from which the only way to get promoted is by driving the metric up. It's a bit of a [inaudible 00:22:24] conversation I suppose. Good on the fortune cookies saying, \"Shopify doesn't do OKRs or doesn't do metrics\" and so on. But it's actually just because the metrics take us [inaudible 00:22:37] function where we often defer to just more ... Sometimes a little bit emotional but generally less quantifiable things.",
+      "zh": "(00:21:51):\n我们之所以特意不设 OKR 这类东西，是因为……如果你想让那些不可量化的东西稳定地存在、真正被当回事，让人们真的愿意听从它们，真的能接受有人就说一句\"嘿，这个东西真的很棒，我们要发出去了\"，那你就得对公司做一些改造，别让大家总想起自己待过的那些公司——在那些地方，升职的唯一途径就是把指标拉上去。这算是个 [听不清 00:22:24] 的话题吧。那些幸运饼干式的小格言说\"Shopify 不做 OKR\"\"Shopify 不看指标\"之类的，说得挺好。但真实原因只是：指标会把我们带到 [听不清 00:22:37]，而我们常常更愿意听从另一些东西——有时带点情绪色彩，但总体上不那么可量化。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:22:48):\nI imagine if someone were to hear you describe this of focus on joy, and fun, and love, and delight, maybe ... It's easy to dismiss that.",
+      "zh": "Lenny Rachitsky (00:22:48):\n我想，如果有人听你这么讲专注喜悦、乐趣、爱和愉悦，可能……很容易就不当回事。"
+    },
+    {
+      "en": "Tobi Lütke (00:22:58):\nIt sounds completely idiotic, right? Again, there's an aesthetic in the world that exists which is that business people dress in suit and tie, they are speaking much more sophisticated than I do usually without an accent, have a full head of hair. They talk about metrics, they are in front of PowerPoint presentations, they usually have a stick and show dramatically at the pie chart that is behind them. And highly charismatic, highly ... So that's our aesthetic. How much is that aesthetic overlapped with our performance? I don't know but some of them ... Some people pull it off who are like this. I think the world is sort of stacked to lead us astray based on our stories about what optimal looks like are just so incorrect in so many ways. Optimism always sounds dumb, or at least naive. Pessimism sounds extremely sophisticated. Metrics driven sounds extremely sophisticated. Talking about fun sounds like naive.",
+      "zh": "Tobi Lütke (00:22:58):\n听起来完全像个傻子，对吧？再说一遍，这世上存在一种审美范式：生意人穿西装打领带，说话比我讲究得多，通常还没有口音，头发浓密。他们谈指标，站在 PowerPoint 前面，手里一般拿根指示棒，戏剧性地指向身后的饼图。极具个人魅力，极其……这就是我们脑子里的那套审美。可这套审美和真实的业绩表现，重叠度有多高？我不知道。有些人确实是这个样子，也确实做得很好。但我觉得这个世界某种程度上是在把我们往沟里带，因为我们关于\"最优解长什么样\"的那些故事，在太多方面都错得离谱。乐观主义听上去总是很蠢，至少很天真；悲观主义听上去极其深刻。数据驱动听上去极其深刻，谈论乐趣听上去就很天真。"
+    },
+    {
+      "en": "(00:24:14):\nWell, first of all, I've always ignored what people think generally. That came pretty natively to me somehow which I'm very lucky about. But I've now actually learned that almost all of the alpha in the world is now in the ... Exactly the things that are unobvious but true. And the things that people dismiss as naive or so. The most successful business person on planet Earth is Elon and he conforms to no idea of what the most sophisticated business person ought to be like in any which way you can imagine. I think we live in a world where the counterfactuals are winning because our ... Because aesthetics are just leading us astray.",
+      "zh": "(00:24:14):\n首先，我一向不太在意别人怎么想。这一点不知怎么就天生具备，我很幸运。但我现在真的意识到，这世上几乎所有的超额收益（alpha），恰恰都在那些不明显却正确的事情上，在那些被人斥为天真的东西上。地球上最成功的商人是 Elon，而无论你能想象出哪一种\"最老练的商人应该是什么样\"的标准，他都不符合。我觉得我们生活在这样一个世界里：反直觉的那一方正在赢，因为审美一直在把我们带偏。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:25:02):\nThis is an awesome segue to the other theme that I wanted to spend some time on which is thinking from first principles, Elon is the classic example of that. Honestly, I think you're the other most classic example of that these days. And we'll keep talking about all the ways you operate very differently from other companies which are examples of this. But I want to read a quote from Glen Coates, he shared with me, of how he sees you that gives an interesting lens into your first principles thinking. So here's what he said about you. \"Tobi is at his heart a true futurist, he's obsessed with the way things should be in the future. Being data-driven is innately being anchored in the way users and technology are behaving today. He's never really said this to me explicitly, but knowing him I think any design that is drawn primarily from the way things are or were is one that he sees as inferior to one that is skating to the puck of the way things could or should be.\" Does that resonate?",
+      "zh": "Lenny Rachitsky (00:25:02):\n这正好过渡到我想花时间聊的另一个主题：第一性原理思考。Elon 是这方面的经典案例，说实话，我觉得你是当下另一个最经典的例子。我们会继续聊你在哪些方面和其他公司做得非常不一样，那些都是例证。不过我想先念一段 Glen Coates 分享给我的话，是他眼中的你，能提供一个很有意思的视角来看你的第一性原理思考。他是这么说的：\"Tobi 骨子里是个真正的未来主义者，他痴迷于事物在未来应该是什么样子。数据驱动本质上是被锚定在用户和技术今天的行为方式上。他从没明确对我这么说过，但以我对他的了解，任何主要从'现状如何'或'过去如何'推导出来的设计，在他眼里都比不上那种滑向冰球将要到达之处、朝着'事物可能或应该成为的样子'去做的设计。\"这段话说到你心里去了吗？"
+    },
+    {
+      "en": "Tobi Lütke (00:25:55):\nYeah. I mean, I think that's correct. That's actually really interesting. Your podcast is a podcast by a-",
+      "zh": "Tobi Lütke (00:25:55):\n是的。我觉得他说得对。这其实挺有意思的。你这档播客是一档由——"
+    },
+    {
+      "en": "Tobi Lütke (00:26:01):\nYour podcast is a podcast by a builder for other builders. Here's the most interesting question I think people can ask builders is like, \"What is your energy source? Where are you getting energy from?\" I think fundamentally the world exists at room temperature. Almost all companies are running at that, humming along, doesn't do anything. There are certain individuals who can inject heat into businesses. Founders do this very well. All the startups anyone's ever heard of have people who are injecting heat because if no one would inject heat into the business, at room temperature, you cannot outperform anyone else. You can't be hotter than everyone else if no one's injecting heat into the concern. So fundamentally, there is a injection of energy into companies that comes from founders and the best leaders, like all the people you've had on the podcast from Shopify have a perfect set of cast of characters of people who are just exothermic. They are just like wellsprings of energy that leads to all the amazing results that we get to enjoy.",
+      "zh": "Tobi Lütke (00:26:01):\n你的播客是一个创造者做给其他创造者的播客。我觉得，能向创造者提出的最有意思的问题是：\"你的能量来源是什么？你从哪里获得能量？\"我认为，这个世界从根本上说处在室温状态。几乎所有公司都在这个温度下运转，嗡嗡作响，却什么也没发生。但有些人能往企业里注入热量。创始人特别擅长这件事。所有你听说过的创业公司，背后都有人在往里注入热量——因为如果没有人往企业里注入热量，在室温状态下，你不可能跑赢任何人。没有人给这家企业注入热量，你就不可能比所有人都更热。所以从根本上说，公司里的能量注入来自创始人和最优秀的领导者。你播客上请过的所有 Shopify 的人，就是一组绝佳的角色样本，他们全都是放热的。他们就像能量的源泉，由此带来我们得以享受的那些惊人成果。"
+    },
+    {
+      "en": "(00:27:21):\nSo the question is where does energy comes from? And that's another one of our discussions which very quickly goes into the emotions. Actually, there's a really... So I watched The Last Dance, the Netflix special of Michael Jordan a while ago, of course, but there was one scene where he just, I'm sure this is a super famous story and he just made up an insight that someone told him so that he would then go and just want to destroy them afterwards, which he then of course proceeded to do because it's hard to imagine anyone more exothermic than him. So we know what his energy source is. It's rivalry. It's potentially it's insight or it's anger, something like this.",
+      "zh": "(00:27:21):\n所以问题是：能量从哪里来？这也是我们另一个很快就聊到情绪层面的话题。其实有个特别……我前阵子看了《最后之舞》，就是 Netflix 那部关于迈克尔·乔丹的纪录片，当然是很久以前看的了。里面有一幕，他凭空编造了一个\"某人对他说过什么\"的说法——我相信这是个特别有名的故事——就为了让自己接下来想去彻底摧毁对方，然后他当然真的做到了，因为很难想象还有谁比他更放热。所以我们知道他的能量来源是什么：是竞争，可能是被轻视，或者是愤怒，诸如此类。"
+    },
+    {
+      "en": "(00:28:06):\nI am not... My energy source is dissatisfaction with status quo. My fundamental belief is all this talk about technology where all... So many books are about just technology leading to dystopia. You know what dystopia is? Today, compared to what it will be in 20 years ago or any. And you can play this for any part of human history. I'm not making a future statement. I'm making a almost totalical statement about the experience on planet Earth. No one who really thinks about this would want to be born into a world 20 years before today rather than today. And so I think today is the dystopia of future, and I think it behooves us to try to build the kinds of products that lead in towards progress in a small way or a big way. But yes, I think if someone comes to me and says, \"Hey, let's go do this thing. And we've looked around and here's how people solve this problem, let's make a good version of that,\" I'm like, \"That was not the job.\" Because everything that you encounter, that every solution, every product, everything that exists is path-dependent, highly, highly, highly path-dependent, and often path-dependent based on having to make compromises, based on things that were true at the time a decision was made but are no longer true.",
+      "zh": "(00:28:06):\n我不是这样……我的能量来源是对现状的不满。我的根本信念是：关于技术的这些讨论，那么多书都在讲技术如何通向反乌托邦。你知道什么是反乌托邦吗？就是今天，相比于 20 年前或者任何时候。你可以把这套逻辑套用到人类历史的任何阶段。我不是在做关于未来的判断，我做的是一个几乎适用于全部情况的判断，关于在地球上生活的体验。任何真正认真想过这件事的人，都不会愿意出生在比今天早 20 年的世界，而不是今天。所以我认为，今天就是未来的反乌托邦；我认为我们理应去打造那些能推动进步的产品，无论是小幅还是大幅。但是，如果有人来找我说：\"嘿，我们来做这件事吧。我们四处看了看，大家是这样解决这个问题的，我们做个更好的版本。\"我会说：\"这不是我们要干的活。\"因为你遇到的每一样东西、每一个解决方案、每一个产品、每一件存在的事物，都是路径依赖的，高度、高度、高度地路径依赖，而且往往依赖于不得不做出的妥协，依赖于某个决策做出时成立、如今却早已不成立的前提。"
+    },
+    {
+      "en": "(00:29:38):\nThe entire field of... What was it? I forgot the name of a field. Chomsky's field, the linguistic research field. It's cool. We now have autoregressive models that are just like, we don't actually need to set up a complete... We don't need to research the structure of grammar to be able to make machines also engage in the spoken word. We actually can just train on the internet, it turns out. So that was not possible back then because you didn't have the right architecture for this, but now it is. So I think what you have to do is to actually have, when you come up with a new product or you discuss a new product, you have to derive it from first principles. You have to say, \"How would we solve this problem given every fundamental building block that we have available right now?\"",
+      "zh": "(00:29:38):\n整个那个领域……叫什么来着？我忘了那个领域的名字。乔姆斯基的领域，语言学研究。挺酷的。我们现在有了自回归模型，就好像——我们其实不需要搭建一套完整的……我们不需要研究语法结构，也能让机器参与口语表达。事实证明，我们只要拿互联网上的数据训练就行了。这在当年做不到，因为那时没有合适的架构，但现在可以了。所以我认为，当你要做一个新产品、或者讨论一个新产品时，你必须从第一性原理出发推导它。你得问：\"给定我们此刻手上所有的底层构件，我们会怎么解决这个问题？\""
+    },
+    {
+      "en": "(00:30:25):\nFor that, to do that, you actually have to understand the power and the composability of all the building blocks that exist right now, which is a tall order and no one is perfect at this. But so this way, you go ahead and say, \"Okay, cool, so this is how we are implementing this thing. This is how it will be implemented today.\" And now we can talk ourselves in taking shortcuts. \"Maybe we should actually start up doing it the way everyone else does. Maybe we derived exactly what everyone else does as the correct thing to do.\"",
+      "zh": "(00:30:25):\n要做到这一点，你必须真正理解当下所有构件的能力和可组合性，这要求很高，没人能做到完美。但这样一来，你就可以说：\"好，很酷，这就是我们实现这件事的方式，这就是它在今天会被实现出来的样子。\"然后我们再讨论要不要走捷径。\"也许我们一开始就该按其他人的做法来。也许我们从第一性原理推导出来的，恰好就是所有人都在做的那件事。\""
+    },
+    {
+      "en": "(00:30:56):\nSometimes there was a lot more wisdom encoded in the status quo than you expect, which is I think is super delightful. Then you figure that out and so when you act on it. But what isn't okay is skipping the exercise and doing the same thing everyone else does because that is again a abdication of product leadership. And so yeah, I would say I become extremely suspicious if I get a pitch to do a good version of the same thing everyone else does because I just find that in our space specifically very rarely to be the best solution.",
+      "zh": "(00:30:56):\n有时候，现状里编码的智慧比你以为的多得多，我觉得这特别令人愉快。你把它想明白了，然后再据此行动。但不可以的是跳过这个推演过程，直接照搬所有人的做法——那又是在放弃产品领导力。所以是的，如果有人向我提案，说要做一个和别人一样的东西的更好版本，我会变得极其警惕，因为我发现，尤其在我们这个领域，这极少是最优解。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:31:33):\nThere's a couple quotes along these lines I've seen that describe the way you think about this stuff. \"If most people are doing it a certain way, I, by default, don't want to do it that way. And if you want to do something world-class, you can't do it like everyone else.\"",
+      "zh": "Lenny Rachitsky (00:31:33):\n我见过几句类似的话，描述了你对这类问题的思考方式。\"如果大多数人都在用某种方式做事，我默认就不想那么做。如果你想做出世界级的东西，就不能跟所有人做得一样。\""
+    },
+    {
+      "en": "Tobi Lütke (00:31:46):\nYeah. I don't even think that's an opinion that I hold. I think that's actually... We are basically in axiom territory here. If you want to do something better than what exists, you have to do it differently. That does not make a statement about if it will be better in the end after you do it. It could also be worse. But you can't get something better done if you do the same thing. It's like axiomatically not possible to do. It's fails Archimedean logic, yet it's something... You would be amazed how many business plans are actually failing Archimedean logic in this way like, \"Let's do a good version of this thing that we've already been doing and we will capture 1% of the market,\" and just like this stuff. It's like, \"Trust me.\" I find it kind of cute.",
+      "zh": "Tobi Lütke (00:31:46):\n是的。我甚至不觉得这是我持有的一个观点。我觉得这实际上……我们已经进入公理的地界了。如果你想做出比现有东西更好的东西，你就必须做得不一样。这并不保证你做完之后它最终会更好，也可能更糟。但你不可能靠做同样的事得到更好的结果。从公理上讲，这就不可能做到。它违背阿基米德式的逻辑，然而……你会惊讶于有多少商业计划书就是这样违背阿基米德逻辑的，比如\"我们来做一个我们已经在做的东西的更好版本，然后拿下 1% 的市场份额\"，诸如此类。就好像在说\"相信我\"。我觉得这还挺可爱的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:32:36):\nIs there an example that you can share of you approaching the problem this way? I imagine it's constantly happening. You also mentioned you're born this way. So I think it's hard for someone to just sit down, learn, think the way Tobi thinks, but I'd love to help people start to approach problems this way, so maybe an example might help.",
+      "zh": "Lenny Rachitsky (00:32:36):\n有没有什么例子可以分享，说明你是这样处理问题的？我猜这种情况一直在发生。你也提到你天生就是这样。所以我觉得，让别人坐下来学一学就能像 Tobi 那样思考，恐怕很难，但我很想帮大家开始用这种方式看待问题，也许一个例子会有帮助。"
+    },
+    {
+      "en": "Tobi Lütke (00:32:54):\nI think this is entirely learnable, I think. And so I encourage people to just have a practice of think step by step essentially and just do it. It'll become a habit pretty quickly because it just, it also just outperforms.",
+      "zh": "Tobi Lütke (00:32:54):\n我觉得这完全是可以学会的。所以我鼓励大家养成一个习惯：本质上就是一步一步地想，然后去做。它很快就会变成习惯，因为它确实也更有效。"
+    },
+    {
+      "en": "(00:33:09):\nExamples. The very first example is Shopify itself. It's cool. So there was lots of e-commerce software and it was all the way it was because of path dependence because everyone who want it in 2004, 2005, e-commerce was an existing retailer and therefore they had complex businesses that needed to be ported online, including all of their somewhat Byzantine business logic. \"I wanted to make e-commerce software that would do very well on the internet of the future and I believe that we can make it easier to start new businesses online than it is in a physical world because the physical world is encumbered by a lot of regulations and also upfront costs for leases and so on. So let's optimize for that case and build something that is so intuitive to use that frustrated people in dead-end careers can spend their lunch breaks making progress towards building their own business, which then eventually allows them to do it on their own way.\"",
+      "zh": "(00:33:09):\n例子嘛。第一个例子就是 Shopify 本身。挺酷的。当时市面上有很多电商软件，它们之所以长成那个样子，是因为路径依赖：2004、2005 年想要电商软件的人，都是已有的零售商，因此他们的业务很复杂，需要整套搬到线上，包括那些多少有点拜占庭式繁复的业务逻辑。\"我想做的是能在未来的互联网上表现出色的电商软件，而且我相信，在网上创办新生意可以比在物理世界里更容易，因为物理世界被大量监管规定、以及租约之类的前期成本所拖累。所以我们就针对这种场景做优化，做出一个直观易用的东西，让那些在毫无出路的工作里憋屈的人，能利用午休时间一点点推进自己的创业，最终让他们能按自己的方式独立去做。\""
+    },
+    {
+      "en": "(00:34:25):\nAnd so being fortune was biased, eventually it turns out to be a much better prep for also solving all the enterprise cases because no one had to... Enterprise software is overfit to the sales process, which is that it wins the RFPs because it has every feature ever or at least a way of putting a checkbox next to every RFP line ever. But they're not good, right? An RFP is a great example of overfitting in the world of procurement because it tells you nothing about the quality of software behind it. But honestly, this happens all the time. It is just like here, we are setting the stage for much more, much higher quality retrieval for the products on Shopify and across Shopify. I think we've been in a local maxima on search and we think that, especially with the advances of the new models, certain things are now possible to do that could not have been done yet because again of these layers and layers of path dependence and no one coming and saying, \"Is that the best way to do and maybe we should rebuild this component periodically?\" We can now do a better job if search that will leads to much more delightful experiences. And so this is a fun project that this happening right now in.",
+      "zh": "(00:34:25):\n所以，当初偏向小商家这个选择，最终反而成了应对所有企业级场景的更好准备，因为没人需要……企业软件是对销售流程的过拟合：它之所以能赢下 RFP（招标书），是因为它号称拥有史上所有功能，或者至少能在 RFP 的每一行需求旁边都打上一个勾。但这些软件并不好用，对吧？RFP 是采购领域里\"过拟合\"的绝佳例子，因为它完全没有告诉你背后软件的质量如何。但说实话，这种事一直在发生。就像现在，我们正在为 Shopify 上以及整个 Shopify 生态里的商品检索打下基础，让检索质量高得多、好得多。我觉得我们在搜索这件事上一直困在一个局部最优里。我们认为，尤其是随着新模型的进展，有些事情现在终于可以做了——之前做不了，还是因为那一层又一层的路径依赖，从来没有人站出来说：\"这是最好的做法吗？也许我们该定期把这个组件重建一遍？\"现在我们可以把搜索做得更好，带来愉悦得多的体验。这是个很有意思的项目，眼下正在推进。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:35:50):\nI think this is really interesting because what I'm looking for is like the Tobi algorithm of first principles thinking. Elon's got these famous ways of thinking he shared. One is start with the cost of metal to help you understand how much a rocket should cost. And then he's got this five-step. First, decide, do we need this thing? Then figure out how to optimize it, then automate it. What I'm hearing so far, and I'm curious if you've thought about this? And if not, this feels like a really good blog post in your futures, the Tobi first principles algorithm, but I'll share a couple of things I've heard so far as you've described it.",
+      "zh": "Lenny Rachitsky (00:35:50):\n我觉得这特别有意思，因为我一直在找的是\"Tobi 的第一性原理算法\"。Elon 分享过他那套著名的思考方式。其中一条是：从金属的成本算起，以此理解一枚火箭应该值多少钱。然后他还有个五步法：第一步，判断我们到底需不需要这个东西；接着想办法优化它；最后再把它自动化。我目前听到的这些——我很好奇你有没有想过这个问题？如果还没想过，我感觉这会是你未来一篇很不错的博客文章：Tobi 的第一性原理算法。不过我先说说我从你刚才的描述里听出来的几点。"
+    },
+    {
+      "en": "(00:36:24):\nOne is analyze the path that existing solution has relied on, almost like the assumptions that were true for it to be built back and it was built. And the other is this overfit, what is it overfit for? What is it over solving that maybe isn't necessary? Is there anything along those lines of just how you approach problems?",
+      "zh": "(00:36:24):\n一是分析现有方案所依赖的那条路径，差不多就是当初它被造出来时成立的那些假设。二是这个\"过拟合\"：它到底是对什么过拟合了？它在过度解决哪些其实未必必要的问题？除此之外，在你处理问题的方式里，还有类似这样的东西吗？"
+    },
+    {
+      "en": "Tobi Lütke (00:36:43):\nThis is probably too nerdy technical. You are right, but I should figure myself out a little bit. My brain runs on a meter language but isn't directly something I can translate into words, I suppose. I think more about things like this in terms of programming constructs, pure functions, overstate. And I think in any moment, the best decision to do is I think the perfect product lead is almost like a thermostat for high quality product. It's like you're setting, saying, \"I would like to build something really, really great and I'm going to go through a series which is much, much more complex than what a thermostat does,\" which basically checks the temperature and then makes a decision of air con or heating. You make you re-derive literally every decision that is valuable, every foundational assumption, every foundational ABC direction. And you want to see the observation you've made in the meantime since you last derived the next step. Re-running the entire function over the state that is now updated, the higher fidelity information, would you come to the very same thing?",
+      "zh": "Tobi Lütke (00:36:43):\n这可能太技术宅了。你说得对，但我得先把自己想明白一点。我的大脑跑的是一种元语言，我想它没法直接翻译成词语。我更多是用编程里的构造来思考这类问题：纯函数、状态。我觉得在任何时刻，最好的决策方式是——理想的产品负责人几乎就像一台高质量产品的恒温器。你在设定一个目标，说：\"我想做出真正、真正出色的东西，而我要走完一整套流程\"，这套流程比恒温器做的事复杂得多——恒温器基本上就是测一下温度，然后决定开空调还是开暖气。而你要做的是，把每一个有价值的决策、每一条底层假设、每一个基础的 ABC 方向，都重新推导一遍。你要看看，自上次推导出下一步之后，这段时间里你又观察到了什么。用现在已经更新的、保真度更高的状态，把整个函数重跑一遍，你还会得出完全一样的结论吗？"
+    },
+    {
+      "en": "(00:38:08):\nSometimes fairly early in the construct in the tree of foundational assumptions, change is made. An example we all had was beginning of COVID when we suddenly had shelter in place. So Shopify has that incredibly good office spaces and we were very in-person company and we've... Our floor plans because I think we really added something to the understanding of how to put great... I got a lot of founder energy from my co-founder, Daniel, to build great collaborative spaces for creative work with lots of happy accidents, people running into each other and so on.",
+      "zh": "(00:38:08):\n有时候，在这棵底层假设之树相当靠前的位置，某个构造就变了。我们都经历过的一个例子是新冠初期，突然之间要居家 shelter in place。Shopify 有非常棒的办公空间，我们也是一家极其强调线下在场的公司，我们……我们的楼层平面图，因为我觉得我们确实为\"怎么打造好的……\"这件事贡献了一些理解。我从联合创始人 Daniel 那里汲取了很多创始人式的能量，去打造适合创造性工作的协作空间，让各种美妙的意外发生，让人与人不断偶遇，等等。"
+    },
+    {
+      "en": "(00:38:46):\nAnyway, we were very, very, very, very determined on doing that. But somewhere in this construct of nesting functions, you have to rerun and foundational assumptions. It's in the stack is the fairly basic Boolean of are people allowed to leave a house? Which was yes. The moment that flips, it's not that just like, \"Okay, over here let's do the best what we can do.\" It's actually that the entire tree now moves into a different place. And it can be a very far place, different, that you land because you will make the same quality of decision on every step, but you need to rerun something that takes you to a completely different landing zone. And so then this is also easy for us to say, \"Cool, we are going to be remote only forever? Let's go.\" And because we realized that the temporal shelter in place would cause a series of events that would make that for optimal best set of trade-offs for the company. And so I think this is... Can I put this into a piffy five-step? I wouldn't know, but maybe it resonates with someone who can help me figure out the coded English language for this because it has been nerdy way the I explained it, even to me.",
+      "zh": "(00:38:46):\n总之，我们当时非常非常非常非常坚定要做这件事。但在这套嵌套函数的结构里，你必须重跑那些底层假设。栈里有一个相当基础的布尔值：人们可以出门吗？原本的答案是\"是\"。这个值一旦翻转，事情就不是\"好吧，那我们就在这个前提下尽力做到最好\"，而是整棵树都移到了另一个位置。而且可能是一个非常遥远、非常不同的落点——因为你在每一步都会做出同样高质量的决策，但你需要重跑一遍，而它会把你带到一个完全不同的着陆区。所以后来我们也就很容易地说出：\"行，那我们就永远只做远程办公？走吧。\"因为我们意识到，临时性的居家令会引发一连串事件，使得远程成为对公司而言最优的那组权衡。所以我觉得这……我能把它塞进一个朗朗上口的五步法里吗？我不知道。但也许它能引起某个人的共鸣，帮我把这套东西翻译成编码过的英语，因为哪怕对我自己来说，我刚才的解释方式都太技术宅了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:40:05):\nThis remote work example is something I definitely wanted to touch on, which is I'm glad you got there. So in this decision, is there anything more you could share about how you got to that place of like, \"Oh this Boolean changed so we should rethink this?\" Because I know you probably, you weren't... I don't know. Were you in the shower and just like, \"Oh wow, we should really go remote because of this\"? How did that actually come about? And then I wanted to ask on another part-",
+      "zh": "Lenny Rachitsky (00:40:05):\n远程办公这个例子是我 definitely 想聊的，很高兴你自己讲到了。那么在这个决策里，关于你是怎么走到\"哦，这个布尔值变了，所以我们该重新想一想\"这一步的，还能再多分享一些吗？因为我知道你大概不是……我也说不清。你是在洗澡的时候突然想到\"哇，因为这个我们真该转远程了\"吗？这件事实际上是怎么发生的？然后我还想问另一部分——"
+    },
+    {
+      "en": "Tobi Lütke (00:40:27):\nYeah, pretty much actually yes because again, I rerun over all the inputs and figure out what happens. And here's a couple of other things that were starting to fray on the decision to be in person as well. We started in Ottawa, Canada, which is a city of a million people, and it has some tech heritage and good universities. But at a million people, it's just not population dense enough and has a depth of talent pool that it can support a company that is going to 10,000 people. So anyone who runs this optimization function I'm talking about here about location strategy for a new startup will come to the conclusion if they do it right that everyone should be sitting around the same table. Only if you can't do that, do you say, \"Okay, let's be all in the same couple of rooms.\" Only if that doesn't work anymore, you say, \"Okay, let's be spread over one floor.\" If that doesn't work, in the same building. If that doesn't work, in the same city. If that doesn't work, at least stay in the same time zones or make sure that there's good hub connections between.",
+      "zh": "Tobi Lütke (00:40:27):\n是的，其实差不多就是这样，因为我再说一次，我会把所有输入重跑一遍，看会发生什么。这里还有另外几件事，也让\"线下办公\"这个决策开始松动。我们起步于加拿大的渥太华，这是一座百万人口的城市，有一定的科技积淀和不错的大学。但一百万人口，密度终究不够，人才池的深度也撑不起一家要长到一万人的公司。所以任何人只要在给一家新创业公司做选址策略时，把我说的这个优化函数跑一遍，如果跑得对，都会得出结论：所有人应该围坐在同一张桌子旁。只有做不到这一点，你才会说：\"好吧，那大家都在同几个房间里。\"只有这也行不通了，你才说：\"好吧，那就分布在一层楼里。\"再不行，就在同一栋楼里。再不行，就在同一座城市。再不行，至少待在同一个时区，或者确保各枢纽之间有良好的连接。"
+    },
+    {
+      "en": "(00:41:39):\nThis is how it works. It's just like some assumption somewhere along the line is invalidated. You end up in a different side of a decision tree. But what was happening to us was we already were in four or five cities. We were adhering to the same time zone at this point. But my experience was I went through, sometimes at the Ottawa office, through an entire day where I had 10 hours of meetings, which is fairly normal, but I do every single... I don't think I had a single other person sometimes with me because every one of them was with people in another office. Some people are dialing in remote and so on. So there was an awkward hybrid-ness which we ended up in making only good decisions along the way.",
+      "zh": "(00:41:39):\n事情就是这么运作的。就是这条链条上某处的某个假设失效了，你就落到了决策树的另一侧。但我们当时的情况是，我们已经分布在四五座城市了。那时我们还坚持着同一个时区。可我自己的体验是，有时在渥太华办公室，我一整天开十个小时的会——这挺正常的——但每一场会……我记得有时候身边一个人都没有，因为每场会的对象都在另一个办公室。有些人是远程拨入的，等等。于是就有了一种别扭的混合状态，而我们是一路只做好决策，才走到这一步的。"
+    },
+    {
+      "en": "(00:42:29):\nThis is actually the most dangerous thing. Most of the time you end up in a bad part of a tree, in a local maxima of a path-dependent environment, by only making good choices. People think that making a good choice inoculates you from making mistakes or that the presence of a downside of an idea ends up disqualifying the idea. Both of those things are incorrect. So what you need to do then is... So that was an overlay to decision.",
+      "zh": "(00:42:29):\n这其实是最危险的地方。大多数时候，你之所以落到一棵树的糟糕分支上、落到一个路径依赖环境里的局部最优，恰恰是因为你一路只做了好的选择。人们以为做了一个好选择就能免疫于犯错，或者以为一个想法存在 downside（不利面）就足以否掉这个想法。这两点都不对。所以你接下来需要做的是……这就是叠加在那个决策之上的一层。"
+    },
+    {
+      "en": "(00:42:59):\nThe moment COVID started, then we also had this thing of shoppers exploding because we were actually an asset to people during COVID, e-commerce for the local businesses. And we took that very, very seriously trying to make more businesses survive COVID, small businesses survive this particular calamity than otherwise won't which is important because small businesses tend to be wiped out first anytime the times turn fragile. And so we needed to staff up. And so there's a very weird question about where to staff up. So clearly the better input there would be if you could hire people everywhere. And so once that decision flipped, you can see how this is actually now super easy to say, \"We are going to remote,\" because there is no turning back. There is no... Even with this decision, it's a better set of trade-offs for the future is to accept the vast additional difficulty of building a remote company. It's way harder.",
+      "zh": "(00:42:59):\n疫情一开始，我们又遇上了另一件事：买家数量爆炸式增长，因为在疫情期间我们确实成了大家的依靠——本地商家靠电商活下去。我们非常非常认真地对待这件事，努力让更多企业、更多小企业熬过这场灾难，而不是像本来会发生的那样倒掉。这一点很重要，因为每当环境变得脆弱，小企业总是最先被抹掉的那一批。所以我们必须扩招。而扩招就带出一个很奇怪的问题：去哪儿招人？显然，更好的输入条件是你能在任何地方招人。一旦这个判断翻转过来，你就能明白，现在说\"我们要做远程公司\"其实变得非常容易，因为已经没有回头路了。没有……即便做了这个决定，面向未来更优的一组取舍，就是接受\"建一家远程公司\"所带来的巨大额外难度。这要难得多。"
+    },
+    {
+      "en": "(00:44:03):\nIt's not something you should recommend to anyone to do this because it's the same as trying to run a world record marathon run in Aspen, Colorado. It's like there's not enough oxygen up there to do that. But if you end up pulling it off, you're a real Chad. That's very cool. So I find difficulty itself interesting. And again, I spent enough of my teenage years on the internet to know that there's amazing cultures that can be put together purely remote like, I don't know, Wikipedia, World of Warcraft, Raiding Guilds can at least have excellent cultures. And so we are like, \"Okay, cool. Let's come to a new stable part.\" That stable part was don't port the office online. Let's port the internet into a company and then we are like, \"Let's go.\"",
+      "zh": "(00:44:03):\n这不是你会推荐别人去做的事，因为它就好比想在科罗拉多州的阿斯彭跑出马拉松世界纪录——那上面氧气不够，跑不出来。但如果你真办成了，你就是个真正的狠人（Chad）。那太酷了。所以我觉得\"难\"本身就很有意思。再说，我青少年时期在互联网上泡的时间足够长，知道纯远程也能长出很棒的文化，比如维基百科，《魔兽世界》的团本公会至少也能有极好的文化。于是我们就说：\"好，挺酷，我们去一个新的稳定态吧。\"那个稳定态就是：不要把办公室搬到线上，而是把互联网搬进一家公司。然后我们就说：\"走。\""
+    },
+    {
+      "en": "Lenny Rachitsky (00:45:00):\nThis episode is brought to you by Loom. Loom lets you record your screen, your camera, and your voice to share video messages easily. Record a Loom and send it out with just a link to gather feedback, add context, or share an update. So now you can delete that novel-length email that you are writing. Instead, you can record your screen and share your message faster. Loom can help you have fewer meetings and make the meetings that you do have much more productive. Meetings start with everyone on the same page and end early. Problem solved, time saved. We know that everyone is in a one-take wonder when it comes to recording videos. So Loom comes with easy editing and AI features to help you record once and get back to the work that counts. Save time, align your team, stay connected, and get more done with Loom. Now, part of Atlassian, the makers of Jira. Try Loom for free today at loom.com/lenny. That's L-O-O-M.com/lenny. I want to talk about this talent stack concept that you've touched on a couple of times that I think so much. But before we get there, I want to go in a different direction, which I think is an interesting foundational element to your ability to be successful in your first principles thinking, which is you getting to the metal, to the core of the problems you're solving by actually spending a lot of time coding. And I actually heard a story about how you all had this huge all-hands summit. You flew everyone in. You're all together. There was a three-day hackathon. And the way it was described is you're sitting at a table with headphones in, coding, just like any IC engineer. No one would've known you're the CEO of this company, the founder of this company. Why is coding and working in the code to you still so important?",
+      "zh": "Lenny Rachitsky (00:45:00):\n本期节目由 Loom 赞助。Loom 让你录下屏幕、摄像头和声音，轻松分享视频消息。录一段 Loom，发一个链接出去，就能收集反馈、补充背景或同步进展。所以，你正在写的那封长得像小说的邮件可以删掉了，改成录屏，把信息更快地传达出去。Loom 能帮你少开会，并让不得不开的会高效得多：会议一开始大家就在同一页上，还能提前结束。问题解决，时间省下。我们知道，录视频这件事没人能一条过。所以 Loom 提供简单的剪辑和 AI 功能，让你录一次就好，然后回去干真正重要的活。用 Loom 省时间、对齐团队、保持连接、完成更多事。Loom 现已归属 Jira 的开发公司 Atlassian。今天就去 loom.com/lenny 免费试用 Loom。是 L-O-O-M.com/lenny。我想聊聊你已经提到过几次的\"能力栈\"（talent stack）概念，我自己也想了很多。但在聊那个之前，我想先转到另一个方向，我觉得它是你能把第一性原理思考用得这么成功的一个有趣的基础要素：你通过大量亲自写代码，真正触到问题的底层、触到核心。我还听说过一个故事：你们办了一场超大规模的全员峰会，把所有人都飞过来，大家聚在一起，中间有三天黑客马拉松。当时的描述是，你戴着耳机坐在桌边写代码，跟任何一个一线工程师没差别，没人看得出你是这家公司的 CEO、这家公司的创始人。为什么写代码、在代码里干活，对你到今天还这么重要？"
+    },
+    {
+      "en": "Tobi Lütke (00:46:46):\nIt's so funny that that's the way the story goes. It's right, but I don't know why that is surprising. That's my happy place, being able to clear out free days of my calendar and being there till midnight with all these remarkable people who join us on journey, just building stuff. It's like, I do my job so that that is the jobs that exist for other people. That's a job I actually want. That's the one I couldn't find because no one did a company for me. But at least back in most days, I think still not really.",
+      "zh": "Tobi Lütke (00:46:46):\n故事居然是这么传的，太好笑了。事情是真的，但我不知道这有什么可惊讶的。那就是我的快乐之地：能把日历上连着几天清空，跟这些加入我们旅程的了不起的人一起待到半夜，就是造东西。我做我这份工作，就是为了让别人能有这样的工作。那才是我真正想要的工作，是我当年找不到的那一份，因为没人替我开一家这样的公司。至少当年是这样，我觉得大多数时候如此，甚至到现在也还是不太有。"
+    },
+    {
+      "en": "(00:47:26):\nAnd so I just love coding. It's one of the greatest, I don't know, hobbies and pursuits. I've done it for a very long time. I came across it very, very early. It fits my brain like a glove. I appreciate so much of the craft behind coding. I am a trained apprentice in... Sorry, I've apprenticed as a programmer in Germany, which has a dual education system that you can do such things. So I've been professionally in companies spending all day. And I really mean it, programming ever since I just turned 16. I think first day was just before I turned 16 when I started my apprenticeship.",
+      "zh": "(00:47:26):\n我就是喜欢写代码。它是最棒的爱好和追求之一，我不知道该怎么形容。我做了很久很久，非常早就接触到了它。它跟我的大脑严丝合缝，像手套一样贴合。我特别欣赏写代码背后的手艺。我是受过训练的学徒……抱歉，我在德国当过程序员学徒，德国有双元制教育体系，可以做这种事。所以我从刚满 16 岁起就一直在公司里专业地、整天编程——我说的是真的整天。我想第一天其实是在我满 16 岁前不久，我开始学徒生涯的时候。"
+    },
+    {
+      "en": "(00:48:18):\nAnd so I love it. I have a view on my screen left of you is a cursor right now, which is opened to a Juniper notebook where I'm working on some projection stuff that I'm playing with. I try to sanity-check as much as I can of what I get. I try to find... It's a game for me to find new insights in data. And I just think, I don't know, it was cool. Maybe this is the picture you talk about. There is a picture that someone captured, which is really fun where I'm on my laptop with a bunch of engineers and then Harley, so president, is on stage DJing. This was taken at 1:00 AM or something like this. It's a picture which actually really precious to two of us because it perfectly summarizes our relationship in a way which these happy accidents are wonderful and these long journeys, I've been doing Shopify for 20 years now, so I appreciate these artifacts. But yeah, so...",
+      "zh": "(00:48:18):\n所以我很爱这件事。我屏幕上你左边现在是一个 Cursor，打开着一个 Jupyter notebook，我在里面捣鼓一些预测相关的东西。我会尽可能对我拿到的东西做合理性校验。我试着去发现……对我来说，从数据里挖出新洞察是一场游戏。我就是觉得，怎么说呢，挺酷的。也许你说的就是那张照片。有人拍到一张特别有意思的照片：我和一群工程师围着笔记本电脑，而 Harley，也就是我们的总裁，在台上打碟。那是凌晨一点左右拍的。这张照片对我们俩来说其实都很珍贵，因为它以一种奇妙的方式完美概括了我们的关系——这种快乐的意外太美妙了。这段旅程很长，我做 Shopify 已经 20 年了，所以我很珍惜这些留下来的物件。不过，是的，所以……"
+    },
+    {
+      "en": "Lenny Rachitsky (00:49:32):\nTo be clear, the reason this is unusual is, and why someone told me this story, is most CEOs do not do this, don't just sit there and code along with the team. And the reason I thought this story was important is and the reason I think your first principle approach works is you're actually in the engineering details, similar to Elon if you think about it, of just in the weeds doing the thing, understanding how the thing works, not just coming up with ideas out of pontifications. And so I guess is there anything there of just how important it is, if you want to approach thinking from first principles, it is to be really close to the metal, to the bare metal?",
+      "zh": "Lenny Rachitsky (00:49:32):\n说清楚一点，这件事之所以不寻常、之所以有人专门跟我讲这个故事，是因为大多数 CEO 不会这么干，不会就坐在那儿跟团队一起写代码。我觉得这个故事重要、也觉得你的第一性原理方法之所以奏效，原因在于你真的身处工程细节之中——想想 Elon 也是这样——扎在具体的泥地里做事，理解东西是怎么运转的，而不是靠高谈阔论凭空冒出想法。所以我想问，如果你想从第一性原理出发思考，是不是就必须非常贴近底层、贴近裸机（bare metal）？这一点有多重要？"
+    },
+    {
+      "en": "Tobi Lütke (00:50:11):\nWell, yeah. First principles thinking starts from, I think Elon puts it as physics, which I think is a little bit atoms-coded. I think just from the atomic building blocks really is a right starting point. Atomic building blocks are the computers we are using. Computers are our instruments. We use them to create the music that when people appreciate to receive in the form of software. So you've got to understand how they work, at least to work the way I do.",
+      "zh": "Tobi Lütke (00:50:11):\n嗯，是的。第一性原理思考的起点，我记得 Elon 的说法是物理学，我觉得这个说法有点被\"原子化编码\"了。我认为真正的正确起点是那些原子级的基本构件。而原子级的基本构件就是我们用的计算机。计算机是我们的乐器，我们用它创作音乐，人们乐于以软件的形式接收到这些音乐。所以你必须理解它们是怎么工作的——至少按我这种工作方式，你必须懂。"
+    },
+    {
+      "en": "(00:50:48):\nNow, is the way I work optimal? Of course not. This is my point about the aesthetics of how to behave, how to work. I probably don't conform to the traditional view of what the most of public companies should be like or even should spend their time, but I think I'm successful because I don't try to conform to anything other than what I've learned works. And so what I learned works is be in as many details as you can. Really, really, really just understand the stuff that we are making decisions about and be willing to don't put too much stake into the sunk cost fallacy. Try to inoculate business or your parts of a company from a sunk cost fallacy as much as possible because that allows you to just see better solutions and so on.",
+      "zh": "(00:50:48):\n那么，我这种工作方式是最优的吗？当然不是。这就是我说的那套关于\"怎么行事、怎么工作\"的美学。我大概不符合传统观念里上市公司 CEO 该有的样子，甚至不符合他们该怎么分配时间。但我觉得我之所以成功，恰恰是因为我不去迎合任何东西，只迎合我自己验证过有效的做法。而我验证过有效的做法是：尽可能钻进细节里。真的、真的、真的去理解我们正在为之做决策的那些东西，并且愿意不在沉没成本谬误上押太多注。尽量让你的业务、或者公司里你负责的那部分，对沉没成本谬误免疫，因为这能让你看到更好的解法，诸如此类。"
+    },
+    {
+      "en": "(00:51:45):\nAnd I think what we were doing, if I remember right, is at hack dates is we were working through pros or cons of just merging all of Shopify into one huge monorepo and we are sketching out directory structures and tooling that we would need, and...",
+      "zh": "(00:51:45):\n如果我没记错，我们在 hack days 上做的事，是在权衡把整个 Shopify 合并成一个巨大的 monorepo（单一代码仓库）的利弊，我们在勾画目录结构，以及我们需要的那些工具，还有……"
+    },
+    {
+      "en": "Tobi Lütke (00:52:00):\n... tooling that we would need and... Again, monorepo, now for companies, it's a very much one of those door A, door B kind of things. It's a very consequential choice that is incorrect to go say yes to at a certain size, and then it becomes very correct in my mind to say yes to, but at that point it's an enormous amount of effort. So, it's a kind of thing that actually is something I'm uniquely positioned to be involved with because it's actually a business strategy thing as well. That's an investment, a very real investment to say, \"Hey, let's change the way we are building system. Let's figure out what the best way is.\"",
+      "zh": "Tobi Lütke (00:52:00):\n……我们需要的那些工具，还有……再说 monorepo，对公司来讲，这非常属于那种\"A 门还是 B 门\"的选择。它是一个后果极其重大的选择：在某个规模上说\"是\"是错的，而在我看来到了另一个阶段说\"是\"又变得非常正确，可到那时候，要付出的工作量已经极其庞大。所以这类事情恰恰是我处在独特位置上、必须参与进去的，因为它同时也是一件商业战略层面的事。那是一笔投资，一笔非常实在的投资：说\"嘿，我们换一种构建系统的方式吧，我们来搞清楚最好的方式是什么。\""
+    },
+    {
+      "en": "(00:52:47):\nThere's going to be change management. There's going to be some people that have very strong opinions on yes or no. And frankly, \"Tobi said so.\", helps. It also compresses a lot of time, because everyone knows the way I book. Everyone can come to me with better ideas about anything, and if you're right, I will change my mind. But I will hold my opinions very strongly until the point of being convinced that they're not the correct ideas. Maybe that's another aspect of this Tobi Tornado thing you talked about earlier, people do fight.",
+      "zh": "（00:52:47）：\n这会涉及变革管理。总会有些人对\"做还是不做\"有非常强烈的看法。而坦白说，\"Tobi 说的\"这句话确实管用。它还能大幅压缩时间，因为所有人都知道我做事的路数。任何人都可以带着更好的想法来找我，只要你是对的，我就会改变主意。但在被说服之前，我会非常坚定地持有自己的观点。也许这就是你前面提到的\"Tobi 龙卷风\"的另一个侧面——人们确实会据理力争。"
+    },
+    {
+      "en": "(00:53:27):\nAgain, the aesthetics of our times put a lot of stake into consistency. I remember various politicians losing campaigns because they were called flip-floppers at times, which I... Although, I'm more of a Maynard Keynes school of... \"When the facts change, I change my opinion. What do you do, sir?\" It sounds like a better OS to go by.",
+      "zh": "（00:53:27）：\n再说一次，我们这个时代的审美把\"一致性\"看得很重。我记得有些政客输掉竞选，就是因为被扣上\"反复无常\"的帽子，对此我……不过我更倾向于梅纳德·凯恩斯那一派的说法：\"事实变了，我就改变看法。您呢，先生？\"这听起来是一套更好的操作系统。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:53:52):\nIt's awesome, because I'm extracting more of your algorithm of how you think about stuff. A few things you just shared are, ( 1.), you need to be in the details. This is thinking about to be successful as a first principles thinker is (B.), you need to be in the details in your case code. In Elon's case, it's like, build the thing and be at the factory, sleeping on the floor. As you said, he's very Adams based. You're more digitally native. And then also, don't be so reliant on some costs. Like you said in this Tobi Tornado case, \"I know you've been working on this project, we're going to kill it, because it's not going to work better if we do that now versus this. Just keep going, because we've been going.\" And then, coming back to the stuff you've shared previously is, analyze the path that you've been on, that the previous products and solutions have assumed the path dependence of them, and then don't look at what they've overfit potentially, that isn't correct. Love it. Okay. This actually is a good segue to something else that someone that you work with suggested I ask you, Farhan, your head of engineering. I asked him, \"What's the best way to get a glimpse into Tobi's mind?\" And it's actually along the lines of what you just described, which is, the question is just, what's the best way to disagree with you?",
+      "zh": "Lenny Rachitsky（00:53:52）：\n太棒了，因为我正在一点点提取出你思考问题的算法。你刚才分享的几点是：第一，你必须深入细节。要成为一个成功的第一性原理思考者，（B）你得钻进细节里——对你来说是代码，对 Elon 来说就是亲手把东西造出来、待在工厂里、睡在地板上。就像你说的，他非常\"原子导向\"，而你更偏数字原生。另外一点是，别太受制于沉没成本。就像你在\"Tobi 龙卷风\"那个例子里说的：\"我知道你一直在这个项目上投入，但我们要把它砍掉，因为现在这么做不会比另一种做法更好。不能只因为一直在做就继续做下去。\"再回到你之前分享的内容：分析你一路走来的路径，看清此前的产品和解决方案默认了怎样的路径依赖，然后不要被它们可能已经过拟合、但其实并不正确的东西所束缚。我很喜欢。好，这其实正好可以引到另一个话题——你的同事 Farhan，你们的工程负责人，建议我问你一个问题。我问他：\"怎样才能一窥 Tobi 的思维方式？\"结果和你刚才讲的正好呼应，那个问题就是：跟你意见不合的最好方式是什么？"
+    },
+    {
+      "en": "Tobi Lütke (00:55:02):\nI think just disagree with me. I immediately love it, honestly. I really crave it. It's very funny. I know how this really surprises people. And I actually appreciate it even more because it requires courage, and frankly, I actually do find that... But it also makes me immediately trust the person more, partly because I, first of all, think they will do what they think is right rather than what is convenient. Agreeing with a group tends to be much more convenient. But more than that actually, that they're courageous enough to do it right then. I think courage is really, really rare. I found a lot more high IQ in industry than courage. I found a lot more maybe even genius than courage. I like that. I wish it wouldn't require that. This is why I try to be very inviting of it.",
+      "zh": "Tobi Lütke（00:55:02）：\n我觉得就直接反对我好了。说实话，我会立刻喜欢上这一点。我真的很渴望有人这么做。这很有意思，我知道这让很多人非常意外。而且我会因此更加欣赏对方，因为这需要勇气，坦白说，我确实能感受到这一点……它也会让我立刻更信任这个人，一部分原因是，我首先会觉得，他们会去做自己认为正确的事，而不是图方便的事。附和一个群体通常要省事得多。但更重要的是，他们有足够的勇气当场就这么做。我认为勇气真的非常稀缺。我在业界见到的高智商远多于勇气，甚至见到的天才也远多于勇气。我喜欢勇气。我倒希望这件事不需要勇气。这也是为什么我总是努力营造欢迎反对的氛围。"
+    },
+    {
+      "en": "(00:56:08):\nWhen someone disagrees with me, I tend to immediately stop and say, \"Cool, let's figure out why there's disagreement.\" And it's almost never, I find, in the, \"I just feel like we should do this differently.\" What I'm looking for is offer unstated foundational assumptions. What is our divergence point? Because you might be right. In fact, people often are, when it gets to this point, I found. Sometimes it's an unstated foundational assumption that I hold that is incorrect. People tell me and then I'm so glad we talked about it, because I will stop forever nagging on this thing because now I know we can't do it because of Sarbanes-Oxley or something like this. It's just like, \"Well, cool.\" My mental model of Sarbanes-Oxley, which is regulation for public companies, is not perfect. I have not in-depth studied all the details for it, so I will not consult this in my mind when I am saying, hey, we should solve the task at hand in a certain way. So, this is very good.",
+      "zh": "（00:56:08）：\n当有人不同意我时，我通常会立刻停下来说：\"好，我们来搞清楚分歧在哪儿。\"我发现，分歧几乎从来不是\"我就是觉得我们应该换个做法\"这种感觉。我要找的是那些没说出口的基础假设。我们的分岔点在哪里？因为你可能是对的。事实上我发现，一旦挖到这一层，人们往往是对的。有时候是我持有的某个未言明的基础假设本身就不成立。别人告诉我之后，我会特别庆幸我们聊了这一句，因为我会从此不再在这件事上唠叨——现在我知道了，因为《萨班斯-奥克斯利法案》之类的规定，这事根本做不了。那就\"好吧，明白了\"。我对《萨班斯-奥克斯利法案》——也就是针对上市公司的监管法规——的心理模型并不完美。我没有深入研究过它的所有细节，所以当我说\"嘿，我们应该用某种方式解决手头这个任务\"时，脑子里并不会把它调出来考虑。所以这种交流非常有价值。"
+    },
+    {
+      "en": "(00:57:24):\nHow to disagree? I really like debate. I will play devil's advocate actively if everyone agrees on something. Again, especially if a proposal is something that feels like I could have predicted would be a proposal before it got into the meeting and there was nothing surprising in it, I will make myself an end boss of a level and just say, \"I'm going to say this is just not that good. I think we could do way better.\" I want people to then argue more in-depth for the veracity of the decisions, and that leads to a form of disagreement. I think all these things end up building trust.",
+      "zh": "（00:57:24）：\n怎么表达不同意见？我真的很喜欢辩论。如果所有人都同意某件事，我会主动去唱反调。尤其是当一个提案，我在它进会议室之前就能预料到会有人这么提、里面没有任何让我意外的东西时，我会把自己变成这一关的最终 Boss，直接说：\"我觉得这不够好。我认为我们能做得好得多。\"我希望人们接下来能更深入地论证这些决策的正确性，这就形成了一种分歧。我觉得所有这些做法最终都在建立信任。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:58:08):\nI like that that touches also on this idea of, again, maximizing potential, the potential of the teams, the potential of the employees",
+      "zh": "Lenny Rachitsky（00:58:08）：\n我喜欢这一点，它也触及了那个理念——同样是最大化潜力，团队的潜力、员工的潜力。"
+    },
+    {
+      "en": "Tobi Lütke (00:58:14):\nBecause of course, the really important decisions, we don't talk about. This is the most important thing. Shopify probably makes... What?... millions of decisions every day, like, write this code this way, yes, I'm going to add this unit test, maybe I'm skipping a unit test. Might be the difference between a future production audit. Millions and millions of these tiny decisions. So, you're not hiring engineers primarily or accountants, you're hiring people who make excellent decisions, given their specialization and areas they're overseeing. And given that, decision making as a concept is actually really understudied, I find.",
+      "zh": "Tobi Lütke（00:58:14）：\n因为真正重要的那些决策，我们反而不会拿出来讨论。这才是最关键的一点。Shopify 大概每天要做……多少？几百万个决策吧，比如这段代码这么写、对，我要加这个单元测试、也许这个单元测试我就跳过了。这可能就是将来会不会出生产事故审计的区别。数以百万计的这类微小决策。所以，你招工程师、招会计，本质上不是在招工程师或会计，而是在招那些能在自己的专业领域和职责范围内做出优秀决策的人。既然如此，我发现\"决策\"作为一个概念，其实被研究得太少了。"
+    },
+    {
+      "en": "(00:58:59):\nI think these are instances where we can just learn to make decision making together. Because I think while a lot of decisions are made independently, we are a product company, we are on a mission, and we want our product to feel like something that a single person made, in the same way how any author tries to write a book that clearly reads that it came from one mind. Because people can see and spot this, if this doesn't happen. You end up with something that looks like a television remote, where there's a Netflix button over here... It's like you can reverse [inaudible 00:59:41] from the remote control. That's important.",
+      "zh": "（00:58:59）：\n我认为这些正是我们可以一起学着共同做决策的场景。因为虽然很多决策是各自独立做出的，但我们是一家产品公司，我们有自己的使命，我们希望产品给人的感觉像是一个人做出来的——就像任何作者都力求写出一本读起来明显出自同一个头脑的书。因为一旦做不到，人们是能看出来、能察觉到的。你最后会得到一个像电视遥控器一样的东西，这边有个 Netflix 按钮……你简直可以从这个遥控器反推出［听不清 00:59:41］。这一点很重要。"
+    },
+    {
+      "en": "(00:59:48):\nUsing these moments and also bringing decision making inwards to go and say, hey, let's have very efficient opportunities for as many people that can possibly get together, make decisions together, not as a democracy but with clear who needs to convince who. That because otherwise this ends up just taking way too long. Give a opportunity for everyone to change my mind over Glenn's mind, and so on, is an excellent practice, I find. I think this is a more optimal way of going about it.",
+      "zh": "（00:59:48）：\n用好这些时刻，同时把决策过程往内部收，去说：嘿，我们创造一些高效的机会，让尽可能多能凑到一起的人一起做决策——不是搞民主投票，而是明确谁需要说服谁。否则这件事就会拖得太久。我发现，给每个人一个机会去改变我的想法、改变 Glenn 的想法，等等，是一种极好的实践。我认为这是更优的做法。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:00:22):\nSpeaking of disagreeing, it reminded me of a story I heard, about the Tobi Tornado actually, the way you operate that. I love it. It ends up being this interesting microcosm of your first principle's way of thinking. The story is, I think you've said at one point that the best way to get people to give you insights is to say something they disagree with on the internet.",
+      "zh": "Lenny Rachitsky（01:00:22）：\n说到意见不合，这让我想起听过的一个故事，其实就是关于\"Tobi 龙卷风\"、关于你的行事方式的。我很喜欢。它最后成了你第一性原理思维方式的一个有趣缩影。故事是这样的：我记得你在某个场合说过，想让别人给你提供洞见，最好的办法就是在网上说点他们不同意的话。"
+    },
+    {
+      "en": "Tobi Lütke (01:00:42):\nYeah.",
+      "zh": "Tobi Lütke（01:00:42）：\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:00:44):\nThat's often the way you approach this is, you post in a Slack group, \"Hey, I don't think this product is going to work, and here's why.\" And that ends up creating the most information for you. Is there anything along those lines that might be helpful to share?",
+      "zh": "Lenny Rachitsky（01:00:44）：\n你常用的做法就是在一个 Slack 群里发帖：\"嘿，我觉得这个产品行不通，原因如下。\"结果这反而给你带来了最多的信息。这方面有没有什么值得分享的经验？"
+    },
+    {
+      "en": "Tobi Lütke (01:00:56):\nI don't think that's one of my better ways of doing that. I have to be somewhat careful. The people I worked with a lot, I will do this, just because it's funny. But even I can see that that would seriously stress out the interns.",
+      "zh": "Tobi Lütke（01:00:56）：\n我不觉得这是我比较好的做法之一。我得稍微注意点分寸。对那些和我共事很久的人，我会这么干，纯粹因为好玩。但连我自己都能看出来，这会把实习生们搞得压力山大。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:01:16):\nYou guys have a lot of interns. I think you have 1,000 interns this coming year, is what Farhan shared.",
+      "zh": "Lenny Rachitsky（01:01:16）：\n你们实习生确实很多。Farhan 跟我说，你们接下来这一年会有 1,000 名实习生。"
+    },
+    {
+      "en": "Tobi Lütke (01:01:20):\nYeah, we just started. I was in the office yesterday and it's absolutely full of interns. It's great.",
+      "zh": "Tobi Lütke（01:01:20）：\n对，我们刚开始。我昨天在办公室，里面全是实习生。挺好的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:01:25):\nOh, man. Love interns, so much energy. This idea that you shared about building one product, building towards one vision, this actually reminds me of something that came up basically every time I had someone from Shopify on, which is this idea of a 100-year vision that you keep. I don't know of any other company that operates in this way, where the founder has this 100-year vision of where the product needs to go and working backwards from that.",
+      "zh": "Lenny Rachitsky（01:01:25）：\n天哪。我太喜欢实习生了，能量满满。你刚才分享的\"打造一个产品、朝着一个愿景去建设\"这个想法，其实让我想起一件事：基本上每次我请 Shopify 的人来做客，都会聊到它——就是你一直坚持的那个\"百年愿景\"。我不知道还有哪家公司是这样运作的：创始人对产品该走向何方有一个百年尺度的愿景，然后从那里倒推回来。"
+    },
+    {
+      "en": "(01:01:48):\nCan you just speak to that, of that way of operating, why you find that helpful, how that actually works?",
+      "zh": "（01:01:48）：\n你能讲讲这种运作方式吗？为什么你觉得它有用，它具体是怎么运转的？"
+    },
+    {
+      "en": "Tobi Lütke (01:01:54):\nI talk about look in the future and then think backwards a lot. What would we want to have done 20 years ago on this, or 10 or 5 years ago? What's the decision our future selves would want us to make, is useful. I find future casting to be generally extremely valuable. I definitely did not build Shopify to flip. I had lots of opportunities to sell Shopify to various people. I didn't consider it, because it's just too interesting of a journey and I think that's too... If a endpoint [inaudible 01:02:34] all companies is a convergence on a set of four or five people who can afford them, that just creates too much of a monoculture, I think, in thinking.",
+      "zh": "Tobi Lütke (01:01:54):\n我经常说，要看向未来，然后倒推回来思考。这件事上，20 年前、10 年前或者 5 年前，我们会希望自己当初做了什么？未来的自己会希望我们现在做出什么决定——这个问题很有用。我觉得\"未来推演\"（future casting）通常极有价值。我做 Shopify，绝对不是为了转手卖掉。我有过很多次机会把 Shopify 卖给各种人，但我从没考虑过，因为这段旅程实在太有意思了。而且我觉得那太……如果所有公司的终点[听不清 01:02:34]都是收敛到那么四五个买得起它们的人手里，我认为这会让思维方式变得过于单一。"
+    },
+    {
+      "en": "(01:02:43):\nI like that Shopify is different. I think this is good. I think it's a terrible place to work for many, many, many people. It's the best place in the world to work for some people. That's so good. That's what we want, I think. We want more of this. We want people to be able to window-shop for a place where they can be enormously successful, because the place's set of beliefs just fits you like a glove.",
+      "zh": "(01:02:43):\n我喜欢 Shopify 与众不同。我觉得这是好事。对非常非常非常多的人来说，这里是个糟糕的工作场所；但对某些人来说，这里是全世界最好的工作场所。这太好了。我觉得这正是我们想要的，我们希望这样的情形更多一些。我们希望人们能像逛橱窗一样四处挑选，找到一个能让自己取得巨大成功的地方——因为那个地方的信念体系，跟你严丝合缝，就像量身定做的手套。"
+    },
+    {
+      "en": "(01:03:14):\n100 years. We have very long-term plans. 100 years, you can't talk about this software product, but you can talk about the mission itself, whatever things that will survive for 80 years that are left on this particular timeframe. Entrepreneurship is just precious. Shopify exists, basically you make entrepreneurship more common. That is the thing we wanted to cause in the world. We have had, I think, success doing this already, but again, there's no speed limit and no stopping point for this. As I keep saying, the word's unbelievably path dependent. And therefore, if we are part of a path, we can cause it to be more in adherence to the things that we value and would like to see. This is the wonderful thing about company building. They can have lasting impact.",
+      "zh": "(01:03:14):\n100 年。我们的规划非常长期。放到 100 年的尺度上，你没法谈某个软件产品，但你可以谈使命本身，谈那些在这个时间跨度里还能存续 80 年的东西。创业精神是极其珍贵的。Shopify 存在的意义，基本上就是让创业变得更普遍。这是我们想在世界上促成的事。我觉得我们已经在这方面取得了一些成功，但同样，这件事没有限速，也没有终点。我一直说，这个世界的路径依赖强得难以置信。因此，如果我们是某条路径的一部分，我们就能让它更贴近我们所看重、所希望看到的东西。这就是做公司的美妙之处：它们可以产生持久的影响。"
+    },
+    {
+      "en": "(01:04:16):\nWe are making decisions based on all the things that we can do. What are the things that will be most long-term valuable for the long-term pursuits we are on, and how can we normalize entrepreneurship? It's a thing that's really important to me, just because people don't spend enough time on it. It's all economics. Our [inaudible 01:04:44] living entirely depends on businesses. We are all part and tag of an environment that is extremely entrepreneurial and actually celebrates entrepreneurship as a courageous act and a glorious act even.",
+      "zh": "(01:04:16):\n我们做决策，是基于所有我们能做的事情来判断：哪些事情对我们正在追求的长期目标最有长期价值？以及，我们怎样才能让创业变成一件常态的事？这件事对我真的很重要，就是因为人们在它上面花的时间不够。说到底都是经济。我们的[听不清 01:04:44]生活完全依赖于企业。我们都身处其中的那个环境，是一个极度崇尚创业的环境，它真的会把创业当作一种勇敢的、甚至光荣的行为来赞美。"
+    },
+    {
+      "en": "(01:05:02):\nBut that's not true in most of the world. In fact, most people never encounter anyone who engages in doing that. It's not something people see as one of their options. I want us to make these choices. And I think the long-term focus matters. It's also really powerful for decision making. And I know this is potentially intuitive to most, but also rarely practiced. You've had a lot of people from Stripe on here. Stripe and Shopify have had a very long-term partnership. Stripe and Shopify had potentially the most valuable partnership, or at least one of the top ones in history, of technology, because we were both very small companies and we decided, hey, let's work on an assumption that both of us are going to win our markets, and work together. So, Stripe's [inaudible 01:06:02] for payments and we're allowed a part of Stripe and so on.",
+      "zh": "(01:05:02):\n但世界上大多数地方并非如此。事实上，大多数人一辈子都没遇到过真正在创业的人。人们不会把它看作自己的选项之一。我希望我们能做出这样的选择。而且我认为长期视角很重要，它对做决策也极其有力。我知道这对多数人来说可能并不直观，而且也很少有人真的这么做。你这个节目请过很多 Stripe 的人。Stripe 和 Shopify 有着非常长期的合作关系。Stripe 和 Shopify 之间的合作，可能是科技史上最有价值的合作，至少也是排得上号的几个之一——因为当时我们两家都是非常小的公司，我们决定：嘿，我们就假设双方都会在各自的市场里赢，然后一起干。于是，Stripe 的[听不清 01:06:02]用于支付，我们也成了 Stripe 的一部分，等等。"
+    },
+    {
+      "en": "(01:06:07):\nWhen you're in a partnership like this, you play basically iterated prisoner's dilemma. Every instance, every turn you can make a choice: coordinate or defect, defecting if the other person collaborates, collaborator effect. If both collaborate, everyone gets a point. If one defects and the other one collaborates, you get a lot of points, all at one moment. Being a good partner in business is like this corporate marshmallow test that companies tend to fail in a very funny way.",
+      "zh": "(01:06:07):\n当你处在这样一段合作关系里，你玩的其实就是重复博弈的囚徒困境。每一次、每一轮你都可以做选择：合作，还是背叛。对方合作时你背叛，就是背叛的收益。如果双方都合作，各得一分；如果一方背叛、另一方合作，你在这一刻能拿到很多分。在商业里做一个好伙伴，就像一场企业版的棉花糖测试，而公司们往往会以一种非常好笑的方式栽在上面。"
+    },
+    {
+      "en": "(01:06:44):\nIf you see the videos of kids doing actual actual marshmallow tests, the smart ones actually turn the chair around, look away from the marshmallow, and sit on their hands, and just go vibrating. Because they know it's the right thing to wait for getting two marshmallows in the future, but man, if they just look at a marshmallow, they'll just eat it. Most CEOs, most companies can't even successfully do that and just engage in pulling future profits forward at a discount or even defecting on partnerships that would be much more long-term valuable.",
+      "zh": "(01:06:44):\n如果你看过小孩做真正的棉花糖测试的视频，会发现聪明的那些孩子会把椅子转过去，不看棉花糖，把手压在屁股底下坐着，浑身发抖。因为他们知道，等下去、将来拿两颗棉花糖才是对的；可是天哪，只要他们盯着那颗棉花糖看，就会忍不住吃掉它。大多数 CEO、大多数公司连这一点都做不到，只会把未来的利润打折提前变现，甚至在那些长期价值高得多的合作关系上选择背叛。"
+    },
+    {
+      "en": "(01:07:16):\nIf you're talking about long timeframes, like 100 years, there is no question. But clearly, the correct way to play iterated prisoner's dilemma is coordinate for both sides. It's way more valuable [inaudible 01:07:27] doing that over long periods of time than any momentary defection could possibly be convenient at a moment. It's a huge amount of product decisions. When we are deciding roadmap, end up being very influenced by this, because I get pitches for things we should do and why don't we do this kind of change to the system, there's so much money in it, and all these kind of things. I'm like, cool, but almost always come in a form of putting future profits forward at a discount.",
+      "zh": "(01:07:16):\n如果你谈的是很长的时间跨度，比如 100 年，那就毫无疑问了。显然，重复囚徒困境的正确玩法，是双方都选择合作。长期这么做所带来的价值[听不清 01:07:27]，远远超过任何一次临时背叛在某一刻可能带来的好处。这影响了大量的产品决策。我们定路线图的时候，深受这一点影响，因为总有人来向我推销该做的事：为什么不对系统做这种改动呢？这里面有多少多少钱啊，诸如此类。我就想，行吧，但这些几乎无一例外，都是把未来的利润打折提前拿走。"
+    },
+    {
+      "en": "(01:08:08):\nBut we have a long time horizon. Let's not take the discount, let's... Also, you often compromise the entire business after a while because you end up just... Your customers notice if you're going into value extraction. The best companies, I believe, at least from a perspective of a leader, resemble some kind of cockpit, or maybe a room full of dials or levers for monetization. My job is adding as many of these levers as possible to the room, and then not pulling any of them. Because I think we do best if we are on the same side of a table of our customers and we had them become entrepreneurs, which is a mission, and we want to support them to be more successful, which is the business model we are in. We get a very, very small stake of the sales in our monetization system. And therefore, we are incentivized to make everyone as successful as possible.",
+      "zh": "(01:08:08):\n但我们的时间视野很长。别去拿那个折扣，别……而且过一阵子你往往会把整个生意都搭进去，因为你最后就……如果你开始转向榨取价值，客户是感觉得到的。我相信，最好的公司——至少从领导者的视角看——像是某种驾驶舱，或者说一个装满各种变现旋钮和拉杆的房间。我的工作，是往这个房间里尽可能多地加装这些拉杆，然后一根都不去拉。因为我认为，只有当我们和客户坐在桌子的同一侧时，我们才做得最好：让他们成为创业者，这是使命；帮助他们更成功，这是我们所处的商业模式。在我们的变现体系里，我们只从销售额中抽取非常非常小的一份。因此，我们的激励就是让每一个人都尽可能成功。"
+    },
+    {
+      "en": "(01:09:11):\nAgain, when I get a PowerPoint from investment bankers or so, where they tell me I have enormous pricing power and I could massively change the prices, I'm like, \"Yeah, but I'd leave Shopify if that happens to me, so how is that good?\" He's just like, \"Why?\" It just goes like that.",
+      "zh": "(01:09:11):\n再说一次，当投行的人给我发来一份 PPT，告诉我我有巨大的定价权、可以大幅调价时，我的反应是：\"是啊，但如果这种事发生在我身上，我自己都会离开 Shopify，那这算什么好事？\"他就一脸\"为什么？\"。对话基本就是这样。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:09:30):\nThere's a quote that you wrote somewhere that, to me, identifies this point so succinctly, \"On a long enough timeline, playing positive-sum games with your customers is the ultimate growth hack.\" Yeah, beautiful.",
+      "zh": "Lenny Rachitsky (01:09:30):\n你在某个地方写过一句话，在我看来把这一点概括得极其精炼：\"在足够长的时间线上，与客户玩正和游戏，才是终极的增长黑客。\"是的，说得真好。"
+    },
+    {
+      "en": "Tobi Lütke (01:09:46):\nI think that's pretty piffy and it's also just... Try to argue with it.",
+      "zh": "Tobi Lütke (01:09:46):\n我觉得这话挺精辟的，而且它就是……你试着反驳看看。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:09:53):\nThat's true.",
+      "zh": "Lenny Rachitsky (01:09:53):\n确实。"
+    },
+    {
+      "en": "Tobi Lütke (01:09:54):\nPositive-sum games have incredible returns, especially in the worlds of software, where you can experience exponentials very easily. I see company building as... I wish there would be better analogy than chess, because chess is a game of perfect information, which is totally incorrect. But one thing which I like about chess as an analogy for business is that it basically is two games, that you have to be good at at both. There's a positional game that you learn: Develop your pieces, gain influence by your pieces over the board. That's really, really important. And then there's tactics, which you learn tactic training. You go get a puzzle trainer and you drill tactics and you learn the intuition to sports tactics, sense them. Both of them are actually super independent of each other.",
+      "zh": "Tobi Lütke (01:09:54):\n正和游戏的回报高得惊人，尤其是在软件的世界里，你很容易体验到指数级增长。我把做公司看作……我真希望有比国际象棋更好的类比，因为国际象棋是完全信息博弈，这一点完全不成立。但把国际象棋当作商业的类比，有一点我很喜欢：它其实是两种游戏，你两种都得擅长。一种是局面（positional）的游戏，你要学会：出子、发展子力，让你的棋子在棋盘上获得影响力。这非常非常重要。另一种是战术，你通过战术训练来学：找个战术题库练习器，反复刷战术，练出识别战术的直觉，能嗅到它们。这两者其实彼此高度独立。"
+    },
+    {
+      "en": "(01:10:53):\nThe business world only talks about tactics. It only talks about the conversion of we did this thing. We did an A/B test and we changed the color of blue, and conversion red went up. We lionize the easy hack. I don't think that's important, honestly. You need to be good enough at tactics to not go out of business. You can't get margin code, sure. But the sum total of all the value of a potential tactics that you could employ stays with you if you are actually are doing the positional game.",
+      "zh": "(01:10:53):\n而商业世界只谈战术。它只谈转化：我们做了这件事，我们跑了个 A/B 测试，把蓝色改了一下，红色按钮的转化率就上去了。我们把这种简单的小技巧捧成英雄。老实说，我不觉得那有多重要。你的战术水平只需要好到不至于倒闭就行。当然，你不能把利润率搞砸。但你所有可用战术的价值总和，只有在你真正下好了局面这盘棋时，才会留在你手里。"
+    },
+    {
+      "en": "(01:11:36):\nThe positional game is like, what is the territory on the map that you are taking? What role do you play? How much trust do you have of merchants? Do merchants want more from you or less? Are you the kind of thing they're trying to optimize out of their software spend, or the one that they ask to subsume all other software spend? Do they rely on you? Are you part of a team, or are you used as a tool in the toolbox, usually forgotten, sometimes coming out when certain task is being done? What does your product cover? What industries are you addressing? And so on, so on, so on. This is the positional game. How well do pieces fit together? Do people like relying even deeper on you?",
+      "zh": "(01:11:36):\n所谓位置博弈，就是：你在这张地图上占据的是哪块地盘？你扮演什么角色？商家对你有多少信任？他们希望从你这里得到更多，还是更少？你是那种他们想从软件开支里优化掉的东西，还是那种他们主动要求把其他所有软件开支都并进来的东西？他们依赖你吗？你是团队的一部分，还是工具箱里的一件工具——平时被遗忘，只在某个特定任务出现时才被拿出来用一下？你的产品覆盖了什么？你在服务哪些行业？等等等等。这就是位置博弈。各个部分之间配合得有多好？人们愿不愿意更深地依赖你？"
+    },
+    {
+      "en": "(01:12:25):\nIf you do that well, the tactics are yours and you can hire a lot of people who are extraordinarily good at spotting tactics and using them. But if you do it too much, you end up extracting through tactics the entirety of the value that you have created and that is yours to take through a positional game. And if you do that, you have nothing left in the tank. That's for companies that we all see, that just got to a point and then just fade. Those are the companies that got tacticked out of their position.",
+      "zh": "(01:12:25):\n如果这件事做得好，战术上的收益自然归你，你可以雇一大批极其擅长发现战术、运用战术的人。但如果你战术用得太狠，最后就会把本该通过位置博弈留给你的全部价值，都用战术榨干了。真到那一步，油箱里就什么都不剩了。我们都见过这样的公司：走到某个点上，然后就慢慢消失了。那些就是被战术掏空了自己位置的公司。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:13:01):\nThe skill, obviously, is finding the balance between these two things of short-term, not get margin calls, as you described, but also think ahead.",
+      "zh": "Lenny Rachitsky (01:13:01):\n显然，本事就在于在这两件事之间找到平衡：短期上别像你说的那样被追缴保证金，同时也要往前看。"
+    },
+    {
+      "en": "(01:13:09):\nIs there any kind of heuristic for founders listening to this who are like, \"How do I do this? How much should I be thinking about the future versus now?\", I guess? How do you try to create this pie chart of driving goals immediately and show investors we're killing it, while also thinking ahead?",
+      "zh": "(01:13:09):\n对于正在听的创始人，有没有什么经验法则？他们会问：\"我该怎么做？我到底该花多少心思在未来，多少在当下？\"你要怎么画出这张饼图——一边是马上把目标推上去、让投资人看到我们势头正猛，一边还要想着长远？"
+    },
+    {
+      "en": "Tobi Lütke (01:13:22):\nIs there a good heuristic? Objective number one is: Don't die. Again, in the end, for companies that become historic companies are the ones which did not die. It also sounds very basic, but actually it's more actionable than it might seem. Past that point, I would argue: Just focus on the positional game. I think this is where a bit of a discrepancy of the founder and the rest of the company sometimes lies. I think the founders create finite, winnable games for people, that are very much serving the infinite game of developing, that the mission implies, the quality of position on the board.",
+      "zh": "Tobi Lütke (01:13:22):\n有没有好的经验法则？第一目标是：别死。再说一遍，最终能成为历史性公司的，都是那些没死掉的公司。这话听起来很基础，但其实比它看上去更有可操作性。过了这一关，我会说：只管专注位置博弈。我觉得创始人和公司其他人之间的分歧，有时就出在这里。我认为创始人的工作，是为大家创造出有限的、可赢的游戏，而这些游戏要服务于那场无限游戏——也就是使命所指向的发展，以及你在棋盘上位置的质量。"
+    },
+    {
+      "en": "(01:14:14):\nBy the way, it's an infinite board. Just picture the chess board as the initial terrain, but there's, I don't know, fog on the board and it's a terrain that's much larger that you will explore over time. I think that's the most prettiest way of mentally thinking about the experience of building a company. It's an exploration and a collaborative inquiry into a question that is implied by the mission. And you will get to explore how correct your mission is and how good your decision making is along the way. And you get to learn a lot, and this is why I think it's a valuable thing to do.",
+      "zh": "(01:14:14):\n顺便说一句，这是一张无限的棋盘。你可以把国际象棋棋盘想象成最初的那片地形，但棋盘上还有——我也说不清——迷雾，而真实的地形要大得多，需要你随着时间不断探索。我觉得这是在心里描绘\"创办一家公司\"这段经历时最美的方式。它是一场探索，是一次协作式的追问，去回答使命本身隐含的那个问题。一路上你会验证自己的使命有多正确、自己的决策有多好。你会学到很多东西，这也是我认为这件事值得做的原因。"
+    },
+    {
+      "en": "(01:14:55):\nBut they often, the founders, and the mission of a company are in alignment, but they are, again, non-quantifiable things. They are pursuits. Maybe as time horizons that go past, all of our time horizons of our careers, therefore that makes it hard for people to care deeply yet. But they do care about the instances, the games along the way, the [inaudible 01:15:24] that have to be done to explore a part of a map, the tactics that have to be executed.",
+      "zh": "(01:14:55):\n但创始人和公司的使命往往是同频的，可这些同样是无法量化的东西。它们是追求，其时间跨度可能超出我们所有人职业生涯的时间跨度，所以人们很难一开始就 deeply care。但他们确实在意沿途那些具体的实例、那些一局局的游戏，那些为了探索地图上某一块区域而必须完成的 [听不清 01:15:24]，那些必须执行的战术。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:15:29):\nI'm not going to take us here, but I know you're a big fan of this book, Finite and Infinite Games. I actually had it once at a book club and it blew my mind open. I'm going to link to it. People should check it out. You've talked about this on another podcast. I'm not going to [inaudible 01:15:40].",
+      "zh": "Lenny Rachitsky (01:15:29):\n我不打算把话题带到那儿去，但我知道你特别喜欢《有限与无限的游戏》这本书。我以前在读书会上读过一次，它把我的脑子彻底打开了。我会放个链接，大家应该去看看。你在另一个播客里也聊过这个。我就不 [听不清 01:15:40]。"
+    },
+    {
+      "en": "Tobi Lütke (01:15:40):\nYeah, it's a lovely book. James Carse did an incredible, underappreciated... I think they essentially wrote one of the best business books. They is trying to write a hard philosophy book. I don't know if it works for its intended purpose, but I think there's more value in what he actually accomplished. Maybe, sadly, it may be that he didn't know before he died, which would be very sad.",
+      "zh": "Tobi Lütke (01:15:40):\n是啊，那是本很好的书。James Carse 写出了一部了不起却被低估的作品……我觉得他其实写出了最好的商业书之一，而他本来是想写一本硬核哲学书的。我不知道它有没有达成原本的意图，但我认为他实际完成的东西价值更大。也许遗憾的是，他在去世前并不知道这一点，那就太让人难过了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:16:08):\nIt's a little hard to read for people...",
+      "zh": "Lenny Rachitsky (01:16:08):\n对一般人来说，读起来有点费劲……"
+    },
+    {
+      "en": "Tobi Lütke (01:16:08):\nYes.",
+      "zh": "Tobi Lütke (01:16:08):\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:16:09):\n... so just stick with it and just try to wrap your head around what he's trying to say, is my advice.",
+      "zh": "Lenny Rachitsky (01:16:09):\n……所以我的建议是，坚持读下去，努力去理解他到底想说什么。"
+    },
+    {
+      "en": "Tobi Lütke (01:16:14):\nI think reading... I don't know how many it is, but... the first couple of chapters really helps you get your arms around the story, his insight. The rest of the book are examples of his ideas applied. My takeaway from reading his examples is that he did not fully appreciate the insight of his own idea. It just ends up being very locally limited and very narrow-focused. It's a much grander idea than I think he really... This is why I say I don't think he fully appreciated quality of his own idea, which...",
+      "zh": "Tobi Lütke (01:16:14):\n我觉得读……我不知道具体是多少章，但……前面那几章确实能帮你抓住他的故事、他的洞见。书的其余部分是他这些想法的应用举例。我读那些例子的感受是：他并没有充分意识到自己这个洞见的分量。结果那些例子变得非常局部、视野非常窄。这个想法比他真正……要宏大得多。这就是为什么我说，我觉得他没有充分认识到自己想法的价值，而这……"
+    },
+    {
+      "en": "Lenny Rachitsky (01:16:58):\nI think we need a Tobi version of this book, with a foreword, and...",
+      "zh": "Lenny Rachitsky (01:16:58):\n我觉得我们需要一个 Tobi 版的这本书，再加一篇序言，然后……"
+    },
+    {
+      "en": "Tobi Lütke (01:17:02):\nI heard Simon Sinek...",
+      "zh": "Tobi Lütke (01:17:02):\n我听说 Simon Sinek……"
+    },
+    {
+      "en": "Lenny Rachitsky (01:17:04):\nUh-huh.",
+      "zh": "Lenny Rachitsky (01:17:04):\n嗯哼。"
+    },
+    {
+      "en": "Tobi Lütke (01:17:04):\n... wrote a book of a similar title. I've actually never gotten around to read it, but I think he would be very good at interpreting this if that's what he did.",
+      "zh": "Tobi Lütke (01:17:04):\n……写了一本标题类似的书。我一直没抽出时间读，但如果他做的正是这件事，我觉得他会很擅长阐释它。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:17:11):\nThat's what it sounds like. I feel like his book is that book, written in a different way.",
+      "zh": "Lenny Rachitsky (01:17:11):\n听起来就是这样。我感觉他那本书就是这本书，只是换了一种写法。"
+    },
+    {
+      "en": "(01:17:15):\nI want to come back to something you talked about, which is focusing on entrepreneurship and the merchants that you all work with. To me, this is another example of maximizing human potential. The way I think about this, people always talk about Y Combinator and Stanford and all these places that create all these companies and founders. If you think about it, Shopify does this orders of magnitude beyond, and I don't think you guys get enough credit for that, the amount of businesses you create, the amount of lives you change.",
+      "zh": "(01:17:15):\n我想回到你之前提到的一点：专注于创业精神，专注于你们服务的那些商家。在我看来，这是\"最大化人的潜能\"的又一个例子。我是这么想的：人们总在谈 Y Combinator、斯坦福，以及所有这些孵化出大量公司和创始人的地方。但你仔细想想，Shopify 做这件事的量级要高出好几个数量级，而我觉得你们没有得到足够的认可——你们创造了多少企业，改变了多少人的人生。"
+    },
+    {
+      "en": "Tobi Lütke (01:17:43):\nThat's because we don't want the credit. That's the point.",
+      "zh": "Tobi Lütke (01:17:43):\n那是因为我们不想要这份功劳。这才是重点。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:17:46):\nIs there a platform?",
+      "zh": "Lenny Rachitsky (01:17:46):\n是因为平台的关系吗？"
+    },
+    {
+      "en": "Tobi Lütke (01:17:47):\nWe don't want the credit.",
+      "zh": "Tobi Lütke (01:17:47):\n我们不想要这份功劳。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:17:47):\nNo.",
+      "zh": "Lenny Rachitsky (01:17:47):\n不是。"
+    },
+    {
+      "en": "Tobi Lütke (01:17:48):\nI mean, maybe if you wanted it, you could also not get it, but we don't need to explore that because we actually, literally don't want the credit. Shopify is a company that pushes from behind. We don't want to be written into the story. We want to just...",
+      "zh": "Tobi Lütke (01:17:48):\n我是说，也许就算你想要，你也未必拿得到，但我们没必要去验证这一点，因为我们是真的、字面意义上地不想要这份功劳。Shopify 是一家从背后推着人往前走的公司。我们不想被写进故事里。我们只想……"
+    },
+    {
+      "en": "Tobi Lütke (01:18:00):\n... want to be written into the story, we want to just kind of have you do your thing. There's just too much grandeur in wanting to front it all. This is also what caused us to go and help people build their own things rather than start with a marketplace that everyone gets to lease a little component of at prices that corresponds to magically exactly your margin, as this usually goes in marketplaces. And so yeah, I think we don't want it. I'm proud of it, but that's intrinsic. I don't need very extrinsic appreciation for it, I suppose. There's millions, millions and millions of people that use Shopify daily and that represents the business and it causes major amount of employment around the world actually, definitely in North America specifically and Europe. And so I think that's really gratifying. I'm sure there's a way of saying that many of us businesses might actually have existed without Shopify.",
+      "zh": "Tobi Lütke (01:18:00):\n……不想被写进故事里，我们只想让你去做你自己的事。什么都想站在台前，这里面有太多的自我膨胀。这也是我们选择去帮人们搭建自己的东西、而不是一上来就做一个市场（marketplace）的原因——在那种市场里，每个人只能租用一小块组件，而价格恰好神奇地等于你的利润率，marketplace 通常就是这么运作的。所以，是的，我觉得我们不想要那份功劳。我为此自豪，但那是内在的。我想我并不需要什么外在的赞赏。每天有几百万、几百万又几百万人在用 Shopify，那背后是一门门生意，实际上在全球创造了大量就业，尤其是北美，还有欧洲。所以我觉得这真的很让人满足。我相信也可以说，其中很多生意即使没有 Shopify 也会存在。"
+    },
+    {
+      "en": "(01:19:18):\nI also think you can make a case that a good number exists because of Shopify, because what we've observed is that this was actually, it's my favorite thing in the entire Shopify journey that we sort of rigorously determined, which is that because I really, really, really prioritize good UX, legible interfaces. You can tame enormous complexity with great UX in a way that makes sense to people. I think this is actually almost a moral obligation to do for software because when software goes bad, it makes people feel dumb and machines do not get to negatively influence people in my mind. That is the inversion of the priority of the hierarchy of how machines are tools wielded by people to be more powerful at the things that they're already great at than they might imagine. That's when this all needs to fit together, but beyond the moral point, which is 10 years, and you could definitely take the other side of what we have determined is that every single time we make a complex thing simpler. It is actually that more businesses will exist on a platform.",
+      "zh": "(01:19:18):\n但我同样认为，你有理由说相当一部分生意是因为 Shopify 才存在的。因为我们观察到的——这是整个 Shopify 历程中我最喜欢的一件事，也是我们比较严谨地验证过的——因为我真的、真的、真的把好的 UX、清晰易读的界面放在最高优先级。优秀的 UX 能驯服巨大的复杂性，让它对人来说是讲得通的。我觉得这对软件几乎是一种道德义务，因为软件一旦做糟了，会让人觉得是自己蠢；在我看来，机器不该对人产生负面影响。正确的层级关系应该反过来：机器是人手中的工具，让人在自己本来就擅长的事情上，变得比自己想象的更强大。这一切都得对上。但抛开道德层面不谈——这一点可以争论十年，你完全可以站在我们结论的反面——我们验证出来的事实是：每一次我们把一件复杂的事变简单，平台上就会实实在在地多出更多生意。"
+    },
+    {
+      "en": "(01:20:38):\nSo I think this is intuitive or at least directional, but sometimes people are not like, \"Well, don't you just need to have all these features?\" This is the RFP view of a world of software, right? \"Don't you need to just have all the features then people can implement their plan?\" Well, no. Think about the mental state and entrepreneurship entrepreneurs, they are, I mean especially if you're first entrepreneurs, they're unsophisticated. They don't know what to do. They're kind of scared. By the way, engaging in building something again is an act of pure courage and usually one which is very hard to hide from others. The people around you will know that you're doing this thing. Ask any entrepreneur. The amount of people who tell you to not do this is actually stunning. People do not want people to just step out of a box that exists that they sort of explain to themselves around them and have a chance of reaching higher because that would sort of invalidate their own life story in some meaningful way.",
+      "zh": "(01:20:38)：\n所以我觉得这个道理挺直观的，至少方向上是这样。但有时候人们会问：\"你不是得把所有功能都做出来吗？\"这是那种 RFP（需求建议书）式的软件世界观，对吧？\"你不是得把功能都备齐了，人们才能实现自己的计划吗？\"其实不是。想想创业者的心态吧——尤其是第一次创业的人，他们并不老练，不知道该做什么，心里还有点害怕。顺便说一句，再一次动手去做点什么，本身就是一种纯粹的勇气之举，而且通常很难瞒着别人。你身边的人都会知道你在干这件事。随便问哪个创业者，你会发现劝你别干的人多得惊人。人们不希望看到有人跳出那个他们用来向自己解释周遭世界的框框、有机会往上走一层，因为那在某种意义上会否定他们自己的人生故事。"
+    },
+    {
+      "en": "(01:21:38):\nSo there's actually a whole lot of nay saying that discourages people already, which is not super helpful. So now you have a situation where people are telling you to quit potentially, you don't have a lot of money presumably, you're asking yourself, are you even doing the right thing? Hopefully there's some elements of encouragement. Hopefully there's a passion. Hopefully you're trying to create a thing. Then comes to a situation that stuns you in some way, somewhere where suddenly the software starts talking about APIs where this is something you've never encountered in your life before or that just the option that you think it should have on the text configuration screen doesn't make sense given what we know about local taxes and so on. Here's the thing that happens. So the beautiful thing with Shopify is there's basically no tax configuration screen. It's just correct. The amazing thing about software is we can actually just overtake this piece of complexity.",
+      "zh": "(01:21:38)：\n所以本来就已经有一大堆唱反调的声音在打击人了，这没什么帮助。于是你面对的处境是：有人可能在劝你放弃，你大概也没什么钱，你还在问自己，我做的到底对不对？但愿有一些鼓励，但愿有一份热情，但愿你是真心想做出点东西来。然后你碰到某个让你一下子懵住的状况——比如软件突然开始跟你讲 API，而你这辈子从没接触过这东西；或者税务配置页面上那个你以为应该有的选项，按我们对本地税法的了解根本就不成立。接下来会发生这样的事：Shopify 美妙的地方在于，它基本上没有税务配置页面，因为它本来就是对的。软件真正了不起的地方在于，我们可以直接把这块复杂性接管过来。"
+    },
+    {
+      "en": "(01:22:53):\nWe know what the taxes are everywhere and we are just doing it for you. You don't have to think about taxes. In this case we have someone encountered something that stunned them, that stopped them in their tracks. On the wrong day, what that means, it's like they are going to close a browser and they say, \"You know what? Fuck it. I'm not cut out for this.\" Or, \"This piece of software I use sucks and it's too dumb for understanding the thing I have in my head,\" or something else. Everyone has a different rendering of the same thing, but just like progress stops. It is not just the businesses that shouldn't exist anyway that stop in this way. In fact, it's actually, and this is again what the data says, so many businesses get very close to this point many, many times. I can tell you Shopify did many times and I have more tools on entrepreneurial journey than most. I'm a computer programmer and I love those things. You tell me I can spend 14 hours programming for the next couple of years. I'm like, \"Holy shit, let's go.\"",
+      "zh": "(01:22:53)：\n我们知道各地的税率是多少，我们直接替你搞定，你根本不用去想税的事。而在刚才那种情况下，有人碰上了让他发懵、让他当场停住的东西。要是赶上心情不好的一天，这就意味着他会关掉浏览器，然后说：\"算了，去他的，我不是干这个的料。\"或者\"我用的这破软件太烂了，根本理解不了我脑子里想的东西\"，或者别的什么说法。每个人对同一件事的表述都不一样，但结果都是进度停了。以这种方式停下来的，并不只是那些本来就不该存在的企业。事实上——这还是数据告诉我们的——非常多的企业在创业过程中反复多次逼近这个临界点。我可以告诉你，Shopify 当年就好多次走到这一步，而我手里的工具比大多数创业者都多。我是个程序员，我就爱这些东西。你要是告诉我接下来几年我可以花 14 个小时编程，我会说：\"我的天，来吧。\""
+    },
+    {
+      "en": "(01:24:01):\nMost people aren't like that. So I've had unfair advantages that allowed me to overcome very technical climbs on this learning curve, but I know that's like most people can't have these advantages and therefore will churn out of a test. And so in other words, lowering complexity, making good UX, creating software that just autopilots taxes or payments or any of these kinds of things, fraud, actually causes more entrepreneurship. That is the best thing, the best answer to the most important question of my life that I've encountered because up to this point it was an intuition that doing the Shopify thing would be valuable in absolute sense, in a hundred-year sense. Afterwards I knew, right? And so that also just means now seeing things that are overly complex or shouldn't even be there, it's just physically painful because I know, it's like all these business that are trying to get somewhere and could exist and could now employ people and delight customers just died along the way because of something we did wrong or poorly and so on. And so this is a great source of energy for me to keep going.",
+      "zh": "(01:24:01)：\n大多数人不是这样的。所以我有一些不公平的优势，让我能翻过这条学习曲线上非常技术性的陡坡。但我知道大多数人没有这些优势，因此会在试用中流失。换句话说，降低复杂度、做出好的 UX、做出能自动处理税务、支付、欺诈等等这类事情的软件，实际上会催生更多的创业。这是我这辈子遇到的最重要的那个问题的最好答案——因为在此之前，\"做 Shopify 这件事有价值\"只是一种直觉，是在绝对意义上、在一百年的尺度上有价值。而那之后我是真的知道了，对吧？所以现在再看到那些过度复杂、或者根本就不该存在的东西，我会觉得生理性地难受。因为我知道，那些正在努力往前走、本可以存在、本可以雇人、本可以让客户满意的企业，就因为我们在某处做错了或做得不好，半路上就死掉了。这也是我持续往前走的巨大能量来源。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:25:26):\nI feel that, I feel that pain of the idea of anytime a button's broken or it's not as... the button's wrong color and more people would be converting means that you're not creating as many businesses, many entrepreneurs. The feeling you described of being scared to launch something, I exactly felt that when I started the newsletter. And my solution to that as I launched it is, \"I'm just launching this as an experiment. We'll see where it goes, just don't worry about it. I might blog once in a while.\" And that really helped just lowering the stakes and I could see how just things like that and advice that can help someone get over that hump.",
+      "zh": "Lenny Rachitsky (01:25:26)：\n我懂，我完全能体会那种痛——只要一个按钮坏了，或者不够……或者按钮颜色不对、本来能有更多人转化，那就意味着你没有创造出那么多企业、那么多创业者。你说的那种害怕上线东西的感觉，我创办这份 newsletter 时一模一样地感受过。我当时的解决办法是：\"我就当做个实验发出去，看看会怎么样，别太当回事，我可能偶尔写篇博客而已。\"这招真的管用，就是把赌注降下来。我能想象，正是这类做法和建议，能帮一个人跨过那道坎。"
+    },
+    {
+      "en": "Tobi Lütke (01:26:01):\nYes, and I think this is an under explored thing in the word of UX. Random example, I was absolutely delighted by, maybe TikTok has the same thing, I don't know, but I was posting a video to Instagram and it allowed me to run a try run of the reel. It just seems like a new feature and just saying it shows it to a couple hundred people out of network and if they like it then it's going to post to my profile. I'm like, \"I don't need that.\" But I thought that was one of the more... I honestly just closed Instagram and was like, \"Holy shit, this is probably one of the most profound insightful pieces of software I've encountered. And as a connoisseur of good ideas, I've never had this as a valuable thing.\" It feels like a step function upgrade to the traditional A-B test as a concept because it's so understandable and I'm like, \"What else in the world should have try runs that run out of network?\" Basically everything, isn't it?",
+      "zh": "Tobi Lütke (01:26:01)：\n是的，我觉得这在 UX 领域是个还没被充分挖掘的方向。随便举个例子：我有一次被彻底惊艳到了——也许 TikTok 也有同样的功能，我不知道——我往 Instagram 发一条视频，它居然允许我先给这条 Reel 做一次试运行。听起来像是个新功能，说白了就是先把它推给你社交网络之外的几百个人看，如果他们喜欢，才会发到你的主页上。我当时想：\"我不需要这个啊。\"但我觉得这是我见过的最……说实话，我直接关掉了 Instagram，心想：\"我的天，这可能是我遇到过的最有洞察力、最深刻的软件设计之一。作为一个好点子的鉴赏家，我从来没意识到这件事这么有价值。\"相比传统的 A/B 测试概念，这感觉像是一次阶跃式的升级，因为它太好理解了。我就想：\"这世上还有什么东西应该配一个面向网络之外人群的试运行？\"基本上是 everything，不是吗？"
+    },
+    {
+      "en": "(01:27:03):\nThis is an amazing thing. Like I said, the rarest thing in the world, it's not even creativity or genius, it's courage. So let's lower the net amount of courage needed. Honestly, that's one of those things you can probably run an entire career or reinvent an industry on. These things unfurl into incredible amounts of value if you really pursue them and come at them from first principles rather than how can I do the things I want to do anyway slightly better because of insight. That's good and people should always do it, but not usually where most of the value ends up becoming, like manifests when a new idea comes around. So I talk radically about an Instagram feature. That's a weird thing to do, but I was actually just really to delighted because again, it just came up a few days ago.",
+      "zh": "(01:27:03)：\n这真是件了不起的事。就像我说的，世界上最稀缺的东西不是创造力，也不是天才，而是勇气。所以我们就把所需的勇气总量降下来。老实说，光这一件事，可能就够你撑起一整段职业生涯，或者重塑一个行业。如果你真的沿着它深挖，从第一性原理出发去做，而不是想着\"我怎么借着某个洞察，把我本来就要做的事做得稍微好一点\"——后者当然也好，人也应该一直这么做，但价值的大头通常不在那儿，而是在一个新想法出现的时候才显现出来。所以我才会这么激动地讲一个 Instagram 的功能。这举动是有点奇怪，但我确实是真心觉得惊喜，再说这也是几天前刚碰上的事。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:27:54):\nI love this thread of courage. The example you gave reminds me also of I feel like going on a dating app at a different city for the first time is another example of this where it's a dry run, nobody knows you.",
+      "zh": "Lenny Rachitsky (01:27:54)：\n我很喜欢\"勇气\"这条线索。你举的例子还让我想到另一个：第一次在陌生城市打开约会软件，也是同一类情形——那是一次试运行，没人认识你。"
+    },
+    {
+      "en": "Tobi Lütke (01:28:06):\nBut even then, shouldn't there be like, \"Hey, post my profile to a different city for telling me if it's any good.\"",
+      "zh": "Tobi Lütke (01:28:06)：\n但即便如此，难道不该有个功能是这样的：\"嘿，把我的资料先投到另一个城市去，告诉我效果好不好。\""
+    },
+    {
+      "en": "Lenny Rachitsky (01:28:14):\nSO people like it.",
+      "zh": "Lenny Rachitsky (01:28:14)：\n看看大家喜不喜欢。"
+    },
+    {
+      "en": "Tobi Lütke (01:28:14):\nI mean I've never dated basically so I mean at least not in the last 25 years.",
+      "zh": "Tobi Lütke (01:28:14)：\n我是说我基本上没约过会，至少过去 25 年没有。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:28:19):\nYeah, of the podcast.",
+      "zh": "Lenny Rachitsky (01:28:19)：\n是啊，这播客跑题了。"
+    },
+    {
+      "en": "Tobi Lütke (01:28:20):\nSo I'm pre swipe left and right dating, so my conception is very low of this. Maybe I should look more at dating apps. I'm pretty sure there's some amazing UX in most things.",
+      "zh": "Tobi Lütke (01:28:20)：\n所以我属于左滑右滑之前的 dating 时代，对这块的认知很有限。也许我该多研究研究约会软件。我挺确信大多数东西里都藏着一些很棒的 UX。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:28:34):\nI imagine. I feel like dating is going offline more and more. I'm feeling like that's what people are trying to do. They're tired of the swipe, but anyway, going to go in that direction. Maybe a couple more questions while I have you here. One is this idea of the talent stack. You've mentioned this concept before and this is the term that I've seen you describe it as of this idea of the power of focusing on your unique talents and curiosity and that leading you to the biggest opportunities, especially early in your career. Can you just talk about what your insight there.",
+      "zh": "Lenny Rachitsky (01:28:34)：\n我也这么想。我感觉约会正在越来越多地回到线下，大家好像都在往这个方向努力，他们刷腻了。不过总之，别往那个方向扯了。趁你还在，也许再问几个问题。一个是\"技能栈\"（talent stack）这个概念。你之前提过，我也见你用这个词来描述这样一个想法：专注于你独特的天赋和好奇心，这种力量会把你引向最大的机会，尤其是在职业生涯早期。能讲讲你在这方面的洞察吗？"
+    },
+    {
+      "en": "Tobi Lütke (01:29:04):\nYeah, again, I only lived one life, so I can't Monte Carlo all the decisions I make and just figure out which ones ended up being load baring, right? I'm at this point pretty amused by the following thing which keeps happening. But I am getting curious about some absolutely random thing and it really is fairly far-flung stuff and like magic it becomes the way that ends up allowing me to make a very important choice a year later. It's ends up being a better analogy that I've learned or a different way to see something or another idea that I found being represented in this area of expertise that is actually just again, another repackaging of another foundational idea, which allows me to go and look for more examples.",
+      "zh": "Tobi Lütke (01:29:04):\n是啊，再说一遍，我只活过这一辈子，没法把自己做过的每个决定都跑一遍蒙特卡洛模拟，看看哪些最后成了承重墙，对吧？我现在觉得挺有意思的是这么一件反复发生的事：我会对某个完全随机的东西产生好奇，而且真的是些八竿子打不着的领域，然后就像变魔术一样，一年之后它恰好成了让我做出某个重要选择的关键。可能是我学到的一个更贴切的类比，可能是看待某件事的另一种视角，也可能是我在那个专业领域里发现的另一个想法——说到底又是某个底层原理的重新包装，而它让我能去找更多的例子。"
+    },
+    {
+      "en": "(01:29:57):\nAnd it's just funny this way. So even early in career just I followed my curiosity. I love programming and I love computers and I loved the internet when it came along and I just like, \"Cool, I'm going to find a task that I find valuable,\" which I was always engaged in retail and I have a lot to say about how retail should be brought by the internet to people. But this is a beautiful intersection of all the things that I find interesting. And then on top of it, I found Ruby, which I loved as a technology and then just now I was highly motivated to tinker, explore a space that was clearly emerging but just felt very obviously of value in the future.",
+      "zh": "(01:29:57):\n这事儿就是这么好玩。所以哪怕在职业生涯早期，我也只是跟着好奇心走。我喜欢编程，喜欢计算机，互联网出现的时候我也爱上了它，我就想：\"行，我去找一件我觉得有价值的事来做。\"我一直在做零售，关于互联网应该怎么把零售带给人们，我有一肚子话要说。而这正好是我所有兴趣的一个漂亮交集。在这之上，我又发现了 Ruby，一门我特别喜欢的技术，于是我动力十足地去折腾、去探索这个明显正在冒头、又显然在未来会很有价值的领域。"
+    },
+    {
+      "en": "(01:30:44):\nBut I didn't do it because I was following money. I did it because I like learning by doing stuff and I like tinkering the things and so this was a way of financing my tinkering by selling snowboards and then it led to other things. And I've kind of been doing that thing all along. It's great fun, great fun for me. I don't know how much of a advice that is, but maybe a proof point that can work really well. I sometimes worry though that things like this end up being a little bit like all you need to do is buy a lottery ticket, set for lottery ticket winner, right? So it's, who knows?",
+      "zh": "(01:30:44):\n但我做这些不是为了追钱。我做是因为我喜欢在动手中学东西，喜欢折腾各种玩意儿，所以卖滑雪板就成了给我折腾买单的方式，然后又引出了别的事情。我基本上一直都在这么干。特别好玩，对我来说特别好玩。我不知道这算不算得上建议，但至少是一个证明这条路可以走通的例子。不过我有时也担心，这类故事最后听起来有点像\"你只要买张彩票就行了\"——这话还是彩票中奖者说的，对吧？所以，谁知道呢。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:31:30):\nIt does resonate. It reminds me of something Brian Armstrong once shared, which is the reason that he-",
+      "zh": "Lenny Rachitsky (01:31:30):\n确实有共鸣。这让我想起 Brian Armstrong 曾经分享过的一件事，他说他之所以——"
+    },
+    {
+      "en": "Tobi Lütke (01:31:37):\nHe's also, by the way, you have to add him to the set of first principle thinkers if you're starting to cultivate one. And I think there's plenty of startup success, successful founders, CEOs, especially for public companies are surprisingly alike in this projecting slightly different, maybe coming from different backgrounds, but Brian is extraordinarily strong at this [inaudible 01:32:06] by the way.",
+      "zh": "Tobi Lütke (01:31:37):\n顺便说一句，如果你要开始整理一份第一性原理思考者的名单，一定得把他加进去。我觉得成功的创业者、创始人、CEO 有很多，尤其是上市公司的，他们在这方面惊人地相似，只是呈现出来的样子略有不同，也许来自不同的背景。但 Brian 在这点上格外强 [听不清 01:32:06]，顺便说一句。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:32:06):\nOkay, here's to the next nominated for the podcast, Brian. We'll get on it. But interestingly, he had basically exact same advice for what allowed him to create Coinbase is his background was economics, coding and cryptography or something along those lines. And it's the Venn diagram, is like, \"This is the thing I'm uniquely strong at and have an opportunity to win it.\"",
+      "zh": "Lenny Rachitsky (01:32:06):\n好，那就把 Brian 记为本播客下一位提名嘉宾，我们会去约的。有意思的是，对于自己能做出 Coinbase 的原因，他给的建议几乎一模一样：他的背景是经济学、编程和密码学之类的。就是那个韦恩图——\"这是我 uniquely 擅长、并且有机会赢下来的事情。\""
+    },
+    {
+      "en": "Tobi Lütke (01:32:29):\nYeah. So this is what we very actively tell our customers, right? There's a 2005 essay by Kevin Kelly saying, \"In the future on the internet you just need a thousand true fans.\" It's what the internet and I think what Shopify celebrates, that instead of trying to create toothpaste, which is of course a huge term but hard to differentiate. It's much better to figure out a triplicate intersection of three different things and nail it. We took a winter vacation with my boys and my family in the Caribbean and I like playing poker with them. I like playing poker and it's great limited information game. I think this were valuable for kids and so I found this, I might have mentioned this in some place, but I found this pirate gold I think it's called.",
+      "zh": "Tobi Lütke (01:32:29):\n对。这也正是我们非常主动地告诉客户的东西，对吧？Kevin Kelly 在 2005 年写过一篇文章，说\"未来在互联网上，你只需要一千个真正的粉丝。\"这就是互联网的意义，我想也是 Shopify 所推崇的：与其去做牙膏——当然这是个巨大的品类，但很难做出差异化——不如找到三件不同事情的三重交集，然后把它做到极致。我和儿子们、家人去加勒比海过冬假，我喜欢跟他们打扑克。我喜欢扑克，它是一种很棒的不完全信息博弈，我觉得这对孩子很有价值。于是我找到了这个东西，我可能在别的场合提过，叫\"海盗金币\"之类的吧。"
+    },
+    {
+      "en": "(01:33:32):\nIt's just amazing poker set, poker chips that look like they come right out of the treasure chest or in Pirates of the Caribbean. Think about just the intersection, so this is online Texas Hold'em, quality poker set instead of... because you can play with just anything, right? People were in the market for spending money on something like this and pirate themed. You're like, \" But I'm such a big fan, I'm telling you about it and people might actually purchase it because I'm enthusiastic about it.\" And because enthusiasm is actually the best marketing and they have at least a thousand true fans, and it's just better to make amazing things for some people than make something that everyone wants maybe or would tolerate. And I think that's really, really good. So I think that works for your career too because by the way, we are all entrepreneurs so we're ready to think about any career.",
+      "zh": "(01:33:32):\n就是一套特别惊艳的扑克筹码，看起来像是直接从宝箱里、或者《加勒比海盗》里拿出来的。想想这个交集：线上德州扑克 + 高品质扑克套装，而不是……因为随便拿什么都能玩，对吧？市场上有人愿意为这种东西花钱，再加上 pirate 主题。你就会说：\"我可是它的超级粉丝，我要跟你讲讲它\"，而别人可能真的会因为我的热情去买。因为热情其实是最好的营销，而他们至少有一千个真正的粉丝。为少数人做出惊艳的东西，比做一个所有人都勉强想要、或者勉强能接受的东西要好得多。我觉得这真的、真的很好。我认为这套逻辑对你的职业生涯同样适用，因为顺便说一句，我们都是创业者，所以任何职业都可以这么去想。"
+    },
+    {
+      "en": "(01:34:36):\nIf you actually ask me for career advice is we are products, we are engaged in entrepreneurship, we are basically software as a service if you want, or talent as a service. We are selling a subscription in the form of our employment we call it, but it's actually just rebranded the subscription frankly because it comes some extra protection, which is very good, but it's still the same thing, it's a double opt-in company. Like you would say, I can do these things and I will be of significantly more value to the company than you will have to spend on me. There's like a positive ROI ideally for a company and a company either says, \"I agree or I don't agree with you.\" And that's actually what employment is. So I think people should think about themselves as a product. Your career is not based on mentors you find or getting a promotion or not.",
+      "zh": "(01:34:36):\n如果你真要问我职业建议，那就是：我们自己就是产品，我们在从事创业，本质上就是软件即服务，或者说\"才能即服务\"。我们在卖一份订阅，只不过我们把它叫做\"雇佣\"，但说白了就是换了个名字的订阅而已，因为它附带了一些额外的保障，这挺好的，可本质还是一回事——它是一个双向选择的过程。你会说：我能做这些事，我给公司带来的价值会显著高于公司在我身上的花费。理想情况下公司这边是正 ROI，然后公司要么说\"我同意\"，要么说\"我不同意\"。雇佣其实就是这么回事。所以我觉得人们应该把自己当成一个产品来思考。你的职业生涯不取决于你找到了什么导师，也不取决于有没有升职。"
+    },
+    {
+      "en": "(01:35:34):\nIt's about what are you too good to ignore in? How good can you be? Can you be absolutely work? Can you be excellent? I mean you don't have to be work class and stuff, but you have to... Ideally you find a thing where you are just in this sort of tiny space of five intersections or so versus we just know more than everyone else and then everyone calls you. Like I said, we use Ruby. Ruby was not that fast. Shopify would rather have it very fast. We found people who got PhDs in dynamic language, garbage collection dynamic language, just in time compilation to make Ruby fast. And they're having delightful time at Shopify and Shopify is now very fast and it's very good. And everyone gets to profit from us needing this because we merged it back into Ruby Core and now everyone can have a JIT compiler. So it's great.",
+      "zh": "(01:35:34):\n关键在于：你在哪件事上强到别人无法忽视？你能强到什么程度？你能做到绝对顶尖吗？你能做到卓越吗？我是说，你不一定非得在什么事上都世界级，但你得……理想情况下，你要找到那么一个小小的领域，大概是五个方向的交集，在那里你比所有人都懂得多，然后所有人都会来找你。就像我说的，我们用 Ruby。Ruby 当时不够快，而 Shopify 希望它非常快。我们找到了一批在动态语言、垃圾回收、即时编译方面拿过博士的人，来把 Ruby 变快。他们在 Shopify 干得很开心，Shopify 现在也非常快，非常好。而且所有人都能从我们的这个需求中受益，因为我们把这些改动合并回了 Ruby 核心，现在人人都能用上 JIT 编译器了。所以这很棒。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:36:40):\nI feel like every story is a fractal into other hours of other podcast conversation we can have. I know you have to go run this nine, 10, 10,000 person company and do real work. So I'm going to end it there. We got through almost everything I was hoping to get through, but there's infinitely more questions I still have. Just to maybe end it, is there anything you want to leave listeners with? Any last nugget that maybe you didn't mention?",
+      "zh": "Lenny Rachitsky (01:36:40):\n我感觉每一个故事都是一个分形，能再展开成好几个小时的其他播客对话。我知道你还得去管这家九千、一万人的公司，去干正事，所以就到这里吧。我想聊的几乎都聊到了，但我还有无穷多的问题。最后收个尾：有什么想留给听众的吗？有没有什么还没提到的小心得？"
+    },
+    {
+      "en": "Tobi Lütke (01:37:03):\nIf I get to talk to again people who look at product and product management, here's my thing that I think maybe only implicitly came through in all this. Every product in the world, the quality at the end of the day is simply a reflection of how much the people who created it gave a shit about the product. And it is not possible to make great products if the people work on it do not give a shit about the product. And I actually think this is a very important role for product leaders to make sure that the team gives a shit. And I think this is something that can be done with building empathy for people using it, but also it can be done infectiously by the product leader. The product leader has to give a shit. Do not engage in product work on product that you don't care about because you cannot produce the thing that the person will give you a task is looking for.",
+      "zh": "Tobi Lütke (01:37:03):\n如果我能再对那些做产品、做产品管理的人说几句，我想说的是这么一件在刚才所有对话里也许只是隐含表达出来的事：世界上每一个产品，它最终的质量，无非就是反映了创造它的人有多在乎这个产品。如果做产品的人根本不在乎这个产品，是不可能做出好产品的。我其实认为，确保团队真的在乎，是产品负责人非常重要的职责。这件事可以通过让团队对使用者建立同理心来做到，也可以由产品负责人像传染病一样把这份在乎传出去。产品负责人自己必须在乎。不要在你不在乎的产品上做产品工作，因为你做不出那个给你派任务的人真正想要的东西。"
+    },
+    {
+      "en": "(01:38:04):\nAnd I think again, so much goes into this unquantifiable conversation which we already had, but boy is that important because it just isn't about the brief document, it isn't about the aligning stakeholders. Sometimes in some places some of those things are aspects of it and I think they correlate sometimes with people. But I think the higher order bit is if you are in product, you have basically free roads. You have to have the team sits, look around corners that they don't see. You just have to understand this thing that's being done better than everyone else because that's a role. Now, you don't have to do this by yourself. Everyone on the team is of a resource to you and you can query them and therefore determine what is around the corners and so on. But in engineering and UX and so on, but that's very important. Second is you've got to be exothermically infectious with actually caring about this thing because just that one thing alone will make a 10 times better product. It's crazy how much of a change this makes.",
+      "zh": "(01:38:04):\n再说一次，我觉得我们前面聊过的那些无法量化的东西，在这里占了很大比重。天哪，这一点太重要了，因为它根本不在于那份需求简报，也不在于把各方利益相关者对齐。在某些场合、某些地方，这些确实是其中的一部分，我觉得它们有时也和具体的人有关。但我认为更高一层的关键是：如果你做产品，你基本上拥有畅通无阻的通路。你必须让团队坐得住，必须看到他们看不到的转角之后的东西。你必须比所有人都更懂正在做的这件事，因为这就是你的职责。当然，你不必一个人扛。团队里的每个人都是你的资源，你可以向他们提问，从而判断转角后面有什么——工程、UX 等等各方面都是如此，但这非常重要。第二点，你必须像放热反应一样，把\"真正在乎这件事\"的热情传染出去，因为光这一件事，就能让产品好上十倍。这带来的改变之大，简直不可思议。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:39:25):\nI feel like honestly what you're describing here is like founder mode, what the outputs are. Giving a shit, being exothermic excited and looking around corners. I feel like this is its own conversation here.",
+      "zh": "Lenny Rachitsky (01:39:25):\n说实话，我觉得你描述的这些，就是\"创始人模式\"（founder mode）的产出：真心在乎、像放热反应一样充满热情、能看到转角之后的东西。我感觉这本身就够单独聊一期了。"
+    },
+    {
+      "en": "Tobi Lütke (01:39:37):\nYeah, I agree. I don't think founder mode, so I mean I think, yeah, founder mode is a super valuable term, but I actually do think that I answered the question about what I think about founder mode in the discussion about pumping heat into systems. That's what I do. It's just that founder mode in a founder run company, I think this has an easier time existing because people dislike the people who are pumping heat into a thing. People fight them, people probably take them out, and if the boss is like this, boss can protect the other people like this. And therefore I think founder run companies can be innovative longer because there's a substrate by which this can stay a thing for a long time. So anyway, that's my tear down on the founder mode discussion, which I think is a really fascinating recent discussion. I find it's very valuable. I'm sure it's misunderstood in all sorts of ways, but I think it's more actionable than people think.",
+      "zh": "Tobi Lütke (01:39:37):\n是啊，我同意。我不觉得创始人模式……我的意思是，对，\"创始人模式\"是个非常有价值的说法，但我确实认为，我在讲\"往系统里注入热量\"那段讨论时，就已经回答了我怎么看创始人模式这个问题。那就是我做的事。只不过在一家由创始人经营的公司里，我觉得这种状态更容易存续，因为人们讨厌那些往事情里注入热量的人。人们会跟他们对抗，可能会把他们干掉；而如果老板本人就是这样的人，老板就能保护其他这样的人。所以我认为创始人经营的公司能保持创新更久，因为有一层土壤，让这种状态可以长期存在下去。总之，这就是我对创始人模式这场讨论的拆解——我觉得这是最近一场特别有意思的讨论，很有价值。我相信它在各种层面上都被误解了，但我认为它比人们以为的更具可操作性。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:40:40):\nTobi, I appreciate you continuing to drop nuggets, even though I know you have to go, by the way, your video looks incredible right now. This is amazing editing, we're doing like a rainbow streaming across your body.",
+      "zh": "Lenny Rachitsky (01:40:40):\nTobi，我知道你得走了，还愿意继续往外掏干货，真的很感谢。顺便说一句，你现在的画面看起来太棒了。这剪辑效果绝了，一道彩虹正从你身上流过。"
+    },
+    {
+      "en": "Tobi Lütke (01:40:53):\nYeah, we really hit the rainbows here like, \"Let's go and invent.\" I hope you've got to gold that you were hoping and-",
+      "zh": "Tobi Lütke (01:40:53):\n是啊，我们这儿真撞上彩虹了，就像在说\"走，去发明点什么吧\"。希望你拿到了你想要的那些金子，而且——"
+    },
+    {
+      "en": "Lenny Rachitsky (01:41:00):\nSo much gold.",
+      "zh": "Lenny Rachitsky (01:41:00):\n金子太多了。"
+    },
+    {
+      "en": "Tobi Lütke (01:41:00):\n... I was sufficient leprechaun here to deliver.",
+      "zh": "Tobi Lütke (01:41:00):\n……看来我这个爱尔兰小妖精还算称职，货交足了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:41:05):\nWhat a metaphor. Okay, Tobi, thank you so much for doing this. This was incredible. I feel like this is going to help so many people build great companies and thank you from first principles.",
+      "zh": "Lenny Rachitsky (01:41:05):\n这比喻绝了。好的，Tobi，非常感谢你来做这期节目。太精彩了。我觉得这会帮助很多人做出伟大的公司，谢谢你从第一性原理出发的分享。"
+    },
+    {
+      "en": "Tobi Lütke (01:41:13):\nOkay, I got to run. Bye-bye.",
+      "zh": "Tobi Lütke (01:41:13):\n好，我得走了。拜拜。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:41:15):\nOkay, bye.",
+      "zh": "Lenny Rachitsky (01:41:15):\n好的，再见。"
+    },
+    {
+      "en": "(01:41:18):\nThank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com. See you in the next episode.",
+      "zh": "(01:41:18):\n非常感谢你的收听。如果你觉得这期内容有价值，可以在 Apple Podcasts、Spotify 或你常用的播客应用上订阅本节目。也请考虑给我们打个分或留个评论，这真的能帮助更多听众找到这个播客。你可以在 lennyspodcast.com 上找到所有往期节目，或了解更多关于本节目的信息。下期见。"
+    }
+  ]
+}

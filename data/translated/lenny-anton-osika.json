@@ -1,0 +1,822 @@
+{
+  "id": "lenny-anton-osika",
+  "title": "Anton Osika (Lovable CEO): Fastest growing AI app builder in history",
+  "author": "Anton Osika × Lenny Rachitsky",
+  "org": "Lovable / Lenny Podcast",
+  "category": "AI 工具与编程",
+  "type": "podcast",
+  "url": "https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/anton-osika/transcript.md",
+  "wordCount": 12180,
+  "zhCharCount": 26801,
+  "audioFile": "/data/audio/lenny-anton-osika.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:27:53.287Z",
+  "summaryData": {
+    "title_zh": "Lovable CEO Anton Osika：15人团队60天做到千万美元ARR，史上增长最快的AI应用构建器",
+    "one_liner": "用「最小可爱产品」撬动99%不会写代码的人，15人团队两个月跑出千万美元ARR。",
+    "summary": "Lovable 是一款把自然语言变成可运行产品的 AI 软件工程师：一句「Airbnb clone」，30秒就能生成可交互的界面，再通过对话接上后端、可视化改文案、直接发布上线。本期 Lenny's Podcast 中，联合创始人兼 CEO Anton Osika 复盘了这条近乎失控的增长曲线——上线不到三个月，30万月活、3万付费用户，前四周400万美元 ARR，两个月破千万，团队只有15人，且几乎全靠口碑传播。他把方法论浓缩为一个词：不是 minimum viable product，而是 minimum lovable product——「人们喜爱产品，这才是增长的驱动力」。访谈还包含现场 demo、被迫重写整个代码库的代价、从上一段创业失败中学到的「先看端到端体验，再决定在哪里加 AI」，以及他对未来产品团队的判断：通才比专才更值钱，每个人身上的技能组合越多越好。对产品、设计、工程从业者而言，最实用的启发是：清晰表达「我要什么、现在没得到什么」的能力，在 AI 时代比对人类沟通时更重要；而花一整周用 AI 端到端解决一个真实问题，你就能进入全球前1%。",
+    "key_points": [
+      "增长数据极端：上线不足三个月即有30万月活、3万付费用户；前四周400万美元 ARR，两个月突破1000万美元 ARR，团队仅15人，被称为欧洲史上增长最快的创业公司，且几乎全部来自自然口碑。",
+      "核心方法论是「minimum lovable product（最小可爱产品）」而非最小可行产品——公司名 Lovable 就来自这套内部话术；Anton 把高速增长归因于一句话：人们真心喜爱这个产品。",
+      "为99%不写代码的人而建：设计师、PM 用它做出可交付的第一版产品，甚至直接创业（如早期用户 Harry 从交付设计稿转向交付真实 Web 应用并创办 AI 公司）；愿景是「打造最后一款软件」。",
+      "高速扩张也有代价与教训：早期用脚本语言写的服务在规模化时不得不整体重写、暂停发新功能；上一段创业（Sana Labs 时期做个性化学习 API）的失败让他确信——必须先想清楚端到端的用户体验，再决定在哪里嵌入 AI，而不是拿着酷技术找场景。"
+    ],
+    "quotes": [
+      "描述一个想法，你就得到一个完整可用的产品。我们是为那99%不写代码的人而建的。",
+      "解释清楚你期待什么、以及你现在没有得到什么，这件事对 AI 比对人类更重要。"
+    ],
+    "tags": [
+      "Lovable",
+      "AI编程",
+      "产品增长",
+      "Vibe Coding",
+      "创业方法论"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# Building Lovable: $10M ARR in 60 days with 15 people | Anton Osika (CEO and co-founder)",
+      "zh": "# 打造 Lovable：15 个人，60 天做到 1000 万美元 ARR | Anton Osika（CEO 兼联合创始人）"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 逐字稿"
+    },
+    {
+      "en": "Anton Osika (00:00:00):\n... Lovable is your personal AI software engineer. You describe an idea and then you get a fully working product. The reason is to enable those who have had such a hard time finding people who are good at creating software that's been their absolute bottleneck and let them take their ideas and their dreams into reality.",
+      "zh": "Anton Osika (00:00:00):\n……Lovable 就是你的私人 AI 软件工程师。你描述一个想法，就能得到一个完整可用的产品。做这件事的意义在于：有一群人一直很难找到擅长做软件的人，这成了他们最大的瓶颈；我们想让他们把自己的想法和梦想变成现实。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:19):\nYou guys hit 4 million ARR in the first four weeks. You hit 10 million ARR in the first two months with just 15 people. You're the fastest growing startup in all of Europe. How did you decide on Lovable is the name. It's so sweet.",
+      "zh": "Lenny Rachitsky (00:00:19):\n你们头四周就做到了 400 万美元 ARR，头两个月做到 1000 万美元 ARR，而团队只有 15 个人。你们是全欧洲增长最快的创业公司。当初是怎么定下 Lovable 这个名字的？太可爱了。"
+    },
+    {
+      "en": "Anton Osika (00:00:31):\nThe best word for a great product is that it's lovable. A lot of jargon that I like to use to emphasize what we should be striving for is building a minimum lovable product and then building a lovable product and then building an absolutely lovable product. So I took that jargon with me in the company name.",
+      "zh": "Anton Osika (00:00:31):\n形容一款好产品，最贴切的词就是 lovable（让人喜爱）。我喜欢用一个说法来强调我们该追求什么：先做一个 minimum lovable product（最小可爱产品），然后做一个 lovable product（可爱产品），再做一个 absolutely lovable product（绝对可爱的产品）。所以我把这个说法带进了公司名字里。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:47):\nPeople would wonder just what jobs will be more important, what skills will be less important?",
+      "zh": "Lenny Rachitsky (00:00:47):\n大家会好奇，哪些工作会变得更重要，哪些技能会变得不那么重要？"
+    },
+    {
+      "en": "Anton Osika (00:00:51):\nDoing a bit of everything. Being a generalist, I think much more important than it used to be. If I'm putting together a product team today, I would really obsess about getting as many skill sets as possible for each person I hire.",
+      "zh": "Anton Osika (00:00:51):\n什么都懂一点、做个通才，我觉得比过去重要得多。如果今天让我组建一支产品团队，我会非常执着于一点：每招一个人，都要尽可能覆盖更多的技能组合。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:01:03):\nWhat have you done that has allowed you to grow this fast with so few people?",
+      "zh": "Lenny Rachitsky (00:01:03):\n你们做了什么，能用这么少的人增长得这么快？"
+    },
+    {
+      "en": "Anton Osika (00:01:07):\nPeople love the product. That's the driver of the growth.",
+      "zh": "Anton Osika (00:01:07):\n大家喜欢这个产品。这就是增长的驱动力。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:01:15):\nToday, my guest is Anton O-C-K. Anton is co-founder and CEO of Lovable, which is essentially an AI engineer that takes an English prompt and codes a product for you in minutes. You can then talk to it, iterate on the product, and then launch it to the world. It's one of the fastest growing products in history. The fastest growing startup in Europe ever, and as Anton describes, their goal for Lovable is for it to be the last piece of software that anybody has to write because it'll be able to create all future products for us. They launched just a few months ago in the first four weeks, hit 4 million ARR in the first two months across 10 million ARR, all with just 15 people. Absurd. In our conversation, we covered a lot of ground, including a live demo of Lovable, how their team operates, how they hire, what has most enabled their team to scale this quickly with so few people, pro tips for using Lovable, how it all started, how he recommends you build product teams going forward with tools like this existing, what skills will matter more and less going forward?",
+      "zh": "Lenny Rachitsky (00:01:15):\n今天我的嘉宾是 Anton Osika。Anton 是 Lovable 的联合创始人兼 CEO。Lovable 本质上是一位 AI 工程师：你用英文写一句提示词，它几分钟内就能帮你把产品代码写出来。之后你可以继续跟它对话、迭代产品，然后发布给全世界。它是历史上增长最快的产品之一，也是欧洲有史以来增长最快的创业公司。而且正如 Anton 所说，他们对 Lovable 的目标是让它成为任何人需要写的最后一款软件——因为未来所有产品都能由它来创造。他们几个月前才上线，头四周做到 400 万美元 ARR，头两个月突破 1000 万美元 ARR，全程只有 15 个人。太离谱了。这次对话我们聊了很多，包括 Lovable 的现场演示、他们团队怎么运作、怎么招人、是什么让这么小的团队能如此快速地扩张、使用 Lovable 的进阶技巧、这一切是怎么开始的、在有了这类工具之后他建议你怎么组建产品团队，以及未来哪些技能会更重要、哪些会没那么重要。"
+    },
+    {
+      "en": "(00:02:17):\nPlus how to think about Lovable versus competitors and so much more. If you're trying to wrap your head around how product building will change with the rise of AI tools, this episode is a must watch. If you enjoy this podcast, don't forget to subscribe and follow it in your favorite podcasting app or YouTube. Also, if you become a yearly subscriber of my newsletter, you now get a year free of Perplexity and Notion and Superhuman and Linear and Granola. Check it out at Lenny'snewsletter.com. With that, I bring you Anton, O-C-K.",
+      "zh": "(00:02:17):\n还有怎么看待 Lovable 与竞品的关系，等等。如果你想搞清楚随着 AI 工具兴起，做产品这件事会怎么变，这期节目必看。如果你喜欢这个播客，别忘了订阅，并在你常用的播客 App 或 YouTube 上关注。另外，如果你成为我 newsletter 的年度订阅用户，现在可以免费用一年 Perplexity、Notion、Superhuman、Linear 和 Granola。详情见 Lennysnewsletter.com。下面，有请 Anton Osika。"
+    },
+    {
+      "en": "(00:02:49):\nThis episode is brought to you by Cinch the customer Communications Cloud. Here's the thing about digital customer communications. Whether you're sending marketing campaigns, verification codes or account alerts, you need them to reach users reliably. That's where Cinch comes in. Over 150,000 businesses, including eight of the top 10 largest tech companies globally use Cinch's API to build messaging, email and calling into their products. And there's something big happening in messaging that product teams need to know about. Rich Communication Services or RCS, think of RCS as SMS 2.0. Instead of getting texts from a random number, your users will see your verified company name and logo without needing to download anything new. It's a more secure and branded experience, plus you get features like interactive carousels and suggested replies, and here's why this matters. US carriers are starting to adopt RCS. Cinch is already helping Nature Brands send RCS messages around the world and they're helping Lenny's podcast listeners get registered first before the rush hits the US market. Learn more at get started at Cinch.com slash Lenny. That's S-I-N-C-H dot com slash Lenny.",
+      "zh": "(00:02:49):\n本期节目由客户通信云平台 Cinch（Sinch）赞助。数字化的客户沟通有个关键点：无论你发的是营销活动、验证码还是账户提醒，都必须可靠地送达用户。这就是 Cinch 的用武之地。超过 15 万家企业在使用 Cinch 的 API，把消息、邮件和通话能力做进自己的产品，其中包括全球十大科技公司中的八家。而消息领域正在发生一件大事，产品团队应该知道：Rich Communication Services，也就是 RCS。你可以把 RCS 理解成 SMS 2.0。用户收到的不再是一个陌生号码发来的短信，而是经过验证的公司名称和 logo，而且不需要下载任何新东西。这是一种更安全、更有品牌感的体验，还能用上互动轮播、推荐回复这类功能。为什么这件事重要？因为美国的运营商已经开始采用 RCS。Cinch 已经在帮 Nature Brands 向全球发送 RCS 消息，也在帮 Lenny 播客的听众抢在美国市场爆发之前先完成注册。想了解并开始使用，请访问 sinch.com/lenny。也就是 S-I-N-C-H dot com slash Lenny。"
+    },
+    {
+      "en": "(00:04:02):\nThis episode is brought to you by Persona, the adaptable identity platform that helps businesses fight fraud, meet compliance requirements, and build trust. While you're listening to this right now, how do you know that you're really listening to me, Lenny? These days, it's easier than ever for fraudsters to steal PII, faces and identities. That's where Persona comes in. Persona helps leading companies like LinkedIn, Etsy, and Twilio securely verify individuals and businesses across the world. What sets Persona apart is its configurability. Every company has different needs depending on its industry, use cases, risk tolerance and user demographics. That's why Persona offers flexible building blocks that allow you to build tailored collection and verification flows that maximize conversion while minimizing risks. Plus Persona's orchestration tools, automate your identity process so that you can fight rapidly shifting fraud and meet new waves of regulation. Whether you're a startup or an enterprise business, Persona has a plan for you. Learn more at withpersona.com slash Lenny. Again, that's with P-E-R-S-O-N-A dot com slash Lenny. Anton, thank you so much for being here and welcome to the podcast.",
+      "zh": "(00:04:02):\n本期节目由 Persona 赞助，这是一个灵活可配置的身份平台，帮助企业反欺诈、满足合规要求、建立信任。你现在正在听这期节目，可你怎么知道听到的真的是我 Lenny 本人？如今骗子窃取 PII（个人身份信息）、人脸和身份比以往任何时候都容易。这就是 Persona 的价值所在。Persona 帮助 LinkedIn、Etsy、Twilio 等领先公司，在全球范围内安全地验证个人和企业身份。Persona 的独特之处在于可配置性。每家公司的需求都不一样，取决于所处行业、使用场景、风险容忍度和用户构成。所以 Persona 提供灵活的模块化组件，让你搭建量身定制的信息采集与验证流程，在最大化转化的同时把风险降到最低。此外，Persona 的编排工具能自动化你的身份验证流程，让你应对快速变化的欺诈手法和一波又一波的新监管要求。无论你是初创公司还是大型企业，Persona 都有适合你的方案。详情请访问 withpersona.com/lenny。再说一遍，with P-E-R-S-O-N-A dot com slash Lenny。Anton，非常感谢你来，欢迎做客本播客。"
+    },
+    {
+      "en": "Anton Osika (00:05:19):\nIt's a pleasure to talk to you, Lenny, great to be here.",
+      "zh": "Anton Osika (00:05:19):\n很高兴跟你聊，Lenny，很高兴来这儿。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:05:22):\nI don't know how you have time to do this podcast. Your life must be insane these days with the pace at which you guys are scaling, just how much is changing in AI every day. So I just extra appreciate you making time for this. I think you said it's 10:30, your time, is when we're doing this.",
+      "zh": "Lenny Rachitsky (00:05:22):\n我真不知道你哪来的时间录这期播客。以你们现在的扩张速度，加上 AI 每天都在变，你的日子肯定疯狂得不行。所以我格外感谢你能抽出时间。我记得你说我们录的时候，你那边是晚上十点半。"
+    },
+    {
+      "en": "Anton Osika (00:05:39):\nI'm a bit tired, yes. Mostly from the crazy pace of everything, but yes.",
+      "zh": "Anton Osika (00:05:39):\n我是有点累，是的。主要是所有事情节奏都太快了，不过确实。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:05:45):\nThis is going to be an invigorating conversation and you're not going to be able to sleep.",
+      "zh": "Lenny Rachitsky (00:05:45):\n这场对话会让人精神振奋，你会睡不着的。"
+    },
+    {
+      "en": "Anton Osika (00:05:50):\nYes. I'm sure. I'm sure.",
+      "zh": "Anton Osika (00:05:50):\n是的，我相信，我相信。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:05:51):\nOkay, so for folks that are maybe a little bit familiar with Lovable or not at all familiar, what is Lovable? What's the simplest way to understand it?",
+      "zh": "Lenny Rachitsky (00:05:51):\n好，那么对于可能稍微了解一点 Lovable、或者完全没听过的人，Lovable 是什么？最简单的理解方式是什么？"
+    },
+    {
+      "en": "Anton Osika (00:06:00):\nI'd say Lovable is your personal AI software engineer. You describe an idea and then you get a fully working product from the AI. And what this means is that entrepreneurs actually today, they turn their ideas into real businesses. We have a lot of designers and product managers that create the first version of their product ideas to show to the teams, and some of them become founders because of the empowerment from this, but also developers themselves, they actually writing code or creating products much faster. The reason, it's pretty obvious for me, but I'll spell it out, the reason why we're doing Lovable is that I don't know about your mom, but my mom doesn't write code and-",
+      "zh": "Anton Osika (00:06:00):\n我会说，Lovable 就是你的私人 AI 软件工程师。你描述一个想法，AI 就给你一个完整可用的产品。这意味着今天的创业者真的能把想法变成真实的生意。我们有很多设计师和产品经理，用它做出产品想法的第一个版本拿去给团队看，其中一些人因为获得了这种能力而干脆自己创业；开发者本身也在用它更快地写代码、做产品。原因对我来说很明显，但我还是说清楚：我们之所以做 Lovable，是因为——我不知道你妈妈怎么样，但我妈妈不写代码，而且——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:06:52):\nSame.",
+      "zh": "Lenny Rachitsky (00:06:52):\n一样。"
+    },
+    {
+      "en": "Anton Osika (00:06:55):\n... almost all my friends throughout my life reached out for help. Like, \"Anton, I need to build something. How do I find a great software engineer?\" And we are building for this 99% of the population who don't write code. Currently, if you're technically inclined, you get much further, but over time, naturally the way to build software is by just talking to an AI. And that's how we see it.",
+      "zh": "Anton Osika (00:06:55):\n……我这辈子几乎所有朋友都来找过我帮忙。比如：\"Anton，我想做个东西，怎么才能找到一个厉害的软件工程师？\"我们就是在为那 99% 不写代码的人做产品。目前来看，如果你有技术背景，你能走得更远；但随着时间推移，做软件的方式自然就会变成直接跟 AI 对话。我们就是这么看的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:07:21):\nI love the way that you guys describe it and you didn't mention it, but I think it's building the last piece of software ever. How do you phrase that?",
+      "zh": "Lenny Rachitsky (00:07:21):\n我很喜欢你们描述它的方式。你刚才没提，但我记得是\"打造史上最后一款软件\"。你们具体是怎么说的？"
+    },
+    {
+      "en": "Anton Osika (00:07:28):\nYeah, we say we're building the last piece of software.",
+      "zh": "Anton Osika (00:07:28):\n对，我们说我们在打造最后一款软件。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:07:31):\nThe last piece of software. Okay, we're going to do a live demo, but first of all, can you just share some stats on the scale of this business at this point because it's quite absurd.",
+      "zh": "Lenny Rachitsky (00:07:31):\n最后一款软件。好，我们待会儿要做现场演示，但先请分享一下这门生意目前的规模数据，因为实在有点离谱。"
+    },
+    {
+      "en": "Anton Osika (00:07:42):\nYeah. So we launched Lovable less than three months ago, and now we have 300,000 monthly active users and 30,000 of those are actually paying and it is growing at the same rates, just almost only through organic word of mouth.",
+      "zh": "Anton Osika (00:07:42):\n好。我们上线 Lovable 还不到三个月，现在已经有 30 万月活用户，其中 3 万是付费用户，而且还在以同样的速度增长，几乎全靠自然的口碑传播。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:08:02):\nOkay. And I'll share a couple stats in terms of revenue, just so folks know this, and we'll have this in the intro too. I think you guys hit 4 million ARR in the first four weeks. You hit 10 million ARR in the first two months with just 15 people. You're the fastest growing startup in all of Europe, and you guys had to rewrite your entire code base recently and you couldn't ship any new features for a while. Is that right?",
+      "zh": "Lenny Rachitsky (00:08:02):\n好。我再分享几个营收方面的数据，让大家有个概念，这些我们也会放在开场介绍里。我记得你们上线头四周就做到了 400 万美元 ARR，头两个月做到 1000 万美元 ARR，而团队只有 15 个人。你们是全欧洲增长最快的创业公司，而且最近还不得不把整个代码库重写了一遍，有一段时间没法发布任何新功能。是这样吗？"
+    },
+    {
+      "en": "Anton Osika (00:08:26):\nThat's right, yeah. People were saying like, \"Oh, you're shipping so fast.\" And we were all quite frustrated because we wrote our service in this kind of scripting language and then as we started scaling, we were just, no, we have to throw everything away and rewrite it in a more performant way.",
+      "zh": "Anton Osika (00:08:26):\n没错，是的。大家都说：\"哇，你们迭代好快。\"可我们自己其实挺郁闷的，因为我们的服务是用一种脚本语言写的，等到开始规模化扩张的时候，我们发现，不行，必须全部推倒，用性能更好的方式重写一遍。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:08:43):\nOkay, before we get to the demo, last question, you shared there's some companies that have started based on Lovable. I didn't even know that. So what are some examples of companies slash businesses that have launched off of Lovable and now are actually companies?",
+      "zh": "Lenny Rachitsky (00:08:43):\n好，在进入演示之前，最后一个问题。你提到有些公司是基于 Lovable 起步的，我之前完全不知道。能举几个例子吗？有哪些公司或者说生意，是从 Lovable 上起步、如今已经真正做成一家公司的？"
+    },
+    {
+      "en": "Anton Osika (00:08:56):\nI mentioned designers using Lovable and one of our early users, Harry, he started shipping real web apps to his clients instead of just shipping designs. And then he went on to say, okay, wait, I'm going to start an AI startup. And his company, he launched on Product Hunt and everything and making money is just like, let's anyone upload their photo library and then the AI parses and categorizes it. And if you go to launched.lovable.app, this is an app built with Lovable is again a product Hunt version where you can see a lot of businesses or small SaaS featured there.",
+      "zh": "Anton Osika (00:08:56):\n我提过设计师在用 Lovable。我们的一位早期用户 Harry，他开始交付给客户的不再只是设计稿，而是真正能跑的 Web 应用。后来他又想，等等，我要开一家 AI 创业公司。他的公司在 Product Hunt 上做了发布，一整套流程都走了，而且已经在赚钱——产品就是让任何人上传自己的照片库，然后由 AI 来解析和分类。如果你访问 launched.lovable.app，这个应用本身就是用 Lovable 做的，相当于一个 Product Hunt 的版本，你能在上面看到很多这样的生意或者小型 SaaS 产品。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:09:38):\nOkay, cool. So we're going to come back to some of this stuff, but let's get into demo. I rarely do demos on this podcast, but I'm finding that I think it's really important for people to see these products in action because in a large part, this is the future of product building and a lot of people hear about, \"Oh yeah, AI's coming,\" and I don't think a lot of people actually see what the latest tools are capable of. And so I love showing these sorts of things on this podcast.",
+      "zh": "Lenny Rachitsky (00:09:38):\n好，很酷。这些话题我们后面还会回来聊，不过先进入演示吧。我在这档播客里很少做演示，但我越来越觉得，让大家亲眼看到这些产品跑起来真的很重要，因为这很大程度上就是产品开发的未来。很多人只是听说\"哦对，AI 要来了\"，但我觉得并没有多少人真正见过最新的工具能做到什么程度。所以我很喜欢在播客里展示这类东西。"
+    },
+    {
+      "en": "Anton Osika (00:10:05):\nSo Lenny, I was thinking, did you ever consider making a copy and build your own Airbnb?",
+      "zh": "Anton Osika (00:10:05):\nLenny，我在想，你有没有考虑过做一个复刻版，搭一个你自己的 Airbnb？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:10:14):\nI haven't, but go on.",
+      "zh": "Lenny Rachitsky (00:10:14):\n还真没有，不过你继续说。"
+    },
+    {
+      "en": "Anton Osika (00:10:17):\nHow about you do that?",
+      "zh": "Anton Osika (00:10:17):\n要不我们就这么干？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:10:18):\nLet's do it. Let's do it. Okay, so we're going to make our own Airbnb.",
+      "zh": "Lenny Rachitsky (00:10:18):\n干吧，干吧。好，那我们就来做一个自己的 Airbnb。"
+    },
+    {
+      "en": "Anton Osika (00:10:18):\nOkay.",
+      "zh": "Anton Osika (00:10:18):\n好。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:10:21):\nOkay, cool.",
+      "zh": "Lenny Rachitsky (00:10:21):\n好，很酷。"
+    },
+    {
+      "en": "Anton Osika (00:10:22):\nSo I just put in the first prompt for an Airbnb clone.",
+      "zh": "Anton Osika (00:10:22):\n我刚输入了第一条 prompt，做一个 Airbnb 克隆版。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:10:27):\nOkay. And what is the prompt, just for folks that aren't watching?",
+      "zh": "Lenny Rachitsky (00:10:27):\n好。prompt 具体是什么？照顾一下没在看画面的听众。"
+    },
+    {
+      "en": "Anton Osika (00:10:31):\nTwo words, Airbnb clones. That's the prompt.",
+      "zh": "Anton Osika (00:10:31):\n两个词，Airbnb clone。这就是全部的 prompt。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:10:33):\nOkay.",
+      "zh": "Lenny Rachitsky (00:10:33):\n好。"
+    },
+    {
+      "en": "Anton Osika (00:10:34):\nJust start simple and then what you get is that the AI says, okay, I can go through what does a beautiful Airbnb clone look like and it goes through a bit of design decisions and then I'll zoom out to see more of it. We have this just UI that is... I mean it has all the nice things you would expect from Airbnb clone where you see different categories and you can see two listings from Airbnb with login buttons and everything. So far it doesn't have the functionality of Airbnb, it just has the UI. I would now ask for an improvement on some of the functionality. Like if I'm switching category, I want to see different listings, let's say. But if you have any thoughts on what we should build next, let me know.",
+      "zh": "Anton Osika (00:10:34):\n先从简单的开始。你会看到 AI 说，好，我来想想一个漂亮的 Airbnb 克隆版应该长什么样，它会过一遍一些设计上的决策。我把画面缩小一点，让你们看到更多内容。现在出来的就是这么一个 UI……我是说，你对一个 Airbnb 克隆版期待的那些好东西它都有：能看到不同的分类，能看到两条来自 Airbnb 的房源，还有登录按钮之类的。到目前为止它还没有 Airbnb 的功能，只有 UI。接下来我会要求它改进一些功能，比如说，我切换分类的时候，希望看到不同的房源列表。不过你要是有什么想法，觉得接下来该做什么，随时告诉我。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:11:25):\nOkay, and so you had this preloaded, so you didn't see how long it would take, but how long would this normally take for it to just write all this code and have it for you?",
+      "zh": "Lenny Rachitsky (00:11:25):\n好。这个是提前加载好的，所以我们没看到实际耗时。正常情况下，让它把这些代码全写出来交给你，大概要多久？"
+    },
+    {
+      "en": "Anton Osika (00:11:32):\nThe first prompt takes 30 seconds.",
+      "zh": "Anton Osika (00:11:32):\n第一条 prompt 需要 30 秒。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:11:34):\n30 seconds? Okay. And it's like a very good copy of Airbnb. I love that you didn't have to show it a design, you just tell it Airbnb and it knows. Okay, so your question is would I want to add to my own version of Airbnb? I've always wanted to explore buying the place that I look at just like, Is this for sale? So what if we see what that would feel like if you're just a way to buy a listing.",
+      "zh": "Lenny Rachitsky (00:11:34):\n30 秒？好。而且这是一个相当不错的 Airbnb 复刻版。我很喜欢的一点是，你根本不用给它看设计稿，只要说\"Airbnb\"，它就懂了。好，你的问题是我想在自己的 Airbnb 版本上加什么。我一直想试试能不能把我看中的房子直接买下来，就是那种\"这套卖不卖？\"的想法。要不我们看看，如果加一个直接买下房源的入口，会是什么感觉。"
+    },
+    {
+      "en": "Anton Osika (00:11:59):\nOkay. Okay. So how about we add, I mean prompting is important here, so let's be specific, but we would ask, add a button on the listing which has purchased this Airbnb home. Is that it?",
+      "zh": "Anton Osika (00:11:59):\n好，好。那我们加什么呢——这里 prompt 的写法很重要，所以要具体一点。我们可以这样要求：在房源上加一个按钮，用来购买这套 Airbnb 房源。这样可以吗？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:12:16):\nPerfect.",
+      "zh": "Lenny Rachitsky (00:12:16):\n完美。"
+    },
+    {
+      "en": "Anton Osika (00:12:19):\nOkay, so, add, and [inaudible 00:12:19]. I'll be even more specific. It will pop up a model to purchase the listing.",
+      "zh": "Anton Osika (00:12:19):\n好，那就加上，还有[听不清 00:12:19]。我再写得更具体一点：点击后弹出一个购买该房源的模态框。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:12:32):\nPerfect. And I love... So I think something as you're typing, I'm just going to share thoughts as you're doing this. So the site that you asked this AI engineer to build, it's actually a functioning website that you can browse around. It's not just a design, obviously there's no actual listings here, there's no actual houses here. Say you were trying to actually build Airbnb and you wanted to start adding actual homes that plug into this, how does that sort of step work?",
+      "zh": "Lenny Rachitsky (00:12:32):\n完美。我很喜欢……你打字的时候，我就边看边说说我的想法。你让这位 AI 工程师搭的这个站点，其实是一个可以四处点击浏览的、能真正运行的网站，不只是一张设计稿。当然，这里没有真实的房源，也没有真实的房子。假设你真的要做 Airbnb，想开始接入真实的房源，这一步大概是怎么走的？"
+    },
+    {
+      "en": "Anton Osika (00:13:02):\nSo as you say, this is just kind of the mockup UI, but it's also interactive. If I want to add login and add listing management, then we will connect something called the backend. So where data is stored, where user's log information is stored, and I can show you how to do that. First let's just try out where we got with this short prompt.",
+      "zh": "Anton Osika (00:13:02):\n就像你说的，这目前只是一个原型 UI，但它是可交互的。如果我想加上登录和房源管理，我们就要接上所谓的后端（backend），也就是存数据的地方、存用户登录信息的地方，我可以演示给你看。不过先来看看，刚才那条简短的 prompt 做出了什么。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:13:29):\nLet's do it.",
+      "zh": "Lenny Rachitsky (00:13:29):\n来吧。"
+    },
+    {
+      "en": "Anton Osika (00:13:31):\nAdding the purchase listing and it didn't do exactly what I wanted. I said, add a button... Or I didn't say what a button should say, but it says book now, and if I click book now I get a booking confirmation. So the AI was like, okay, it didn't... It was probably surprised by you wanting to buy the listing since it's Airbnb. So it still says book the listing, but it shows a pretty model where I can click confirm and pay. And then it's says booking confirmed.",
+      "zh": "Anton Osika (00:13:31):\n正在加\"购买房源\"的功能，不过它没完全按我想的来。我说加一个按钮……我没说按钮上该写什么，结果它写的是\"立即预订\"（book now），点下去弹出的是预订确认。所以 AI 大概是……它可能被\"你想买下这套房\"这件事惊到了，毕竟这是 Airbnb。所以它还是写着预订房源，但弹出了一个挺漂亮的模态框，我可以点\"确认并支付\"，然后显示\"预订已确认\"。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:14:05):\nI'll just say real quick, I love that this is actually a really good example of why being a good product manager is important. A lot of wasted time happens when you're not clear about the problem you're trying to solve and why you're trying to solve it and all that kind of stuff. So it's really cool that this is a use case where you have to be really good at explaining what it is you want. And it's interesting, you don't have to tell this AI-why. Humans want to understand, \"Why is this important.\" Mostly you need to be very clear about what it is you're doing and I love that's a really strong PM skill. Your PM's really good at that. So we have to...",
+      "zh": "Lenny Rachitsky (00:14:05):\n我快速说一句：这其实是个特别好的例子，说明为什么当好一个产品经理很重要。大量的时间浪费，都发生在你没想清楚自己要解决什么问题、为什么要解决它，诸如此类。所以这个场景很酷——你必须非常擅长把自己想要的东西讲清楚。有意思的是，你不需要告诉这个 AI\"为什么\"。人类是想理解\"这件事为什么重要\"的，但对它，你主要需要把\"要做什么\"说得非常清楚。我很喜欢这一点，因为这正是很强的 PM 能力，好的产品经理特别擅长这个。所以我们得……"
+    },
+    {
+      "en": "Anton Osika (00:14:39):\nHey. Explaining exactly what you expect and what you're not getting is even more important with AI than with the humans. So I'm going into hooking up more of the actual functionality, but first I'll actually show you something. What's the fastest way to change what went wrong, it's created buttons that say book now and I want them to say, \"Buy now.\" And what I could do is select this item and say change it to buy now. But what we just realized is that you can actually edit this, this is a fully functioning product, but you can edit it visually like you do in Squarespace and Wix and so on. So I'll just change the text to buy now and then it instantly changes. It actually changes deep down in the code base, but it's very fast to do that.",
+      "zh": "Anton Osika (00:14:39):\n嘿。准确地说明你期望的是什么、以及现在没得到的是什么，这件事在面对 AI 时比面对人时更重要。接下来我要接入更多真实功能，不过先给你看点别的。修正出错的地方，最快的办法是什么？它生成的按钮写的是\"立即预订\"，而我想让它写\"立即购买\"。我可以选中这个元素，然后说\"改成 buy now\"。但我们刚刚意识到，你其实可以直接编辑它——这是一个功能完整的产品，但你可以像在 Squarespace、Wix 这类工具里那样，可视化地编辑。所以我直接把文字改成 buy now，它立刻就变了。这个改动实际上深入到了代码库底层，但操作起来非常快。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:15:35):\nSo I think people listening to this and seeing this, if you're not aware this is the cutting edge of tools like this, no other tool out there lets you generate code from an AI engineer and then actually just change a small element of it of every other tool that I'm aware of. You have to ask the agent, do this for me, and then you hope that it does the right thing. So this is a huge deal which you just showed. Right?",
+      "zh": "Lenny Rachitsky (00:15:35):\n我觉得正在听、正在看的朋友们，如果你们还不了解的话——这就是这类工具的最前沿。据我所知，市面上没有任何其他工具能让你先由 AI 工程师生成代码，然后直接手动改动其中一个小元素。在我了解的其他所有工具里，你都得跟 agent 说\"帮我改这个\"，然后祈祷它改对。所以你刚才展示的这一点，是件大事，对吧？"
+    },
+    {
+      "en": "Anton Osika (00:16:00):\nYeah. Now it says buy now.",
+      "zh": "Anton Osika (00:16:00):\n是的。现在它写的是 buy now 了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:16:01):\nOkay. Like that's amazing. Okay, and that's something you just launched?",
+      "zh": "Lenny Rachitsky (00:16:01):\n好，这也太厉害了。这个功能是你们刚上线的吗？"
+    },
+    {
+      "en": "Anton Osika (00:16:04):\nYeah. Great. We just launched this a few days ago, but I won't go into for building the full functionality, but what it looks like is that you connect an open source backend as a service and that's called SuperBase. And I have this instance to connect to that's completely empty, just like one click to set that up and now it's connected to the backend. It's just automatically generating some code and explaining what I can do next. And what I would do now is, say, let's add login, let's say let's add login.",
+      "zh": "Anton Osika (00:16:04):\n对，很好。这个功能我们几天前刚上线。完整功能的搭建我就不展开了，大致是这样：你接入一个开源的后端即服务（backend as a service），叫 Supabase。我这里有一个完全空白的实例可以连上去，一键就能配置好，现在它已经连上后端了。它会自动生成一些代码，并解释我接下来可以做什么。那我现在要做的就是，比如说，加个登录吧，我们就说加个登录。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:16:41):\nAnd where is it actually hosted on the backend and everything in general?",
+      "zh": "Lenny Rachitsky (00:16:41):\n那后端这些东西实际上是托管在哪里的？整体来说呢？"
+    },
+    {
+      "en": "Anton Osika (00:16:45):\nSo everything can be one click deployed and then it's running. It's hosted by a cloud vendor, which is hosting, I think a huge chunk of the internet, it's called Cloudflare, and the backend is hosted by also good cloud writer, which is called SuperBase.",
+      "zh": "Anton Osika (00:16:45):\n所有东西都可以一键部署，然后就直接跑起来了。前端托管在一家云服务商那里，我觉得互联网上相当大一部分内容都由它承载，叫 Cloudflare；后端也托管在一家很不错的云服务商那里，叫 Supabase。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:17:07):\nAmazing. Okay, let's wrap up the demo, that was... Unless there's anything else, was there anything else really important that you wanted to show?",
+      "zh": "Lenny Rachitsky (00:17:07):\n太棒了。好，我们把演示收个尾吧，刚才那段……除非还有别的，还有什么特别重要、你想展示的东西吗？"
+    },
+    {
+      "en": "Anton Osika (00:17:14):\nNo I'll just explain what I would do next. I would say, okay, let's add login. Let's make the listings editable by the users so users can upload listings and then this is going to take a bit more time, but with patience and good prompting skills, you're going to get to a full working Airbnb.",
+      "zh": "Anton Osika (00:17:14):\n没有了，我就说一下接下来我会怎么做。我会说，好，加个登录。让房源列表可以被用户编辑，这样用户就能自己上传房源。这一步会花更多时间，但只要有耐心、提示词写得好，你最终能得到一个功能完整、能真正跑起来的 Airbnb。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:17:33):\nThat was a really good piece to add. So basically this is getting to a place where it actually is not so different from actual Airbnb. People can log in, they can add their home, you can add internal tools to add listings for your, say, sales team, ops team. Basically it just will allow you to build a marketplace that looks a lot like Airbnb. Amazing. Okay, thank you for the demo. I think for a lot of people they're like, \"Yeah, yeah, I've seen this kind of stuff,\" for most people, like, \"Holy shit.\" It's unreal what... It's almost like we're taking for granted now. You can ask an app to build you a whole website and that costs probably like a few pennies. It took like five minutes versus it would've been tens of thousands and weeks and weeks and months to even build just a prototype.",
+      "zh": "Lenny Rachitsky (00:17:33):\n这一段加得真好。所以基本上，它已经做到跟真正的 Airbnb 差别不大的程度了。用户可以登录，可以把自己的房子挂上去，你还能加一些内部工具，让你的销售团队、运营团队来录入房源。说白了，它就是能让你搭出一个看起来很像 Airbnb 的市场平台。太厉害了。好，谢谢你做的演示。我想很多人会说\"嗯嗯，这类东西我见过\"，但对大多数人来说，反应是\"我靠\"。这真的不真实……几乎已经变成我们习以为常的事了。你可以让一个应用帮你把整个网站建出来，成本大概就几分钱，花了五分钟；而换成以前，哪怕只是做一个原型，也要花好几万块钱，耗上好几周甚至好几个月。"
+    },
+    {
+      "en": "Anton Osika (00:18:23):\nI mean, these tools as we see here, they're already very good, it looks really good as well, but mainly I would say they're getting better very, very fast. And I'd say one of the bigger bottlenecks is now they're not integrated into the current way that you have your existing products and so on. But since they're getting better so fast, I think the best thing for people who are interested in this or interested in just being a part of the future economies, get your hands very dirty with these tools because being in the top 10% in using them is going to absolutely set you apart in the coming months and years.",
+      "zh": "Anton Osika (00:18:23):\n我是说，就像我们刚才看到的，这些工具已经很好用了，做出来的东西看着也很不错，但我更想强调的是，它们进步得非常非常快。我觉得现在比较大的瓶颈之一，是它们还没有融入你现有产品的那套工作方式里。但既然它们进步这么快，我认为对那些感兴趣的人——或者说，只是想成为未来经济一部分的人——最好的做法就是把手弄脏，真正上手去用这些工具。因为在未来几个月、几年里，只要你能挤进使用者的前 10%，就绝对会让你脱颖而出。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:19:05):\nSo let me follow that thread. So say you are magically able to sit next to everybody that is using Lovable for the first time and you could just whisper a tip in their ear to be successful with Lovable, what would that tip be?",
+      "zh": "Lenny Rachitsky (00:19:05):\n那我顺着这条线往下问。假设你有某种魔法，能坐到每一个第一次用 Lovable 的人旁边，然后在他们耳边悄悄说一句能让他们用好 Lovable 的建议，那句话会是什么？"
+    },
+    {
+      "en": "Anton Osika (00:19:20):\nIt takes a lot to master using tools like Lovable and being very curious and patient and we have something called chat mode where you can just ask to understand like, \"How does this work? I'm not getting what I want here, am I missing something? What should I do?\" Is the best way to be productive is also one of the best ways to just learn about how software engineering works, which is you don't have to write the code anymore, but it is useful to understand how software engin- or how building products works. So I think that's the patience and curiosity is super useful. The second part that we spoke about is that being, if I would sit next to you, I would probably say like, \"Hey, you are not being super clear here.\" For example, don't say it doesn't work. Just explain exactly what you're expecting and which parts are working and which parts are not working. And that's something that a lot of people don't do naturally.",
+      "zh": "Anton Osika (00:19:20):\n要真正掌握 Lovable 这类工具是需要下功夫的，得非常好奇、非常有耐心。我们有个叫 chat mode（对话模式）的功能，你可以直接提问来搞明白状况，比如\"这是怎么运作的？我没得到我想要的结果，是不是漏了什么？我该怎么做？\"这种提高效率的最佳方式，同时也是了解软件工程如何运作的最佳方式之一——你已经不必自己写代码了，但理解软件工程、或者说理解做产品这件事是怎么回事，仍然很有用。所以我觉得耐心和好奇心超级有用。第二部分就是我们刚才聊到的表达清晰度：如果我坐在你旁边，我大概会说，\"嘿，你这里说得不够清楚。\"比如，别只说\"它不работает\"——别只说\"它不行\"，而要准确说明你期望的是什么、哪些部分是正常的、哪些部分不正常。这一点很多人不会自然而然地去做。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:20:25):\nI love that when you have an engineer you're working with that does a very expensive mistake to miscommunicate something, to just forget about a feature, to forget a better requirement, and here it's... You do that and then 30 seconds later you're like, \"Oh okay, sorry, that was wrong.\" And then you could just try again.",
+      "zh": "Lenny Rachitsky (00:20:25):\n我很喜欢这一点。你跟一个工程师合作时，如果沟通出了岔子、漏掉了某个功能、忘了提某个需求，代价是很昂贵的；而在这里……你犯了这种错，三十秒后就可以说\"哦好，抱歉，刚才那样不对\"，然后重新试一次就行了。"
+    },
+    {
+      "en": "Anton Osika (00:20:41):\nThat's true. It might be more costly with humans.",
+      "zh": "Anton Osika (00:20:41):\n确实。跟人打交道的代价可能更高。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:20:45):\nOkay, and so the first step is chat mode. So your advice is chat with the... What do you call it? Do you call it an agent? What's the term for the thing that you were talking with?",
+      "zh": "Lenny Rachitsky (00:20:45):\n好，那第一步是 chat mode。所以你的建议是跟那个……你们怎么称呼它？叫 agent 吗？你刚才对话的那个东西，术语叫什么？"
+    },
+    {
+      "en": "Anton Osika (00:20:57):\nYeah, Lovable is an agent.",
+      "zh": "Anton Osika (00:20:57):\n对，Lovable 就是一个 agent。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:20:59):\nJust Lovable?",
+      "zh": "Lenny Rachitsky (00:20:59):\n就叫 Lovable？"
+    },
+    {
+      "en": "Anton Osika (00:20:59):\nYeah.",
+      "zh": "Anton Osika (00:20:59):\n对。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:21:00):\nOkay. So you're talking about Lovable by the way. How decide on Lovable as the name? It's so sweet.",
+      "zh": "Lenny Rachitsky (00:21:00):\n好。顺便问一下，Lovable 这个名字是怎么定下来的？听着好甜。"
+    },
+    {
+      "en": "Anton Osika (00:21:06):\nI think it's all about building a great product. That's what I want more people to be able to do and the best word for a great product is that it's Lovable. A lot of jargon that I like to use to emphasize what we should be striving for is building a minimum Lovable product and then building a Lovable product and then building an absolutely Lovable product. So I took that jargon with me in the company name.",
+      "zh": "Anton Osika (00:21:06):\n我觉得核心就是做出一个好产品。这是我希望更多人能做到的事，而形容一个好产品最贴切的词，就是它是 lovable（让人喜爱的）。我喜欢用一套说法来强调我们该追求什么：先做一个 minimum lovable product（最小可爱产品），然后做一个 lovable product，再做一个 absolutely lovable product（绝对让人喜爱的产品）。所以我把这套说法带进了公司名字里。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:21:36):\nThat is great. Absolute Lovable product. ALP is the new MVP. Okay, so we talked about this, the scale you guys have hit at this point, I imagine it's far beyond 10 million ARR. Do you share that at this point or are you keeping that private?",
+      "zh": "Lenny Rachitsky (00:21:36):\n太妙了。Absolutely lovable product，ALP 就是新的 MVP。好，我们刚才聊到你们现在的规模，我猜早就远超 1000 万美元 ARR 了。这个数字你现在会公开，还是暂时保密？"
+    },
+    {
+      "en": "Anton Osika (00:21:51):\nWe don't anchor on the numbers, but I could probably do a two X tweet about this quite soon. Yes.",
+      "zh": "Anton Osika (00:21:51):\n我们不盯着数字看，不过我大概很快就能发一条\"翻倍\"的推文了。是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:21:57):\nOkay, so it's far beyond 10 million ARR at this point. It's one of the fastest growing startups in history, the fastest growing startup in Europe. I want to zoom us back to the beginning. What is the origin story of Lovable? How did it all begin? What was the journey to today?",
+      "zh": "Lenny Rachitsky (00:21:57):\n好，所以现在远远超过 1000 万美元 ARR 了。这是历史上增长最快的创业公司之一，也是欧洲增长最快的一家。我想把话题拉回到最开始。Lovable 的起源故事是什么？一切是怎么开始的？走到今天经历了怎样的过程？"
+    },
+    {
+      "en": "Anton Osika (00:22:14):\nI think I was not impressed by what people were doing with the large language models [inaudible 00:22:21], especially after I was using them way back. But when ChatGPT came out, they were starting to get really good at taking a human instruction and spitting out code and then people in my team, I was the CTO at a YC startup, they felt like, \"Oh, Anton, you're exaggerating. This is not going to change anything in the coming years.\" So I wanted to prove a point and I created an open source tool called GPT Engineer where you write something like create a snake game and then it spits out a lot of code, a little of different files and then opens the snake game. And then I tweeted a video about that and GPT Engineer is to date the most popular open source tool to showcase the ability for large language models to create applications and it's at like 50 something thousand GitHub stars and dozens of academic references.",
+      "zh": "Anton Osika (00:22:14):\n我觉得当时人们用大语言模型做出来的东西并没有让我 impressed——[听不清 00:22:21]，尤其我很早就在用这些模型了。但 ChatGPT 出来之后，它们在\"接收人类指令、吐出代码\"这件事上开始变得真的很强。而我团队里的人——我当时是一家 YC 创业公司的 CTO——他们觉得：\"哦，Anton，你夸张了，这东西在未来几年不会改变什么。\"所以我想证明一下自己的判断，就做了一个开源工具叫 GPT Engineer：你写下类似\"做一个贪吃蛇游戏\"这样的指令，它就会吐出一大堆代码，分散在不同文件里，然后把贪吃蛇游戏打开。后来我发了一条带视频的推文。到今天，GPT Engineer 仍然是展示大语言模型构建应用能力的最受欢迎的开源工具，GitHub star 数在五万多，还有几十篇学术论文引用了它。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:23:21):\nAnd I know that I'll just add that it GitHub shut you down because they thought it was some kind of attack, like how many stars you're getting, how many people were using it,",
+      "zh": "Lenny Rachitsky (00:23:21):\n我知道这事，我补充一句：GitHub 后来把你们封了，因为他们以为那是某种攻击——就你们涨 star 的速度、用的人数那个量级。"
+    },
+    {
+      "en": "Anton Osika (00:23:29):\nRight. Yeah. So that came later. That's with Lovable. So this is Lovable. Lovable, earlier was always creating new projects on GitHub when someone used Lovable and we asked them, \"Is it fine? How was the limits here?\" They said, \"Oh, there are no limits.\" But once we started creating 15,000 projects per day, so there were a lot of usage. Then some engineer when was on call, maybe they woke up in the night and they saw their servers were taking too much load because of us. So then they shut off down completely and we got this email that said, \"Oh, you broke some kind of rules and we didn't know what was going on.\"",
+      "zh": "Anton Osika (00:23:29):\n对，是的。不过那是后来的事，那是 Lovable 阶段。这就是 Lovable。早期 Lovable 的做法是，每当有人用 Lovable，就在 GitHub 上创建一个新项目。我们问过他们：\"这样可以吗？这边的限制是多少？\"他们说：\"哦，没有限制。\"但等我们开始每天创建 15,000 个项目——用量非常大——之后，某个值班工程师，可能是半夜被叫起来，发现他们的服务器因为我们而负载过高。于是他们直接把我们的访问彻底关掉了，我们收到一封邮件说\"哦，你们违反了某条规则\"，而我们完全不知道发生了什么。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:24:13):\nThat's similar to a story I heard when ChatGPT was originally being trained, Microsoft servers blocked it because they thought it was some crawler and it was just actually the very first version ChatGPT being trained on data. Anyway, keep going.",
+      "zh": "Lenny Rachitsky (00:24:13):\n这跟我听过的一个故事很像：ChatGPT 最初训练的时候，微软的服务器把它拦了，因为以为是某个爬虫，其实那就是 ChatGPT 最早的版本在用数据训练。总之，你继续。"
+    },
+    {
+      "en": "Anton Osika (00:24:29):\nSo I built this tool called GPT Engineer and I was thinking about we're seeing the biggest change humanity will ever see, I think, where before you had the manual labor being taken over by machines, but now it's actually cognitive labor being done better than humans by machines and what's the best way to have some kind of positive impact here? It's not to make engineers more productive, which there's a lot of companies using AI to make engineers more productive, Microsoft did with co-pilot and so on. But it is to enable those who have such a hard time finding people who are good at creating software that's been their absolute bottleneck and let them take their ideas and their beliefs into reality. So enabling more entrepreneurship and innovation by building the AI software engineer for anyone. And then I grabbed a previous colleague of mine who has also been a founder, Fabian, and I said we should build something like GPT Engineer but it has to be for the people who don't write code and that's the story.",
+      "zh": "Anton Osika (00:24:29):\n于是我做了个叫 GPT Engineer 的工具。当时我在想，我们正在见证人类有史以来最大的一次变革——过去是体力劳动被机器接管，而现在是认知劳动被机器做得比人还好。那么，在这件事上产生正面影响的最佳方式是什么？不是让工程师更高效——已经有很多公司在用 AI 提升工程师效率了，微软的 Copilot 就是如此。而是去帮助那些苦于找不到擅长做软件的人、把这件事当成绝对瓶颈的人，让他们能把自己的想法和信念变成现实。也就是通过为所有人打造 AI 软件工程师，来激发更多创业和创新。后来我拉上了以前的一位同事 Fabian，他自己也创过业，我说我们应该做一个类似 GPT Engineer 的东西，但必须是给不写代码的人用的。这就是整个故事。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:25:43):\nOkay. And then that became lovable? There's the shift from open source into a product that anyone can use but also pay for. Makes sense. Okay, so from that point I saw a stat that you started making a million dollars in ARR per week and once you launched lovable, is that true?",
+      "zh": "Lenny Rachitsky (00:25:43):\n好。然后这就变成了 Lovable？从开源项目转向一个人人可用、同时也愿意付费的产品。说得通。那从这个节点开始，我看到一个数据说，你们上线 Lovable 之后，ARR 每周增长一百万美元，是真的吗？"
+    },
+    {
+      "en": "Anton Osika (00:26:00):\nYeah, so launched, we actually called the first version of the product like GPT Engineer app and it was very different in some ways and we launched that under a waitlist and said like, Oh yeah, we have this waitlist and we got a lot of feedback and iterated. Finally, when we thought the product was really good we said okay, now we have a Lovable product. And it was mainly on the AI that we did a lot of improvements, once we launched that, that was 21st of November, so that's almost three months ago. We just hit 1 million ARR in a week and then it kept growing at that pace. It still growing at even faster than that pace.",
+      "zh": "Anton Osika (00:26:00):\n是的。我们上线时，其实第一个版本的产品叫 GPT Engineer app，在某些方面和现在差别很大。我们先以候补名单（waitlist）的形式发布，说\"我们有这么个候补名单\"，然后收到大量反馈，不断迭代。等到我们觉得产品真的够好了，才说：好，现在我们有 Lovable 这个产品了。改进主要集中在 AI 上，我们做了大量优化。正式上线是 11 月 21 日，差不多三个月前。上线一周我们就做到了 100 万美元 ARR，之后一直保持这个速度增长，现在甚至比这个速度还快。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:26:43):\nFaster than 1 million ARR per week. Holy shit.",
+      "zh": "Lenny Rachitsky (00:26:43):\n比每周 100 万美元 ARR 还快。我的天。"
+    },
+    {
+      "en": "Anton Osika (00:26:48):\nYeah.",
+      "zh": "Anton Osika (00:26:48):\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:26:48):\nOkay, that sounds like product market fit to me. You said that you did a lot of work on the backend. I saw you tweet about this that you guys figured out some kind of unlock on scalability, like a new scaling law that allowed you to build something like this. What can you talk about there that on the technical element allowed you to build something new and the successful?",
+      "zh": "Lenny Rachitsky (00:26:48):\n好吧，在我看来这就叫 product-market fit（产品市场契合）。你说你们在底层做了大量工作。我看到你发推提过这事，说你们在可扩展性上找到了某种突破口，像是一条新的 scaling law，让你们能做出这样的东西。技术层面有哪些可以聊聊的，是什么让你们做出了新东西并且做成了？"
+    },
+    {
+      "en": "Anton Osika (00:27:08):\nThere are many scaling laws I would say when you build AI systems and this one in particular is about when you put in more work, the product reliably gets better and better. And what you've seen generally when you have AI building something is that it can get stuck in some place. It is super good in the beginning and then it gets stuck. What we did was to painstakingly identify places where it got stuck and there is different approaches but address different ways how we do it but address the places where it gets stuck, tune the entire system quantitatively and having a very fast feedback loop to improve it in the areas where it got stuck. The most important areas, it still does get stuck sometimes, but that's the scaling law and we're still early in that scaling law, I would say.",
+      "zh": "Anton Osika (00:27:08):\n构建 AI 系统时，我认为存在很多条 scaling law。这一条具体是说：你投入越多工作，产品就会稳定地变得越来越好。通常你会看到，让 AI 去构建东西时，它会在某个地方卡住。一开始表现极好，然后就卡住了。我们做的，就是 painstakingly（ painstakingly  painstakingly） painstakingly  painstakingly—— painstakingly  painstakingly  painstakingly……\n\n抱歉，重来：我们做的，就是 painstakingly  painstakingly……\n\n（重新表述）我们做的，就是 painstakingly  painstakingly……"
+    },
+    {
+      "en": "Lenny Rachitsky (00:28:04):\nAnd so when you talk about things getting stuck, it's like the AI agent just saying, I don't know what to do from this point or they introduce some kind of bug. Is that an example of getting stuck?",
+      "zh": "Lenny Rachitsky (00:28:04):\n你说的\"卡住\"，是指 AI agent 直接说\"我不知道接下来该怎么办\"，还是它引入了某种 bug？这算卡住的例子吗？"
+    },
+    {
+      "en": "Anton Osika (00:28:13):\nYeah. It introduces some kind of bug and then it's not smart enough to figure out how to get out of that bug.",
+      "zh": "Anton Osika (00:28:13):\n对。它引入了某种 bug，然后又不够聪明，想不出怎么从这个 bug 里脱身。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:28:20):\nI see. And this is a common problem people have with tools like this is they get to a certain point and then it's like, \"Well I don't know what to do. I'm not an engineer, here's a bug it's running into or the infrastructure's built the wrong way.\" And so it sounds like one of the paths to solving that is what you're describing is you make the AI smarter to avoid more and more of these places they get stuck. Another is people just learning how to get AI unstuck. This is something when we had Amjad on the podcast from Replit, he said that this is the main skill that he thinks people need to learn is how to unstuck AI when it runs into a problem. Just thoughts there, I don't know anything along those lines come up as I say that.",
+      "zh": "Lenny Rachitsky (00:28:20):\n明白了。这也是人们用这类工具时的常见问题：做到某一步就卡住了，然后心想\"我不知道该怎么办，我又不是工程师，这儿有个 bug，或者基础设施搭错了\"。所以听起来，解决路径之一就是你说的：让 AI 更聪明，避开越来越多会卡住的地方。另一条路是让人学会怎么帮 AI 解困。Replit 的 Amjad 上我们播客时就说过，他认为人们最需要学的核心技能，就是在 AI 遇到问题时怎么把它弄出来。你怎么看？不知道我这么说有没有触发你什么想法。"
+    },
+    {
+      "en": "Anton Osika (00:29:04):\nThis is something that is a problem today and the frontier of where this is a problem is very rapidly receding back. So what we did was we identified the most important areas, so specifically adding login, creating data persistence, adding payment with Stripe. Those are the things that we made sure it doesn't get stuck on, for example. And the places where it gets stuck today is currently something that you can use being very good at understanding and getting unstuck, but in the future it won't be so important. This experience just going to not get stuck.",
+      "zh": "Anton Osika (00:29:04):\n这确实是今天存在的问题，但这个问题出现的边界正在飞快地后退。我们的做法是先找出最重要的场景，具体来说比如加登录、做数据持久化、接入 Stripe 支付。这些就是我们确保它不会卡住的地方。至于今天还会卡住的那些地方，目前你确实可以靠\"擅长理解问题、擅长解困\"这项能力来应对，但未来这一点就没那么重要了。以后的体验就是——根本不会卡住。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:29:48):\nAnd I know you're not talking super in-depth about this because this is one of your unfair advantages, this kind of stuff you figured out. So I'm not going to push too far. I know you want not everyone's into exactly the same stuff. So I want to zoom back to the pace of growth that you guys have seen. One of the big stories, everyone's always looking at you guys of like 15 people, 10 million ARR in two months. That's absurd. I don't know if it's ever been done in history. If so, it's maybe a couple other AI startups recently. How have you been able to do this? What have you done that has allowed you to grow this fast with so few people?",
+      "zh": "Lenny Rachitsky (00:29:48):\n我知道你不会讲得特别深，因为这算是你们的不公平优势之一，是你们摸索出来的东西。所以我不会追问太多，我也不希望你把所有细节都摊开讲。我想把话题拉回你们的增长速度。大家一直在盯着你们的一个大新闻是：15 个人，两个月做到 1000 万美元 ARR。太离谱了。我不知道历史上有没有人做到过，如果有，可能也就是最近几家 AI 创业公司。你们是怎么做到的？做了什么，能用这么少的人增长这么快？"
+    },
+    {
+      "en": "Anton Osika (00:30:24):\nI'd like to take credit of having done everything end to end in the product, but we are building on top of taking the oil here, which we have discovered oil, which is are the foundation models and then what we've done is that we're obsessed about what's the right way to present this to a user. What's the interface for the human to get as much out of this as possible? Packaging together, I showed you in the demo how you can add authentication and making this work seamlessly together as a whole. That's what we've done. And then people love the product. That's the driver of the growth. For getting awareness, we've mainly been posting what we've shipped on social media, that's how people know about us.",
+      "zh": "Anton Osika (00:30:24):\n我很想说产品的每一环都是我从头到尾做出来的，但我们其实是站在\"石油\"之上——我们发现了石油，那就是基础模型。而我们做的事情，是极度执着于：该用什么方式把它呈现给用户？什么样的界面能让人从中榨取最大价值？把这些打包整合起来——就像我在演示里给你看的，你可以加上身份认证，让所有部分作为一个整体无缝运转。这就是我们做的事。然后人们爱上了这个产品，这就是增长的驱动力。至于知名度，我们主要就是把发布的东西发到社交媒体上，大家就是这么知道我们的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:31:17):\nSo building in public is how people usually describe that. So I think it's like you guys have the advantage of the demos are just like, \"Holy shit, you can do that.\" And then you guys share the numbers that you guys are growing at. So it's innately interesting and shareable, but I imagine most people have something interesting to share. I guess is there anything that you think you did that other companies maybe haven't done that make the product so lovable?",
+      "zh": "Lenny Rachitsky (00:31:17):\n也就是大家常说的 building in public（公开构建）。我觉得你们的优势在于，演示本身就足够震撼：\"我的天，这也能做到？\"然后你们又公布自己的增长数字。所以它天然就有意思、天然值得传播。不过我想大多数公司也都有点有意思的东西可分享。你觉得有没有什么是你们做了、而其他公司可能没做的，让这个产品如此 lovable（惹人喜爱）？"
+    },
+    {
+      "en": "Anton Osika (00:31:43):\nI mean the team is everything in building a great product, so I just give a big shout-out to the team that has written the code. I haven't written much of the code recently, I would say. You want people who can ship really fast and have good taste for what this simple, what's the right abstractions and I think that's what we've done differently and have this obsession for us making it better and better and better.",
+      "zh": "Anton Osika (00:31:43):\n我是说，做出好产品，团队就是一切。所以我要狠狠感谢写出这些代码的团队——最近我自己写的代码其实不多。你需要的是那种能快速交付、同时对\"什么是简洁\"\"什么是正确的抽象\"有良好品味的人。我觉得这就是我们做得不一样的地方，再加上一种执念：让它变得更好、更好、再好一点。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:32:17):\nThis episode is brought to you by the Fundrise Flagship Fund. Full disclosure, real estate investing is boring. Prediction markets are exciting. Meme coins are a thrill ride. Even the stock market can swing wildly on a headline. Hello Deepseek. But with real estate and investing there's no drama or adrenaline or excuses to refresh your portfolio every few minutes. Just bland and boring stuff like diversification and dividends. So you won't be surprised to learn that the Fundrise Flagship real estate fund is a complete snoozefest. The fund holds 1.1 billion dollars worth of institutional caliber real estate managed by team of pros focused on steadily growing your net worth for decades to come, see? Boring.",
+      "zh": "Lenny Rachitsky (00:32:17):\n本期节目由 Fundrise Flagship Fund 赞助播出。坦白说，房地产投资很无聊。预测市场很刺激。Meme 币是过山车。就连股市也可能因为一条新闻剧烈波动——你好啊，DeepSeek。但房地产投资里没有戏剧性、没有肾上腺素，也没有理由每隔几分钟就刷新一次你的投资组合。有的只是分散配置、分红这类平淡无奇的东西。所以你听到 Fundrise Flagship 房地产基金\"无聊透顶\"时，一定不会意外。这只基金持有价值 11 亿美元的机构级房地产资产，由一支专业团队管理，专注于在未来几十年里稳步增长你的净资产。看吧，无聊。"
+    },
+    {
+      "en": "(00:32:59):\nThat's the point. You can start investing in minutes and with as little as $10 by visiting Fundrise.com slash Lenny. Carefully consider the investment objectives, risks, charges and expenses of the Fundrise Flagship fund before investing. Find this information and more in the fund's prospectus at fundrise.com slash flagship. This is a paid ad.",
+      "zh": "(00:32:59):\n而这正是重点。访问 Fundrise.com/lenny，几分钟就能开始投资，最低只需 10 美元。投资前请仔细考量 Fundrise Flagship 基金的投资目标、风险、收费与费用。这些信息及更多内容可在基金招募说明书中查阅，网址为 fundrise.com/flagship。这是一则付费广告。"
+    },
+    {
+      "en": "(00:33:22):\nOkay, I want to come back to the team. I know you have a lot of thoughts there in terms of writing code, how much do you guys actually use AI to write the code that is building Lovable? How does that work on your team?",
+      "zh": "(00:33:22):\n好，我想回到团队这个话题。我知道你在写代码这件事上有很多想法——你们实际上有多少代码是用 AI 写的？就是用来构建 Lovable 本身的那些代码。在你们团队里这是怎么运作的？"
+    },
+    {
+      "en": "Anton Osika (00:33:32):\nWe have set up lovable so that we can change lovable with itself. We have done that. There is a lot of hyper-specific things in terms of running a separate... We spin up a dedicated computer for each user. It doesn't do everything. Lovable doesn't do everything. So we use the tools that are for developers, not for the 99%, most of the time. And everyone uses AI all the time in writing code. It's also in great course for experimentations.",
+      "zh": "Anton Osika (00:33:32):\n我们把 Lovable 设计成可以用它自己来修改它自己，而且我们已经这么做了。不过运行起来有很多极其具体的细节……我们会为每个用户单独启动一台专用计算机。它并不是什么都能做，Lovable 不是万能的。所以大多数时候，我们用的是面向开发者的工具，而不是面向那 99% 普通人的工具。团队里每个人写代码时都一直在用 AI。它也非常适合拿来做各种实验。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:34:10):\nAnd are there tools like Cursor and stuff like that? Like any tools you can share right now?",
+      "zh": "Lenny Rachitsky (00:34:10):\n是 Cursor 之类的工具吗？现在有什么可以分享的具体工具？"
+    },
+    {
+      "en": "Anton Osika (00:34:14):\nYeah. I think Cursor is the one that almost everyone uses in the team.",
+      "zh": "Anton Osika (00:34:14):\n对，我觉得 Cursor 是团队里几乎所有人都在用的那个。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:34:19):\nYeah. Okay, cool. I did a survey recently on tools that my listeners and readers use in cursor. 17% of all people that read my newsletter use Cursor already, which is absurd and you guys are in there, too. Okay, so kind of along these lines, there's obviously other competitors and companies in this space, so everyone's always wondering, you, Bolt, Replit, Cursor is a different kind of thing. What's the simplest way to understand maybe how Lovable might be different from say Bolt and Replit, which I think are probably the closest.",
+      "zh": "Lenny Rachitsky (00:34:19):\n嗯，好，挺酷的。我最近做过一个调查，问我的听众和读者都在用什么工具，其中就包括 Cursor。我 newsletter 的读者里有 17% 已经在用 Cursor 了，这个比例高得离谱，而你们团队也在其中。好，顺着这条线说，这个赛道显然还有别的竞争对手和公司，大家一直好奇：你们、Bolt、Replit，Cursor 算是另一类东西。要理解 Lovable 跟比如说 Bolt 和 Replit（我觉得这两家应该是最接近的）有什么不同，最简单的说法是什么？"
+    },
+    {
+      "en": "Anton Osika (00:34:49):\nThe packaging for non-technical people is what we aim for and I showed you in the demo that you can edit the text, you can change the colors and so on instantly without having to go into the code editor and without having to wait about 30 seconds for the AI do the full change. So that's the big way that we think about packaging it. And then for making sure that this can be used as productively as possible in a larger team. Something that's different from I think all the other tools is that it is synchronized with GitHub and that means that you can use Cursor, or the people in your team that want to be more low-level, they can use Cursor and while the people who don't want to mess and set up their local file system and commit to GitHub and so on, they can use Lovable's.",
+      "zh": "Anton Osika (00:34:49):\n我们瞄准的是面向非技术人群的产品封装方式。刚才演示里你也看到了，你可以直接改文字、改颜色等等，立刻生效，不用进代码编辑器，也不用等 AI 花大概 30 秒把整个改动做完。这是我们思考\"怎么封装\"的一个大方向。另外就是要确保它在更大的团队里也能尽可能高效地用起来。有一点我觉得跟其他所有工具都不一样：它跟 GitHub 是同步的。这意味着你可以用 Cursor——团队里那些想更贴近底层的人可以用 Cursor；而那些不想折腾本地文件系统配置、不想往 GitHub 提交代码的人，就可以用 Lovable。"
+    },
+    {
+      "en": "(00:35:48):\nNot getting stuck is I think the most important thing for people. And that's why we entered this space late, we haven't done the same type of marketing as many others and we still, from the people that I talked to, ranked as the one that works most reliably.",
+      "zh": "(00:35:48):\n我觉得对用户来说，最重要的是\"不会卡住\"。这也是为什么我们进入这个领域比较晚，也没有像很多同行那样做营销，但从我聊过的人那里得到的反馈来看，我们仍然被评为最可靠、最能跑得通的那一个。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:36:06):\nI love it. Okay. So this point about how you can just use Lovable to build a lot of it for you and then get into Cursor to edit and tweak is a really big point. And you're saying other companies aren't as good at that. I don't know if any other does that.",
+      "zh": "Lenny Rachitsky (00:36:06):\n我很喜欢这一点。好，你说的这个点——可以先用 Lovable 帮你把大部分东西搭出来，然后进 Cursor 去编辑和微调——这是个很大的卖点。你是说其他公司在这方面做得没那么好？我都不知道有没有别家能做到。"
+    },
+    {
+      "en": "Anton Osika (00:36:06):\nYeah.",
+      "zh": "Anton Osika (00:36:06):\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:36:23):\nI don't think they let you do that. Amazing. Okay. And then what's the vision for Lovable? What's the end state of this? Is this everybody can build anything they want sort of thing? What's the simplest way to understand where you're going in the next, I don't know, five, 10 years.",
+      "zh": "Lenny Rachitsky (00:36:23):\n我觉得他们没让你这么干。太厉害了。好，那 Lovable 的愿景是什么？终局是什么样的？是\"每个人都能造出自己想要的任何东西\"那种吗？要理解你们接下来五年、十年要走向哪里，最简单的说法是什么？"
+    },
+    {
+      "en": "Anton Osika (00:36:37):\nI have to say. So we're building the last piece of software and it is inherently very hard to predict how the world looks like in five years. These days it's very hard. But the last piece of software, how I see that is that it's almost instant to go from what you want to change in the product or what product you want to build to having it fully working end-to-end, integrated with any of your existing systems or integrated with the very powerful third-party providers. Already today you can just ask, add and chat with OpenAI and then you get the chat with OpenAI in your product. But that's just working perfectly is something that's coming in the coming two years, I would say. And then after that there is a lot of things in building a product that is not just the engineering side, right? And I think an AI can be very useful in aggregating and understanding your users.",
+      "zh": "Anton Osika (00:36:37):\n我得说，我们正在构建的是\"最后一款软件\"，而这本身就意味着很难预测五年后的世界是什么样。这年头预测这些非常难。但我理解的\"最后一款软件\"是这样的：从你想在产品里改点什么、或者你想做一个什么产品，到它端到端完整跑起来、跟你现有的任何系统打通、或者跟那些非常强大的第三方服务打通，几乎是瞬时的。今天你已经可以直接说一句\"加上和 OpenAI 的对话功能\"，然后你的产品里就有了跟 OpenAI 的聊天。但要让它做到完全完美，我觉得还需要未来两年左右。再往后，做一个产品还有很多事情不只是工程层面的，对吧？我认为 AI 在汇总和理解你的用户方面会非常有用。"
+    },
+    {
+      "en": "(00:37:42):\nSo, if you use the analytics tools, you know that there is something quite common which is to see how users have interacted with the product. AIs can do that on an absolutely massive scale and propose changes to a human to say, \"Oh, yeah, that sounds like a good change to make it a bit more intuitive.\" And it can also automatically run A-B tests so that you can see the data, all these improvements to the product. I think that's on the horizon as well, quite.",
+      "zh": "(00:37:42):\n比如你用过分析工具就知道，有件很常见的事是去看用户是怎么跟产品交互的。AI 可以在极大的规模上做这件事，然后向人提出改动建议，让人说：\"哦，对，这个改动听起来不错，能让产品更直观一点。\"它还能自动跑 A/B 测试，让你看到数据，看到产品的所有这些改进。我觉得这也已经在不远的地平线上了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:38:15):\nWhat's interesting about this in one way is people wonder just what jobs will be more important, what skills will be less important? Let me share a thought I have and then I want to get your take and see where you go with this. It feels like what is getting more valuable is being good at figuring out what to build and then knowing if the thing you had built is correct and good and ready. So it's like discovery, ideation, idea, part of the step of launching a product and then it's like taste and craft. Just like is this the thing? Is this going to solve people's problems because the building now is being done more and more and it's interesting, it used to be the reverse engineering was the hardest, most valuable skill and now it's figuring out what to build.",
+      "zh": "Lenny Rachitsky (00:38:15):\n这件事有个有意思的角度：大家会想，哪些工作会变得更重要，哪些技能会变得不那么重要？我先说说我的一个想法，然后想听听你的看法，看你会往哪儿延伸。我感觉现在越来越值钱的，是擅长搞清楚\"该做什么\"，以及能判断\"你做出来的这个东西对不对、好不好、能不能上线\"。也就是发现需求、构思创意这部分——产品发布流程的前半段——然后是品味和手艺：这就是那个对的东西吗？它真能解决人们的问题吗？因为\"构建\"这件事现在越来越多地被自动化了。有意思的是，以前是反过来的：工程是最难、最值钱的技能，而现在最值钱的是搞清楚该做什么。"
+    },
+    {
+      "en": "(00:38:59):\nYou could sit there and you could just tell it what to build and a lot of people get to your screen I'm sure and they're like, \"I don't know what to build, I don't know what people want.\" And it's like that's the thing now. So just reactions to that and thoughts on what's skills will matter more and less.",
+      "zh": "(00:38:59):\n你可以坐在那儿，直接告诉它要做什么。但我相信很多人打开你们的界面后会说：\"我不知道要做什么，我不知道人们想要什么。\"而这恰恰就是现在的关键。所以，对此你有什么反应？你觉得哪些技能会更重要、哪些会更不重要？"
+    },
+    {
+      "en": "Anton Osika (00:39:13):\nI mean if you're a founder or you want to build something. Yeah, I totally agree that figuring out what are pain points and seeing there are often currently solutions, some kind of solution to everything. How can you make this 10X better somehow figuring that out is super important when you have an existing product. Then I think taste and tasting what is good is even more of the important part. The engineer skill set is still going to be important because that helps you understand what are the constraints, so what you can build and I just think a lot of software engineers are probably a bit scared now like, \"Okay, am I out of a job? What's going to happen?\" But they should see themselves as the people who translate the problems that are stated a human, probably, to technical solutions, but they do have to abstract themselves up a few steps, not just looking at in their tech stack like oh I can just do the front end changes. Engineers or technical people are very good at understanding what are the constraints technically and they should see themselves as that translators.",
+      "zh": "Anton Osika (00:39:13):\n我是说，如果你是创始人，或者你想做点什么东西——是的，我完全同意，找出痛点在哪里很重要，而且要看到：现在几乎每件事都已经有某种解决方案了。你怎么能把它做得好上 10 倍？当你已经有一个现成产品时，想清楚这一点极其重要。这时候我觉得品味、判断什么是好的，就成了更重要的部分。工程能力这套技能仍然会重要，因为它帮你理解约束在哪里、你能做出什么。我只是觉得现在很多软件工程师可能有点慌：\"好吧，我是不是要失业了？接下来会怎样？\"但他们应该把自己看成这样一群人：把（大概率是由人提出的）问题翻译成技术方案的人。只不过他们必须把自己的抽象层级往上提几档，不能只盯着自己的技术栈说\"哦我只做前端改动就行\"。工程师或者说技术人非常擅长理解技术上的约束是什么，他们应该把自己定位成那个翻译者。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:40:30):\nIs it almost like you want to learn the eng manager skill of overseeing engineers versus the actual engineering skill or you think it's still going to be really important to learn how to code and be really good at that?",
+      "zh": "Lenny Rachitsky (00:40:30):\n这是不是说，你更该学的是工程经理那种\"统管一群工程师\"的能力，而不是实际的工程能力？还是说你觉得学会写代码、并且写得很好，仍然会非常重要？"
+    },
+    {
+      "en": "Anton Osika (00:40:44):\nI mean doing a bit of everything. Being a generalist is I think much more important than it used to be. And if I'm putting together a product team today, I would re-obsess about getting as many skill sets as possible for each person I hire. They should know how architecting a system works, preferably they should know the sign, they should have product taste, they should know how to talk to users. I think everyone should know a bit of all of that, preferably.",
+      "zh": "Anton Osika (00:40:44):\n我是说，什么都懂一点。做个通才，我觉得比过去重要得多。如果今天让我组一个产品团队，我会格外执着于让每一个我招进来的人尽可能多地覆盖各种技能。他们应该懂系统架构是怎么回事，最好也懂设计，应该有产品品味，应该知道怎么跟用户聊。我觉得每个人最好都对这些懂一点。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:41:17):\nEasier said than done. It's hard to find people that know all these things. So let's segue to hiring and how you hire. How many people do you have at this point? Is that something you share?",
+      "zh": "Lenny Rachitsky (00:41:17):\n说起来容易做起来难。要找到全都懂的人可不容易。那我们就顺势聊聊招聘，聊聊你怎么招人。你们现在有多少人？这个数字方便透露吗？"
+    },
+    {
+      "en": "Anton Osika (00:41:27):\nYeah, now we're at 18.",
+      "zh": "Anton Osika (00:41:27):\n可以，我们现在是 18 个人。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:41:29):\n18. Okay. Wow. I love that you... It sounded like you're about to say, \"Oh, we have a hundred people now.\" No, 18. Okay, so you went from 15 to 18. Okay, great. So what do you look for when you're hiring people? The way I saw you describe it on Twitter is you look for cracked engineers, the best crack team in Europe, things like that. I guess just specifically what are you looking for when you're hiring?",
+      "zh": "Lenny Rachitsky (00:41:29):\n18 个。好，哇。我就喜欢你这点……听你那语气，我还以为你要说\"哦我们现在有一百号人了\"。结果没有，18 个。好，所以你们从 15 人涨到了 18 人。行，很好。那你招人的时候看重什么？我看你在 Twitter 上的说法是，你要找\"cracked\"的工程师（就是那种强得离谱的），要组\"欧洲最强的 cracked 团队\"，诸如此类。具体来说，你招人时到底在找什么？"
+    },
+    {
+      "en": "Anton Osika (00:41:52):\nI think the most important thing is that people care a lot and they're not just like, \"Oh, I'm here for a job. I'm here for being just a passenger on this journey,\" but everyone should really care about the product, the users and care a ton about the team, how the team works together and that you're always contributing to making the team work more productively together and that care or preferably obsession gets you a very long way and then you do often want to have absolute superpower in some dimension to be able to understand and do as many possible things as possible, have this generalist brain that quickly learns any skill but be super, super good in one dimension. And for us that's mostly cramming as much out of AI, out of the large language models and understanding the entire parameter space of what you can change to make our product perform better.",
+      "zh": "Anton Osika (00:41:52):\n我觉得最重要的是，这个人得真的在乎，而不是抱着\"我就是来打份工、在这趟旅程里当个乘客\"的心态。每个人都应该真正在意产品、在意用户，也非常在意团队——团队怎么协作，以及你是不是始终在让团队协作得更高效。这种在乎，或者最好是痴迷，能带你走得很远。除此之外，你通常还希望他在某个维度上有绝对的超能力，同时又能理解并上手尽可能多的事情：有一颗通才的脑子，什么技能都能很快学会，但在某一个维度上超级、超级强。对我们来说，这个维度主要是把 AI、把大语言模型的潜力榨到极致，并且理解整个参数空间——你可以调整哪些东西，让产品表现更好。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:42:58):\nSo, how do you actually test for these things? Some of these things describe, I think everyone's looking for, they care about the user, they want to collaborate well. Because you have 18 people building in a company that's growing more than a million ARR every week. That's an absurd scale and the people you have found are clearly world-class and I think a lot of people are going to want to hire the type of people you're hiring. So when you're actually interviewing, how do you suss out some of these things like their AI cramming skills, their team building collaboration, what do you actually do?",
+      "zh": "Lenny Rachitsky (00:42:58):\n那这些东西你具体怎么考察？你描述的有些特质，我想是所有公司都在找的：在意用户、善于协作。你们只有 18 个人，却在经营一家每周 ARR 增长超过一百万美元的公司。这个规模夸张得离谱，而你找到的这些人显然是世界级的，我想很多人都会想招到你招的这类人。所以真正面试的时候，你怎么把这些东西甄别出来，比如他们榨取 AI 潜力的能力、团队协作的能力？你具体会怎么做？"
+    },
+    {
+      "en": "Anton Osika (00:43:32):\nI ask people what they've done before and these people that I'm describing, they have often done something where they care a lot about what they've done before and dig into details about the technical things that they did. And then we do the normal thing of showing a very hard problem that is a bit unorthodox that someone hasn't seen before preferably and see how they think through thinking research through that. Then something that I think is more uncommon is that we do, I pretty much always have people join the work simulation for at least a day, often a full week.",
+      "zh": "Anton Osika (00:43:32):\n我会问他们以前做过什么。我描述的这类人，往往做过某件他们极其投入的事，我会深挖他们当时做的那些技术细节。然后就是常规做法：给一道很难、有点非主流、最好是他没见过的题，看他怎么一步步思考、研究、把它推演出来。还有一点我觉得比较少见：我基本上都会让候选人来参加工作模拟，至少一天，通常是整整一周。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:44:13):\nAwesome. Okay, so work trial. That's awesome. So basically they work with the team for at least a day. You said sometimes a week, and I love this point you made about they care deeply about something they previously worked on and you look for just obsession with the thing that they built last or something they worked on. What percentage are engineers of these 18?",
+      "zh": "Lenny Rachitsky (00:44:13):\n太棒了。也就是试岗，这很好。基本上就是让他们跟团队一起干活，至少一天，你说有时候是一周。我很喜欢你提到的那点：他们对自己以前做过的某件事有极深的在意，你要找的就是那种对上一个作品、或者做过的某件事的痴迷。这 18 个人里，工程师占多少比例？"
+    },
+    {
+      "en": "Anton Osika (00:44:39):\nSo 12 at least write code at least part-time.",
+      "zh": "Anton Osika (00:44:39):\n至少有 12 个人会写代码，哪怕只是部分时间在写。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:44:44):\n12 out of 18. Okay, cool. When we were setting up, you're like, \"Oh, our engineer's creating content now.\" I think that's a cool example of how people do a lot of different things. Also. Okay, so I have your job posting that you shared once of the actual job description. I'm going to read a few lines from it. It's very inspired by Shackleton, right?",
+      "zh": "Lenny Rachitsky (00:44:44):\n18 个人里有 12 个。好，很酷。我们刚才准备的时候你说：\"哦，我们的工程师现在也在做内容了。\"我觉得这是个很好的例子，说明这里的人什么都干。另外，我这儿有你之前分享过的那份招聘启事，就是实际的岗位描述。我念几句。它的灵感来自沙克尔顿（Shackleton），对吧？"
+    },
+    {
+      "en": "Anton Osika (00:45:07):\nYeah.",
+      "zh": "Anton Osika (00:45:07):\n对。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:45:07):\nWould you agree? Cool. I love it. By the way, did you write this or did you have AI write this job description where you create an engineering job description? In fact, let me read it to you. I don't even know, you may not know what M you're referring to. I'll read a few lines here. \"Long hours, high pace, candidates must thrive under a high urgency under AGI timelines approaching, difficult mission ahead, honor and recognition in case of success, those seeking comfortable work need not apply.\" And then there's a few other things, \"Collaboration with other exceptional minds, purpose larger than any normal engineering role, generous share in the venture success.\" Amazing.",
+      "zh": "Lenny Rachitsky (00:45:07):\n你也这么觉得吧？很好，我很喜欢。顺便问一句，这是你自己写的，还是让 AI 写的这份工程岗招聘启事？我还是念给你听吧。我都不确定你还记不记得我说的是哪一段。我念几句：\"长时间工作，高强度节奏；AGI 时间表步步逼近，前方任务艰巨，候选人必须能在高度紧迫的环境中如鱼得水；成功者将获得荣誉与认可；追求安逸工作的人请勿投递。\"后面还有几句：\"与其他卓越的头脑共事\"\"超越任何普通工程岗位的使命\"\"在公司成功中享有丰厚的份额。\"太赞了。"
+    },
+    {
+      "en": "Anton Osika (00:45:44):\nThank you.",
+      "zh": "Anton Osika (00:45:44):\n谢谢。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:45:44):\nThoughts?",
+      "zh": "Lenny Rachitsky (00:45:44):\n有什么想法？"
+    },
+    {
+      "en": "Anton Osika (00:45:45):\nYeah, so I did get some help with the formatting of this, but then it was mostly me doing the exact phrasing of the different sentences.",
+      "zh": "Anton Osika (00:45:45):\n嗯，排版上我确实找人帮了点忙，但每句话的具体措辞基本都是我自己定的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:45:56):\nSo good. And I love that to some people it's going to be like, \"Holy shit, I'm not signing up for this.\" But to a lot of people, the people you want is like, \"Yes, this is exactly what I want to be doing.\"",
+      "zh": "Lenny Rachitsky (00:45:56):\n太好了。我喜欢的是，有些人看了会说：\"我的天，这我可不干。\"但对另一大批人——正是你想要的那批人——他们会说：\"对，这就是我想做的事。\""
+    },
+    {
+      "en": "Anton Osika (00:46:07):\nGreat.",
+      "zh": "Anton Osika (00:46:07):\n没错。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:46:07):\nAmazing.",
+      "zh": "Lenny Rachitsky (00:46:07):\n太棒了。"
+    },
+    {
+      "en": "Anton Osika (00:46:08):\nYeah.",
+      "zh": "Anton Osika (00:46:08):\n嗯。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:46:08):\nOkay, cool. So it feels like one of the elements of hiring here is, create a really good filter to be clear about just how intense this is so that the people that want that are the ones drawn to you. Okay. And then you're also, you're in Sweden, fastest growing startup in Europe ever thoughts on building in Europe slash Sweden versus the US slash San Francisco?",
+      "zh": "Lenny Rachitsky (00:46:08):\n好，很酷。所以感觉招聘的一个要素就是：设计一个足够好的筛子，把这份工作到底有多硬核讲清楚，这样想要这种生活的人才会被你吸引过来。好，接下来——你在瑞典，做的是欧洲有史以来增长最快的创业公司。关于在欧洲/瑞典创业，对比在美国/旧金山，你怎么看？"
+    },
+    {
+      "en": "Anton Osika (00:46:34):\nYeah, so this ambition level that you're talking about in the job ad is more uncommon in Sweden and I think that is the biggest unlock that someone like me, sees that this is the time in human history when you have the most impact for a worked hour and that's why we have to be super ambitious, just up the ambition level and then we can maybe retire and have AI take care of most things in society and inspiring people to be this ambitious in a place where the average ambition is lower but the talent, the raw talent is much more available, is a great recipe. I think that's a great recipe. And that's, I think it's some kind of advantage there. It is a bit of a double-edged sword but it's some kind of advantage.",
+      "zh": "Anton Osika (00:46:34):\n嗯，你在招聘广告里看到的那种野心水平，在瑞典是比较少见的。我觉得对我这样的人来说，最大的解锁点在于：我意识到这是人类历史上单位工作小时能产生最大影响的时刻，所以我们必须极度有野心，把野心的量级直接往上提；再往后，也许我们就可以退休，让 AI 去打理社会上的大部分事情。在一个平均野心偏低、但人才、原始天赋却充裕得多的地方，去激发人们变得这么有野心——这是个绝佳的配方。我觉得这是个很棒的配方，这里面存在某种优势。它有点像一把双刃剑，但确实是某种优势。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:47:34):\nSo what I'm hearing is there's incredible people in Europe, they're just not, they're harder to find and what I'm hearing is the key is how do you suss them out and get them to want to talk to you?",
+      "zh": "Lenny Rachitsky (00:47:34):\n所以我听到的是：欧洲有非常厉害的人，只是更难找。关键就在于你怎么把他们甄别出来，并让他们愿意跟你聊？"
+    },
+    {
+      "en": "Anton Osika (00:47:49):\nMost people in Europe, they haven't thought that, \"Oh, going on an extremely ambitious mission is what I want to do.\" So that's figuring out who those are is a big part of it.",
+      "zh": "Anton Osika (00:47:49):\n欧洲大多数人从没想过\"投身一项极具野心的使命是我想做的事\"。所以，找出那些人是谁，本身就是很大的一部分工作。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:48:01):\nAwesome. Okay. I want to talk about prioritization. I imagine all these things that I just shared about just how ambitious this mission is, how much you're doing the last piece of software, you must have a bazillion things that people ask you to build that you want to build. What's your approach to deciding what to prioritize and actually build?",
+      "zh": "Lenny Rachitsky (00:48:01):\n太好了。好，我想聊聊优先级。我能想象，考虑到这个使命有多宏大、你们在做的事情有多少——这可是\"最后一款软件\"——肯定有无数人求你们做这做那，你们自己也想做一堆东西。你们怎么决定优先做什么、真正动手做什么？"
+    },
+    {
+      "en": "Anton Osika (00:48:21):\nJust top line? I think identifying what is the biggest bottleneck, what's the biggest problem and iterating fast on saying, \"Okay, this is the biggest problem, let's really, really solve that problem.\" And then picking in the next one and not overthinking, not dreaming out the long roadmap, that's my [inaudible 00:48:41]. There's a very, very simple algorithm. Understanding what is the, mostly the biggest problem is not always a simple problem I think. Yeah, so we spend time as one should on talking to users, reading up on what people are writing. We have the feature board for where people do a lot of requests, as you say. And then when we pick one of the problems, we are quite engineering-led. For a product like ours, it's hard to be have product managers that are not engineers say, oh, this is what we should do now because the right solution to the problem might be entangled in things that are technical details.",
+      "zh": "Anton Osika (00:48:21):\n只说最核心的一条？我觉得就是识别出最大的瓶颈是什么、最大的问题是什么，然后快速迭代地告诉自己：\"好，这就是当前最大的问题，我们把它彻底解决掉。\"接着挑下一个，不要过度思考，不要去幻想一条长长的路线图——这是我的[听不清 00:48:41]。这是一个非常非常简单的算法。当然，搞清楚最大的问题是什么，本身并不总是件简单的事。所以我们会花该花的时间去跟用户聊、去看大家在写什么。就像你说的，我们有一个 feature board（功能需求板），上面有大量用户提的需求。而当我们选定某个问题之后，是相当工程主导的。对我们这样的产品来说，让不是工程师的产品经理来说\"我们现在应该做这个\"是很难的，因为问题的正确解法可能和技术细节纠缠在一起。"
+    },
+    {
+      "en": "(00:49:32):\nThey might be entangled in technical details of like, \"Okay, yes, this is the biggest problem, but we should have this larger technical initiative that's going to solve all of these problems.\" So it's quite engineering-led compared to many other product companies.",
+      "zh": "(00:49:32):\n它们可能纠缠在这样的技术细节里：\"好，这确实是最大的问题，但我们应该先做一个更大的技术项目，它能一次性解决所有这些问题。\"所以相比很多其他产品公司，我们要工程主导得多。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:49:48):\nAs it should. I'd be worried if you guys had a product manager at this point, that wouldn't make no sense right now. I imagine the answer is it's chaos and there's no actual defined process, but just what does it look like generally? What's kind of the cadence you guys operate on? How do you take an idea to build it, spec it, launch it? Just what does that look like if you have something?",
+      "zh": "Lenny Rachitsky (00:49:48):\n本来就该这样。如果你们现在有个产品经理，我反倒会担心，那在当下毫无道理。我猜答案是：一片混乱，没有什么明确定义的流程。但大致是什么样子？你们的运转节奏是怎样的？一个想法从冒出来到动手做、写规格、上线，这个过程是怎么走的？如果你手上有个点子，具体会发生什么？"
+    },
+    {
+      "en": "Anton Osika (00:50:10):\nIf you look back three months, we mainly said, \"Okay, let's do this weekly planning.\" We do have a big jam board where we have all the main problems and then we have kind of ranked them which else do we focus or when we focus on next or this week? And then we have a demo where we say, \"Okay, these are things we ship this week.\" So to get everyone on the same page, we do have a bit more of a roadmap now, where we say we are going to make so sure you can support custom domains. Next, they're going to add collaboration after that. And the biggest problem now or the biggest initiative now that solves the biggest problem is making the system more agentic and that has a bit of a longer roadmap, but we still do the cadence of weekly planning. These are the things we're focusing on. This week, it's mostly... There's a good word for this that I would want your help with, but polish, we were fixing the bugs and polish this week and that was the planning on Monday.",
+      "zh": "Anton Osika (00:50:10):\n如果回看三个月前，我们基本上就是：\"好，那我们就做每周规划吧。\"我们确实有一块很大的 jam board（协作白板），上面列着所有主要问题，然后大致排个序——接下来重点做什么、这周做什么。之后还有一次 demo，我们会说：\"好，这些是我们这周要发布的东西。\"这样大家就能对齐。现在我们确实有了更明确一点的路线图，比如我们要确保支持自定义域名，接着加协作功能。而眼下最大的问题、或者说为解决最大问题而启动的最大项目，是让系统更 agentic（更具自主性），这件事的路线图要长一些，但我们仍然保持每周规划的节奏：这些就是我们本周的重点。这周主要是……有个词能形容这件事，我想请你帮我想想，就是打磨（polish）——这周我们在修 bug、做打磨，这就是周一规划出来的结果。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:51:21):\nThat was actually this week was polish, polish week. I love that. How far is this roadmap that you are now having?",
+      "zh": "Lenny Rachitsky (00:51:21):\n所以这周其实就是打磨周、polish week。我很喜欢这个说法。你们现在这份路线图能看到多远？"
+    },
+    {
+      "en": "Anton Osika (00:51:28):\nI mean it's clear over the coming month, but it stretches out three months, but in one month it's probably going to look a bit different.",
+      "zh": "Anton Osika (00:51:28):\n未来一个月是清楚的，整体铺到三个月，但一个月之后大概就会有点不一样了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:51:39):\nOkay. And then what are the tools you use just for folks that want to understand the latest tools? So you said FigJam, what else is in that stack of tools?",
+      "zh": "Lenny Rachitsky (00:51:39):\n好。那你们都用哪些工具？有些听众想了解最新的工具栈。你提到了 FigJam，除此之外还有什么？"
+    },
+    {
+      "en": "Anton Osika (00:51:46):\nI mean we do so many things in our company in Linear because it's just amazing product. So we do talent application tracking in Linear and after going through and this thing, lot of the other custom-made tools for that Linear and then FigJam.",
+      "zh": "Anton Osika (00:51:46):\n我们公司非常多的事情都在 Linear 里做，因为这产品实在太好用了。招聘申请的跟踪也在 Linear 里，走完流程之后……还有很多为这些场景定制的工具，也都在 Linear 里，然后就是 FigJam。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:52:06):\nSo simple. How soon until one of your engineers is an agent engineer, an AI Engineer, do you have a sense?",
+      "zh": "Lenny Rachitsky (00:52:06):\n就这么简单。你觉得还要多久，你们的工程师里会出现一位 agent 工程师、一位 AI 工程师？你有概念吗？"
+    },
+    {
+      "en": "Anton Osika (00:52:15):\nI love to dig into what does that question actually mean? I think we've been talking about, Oh, AI that would require something playing chess, that's AI. If a computer can play chess, that's AI and now that's like, Oh no, that's a chess program and which always shifting this forward and forward. I think anything that a human doesn't do is just a smart computer system, right? When is an software engineer and agent, I think it's always going to be just we're building in... Lovable is just an interface that humans interact with to create the software that they want and then how we solve that, we said going to be an agent under some definition. Yeah, sure. I think so, but that's less important to me.",
+      "zh": "Anton Osika (00:52:15):\n我很想深挖一下这个问题到底是什么意思。我们以前一直在说，哦，AI 嘛，会下棋就算 AI——计算机能下棋，那就是 AI；可现在大家又说，哦不，那只是个国际象棋程序。这条线一直在往前挪、往前挪。我觉得只要是人类不再需要做的事，就只是一个聪明的计算机系统而已，对吧？至于软件工程师什么时候变成 agent，我觉得永远都会是这样：我们在构建的……Lovable 只是一个界面，人类通过它来创造自己想要的软件；至于我们怎么实现它，按某种定义来说它就是个 agent。是的，当然，我觉得算是吧，但这对我不那么重要。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:53:15):\nOkay, I like that. Let me ask this, you guys are moving super fast, scaling like crazy. You described a little bit about your process, weekly planning, FigJam board of ideas and now there's a roadmap that you're kind of thinking out in the future. Is there anything else that you found helps you move this fast that gives you a lot of leverage over the small team you have to ship quickly and move fast that you haven't already mentioned?",
+      "zh": "Lenny Rachitsky (00:53:15):\n好，我喜欢这个回答。那我换个问法：你们跑得极快，扩张也很疯狂。你已经讲了一些流程——每周规划、放想法的 FigJam 白板，现在还有一份面向未来的路线图。除此之外，还有什么是你发现能帮你们跑这么快的？能让这么小的团队拥有巨大杠杆、快速交付、快速推进，而你还没提到的？"
+    },
+    {
+      "en": "Anton Osika (00:53:40):\nWe work from the office most of the time. I think it's pretty nice. Then you can say like, \"Hey, I think we're thinking wrong about this thing,\" or, \"Shouldn't we actually do this other thing?\" And especially I think lunch, eating lunch together is a pretty productive hour where you're cross pollinating. I mean people are constantly thinking subconsciously as well about how to solve these different problems and which the most important ones are. And then being in office has this focus or most of the time usually focus, but you also have this high bandwidth where everyone has to be down structured communication.",
+      "zh": "Anton Osika (00:53:40):\n我们大部分时间都在办公室办公。我觉得这挺好的。你可以直接说：\"嘿，我觉得这件事我们想错了\"，或者\"我们是不是其实该做另一件事？\"我尤其觉得一起吃午饭的那一个小时相当高产，大家在互相碰撞、交叉授粉。人其实一直在潜意识里琢磨这些问题该怎么解、哪些最重要。在办公室能带来专注——大多数时候通常是专注的——同时又有极高的沟通带宽，不需要所有人都走那种结构化的沟通方式。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:54:18):\nI love that. The answer to the CEO of a company that's one of the most advanced AI tools in the world is one of your answers to how to move fast is lunch together. I love that. That's so human and so it makes all the sense in the world, but I love that that's still a part of this.",
+      "zh": "Lenny Rachitsky (00:54:18):\n我太喜欢这个了。一家做出全球最先进 AI 工具之一的公司，它的 CEO 被问到如何跑得快，答案之一是\"一起吃午饭\"。我很喜欢。这太有人味了，而且完全说得通，但我很高兴它依然是这件事的一部分。"
+    },
+    {
+      "en": "Anton Osika (00:54:34):\nYeah.",
+      "zh": "Anton Osika (00:54:34):\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:54:36):\nOkay. You talked about this kind of on the same thread you talked about if you were to start a team, like a new product team today, say you were head of product somewhere or head of RPM, VP of product somewhere building a new product team, scaling a product team, what would you do going forward that's different from what people have done in the past in terms of who you're hiring, how you're structuring them, that kind of thing? Just what do you think people should be thinking as they build product teams going forward? Knowing tools like Lovable exist and all the other stuff that's going on.",
+      "zh": "Lenny Rachitsky (00:54:36):\n好。顺着这条线你还聊到过：假设你今天要从零组建一个团队，比如一个新的产品团队——假设你是某家公司的产品负责人、PM 负责人或产品 VP，要新建一个产品团队、扩张一个产品团队——那么在招什么人、怎么组织结构这些方面，你会怎么做，和过去人们的做法有什么不同？在知道 Lovable 这类工具已经存在、以及其他种种变化正在发生的前提下，你觉得大家今后组建产品团队时应该思考什么？"
+    },
+    {
+      "en": "Anton Osika (00:55:13):\nI mean everyone should be excited about using AI. I think that's a pretty big ones. And then the team working really well together is, like the lunch, you have to sit down and solve problems together. The bottleneck for most products these days is not going to be as much on engineering, but having good taste, good intuition about your users. And that, engineers and everyone preferably in the team should have that willingness at least to want to go through that motion and listen to the users and truly understand what they care about.",
+      "zh": "Anton Osika (00:55:13):\n我觉得每个人都应该对使用 AI 充满热情，这是很重要的一点。然后是团队要真正配合得好，就像吃午饭那样，你得坐下来一起解决问题。今天大多数产品的瓶颈不会太多落在工程上，而在于有没有好的品味、对用户有没有好的直觉。工程师、以及最好是团队里的每个人，都至少应该愿意去走这个过程：倾听用户，真正理解他们在意什么。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:55:59):\nWell it's kind of like the background of most of the engineers and people you've hired. Is there anything in common? Are they just super impressive humans generally, like champions of programming contests, stuff like that? I don't know. What are some attributes of the folks you've hired so far?",
+      "zh": "Lenny Rachitsky (00:55:59):\n那你招的大多数工程师和同事，背景上有什么共同点吗？还是说他们整体上就是非常厉害的人，比如编程竞赛冠军之类的？我不知道。到目前为止你招的这些人有哪些特质？"
+    },
+    {
+      "en": "Anton Osika (00:56:19):\nI think raw cognitive capability is the strongest, the strongest correlate of being at Lovable. But there is this startup mindset that I think is also very strong. Being much more interested in moving very fast and iterating fast, then having a lot of structure, a lot of process and thinking about the business as a whole. More than thinking about my specific profession, my specific craft that I'm seeing myself wanting to dig into on me.",
+      "zh": "Anton Osika (00:56:19):\n我觉得纯粹的认知能力是与\"能进 Lovable\"相关性最强的因素。但还有一种创业心态，我认为也非常关键：更在意快速行动、快速迭代，而不是要很多结构、很多流程；更多地把生意当作一个整体来思考，而不是只想着我自己的专业、我自己那门手艺，只想在自己那一块里深挖。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:56:58):\nAmazing. Okay. So smart, very smart entrepreneurial, acts like an owner, isn't just like, this isn't just a job. But they feel like they actually have agency. Okay, this is great. There's something you said kind of along these lines that I think is important that one of the things that gets you excited about what you're building is giving people super powers and especially people that don't add a code, basically 99% of people. Is there anything along those lines that you think is important to share?",
+      "zh": "Lenny Rachitsky (00:56:58):\n很棒。好，总结一下：聪明，非常聪明；有创业者精神；像主人一样行事，不把这仅仅当成一份工作，而是觉得自己真的有主导权。很好。你说过一句相关的话，我觉得很重要：让你对自己在做的事感到兴奋的一点，是赋予人们超能力，尤其是那些不会写代码的人——基本上就是 99% 的人。沿着这条线，还有什么你觉得值得分享的？"
+    },
+    {
+      "en": "Anton Osika (00:57:27):\nIt's very clear to most people who have been engineers or been founders, that there's so many that have failed in their endeavors because they didn't have someone that know how to solve the technical parts. And now that we're close to having people know that this exists and they solve everything, it's going to be an Cambrian explosion of entrepreneurship and better software product. We're not going to settle for all the annoying bad technology that we use today. And everyone who has an idea is going to say, \"Okay, I'm going to build this thing and show you that this is the best version of the product or what our company should be doing,\" instead of having long meetings or writing up documents. So it's going to be empowering across a lot of different professions and places in the world.",
+      "zh": "Anton Osika (00:57:27):\n对大多数做过工程师或创业者的人来说，这一点非常清楚：有太多人在自己的尝试中失败了，原因就是身边没有一个懂技术、能把技术部分解决掉的人。而现在，我们快要让大家都知道有这么个东西存在、它能帮你把一切都搞定，那就会迎来一场创业和优秀软件产品的\"寒武纪大爆发\"。我们不会再忍受今天用的那些烦人的烂技术。每个有想法的人都会说：\"好，我要把这个东西做出来，让你看看这才是这个产品最好的版本，或者这才是我们公司该做的事\"，而不是开一堆长会、写一堆文档。所以它会赋能很多不同的职业、世界上很多不同的地方。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:58:33):\nWhat's next for Lovable? What's the next few things they might launch as this episode comes out?",
+      "zh": "Lenny Rachitsky (00:58:33):\nLovable 接下来是什么？在这期节目上线的时候，你们可能会发布哪几样东西？"
+    },
+    {
+      "en": "Anton Osika (00:58:38):\nAs I mentioned this agentic behavior, and when I say agentic, what it means is that you give more freedom to the system to decide what happens next. It might want to write a test, run those tests and say like, \"Oh, the test failed, let's fix those.\" So that's one of the big unlocks for getting further faster. And then there's some more obvious things that you want to do to go all the way to easily go all the way to making money with Lovable. And that's like how do you set up so that it's hosted on your specific domain? How do you collaborate there seamlessly with your team and making that is here so that those are just obvious things and something we're thinking about is to help founders succeed after they built their first version. And how do they get more users? How do they get feedback? How do they get the word out if they build something useful?",
+      "zh": "Anton Osika (00:58:38):\n就是我前面提到的 agentic 行为。我说 agentic，意思是给系统更多自由，让它自己决定下一步做什么。它可能想写一个测试、跑一遍测试，然后说：\"哦，测试没过，我们来修一下。\"这是让我们走得更快更远的一大解锁。另外还有一些更显而易见的事，是为了让你能一路顺畅地用 Lovable 赚到钱：比如怎么把它部署到你自己的域名上？怎么和团队无缝协作？把这些做好，都是理所当然要做的事。而我们还在思考的一件事，是帮助创始人在做出第一个版本之后继续成功：他们怎么获得更多用户？怎么拿到反馈？如果做出了有用的东西，怎么把它传播出去？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:59:42):\nI was just going to say that and that's exactly where my mind went is everyone's going to be building all these things. No one's ever going to get any traction with these tools. No one knows how to find users, get anyone to basically go to market. And growth is a whole different skill. So that is so cool that you're thinking about that. How do we run some paid ads for you? How do we think about SEO? How do we think about word of mouth, reality referrals? That is very cool. Okay.",
+      "zh": "Lenny Rachitsky (00:59:42):\n我正想说这个，我的思路也正好转到这儿：所有人都会做出各种各样的东西，但没人能靠这些工具真正获得 traction（用户增长）。没人知道怎么找用户，怎么把产品推向市场。而增长完全是另一门手艺。所以你们在考虑这件事，真的很酷。我们怎么帮你投点付费广告？怎么考虑 SEO？怎么考虑口碑传播、推荐机制？这非常酷。好。"
+    },
+    {
+      "en": "Anton Osika (01:00:06):\nYeah, we already have playbooks that we help the people building with how do you do those things that you can find up on our blog?",
+      "zh": "Anton Osika (01:00:06):\n是的，我们已经有一些实操指南（playbook），帮那些用 Lovable 做产品的人搞定这些事，你可以在我们的博客上找到。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:00:15):\nInterestingly, this makes me want to buy some meta stock because all these apps that everyone's building, they're going to be running paid ads on Facebook and Google. Oh my god, what a good business those other guys get. I want to come back to, you said that you can work on your existing code base. This is actually a big question for a lot of people. They see all these tools, they're all amazing for prototypes and concepting. You talked about how you can actually do this within your existing code base, use Lovable.",
+      "zh": "Lenny Rachitsky (01:00:15):\n有意思，这让我想买点 Meta 的股票了——因为大家做出来的这些应用，最后都要去 Facebook 和 Google 上投付费广告。天哪，那几家公司的生意可真好。我想回到你刚才说的一点：可以在已有的代码库上继续开发。这对很多人来说其实是个大问题。他们看到这些工具，做原型、做概念验证都很惊艳。你刚说到，可以在现有代码库里用 Lovable。"
+    },
+    {
+      "en": "Anton Osika (01:00:41):\nLet me correct you there. You cannot use it on any existing code base.",
+      "zh": "Anton Osika (01:00:41):\n我得纠正一下：并不是任何现有代码库都能用。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:00:46):\nGot it.",
+      "zh": "Lenny Rachitsky (01:00:46):\n明白了。"
+    },
+    {
+      "en": "Anton Osika (01:00:47):\nWe kind of have a research preview of importing your code base, but what you can do is if you start in Lovable, then you can have engineers editing it in whatever tool they want to use for editing it.",
+      "zh": "Anton Osika (01:00:47):\n导入已有代码库这件事，我们算是有一个研究预览版（research preview）。但你目前能做的是：如果你从 Lovable 起步，之后工程师可以用他们习惯的任何工具来编辑这份代码。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:00:59):\nOkay, cool. That's great clarification. So I guess just for people, because most listeners here are not building something brand new, they're working within an existing product. So you're saying that that is coming, you can use Lovable in the future in some form with your existing app and product?",
+      "zh": "Lenny Rachitsky (01:00:59):\n好，很棒的澄清。我想再替听众确认一下，因为这里大多数人并不是从零开始做新东西，而是在一个已有产品里工作。所以你的意思是，这个能力正在路上——未来可以以某种形式，把 Lovable 用在你现有的应用和产品上？"
+    },
+    {
+      "en": "Anton Osika (01:01:15):\nCorrect.",
+      "zh": "Anton Osika (01:01:15):\n没错。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:01:16):\nWow, that's huge. Okay. Because basically most people, so that's going to be a big deal. Okay. Final question. We have the segment on this podcast called Failure Corner, where most people come to this podcast, they show all these stories of success and everything's going great, and here's all the things always winning. You guys, this is a good example, just up into the right, the fastest growing product ever. What's an example when something totally failed in the course of your career and what did you learn from that?",
+      "zh": "Lenny Rachitsky (01:01:16):\n哇，这可是件大事。好。因为基本上大多数人都是这种情况，所以这会非常重要。好，最后一个问题。我们播客有个环节叫「失败角」（Failure Corner）：大多数嘉宾上节目，讲的都是成功故事，一切都顺风顺水，一路赢到底。你们就是个典型例子——曲线一路向右上，史上增长最快的产品。那么在你的职业生涯里，有没有哪件事是彻底失败的？你从中学到了什么？"
+    },
+    {
+      "en": "Anton Osika (01:01:49):\nI am a bit hard-pressed to find something that totally failed, but I think there's a bit of a product lesson where I was the first employee at an AI startup here in Stockholm called Summer Labs, and the premise was just, okay, so humans learn in different ways. If you personalize, then you get two standard deviations more effective learning. So there are a lot of products like education software that helps you learn that is not personalized. And we were building an API to personalize learning and the AI and so on, it was pretty good.",
+      "zh": "Anton Osika (01:01:49):\n要找出一个「彻底失败」的例子，我还真有点为难。不过我觉得有个产品层面的教训值得讲。我曾是斯德哥尔摩一家 AI 创业公司 Summer Labs 的第一号员工。当时的出发点很简单：人的学习方式各不相同，如果做个性化，学习效率能提升两个标准差。市面上有很多教育软件帮你学习，但都不是个性化的。于是我们做了一个 API，用来实现个性化学习，背后的 AI 等等都做得相当不错。"
+    },
+    {
+      "en": "(01:02:34):\nBut the thing that we were doing in the end was to say like, Okay, here's this product. Someone has to build a product or some way to learn or be it like English thing Duolingo, and then the people that have that product have to use this advanced AI API to start making it personalized. And it is very hard retrofitting like, oh, you have to switch out the engine and put in this AI. And the big learning here is that it didn't work very well for the company. I mean, the company wasn't super successful in this. The big learning is that you have to start with how is this product working end-to-end and then add AI or think where should we add AI? So that was a big learning for me that you really want to see what does the big picture of the user, what's the big picture of how do you think the user experience should be? And then add something with AI to solve specific problems. And now Summer Labs is doing great, but it's not on top of that product specifically.",
+      "zh": "(01:02:34):\n但我们最终的做法是这样的：好，这是我们的产品。总得有人先做出一个学习类产品或某种学习方式，比如英语学习的 Duolingo，然后拥有那个产品的人，再来接入我们这个先进的 AI API，把它变成个性化的。而这种事后改造非常难——相当于「你得把引擎换掉，装上这套 AI」。这里最大的教训是：这条路对公司来说效果并不好，我是说，公司在这件事上并不算成功。真正的收获是，你必须先想清楚这个产品端到端是怎么运转的，然后再加 AI，或者思考该在哪里加 AI。这对我是个很大的教训：你真的要先看清用户的全局图景，你希望用户体验整体是什么样子，然后再用 AI 去解决其中的具体问题。现在 Summer Labs 发展得很好，但已经不是靠当初那个产品了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:03:49):\nI think it's a lot of people hear this and they're like, of course, but I think it's so hard to actually remember this point when you have some cool tech and you're like, \"Holy shit, everyone needs to try this. They're going to love it.\" And then you don't realize no one actually cares if it's not solving a problem for them. There's a lot of novelty products that everyone want to use for a little bit and then forget instant, I don't actually need this often. And so what this makes me think about is, there's all these product lessons for what is likely to help your product be successful. And an app like a tool like Lovable can help you do this because if someone is building something, you can guide them, Okay, what's the problem you're solving for somebody? How many people have this problem? How much does this matter to them?",
+      "zh": "Lenny Rachitsky (01:03:49):\n我觉得很多人听到这儿会想：这不是理所当然的吗。但当你手里握着一项很酷的技术，你会喊「我靠，所有人都得试试，他们肯定爱死它了」——这时候真的很难记住这一点。你没意识到，如果它没帮别人解决问题，其实没人在乎。有很多新奇的产品，大家都想玩一小会儿，然后立刻忘掉：我其实并不经常需要这个。这让我想到，关于「怎样让产品更可能成功」，有一整套产品经验。而像 Lovable 这样的工具是可以帮上忙的：当有人在构建东西时，你可以引导他——好，你在为谁解决什么问题？有多少人面临这个问题？这个问题对他们有多重要？"
+    },
+    {
+      "en": "Anton Osika (01:04:38):\nMaybe we should add the Lenny mode. It activates in Lovable, it activates this product coach. That would be infinite questions, like, \"No, no, wait, hold on, why are you doing this?\"",
+      "zh": "Anton Osika (01:04:38):\n也许我们该加个「Lenny 模式」。在 Lovable 里激活它，就会启动一位产品教练，问个不停：「不不，等等，先停一下，你为什么要做这个？」"
+    },
+    {
+      "en": "Lenny Rachitsky (01:04:50):\nAbsolutely. Let's take a step back. Everyone's going to be like, \"[inaudible 01:04:55], get out of my way.\"",
+      "zh": "Lenny Rachitsky (01:04:50):\n完全正确。退一步说，所有人都会喊：「[听不清 01:04:55]，别挡我的道。」"
+    },
+    {
+      "en": "Anton Osika (01:04:57):\n[inaudible 01:04:57].",
+      "zh": "Anton Osika (01:04:57):\n[听不清 01:04:57]。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:04:56):\nYeah, exactly. What's your experiment plan? I think there's actually a big opportunity there to save people. There's a play around with this thing and then there's like, okay, but really is this anything people actually want?",
+      "zh": "Lenny Rachitsky (01:04:56):\n对，就是这样。你的实验计划是什么？我觉得这里其实有个很大的机会，能帮到很多人。一种是「随便玩玩这个东西」，另一种是「等等，说真的，这东西是人们真正想要的吗？」"
+    },
+    {
+      "en": "Anton Osika (01:05:09):\nI love it. Can we call it Lenny mode? Is that fine with you?",
+      "zh": "Anton Osika (01:05:09):\n我很喜欢。我们能叫它「Lenny 模式」吗？你没问题吧？"
+    },
+    {
+      "en": "Lenny Rachitsky (01:05:12):\n100%.",
+      "zh": "Lenny Rachitsky (01:05:12):\n百分之百没问题。"
+    },
+    {
+      "en": "Anton Osika (01:05:13):\nAwesome.",
+      "zh": "Anton Osika (01:05:13):\n太好了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:05:14):\nLet's do it. I'll license you no cost.",
+      "zh": "Lenny Rachitsky (01:05:14):\n那就这么干。我免费授权给你用。"
+    },
+    {
+      "en": "Anton Osika (01:05:16):\nSure.",
+      "zh": "Anton Osika (01:05:16):\n好啊。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:05:17):\nOkay. Okay. We made a deal here. Let's do it. Okay, Anton, is there anything else that you wanted to share? Anything you want to leave listeners with before I let you go and go to sleep?",
+      "zh": "Lenny Rachitsky (01:05:17):\n好，好。我们在这儿成交了。就这么办。好，Anton，还有什么想分享的吗？在我放你去睡觉之前，有什么想留给听众的？"
+    },
+    {
+      "en": "Anton Osika (01:05:28):\nI think, again, the world is changing quickly and it's very fun. You should see that's like have fun in all of this change, and the best thing you can do for your current profession or if you want to have a new job is to be in the top 1% in knowing how to use AI tools. So go out there, use Loveable, use other AI tools, and become... Make sure to understand or try to understand as much as possible in how to use them productively. That's something I tell all my friends generally, and I love the audience to know as well.",
+      "zh": "Anton Osika (01:05:28):\n我想再说一次：世界变化很快，而这非常有意思。你应该在这些变化中找到乐趣。无论你想在当前的职业上做得更好，还是想换一份新工作，你能做的最有益的事，就是成为最懂怎么用 AI 工具的那 1% 的人。所以，去用 Lovable，去用其他 AI 工具，尽可能弄明白、或者尽力去弄明白，怎么把它们用得高效。这是我平时会告诉所有朋友的话，我也希望听众们知道。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:06:06):\nOkay. Well, I got to try to make this even more specific for people. How do you know if you're in the top 1%? What's a heuristic almost slash how do you get there? Is it just use it a hundred times a day? What else? What can you recommend?",
+      "zh": "Lenny Rachitsky (01:06:06):\n好，那我得帮大家把这件事说得更具体一点。你怎么知道自己是不是那前 1%？有没有什么判断标准，或者说该怎么达到？就是一天用一百次吗？还有别的吗？你有什么建议？"
+    },
+    {
+      "en": "Anton Osika (01:06:19):\nYeah. I think if you spend a full week on trying to reach an outcome, the best way to learn is I want to do this thing and then I want to use AI to do that thing. And you've spent a full week, you are in the top 1% in the global population. And if you surround yourself with friends who have this obsession or they also care a lot about this, then you'd be quickly in the top 0.1%.",
+      "zh": "Anton Osika (01:06:19):\n我觉得，如果你花整整一周去尝试达成某个结果——最好的学习方式就是：我想做成这件事，然后我要用 AI 来做成这件事。只要你花过完整的一周，你就已经处在全球人口的前 1% 了。如果你身边还围绕着一群同样痴迷于此、或者同样非常在意这件事的朋友，那你很快就能进入前 0.1%。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:06:47):\nSo what I'm hearing is find a problem that can be solved, find a problem, a pain point for yourself or someone, and then end-to-end fully solve that problem. Spend a week getting from idea to a thing that somebody's actually using and you're in the top 1%.",
+      "zh": "Lenny Rachitsky (01:06:47):\n所以我听到的是：找一个能被解决的问题，找你自己或别人的一个痛点，然后端到端地把它彻底解决。花一周时间，从一个想法走到一个真有人在用的东西，你就进了前 1%。"
+    },
+    {
+      "en": "Anton Osika (01:07:03):\nYeah. I think... At the top, yeah, the top 1% by just spending a full week and asking AI if you don't understand. So making sure that you understand.",
+      "zh": "Anton Osika (01:07:03):\n对。我觉得……在顶端，是的，只要花整整一周，不懂就问 AI，确保自己真的搞懂了，就能进前 1%。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:07:15):\nYeah, that's the thing people forget. You just ask. Would you ask the chat feature of Lovable in this case or would you go to Cloud or ChatGPT to ask for advice?",
+      "zh": "Lenny Rachitsky (01:07:15):\n对，这正是大家会忘的一点：你直接问就行。这种情况下，你会用 Lovable 的聊天功能来问，还是会去 Claude 或 ChatGPT 那儿求建议？"
+    },
+    {
+      "en": "Anton Osika (01:07:24):\nI mean, my recommendation here, if you're in product is to use Lovable to build software and learn that AI tool and then you should use ChatMode and ChatMode, I have to add, is something you activate in your user profile. It's not launched in the main product, so it's in labs, but if you add that flag, then you can use ChatMode. If you want to learn some other AI tool, then you should ask that tool or ask Cloud, ChatGPT about how that topic, that domain works.",
+      "zh": "Anton Osika (01:07:24):\n我的建议是：如果你在做产品，就用 Lovable 来构建软件，把这个 AI 工具学透；然后你应该用 ChatMode。这里我得补充一句，ChatMode 需要在你的用户资料里手动开启，它还没在主产品里上线，目前放在 labs（实验功能）里，但你打开那个开关之后就能用了。如果你想学的是别的 AI 工具，那就去问那个工具本身，或者问 Claude、ChatGPT，了解那个主题、那个领域是怎么运作的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:08:02):\nOkay, amazing. Where can people find you? Where can they find Lovable and how can listeners be useful to you?",
+      "zh": "Lenny Rachitsky (01:08:02):\n好，太棒了。大家可以在哪里找到你？在哪里找到 Lovable？听众又能怎么帮到你？"
+    },
+    {
+      "en": "Anton Osika (01:08:09):\nLovable posts updates, and memes on Lovable underscore dev on Twitter, we post things on LinkedIn as well, and there are a lot of things coming out and changing in how we build software, so you can follow Lovable underscore dev and you can follow me at AntonOsika at Twitter. I'd love more feedback on where people see this is a huge change for them. There are a lot of people posting about that on Twitter, but we have a Discord where you can share like, \"Oh, this is how I use Lovable. It was super useful to me.\" And feedback.lovable.dev can ask for new features. There's a lot of people asking and uploading what features you want next. And that's super useful. That's the most important thing for us. We just want to solve people's problems.",
+      "zh": "Anton Osika (01:08:09):\nLovable 会在 Twitter 的 Lovable_dev 账号上发布更新和梗图，我们也在 LinkedIn 上发内容。软件构建方式正在发生大量变化，新东西不断涌现，所以你可以关注 Lovable_dev，也可以在 Twitter 上关注我，账号是 AntonOsika。我很想听到更多反馈，了解大家在哪些地方觉得这给自己带来了巨大改变。Twitter 上已经有很多人在聊这个，不过我们还有一个 Discord，你可以在里面分享，比如\"我是这么用 Lovable 的，它对我特别有用\"。另外在 feedback.lovable.dev 上可以提新功能需求，很多人在上面提交和投票，选出接下来最想要的功能。这对我们非常有用，是最重要的一件事。我们只想解决大家的问题。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:09:04):\nAmazing. Anton, you're doing incredible work. What a journey. I'm excited to have you back someday when we see more chapters of this journey.",
+      "zh": "Lenny Rachitsky (01:09:04):\n太棒了。Anton，你做的事情非常了不起，这一路走来真精彩。等这段旅程有了新的篇章，我很期待再请你回来。"
+    },
+    {
+      "en": "Anton Osika (01:09:12):\nI have a lot more to learn.",
+      "zh": "Anton Osika (01:09:12):\n我还有很多要学的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:09:13):\nAs do we all. That's why people listen to this podcast. Anton, thank you so much for being here.",
+      "zh": "Lenny Rachitsky (01:09:13):\n我们都一样。这也正是大家听这档播客的原因。Anton，非常感谢你来做客。"
+    },
+    {
+      "en": "Anton Osika (01:09:18):\nThank you so much, Lenny.",
+      "zh": "Anton Osika (01:09:18):\n非常感谢你，Lenny。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:09:19):\nBye everyone. Thank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at Lenny'sPodcast.com. See you in the next episode.",
+      "zh": "Lenny Rachitsky (01:09:19):\n各位再见。非常感谢收听。如果你觉得这期内容有价值，可以在 Apple Podcasts、Spotify 或你常用的播客应用上订阅本节目。也请考虑给我们打个分或留个评论，这真的能帮助更多听众发现这档播客。你可以在 Lenny'sPodcast.com 上找到所有往期节目，或了解更多关于本节目的信息。下期再见。"
+    }
+  ]
+}

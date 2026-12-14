@@ -1,0 +1,726 @@
+{
+  "id": "lenny-gokul-rajaram",
+  "title": "Gokul Rajaram: Building iconic products at Google, Square & DoorDash",
+  "author": "Gokul Rajaram × Lenny Rachitsky",
+  "org": "硅谷顶级产品导师",
+  "category": "产品战略与思维",
+  "type": "podcast",
+  "url": "https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/gokul-rajaram/transcript.md",
+  "wordCount": 13127,
+  "zhCharCount": 27216,
+  "audioFile": "/data/audio/lenny-gokul-rajaram.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:35:22.298Z",
+  "summaryData": {
+    "title_zh": "Gokul Rajaram：从 Google AdSense 到 Square、DoorDash，如何打造标志性产品与职业跃迁",
+    "one_liner": "顶级产品人的成长不靠线性晋升，而靠好奇心、善意积累与抓住偶然机遇的能力。",
+    "summary": "Gokul Rajaram 是硅谷罕见的「多面手」：在 DoorDash 负责核心产品与业务，同时担任 Coinbase、Pinterest、The Trade Desk 董事，还是几乎出现在每家明星创业公司股东名单上的天使投资人。在这次与 Lenny Rachitsky 的长谈中，他把自己的方法论浓缩为几条反直觉的原则。第一，伟大的职业不是靠把本职工作做好然后等升职，而是靠好奇心与「机缘巧合」——他当年被 Cisco 撤回 offer 才去了 Google，又因为晚上串门发现一群工程师在做「反向搜索」，主动兼职当 PM，三个月后这个项目成了 AdSense。第二，选择公司要看创始人是否真正信仰使命（而非天天谈钱），以及公司能否成为赛道第一；宁做 Google 的 IC PM，也不做 Yahoo 的产品 VP。第三，新人应加入 300–500 人、已实现产品-市场-渠道匹配的中期公司，既有导师带又能练出硬技能。第四，个人品牌必须自己经营：用写作输出非显而易见的洞见，超越雇主身份。对产品、技术与设计从业者而言，这是一份关于「如何选问题、选客户、选公司、选人生杠杆」的实战指南。",
+    "key_points": [
+      "AdSense 的诞生源于一次「夜间串门」：Gokul 本职是做搜索与广告的 syndication，偶然发现 Serge Brin 交给工程师的反向关键词项目缺 PM，主动以业余时间加入，三个月内项目做大后被转为全职——好奇心与对偶然的开放度，比按部就班的晋升更能造就伟大职业。",
+      "选公司的两条硬标准：创始人是否真实地「活出使命」（只谈营收和发财的创始人做不出大公司），以及公司能否成为细分赛道第一。他劝一位高管放弃二三线电商的显赫头衔去 Coinbase，因为「宁做赢家公司的二三号人物，也不做落后者的头号人物」——人才密度、品牌光环与网络效应都会外溢给你。",
+      "职业早期应加入中期公司（约 300–500 人、已过 product-market-channel fit、首款产品接近「防弹」并正向平台演进）：太早缺乏导师与体系化训练，只会疲于救火而练不出深度技能；同时要弄清自己从「为谁解决问题」中获得能量——他始终服务消费者与小商家，而非大企业客户。",
+      "个人品牌要自己掌控：如果 Google 搜你名字第一条是 LinkedIn，说明你做错了；应该出现你写的文章、你的观点。哪怕是支付、风控、加密这样的窄领域，也要持续输出非显而易见的洞见——他举例 25 岁的 Richard Chen 靠区块链写作四年就做成顶级基金 One Confirmation。面试必问题：「你最自豪的成就是什么？」它暴露一个人如何衡量影响力、以及更在意自己还是团队。"
+    ],
+    "quotes": [
+      "伟大的职业不是靠在岗位上做好工作、等着被提拔建起来的。它是靠认识很多优秀的人、做出色的工作，让他们想把你拉进团队，然后等待机缘降临、纵身一跃。",
+      "如果在 Google 上搜你的名字，第一条出来的是你的 LinkedIn 主页，那你大概做错了什么。出来的应该是你写的文章、你发的观点——你必须超越你所供职的公司。"
+    ],
+    "tags": [
+      "产品管理",
+      "职业发展",
+      "硅谷访谈",
+      "招聘与团队",
+      "天使投资"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# Gokul Rajaram on designing your product development process, when and how to hire your first PM, a playbook for hiring leaders, getting ahead in your career, how to get started angel investing, and more",
+      "zh": "# Gokul Rajaram 谈如何设计产品开发流程、何时以及如何招第一位 PM、招聘高管的实战手册、如何在职业上更进一步、如何开始做天使投资，等等"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 访谈逐字稿"
+    },
+    {
+      "en": "Lenny (00:00:00):\nI sometimes wonder how someone like go Gokul Rajaram can exist. He has an intense full-time job at DoorDash where he leads a significant part of the product in business. He also served as a board member at the Trade Desk, Coinbase and Pinterest, all public companies. He's also a prolific investor and seemingly on the cap table. Every successful startup that I come across and at the same time, he's one of the most humble and nicest people you'll ever meet. If you look him up, you'll notice he always just calls himself a startup helper and I know that he makes a lot of time to mentor and help a lot of founders. We cover a lot of ground in our conversation, including picking where to work, how to do product development startups, structuring your product teams, hiring and angel investing. I hope that you enjoy our chat.",
+      "zh": "Lenny (00:00:00):\n我有时会想，像 Gokul Rajaram 这样的人是怎么存在的。他在 DoorDash 有一份强度极高的全职工作，负责产品和业务中相当大的一块。他同时还是 The Trade Desk、Coinbase 和 Pinterest 的董事会成员——这三家都是上市公司。他还是一位极其高产的投资人，我遇到的每一家成功创业公司的股东名单里，似乎都有他的名字。而与此同时，他又是你能遇到的最谦逊、最友善的人之一。如果你去搜他的资料，会发现他始终只称自己为\"创业公司帮手\"（startup helper）。我知道他花了很多时间去指导和帮助大量创始人。我们这次聊的范围很广，包括如何选择去哪儿工作、创业公司怎么做产品开发、如何搭建产品团队的组织架构、招聘，以及天使投资。希望你喜欢我们的这场对话。"
+    },
+    {
+      "en": "(00:00:47):\nThis episode is brought to you by Amplitude. The number one product analytics solution. Amplitude helps product teams, growth teams, marketing and data teams build winning products faster and turn products into revenue. Amplitude has everything you need, including an integrated CDP, self-service analytics, and even an experimentation platform to help you better understand your users, drive conversions and increase engagement, growth and revenue. Amplitude is built for teams that want to learn as fast as they ship and ship as fast as they learn. Get your vanity metrics, rest your data, work smarter and grow your business. With over 1,700 customers like Atlassian, Instacart, and HBO, amplitude is helping companies build better products. Try Amplitude for free. Visit amplitude.com to get started.",
+      "zh": "(00:00:47):\n本期节目由 Amplitude 赞助播出——排名第一的产品分析解决方案。Amplitude 帮助产品团队、增长团队、市场团队和数据团队更快地打造成功产品，并把产品转化为收入。Amplitude 提供你需要的一切，包括集成的 CDP（客户数据平台）、自助式分析，甚至还有一个实验平台，帮你更好地理解用户、提升转化，推动参与度、增长和收入。Amplitude 是为这样一类团队打造的：学习的速度和发布的速度一样快，发布的速度也和学习一样快。告别虚荣指标，信任你的数据，更聪明地工作，把业务做大。Amplitude 拥有超过 1,700 家客户，包括 Atlassian、Instacart 和 HBO，正在帮助这些公司打造更好的产品。免费试用 Amplitude，访问 amplitude.com 即可开始。"
+    },
+    {
+      "en": "(00:01:35):\nThis episode is brought to you by Flat File. Think the last time to imported a spreadsheet. Did it work the first time? Chances are it did not. You probably got some weird error and had to try a bunch of things like removing the blank title rows above your column headers or Googling, \"How to save with UTF eight and coding.\" What even is UTF? Who cares? You're just trying to get your file where it needs to go so you can do your actual job. Your customers are running to the same issues when it matters most, right after signing up for your product.",
+      "zh": "(00:01:35):\n本期节目由 Flatfile 赞助播出。回想一下你上次导入电子表格的经历。一次就成功了吗？大概率没有。你可能碰上了某个莫名其妙的报错，然后不得不试各种办法，比如删掉列标题上方那些空白的标题行，或者去 Google 搜\"如何用 UTF-8 编码保存\"。UTF 到底是个什么东西？谁在乎啊。你只是想把文件放到该放的地方，好去干你真正的活儿。而你的客户在最关键的时刻——刚注册完你的产品之后——正撞上同样的问题。"
+    },
+    {
+      "en": "(00:02:02):\nEnter Flat File. Flat File is the data onboarding platform, built to take the acute pain out of importing customer data into your product so they can see the magic that you promised them. Flat File is SOC Type one and two certified, GDPR compliant and even HIPAA compliant. Ensuring your customers, no matter where in the world they're located, are sharing their data securely in compliance every step of the way. No more emailing files back and forth. No more help articles that just don't land. Just clean data on day one. When it matters most. Get started importing millions of rows of customer data in minutes, at flatfile.com, slash, Lenny.",
+      "zh": "(00:02:02):\nFlatfile 就是为此而生。Flatfile 是一个数据接入（data onboarding）平台，专门用来消除把客户数据导入你产品时那种钻心的痛，让客户能看到你承诺给他们的那个\"魔法时刻\"。Flatfile 已通过 SOC Type 1 和 Type 2 认证，符合 GDPR，甚至符合 HIPAA，确保你的客户无论身处世界哪个角落，在每一步都能安全、合规地共享数据。不用再来回邮件传文件，不用再写那些根本没人看懂的帮助文档。第一天就拿到干净的数据——在最关键的时刻。访问 flatfile.com/Lenny，几分钟内就能开始导入数百万行客户数据。"
+    },
+    {
+      "en": "(00:02:46):\nGokul, thank you so much for doing this. I know that you're an intensely busy human and I really appreciate you being here.",
+      "zh": "(00:02:46):\nGokul，非常感谢你来做这期节目。我知道你是个忙到不行的人，真的很感谢你能来。"
+    },
+    {
+      "en": "Gokul Rajaram (00:02:53):\nThank you Lenny. It's awesome to be here. Thanks for having me.",
+      "zh": "Gokul Rajaram (00:02:53):\n谢谢你，Lenny。能来这儿太好了，感谢邀请。"
+    },
+    {
+      "en": "Lenny (00:02:54):\nIt's absolutely my pleasure. You're on the boards of Coinbase and Pinterest, you're a really big deal at DoorDash. You're even bigger deal at Caviar. You worked at Square, at Facebook, at Google. Plus you're an incredibly prolific investor. I'd probably put you in the top 1% of investors based on what I've seen. And so I'm just curious kind of just to set context, how did you get into tech and product originally? And then just what was your journey like to becoming this luminary of tech?",
+      "zh": "Lenny (00:02:54):\n完全是我的荣幸。你是 Coinbase 和 Pinterest 的董事会成员，在 DoorDash 是重量级人物，在 Caviar 更是重量级。你在 Square、Facebook、Google 都待过。除此之外，你还是一位极其高产的投资人。以我所见，我大概会把你排进投资人的前 1%。所以我很好奇，先交代一下背景：你最初是怎么进入科技行业和产品这一行的？后来又是怎样一路走到今天，成为科技界的这位标杆人物的？"
+    },
+    {
+      "en": "Gokul Rajaram (00:03:24):\nFirst of all, let's not start use the word luminary. I think it's people like Elon and Mark who are luminaries, I think. I've just been lucky to work at good companies and observe the creation and growth of these companies. I'll give you an interesting story. Crazily enough, I joined Google as a PM after I applied to Cisco. This was in 2003, and I wanted to be a hardcore networking product manager in the layer three, layer two of networking. I was like, layer seven software is for wimps. I'm going to go hardcore.",
+      "zh": "Gokul Rajaram (00:03:24):\n首先，咱们别用\"标杆人物\"这个词。我觉得像 Elon 和 Mark 那样的才算标杆人物。我只是运气好，在一些不错的公司工作，见证了这些公司的诞生和成长。给你讲个有意思的故事。说来离谱，我是在申请了思科之后，才以 PM 的身份加入 Google 的。那是 2003 年，我当时想做一名硬核的网络产品经理，做网络的三层、二层。我当时的想法是：七层的软件是给软蛋做的，我要去做硬核的东西。"
+    },
+    {
+      "en": "(00:03:50):\nCisco had a... In 2001, 2002 right after the bust, the first dot com bust. Then Cisco actually rescinded my offer. They made me an offer, they rescinded it, and then basically that's how I ended up at Google. Was my second choice after Cisco. So literally you can see some of these decisions. You're just saved from yourself by [inaudible 00:04:08], and otherwise I would have been in networking, probably. Maybe still at Cisco. But at Google I got put on something called syndication, which is taking Google searches results and ads and then syndicating it to other properties like AOL back in the day, Yahoo, et cetera.",
+      "zh": "(00:03:50):\n思科那边……2001、2002 年，正好是第一轮互联网泡沫破裂之后，思科实际上撤回了我那份 offer。他们给了我 offer，又撤回了，基本上就是这样我才去了 Google——Google 是我在思科之后的第二选择。所以你确实能看到，有些决定，你是被 [听不清 00:04:08] 从自己手里救下来的。否则我大概会一直在网络行业，说不定还在思科。但在 Google，我被分到了一个叫 syndication（联合分发）的项目上，就是把 Google 的搜索结果和广告分发给其他站点，比如当年的 AOL、雅虎等等。"
+    },
+    {
+      "en": "(00:04:21):\nAnd I was working on that product and at about 6:00 PM... We had offices then, back then at Google, 2002, 2003, people would go home and some people would stay back. I'd just walk around and a few doors from me, I basically found a group of engineers in an office and they were working on something. I was like, \"What are you working on? They said, \"Well,\" Serge Brin, the co-founder had given them a project of essentially reversing what Google had done with search. You type in a phrase, set of keywords and then Google identifies the webpages that are most relevant to the set of keywords. So we have an index that matches keywords and webpages, so why don't we extract those keywords for any given webpage and basically see if we can target ads based on that? So that seemed interesting. Google's AdWords product, which was such, ads had just started scaling up and I was like, \"Hey, do you have any PMs working with you?\"",
+      "zh": "(00:04:21):\n我当时在做那个产品。大约晚上六点……那时候我们在 Google 是有办公室的，2002、2003 年那会儿，有人会回家，也有人会留下来。我就四处走走，在离我几个门的地方，发现一间办公室里有一群工程师在捣鼓什么东西。我问：\"你们在做什么？\"他们说，联合创始人 Sergey Brin 给了他们一个项目，本质上是把 Google 在搜索上做的事情反过来。你输入一个短语、一组关键词，Google 找出与这组关键词最相关的网页。也就是说，我们有一个把关键词和网页对应起来的索引，那为什么不能反过来，为任意一个网页提取出关键词，然后看看能不能基于这些关键词投放广告呢？这听起来挺有意思。当时 Google 的 AdWords 产品，也就是广告业务，刚刚开始规模化。我就问：\"嘿，你们有 PM 跟你们一起做吗？\""
+    },
+    {
+      "en": "(00:05:09):\nThey said, no. \"Can I be your PM?\" They said, \"Aren't you working on syndication?\" I said, \"Yeah, but I can do this nights and weekends.\" So I basically became a part-time PM for them and help them talk to customers, even did presentations with them. And while my full-time job was this other thing. And essentially within three months this thing grew big enough and fast enough and became a product that my boss saw this and she moved me over to full-time work on this, and that became Google AdSense. So a lesson for me I realized is that it's very important to do a core job really well at any company, but it's equally important to have curiosity and be open to serendipity. I think Zoom makes it harder, but it's very important to understand what else is going on at the company, what else people are working on, and just keep talking to people and build relationship with the company, because those are what will lead to the next set of opportunities.",
+      "zh": "(00:05:09):\n他们说没有。\"我能当你们的 PM 吗？\"他们说：\"你不是在做 syndication 吗？\"我说：\"是啊，但我可以用晚上和周末做这个。\"于是我基本上成了他们的兼职 PM，帮他们跟客户沟通，甚至跟他们一起去做演示，而我的全职工作还是另外那件事。结果不到三个月，这个东西长得足够大、足够快，成了一个正式产品。我的老板看到之后，把我调过去全职做这件事——它后来就成了 Google AdSense。所以我从中得到的一个教训是：在任何公司，把本职的核心工作做好非常重要，但同样重要的是保持好奇心，对意外的机缘保持开放。我觉得 Zoom 让这件事变难了，但了解公司里还在发生什么、别人还在做什么，非常重要；要不断和人聊，在公司里建立关系，因为这些才会带来下一批机会。"
+    },
+    {
+      "en": "(00:05:57):\nI think many opportunities don't come linearly just working in your job and making sure you get promoted. That's not how I think great careers are built. I think great careers are built by knowing a lot of people doing great work so they know and want you on their teams, and just waiting for serendipity and then seizing it and jumping. Another example is I had advised a company which was acquired by Square, and the fundraiser in Google. And Jack, the CEO of Square, asked the founder who was one of the best product people he knows. My name was mentioned. So then they reached out to me and I would never have really... I mean, informal advising. I didn't have any equity of something in the company. I just helped them out because they reached out to me because it was a former colleague and I said, \"Sure, I'll help you out.\"",
+      "zh": "(00:05:57):\n我觉得很多机会并不是线性地来的——不是你把本职工作做好、确保自己升职就能等到的。我认为伟大的职业生涯不是这么建起来的。我认为伟大的职业生涯是这样建起来的：认识很多人，做出很棒的工作，让他们知道你、想把你拉进自己的团队，然后等待机缘出现，抓住它，跳上去。另一个例子是，我曾给一家公司提供顾问建议，这家公司后来被 Square 收购了，而那位创始人是我在 Google 时的同事。Square 的 CEO Jack 去问这位创始人——他是 Jack 认识的最好的产品人之一——我的名字就被提到了。于是他们联系了我。而我本来根本不会……我是说，那只是非正式的顾问帮忙，我在那家公司没有任何股权之类的东西。我只是帮他们一把，因为他们找上了我，是前同事，我就说：\"行，我帮你。\""
+    },
+    {
+      "en": "(00:06:38):\nAnd then that resulted in him saying good things about me and that led to the inbound from Square. So I think you got to prioritize this stuff. I mean you got to be careful it doesn't take up your life, but I think it's very important to be curious and open to serendipity. I realize in today's world there are lots of crazy serendipity things that happen. If you take inbounds from smart people and you just chat with them and you help them out.",
+      "zh": "(00:06:38):\n结果这就让他在别人面前说了我的好话，进而带来了 Square 主动找上门。所以我觉得你得把这类事情放在优先级上。当然要小心别让它占满你的生活，但我认为保持好奇、对意外的机缘保持开放非常重要。我发现在今天这个世界，只要你愿意接受聪明人主动发来的消息，跟他们聊聊、帮他们一把，就会发生很多奇妙的机缘。"
+    },
+    {
+      "en": "(00:06:58):\nPaying it forward is the other thing, paying it forward. Lenny, you're a great example to this, you pay it forward so much. Your articles, stuff you write, good things happen in ways that you don't even realize. You build up a reservoir of goodwill that comes back to help you in different ways.",
+      "zh": "(00:06:58):\n另一件事是把善意传递下去，把善意传递下去。Lenny，你就是个很好的例子，你在这方面做得特别多。你写的那些文章、那些内容，会以你自己都没意识到的方式带来好事。你会积累起一个善意的蓄水池，它会在不同的时刻回流过来帮到你。"
+    },
+    {
+      "en": "Lenny (00:07:12):\nI love this advice. I don't know if you know this already, but I actually did a TEDx talk once about serendipity. It's called Losing Your Serendipity. It's out there on the internet, in case people want to-",
+      "zh": "Lenny (00:07:12):\n我很喜欢这个建议。不知道你是否已经知道，我其实做过一场关于 serendipity（意外之缘）的 TEDx 演讲，题目叫《Losing Your Serendipity》。网上还能找到，如果有人想——"
+    },
+    {
+      "en": "Gokul Rajaram (00:07:21):\nI'm going to check it out. Wow.",
+      "zh": "Gokul Rajaram (00:07:21):\n我得去看看。哇。"
+    },
+    {
+      "en": "Lenny (00:07:22):\nLong time ago. But I love, love that concept and it's such a good story. Just kind of pulling that thread a little bit, I'm curious, when you're looking for opportunities, would you suggest people focus on things they're excited about and passion that's pulling them in?",
+      "zh": "Lenny (00:07:22):\n很久以前的事了。但我真的特别特别喜欢这个概念，那个故事也很棒。顺着这条线再往下拉一点，我很好奇：在找机会的时候，你会建议大家聚焦在自己真正兴奋、有热情牵引的事情上吗？"
+    },
+    {
+      "en": "(00:07:36):\nOr more, I just think there's a big opportunity and maybe I'm not so excited about doing the work, but I'm just going to follow it because it may lead somewhere. Or some, right in the middle? How do you think about that?",
+      "zh": "(00:07:36):\n还是说，我觉得这里有个大机会，虽然做这件事本身我没那么兴奋，但我还是要跟上去，因为它可能通向某个地方？或者取两者中间？你怎么看这个问题？"
+    },
+    {
+      "en": "Gokul Rajaram (00:07:46):\nI think you got to think about the day to day. In many cases I feel people don't realize whether they're passionate about something or not until they actually start doing the work. I could never ever imagine that I could be passionate about payments ever in a million years, but the environment of the company Square was so infectious and great and the culture was so good that we even made working on payments... And you're serving these small businesses. I always think of, not what you're working on but what problem you're solving. In many cases, I get more energy from the problem I'm solving and who I'm solving it for and I realize that I get much more energy from personally solving problems that affected a small business or basically people or small business that I can relate to. It is harder for me to get energy solving problems of big enterprise and companies.",
+      "zh": "Gokul Rajaram (00:07:46):\n我觉得你得考虑日常每天在做什么。很多时候我感觉，人们其实要等到真正开始动手做，才知道自己对一件事有没有热情。我以前一百万年也想不到自己会对支付产生热情，但 Square 这家公司的氛围太有感染力、太好了，文化也太好了，好到连做支付这件事都变得……而且你服务的是这些小商家。我一直想的不是你在做什么东西，而是你在解决什么问题。很多时候，我的能量更多来自我在解决的问题、以及我为谁解决这个问题。我发现，解决那些影响到小商家、或者说影响到我能共情的普通人和小生意的问题，会让我获得多得多的能量。相比之下，去解决大企业、大公司的问题，我就很难提起劲。"
+    },
+    {
+      "en": "(00:08:28):\nSo I've always somehow ended up working at companies like DoorDash or Square or even Facebook, building ad product for small businesses, Google AdSense for small publishers. And so consumers for small businesses is what I've seen. And so I think it's important to know what kind of problems you get energy from and really think about the problem versus the customer segment. Maybe even more than the problem because I've saw different kinds of problems, but I realize that it's those kinds of customers I enjoy because you can meet them in the day to day. You can see them on the street or you read their articles. A small blogger for example, I remember I used to go to a lot of blog conferences when I was a PM for AdSense. It was great to meet these bloggers. They would be hundreds of thousands of them back then.",
+      "zh": "(00:08:28):\n所以我总是莫名其妙地就去了 DoorDash、Square，甚至 Facebook 这样的公司——为小商家做广告产品，在 Google 做面向小出版者的 AdSense。消费者和小商家，这就是我一路看到的。所以我觉得，重要的是搞清楚哪一类问题能给你能量，要认真去想问题本身，以及客户群体是谁。也许客户群体比问题本身更重要，因为我做过各种各样不同的问题，但我发现真正让我享受的是那一类客户，因为你在日常里就能碰到他们。你能在街上看到他们，或者读到他们写的文章。比如一个小博主。我记得我做 AdSense 的 PM 时，经常去参加各种博客大会。见到这些博主感觉特别好。那时候这样的人有几十万。"
+    },
+    {
+      "en": "(00:09:10):\nIt's probably different, Medium and so on, now, Substack, but back then it was blogger. I think the word doesn't even exist today, but it's amazing to meet them and they literally... Till today I have people emailing me, \"Gokul, I know you right? We used to make a hundred thousand dollars a year based on purely AdSense, and that was our living and that's how we built this other company on that.\" So big companies, you don't ever get to hear something like that. So I got energy from things like that. The other one is founder. I think, Lenny, it's very important if you think... Talking about company, is to have a founder, when you talk to them, you don't get the sense that they're in it for the money. I think it's very important for founders to really live and breathe the mission themselves in an authentic way.",
+      "zh": "(00:09:10):\n现在大概不一样了，变成了 Medium、Substack 之类，但那时候叫 blogger。我觉得这个词今天甚至都不存在了。但见到他们真的很棒，他们真的……直到今天还有人给我发邮件：“Gokul，我认识你吧？我们当年一年纯靠 AdSense 就能挣十万美元，那就是我们的生计，我们也是靠这个才建起了后来那家公司。”在大公司，你永远听不到这样的话。所以我从这类事情里获得能量。另一点是创始人。Lenny，我觉得这非常重要：如果你在考虑一家公司，那么当你和创始人聊的时候，你不应该感觉到他是为了钱在做这件事。我认为创始人自己必须真实地、发自内心地活在那个使命里，这一点非常关键。"
+    },
+    {
+      "en": "(00:09:48):\nAnd if people are smart, and I think you've got to really honestly think if this person is constantly talking about revenue and trying to convince you that you're going to get wealthy or they're going to get... Whatever the case is, that's not the kind of founder that's going build a really large company. And so if you look at everyone, whether it's... You've worked with Brian Chesky, I'm sure he embodies that. Jack at Square, Tony at DoorDash, Larry at Google, all of these folks embody that mission. Mark at Facebook. That they care about winning. They will win and money will come, but it's a side product. It's not the main thing they're aiming for.",
+      "zh": "(00:09:48):\n如果一个人足够聪明，我觉得你就得诚实地判断：这个人是不是老在谈收入，老在试图说服你你会发财、或者他会怎么怎么样……不管具体是哪种情况，这种创始人都不是能建起一家真正大公司的创始人。你看看所有人，无论是……你和 Brian Chesky 共事过，我相信他就是这样的化身。Square 的 Jack、DoorDash 的 Tony、Google 的 Larry，这些人身上都体现着那种使命感。Facebook 的 Mark 也是。他们在意的是赢。他们会赢，钱也会来，但钱是副产品，不是他们真正瞄准的东西。"
+    },
+    {
+      "en": "Lenny (00:10:18):\nThat's a good segue. A question I wanted to talk about is when someone's looking for a company to join, knowing that you've worked at a lot of really successful companies, what else should people look for when they're trying to decide where to go? So what we've talked about so far is, a founder that really wants to win and is really driven, and then a problem that you want to solve? Is there anything else?",
+      "zh": "Lenny (00:10:18):\n这是个很好的过渡。我想问的一个问题是：当一个人在挑要加入的公司时——考虑到你在很多非常成功的公司待过——除了这些，人们在决定去哪儿的时候还该看什么？我们目前聊到的是：一个真心想赢、非常有驱动力的创始人，以及一个你想解决的问题。还有别的吗？"
+    },
+    {
+      "en": "Gokul Rajaram (00:10:35):\nI think those are the two things. One thing to look at, I would say, is that it is important to see if this company can become the number one player in its segment. I'll give you an example. I convinced someone who's going to take a very senior role, let's just say a tier two or tier three e-commerce company, to become a, not... So, basically take one step down at different company, which is at Coinbase, basically. I sat on the board of Coinbase, and I think that person still thanks me because I think they were focused too much on the title, that they were going to be the super senior person at this company on the management team, et cetera. But I said, \"Ultimately you don't realize this, but the value of working at a leader in any space, the quality of talent you work with, the brand, the network effect, so many things accrue to you. I would much rather be the number two or number three person.\"",
+      "zh": "Gokul Rajaram (00:10:35):\n我觉得就是这两件事。另外我会说，有一点值得看：这家公司有没有可能成为它所在细分领域的第一名。举个例子。我曾说服一个准备去接受非常高级别职位的人——就说是一家二线或三线电商公司吧——让他退一步，去另一家公司担任没那么高的职位，那家公司就是 Coinbase。我当时是 Coinbase 的董事会成员。我想那个人至今还在感谢我，因为他们当时太在意头衔了：在那家公司会是超级资深的高管、进管理团队，等等。但我说：“说到底你自己没意识到，在一个领域的领先者那里工作，价值有多大——你共事的人才质量、品牌、网络效应，太多东西会累积到你身上。我宁愿做第二号或第三号人物。”"
+    },
+    {
+      "en": "(00:11:25):\nIf you think of it that way, and the leader in a space, than the top person. Say Google versus Yahoo. I saw even if you're the VP of product at Yahoo or the head of product at Yahoo versus a ICPM at Google, you probably want to be the ICPM at Google. I bet you all day long, all day long. Yahoo is a great company, but Google is just a different caliber and different class. So I think it's very important to try to work at, obviously you don't know who the winner is, but if you think that's that something is a winner in a space, in large space, so many benefits that recruit from working at winners. You get unfair brand halo because you worked at a winner. People attribute a lot of the... \"Oh yeah, you worked at a winner. Hence, you must be a winner.\" Probably not the case, but you can... I'll take it.",
+      "zh": "(00:11:25):\n如果你这么想的话——在一个领域的领先者里当第二三号，也比在别处当头号人物好。比如 Google 对 Yahoo。我见过，就算你是 Yahoo 的产品 VP 或者产品负责人，跟 Google 的一个 IC PM（个人贡献者产品经理）相比，你大概还是应该去 Google 当那个 IC PM。我敢跟你打赌，一天到晚都这么赌，永远这么赌。Yahoo 是家好公司，但 Google 完全是另一个量级、另一个层次。所以我觉得很重要的是尽量去……当然你不知道谁会赢，但如果你判断某家公司会在一个大空间里胜出，那么在赢家那里工作会带来太多好处。你会得到不公平的品牌光环，就因为你在赢家那儿待过。人们会把很多东西归因于此：“哦对，你在一家赢家公司干过，所以你肯定也是个赢家。”事实大概并非如此，但你也可以……这好处我照收。"
+    },
+    {
+      "en": "Lenny (00:12:07):\nSo along those lines and kind of touching on your investor experience, what should folks look for to think about, is this going to be a winner? Or should they maybe join when it's like a series B, series C when it's kind of clear that it's doing well? Do you have any thoughts? Maybe for either a new person joining the workforce, maybe PM, let's say, or even later?",
+      "zh": "Lenny (00:12:07):\n沿着这个思路，也稍微结合一下你做投资的经验：人们该看什么来判断这家公司会不会成为赢家？或者说，是不是应该等到 B 轮、C 轮、形势比较明朗、看得出它跑得不错的时候再加入？你有什么想法吗？无论是刚进入职场的新人，比如说 PM，还是更资深一些的人？"
+    },
+    {
+      "en": "Gokul Rajaram (00:12:25):\nPersonally, I feel like Hunter Walk wrote a very good post on it. He said that people who are joining the workforce new should generally join mid-stage companies because mid-stage companies you get some mentorship and it's not just basically whatever needs to be done and ultimately you don't build any deep skills. So mid-stage company I would define as something that is a multi hundred person company, but not maybe a thousand person company.",
+      "zh": "Gokul Rajaram (00:12:25):\n就我个人而言，我觉得 Hunter Walk 写过一篇很好的文章谈这个。他说，刚进入职场的人一般应该加入中期阶段的公司，因为在中期公司你能得到一些指导，而不是基本上什么活儿都得干、最后什么深度技能也没练出来。所谓中期公司，我会定义为几百人规模、但还没到一千人的公司。"
+    },
+    {
+      "en": "(00:12:46):\nSomewhere from 300 to 500 people that has not just reached product market fit, but product market, channel fit. And the first product ideally is, the current product is on the way to becoming almost bulletproof. It's going to be a very, very strong product. And then it's really a path to becoming a platform beyond a product, where the company's thinking about, \"How do I become a platform?\" They have multiple products that serve the same customer, different problems, and they all complement and interlock with each other.",
+      "zh": "(00:12:46):\n大概三百到五百人之间，不只是刚刚达到 product-market fit（产品市场匹配），而是达到了产品—市场—渠道匹配。而且理想情况下，第一个产品、也就是当前这个产品，正在走向近乎无懈可击的状态，会成为一个非常非常强的产品。接下来它真正走在从产品变成平台的路上，公司在思考“我怎么变成一个平台？”——它有多个产品服务同一批客户、解决不同问题，而这些产品彼此互补、互相咬合。"
+    },
+    {
+      "en": "(00:13:12):\nSo because, looking back on a career, always without really thinking about it, as employee number six, seven or 800 at Google, employee number, few hundreds at Facebook, employee number seven, 800 at Square. DoorDash was slightly later because just through an acquisition. So it was like I think 1,500 or something like all around. But DoorDash also, I think, yeah, but I think that's basically, at least for me, has worked.",
+      "zh": "(00:13:12):\n因为回头看自己的职业生涯，我其实从来没刻意想过这件事：在 Google 是第六、第七或者第八百号员工，在 Facebook 是几百号那一批的员工，在 Square 是第七、八百号员工。DoorDash 稍微晚一点，因为是通过一次收购进去的，所以我想那时候大概有一千五百人左右，总之差不多。但 DoorDash 也是，我觉得，是的——总之至少对我来说，这条路是行得通的。"
+    },
+    {
+      "en": "(00:13:35):\nAnd this is even when I was not a newbie, as I was in my career. So it's really a good spot I feel if you're joining a company. For many reasons.",
+      "zh": "(00:13:35):\n而且这不只是我刚入行时的情况，到了职业生涯后期也一样。所以我觉得，如果你要加入一家公司，这真的是个很好的位置。原因有很多。"
+    },
+    {
+      "en": "Lenny (00:13:43):\nAnd this advice is for, you're saying new people but also maybe people further along in their career?",
+      "zh": "Lenny (00:13:43):\n你说的这个建议，是针对新人，还是也适用于那些已经在职业道路上走了一段的人？"
+    },
+    {
+      "en": "Gokul Rajaram (00:13:48):\nI think unless you know the founders very, very, very well, joining a very early stage company is, especially now for the next one or two years, it's going to be a brutal market out there. So you've got to be really careful. There's going to be the days of raising around, few weeks after raising your prior round, of couple of months without much movement, without much company progress have... Are probably gone for most companies. And we all have seen now companies that have raised round at crazy valuations, deflate or die quickly. And so that's happened very quickly. You might just join and your company could die a week from now. So I think the other one is to really look at the financials and really understand that better.",
+      "zh": "Gokul Rajaram (00:13:48):\n我觉得，除非你对创始人非常非常非常了解，否则加入一家极早期的公司——尤其是接下来这一两年——外面的市场会很残酷。所以你必须格外小心。那种上一轮刚融完、隔几周或者几个月又能融一轮的日子，哪怕公司没什么进展、没什么动静也能融到钱……对大多数公司来说，这种日子大概已经一去不复返了。我们都见过一些公司以疯狂估值融资，然后迅速缩水或者直接死掉。这种事发生得非常快。你可能刚入职，一周之后公司就没了。所以我觉得另一点是，一定要认真看财务数据，把这件事真正搞明白。"
+    },
+    {
+      "en": "Lenny (00:14:29):\nAwesome. That's really helpful advice. You mentioned Brian Armstrong, Brian Chesky and some of the other folks that you have worked with and gotten to know. I'm curious, of the companies you've worked at, say now Coinbase, on the board, Google, Facebook, Square, DoorDash, what are some things that have kind of stuck with you?",
+      "zh": "Lenny (00:14:29):\n太棒了，这些建议真的很有帮助。你提到了 Brian Armstrong、Brian Chesky，还有其他一些你共事过、也熟识的人。我很好奇，在你待过的这些公司里——比如现在担任董事的 Coinbase，还有 Google、Facebook、Square、DoorDash——有哪些东西是一直留在你心里的？"
+    },
+    {
+      "en": "(00:14:46):\nThings you've taken away about how to run a company, build a product? Or anything else that's just taught you a lesson about how to do what you're doing?",
+      "zh": "(00:14:46):\n关于怎么经营一家公司、怎么打造产品，你带走了哪些心得？或者其他任何让你对自己在做的事有所领悟的经验？"
+    },
+    {
+      "en": "Gokul Rajaram (00:14:54):\nOne of the most interesting things I've realized is there are multiple paths to greatness. What I mean by that is if I were to look at one word to describe each of the companies I have actually worked at. Google would be technical. It is very, very technical, technology focused, because Google believe, if you build great technology, they will come. Facebook was very growth focused. Very much, here's a goal, we want to hit 1 billion MAUs, let's work backwards from there. Square was very design focused. Let's build the cleanest minimalistic design, the most well designed product, then good things happen. DoorDash by nature is more operational, probably the right word to use where product and operational intertwined. Uber probably is the same word. So I think there are multiple paths to greatness, but I think the founder and market fit in terms of even the type of company that's needed is very strong.",
+      "zh": "Gokul Rajaram (00:14:54):\n我意识到的最有意思的一点是：通往卓越的路不止一条。我的意思是，如果让我用一个词来形容我实际工作过的每一家公司：Google 会是\"技术\"。它非常非常技术导向，以技术为核心，因为 Google 相信，只要你做出足够好的技术，用户自然会来。Facebook 则极度关注增长。就是那种\"这里有个目标，我们要做到 10 亿 MAU（月活跃用户），然后从这个目标倒推回来\"。Square 非常注重设计。先把最简洁、最极简的设计做出来，做出设计最精良的产品，好事自然会发生。DoorDash 从本质上更偏运营，用\"运营\"这个词可能更准确，产品和运营是交织在一起的。Uber 大概也是同一个词。所以我认为通往卓越有多条路径，但创始人与市场的匹配度——甚至包括这家公司需要成为什么类型的公司——这一点的作用非常强。"
+    },
+    {
+      "en": "(00:15:46):\nIn other words, I think founders have to be authentic to themselves. The other thing I saw is that each founder, whether it's Tony Shoe at DoorDash or Jack, they all had their distinctive styles but they didn't try to change their style. In some ways the company was built almost in their image in some ways and that was fine. I think if you try to build a company that's inauthentic to who you are as a founder, that's not going to work. So ultimately you want to... If Jack tried to build a company that sold enterprise software, I don't think that would've worked. That's not who he is. And so you want a founder and a company culture that are essentially synonymous and founders to be authentic. And I think finally the one other thing that I've seen is, the product itself ideally needs to have some remarkability.",
+      "zh": "(00:15:46):\n换句话说，我觉得创始人必须忠于自己。我看到的另一点是，每一位创始人，无论是 DoorDash 的 Tony Xu（徐迅）还是 Jack，他们都有各自鲜明的风格，但他们并没有试图改变自己的风格。某种意义上，公司几乎是照着他们的样子塑造出来的，而这没问题。我觉得如果你想打造一家与你作为创始人的真实自我不符的公司，那是行不通的。所以归根结底你要……如果 Jack 去做一家卖企业级软件的公司，我不认为那能成。那不是他这个人。所以你希望创始人和公司文化本质上是同义词，希望创始人是真实的。最后我还看到一点：产品本身最好要有某种\"值得被谈论\"的特质。"
+    },
+    {
+      "en": "(00:16:33):\nWhat I mean by that is, it needs to be better than anything else that solves that pain point along a few dimensions that really matter, even if it's worse along other dimensions. So I think every great product, it needs to have a lot of word of mouth. I think especially nowadays, I'm seeing a lot of consumer companies challenged because they relied on Facebook or paid media to drive customer acquisition, and bunch of young companies are coming to me saying, \"What do we do now?\"",
+      "zh": "(00:16:33):\n我的意思是，在几个真正重要的维度上，它必须比市面上其他解决同一痛点的产品更好，哪怕在其他维度上更差也没关系。所以我认为每一个伟大的产品，都需要有很强的口碑传播。尤其是现在，我看到很多消费类公司陷入困境，因为它们依赖 Facebook 或付费媒体来获客，一堆年轻公司跑来问我：\"我们现在该怎么办？\""
+    },
+    {
+      "en": "(00:17:01):\nI'm like, \"Look, the biggest thing you did wrong initially was you didn't pay enough attention to organic growth. Basically, was this product compelling enough that people talk about it and bring other people along? And you completely relied on paid and that's coming back to bite you.\"",
+      "zh": "(00:17:01):\n我会说：\"你看，你最初犯的最大错误，就是没有足够重视自然增长。核心问题是：这个产品是否足够有吸引力，让人们愿意谈论它、把别人也带进来？而你完全依赖付费投放，现在这笔账回来找你了。\""
+    },
+    {
+      "en": "(00:17:16):\nSo a good metric is that 40 to 50% of your new customers should ideally come from organic channels and 50% from paid. If 90% come from paid, that means at some point that the music is going to stop.",
+      "zh": "(00:17:16):\n所以一个好的衡量标准是：理想情况下，你的新客户中应该有 40% 到 50% 来自自然渠道，50% 来自付费渠道。如果 90% 都来自付费，那意味着音乐总有停下来的一刻。"
+    },
+    {
+      "en": "Lenny (00:17:27):\nUnless you've got some magical insight or someone that's just killing it.",
+      "zh": "Lenny (00:17:27):\n除非你有什么神奇的洞察，或者有个人在这件事上做得极其出色。"
+    },
+    {
+      "en": "Gokul Rajaram (00:17:31):\nA growth pack, right? Everyone's looking at this growth tag, but there is no... There's nothing like the silver growth tag bullet.",
+      "zh": "Gokul Rajaram (00:17:31):\n一个增长团队，对吧？所有人都在盯着这个增长团队，但根本没有……根本不存在什么增长的银弹。"
+    },
+    {
+      "en": "Lenny (00:17:37):\nIt's interesting, there are a couple companies I'm an investor in that are actually still working really well through paid. And so it's definitely possible but incredibly hard.",
+      "zh": "Lenny (00:17:37):\n有意思的是，我投的几家公司，靠付费投放其实到现在依然跑得非常好。所以这确实是可能的，只是极其困难。"
+    },
+    {
+      "en": "Gokul Rajaram (00:17:45):\nYeah, those are exceptions that prove the rule.",
+      "zh": "Gokul Rajaram (00:17:45):\n是的，那些恰恰是印证规律的例外。"
+    },
+    {
+      "en": "Lenny (00:17:48):\nWhat I think of when you talk about this is that something Seth Godin shared a while ago that I always come back to you, this idea that your product has to be remarkable where people want to remark on it, for it to have a chance, especially in consumer, because that's how things start to grow. People just can't help but talk about it.",
+      "zh": "Lenny (00:17:48):\n你说到这个，我想到 Seth Godin 之前分享过的一个观点，我总是会反复回到它：你的产品必须是\"remarkable\"的——值得被 remark（评论、谈论）的，这样它才有机会，尤其是在消费领域，因为增长就是这么起来的。人们忍不住要去谈论它。"
+    },
+    {
+      "en": "Gokul Rajaram (00:18:04):\nExactly. Very well said.",
+      "zh": "Gokul Rajaram (00:18:04):\n完全正确。说得非常好。"
+    },
+    {
+      "en": "Lenny (00:18:06):\nEasier said than done. Okay, so getting a little tactical. I'm curious to get your take on just the product development process at companies. How do you think about founders setting up a product development process? What do you recommend usually? And then maybe further down the line, when they get to like 25 people, maybe 50 people, how do you advise founders think about their product development process in the early stages and then as they evolve?",
+      "zh": "Lenny (00:18:06):\n说起来容易做起来难。好，我们聊点更具体的。我很想听听你对公司内部产品开发流程的看法。你觉得创始人应该怎么搭建产品开发流程？你通常会给出什么建议？再往后一点，等公司到了 25 人、也许 50 人的规模，你会建议创始人怎么思考早期阶段以及后续演进中的产品开发流程？"
+    },
+    {
+      "en": "Gokul Rajaram (00:18:30):\nI think first of all, the planning period is different at the very early stage. At the very early stage, it needs to be a weekly plan, where while as you grow the granularity, you still need weekly plans, but you also need quarterly plans that wrap around that. You start with quarterly goals. In fact, I was talking to a series A company and they were just starting the first several quarterly plan. They just did series A round, so they need to plan at a quarterly level and then it translates back into the weekly level. When you're very young, you're literally going week to week. And then once you become much bigger, you get to annual planning, which then leads to quarterly goals and so on. So the granularity is different. The second thing is the tools you actually use. I think initially you just have a very simple spreadsheet.",
+      "zh": "Gokul Rajaram (00:18:30):\n我觉得首先，规划的周期在极早期是不一样的。在非常早期，你需要的是周计划；随着规模变大，颗粒度会变——你仍然需要周计划，但还需要在外面套一层季度计划。你从季度目标开始。事实上，我最近和一家 A 轮公司聊，他们刚开始做第一份季度规划。他们刚完成 A 轮融资，所以需要在季度层面做规划，然后再拆解回周层面。公司很小的时候，你真的就是一周接一周地往前推。等到规模大得多之后，你会做年度规划，再由此导出季度目标，以此类推。所以颗粒度是不同的。第二点是你实际使用的工具。我觉得一开始，一张很简单的表格就够了。"
+    },
+    {
+      "en": "(00:19:13):\nI am a big believer that you can have all these fancy project management tools. Whenever I've been a leader in a product team, I've never imposed a certain tool because I feel different PMs and teams find the right tool for them. It's about keeping it super simple. If you have too many complex tools, people don't know how to use them. Engineering teams typically use something like Jira, and as a product person you don't want another complex tool for them to use to figure out things. So a simple spreadsheet, and your founder that you update with things to do and people who are going to do it. And then that's basically it. I think as you grow, you start wanting to write a little bit more surviving, the first thing you start doing. And then as a very young company, you don't have a separate product strategy from a company strategy.",
+      "zh": "(00:19:13):\n我一直坚信，市面上那些花哨的项目管理工具你都可以有。但每当我带产品团队时，我从不强制规定用某个工具，因为我觉得不同的 PM 和团队会找到适合自己的工具。关键是保持极度简单。如果工具太多太复杂，大家根本不知道怎么用。工程团队通常用 Jira 之类的东西，作为产品负责人，你不会希望再给他们加一个复杂工具让他们去琢磨。所以就一张简单的表格，你和创始人一起更新，写清楚要做的事和负责的人。基本上就这样。我觉得随着公司成长，你会开始想多写一点东西，这是你最先开始做的事。而在一家非常年轻的公司里，产品战略和公司战略是不分开的。"
+    },
+    {
+      "en": "(00:19:55):\nThe product and company strategy are the same. As you start growing, you have a go-to market strategy, product strategy, et cetera, et cetera. So you start more clearly separating out the company strategy from the product strategy. The first thing you start seeing is when a product manager joins... So I think of course what happens is that the 25 person status, you have a PM who sometimes joins the company. I think the right time for PMs to join the company is about eight to 10 engineers or so. Anywhere between five and 10. But 10 engineers is... Unless the founder themselves wants to be the PM, but that's when you start seeing a professional PM join and the PM typically wants to clearly articulate. Good PMs want to articulate what the product strategy is based on company strategy. So you start seeing the emergence of a separate product strategy doc that is written at the 20, 23 person stage, and the product strategy then makes choices. What customers are we serving? More clearly articulates what have been implicit hopefully earlier.",
+      "zh": "(00:19:55):\n产品战略和公司战略是同一回事。随着公司成长，你会有 go-to-market（市场进入）战略、产品战略等等。于是你开始更清晰地把公司战略和产品战略区分开。你最先看到的变化，是有产品经理加入的时候……当然，实际情况是，到了 25 人左右的阶段，公司里有时会有 PM 加入。我认为 PM 加入公司的合适时机，大概是公司有八到十名工程师的时候，五到十名之间都行。但到十名工程师时……除非创始人自己想当 PM，否则那就是你开始看到专业 PM 加入的时候，而 PM 通常希望把战略讲清楚。好的 PM 希望基于公司战略阐明产品战略是什么。所以你会看到，在 20 到 23 人的阶段，开始出现一份独立的产品战略文档，而产品战略接着就要做取舍：我们服务哪些客户？把此前但愿已经是隐含共识的东西，更清晰地表达出来。"
+    },
+    {
+      "en": "(00:20:51):\nAnd then that guides product development. And then I think when you get really large, you have essentially multiple interlocking products that there are multiple product strategy docs. And then you get into more cross functional strategy docs, into product strategy doc, et cetera. But I think at the very core of it, there are two things. One, the team still needs to meet on a daily basis. There is a standup cadence, and that atomic team of six, seven people, which is engineers, product person, designer, hopefully an analyst, they are the product development team. And they still review the tasks on a weekly basis, but where it emanates from when you're young, it doesn't have any roots. It's literally, they're just living and dying on a week by week basis, trying different things till they get product market fit.",
+      "zh": "(00:20:51)：\n然后由它来指导产品开发。再往后，等公司规模真的很大了，你手上其实是多个相互咬合的产品，就会有多份产品战略文档。接着还会出现更多跨职能的战略文档、产品战略文档等等。但我觉得最核心的还是两件事。第一，团队仍然需要每天碰头，要有站会的节奏；那个六七人的原子团队——工程师、产品负责人、设计师，最好再加一位分析师——他们就是产品开发团队。他们依然每周复盘任务清单。区别在于任务的来源：公司还小的时候，这些任务没有任何根基，说白了就是一周一周地生死挣扎，不断尝试各种东西，直到找到 PMF（product-market fit，产品市场契合）。"
+    },
+    {
+      "en": "(00:21:38):\nAs you go bigger and you have product market fit, you start building plans around that. And these iterations, these sprints then emanate working back from the goals that you set on a quarterly basis.",
+      "zh": "(00:21:38)：\n等规模变大、有了 PMF 之后，你就开始围绕它制定计划。这时每一轮迭代、每一个 sprint，都是从你按季度设定的目标倒推出来的。"
+    },
+    {
+      "en": "Lenny (00:21:49):\nWow. So much good advice. There's a couple things I want to follow up on there. What are some common pitfalls you've seen in startups trying to set up product development processes or the way they build product? What do you find are some of the more common mistakes that founders make? That early teams make?",
+      "zh": "Lenny (00:21:49)：\n哇，太多好建议了。有几点我想追问一下。在创业公司搭建产品开发流程、或者说搭建做产品的方式时，你见过哪些常见的坑？你觉得创始人、早期团队最容易犯的错误有哪些？"
+    },
+    {
+      "en": "Gokul Rajaram (00:22:04):\nThe biggest one I think is, the founder becomes too tactical and disempowers their team. I think the founder thinks they know what customers want. I think they don't empower their teams enough and they basically just tell the engineers what to build. And I think that leads to teams that are basically tactically just shaping feature after feature without truly solving problems. And I think that then creeps into when you hire a PM, they see this is how the company's working and they then also start working the same way. I think the best founders early on trust their engineering teams and product development teams to solve problems and more clearly present a problem to them and help them. And this is true for PMs also. They help them brainstorm solutions and try to work with the team to understand why we chose a certain solution versus another solution. And then the team feels empowered to go build it versus it dictating them.",
+      "zh": "Gokul Rajaram (00:22:04)：\n我觉得最大的一个问题是，创始人变得过于战术化，把团队的能动性给剥夺了。创始人觉得自己知道客户想要什么，没有充分授权给团队，基本上就是直接告诉工程师做什么。结果团队就只是在战术层面一个功能接一个功能地往外堆，并没有真正解决问题。而且这种作风还会蔓延：等你招来一位 PM，他看到公司是这么运转的，也就照着同样的方式干活。我认为最好的创始人在早期会信任自己的工程团队和产品开发团队去解决问题，把问题更清晰地摆到他们面前，并给予帮助。这一点对 PM 同样适用：帮他们一起头脑风暴解决方案，和团队一起搞清楚我们为什么选这个方案而不是另一个。这样团队才会觉得自己有权去做这件事，而不是被上面指挥着做。"
+    },
+    {
+      "en": "(00:23:00):\nWhy should we build an iOS app, while the actual problem to solve is we want to increase the percentage of people using a service to five times a week versus two times a week. And building an iOS app is one tactic, but there are many other tactics. Which is improving our web experience, et cetera. So decision making and transparency of decisions around how products change customer behavior is probably the... And that leads to the culture of what is called a feature factory, where product teams basically are very proud of shaping feature after feature without truly knowing how much impact the feature has. If a feature is shipped, but it doesn't change customer behavior at all, is it really a feature or no? It's like a tree falling in the forest.",
+      "zh": "(00:23:00)：\n比如，我们为什么要做一个 iOS App？真正要解决的问题是，把每周使用服务两次的人变成每周五次，也就是提高高频使用者的比例。做 iOS App 只是其中一种手段，还有很多别的手段，比如改善网页端体验等等。所以，围绕\"产品如何改变用户行为\"的决策过程以及决策透明度，大概就是……缺乏这些，就会催生所谓的\"功能工厂\"（feature factory）文化：产品团队特别自豪于一个接一个地交付功能，却根本不知道这些功能到底带来了多大影响。如果一个功能上线了，却完全没有改变用户行为，那它还算得上是一个功能吗？这就像森林里倒下的一棵树（没人听见，等于没发生）。"
+    },
+    {
+      "en": "Lenny (00:23:41):\nOh my god, I love that. And I've definitely seen these teams that you're talking about and that only becomes worse once they hire a PM. I like your rule of thumb of hiring a PM when you've gotten eight to 10 engineers. What points to it's time to hire a PM, other than that? Is there other things you've seen of just like, \"Oh my god, this team really needs a PM,\" or they should wait longer? What have you seen there?",
+      "zh": "Lenny (00:23:41)：\n天哪，我太喜欢这个说法了。你说的这种团队我确实见过，而且一旦招了 PM，情况只会更糟。我很认同你的经验法则：等有八到十名工程师时再招 PM。除此之外，还有哪些信号说明该招 PM 了？有没有别的什么情况让你觉得\"天哪，这个团队真的需要一个 PM\"，或者反过来，应该再等等？这方面你观察到什么？"
+    },
+    {
+      "en": "Gokul Rajaram (00:24:04):\nI always feel that you should hire to solve a problem you're facing. You should never hire... Or you feel you're going to face. But especially I think just over-hiring, especially... You want to be efficient and smaller teams are always good. Smaller companies are always good, part of the problem. So there are many teams. First of all, the question is if the founder is able to play the role, someone needs to play the role of a product manager. If the founder is able to and willing to play the role of product manager. The problem is with eight to 10 engineers, if the founder is doing other things besides playing the role of a product manager, then the eight to 10 person engineering team is not being cared for and fed.",
+      "zh": "Gokul Rajaram (00:24:04)：\n我一直认为，招人应该是为了解决你正在面临的问题，或者你预感即将面临的问题，绝不该为了招人而招人。尤其要避免过度招聘……你要讲效率，团队小一点总是好事，公司小一点也总是好事，这本身就是问题的一部分。所以很多团队……首先，问题在于创始人能不能担起这个角色——总得有人来扮演产品经理的角色。如果创始人既有能力也愿意扮演产品经理，那没问题。但问题是，当你有八到十名工程师时，如果创始人除了当产品经理还在忙别的事，那这支八到十人的工程团队就没人照料、没人喂养了。"
+    },
+    {
+      "en": "(00:24:39):\nEngineers are by far the most expensive resources in the company. By far, right? I mean if you look at the composition of engineers versus... And PMs versus any other function, it's two to three, equity, cash, everything.",
+      "zh": "(00:24:39)：\n工程师是公司里最昂贵的资源，远远最贵，对吧？我是说，如果你看看工程师和……以及 PM 和其他任何职能的成本构成对比，股权、现金，什么都算上，是两到三倍。"
+    },
+    {
+      "en": "(00:24:52):\nAnd if you think of it that way, then if you're not caring and feeding and not leveraging this amazing most expensive resource, well, that's a crime. That's a crime. In some ways you got to think about yourself. Am I, as the founder, is this 10 person team or 8 person team being leveraged? Are they solving the right problems? Do they know how to brainstorm? Do they know how to solve problems? Do I have the bandwidth to sit with them and present the right problems, talk to customers, figure out the right sequencing, the right prioritization of problems to work on, et cetera?",
+      "zh": "(00:24:52)：\n如果这么想，那你不去照料、喂养这支队伍，不去充分发挥这笔最昂贵、最宝贵的资源，那就是犯罪，就是犯罪。某种意义上你得反躬自问：作为创始人，我有没有把这支十人或八人的团队用好？他们在解决正确的问题吗？他们知道怎么做头脑风暴吗？他们知道怎么解决问题吗？我有没有精力坐下来跟他们一起，把正确的问题摆出来，去跟客户聊，理清正确的推进顺序、问题的优先级等等？"
+    },
+    {
+      "en": "(00:25:25):\nAnd if you're not able to do that, you've got to have someone who can do that full time. And it might be someone from the team. I mean there are two... We can talk about how to hire your first PM and there are many, many-",
+      "zh": "(00:25:25)：\n如果你做不到这些，就必须找一个能全职做这件事的人。这个人也可能来自团队内部。我是说有两种……我们可以聊聊怎么招你的第一位 PM，有很多很多——"
+    },
+    {
+      "en": "Lenny (00:25:36):\nYeah, let's do it. I definitely wanted to ask that. I know you wrote a great post about this, just how to actually hire your great PM and you have a strong opinion about that.",
+      "zh": "Lenny (00:25:36)：\n好啊，就聊这个。我本来就想问。我知道你写过一篇很棒的文章，讲怎么招到优秀的 PM，而且你对此有很鲜明的观点。"
+    },
+    {
+      "en": "Gokul Rajaram (00:25:43):\nYeah, I have a strong opinion and it might be just based on every single company I've been at. The first PM at every company has been someone who's either been an analyst or an engineer or a designer who's worked there already and they just move from their role to being a PM. Why? Because many cases, the role of the PM is actually to be the liaison between the founder, founders and the engineering team. And so it needs to be someone that the founders trust and the engineering team trusts and also they know how the founders and the engineering team work.",
+      "zh": "Gokul Rajaram (00:25:43)：\n是的，我观点很鲜明，而且这可能就是基于我待过的每一家公司的经验。我待过的每家公司，第一位 PM 都是原本就在公司里的分析师、工程师或设计师，直接从原来的岗位转成 PM。为什么？因为很多时候，PM 的角色其实就是创始人和工程团队之间的联络人。所以这个人必须既得到创始人的信任，也得到工程团队的信任，同时还了解创始人和工程团队各自是怎么工作的。"
+    },
+    {
+      "en": "(00:26:16):\nAnd many times if you bring a PM from the outside with a completely different process, many times the organ can be rejected by the body. And so they may not be the best PM you could get in terms of just functional skills, but they would be the best PM from a cultural assimilation. And getting the engineers just to understand the value of a PM and getting the founders to be comfortable, slowly being more hands off. Was it true of Airbnb, also? Was Joe not the first PM?",
+      "zh": "(00:26:16)：\n很多时候，如果你从外面招一个 PM，带来一套完全不同的流程，往往会出现器官被身体排异的情况。所以从纯职能技能来看，他们未必是你能找到的最好的 PM，但从文化融入的角度看，他们是最合适的人选：能让工程师逐渐理解 PM 的价值，也能让创始人慢慢放心地放手。Airbnb 也是这样吗？Joe 不就是他们的第一位 PM 吗？"
+    },
+    {
+      "en": "Lenny (00:26:46):\nHe was. And he was actually an engineer when he joined, so that's exactly how you describe. So say that you hire, or you transition someone from PM into their... Being the first PM. What are some signs that maybe they're not doing too well and things aren't going well and maybe you should go in a different direction?",
+      "zh": "Lenny (00:26:46)：\n是的。而且他加入时其实是工程师，跟你描述的一模一样。那么假设你招了一个人，或者把某个内部的人转岗成了第一位 PM，有哪些迹象说明他可能做得不太好、事情进展不顺，也许该换个方向？"
+    },
+    {
+      "en": "Gokul Rajaram (00:27:03):\nI think the biggest one is I always feel with PMs it's actually two or three things you can look at. One is, you can actually just ask the engineers themselves. Engineers are fairly blunt. And when I manage PMs, I've seen that they always tell me... Engineering managers in particular, they're very, very quick to tell you, \"Look, this person is not working, they're not being effective.\"",
+      "zh": "Gokul Rajaram (00:27:03)：\n我觉得最主要的一点是——对 PM，我一直认为有两三个可以观察的地方。第一，你完全可以直接去问工程师。工程师说话相当直白。我管理 PM 的时候发现，他们总会告诉我……尤其是工程经理，他们会非常快地告诉你：\"听着，这个人不行，他没起作用。\""
+    },
+    {
+      "en": "(00:27:27):\nWhat value are they adding? And I think just number one thing you have to do is you have to, just because you hire a PM doesn't... You can't abdicate that responsibility of understanding how the team is doing. It's not gone. You've got to talk to the engineers and designers constantly to see, is the product manager adding value? Second, if you see the PM, the newly anointed PM still get too much into the how to build the product, which is really the domain of the engineers and designers.",
+      "zh": "(00:27:27)：\n他到底带来了什么价值？所以我认为你要做的第一件事就是：不能因为招了 PM，就把\"了解团队状态\"这份责任撂下。这份责任并没有消失。你必须持续跟工程师和设计师聊，看看这位产品经理到底有没有创造价值。第二，如果你发现这位新上任的 PM 还是过多地插手\"产品该怎么造\"——而那本该是工程师和设计师的领域。"
+    },
+    {
+      "en": "(00:27:53):\nSee? That's the other failure case where you've got to... And this is something through coaching comes. Obviously they just were an engineer or designer two weeks ago and now they are a PM. There's a immediate impulse to start going back into their comfort zone. And the key is to really push them to go more strongly biased towards customers and push them more towards talking to customers, understanding customer problems. And I think every PM, we all know this, all of us as PMs, there was no class to be a PM. So there are some people who joined APM programs directly out of school, but most of us are engineers, marketers, analysts, designers. And we became PMs after that. So we all come with inherent biases and ways of doing things and it's only a function of how long it takes us to shed... Or at least to not be that persona, but to actually take on a PM persona.",
+      "zh": "(00:27:53):\n看到了吧？这就是另一种失败情形，你得……这需要靠辅导来解决。显然，他们两周前还是工程师或设计师，现在成了 PM，会本能地想退回自己的舒适区。关键是推着他们更强烈地偏向客户，多去和客户聊、理解客户的问题。我觉得每个 PM——我们做 PM 的都清楚这一点——从来没有一门课教你怎么当 PM。有些人是一毕业就进了 APM（助理产品经理）项目，但我们大多数人原本是工程师、市场营销、分析师、设计师，后来才转做 PM。所以我们都带着固有的偏好和做事方式，区别只在于要花多久才能摆脱它们……或者至少不再以那个身份行事，而是真正切换到 PM 的角色。"
+    },
+    {
+      "en": "(00:28:45):\nAnd so I personally believe in the growth mindset a lot. The reason that hopefully this person was chosen to be the PM is the founder saw that this person has the characteristics, traits, which is curiosity, the customer centricity, communication skills, being able to facilitate discussion, all of those things that a PM should have. Problem solving skills. And so hopefully those are things they didn't just pick a random engineer out of the 10, but they picked the right engineer, the right designer. And I think if you do that and you surround them with some good mentors, I think in six months they'll make good PMs.",
+      "zh": "(00:28:45):\n所以我个人非常相信成长型思维。之所以选这个人来当 PM，理想情况下是因为创始人看到了他身上具备那些特质：好奇心、以客户为中心、沟通能力、能推动讨论展开，以及解决问题的能力——这些都是 PM 应该有的。希望他们不是从十个工程师里随便挑一个，而是挑对了那个工程师、那个设计师。我觉得只要做到这一点，再给他们配几位好的导师，六个月后他们就能成为不错的 PM。"
+    },
+    {
+      "en": "Lenny (00:29:21):\nI love that. Maybe just try randomly. You never know.",
+      "zh": "Lenny (00:29:21):\n我喜欢这个思路。也许就随机试试呗，说不定就成了。"
+    },
+    {
+      "en": "Gokul Rajaram (00:29:21):\nGood work.",
+      "zh": "Gokul Rajaram (00:29:21):\n干得漂亮。"
+    },
+    {
+      "en": "Lenny (00:29:25):\nJust to close the loop on the idea of when it's time to hire a PM, somebody may be listening to this and feeling like, \"Oh, we got to get a PM in ASAP.\" What are some signs or reasons to wait a little bit longer before you hire your first PM?",
+      "zh": "Lenny (00:29:25):\n把\"什么时候该招 PM\"这个话题收个尾。可能有人听到这儿会觉得：\"哎呀，我们得赶紧招个 PM。\"那有哪些信号或理由，说明你可以再等一等，别急着招第一位 PM？"
+    },
+    {
+      "en": "Gokul Rajaram (00:29:39):\nIf everything is going well? In other words, if your product team is clicking, if they're empowered and if you feel that they can take problems that you're giving them, not just tactics, but they're able to take a problem. Hey, we need to improve new user acquisition and the product team, the whatever, your product development team, which is just engineers able to take that and essentially act on it and suggest three different ways to improve user acquisition.",
+      "zh": "Gokul Rajaram (00:29:39):\n如果一切运转良好呢？换句话说，如果你的产品团队配合默契、有充分的授权，而且你觉得他们能接住你抛出的问题——不只是具体战术，而是一个完整的问题。比如\"我们需要提升新用户获取\"，你的产品团队，或者说产品开发团队（哪怕只有工程师），能接下这个问题并真正行动起来，提出三种不同的提升用户获取的方案。"
+    },
+    {
+      "en": "(00:30:04):\nFor example, choose the one that has the best ROI, how you measure it, and then execute on that and then run a test to say, \"Look, it did improve user acquisition?\" That's a well defined product team. So I think you need an empowered product team that takes ownership and can take a problem, figure out all the options to solve the problem and then prioritize them. And so if you feel that's happening, you don't need a PM. But I've seen that it's hard as engineering teams grow. To engineers, I think they do need that partner. They really that partner to help facilitate that for the most part.",
+      "zh": "(00:30:04):\n举个例子，选出 ROI 最高的那个方案，定好衡量方式，然后执行，再跑个测试验证：\"看，用户获取确实提升了吗？\"这就是一个定义清晰、运转良好的产品团队。所以我认为你需要的是一个有授权、有主人翁意识的产品团队，能接住问题、找出所有可能的解法，再排优先级。如果你觉得这些已经在发生了，那你就不需要 PM。但我也看到，随着工程团队变大，这件事会越来越难。对工程师来说，我觉得他们确实需要一个搭档，多数情况下真的需要有人来帮他们把这些事推动起来。"
+    },
+    {
+      "en": "Lenny (00:30:39):\nThat's awesome advice. And yeah, I think that's going to be-",
+      "zh": "Lenny (00:30:39):\n这建议太棒了。而且是的，我觉得这会——"
+    },
+    {
+      "en": "Gokul Rajaram (00:30:42):\nI think infrastructure is a great example. I think Stripe for example, is famous for not hiring PMs because I think when your audience is developers, they know their audience really well. And so I think many dev ops and developer facing companies, they don't have that many PMs. The PM to engineering ratio is very small. Even in Stripe today I bet it's much smaller than other companies. So those are exceptions that engineers truly understand the domain better. So the machine learning companies, infrastructure companies generally I think need fewer PMs. And this is true for any consumer product company. I bet Airbnb's infrastructure team had zero PMs, or very few PMs because they are serving other engineers. So I think those products, I think you need much fewer PMs than consumer facing products.",
+      "zh": "Gokul Rajaram (00:30:42):\n我觉得基础设施是个很好的例子。比如 Stripe，就以不招 PM 出名，因为当你的用户是开发者时，工程师本身就非常了解自己的用户。所以很多 DevOps 和面向开发者的公司，PM 都不多，PM 与工程师的比例很低。我敢说即便是今天的 Stripe，这个比例也远低于其他公司。这些就是例外情况——工程师对领域的理解确实更深。所以机器学习公司、基础设施公司，通常需要的 PM 更少。这一点在任何消费级产品公司身上也成立。我敢打赌 Airbnb 的基础设施团队要么一个 PM 都没有，要么极少，因为他们服务的是其他工程师。所以这类产品需要的 PM，比面向消费者的产品要少得多。"
+    },
+    {
+      "en": "Lenny (00:31:27):\nThis episode is brought to you by Productboard. Product leaders trust Productboard to help their teams build product that matter. From startups to industry titans, over 6,000 companies rely on Productboard to get the right products to market faster, including companies like Zoom, Volkswagen, UI Path and Vanguard. Productboard can help you create a scalable, transparent and standardized process so your PMs understand what their customers really need and then prioritize the right features to build next.",
+      "zh": "Lenny (00:31:27):\n本期节目由 Productboard 赞助。产品负责人信赖 Productboard，用它帮助团队打造真正重要的产品。从初创公司到行业巨头，超过 6,000 家公司依靠 Productboard 更快地把对的产品推向市场，其中包括 Zoom、大众汽车（Volkswagen）、UiPath 和 Vanguard。Productboard 能帮你建立一套可扩展、透明、标准化的流程，让 PM 真正理解客户需要什么，进而排出接下来该做哪些功能的优先级。"
+    },
+    {
+      "en": "(00:31:56):\nStakeholders feel the love too with an easy to view roadmap that automatically updates so everyone knows what you're building and why. Make data driven product decisions that result in higher revenue and user adoption and empower your product teams to create delightful customer experiences. Visit Productboard dot com to learn more.",
+      "zh": "(00:31:56):\n利益相关方也能感受到这份贴心：路线图一目了然、自动更新，所有人都清楚你在做什么、为什么做。用数据驱动产品决策，带来更高的营收和用户采用率，让你的产品团队有能力创造令人愉悦的客户体验。访问 Productboard.com 了解更多。"
+    },
+    {
+      "en": "(00:32:15):\nYeah, I have a post where I have a whole table of how long companies waited before they got their first PM. I think Snapchat had like 200 people also, but I think it's because their designers basically played the role of a PM.",
+      "zh": "(00:32:15):\n对了，我写过一篇文章，里面有一整张表，列出各家公司在招第一位 PM 之前等了多久。我记得 Snapchat 好像也是到了两百人左右，但我觉得那是因为他们的设计师基本上承担了 PM 的角色。"
+    },
+    {
+      "en": "Gokul Rajaram (00:32:27):\nThere we go, that's right. The designers played the role of the PM.",
+      "zh": "Gokul Rajaram (00:32:27):\n这就对了，没错。设计师承担了 PM 的角色。"
+    },
+    {
+      "en": "Lenny (00:32:30):\nSomebody's got to be doing the job, right? Hopefully they enjoy it, sometimes they don't.",
+      "zh": "Lenny (00:32:30):\n总得有人干这活儿，对吧？但愿他们乐在其中，有时候也未必。"
+    },
+    {
+      "en": "Gokul Rajaram (00:32:35):\nThat's right.",
+      "zh": "Gokul Rajaram (00:32:35):\n没错。"
+    },
+    {
+      "en": "Lenny (00:32:36):\nOkay. So say you've hired your first PM, you're building a product team. Something I wanted to get your take on is, as PM teams grow, sometimes they end up changing who they're reporting to. Sometimes it ends up being a CPO, sometimes a GM, sometimes like even a CTO in some cases. Do you have any thoughts on when it makes sense for product teams to report to say a GM versus a chief product officer or something else? Do you have any advice there?",
+      "zh": "Lenny (00:32:36):\n好。假设你已经招了第一位 PM，正在搭建产品团队。有个问题我想听听你的看法：随着 PM 团队变大，他们的汇报对象有时会发生变化。有时是 CPO，有时是 GM（总经理），某些情况下甚至是 CTO。关于产品团队什么时候该向 GM 汇报、什么时候该向首席产品官或其他角色汇报，你有什么想法或建议吗？"
+    },
+    {
+      "en": "Gokul Rajaram (00:33:03):\nYeah, I've worked at companies where it's both functional, products orgs are functional. Where all the PMs report into the head of product, reports to a CEO, as well as a GM structure where PMs report into a GM, as do an engineering leader and a design leader and even a sales leader, marketing leader, et cetera. So both can work, but ultimately you want, I do think once you have three to four PMs, you do want those three to four PMs to report to a functional product leader just because I feel they want a mentor, first of all. They want a coach. And you want to build a product culture and hopefully discipline across those four or five PMs because the leverage you get. Someone said this, I think a few years ago, I remember this, engineers are obviously very important to hire, but a bad PM... You can get incredible errors from a good PM, but a bad PM can really screw up, can screw up the work of 10 engineers.",
+      "zh": "Gokul Rajaram (00:33:03):\n嗯，这两种结构我都待过。一种是职能制，产品是独立的职能组织，所有 PM 向产品负责人汇报，产品负责人再向 CEO 汇报；另一种是 GM 制，PM 向 GM 汇报，工程负责人、设计负责人，甚至销售负责人、市场负责人等等也都向这位 GM 汇报。两种都行得通。但我确实认为，一旦你有了三到四位 PM，就应该让这三四个人向一位专职的产品职能负责人汇报。首先，他们需要导师，需要教练。其次，你希望在这四五位 PM 之间建立起产品文化，最好还有专业规范，因为这带来的杠杆效应很大。几年前有人说过一句话，我一直记得：招工程师当然很重要，但一个糟糕的 PM……一位优秀的 PM 能带来惊人的产出，而一位糟糕的 PM 能把十位工程师的工作全毁掉。"
+    },
+    {
+      "en": "(00:34:01):\nSo it's much more important to hire good PM than it is to hire a good engineer. Any good one. Because there's so few PMs for every engineer, that one good or bad PM can really screw up everything, compared to the impact of one good or bad engineer. So what that means for me is that if you have four or five PMs, and the one way to up level them is to actually make sure the four together are sharing best practices, learning, hopefully building a culture. And I think it's hard for a GM who's also managing other functions to do that.",
+      "zh": "(00:34:01):\n所以招到好 PM，比招到好工程师重要得多——任何一位好工程师都比不上。因为 PM 相对工程师的数量太少，一个好 PM 或坏 PM 的影响，远超一个好工程师或坏工程师，一个糟糕的 PM 真能把一切都搞砸。对我来说这意味着：如果你有四五位 PM，提升他们水平的一个办法，就是确保这四个人在一起分享最佳实践、互相学习，最好还能形成一种文化。而让一位同时还要管其他职能的 GM 来做这件事，我觉得很难。"
+    },
+    {
+      "en": "(00:34:32):\nSo I would say yes, maybe one or two PMs could report into a CEO or a GM or someone else, but once you get into a four or five PM team, they probably should report to a dedicated of product manager whose job is to be a mentor, be a coach, attract strong new folks to the team, hire, build a strong culture, et cetera, et cetera.",
+      "zh": "(00:34:32):\n所以我会说，一两位 PM 向 CEO、GM 或别的什么人汇报，也许没问题；但一旦团队到了四五位 PM，他们大概就该向一位专职的产品管理者汇报了——这个人的工作就是当导师、当教练、吸引优秀的新人加入、招人、建设强大的文化，等等等等。"
+    },
+    {
+      "en": "(00:34:57):\nThat product manager, I think they could report to the CTO, they could report to the CEO, they could report to the GM. I don't think that matters. But the ICPMs is what I'm more worried about. Who do they report into? I think they should report into a dedicated manager once it gets a certain size.",
+      "zh": "(00:34:57):\n至于这位产品管理者，我觉得他可以向 CTO 汇报，也可以向 CEO 或 GM 汇报，我认为这不重要。我更在意的是那些 IC PM（一线个人贡献者产品经理）向谁汇报。我觉得团队到了一定规模，他们就应该向一位专职的管理者汇报。"
+    },
+    {
+      "en": "Lenny (00:35:12):\nAwesome. I could not agree more. Another thing I've seen, as a lot of companies go one direction, they go GM models, then they go back to something else where it's completely business unit oriented and functional reporting and then they go back. So I found it, just try something. See if that works. You can always change it in the future. That's super common.",
+      "zh": "Lenny (00:35:12):\n太棒了，我完全同意。我还观察到一件事：很多公司会先往一个方向走，采用 GM 模式，然后又转回完全按业务单元划分、职能式汇报的结构，接着再变回去。所以我的体会是，先试试看，看看行不行，将来随时可以改。这种反复非常常见。"
+    },
+    {
+      "en": "(00:35:30):\nI wanted to transition to hiring, talk about hiring. You recently had this incredible thread on Twitter about how to hire a leader and I think maybe just a product leader, maybe broadly, leader. And so for folks that haven't seen that or have time to go on Twitter, I'd love to just hear your advice on how to hire a leader for a company.",
+      "zh": "(00:35:30):\n我想把话题转到招聘上。你最近在 Twitter 上发了一条很棒的推文串，讲怎么招一位领导者——可能是产品负责人，也可能是更广义的领导者。对于那些没看到、或者没空刷 Twitter 的人，我很想听听你的建议：一家公司该怎么招到一位领导者？"
+    },
+    {
+      "en": "Gokul Rajaram (00:35:49):\nThat post actually was triggered by, that morning, one of my company CEO messaged me that, \"Wow, I hired someone from this company. How'd you know this person was available from this company?\" I was like, \"I didn't know about this person, I just knew this company was really good at sales. And so that's why I recommended the company.\" And he said, \"This is the third time I hired based on advice you gave and these are all senior leaders here. How did you do that?\" I'm like, \"Actually, thinking about it, you're right.\"",
+      "zh": "Gokul Rajaram (00:35:49):\n那条帖子其实是这么来的：那天早上，我投的一家公司的 CEO 给我发消息说：\"哇，我从某某公司挖到了一个人。你怎么知道这家公司有人可以挖？\"我说：\"我根本不知道有这个人，我只知道这家公司销售做得特别好，所以我才推荐了这家公司。\"他说：\"这已经是我第三次根据你的建议招人了，而且招的都是高管。你是怎么做到的？\"我一想：\"诶，还真是。\""
+    },
+    {
+      "en": "(00:36:19):\nWhen companies ask me... Because the number one, if you ever ask a company, \"What's the thing that's keeping you up at night?\" They'll always say one of the things always that's keeping them at night, \"I want to hire a leader for X, Y, Z function.\" And I never respond with, here's a person. I'll always say, \"Well, you're in this space selling to this kind of customer or serving this kind of customer. Let's think about the best in class companies, who's also, who's very good at functionally the thing you're hiring for, serving the similar type of customer.\"",
+      "zh": "(00:36:19):\n公司来问我的时候……因为如果你问一家公司\"什么事让你夜不能寐\"，他们的答案里永远会有这么一条：\"我想给 X、Y、Z 职能招一个负责人。\"我从来不会直接回一句\"这儿有个人选\"。我总是说：\"你在这个领域，卖给这类客户，或者服务这类客户。那我们就想想，哪些一流公司也在服务同类客户，并且在你要招的这个职能上做得特别好。\""
+    },
+    {
+      "en": "(00:36:48):\nAnd so basically that was the origin of the post. And really what it says is, in order to hire, if you want to have a playbook for hiring good leaders or strong leaders for any function, look at best of class companies or companies that are best of class at that function in the similar space. Not your competitors, but you've got to look beyond your competitors. You've got to look at folks who are serving SMBs or enterprises or whatever this... Or consumers. And then say, \"Okay, I want to hire a head of marketing.\" Great. This is the hardest thing. Go to find the top three or four companies who are excellent at marketing to consumers. If that's what you're... Then you don't hire the person, the head of marketing at these companies.",
+      "zh": "(00:36:48):\n这就是那条帖子的由来。它真正想说的是：如果你想有一套为任何职能招到优秀领导者、强领导者的方法论，就去看那些一流公司，或者在相近领域里、在那个职能上做到一流的公司。不是你的竞争对手——你得把目光放到竞争对手之外，去看那些服务中小企业、大企业，或者服务消费者的公司。然后你说：\"好，我要招一个市场负责人。\"很好。接下来是最难的一步：找出三到四家在面向消费者做营销上最出色的公司——如果你的目标就是这个的话。然后，你不要去挖这些公司的市场负责人本人。"
+    },
+    {
+      "en": "(00:37:31):\nYou hire the person who's reporting to them, the lieutenant. And actually, Adam Zamos, who was the head of people at Square chimed into say, \"At Square, early days we used to go...\" He used to run people, the people team at Square. \"We used to go and hire the up and coming lieutenants of the lieutenants.\" And so I think you basically have to build almost an org chart and it's not that hard. You just have to spend time on LinkedIn, to say who are all the people in the org? Who reports to? And you can ask some of your friends who work at a company to better construct the org chart and you just literally go through that company and pick out the people. And I saw this in practice because once Square went public, we were the only public finTech in 2015, one of the very few public fintechs.",
+      "zh": "(00:37:31):\n你要挖的是向他汇报的那个人，也就是他的副手。当时 Square 的人力负责人 Adam Zamos 也补充说：\"在 Square 早期，我们常常去挖……\"他那时管着 Square 的人力团队，\"我们常常去挖副手的副手，那些崭露头角的人。\"所以我觉得，你基本上得画出一张组织架构图，而这并不难。你只要花点时间上 LinkedIn，搞清楚这个组织里都有谁、谁向谁汇报。你也可以问问在那家公司工作的朋友，把架构图补得更完整，然后就照着这张图，一个个把人挑出来。我亲眼见过这套打法生效：Square 上市之后，我们是 2015 年唯一一家上市的金融科技公司，也是极少数上市金融科技公司之一。"
+    },
+    {
+      "en": "(00:38:16):\nAnd so my goodness, our teams were raided. The next two years, I literally saw the full team, a huge chunk of a team in different parts of payments, compliance, risk, just being raided by other fintechs. And I saw that this was being followed. Because you say, \"Okay, who's the company who's best in being in compliance? Square.\" And I'm sure there are other companies also, but Square was well known because it was public and it was large, they had done it at scale, et cetera. They didn't go after our head, they went after the lieutenant and the lieutenant of the lieutenant, et cetera.",
+      "zh": "(00:38:16):\n天哪，我们的团队被挖惨了。接下来两年，我眼睁睁看着支付、合规、风控等各个部门，整支团队、或者团队的一大块，被其他金融科技公司挖走。我看到他们用的正是这套方法。因为你会想：\"合规做得最好的公司是哪家？Square。\"我相信还有别的公司也做得不错，但 Square 名气大，因为它上市了、规模大，而且是大规模地做成了这件事，等等。他们不来挖我们的负责人，而是挖副手，再挖副手的副手，以此类推。"
+    },
+    {
+      "en": "Lenny (00:38:46):\nI see. So you saw this happening to you and then you've weaponized it in reverse. I love it. Great advice. I've never heard this advice before and it sounds incredibly good. And so thank you for sharing all that. Thank you. On the front of hiring, how much time do you think founders and leaders should spend on hiring? What percentage of their time have you seen the best founders and leaders spend?",
+      "zh": "Lenny (00:38:46):\n明白了。你是先看到这事发生在自己身上，然后反过来把它变成了自己的武器。我太喜欢了，这建议真棒。我以前从没听过这种思路，听起来极其管用。谢谢你分享这些，谢谢。还是招聘这个话题：你觉得创始人和领导者应该花多少时间在招聘上？你见过的那些最优秀的创始人和领导者，会把多大比例的时间花在招聘上？"
+    },
+    {
+      "en": "Gokul Rajaram (00:39:07):\nObviously you've got to always be hiring. Even today, I think Tony and DoorDash, if you have good strong people, you'll always say, \"Please make the intro if you have some amazing people,\" because you never know what you learn from these people, even if you don't end up hiring them. So, always want to meet great people. But I think in general a founder of a young company should spend I think two hours a day hiring and you should do it during the time. I think the challenge in hiring is, you've got to build a process first of all, and that takes a lot of heavy metal work, the right process for you to make sure you do reach out. And again, there are two parts of hiring, there's a lot of reaching out to people and then there's actually talking to people. So I would suggest spending one hour a day doing the reach outs and there it should almost be busy work because you almost figure out the process.",
+      "zh": "Gokul Rajaram (00:39:07):\n显然，你得一直在招人。哪怕是今天，我想 Tony 和 DoorDash 也一样，只要你手里有靠谱的人脉，你就会一直说：\"如果你认识特别厉害的人，请帮我引荐一下。\"因为你永远不知道能从这些人身上学到什么，哪怕最后没把人招进来。所以，要始终愿意见优秀的人。但总体来说，我认为一家年轻公司的创始人应该每天花两个小时在招聘上，而且要挑对时间段。招聘的难点在于，你首先得搭一套流程，这需要不少苦功夫，才能建立起适合你的正确流程，确保你真的会去主动联系人。再说一遍，招聘分两部分：一部分是大量地主动触达，另一部分是真正跟人聊。我建议每天花一小时做触达，这部分几乎可以当成机械性的活儿来干，因为流程你已经摸清楚了。"
+    },
+    {
+      "en": "(00:39:56):\nSo you should do it during the time of day where you don't have to put a lot of mental... Like, you don't need to be fresh because you need the fresh work for your actual company that you're running. But you need some time, fresh time to come up with the right process. How do you do LinkedIn reach out? Or whatever tools you use to reach out to. Who are the types of profiles, what roles you want to prioritize. So you need to find the right hour to do that in. The second hour should be devoted to actually meeting one or two people on a daily basis, and that's two half an hour conversations.",
+      "zh": "(00:39:56):\n所以这一小时应该放在一天中你不需要投入太多脑力的时段——你不需要保持头脑清醒，因为清醒的精力要留给你正在经营的这家公司本身。但你确实需要一段清醒的时间来设计正确的流程：LinkedIn 上怎么发触达消息？或者你用别的什么工具去联系人？优先找哪类背景、哪些岗位的人？所以你得找到合适的那一小时来做这件事。第二个小时则应该用来每天实际见一到两个人，也就是两场半小时的对话。"
+    },
+    {
+      "en": "(00:40:26):\nSo I think if you just do that, you'll actually, over even 30 days, think about it, you'll meet with 60 people. And you'll do 30 hours of LinkedIn's, just two hours out of say 10 hours a day. And let's say 20 hours, 20 days. So instead of 30. Because of weekday, that's still a lot of time. So I think two hours. Use Calendar. Calendar is your best friend there, use calendar. And I think that's more than enough to do really well on recruiting.",
+      "zh": "(00:40:26):\n我觉得只要这么做，哪怕只坚持 30 天，你想想，你就见了 60 个人，还做了 30 小时的 LinkedIn 触达——每天只占用两小时，假设你一天工作 10 小时。或者说 20 天、20 小时吧，不算 30 天，因为只算工作日。这依然是很大一笔时间投入。所以我认为，两小时。用好日历，日历是你在这件事上最好的朋友，一定要用日历。我觉得这就足以把招聘做得非常好了。"
+    },
+    {
+      "en": "Lenny (00:40:50):\nI'm guessing that you can see a pretty big difference between the founders that you work with that do this sort of process and put in the time, and don't?",
+      "zh": "Lenny (00:40:50):\n我猜，在你合作过的创始人当中，那些建立了这套流程、投入了时间的人，和那些没有这么做的人，差别应该相当明显吧？"
+    },
+    {
+      "en": "Gokul Rajaram (00:40:57):\nOne hundred percent. I think putting in the process upfront is really important because you can flounder around, and then just spending a few, four, five hours upfront, talking to a few folks, coming with a good process can massively improve the because they say, right, it's all about once you aim the strategy or the direction you're going is much more important than the speed you go in.",
+      "zh": "Gokul Rajaram (00:40:57):\n百分之百。我认为前期先把流程搭起来非常重要，否则你可能一直原地打转。前期花上四五个小时，跟几个人聊聊，定出一套好流程，就能带来巨大的改善。因为大家常说，一旦你瞄准了方向，战略或者说前进的方向，远比你前进的速度更重要。"
+    },
+    {
+      "en": "(00:41:18):\nIf you go in the wrong direction, it doesn't matter how fast you go, you're screwed. But if you go in the right direction, even if you go slightly slower, you're going to get there. So I think it's very important to set the direction of hiring, how exactly are you going to hire, what the process is, what your messaging is going to be, and really make sure you nail that before you do stuff.",
+      "zh": "(00:41:18):\n如果方向错了，跑得再快也没用，你完蛋了。但如果方向对了，哪怕慢一点，你也终究能到达。所以我认为，把招聘的方向定下来非常重要：你到底打算怎么招、流程是什么、对外传达的信息是什么——在动手之前，务必把这些真正敲定。"
+    },
+    {
+      "en": "Lenny (00:41:38):\nOnce you've hired someone, you give them a title. I know you have some strong opinions about titles and how to think about titles at startups and I'd love to hear your take on that.",
+      "zh": "Lenny (00:41:38):\n人招进来之后，你会给他一个头衔。我知道你对头衔有一些鲜明的看法，尤其是创业公司该怎么看待头衔，很想听听你的观点。"
+    },
+    {
+      "en": "Gokul Rajaram (00:41:48):\nYeah, I think on titles, I personally feel that if you're young, you have a unique opportunity as a founder to set a culture in place where people care about scope and impact much more than they would titles. The titles I'm most opposed to, to be honest, I'm not opposed to titles. I think, tweeted about this and people interpret to think no one should have any titles. Titles, people... You want someone to be called a software engineer so you know what they're doing. But the titles I'm most against are director and VP titles. Director, senior director. Because those are the titles that lead to the most contention in the company, that lead to the most conflict, that lead to the most disgruntlement and heartache and managers having to constantly... And people basically staying on for the title, to put it bluntly, versus because their scope and impact.",
+      "zh": "Gokul Rajaram (00:41:48):\n嗯，关于头衔，我个人觉得，如果公司还年轻，作为创始人你就有一个独特的机会：塑造一种文化，让大家更在意职责范围和影响力，而不是头衔。说实话，我最反对的是某些头衔——我并不反对头衔本身。我发推讲过这事，结果有人理解成\"谁都不该有头衔\"。头衔嘛……你总希望有人被称为软件工程师，这样你才知道他是干什么的。但我最反对的是总监和 VP 这类头衔：总监、高级总监。因为正是这些头衔在公司里引发最多的争执、最多的冲突、最多的不满和痛苦，让管理者不得不没完没了地处理这些问题；说得直白点，人们留下来是为了那个头衔，而不是因为自己的职责范围和影响力。"
+    },
+    {
+      "en": "(00:42:39):\nBut I'm also against giving titles too early in a company. For example, I think the general counsel is a good title. I think Wall Street cares about it. It's important to hear who general counsel is, but I was meeting with a 25 person company today and that CEO told me... I was like, I always talk about what keeps you up at night? And this company's in somewhat of a legal heavy space. He is like, \"I need to hire a general counsel instantly.\" I said, \"Listen, yes, I know you need to hire a lead lawyer, whatever you call them. Or head of legal, but do not give the general counsel title at a 25 person company because the person at a 250 person company, hopefully you're going to be that in two, three years. It's going to be very different than the GC now. And you might, you still want to retain this person most likely because they're good.",
+      "zh": "(00:42:39)：\n但我也反对在公司太早的阶段就给头衔。举个例子，我觉得\"总法律顾问\"（general counsel）是个好头衔。华尔街在意这个，知道谁是总法律顾问很重要。但我今天见了一家 25 人的公司，那位 CEO 跟我说……我总会问一句：什么事让你夜里睡不着？这家公司所处的领域法律事务比较重。他说：\"我得马上招一个总法律顾问。\"我说：\"听着，是的，我知道你需要招一位首席律师，随便你怎么称呼。或者叫法务负责人。但在一家 25 人的公司里，别给'总法律顾问'这个头衔。因为等到公司 250 人的时候——希望两三年后你们就能到这个规模——那时候需要的 GC 跟现在的 GC 会非常不一样。而你大概率还是想留住这个人，因为他很优秀。"
+    },
+    {
+      "en": "(00:43:22):\nYou just don't want them to be the general counsel. She's over and over again. And so, there are certain times you only can give once and if you give it to early, you can't then... That's the reason to avoid title as long as possible. If you give the VP engineering title at 25 people, how the heck are you ever going to have upgrade that person, upgrade that role? You have to basically let them go because you can't then say, \"This VP of engineering, now you're going to be made director of engineering or something,\" et cetera. It's very challenging.",
+      "zh": "(00:43:22)：\n你只是不希望他继续当总法律顾问。这种事一次又一次地发生。有些头衔你只能给一次，给早了，后面就没法再……这就是为什么要尽可能拖着不给头衔。如果你在 25 人的时候就给了\"工程 VP\"的头衔，之后你还怎么升级这个人、升级这个岗位？你基本上只能让他走人，因为你没法说：\"这位工程 VP，现在你要改任工程总监之类的。\"这非常难办。"
+    },
+    {
+      "en": "Lenny (00:43:50):\nWhen I look at your LinkedIn, it's always funny because I think you're just like, \"Startup helper,\" or when you were running Caviar, I think it was like, \"Someone at Caviar,\" or something very vague. Clearly you live that yourself.",
+      "zh": "Lenny (00:43:50)：\n我看你的 LinkedIn 时总觉得很好笑，因为你写的就是\"创业公司帮手\"之类的；你负责 Caviar 的时候，好像写的是\"Caviar 的某个人\"，反正特别含糊。显然你自己就是这么践行的。"
+    },
+    {
+      "en": "Gokul Rajaram (00:44:01):\nAnd I saw the impact of it. I saw at, Square I think was the company, and I think Jack came up with this because he saw that Twitter titles were weaponized in different ways. And so he started this at square and that's where I truly saw the impact and never had a single discussion at Square with my team about what the title should be. And that was amazing. At other companies, always, \"I want to be promoted director. I want to be promoted to senior director.\" It's always, during promotion time. If you ask person what their goal is, even personal goals, sometimes they'll even write, I want to be promoted to director, but never had that.",
+      "zh": "Gokul Rajaram (00:44:01)：\n而且我看到了这么做的效果。我记得是在 Square，我想这套做法是 Jack 提出来的，因为他看到 Twitter 的头衔被以各种方式当成了武器。于是他在 Square 开始这么做，我也是在那里真正看到了它的威力——我在 Square 从来没跟团队讨论过一次\"头衔应该是什么\"。这太棒了。在别的公司，永远是\"我想升总监\"\"我想升高级总监\"，一到晋升季就是这样。你要是问一个人的目标是什么，哪怕是个人目标，他们有时甚至会写上\"我想升到总监\"。但在 Square 从来没有过。"
+    },
+    {
+      "en": "(00:44:37):\nHad stuff of course around scope, impact, compensation, that's great. I want to have conversation about that, but title? No.",
+      "zh": "(00:44:37)：\n当然会有关于职责范围、影响力、薪酬的诉求，这些都很好，我愿意聊这些。但头衔？没有。"
+    },
+    {
+      "en": "Lenny (00:44:45):\nAnd just to summarize your advice there, what's kind of the role of thumb of titles if someone hasn't read that post?",
+      "zh": "Lenny (00:44:45)：\n总结一下你的建议：如果有人没读过你那篇文章，关于头衔的经验法则大概是什么？"
+    },
+    {
+      "en": "Gokul Rajaram (00:44:51):\nDelay it as long as possible and try to avoid granting director and VP level titles as long as possible, in particular.",
+      "zh": "Gokul Rajaram (00:44:51)：\n能拖多久拖多久，尤其要尽量避免授予总监和 VP 级别的头衔。"
+    },
+    {
+      "en": "Lenny (00:45:00):\nEasy. And then delay it, meaning have-",
+      "zh": "Lenny (00:45:00)：\n简单明了。那\"拖着给\"的意思是——"
+    },
+    {
+      "en": "Gokul Rajaram (00:45:02):\nVery simple. [inaudible 00:45:05]",
+      "zh": "Gokul Rajaram (00:45:02)：\n非常简单。[听不清 00:45:05]"
+    },
+    {
+      "en": "Lenny (00:45:04):\nAnd delaying titles, meaning like anything other than just software engineer, product management?",
+      "zh": "Lenny (00:45:04)：\n所谓推迟给头衔，是指除了\"软件工程师\"\"产品管理\"这类之外的都先不给？"
+    },
+    {
+      "en": "Gokul Rajaram (00:45:08):\nSoftware engineer, lead. The word lead, or head of are both good, because the head of very clearly describes what they do or lead also very clearly describes what they do. So my title was Caviar Lead and then the people who reported to me were Caviar product lead, Caviar engineering lead, Caviar strategy and operations lead, Caviar sales lead, et cetera. And so the more words that are in the title, the more focused their role is. In fact, you can look at Jack's new title, it's Block Head, so it's literally not senior anymore.",
+      "zh": "Gokul Rajaram (00:45:08)：\n软件工程师、Lead。\"Lead\"或者\"Head of\"这两个词都很好，因为\"Head of\"非常清楚地描述了这个人在做什么，\"Lead\"也一样。所以我当时的头衔是 Caviar Lead，向我汇报的人分别是 Caviar 产品 Lead、Caviar 工程 Lead、Caviar 战略与运营 Lead、Caviar 销售 Lead，等等。头衔里的词越多，角色的定位就越聚焦。其实你可以看看 Jack 的新头衔，叫 Block Head，所以字面上已经不再是\"高级\"什么了。"
+    },
+    {
+      "en": "(00:45:40):\nIt's head of block, a block leader I would say probably should be more appropriate. He's a leader block, and then so on, it premieres down.",
+      "zh": "(00:45:40)：\n是 Block 的 Head。我觉得叫\"Block Leader\"可能更合适——他是 Block 的 leader，然后依此类推，一层层往下延伸。"
+    },
+    {
+      "en": "Lenny (00:45:48):\nAmazing. That's incredibly valuable advice and thank you for getting into the details there. I'd love to transition in to talk about investing a little bit before we get to our exciting lightning round. And so you spent a lot of your time angel investing, investing in a bunch of different ways. What's been your trajectory from just starting to angel invest early on to the scale you're at now?",
+      "zh": "Lenny (00:45:48)：\n太棒了。这是极有价值的建议，谢谢你讲得这么细。在进入精彩的快问快答环节之前，我想先聊聊投资。你花了很多时间做天使投资，也以各种不同方式参与投资。从最早开始做天使，到如今的规模，你的路径是怎样的？"
+    },
+    {
+      "en": "Gokul Rajaram (00:46:09):\nI started angel investing in 2007, 15 years ago. And like many people, I started because my friends and colleagues were leaving to start companies. This is when I was at Google and they were leaving to start companies. So I literally, without going much, I just wanted to support them because I'd worked with them. And so I just put a small check into their companies and some failed, some did really well. But ultimately I realized that for me, investing is all about supporting people much more so than companies themselves. The company itself, it's about the entrepreneur and the person. So till today, I think I have enjoyed the most and I've really come to believe in myself that I am a founder centric. I believe in the founder much more than I do the market. I think there are market centric investors. [inaudible 00:46:56] is amazing and they are very much believe in a big market.",
+      "zh": "Gokul Rajaram (00:46:09)：\n我 2007 年开始做天使投资，距今 15 年。跟很多人一样，我入行是因为朋友和同事纷纷离职去创业。那时我还在 Google，他们出去开公司。我没想太多，纯粹就是想支持他们，因为我跟他们共事过。所以我只是给他们的公司开了一张小额支票，有的失败了，有的做得非常好。但最终我意识到，对我来说，投资更多的是在支持人，而不是公司本身。公司这件事，核心在于创业者、在于那个人。所以到今天，我觉得自己最享受、也真正确信的一点是：我是\"创始人中心型\"的。我对创始人的信心，远大于对市场的信心。有些投资人属于\"市场中心型\"。[听不清 00:46:56] 非常出色，他们就非常看重大市场。"
+    },
+    {
+      "en": "(00:46:59):\nI strongly believe that great founders, and Airbnb's a great example. They create new markets themselves, or they pivot. I mean, if they realize that a certain market is not good, they'll figure out a way to move. And I'm basically, with my check, the biggest mistakes I made early on were after a few checks I said, \"Oh, I'm going to be much more selective. I'm not just going to write checks with all my friends. I'm going to look to see what the market they're in.\"",
+      "zh": "(00:46:59)：\n而我坚信，优秀的创始人——Airbnb 就是个很好的例子——会自己创造出新市场，或者转型。我是说，如果他们发现某个市场不行，他们会想办法转向。而我早期最大的错误，恰恰是在投了几笔之后对自己说：\"哦，我要更有选择性了。不能光给朋友开支票，我得看看他们所在的市场怎么样。\""
+    },
+    {
+      "en": "(00:47:25):\nSo I basically just started making these assumptions, \"Oh, well, I should not invest in this company.\" And turns out, almost all of them were sins of omission. I much more care about sins of omission because you can only lose one X your money. But for me, the relationship with the person, a person I know and respect and good friends with, and I'm not investing in them, I don't want to lose that.",
+      "zh": "(00:47:25)：\n于是我就开始做各种预设：\"嗯，这家公司我不该投。\"结果几乎全都成了\"漏投之错\"（sins of omission）。我更在意漏投之错，因为投错了你最多亏掉一倍本金。但对我来说，那是我跟一个人的关系——一个我认识、尊重、并且是好朋友的人，我却没投他，我不想失去这份关系。"
+    },
+    {
+      "en": "(00:47:48):\nAnd it's an optionality for me to invest in not just this company, but in every other company they start. Because one of the most interesting patterns I see is, folks who are unsuccessful the first time around, but then use those learnings to start a company in the same or similar space and then succeed. And I'm seeing this more and more happen and I want to have, if you don't invest in their first company, even though you thought they were great because the marketers are great, they won't probably come back to you for the second company either.",
+      "zh": "(00:47:48)：\n而且这对我来说是一种选择权：不只是投这家公司，而是投他之后创办的每一家公司。因为我观察到一个最有意思的规律：有些人第一次没做成，但把那些经验教训用起来，在同一个或相近的领域再开一家公司，然后成功了。这种情况我看到得越来越多。如果你没投他们的第一家公司——哪怕你心里觉得他们很棒，只是因为市场不够好——那第二家公司他们大概也不会再来找你了。"
+    },
+    {
+      "en": "(00:48:16):\nSo very, very founder centric style of investing, almost like YC, I would say. Closer to YC than anything else because YC invest in just founders at this point, they don't care about the idea. They just care that you're a builder and that you can pivot fast. And if you're a team of builders who can pivot fast, they will invest because they know within three weeks, if you don't have product market fit, they'll get you to pivot three times, and under that excitement, you'll find your product market fit four times. I see this again and again.",
+      "zh": "(00:48:16)：\n所以是非常非常\"创始人中心\"的投资风格，我会说几乎像 YC。比任何机构都更接近 YC，因为 YC 在这个阶段投的就是创始人，他们不在乎想法。他们只在乎你是不是一个能动手做东西的人（builder），以及你能不能快速转型。如果你是一支能快速转型的 builder 团队，他们就会投，因为他们知道，三周之内如果你还没找到 PMF（产品市场契合），他们会让你转三次方向；在那股劲头之下，你会在第四次找到自己的 PMF。这种情形我见了一次又一次。"
+    },
+    {
+      "en": "Lenny (00:48:41):\nI love that advice and it's the way I think about it too. The only downside is if you have worked at an awesome company or two or three, it becomes a very expensive hobby because you end up knowing a lot of awesome people that are doing great things. So you have to be a little bit careful.",
+      "zh": "Lenny (00:48:41)：\n我很喜欢这个建议，我自己也是这么想的。唯一的坏处是，如果你待过一两家、三家很棒的公司，这就会变成一个非常烧钱的爱好，因为你会认识一大堆正在做了不起事情的厉害人物。所以得稍微小心一点。"
+    },
+    {
+      "en": "Gokul Rajaram (00:48:55):\nYou've got to really make sure what the motivation. That's what I really want to understand. You don't want folks, there are awesome people, but I do want to make sure they're doing it for the right reason. In other words, they're doing it to solve a problem that they've experienced themselves, or seen. So I really try to get into why they're starting the company and I want to make sure the reason for starting the company is authentic, in that it's a problem that they have observed deeply.",
+      "zh": "Gokul Rajaram (00:48:55)：\n你得真正搞清楚动机是什么。这才是我最想弄明白的。厉害的人当然有，但我确实想确认他们是出于正确的理由在做这件事。换句话说，他们是为了解决一个自己亲身经历过、或亲眼见过的问题。所以我会努力去挖他们为什么要创办这家公司，我要确认这个创业理由是真实的——也就是说，那是他们深入观察过的一个问题。"
+    },
+    {
+      "en": "(00:49:18):\nVersus, it's something they read about in Tech Crunch or it's a new US Web three or crypto thing or NFT thing. So I think that's how I suss out. So I don't invest in people, even if they're awesome, when I feel their idea for... The reason they're starting the company is mercenary and they're doing it, because they haven't immersed themselves in the space. Famously, I think the Collison Brothers bought a book, I think on payments, very old book or something I think... Or paper maybe, and read it to fully understand why you want people who really immerse themselves in an industry and live and breathe it before they tackle it.",
+      "zh": "(00:49:18):\n而不是他们在 TechCrunch 上读到的某个东西，或者某个新冒出来的 Web3、加密货币、NFT 概念。我就是这么甄别的。所以哪怕一个人很出色，只要我觉得他创业的理由是投机性的——他并没有真正沉浸在那个领域里——我就不会投。有个很有名的例子，我记得 Collison 兄弟买过一本书，好像是讲支付的，一本很老的书，也可能是一篇论文，然后把它读完，彻底搞懂这个领域。这就是为什么你要找那些在动手之前，已经真正扎进一个行业、日夜琢磨它的人。"
+    },
+    {
+      "en": "Lenny (00:49:50):\nAre there other things like that, that you look for? That are just like, \"Oh wow, I really need to invest in this.\"",
+      "zh": "Lenny (00:49:50):\n还有别的类似的信号吗？就是那种让你觉得\"哇，我一定要投这家\"的东西。"
+    },
+    {
+      "en": "Gokul Rajaram (00:49:55):\nThe ability to hire talent before even you have... Or ability that, if you can show me that you have this set of amazing people lined up to join you or that you have commitments, or even your founders. I mean, the other thing I look for is definitely two person founding team. At least two is the ideal. I've seen solo founders I'm very nervous about because I think no one person has all the skills you need to start a company. And it's also a lot of things to do.",
+      "zh": "Gokul Rajaram (00:49:55):\n在你还没……之前就招到人才的能力。或者说，如果你能让我看到，你已经排好了一批很厉害的人准备加入，或者已经拿到了他们的承诺，甚至包括你的联合创始人。我的意思是，另一个我明确会看的点是两人创始团队。至少两个人是最理想的。我见过单人创始人，我会很紧张，因为我认为没有哪一个人具备创办公司所需的全部技能，而且要做的事情实在太多了。"
+    },
+    {
+      "en": "(00:50:18):\nSo I do like to see a really good mix of basically a builder and a seller or a hustler and a hacker, whatever you call them. And I think that two person, I really feel comfortable, however good the one person is, I just feel it's... There are obviously one person founding teams that have worked well, but I think the two or three person founding teams, I feel much. Two is the ideal number. So I look for the two person founding team, complementary skills.",
+      "zh": "(00:50:18):\n所以我确实希望看到一个好的搭配：一个做产品的和一个卖东西的，或者说一个 hustler（善于张罗的人）和一个 hacker（技术高手），随你怎么叫。我觉得两个人的组合让我踏实得多，不管那一个人有多强，我还是觉得……当然也有做得很好的单人创始团队，但两人或三人的创始团队让我安心得多。两个人是最理想的数字。所以我会看两人创始团队，以及技能上的互补。"
+    },
+    {
+      "en": "Lenny (00:50:43):\nThese are really, really handy rules of thumb that everybody could use. How do you find time to do this? So you have a full time job, I imagine it's extremely demanding, and then you're also doing a lot of investing for folks that are thinking about doing this on the side. How do you time box this and keep it sustainable and not just to go crazy and burn yourself out?",
+      "zh": "Lenny (00:50:43):\n这些都是特别实用的经验法则，谁都能用。你是怎么挤出时间做这些的？你有一份全职工作，我猜强度极高，同时你还做了大量投资。对于那些想在工作之余做这件事的人，你会怎么给时间划框，让它可持续，而不是把自己搞疯、烧干？"
+    },
+    {
+      "en": "Gokul Rajaram (00:51:00):\nTime boxing. Exactly what you said, Lenny, it's time boxing. Most of the time ironically is spent on DoorDash and... Not ironically. Logically is spent on DoorDash even though it may not appear it. So I spend on DoorDash and what I do is a small percent of my time, I basically... I keep looking at my calendar to see, am I spending more than I've worked, say 10 hours a day? Am I spending more than two to three hours, maximum three, ideally two hours a day on things that are needed to do my work?",
+      "zh": "Gokul Rajaram (00:51:00):\n划时间框。就是你说的，Lenny，就是 time boxing。讽刺的是，大部分时间其实花在 DoorDash 上……也不讽刺，是理所当然地花在 DoorDash 上，尽管看起来可能不像。我在 DoorDash 上投入的时间，我做的是拿出一小部分时间，我基本上……我会一直盯着自己的日历看：假设我一天工作 10 小时，我花在工作之外的事情上的时间，是不是超过了两到三个小时？最多三小时，理想是每天两小时。"
+    },
+    {
+      "en": "(00:51:25):\nAnd three hours actually is a lot. If you think about half an hour meetings with people, that's six meetings you can do a day, out of 10. And I also do two hours each on both Saturday and Sunday so that I can do four meetings each. So if you think about it, six times five is 30, or four times five is 20, plus another four, plus 4... 28 meetings, that's a lot of meetings you can do with people, et cetera, et cetera. Yeah, so I think it's really time boxing and knowing... I think it is knowing what matters. Because if you find yourself doing the opposite, where 70% of time is investing, then you should actually become a full-time investor.",
+      "zh": "(00:51:25):\n三小时其实已经很多了。如果按每次半小时的会面算，一天就能见六个人，在 10 小时里占掉三小时。我周六和周日也各留两小时，这样每天能见四个人。你算一下，六乘五是 30，或者四乘五是 20，再加四个，再加四……28 场会面，这已经是相当多的会面和沟通了。所以我觉得关键真的就是划时间框，以及知道……我觉得是知道什么才重要。因为如果你发现自己反过来了，70% 的时间都在做投资，那你其实就该去做全职投资人。"
+    },
+    {
+      "en": "Lenny (00:51:59):\nThat's amazing. I don't know how you keep your brain capacity focused on so many things. Meeting with that many founders, even outside the time, is a lot of mental load.",
+      "zh": "Lenny (00:51:59):\n太厉害了。我不知道你是怎么让脑子在这么多事情上保持专注的。见那么多创始人，光是时间之外的心智负担就已经很重了。"
+    },
+    {
+      "en": "Gokul Rajaram (00:52:08):\nI enjoy it. I think the thing is, I enjoy it because I have been a founder myself, not a very successful one. So one of the things I love hearing, I always start with, \"Tell me your founding story.\" And every founder likes to tell the founding story. And that's where I listen closely for authenticity, to understand how they met each other, the two founders or multiple founders, how they knew each other, and how they came up with this idea that they're going after. Versus what problem they're tackling.",
+      "zh": "Gokul Rajaram (00:52:08):\n我乐在其中。我想关键在于，我享受这件事，因为我自己也创过业，虽然不算很成功。所以我特别喜欢听的一件事，我每次都会以这句话开场：\"讲讲你们的创业故事。\"每个创始人都爱讲创业故事。而我会在这里仔细听其中的真实感，去了解两位或多位创始人是怎么认识的、彼此怎么熟起来的，以及他们是怎么想到现在要做的这个点子的，而不是他们要解决什么问题。"
+    },
+    {
+      "en": "(00:52:36):\nI have a standard set of questions I ask so that way I can spend my time not thinking of questions to ask but just listening and just learning. And then I also have a good ability to forget instantly. I take notes and then I just forget and go into the next meeting. So compartmentalizing well.",
+      "zh": "(00:52:36):\n我有一套固定的问题清单，这样我就不用花时间想该问什么，只需要听、只需要学。另外我还有一种能力：瞬间忘掉。我做完笔记就把它忘掉，进入下一场会面。也就是把不同的事情很好地隔开来。"
+    },
+    {
+      "en": "Lenny (00:52:52):\nHave you thought about publishing these questions that you ask? Or do you think that would hurt your chats?",
+      "zh": "Lenny (00:52:52):\n你有没有想过把你问的这些问题公开出来？还是你觉得那样会削弱你的对话效果？"
+    },
+    {
+      "en": "Gokul Rajaram (00:52:56):\nNo, I think it seems... Yeah, it seems too formulaic then. I think there's questions that then change based on what the answer. So it's not exactly a set of questions, but it always starts with, \"Tell me about your founding story of the company.\" I introduce myself and then asked them for their founding story. They're all nervous, pitching, et cetera when they pitch someone who could be an investor. We ask them to tell stories. It's the same for customer interviews, right? You never ask customers, \"Tell me your top three problems.\"",
+      "zh": "Gokul Rajaram (00:52:56):\n不，我觉得那样……是的，那样就太套路化了。有些问题是要根据对方的回答再变的。所以并不是一套固定的问题，但开场永远是那句：\"跟我讲讲你们公司的创业故事。\"我先自我介绍，然后请他们讲创业故事。面对可能是投资人的人时，他们都会紧张，急着推销自己等等。我们让他们讲故事。客户访谈也是一样的道理，对吧？你绝不会问客户：\"告诉我你最头疼的三个问题。\""
+    },
+    {
+      "en": "(00:53:23):\nNo one knows what they are. But, \"Tell me the last time you used a food delivery service. Tell me the last time you used a payment service. How was it? Tell me the last time you took a payment, credit card payment. Tell me about your last customer.\" People love telling stories about themselves. Everyone likes talking about how they did something.",
+      "zh": "(00:53:23):\n没人说得清那是什么。但你可以问：\"说说你上一次用外卖服务的情形。说说你上一次用支付服务的情形，体验怎么样？说说你上一次收款、收信用卡付款的经历。跟我聊聊你最近的一位客户。\"人们喜欢讲自己的故事。每个人都爱谈自己是怎么做成某件事的。"
+    },
+    {
+      "en": "Lenny (00:53:40):\nFor somebody that's thinking about getting into angel investing, other than having capital and finding capital, what advice would you give folks?",
+      "zh": "Lenny (00:53:40):\n对于想入门天使投资的人，除了有资金、找到资金之外，你会给什么建议？"
+    },
+    {
+      "en": "Gokul Rajaram (00:53:49):\nSee, the number one thing you need is, I think, besides... Number one thing is capital. Number zero thing. Number one thing is then you need to have deal flow, as they call it, or companies that you're meeting with and deciding. And then you need to know how to pick these companies. So you need to meet companies, you need to know how pick them. As an angel is generally easy. So I think you need to figure out how to get deal flow. And there are three ways to get deal flow to companies. One, you build your own brand. You can be like Lenny, who's built an incredible brand, or none of us can be like Lenny, but you can try to, we can all publish. The reality is, I used to tell every single person, \"You can build your brand on the internet. You can build your brand, social media channels.\"",
+      "zh": "Gokul Rajaram (00:53:49):\n你看，你需要的头号要素，我觉得除了……第一是资金，那是第零位的要素。第一位的要素是，你得有 deal flow（项目源），也就是你能见到、并从中做判断的公司。然后你得知道怎么挑这些公司。所以你要能见到公司，还要知道怎么挑。作为天使投资人，挑这一步通常不难。所以我觉得你需要先搞清楚怎么获得项目源。获得公司项目源有三条路。第一，建立你自己的个人品牌。你可以像 Lenny 那样，他建立了极其出色的品牌——我们谁都成不了 Lenny，但你可以试着去做，我们都可以写作、发表内容。现实是，我以前会对每一个人说：\"你可以在互联网上建立自己的品牌，你可以在社交媒体渠道上建立自己的品牌。\""
+    },
+    {
+      "en": "(00:54:29):\nThere's so many channels. And you have the person here who can teach the masterclass in that. You can build your brand. And just by doing that, you'll get people coming to you. Second, you have a lot of... Anyone in technology has other people they know who are angel investors. So it's just tell them, \"Hey, I'd love to help companies. If they're investing in a company, please let we know.\" And the more people you tell, the more likely it is, they'll remember you. And every time you meet them, reinforce that. And third, investors. If you do know venture capitals or investors, many of them are looking to bring on... There's typically a round when they lead companies around, there's typically an allocation for angels. But for all of those, the first and most important thing is you need to understand, how are you going to add value to these companies?",
+      "zh": "(00:54:29):\n渠道太多了。而且这里就坐着一位能开这门大师课的人。你可以建立自己的品牌，光靠这一点，就会有人主动找上门。第二，你有很多……任何在科技圈的人，都认识一些做天使投资的人。那就直接告诉他们：\"我很想帮到创业公司，如果你投了某家公司，请让我知道。\"你告诉的人越多，他们记住你的可能性就越大。而且每次见到他们，都要再强化一遍。第三，投资机构。如果你认识风险投资人或其他投资人，他们中很多人都在找人补位……在他们领投的那一轮里，通常会留一部分额度给天使。但对这三条路来说，最先也最重要的一件事是你必须想清楚：你打算怎么给这些公司创造价值？"
+    },
+    {
+      "en": "(00:55:13):\nWhat is your differentiation? What do you stand for? Why should a company take your money? The best companies have much more than... As Lenny and I both know, their rounds are over subscribed. It is hard enough to get even $1 into their round, let alone a hundred thousand dollars or $5,000. So why would they take your money? And so that's the thing, you have to really figure out. What is your unique differentiation? What do you bring to these companies that no one else can? And I know that's hard, that's painful to figure out, but that is the introspection each of us needs to do.",
+      "zh": "(00:55:13):\n你的差异化是什么？你代表什么？一家公司为什么要拿你的钱？最好的公司面临的局面是……Lenny 和我都清楚，他们的融资轮都是超额认购的。哪怕只想塞进去 1 美元都很难，更别说十万美元或者 5000 美元了。那他们凭什么拿你的钱？所以这就是你必须真正想明白的事：你独特的差异化是什么？你能给这些公司带来什么别人给不了的东西？我知道这很难，想清楚这个过程很痛苦，但这是我们每个人都必须做的自我审视。"
+    },
+    {
+      "en": "(00:55:44):\nThe way you do that is by just sharing your non-obvious insights. And don't just like... Basically just write. That's why I think writing is so powerful because it shows the world. My rule of thumb is when they do a search for you on Google, if your LinkedIn profile is the first thing that comes up, you've probably done something wrong.",
+      "zh": "(00:55:44):\n做到这一点的方式，就是分享你那些不那么显而易见的洞察。别只是……说白了就是写。这也是我认为写作如此有力量的原因，因为它把你的想法展示给全世界。我的经验法则是：当别人在 Google 上搜你的名字，如果第一个跳出来的是你的 LinkedIn 主页，那你大概是哪里做错了。"
+    },
+    {
+      "en": "(00:56:02):\nWhat should come up is an article you wrote. Is a tweet you published. Is someone mentioning you on something else, et cetera. Because that's when, clicking on it, they know what you stand for by that content about you, by you, et cetera. Yes, Mike Morritz can get away with LinkedIn because no one needs to know what he has done. But for the rest of us, we need to build our brand, what we stand for. And it'll change over time. I used to basically believe I should just think about product development, how to lead product teams, engineering teams. For over the last five years, since I've led broader teams, I now share stuff which is much broader than that. And so what I stand for and what value I add has changed and evolved and hopefully increased over time. The same will happen. But you've got to take ownership of your brand on the internet.",
+      "zh": "(00:56:02):\n应该排在前面的是你写的一篇文章，是你发的一条推文，是别人在别的地方提到你，等等。因为这样，他们点进去之后，就能通过这些关于你的、你自己写的内容，知道你代表什么。没错，Mike Moritz 可以只靠 LinkedIn 就行，因为没人需要知道他做过什么。但对我们其余这些人来说，我们得建立自己的品牌，建立自己代表什么。而且它会随时间变化。我以前基本上认为，我只该琢磨产品开发，琢磨怎么带产品团队、工程团队。而过去这五年，因为我带的团队范围更广了，我现在分享的东西也比那宽得多。所以我代表什么、我能带来什么价值，一直在变化、演进，希望也在不断提升。每个人都会这样。但你必须主动掌控自己在互联网上的品牌。"
+    },
+    {
+      "en": "(00:56:46):\nNo one else can. No one else can. It's not your company. You've got to transcend the companies you work for. If your identity is X, Y, Z, worker drone at A, B, C company, that's not enough. You've got to be X, Y, Z expert in A. Or whatever that A is, even if it's a niche thing, that's okay. Every company leads... So many companies come to me, \"I want a payments expert.\" And then I'll find someone who's a payments expert for them because they're trying to build a fintech practice or something. So be an expert in payments, if that's what you know. Write about non obvious insights on payments. Doesn't need to be a functional discipline like, Lenny and I are doing product or something. Can be a domain. Risk, payments, crypto. Think about crypto, right? The people who got into crypto, and I just read a post by this guy, Richard Chen, he graduated from Stanford.",
+      "zh": "(00:56:46):\n没有别人能替你做。没有别人能。这不是你公司的事。你必须超越你所服务的那些公司。如果你的身份只是\"ABC 公司的 XYZ 岗位打工人\"，那不够。你得是\"A 领域的 XYZ 专家\"。不管那个 A 是什么，哪怕是个很小众的领域，也没关系。每家公司都……很多公司来找我，说\"我想要一个支付专家\"。然后我就帮他们找一个支付方面的人才，因为他们想搭一个金融科技业务之类的。所以，如果你懂支付，就成为支付专家。写一些关于支付的、不那么显而易见的洞察。不一定非得是某个职能方向，比如我和 Lenny 做的产品这类。也可以是一个领域：风控、支付、加密货币。想想加密货币，对吧？那些早早进入加密领域的人——我刚读了一个叫 Richard Chen 的人写的帖子，他是斯坦福毕业的。"
+    },
+    {
+      "en": "(00:57:33):\nI don't know him, but I read incredible post. He runs this firm fund called One Confirmation, which is a top fund. He graduated from undergrad four years ago. That's all he did. I mean, he was head of Stanford Blockchain. He wrote, he writes amazing stuff. He's built a brand for himself. Kudos to him. 25 years old, probably.",
+      "zh": "(00:57:33):\n我不认识他，但我读到一篇非常精彩的帖子。他管理一家叫 One Confirmation 的基金，是顶级基金。他四年前本科毕业。他就做了这些。我是说，他当过斯坦福区块链社团的负责人。他写东西，写得非常好。他给自己建立了品牌。真得给他点赞。大概才 25 岁吧。"
+    },
+    {
+      "en": "(00:57:50):\nNever met the guy, but I was like, this guy knows what he's doing. Watch his LinkedIn. Oh my God, he's never worked at a company. He's basically been out of school for four years, but he has incredible insights.",
+      "zh": "(00:57:50):\n我从没见过这个人，但我当时就想，这家伙知道自己在干什么。看他的 LinkedIn，天哪，他从没在任何公司工作过。他基本上就是毕业四年，但他有极其出色的洞察。"
+    },
+    {
+      "en": "Lenny (00:58:00):\nWait till he hears this podcast. He's like, \"Holy shit, they're talking about me.\"",
+      "zh": "Lenny (00:58:00):\n等他听到这期播客，他会想：\"我靠，他们在聊我。\""
+    },
+    {
+      "en": "Gokul Rajaram (00:58:04):\nYeah.",
+      "zh": "Gokul Rajaram (00:58:04):\n是啊。"
+    },
+    {
+      "en": "Lenny (00:58:06):\nI hope he's a listener and if not, we got to find him. Okay, we are now at the lightning round. And so what I'm going to do, I'm going to ask you a bunch of questions real quick. Whatever comes to mind, let me know. If nothing comes to mind, that's also cool. And then we will wrap up. Are you ready?",
+      "zh": "Lenny (00:58:06):\n希望他是我们的听众，如果不是，我们得把他找出来。好，现在进入闪电问答环节。我会快速问你一堆问题，想到什么就说什么。如果什么都想不到，也完全没问题。然后我们就收尾。准备好了吗？"
+    },
+    {
+      "en": "Gokul Rajaram (00:58:21):\nPerfect. Ready.",
+      "zh": "Gokul Rajaram (00:58:21):\n太好了。准备好了。"
+    },
+    {
+      "en": "Lenny (00:58:22):\nOkay. What's a book that you've recommended most to other product leaders?",
+      "zh": "Lenny (00:58:22):\n好。你向其他产品负责人推荐得最多的一本书是什么？"
+    },
+    {
+      "en": "Gokul Rajaram (00:58:27):\nPlaying to Win: How Strategy Really Works. It's a book called Playing to Win and the subtitle is How Strategy Really Works. Very good book.",
+      "zh": "Gokul Rajaram (00:58:27):\n《Playing to Win: How Strategy Really Works》。书名叫 Playing to Win，副标题是 How Strategy Really Works。非常好的一本书。"
+    },
+    {
+      "en": "Lenny (00:58:34):\nAmazing. I have not read that. I will check that out. What's a company that you recommend to people that are looking for new gigs? Maybe product managers, maybe any other function?",
+      "zh": "Lenny (00:58:34):\n太棒了。这本我还没读过，我会去看看。对于正在找新机会的人，你会推荐哪家公司？可能是产品经理，也可能是其他职能的人。"
+    },
+    {
+      "en": "Gokul Rajaram (00:58:44):\nDoorDash. Incredible operational excellence. And what you learn here, I have myself learned a lot in the two years I've been here, about new ways of the attention to detail. Operational excellence, unparalleled.",
+      "zh": "Gokul Rajaram (00:58:44):\nDoorDash。运营卓越性令人惊叹。你在这儿能学到的东西——我自己在这两年里就学到了很多，关于对细节的关注的新方法。运营卓越性，无人能及。"
+    },
+    {
+      "en": "Lenny (00:58:56):\nI usually include, you can't mention the company you're working at now. Is there another company by any chance? And if not, you can have that.",
+      "zh": "Lenny (00:58:56):\n我通常会加一条规则：不能说自己现在任职的公司。有没有别的公司？如果没有，那就保留这个答案。"
+    },
+    {
+      "en": "Gokul Rajaram (00:59:02):\nI would say Coinbase, if you're interested in crypto. I am technically a board member. I truly believe. I think if you are interested in crypto, Coinbase has such a diverse set of things that they work on that it is literally, you can work on almost any part of crypto, from NFTs to wallets to custody to infrastructure. They have a company they called Bison Trails, which does infrastructure. So you can truly, it's like Google, worked on everything. You could work in YouTube, you can work in search. Coinbase, I think the same thing. You can work in 10 different products and within two years or three years, learn the complete spectrum, crypto ecosystem.",
+      "zh": "Gokul Rajaram (00:59:02):\n如果你对加密货币感兴趣，我会说 Coinbase。严格来说我是它的董事会成员。但我真心这么认为。我觉得如果你对加密感兴趣，Coinbase 做的事情种类极其丰富，你几乎可以做加密领域的任何一块，从 NFT 到钱包，到托管，到基础设施。他们有一家叫 Bison Trails 的公司，做基础设施。所以真的就像 Google，什么都做。你可以在 YouTube，也可以在搜索。Coinbase 我觉得也是一样。你可以做十种不同的产品，两三年内就把整个加密生态的全貌学一遍。"
+    },
+    {
+      "en": "Lenny (00:59:37):\nAlso an Airbnb alumni founder.",
+      "zh": "Lenny (00:59:37):\n而且创始人也是 Airbnb 出来的。"
+    },
+    {
+      "en": "Gokul Rajaram (00:59:39):\nThat's right.",
+      "zh": "Gokul Rajaram (00:59:39):\n没错。"
+    },
+    {
+      "en": "Lenny (00:59:40):\nWhat's your favorite app right now?",
+      "zh": "Lenny (00:59:40):\n你现在最喜欢的 App 是什么？"
+    },
+    {
+      "en": "Gokul Rajaram (00:59:42):\nOver the last few weeks it has been Coinbase wallet. I've been playing around. I just was a hoarder. I basically just had held Bitcoin Ether for many, many years, but then over the last couple of months I just said, got to just... In the Coinbase board meetings, you listen to all of these things. I'm like... Got to now diverse and beyond and actually got to start staking stuff, going on distributed exchanges, or decentralized exchanges and just basically playing around with Coinbase wallet because earlier I wasn't using wallet. I was just using Coinbase dot com where you can't do any of this stuff. And then DoorDash is the other one. I think I truly use it to order food every day. But Coinbase wallet is one I'm using a lot now.",
+      "zh": "Gokul Rajaram (00:59:42):\n过去几周是 Coinbase Wallet。我一直在里面折腾。我以前就是个囤币党，基本上比特币、以太币拿了很多很多年。但最近这两个月我就想，得……在 Coinbase 的董事会上，你听着所有这些事，我就想……现在得 diversify 一下，往外走走，真的得开始质押资产，上去中心化交易所，用 Coinbase Wallet 折腾折腾。因为之前我根本不用钱包，只用 Coinbase.com，在那上面这些事都做不了。另一个是 DoorDash。我真的每天都用它点餐。但 Coinbase Wallet 是我现在用得很多的一个。"
+    },
+    {
+      "en": "Lenny (01:00:24):\nAwesome. I got to check that out. I just got access to the Coinbase NFT stuff, and so yes, it'll pull me into the Coinbase ecosystem. Okay, a couple more questions. Who is a favorite person to follow on Twitter or Instagram? Especially these days?",
+      "zh": "Lenny (01:00:24):\n不错。我得去试试。我刚拿到 Coinbase NFT 的内测权限，所以是的，这会把我拉进 Coinbase 生态。好，还有几个问题。Twitter 或 Instagram 上你最喜欢关注谁？尤其是最近这段时间？"
+    },
+    {
+      "en": "Gokul Rajaram (01:00:38):\nExactly. [inaudible 01:00:40].",
+      "zh": "Gokul Rajaram (01:00:38):\n正是如此。[听不清 01:00:40]。"
+    },
+    {
+      "en": "Lenny (01:00:39):\nEasy choice. All right. Who's a favorite manager that you've had over the years?",
+      "zh": "Lenny (01:00:39):\n很好选。好，这些年你共事过的管理者里，你最喜欢哪一位？"
+    },
+    {
+      "en": "Gokul Rajaram (01:00:44):\nAll of them. I've learned different things through them. So no easy choice there.",
+      "zh": "Gokul Rajaram (01:00:44):\n全都喜欢。我从每个人身上学到了不同的东西。所以这个也没法轻易选出一个。"
+    },
+    {
+      "en": "Lenny (01:00:49):\nNo favorites. All right. Taking the easy way out. And then what's a favorite interview question that you like to ask in interviews? Not with founders, but with hiring.",
+      "zh": "Lenny (01:00:49):\n没有最爱。好吧，你这是走捷径。那么，面试时你最喜欢问的问题是什么？不是面创始人的时候，而是招聘的时候。"
+    },
+    {
+      "en": "Gokul Rajaram (01:00:56):\nWhat are you most proud of? The interview question is a good one. Tell me about something that you're most proud of. What is the accomplishment, career accomplishment you're most proud of? Because it tells you how they measure their impact. Tells you a lot about what they care about, how they measure their impact. If they say, \"As a PM I launched X, Y, Z feature,\" they're talking about the impact and the kind they value it. Something about that. Or if they talk too much about them versus the team, et cetera. So you get a lot from that question. It's a loaded question.",
+      "zh": "Gokul Rajaram (01:00:56):\n你最自豪的是什么？这是个很好的面试问题。跟我说一件你最自豪的事。你最自豪的职业成就是什么？因为它能告诉你，他们是怎么衡量自己的影响力的。它能透露很多信息：他们在意什么，怎么衡量自己的影响力。如果他们说\"作为产品经理，我上线了 XYZ 功能\"，那说明他们谈的是影响力，以及他们看重哪一类影响力，诸如此类。或者他们是不是过多地讲自己而不讲团队，等等。所以你能从这个问题里得到很多东西。这是个信息量很大的问题。"
+    },
+    {
+      "en": "Lenny (01:01:24):\nAmazing. I love that question. Okay. Where can folks find you online and how can people listening be helpful to you?",
+      "zh": "Lenny (01:01:24):\n太棒了。我很喜欢这个问题。好。大家在网上哪里能找到你？正在收听的人可以怎么帮到你？"
+    },
+    {
+      "en": "Gokul Rajaram (01:01:31):\nI am on Twitter, G-O-K-U-L-R at GokulR on Twitter. And I always say the best way to help me, just help the broader ecosystem. Pay it forward, and if you pay it forward, at some point, whoever you paid forward helps me at some point. But if all of us paid it forward, the world would be a better place. Pay it forward. And then, like I said at the very beginning, believe in the power of serendipity, and I need to listen to Lenny's TED talk on that.",
+      "zh": "Gokul Rajaram (01:01:31):\n我在 Twitter 上，G-O-K-U-L-R，Twitter 账号是 @GokulR。我一直说，帮我的最好方式，就是去帮整个更大的生态。把善意传递下去（pay it forward）。如果你把善意传下去，总有一天，你帮过的那个人会在某个时刻帮到我。但如果我们所有人都这么做，世界会变得更好。把善意传递下去。然后，就像我最开始说的，相信意外之缘（serendipity）的力量——我还得去听听 Lenny 关于这个话题的 TED 演讲。"
+    },
+    {
+      "en": "Lenny (01:01:58):\nOh boy.",
+      "zh": "Lenny (01:01:58):\n哎呀。"
+    },
+    {
+      "en": "Gokul Rajaram (01:01:59):\nSerendipity, paying it forward.",
+      "zh": "Gokul Rajaram (01:01:59):\n意外之缘，把善意传递下去。"
+    },
+    {
+      "en": "Lenny (01:02:01):\nAmazing. What a great way to wrap it up. Thank you so much for being here. Gokul.",
+      "zh": "Lenny (01:02:01):\n太棒了。这个收尾真好。非常感谢你来参加，Gokul。"
+    },
+    {
+      "en": "Gokul Rajaram (01:02:05):\nThank you, Lenny. Thanks for having me.",
+      "zh": "Gokul Rajaram (01:02:05):\n谢谢你，Lenny。谢谢邀请我。"
+    },
+    {
+      "en": "Lenny (01:02:06):\nThat was awesome. Thank you for listening. If you enjoyed the chat, don't forget to subscribe to the podcast. You could also learn more at Lenny's podcast dot com. I'll see you in the next episode.",
+      "zh": "Lenny (01:02:06):\n这期太精彩了。感谢收听。如果你喜欢这次对话，别忘了订阅这个播客。你也可以在 Lennyspodcast.com 了解更多。下期再见。"
+    }
+  ]
+}

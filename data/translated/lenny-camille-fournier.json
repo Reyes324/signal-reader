@@ -1,0 +1,880 @@
+{
+  "id": "lenny-camille-fournier",
+  "title": "Camille Fournier (The Manager's Path): Technical leadership & scaling teams",
+  "author": "Camille Fournier × Lenny Rachitsky",
+  "org": "《技术领导之路》作者",
+  "category": "产品战略与思维",
+  "type": "podcast",
+  "url": "https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/camille-fournier/transcript.md",
+  "wordCount": 15477,
+  "zhCharCount": 30443,
+  "audioFile": "/data/audio/lenny-camille-fournier.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:47:55.424Z",
+  "summaryData": {
+    "title_zh": "Camille Fournier：工程师最希望产品经理懂的四件事——从抢功劳到重写陷阱",
+    "one_liner": "PM垄断创意，工程师就会用过度设计找回控制感；最好的PM少说话、分功劳、尊重细节。",
+    "summary": "《技术领导之路》作者 Camille Fournier 曾任 Rent the Runway CTO、高盛技术副总裁、摩根大通工程与架构全球负责人及 Two Sigma 平台工程主管。这次做客 Lenny 的播客，她把多年观察浓缩成一份「PM 别再惹恼工程师」清单：独占功劳、轻视技术细节、当传话筒、垄断所有创意。最反直觉的一条是因果链——当工程师在产品上完全没有话语权，创造力就会转移到技术选型上，表现为无休止的重写与过度设计。她因此主张，优秀的 PM 不惧怕别人有想法，而是靠倾听与专业度赢得信任；分享功劳也不止于说声谢谢，而要退后一步让工程师自己讲。对话还延伸到重写为何常是陷阱、一对一是否该减少、何时从 IC 转管理，以及她的新书《Platform Engineering》。对产品、技术与设计从业者而言，这是一份可直接落地的协作自查表：把创意空间让出去，交付反而更快。",
+    "key_points": [
+      "四大雷区：抢功劳、把技术细节当作不重要、反复「我回头答复你」的传话筒模式、垄断全部产品创意——前两条易改，后两条关乎角色边界。",
+      "创意被压制的代价可预测：Fournier 说她几乎总能预判，工程师在业务上越没有声音，就越会在框架与技术选型上寻找创造出口，最终损害产品交付。",
+      "分享功劳不是加一句「感谢团队」，而是在重大技术攻坚的场合主动退后，让工程师亲自讲述与展示；Lenny 补充：最好的 PM 说得最少。",
+      "传话筒要有阈值意识：管理者本该过滤会议保护 IC 专注，但若频繁答不上来，说明对方问错了层级，应直接把人连起来（或用群组沟通），否则信息在转译中持续损耗。"
+    ],
+    "quotes": [
+      "做得最好的产品经理，不会因为别人有想法而感到威胁，也不会因为工程团队全是聪明人而觉得受威胁。",
+      "当你把项目成员完全排除在创造性环节之外，他们一定会在别处找到创造出口——而那对产品其实是坏事。"
+    ],
+    "tags": [
+      "技术领导力",
+      "产品与工程协作",
+      "平台工程"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# The things engineers are desperate for PMs to understand | Camille Fournier (“The Manager’s Path”)",
+      "zh": "# 工程师最希望 PM 明白的那些事 | Camille Fournier（《The Manager's Path》作者）"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 访谈实录"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:00):\nI'm curious what it is that PMs do that annoy engineers most.",
+      "zh": "Lenny Rachitsky (00:00:00):\n我很好奇，PM 做的哪些事最容易惹恼工程师。"
+    },
+    {
+      "en": "Camille Fournier (00:00:04):\nHoarding credit. PMs, they tend to be the front-facing person for initiative. Engineers sometimes think that they don't get the credit for their work because the PM takes all the glory and all the credit for the project that they really worked very hard on.",
+      "zh": "Camille Fournier (00:00:04):\n独揽功劳。PM 往往是一个项目对外露脸的那个人。工程师有时会觉得自己的付出没被认可，因为那些他们真正下了苦功的项目，风光和功劳全被 PM 拿走了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:19):\nI find the best PMs are the ones that talk the least and encourage other people to do the presenting-",
+      "zh": "Lenny Rachitsky (00:00:19):\n我发现最好的 PM 恰恰是话最少的那种，他们会鼓励别人去做汇报——"
+    },
+    {
+      "en": "Camille Fournier (00:00:23):\nThe next thing that engineers really get annoyed about with PMs, when they just don't understand the details and act like they don't matter, it just shows a real lack of empathy for the work that engineers are doing and I think it really can be very off-putting.",
+      "zh": "Camille Fournier (00:00:23):\n另一件让工程师特别恼火的事，是 PM 根本不了解细节，还表现得好像细节不重要。这说明他们对工程师的工作缺乏共情，我觉得这真的很容易让人反感。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:34):\nIs there any insight you can give about what people may be missed about the motivation of engineers, what gets them excited?",
+      "zh": "Lenny Rachitsky (00:00:34):\n关于工程师的动力来源、什么能让他们兴奋起来，有没有什么是大家常常忽略的？"
+    },
+    {
+      "en": "Camille Fournier (00:00:40):\nA lot of people assume that engineers just write code and don't underestimate the ability for your engineers to want to understand the business problem, want to understand the customer problem. I think the product managers that have done the best, they're not threatened by other people having ideas.",
+      "zh": "Camille Fournier (00:00:40):\n很多人以为工程师就是写代码的。别低估你的工程师，他们也想搞懂业务问题，想搞懂客户问题。我觉得做得最好的那些产品经理，不会因为别人有想法而感到威胁。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:01:00):\nToday, my guest is Camille Fournier. Camille is one of the most respected technology executives in tech and the author of the Manager's Path, which many considered the definitive guide for navigating your career and moving into management. Over the course of her career, she was CTO of Rent The Runway, VP of technology at Goldman Sachs, global head of engineering and architecture at JP Morgan Chase and head of platform engineering at Two Sigma. She's also releasing a new book later this year called Platform Engineering, A Guide for Technical Product and People Leaders, which you can actually pre-order today and we get into this topic in the latter half of the conversation.",
+      "zh": "Lenny Rachitsky (00:01:00):\n今天我的嘉宾是 Camille Fournier。Camille 是科技圈最受尊敬的技术高管之一，也是《The Manager's Path》（中文版《技术管理之路》）的作者——很多人把这本书视为规划职业发展、走向管理岗位的权威指南。她的职业生涯中，先后担任过 Rent The Runway 的 CTO、高盛的技術副总裁、摩根大通全球工程与架构负责人，以及 Two Sigma 的平台工程负责人。今年晚些时候她还会出版一本新书《Platform Engineering, A Guide for Technical Product and People Leaders》，现在就可以预订，我们在对话的后半段会聊到这个话题。"
+    },
+    {
+      "en": "(00:01:36):\nWe also dig into what PMs do that most annoys engineers and how to stop doing these things. Why major rewrites are often a trap. Why you may want to be doing fewer one-on-ones. What most surprises people when they become a manager and some really useful heuristics for how long you should stay in IC before you make the leap into management and tons more. This episode covers a lot of ground and we'll help you think about management. platform teams, team culture and the PM and end relationship in a whole new way. If you enjoy this podcast, don't forget to subscribe and follow it in your favorite podcasting app or YouTube.",
+      "zh": "(00:01:36):\n我们还会深入聊聊：PM 做的哪些事最让工程师恼火，以及如何不再这么做；为什么大规模重写往往是个陷阱；为什么你可能应该少开一些一对一会议；人们刚当上管理者时最意外的是什么；还有一些非常实用的经验法则，帮你判断在 IC（个人贡献者）岗位上待多久再跳到管理岗，等等。这期节目覆盖面很广，会让你以全新的视角看待管理、平台团队、团队文化，以及 PM 与工程师的关系。如果你喜欢这个播客，别忘了在你常用的播客应用或 YouTube 上订阅关注。"
+    },
+    {
+      "en": "(00:02:09):\nIt's the best way to avoid missing future episodes and helps the podcast tremendously. With that, I bring you Camille Fournier. Camille, thank you so much for being here, welcome to the podcast.",
+      "zh": "(00:02:09):\n这是不错过后续节目的最好方式，也对播客帮助极大。下面有请 Camille Fournier。Camille，非常感谢你来参加，欢迎来到播客。"
+    },
+    {
+      "en": "Camille Fournier (00:02:23):\nThank you so much for having me.",
+      "zh": "Camille Fournier (00:02:23):\n非常感谢你邀请我。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:02:25):\nIt's my pleasure. I want to start by asking you a question that is on the minds of a lot of product managers is how to be less annoying as a product manager. I know you worked with a lot of engineers over time. I'm curious what it is that PMs do that annoy engineers most and how can PMs stop doing that?",
+      "zh": "Lenny Rachitsky (00:02:25):\n这是我的荣幸。我想先问一个很多产品经理都在琢磨的问题：作为产品经理，怎样才能不那么招人烦。我知道你这些年和大量工程师共事过。我很好奇，PM 做的哪些事最容易惹恼工程师，又该怎么改掉？"
+    },
+    {
+      "en": "Camille Fournier (00:02:42):\nI would say there are a few things that PMs do that annoy engineers and to be clear, I am sure that engineers annoy PMs, just as much. So I've realized this is a two-way street. So I think there's some things that are really easy to fix and some things that are maybe a little bit harder. So the easy things to fix are hoarding credit. Sometimes I think PMs because they tend to be the front-facing person for initiatives, they're talking to customers, they're talking to the executive team, whatever. Engineers sometimes think that they don't get the credit for their work because the PM takes all the glory and all the credit for the project that they really worked very hard on, right?",
+      "zh": "Camille Fournier (00:02:42):\n我觉得 PM 有几件事会让工程师恼火。当然要说清楚，我相信工程师惹恼 PM 的程度也一样。所以我意识到这是双向的。有些事很好改，有些可能稍微难一点。好改的那类，首先是独揽功劳。有时候我觉得，PM 因为是项目对外露脸的人，要跟客户聊、跟高管团队聊等等，工程师就会觉得自己的付出没被认可——那些他们真正下了苦功的项目，风光和功劳全被 PM 拿走了，对吧？"
+    },
+    {
+      "en": "(00:03:26):\nSo making every effort to be credit sharing and inclusive of the engineering team and giving them the opportunity to speak about their contributions when it makes sense. I think those are all things that PMs can do to avoid that kind of ... What I consider a pretty easy annoyance, just like don't pour it all the credit. This is not just you, right? There's a lot of work has to go into that. I think that sort of dovetails into the next thing that engineers really get annoyed about with PMs when they just don't understand the details and act like they don't matter and I think this is just a little bit of a cultural difference.",
+      "zh": "(00:03:26):\n所以要尽一切努力把功劳分享出去，把工程团队带上，在合适的时候给他们机会讲讲自己的贡献。我觉得这些都是 PM 能做的，可以避免那种……在我看来相当容易避免的摩擦：别把功劳全揽到自己身上。这不只你一个人的事，对吧？背后有大量工作要做。这一点其实也顺势引出了下一件让工程师特别恼火的事：PM 根本不了解细节，还表现得好像细节不重要。我觉得这里有一点文化差异的成分。"
+    },
+    {
+      "en": "(00:04:05):\nI mean, even managers, just normal managers, people like me who are looking across really broad areas or you have to be kind of big picture focused, and you forget that engineering done successfully really is all about the details and you don't necessarily have to understand all of those details, but when you act like they don't matter and you don't care about them and it's just like, I don't care, just like tell me when you can get this done or why is it going to take so long? My god, this just seems like such a little thing. It just shows a real lack of empathy for the work that engineers are doing and I think it really can be very off-putting.",
+      "zh": "(00:04:05):\n我是说，即便是管理者，普通的管理者，像我这样要横跨很大范围看事情的人，你必须关注大局，于是你会忘记：工程要做成功，靠的恰恰就是细节。你不一定非得搞懂所有细节，但当你表现得好像它们不重要、你也不在乎，只是说\"我不关心，你就告诉我什么时候能做完\"，或者\"为什么要花这么久？天哪，这看起来不就是件小事嘛\"——这就说明你对工程师的工作真的缺乏共情，我觉得这确实很容易让人反感。"
+    },
+    {
+      "en": "(00:04:42):\nEven though I will totally agree that sometimes you're going to get details that don't really matter and you just have to be a little bit patient in those circumstances.",
+      "zh": "(00:04:42):\n尽管我完全同意，有时候你确实会听到一些无关紧要的细节，那种情况下你就得稍微耐心一点。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:04:50):\nToday's episode is brought to you by DX. If you're an engineering leader or on a platform team, at some point your CEO will inevitably ask you for productivity metrics, but measuring engineering organizations is hard and we can all agree that simple metrics like the number of PRs or commits doesn't tell the full story. That's where DX comes in. DX is an engineering intelligence solution designed by leading researchers, including those behind the DORA and SPACE frameworks. It combines quantitative data from developer tools with qualitative feedback from developers to give you a complete view of engineering productivity and the factors affecting it.",
+      "zh": "Lenny Rachitsky (00:04:50):\n本期节目由 DX 赞助。如果你是工程负责人或在平台团队，你的 CEO 迟早会向你要生产力指标。但衡量工程组织很难，而且我们都认同，PR 数量或提交次数这类简单指标说明不了全貌。这正是 DX 的用武之地。DX 是一套工程智能解决方案，由顶尖研究者设计，其中包括 DORA 和 SPACE 框架背后的那批人。它把开发者工具中的定量数据与开发者的定性反馈结合起来，让你完整看到工程生产力及其影响因素。"
+    },
+    {
+      "en": "(00:05:28):\nLearn why some of the world's most iconic companies like Etsy, Dropbox, Twilio, Vercel and Webflow rely on DX. Visit DX's website at getdx.com/lenny. Let me tell you about CommandBar. If you're like me and most users I've built product for, you probably find those little in-product pop-ups really annoying. Want to take a tour? Check out this new feature, and these pop-ups are becoming less and less effective since most users don't read what they say. They just want to close them as soon as possible, but every product builder knows that users need help to learn the ins and outs of your product. We use so many products every day and we can't possibly know the ins and outs of everyone.",
+      "zh": "(00:05:28):\n想了解 Etsy、Dropbox、Twilio、Vercel、Webflow 这些世界上最具标志性的公司为何信赖 DX，请访问 getdx.com/lenny。接下来说说 CommandBar。如果你和我、以及我服务过的大多数用户一样，大概会觉得产品里那些小弹窗特别烦人：\"要不要来个功能导览？\"\"看看这个新功能\"——这些弹窗越来越没效果，因为大多数用户根本不读上面写了什么，只想尽快关掉。但每个做产品的人都知道，用户需要帮助才能摸清产品的门道。我们每天用那么多产品，不可能对每一个都了如指掌。"
+    },
+    {
+      "en": "(00:06:09):\nCommandBar is an AI-powered toolkit for product, growth, marketing and customer teams to help users get the most out of your product, without annoying them. They use AI to get closer to user intent, so they have search and chat products that let users describe what they're trying to do in their own words and then see personalized results like customer walkthroughs or actions, and they do pop-ups too, but their nudges are based on in-product behaviors like confusion or intent classification, which makes them much less annoying and much more impactful. This works for web apps, mobile apps and websites.",
+      "zh": "(00:06:09):\nCommandBar 是一套 AI 驱动的工具集，面向产品、增长、市场和客户团队，帮用户把产品用到极致，同时不惹人烦。他们用 AI 更贴近用户意图，提供搜索和对话产品，让用户用自己的话描述想做什么，然后看到个性化结果，比如引导流程或具体操作。他们也做弹窗，但他们的提示是基于产品内行为触发的，比如用户表现出困惑，或意图分类的结果，这让弹窗烦人程度大大降低，效果反而更好。网页应用、移动应用和网站都适用。"
+    },
+    {
+      "en": "(00:06:42):\nAnd they work with industry-leading companies like Gusto, Freshworks, HashiCorp and LaunchDarkly. Over 15 million end-users have interacted with CommandBar. To try out CommandBar, you can sign up at commandbar.com/lenny and you can unlock an extra 1000 AI responses per month for any plan. That's commandbar.com/lenny. By the way, CommandBar just changed their name to Command AI.",
+      "zh": "(00:06:42):\n他们的客户包括 Gusto、Freshworks、HashiCorp、LaunchDarkly 等行业领先公司。已有超过 1500 万终端用户与 CommandBar 交互过。想试用 CommandBar，可以到 commandbar.com/lenny 注册，任何套餐都能额外解锁每月 1000 次 AI 响应。网址是 commandbar.com/lenny。顺便说一句，CommandBar 刚刚改名为 Command AI。"
+    },
+    {
+      "en": "Camille Fournier (00:07:08):\nThe third is playing telephone. Anybody in a manager role can fall victim to this, but I think PMs especially can be very annoying. So if you are being asked questions that you cannot answer because you just don't know or because that's something that involves a level of technical detail that only the engineers have that you just don't have, and you put yourself in this in-between position where people ask you questions, you turn around, you ask the engineers questions, you take whatever they say, especially when you don't really understand it, which happens sometimes, right? Go back to the original asker and sort of get in this middle-person scenario.",
+      "zh": "Camille Fournier (00:07:08):\n第三种是玩\"传话游戏\"。任何管理岗的人都可能犯这个毛病，但我觉得 PM 尤其容易让人抓狂。就是说，别人问你问题，你答不上来——要么你压根不知道，要么那涉及只有工程师才掌握的技术细节，而你不掌握。于是你把自己摆在一个中间人的位置上：别人问你，你转身去问工程师，把他们的回答原封不动地搬回去，尤其是你自己其实没听懂的时候——这种情况时有发生，对吧？然后回到最初提问的人那里，就这么陷在中间人的角色里。"
+    },
+    {
+      "en": "(00:07:51):\nI think that is very annoying and frankly, it's a waste of time for everyone. This is something that managers of all stripes do, but PMs definitely do it and that drives engineers, particularly senior engineers on projects, it's crazy. And then, the last one that I wanted to put on this list is just when sometimes it feels like product managers want to hoard all the ideas for themselves, right? They want to be the ones that come up with every single sort of product idea and every single detail. What I see happen in those cases is that I see engineers start to over-engineer things, because engineers are like, well, I need to take control of something.",
+      "zh": "(00:07:51):\n我觉得这非常烦人，坦白说，对所有人都是浪费时间。各类管理者都会这么干，但 PM 尤其如此，而这会把工程师逼疯，特别是项目里的资深工程师。最后一条我想加进这个清单的，是有时候你会感觉产品经理想把所有想法都据为己有，对吧？他们希望每一个产品创意、每一处细节都由自己想出来。我看到这种情况下会发生什么：工程师开始过度设计。因为工程师会想，好吧，我总得掌控点什么。"
+    },
+    {
+      "en": "(00:08:30):\nI want to have some creative outlet, so I'm going to use my engineering skills as my creative outlet and I'm going to spend a lot of time obsessing over the right framework or the right this, that or the other. That may actually not matter that much with products delivery, but when you take the people that are part of the project team out of the creative loop entirely, they're going to find that creative outlet somewhere else and it's actually kind of bad for the product.",
+      "zh": "(00:08:30):\n我得有个发挥创造力的出口，那我就把我的工程能力当成这个出口，花大量时间纠结该用哪个框架、该选这个还是那个。这些东西对产品交付其实未必有多重要。但当你把项目团队里的人完全排除在创造性环节之外时，他们就会去别的地方找这个出口，而这对产品其实是有害的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:08:56):\nThat's really interesting, the last one. So you're saying if you keep engineers from having a voice in what you're building and prioritizing, that's what encourages engineers to rethink, let's just rebuild this thing, let's use a new framework, let's rewrite this system.",
+      "zh": "Lenny Rachitsky (00:08:56):\n最后这条真的很有意思。所以你是说，如果你不让工程师在\"做什么、优先做什么\"上有发言权，那反而会促使工程师去琢磨：干脆把这块重建吧，换个新框架吧，把这个系统重写一遍吧。"
+    },
+    {
+      "en": "Camille Fournier (00:09:09):\nYeah, I mean that's my ... that happens without you doing that, sometimes.",
+      "zh": "Camille Fournier (00:09:09):\n是的，我是说这是我的……有时候你不这么做，这种事也照样会发生。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:09:10):\nYeah.",
+      "zh": "Lenny Rachitsky (00:09:10):\n嗯。"
+    },
+    {
+      "en": "Camille Fournier (00:09:18):\nI do think ... I think when I see it worst and I can basically always predict what I'm going to see, a lot of that kind of engineers building stuff, finding creative outlets and kind of building stuff, maybe they shouldn't be. I'm going to find that in places where they are so quashed their creativity for the actual business or product that they're building and their voice in that is so ignored that they don't have any outlets in that space and so, they are going to use the space that they have an outlet in, the place where they have some control and that's usually the technology choices and the details there.",
+      "zh": "Camille Fournier (00:09:18):\n我确实觉得……我见过最糟糕的情况，而且基本上每次都能预判到我会看到什么：很多这类工程师自己造东西、找创造性出口、造一些也许本不该造的东西——我往往会在这样的地方发现它：他们在真正要做的业务或产品上，创造力被压制得太狠，他们的声音被忽视得太彻底，以至于在那个领域完全没有出口。于是他们只能用自己还有出口的那块空间，那个自己还能掌控的地方，而那通常就是技术选型和相关的细节。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:09:54):\nThat's fascinating. I want to actually dig further into that around rewrites. You have a really interesting take on that, but before we get there, let me spend a little time on some of these. These are awesome. So on this theme of not involving engineers in ideation and coming up with what you're actually building, what have you seen just very tactically, is there anything you've seen that PM do super well?",
+      "zh": "Lenny Rachitsky (00:09:54):\n太有意思了。我其实想就重写这个话题再深挖一下，你在这方面有个很有意思的观点。不过在聊那个之前，先让我在这几条上多花点时间，这些都很棒。就说\"不让工程师参与构思、参与决定到底要做什么\"这个主题，从非常具体的操作层面看，你有没有见过哪些 PM 做得特别好？"
+    },
+    {
+      "en": "Camille Fournier (00:10:17):\nI think the product managers that have done the best, they're not threatened by other people having ideas. They're not threatened by the engineering team being full of smart people because they realize that yeah, some of the engineers may have good ideas, but they still don't really know how to do the product job. Just my experience is there are plenty of engineers who actually think they can be product managers and they don't really understand all of the elements of the product job that they would need to be successful. And when product managers take the time to build those relationships, well, make sure that people do feel like they can both share their ideas, but also that they start to appreciate what the job of this product person actually is.",
+      "zh": "Camille Fournier (00:10:17):\n我觉得做得最好的那些产品经理，不会因为别人有想法而感到威胁。他们不会因为工程团队里全是聪明人就觉得受威胁，因为他们明白：没错，有些工程师可能有好点子，但他们仍然不太懂怎么做产品这份工作。就我的经验来说，有不少工程师觉得自己能当产品经理，却并不真正理解要把产品这份工作做成功所需要的全部要素。而当产品经理愿意花时间去建立这些关系时——既要确保大家觉得自己可以分享想法，也要让他们开始体会到，这个产品岗的人真正在做的工作是什么。"
+    },
+    {
+      "en": "(00:11:02):\nAnd what they're really bringing to the table in terms of really how do we measure this input? How do we really understand the customers, how do we really think through the details of what's going to make this successful from a business or a customer perspective? I do think that that creates just a much better interaction pattern and then, engineers can feel good about sharing ideas and understanding that many of them won't go anywhere, but there's somebody that's actually going to listen and take the time to care about them.",
+      "zh": "(00:11:02):\n以及他们真正带来的价值是什么：我们到底怎么衡量这个投入？我们怎么真正理解客户？我们怎么真正想清楚，从商业或客户的角度看，哪些细节才能让这件事成功？我确实认为这会形成好得多的互动模式。这样工程师就能安心地分享想法，同时也明白其中很多想法不会有下文，但确实有人在听，愿意花时间认真对待它们。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:11:37):\nComing back to some of the things that you said annoy engineers of PMs, this idea of playing the middle person, sounds like the solution clearly is there. Just connect the engineer to the other engineer or your engineer to the PM that's trying to figure this out, right?",
+      "zh": "Lenny Rachitsky (00:11:37):\n回到你说的那些让工程师恼火的 PM 行为，\"当中间人\"这一条，听起来解决办法很明显：直接把工程师和另一位工程师连起来，或者把你的工程师和那位想搞清楚问题的 PM 连起来，对吧？"
+    },
+    {
+      "en": "Camille Fournier (00:11:49):\nThat one is not always easy because again, you have this tension of a lot of the job, of any management role is being in meetings and filtering stuff so that people who are in focus ... individual contributor mode can focus and get things done and not spend half of their weekend in meetings. You've just got to be very careful about knowing when you're crossing that line and when you're crossing it too often. And if you're having to often say, \"Let me get back to you, let me get back to you, I don't know, let me get back to you.\" Maybe the person you're talking to is asking the wrong level of questions of you.",
+      "zh": "Camille Fournier (00:11:49):\n这一条并不总是那么容易，因为还是那个矛盾：任何管理岗的工作，很大一部分就是开会、过滤信息，好让那些处于专注状态、处于个人贡献者模式的人能专心把事情做完，而不是把半个周末都耗在会议上。你必须非常小心地判断，自己什么时候越过了那条线，以及是不是越线越得太频繁。如果你不得不反复说\"我回头答复你、我回头答复你、我不知道、我回头答复你\"，那也许对方问你的问题，层级就不对。"
+    },
+    {
+      "en": "(00:12:26):\nMaybe you need to connect them to the engineers directly, but just being aware that that shouldn't be a default behavior. That will happen occasionally, but it shouldn't be a thing that happens a lot because if it's happening a lot, then you're likely missing something, you're likely losing something in that telephone game translation and that's going to cause problems over time.",
+      "zh": "(00:12:26):\n也许你需要把他们直接对接给工程师。只是要意识到，这不该成为一种默认行为。偶尔发生是可以的，但不该经常发生。因为如果经常发生，那你很可能漏掉了什么，很可能在这场传话游戏的转译中丢失了什么，而这会随着时间推移带来问题。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:12:47):\nAwesome. So basically, if you're just finding your middle person too much, then it may be time to connect people directly. And I know the reason PMs often are afraid of this is the engineer may agree to something that they think is a bad idea for their team or may not understand all the ramifications on the product or just obviously, just spend their time in meetings and not be building anything.",
+      "zh": "Lenny Rachitsky (00:12:47):\n太好了。所以基本上，如果你发现自己当中间人当得太多，那也许就该让大家直接对接了。我知道 PM 常常害怕这么做的原因是：工程师可能会答应一些在他们看来对团队并不好的事，或者可能不了解这对产品的全部影响，再或者显然就是把时间花在开会上，什么都没构建出来。"
+    },
+    {
+      "en": "Camille Fournier (00:13:12):\nYeah, yeah, and sometimes you mean you do it in a group meeting. I feel like Slack and other chat type things actually make it a lot easier to see, have the right people in a group in a thing, but again, that's distracting. So there's not an easy solution to that one, just I think it's important to be aware of it.",
+      "zh": "Camille Fournier (00:13:12):\n是的，是的，而且有时候你可以放在小组会议里做。我觉得 Slack 和其他聊天类工具其实让这件事容易多了，能把合适的人拉进同一个群、同一件事里。但话说回来，这也是一种干扰。所以这一条没有简单的解法，我只是觉得意识到它的存在很重要。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:13:27):\nYeah, that's a really good point. And then, in terms of hoarding credit, is there any tactical thing you've seen PMs do really well here is it, just every time they're announcing the product, \"Hey, these engineers were involved or-\"",
+      "zh": "Lenny Rachitsky (00:13:27):\n嗯，这点说得很好。那么在\"独占功劳\"这方面，你有没有见过 PM 做得特别好的具体做法？是不是每次发布产品时都说一句\"嘿，这些工程师也参与了\"，还是——"
+    },
+    {
+      "en": "Camille Fournier (00:13:37):\nIt's more than just saying thank you to all these people, but it's actually sometimes stepping back and letting other people speak, especially if it's something that's a really, really big technical lift. I don't think there's a super easy fix to that. I think it is just really being mindful that that can be very much a sore point for engineers when they just feel like, \"This is my work, I'm not getting any credit for it, and this person is hogging all the glory.\"",
+      "zh": "Camille Fournier (00:13:37):\n不只是对这些人说声谢谢，有时候更是退后一步，让别人来讲，尤其是当这件事在技术上是一项非常非常重的工程时。我不觉得这有什么特别简单的修补办法。我认为关键就是真正留意到：当工程师觉得\"这是我的活儿，我却一点功劳都没得到，而这个人把所有光环都占了\"时，这对他们来说会是一个非常敏感的痛点。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:14:07):\nI love that. Yeah, I find the best PMs are the ones that talk the least and encourage other people to do the presenting and announcing. And so, I think that's a really good reminder is let your engineers do that. Okay, amazing. So we talked a little bit about this idea of rewriting and how engineers sometimes just want to rewrite the system and I think a lot of PMs do too. A lot of times you're building your features on a thing that someone that doesn't even work at the company and were built five, 10 years ago, and there's always this sense of, \"Okay, maybe we should just rewrite this thing everything will move so much faster.\"",
+      "zh": "Lenny Rachitsky (00:14:07):\n我很喜欢这一点。是的，我发现最好的 PM 恰恰是话最少的那些，他们会鼓励别人去做演示、去做发布。所以我觉得这是个很好的提醒：让你的工程师来做这些事。好，太棒了。我们刚才稍微聊到了重写这个想法，以及工程师有时候就是想重写系统——我觉得很多 PM 也一样。很多时候你是在某个东西之上开发功能，而写那个东西的人甚至已经不在公司了，代码是五年、十年前写的，于是总有这样一种感觉：\"好吧，也许我们干脆把这玩意儿重写一遍，一切都会快得多。\""
+    },
+    {
+      "en": "(00:14:39):\nDo you have a really interesting take that I think a lot of PMs will love to hear, which is that rewrites are often a big trap and often don't end up being what you think they might be? Can you just talk about your experience and perspective on this?",
+      "zh": "(00:14:39):\n你有一个我觉得很多 PM 会很乐意听到的有趣观点：重写往往是个大坑，结果常常和你想象的不一样。能聊聊你在这方面的经历和看法吗？"
+    },
+    {
+      "en": "Camille Fournier (00:14:50):\nYeah, so I mean I have personally overseen a number of, if not quite rewrites, re-architectures and major system evolutions. So I absolutely do think they are sometimes a thing that needs to happen, but I also, have seen so many instances of cases where the engineers have convinced themselves that the only solution to the woes that they're experiencing with the system, it's hard to support, it's hard to change. Nobody wants to work on it, because it's this old crappy technology, is that they just have to go over to the side, build the new thing that will replace this old system and that is going to sort of free them from their misery.",
+      "zh": "Camille Fournier (00:14:50):\n是的，我个人主导过不少项目——虽然算不上彻底重写，但都是重新架构、系统的大规模演进。所以我确实认为，这类事情有时候是必须做的。但我也见过太多这样的情况：工程师们说服了自己，认定要解决系统带来的种种痛苦——难维护、难改动，没人愿意碰它，因为用的都是些老旧糟糕的技术——唯一的办法就是另起炉灶，做一个新东西来替换旧系统，这样就能把自己从苦海里解救出来。"
+    },
+    {
+      "en": "(00:15:41):\nAnd I think projects where you acknowledge that you do need to do an uplift, but you make a very thoughtful staged plan as to how you're going to do that, and you really think through, okay, we don't need to touch all of this stuff, but we're going to take the recommendation system, it really needs to be uplifted and that's a well-contained, you know, API and so we can start to fix that without having to change the whole whatever web framework, right? So I do think there are ways to do these evolutions, but people really underestimate. They underestimate the time to migrate stuff from the old system to the new system, is a huge, huge problem.",
+      "zh": "(00:15:41):\n我觉得，有些项目会承认确实需要做一次升级改造，但同时会制定一个非常深思熟虑的分阶段计划，并且真正想清楚：这些东西我们不用动，但推荐系统确实需要升级，而它是一个边界清晰、封装良好的 API，所以我们可以先把它修好，不必把整个 Web 框架之类的都换掉，对吧？所以我认为，这类演进是有办法做的，只是人们严重低估了其中的难度。他们低估了把东西从旧系统迁移到新系统所需的时间，这是个非常非常大的问题。"
+    },
+    {
+      "en": "(00:16:24):\nParticularly when you're talking about systems where you have sort of external people using the system in some way, whether it's web UIs or APIs. You think, \"Oh, we kind of know what's going on, so it's not going to be that big a deal.\" Engineers notoriously, notoriously, notoriously, massively underestimate the migration time for old system to new system and that causes a lot of problems. By the way, you still have to support the old system while you're working on the new system. So I doubt many of the PMs in the audience are ever happy when they hear, we need to go away for six months, a year, two years to build this new thing and we just can't really add any features to the system in the interim.",
+      "zh": "(00:16:24):\n尤其是当你的系统有外部用户在以某种方式使用时，无论是 Web UI 还是 API。你会想：\"哦，我们大概知道是怎么回事，应该不是什么大事。\"工程师们出了名地、出了名地、出了名地严重低估从旧系统迁移到新系统的时间，而这会带来一大堆问题。顺便说一句，在做新系统的同时，你还得继续维护旧系统。所以我怀疑，在座的 PM 里没几个人会在听到\"我们需要离开六个月、一年、两年去做这个新东西，这期间基本没法给系统加任何功能\"时感到高兴。"
+    },
+    {
+      "en": "(00:17:08):\nThat's infuriating, I'm sure, and frankly that's a problem and I don't know that that should be an acceptable answer in many cases. There may occasionally again be a case where that is what has to happen, but I think most of the time you can't really afford to just say we're going to go away and we're not going to touch the system for a long time and we're going to build something new over here. So many things about why that doesn't make any sense. So this is a little bit of field of the blog post that you're referring to. So, if you've got a system that doesn't really need feature enhancement or development because it's just sort of fine and the users are using it.",
+      "zh": "(00:17:08):\n我敢说这让人火冒三丈，而且坦白讲，这本身就是个问题，我不认为在很多情况下这应该是一个可以接受的答案。偶尔可能确实存在必须这么做的情况，但我觉得大多数时候，你根本承受不起\"我们要走开很长一段时间不碰这个系统，在旁边另建一个新东西\"这种做法。这么做说不通的理由太多了。这也算是你提到的那篇博客文章的一部分内容。所以，如果你有一个系统，它其实并不需要什么功能增强或开发，因为它运行得挺好，用户也在正常用着。"
+    },
+    {
+      "en": "(00:17:47):\nAnd it's just annoying to the engineers, why in the world would you invest so much money in writing a new version of it? There's a little bit of a cognitive dissonance that sometimes happens if you need to do new stuff and the old system literally is not ... it's not possible to do the new stuff that you need to do, you need to figure out a path to get to a sustainable system or you can continue to add and evolve. You should be investing and so there does need to be an investment, but you have to ask yourself, if I could go away and not touch this and not do anything to it for a long period of time without it really harming my business, is it worthwhile to change it at all?",
+      "zh": "(00:17:47):\n它只是让工程师觉得烦而已，那你到底为什么要花那么多钱去重写一个新版本呢？这里有时候会出现一种认知失调：如果你确实需要做新功能，而旧系统真的已经……已经不可能支撑你要做的那些新东西了，那你就得找出一条路，走到一个可持续的、能继续添加和演进的系统上去。这种情况下你应该投入，也确实需要投入。但你必须问自己一句：如果我可以很长时间不碰这个系统、什么都不做，而业务也不会真正受损，那改造它到底值不值得？"
+    },
+    {
+      "en": "(00:18:28):\nDoes it matter, and there's some questions there. I also think that when people try to do rewrites, particularly again if it's something that you're really trying to just move to a new language for example or sort of modernize in a certain way, [inaudible 00:18:45] a lot of times people really underestimate what the old system does and how well they know what the old system does. There's so much logic buried in legacy systems, it tends to be undocumented, it tends to be weird. You haven't thought through all the business rules, you haven't thought through the data formatting and I think again, it's much, much harder to replicate all the important things from the old system to the new system than people expect.",
+      "zh": "(00:18:28):\n这件事到底重不重要？这里面有几个值得追问的问题。我还觉得，当人们试图做重写时——尤其是当你只是想换一门新语言，或者以某种方式做\"现代化\"改造时——[听不清 00:18:45]——很多时候人们严重低估了旧系统究竟做了多少事，也高估了自己对旧系统的了解程度。遗留系统里埋着大量逻辑，往往没有文档，往往很古怪。你没有把所有业务规则都想清楚，也没有把数据格式都想清楚。我再强调一次：把旧系统里所有重要的东西复制到新系统，比人们预期的要难得多得多。"
+    },
+    {
+      "en": "(00:19:14):\nSo there's more than that, but I do think sometimes you need to evolve systems and my advice would be when you're struggling making an evolution plan, take pieces potentially of the old system, uplift them, make them more scalable, make them easier to work with, clean up the tech debt, but trying to say we're going to just go away. We're going to rewrite, we're going to build something brand new and it's going to solve all our problems, it just very rarely works.",
+      "zh": "(00:19:14):\n问题还不止这些。但我确实认为，有时候你需要让系统演进。我的建议是：当你在为演进方案发愁时，可以把旧系统拆成一块块，逐块升级，让它们更具扩展性、更容易上手维护，把技术债清理掉。但如果你的说法是\"我们要走开，我们要重写，我们要造一个全新的东西，它能解决我们所有的问题\"——这种做法极少能成功。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:19:42):\nI think a lot of PMs will be like, \"Yes, thank you so much for saying this, because I think that's also always a big struggle between the ENG team and the PM team.\" So just to summarize what I think a lot of people miss or what you're saying a lot of people miss when they're thinking about let's rewrite this thing, is the migration to the new system, migrating customers, users, data to the new thing is going to take a lot longer than you expect. You underestimate knowing what it actually does and you're going to miss features and you can introduce new bugs. This actually is very similar to what I've seen with redesigning a whole product flow.",
+      "zh": "Lenny Rachitsky (00:19:42):\n我想很多 PM 会说：\"太好了，谢谢你说出这番话，因为这一直是工程团队和 PM 团队之间的一大矛盾。\"我来总结一下你说的、也是很多人忽略的点：当大家想着\"我们把这东西重写一遍吧\"的时候，第一，迁移到新系统——把客户、用户、数据迁到新东西上——花的时间会远超你的预期；第二，你低估了搞清楚它实际做了什么的难度，你会漏掉一些功能，还会引入新的 bug。这其实和我见过的\"重新设计整个产品流程\"的情况非常相似。"
+    },
+    {
+      "en": "(00:20:15):\nThere's always this sense of let's just rethink this onboarding flow from scratch or let's rebuild this part of the product and always it ends up being a negative experiment result. It always ends up being less good and then, you have to spend all this time clawing back to get to where you were and also, you forget the stuff that would ... the features that you had and you're like, \"Oh, shit, I forgot about that feature, I forgot about that feature.\" So it's interesting, there's a very similar situation in the product side. Okay, amazing. I'm going to go to a slightly different topic, which is around engineering leadership.",
+      "zh": "(00:20:15):\n总有那么一种冲动：我们把这个新手引导流程从头重新想一遍吧，或者我们把产品的这一部分重做一遍吧。结果实验数据总是负向的，效果总是更差，然后你得花大量时间一点点往回追，才勉强回到原来的水平。而且你会忘掉一些东西……忘掉原本已有的功能，然后惊呼：\"糟糕，我把那个功能给忘了，那个功能也忘了。\"所以挺有意思，产品侧也有非常类似的情况。好，太棒了。接下来我想换个稍微不同的话题，聊聊工程领导力。"
+    },
+    {
+      "en": "(00:20:45):\nSo I know you've written a lot about engineering leadership, you spent a lot of times with engineering leaders, so I have a few questions here. One is that I know that one of the things that haunts engineering leaders most is finding the balance between staying technical and their technical expertise, and their leadership expertise and basically finding the right altitude of how high ... where to be in the org and also how in the details to be, and also staying technical enough to be relevant. What have you learned in your own experience of finding that balance and how do you advise engineering leaders as they struggle with this?",
+      "zh": "(00:20:45):\n我知道你写过很多关于工程领导力的内容，也花了很多时间和工程领导者打交道，所以我有几个问题。第一个是，我知道最困扰工程领导者的一件事，就是如何在\"保持技术性、维持自己的技术专长\"和\"发挥领导力专长\"之间找到平衡——本质上就是找到合适的高度：在组织里应该站在什么位置，该深入到多细的细节，同时还要保持足够的技术敏感度，让自己不至于脱节。在你自己的经历中，关于如何找到这个平衡你学到了什么？当工程领导者为此纠结时，你会怎么建议他们？"
+    },
+    {
+      "en": "Camille Fournier (00:21:18):\nYeah, so one piece of advice I give everybody is don't stop being a hands-on technical until you feel like it's in your bones. You feel like you've got mastery that you could ... if you know a second language fluently or if you played an instrument really, really seriously for a long time or maybe a sport really, really seriously for a long time, you'll be familiar with the ... I haven't done that in a long time, but if I was to pick it up, it would be rusty, but I would get there pretty quickly, right? Maybe physically, I wouldn't be as strong as I was or whatever, but I would get there. You can do that with writing code.",
+      "zh": "Camille Fournier (00:21:18):\n嗯，我给所有人的一条建议是：在你觉得技术已经长进骨子里之前，别停止动手写代码。所谓长进骨子里，就是你觉得自己已经掌握了那种……如果你能流利地说第二门语言，或者你曾经非常非常认真地练过很长时间乐器，或者非常非常认真地练过很长时间某项运动，你就会熟悉这种感觉——\"我很久没做了，现在捡起来会有点生疏，但我很快就能找回状态\"，对吧？也许体能上不如从前那么强，或者别的什么，但我能回到那个水平。写代码也可以做到这一点。"
+    },
+    {
+      "en": "(00:21:58):\nYou can do that with technical skills if you do it for long enough, I think you can develop sort of a baseline mastery, where you're not going to be as fast and a lot of the challenges of being technical is actually in all the tooling and all the tooling evolution, but you're not going to be necessarily as fast as people who have been doing it, but you won't be completely clueless and I think that all the things you learn getting to that really comfortable mastery of some part of hands-on tech will stay with you and will help you just maintain a level of confidence in your own technical know-how and maintain a level of empathy for what it means to be a good engineer.",
+      "zh": "(00:21:58):\n技术能力也是一样，只要你练得足够久，我认为你就能形成一种基础性的 mastery（精通）。你可能不会那么快——保持技术性的一大挑战其实在于各种工具以及工具的不断演进——你不一定比一直在一线做的人更快，但你绝不会完全摸不着头脑。而且我认为，在把某一部分动手技术练到那种驾轻就熟的精通程度的过程中，你学到的一切都会留在你身上，帮助你持续保有对自身技术判断力的信心，也持续保有对\"做一名好工程师意味着什么\"的共情。"
+    },
+    {
+      "en": "(00:22:38):\nAnd I think just make you a lot less anxious about being hands-off, even though I think everybody who makes that transition for a year or two, especially if you're really have to be hands-off or you just don't have time to write code at all, you are going to be anxious for a while no matter what. The things to then think about from that point is, being technical is also just about knowing what's going on and paying attention and being able to ask ... what people care about with technical leaders in my experience is they want people who actually seem like they sort of understand what you're doing and can ask good questions and help guide you to better decisions without actually being the one who's like, \"Oh no, you need to use this library instead of that library.\"",
+      "zh": "(00:22:38)：\n我觉得这会让你对\"不再亲自动手\"这件事少很多焦虑。不过话说回来，凡是经历这个转变的人，头一两年——尤其是当你真的必须放手，或者压根没时间写代码的时候——无论如何都会焦虑一阵子。到了那个阶段，你要想的是：所谓\"懂技术\"，其实也在于知道正在发生什么、保持关注、能提出好问题。以我的经验，工程师们对技术领导者的期待是：这个人看起来真的理解你在做什么，能问出好问题，能引导你做出更好的决策，而不是那种跳出来说\"不行，你得用这个库，别用那个库\"的人。"
+    },
+    {
+      "en": "(00:23:25):\nIt's actually sort of annoying when somebody that's very senior and hands-off tries to tell you, don't use this library, use that library because I don't know about you, but I don't really believe people who have been hands-off for that long when they try to tell me what to do and the thing that I'm kind of the expert in right now, but I do appreciate it when I'm given more guidance around, well, have you considered this? Tell me about how you're planning to handle that situation. What are the major technical challenges with implementing this and that can actually spend the time to listen and ask thoughtful questions on the back of that.",
+      "zh": "(00:23:25)：\n一个很资深但早就不动手的人跑来告诉你\"别用这个库，用那个库\"，其实挺招人烦的。不知道你怎么想，反正我不太相信一个脱离一线那么久的人，在我当下最擅长的领域里指手画脚。但我确实很感激另一种指导方式：\"这个你考虑过吗？\"\"跟我说说你打算怎么处理那种情况？\"\"实现这个功能主要的技术难点是什么？\"——而且愿意花时间听你讲，在此基础上提出有深度的问题。"
+    },
+    {
+      "en": "(00:24:00):\nThe last thing I would say is surround yourself with smart technical people, also as much as you can, and be willing to listen to them, talk about tech and ask them questions about things. I feel like that's part of the reason that I am able to stay technically savvy and credible amongst people who work for me is not that I'm writing code because I'm not. But I am listening to a lot of very smart people talk about technology a lot, down to the level of I'm trying to debug this database issue, what the heck is going on? And just constantly being interested in those stories and learning from them and learning what really smart engineers are thinking about and worrying about.",
+      "zh": "(00:24:00)：\n最后我想说的是，尽可能让自己身边围绕聪明的技术人，愿意听他们讲，跟他们聊技术，向他们提问。我觉得我之所以能在下属面前保持技术上的敏锐和可信度，部分原因就在这里——不是因为我在写代码，我并没有写。而是我一直在听很多非常聪明的人大量地谈论技术，细到\"我在排查这个数据库问题，到底怎么回事？\"这种程度。我就是持续对这些故事感兴趣，从中学习，了解真正聪明的工程师在想什么、在担心什么。"
+    },
+    {
+      "en": "(00:24:47):\nThe more you can build that network of people that are still hands-on and stay in touch with that, I do think that helps a lot.",
+      "zh": "(00:24:47)：\n你越是能建立起这样一个仍在一线动手的人脉网络，并与之保持联系，我确实认为帮助会很大。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:24:56):\nSo on my last point, how are you actually doing that? Is it watching ... going to conferences with friends, something else?",
+      "zh": "Lenny Rachitsky (00:24:56)：\n那我最后想问，你具体是怎么做到的？是去看……跟朋友一起参加技术大会，还是别的方式？"
+    },
+    {
+      "en": "Camille Fournier (00:25:01):\nYeah, yeah. I mean, I guess for me it started with going to conferences, meeting people. Now, I'm in a lot of different chat groups where people are just sort of regularly communicating, staying in touch with ... staying in touch with former colleagues. I will admit I'm kind of a social person and I have a big network, so this may be easier said than done, but I do think being in the right group chats ... I also think, I'm sure reading various tech news and tech sort of commentary and discussion boards, I mean it's definitely a mixed bag of that stuff I think that like ... but there are smart people. You find the smart people in there, you sort of follow what they're saying. I think that's another good way to keep that perspective.",
+      "zh": "Camille Fournier (00:25:01)：\n嗯，是的。对我来说，一开始是去参加技术大会、认识人。现在我加入了很多不同的聊天群，大家在里面经常交流，也和前同事保持联系……和前同事保持联系。我得承认我是个挺爱社交的人，人脉很广，所以这事可能说起来容易做起来难。但我确实觉得，待在对的群聊里很有用……另外我也觉得，读各种科技新闻、技术评论和讨论区肯定也有帮助。这类内容良莠不齐，但里面确实有聪明人。你把那些聪明人找出来，跟着看他们说什么。我觉得这也是保持这种视角的好办法。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:25:51):\nIs it a sign, I wonder if you're not interested in that anymore that maybe you should move into something else. I don't know. If you're like, don't really pay attention to engineering technicalness.",
+      "zh": "Lenny Rachitsky (00:25:51)：\n我在想，如果你对这些都提不起兴趣了，是不是一个信号，说明你也许该转去做别的了。我也说不好。就是那种，你已经不太关心工程技术层面的东西了。"
+    },
+    {
+      "en": "Camille Fournier (00:26:02):\nIt's hard for me to say because I'm such a nerd. I really love tech. I'm in this industry, because I'm just actually genuinely very interested in certain corners, not every corner of technology but certain corners of technology. I want to know what the latest stuff that's happening in databases and infrastructure and I find it all very interesting. I find the problems interesting. So I think that makes me very successful because I just have that natural curiosity and passion and interest in it. But I don't know that that's a total prerequisite.",
+      "zh": "Camille Fournier (00:26:02)：\n这我很难说，因为我是个十足的技术宅。我是真心热爱技术。我之所以在这个行业，是因为我对技术的某些角落——不是所有角落，是某些角落——有着真实而强烈的兴趣。我想知道数据库和基础设施领域最新在发生什么，我觉得这些都特别有意思，那些问题本身就有意思。所以我觉得这正是我做得不错的原因：我天生就有这份好奇心、热情和兴趣。但我不确定这是不是一个绝对的前提条件。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:26:36):\nYeah, but you've been talking about ... it reminds me a little bit of this guy, LevelsIO on Twitter. Have you heard of this guy? He was just on Lex Friedman. Have you listened to that yet?",
+      "zh": "Lenny Rachitsky (00:26:36)：\n是啊，不过你刚才说的这些……让我想起 Twitter 上有个人，LevelsIO。你听说过他吗？他刚上过 Lex Fridman 的播客。你听了吗？"
+    },
+    {
+      "en": "Camille Fournier (00:26:47):\nI think maybe I saw a clip of it, but I haven't listened to it.",
+      "zh": "Camille Fournier (00:26:47)：\n我好像看过一个片段，但没完整听过。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:26:48):\nSo I think one of the most successful indie engineers where he just works on his own thing all by himself, never raises money, just launch his products that make money. And a funny thing about him is he works ... all stuff is in PHP and jQuery. He's just like, this works. I've always had this to do, learn Node.js, learn Python. And I'm like, I'm too busy to build ... while I'm building to learn these new things and he's been incredibly successful. So it touches on sometimes maybe you don't need to just keep rewriting to the newest frameworks.",
+      "zh": "Lenny Rachitsky (00:26:48)：\n我觉得他算是最成功的独立开发者之一了，完全一个人做自己的东西，从不融资，就是发布产品然后赚钱。有意思的是，他所有的东西都是用 PHP 和 jQuery 写的。他就说，这套能用啊。我一直有个待办事项：学 Node.js、学 Python。可我又想，我忙着做产品呢，哪有空一边做一边学这些新东西。而他就这样做得极其成功。所以这也说明，有时候你未必需要不停地用最新框架重写一遍。"
+    },
+    {
+      "en": "Camille Fournier (00:27:15):\nYeah, no, I mean look, I actually ... I feel like I know a lot of smart engineers who are in that category. They're like, we built amazing things in PHP and relatively simple SQL and so much of tech is over-engineering things and I don't totally disagree. I think the challenge is though, of course, what works as a one person show, doesn't always work in a scaled organization for better or for worse, we're in different like, you've got to match what makes one person really productive. Will it make 100 people, 1000 people, even 10 people really productive? That's always a little hard to tell and that's why I do think you should be not ... I think it's always a good idea to be keeping up with what's happening and what's changing in whatever kind of side of tech you're in, but not obsessively chasing every fad.",
+      "zh": "Camille Fournier (00:27:15)：\n对，是这样。其实我觉得我认识不少这一类的聪明工程师。他们会说，我们用 PHP 加上相当简单的 SQL 就做出了很棒的东西，而技术圈太多事情都是过度设计。我并不完全反对这个看法。但挑战当然在于：一个人单干时行得通的做法，放到规模化组织里未必行得通。不管这是好是坏，我们面对的是不同的情境——让一个人高效的那套东西，能让 100 个人、1000 个人、甚至 10 个人同样高效吗？这总是有点难判断。所以我认为你应该……我觉得持续关注你所处技术领域正在发生什么、有什么变化，始终是个好习惯，但不必走火入魔地去追每一个潮流。"
+    },
+    {
+      "en": "(00:28:15):\nI think being aware of, but not necessarily chasing them, but particularly, if you're working in groups, teams, larger companies, even midsize companies, there is some amount of, you're balancing the tech that makes one person go fast with the tech that makes 10 or 100 people go fast and those are not always exactly the same thing.",
+      "zh": "(00:28:15)：\n我觉得是要有所了解，但不一定非要去追。尤其是当你在团队、群组、大公司甚至中型公司里工作时，你需要在某种程度上做权衡：让一个人跑得快的技术，和让 10 个人、100 个人跑得快的技术，并不总是同一回事。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:28:35):\nJust to kind follow this thread a little bit and to kind of nerd snipe you a little bit, is there a platform or language or framework these days that you're either very excited about that you think is helping people move faster and do better work or the opposite just like this is ... everyone is excited but this is not good.",
+      "zh": "Lenny Rachitsky (00:28:35)：\n顺着这个话题再往下聊一点，也小小地\"钓\"一下你这个技术宅：现在有没有哪个平台、语言或框架，是你特别看好、觉得能帮大家跑得更快、把活干得更好的？或者反过来，大家都追捧但你觉得其实不行的？"
+    },
+    {
+      "en": "Camille Fournier (00:28:52):\nI will say this, one example I actually put in my own notes for this conversation was GraphQL. I would not tell a team to use or not use GraphQL at this point because it's a bit out of my expertise zone and my level of management. It's not really my job anyway, but it is one of the things that is both popular and thought relatively poorly of by most of the senior people that I know. And so, I guess I would say that's one where I would say if you're seriously thinking about it and you're not Facebook, you may really want to make sure you know what problem you're trying to solve because the impression that I have from sort of listening to people talk about it is that GraphQL is kind of trying to promise front-end engineers that they don't really have to collaborate with backend engineers.",
+      "zh": "Camille Fournier (00:28:52)：\n我这么说吧，我为这次对话准备的笔记里，实际写下的一个例子是 GraphQL。到了现在这个阶段，我不会去建议一个团队用或者不用 GraphQL，因为这有点超出我的专业范围和我所处的管理层级，本来也不该是我的职责。但它确实是这样一个东西：既很流行，又被我认识的大多数资深人士评价不高。所以我想说，如果你在认真考虑用它，而你又不是 Facebook，那你可能真得先搞清楚自己要解决的是什么问题。因为我听大家讨论下来得到的印象是：GraphQL 有点像在向前端工程师许诺，你们其实不必跟后端工程师协作。"
+    },
+    {
+      "en": "(00:29:49):\nAnd they can just sort of build whatever and it'll all be fine, and it just doesn't ever seem to work out that well for anybody who actually does it in practice. Again, obviously, it can work out that well because Facebook has made a great go of it. I'm sure there are other companies that are, but that's one where it's not that new but it remains one of these things where it seems like an interesting fad that maybe is burning a lot of people.",
+      "zh": "(00:29:49)：\n你们想怎么搭就怎么搭，一切都会没问题。可对真正在实践中这么做的人来说，结果似乎从来都不那么理想。当然，它显然也可以很成功，Facebook 就用得很好，我相信还有别的公司也是。但这属于那种不算新、却依然像是个有趣潮流的东西，而这个潮流可能正在坑到不少人。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:30:13):\nThat's awesome. I appreciate you sharing that. I don't know if this is exactly an example of this, but on that podcast levels, I forget his actual name, Peter I think, shared that whenever there's a framework that has a VC funded startup behind it, that's not a good sign because their job now is to convince engineers to use it and then pay for it and that's not necessarily going to be the best product.",
+      "zh": "Lenny Rachitsky (00:30:13)：\n太好了，谢谢你分享这个。我不知道这算不算同一类例子，不过在那期播客里，Levels——我忘了他真名，好像叫 Peter——提到，只要某个框架背后是一家拿了 VC 钱的创业公司，那就不是个好兆头。因为他们现在的任务就是说服工程师去用它、然后为它付费，而这未必会导向最好的产品。"
+    },
+    {
+      "en": "Camille Fournier (00:30:34):\nThat's true. Although I will say that some of the most time-wasting frameworks have also just come out of big companies, or the context of the big company that may have made that framework super useful within that context doesn't translate to startup or small company or even big company that doesn't have the rest of the context set, but I don't think ... He's not wrong. I also just think big companies share the blame on that one.",
+      "zh": "Camille Fournier (00:30:34):\n确实如此。不过我得说，一些最浪费时间的框架也出自大公司。或者说，某个框架在大公司的特定环境里可能极其好用，但那个环境没法平移到创业公司、小公司，甚至也没法平移到另一家不具备同样配套条件的大公司。但我不觉得……他说的没错。我只是觉得，这件事上大公司也难辞其咎。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:31:05):\nI guess we should all just come back to PHP and jQuery and be simple.",
+      "zh": "Lenny Rachitsky (00:31:05):\n我想我们都该回到 PHP 和 jQuery，简单点就好。"
+    },
+    {
+      "en": "Camille Fournier (00:31:09):\nMaybe.",
+      "zh": "Camille Fournier (00:31:09):\n也许吧。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:31:10):\nOkay, so to close out this thread on engineering leaders, finding the right balance, just to summarize your advice here. One is get to mastery before and is your advice here, get to this point before you move into engineering.",
+      "zh": "Lenny Rachitsky (00:31:10):\n好，那我们来收一下工程领导者如何找到平衡这个话题，总结一下你的建议。第一条是先达到精通——你这里的建议是，在转向工程管理之前先做到这一点？"
+    },
+    {
+      "en": "Camille Fournier (00:31:23):\nEngineering management. I will say part of this is also in particular, if you happen to be a woman or otherwise, underrepresented person in tech because people will tend to underestimate your technical abilities just unfortunately as a get-go. I also think it's particularly important to kind of develop that internal confidence in your abilities before you make this sort of scary leap, which is scary for everyone of have a ... if you have that mastery before you make the leap, I wish more people would do this because honestly, I do think there are a lot of people who never really gained the mastery. They go into management, they lose it and some of them are still perfectly good managers and look, there are good managers who were never technical to begin with.",
+      "zh": "Camille Fournier (00:31:23):\n工程管理。我要补充一点，尤其是如果你恰好是女性，或者在科技行业属于其他少数群体，因为很遗憾，人们从一开始就倾向于低估你的技术能力。我也认为，在做出这个令人胆怯的跳跃之前——这对每个人来说都挺吓人的——先在内心建立起对自身能力的信心，格外重要。如果你在跳之前就达到了精通……我真希望更多人这么做，因为说实话，我确实见过很多人从未真正达到精通就转去做管理，然后把技术丢了。他们中有些人依然是相当不错的管理者。而且你看，也有本来就不是技术出身的好管理者。"
+    },
+    {
+      "en": "(00:32:09):\nI don't want to say that that's impossible. I just think that if you care about being technical, if you are technical now and you want to maintain that tech-savvy, don't just become a manager the first time somebody offers it to you. Make sure you've really spent your good time writing code.",
+      "zh": "(00:32:09):\n我不想说那不可能。我只是觉得，如果你在意自己的技术能力，如果你现在是个技术人、并且想保持这份技术敏锐度，那就别在第一次有人给你管理岗位时就接下来。先确保你真的花了足够多的时间写代码。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:32:28):\nIs there a number of years heuristic you think about or some way to tell you that maybe you've hit that point?",
+      "zh": "Lenny Rachitsky (00:32:28):\n关于年数，你有没有什么经验法则，或者某种判断自己是否已经到了那个点的方法？"
+    },
+    {
+      "en": "Camille Fournier (00:32:34):\nI think this has been since disproven, but it was that 10,000 hours idea of mastery at some point. For me, it was like an undergraduate degree, a graduate degree, and four or five years of full-time work. So maybe I might be slow. I didn't start coding a lot in middle school like people might do now, but I felt like ... I took several years of hands-on work in a very intense undergraduate and graduate programs for me. So I do think it's probably somewhere in the 10-year range of really having spent a lot of your time over those years writing code and really understanding how to be a technical expert.",
+      "zh": "Camille Fournier (00:32:34):\n我记得有个\"一万小时精通\"的说法，虽然后来好像被证伪了。对我而言，大概是本科、研究生，再加四五年全职工作。所以也许我算慢的。我不像现在有些人那样从初中就开始大量写代码，但我觉得……我在强度很高的本科和研究生项目里，加上好几年的实操工作，才走到那一步。所以我确实认为大概需要十年左右——在这些年里真正把大量时间花在写代码上，真正搞懂怎么成为一名技术专家。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:33:17):\nGot it. So essentially if you're thinking about moving into management as an engineer, you may want to wait until you've done it for 10 years in some form, which I think is a lot longer than a lot of people would've thought. And I imagine many people are not doing that. And then, in your experience not doing it as well, it could be-",
+      "zh": "Lenny Rachitsky (00:33:17):\n明白了。所以本质上，如果你作为工程师在考虑转管理，可能要等到你以某种形式做了十年之后再转。我觉得这比很多人预想的要长得多。而且我猜很多人并没有这么做。那么按你的经验，没这么做的话，可能会——"
+    },
+    {
+      "en": "Camille Fournier (00:33:35):\nIf you were programming a lot in high school and you got an undergraduate degree, so let's say you've got six years-",
+      "zh": "Camille Fournier (00:33:35):\n如果你高中就大量编程，又拿了本科学位，那就算你有六年——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:33:42):\nI see.",
+      "zh": "Lenny Rachitsky (00:33:42):\n懂了。"
+    },
+    {
+      "en": "Camille Fournier (00:33:42):\nYou may only need four or five years of work, 40 hour a week writing code experience. I'm sure it depends on the company, but I do think when you see people that are 23, they are just out very recently out of school, it's a different thing if you're a founder and that's a whole different life, but if you're at a big company and somebody is like you have great communication skills, why don't you start to become a manager? Often they're actually pushing you to become a project manager, which is actually also the worst sort of path to real leadership in my opinion. If you don't feel like you're done ... Also, if you just don't feel like you're done, if you're still having fun writing code, don't rush becoming a manager, writing code is awesome. Have fun, enjoy it.",
+      "zh": "Camille Fournier (00:33:42):\n那你可能只需要四五年每周四十小时写代码的工作经验。我相信这因公司而异。但我确实觉得，当你看到那些 23 岁、刚出校门不久的人——如果你是创始人那是另一回事，那是完全不同的人生——但如果你在大公司，有人跟你说\"你沟通能力很强，要不要开始做管理？\"，他们往往其实是在把你推向项目经理的角色。在我看来，那恰恰是通往真正领导力最糟糕的一条路。如果你觉得自己还没写够……还有，如果你单纯就是还没写够，如果写代码对你来说依然充满乐趣，那就别急着去做管理。写代码太棒了，好好享受它。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:34:29):\nI know exactly what you mean. So I used to be an engineer, actually I was an engineer for 10 years. I definitely don't have mastery at this point. I moved into product from that and I definitely so missed actually just sitting there and writing code and building stuff, that was very hard to give up. I imagine you still missed that.",
+      "zh": "Lenny Rachitsky (00:34:29):\n我太懂你的意思了。我以前也是工程师，其实做了十年工程师。到现在我肯定谈不上精通。后来我转去做产品，我真的非常怀念那种坐在那儿写代码、把东西做出来的感觉，那太难割舍了。我猜你现在还是会怀念。"
+    },
+    {
+      "en": "Camille Fournier (00:34:45):\nI think I might've forgotten about it at this point, but there is nothing as satisfying because you get the fast feedback loop. It's just wonderful. Yeah.",
+      "zh": "Camille Fournier (00:34:45):\n我想我现在大概已经淡忘了，但没有什么比那更让人满足了，因为反馈循环特别快。那种感觉真的很美妙。是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:34:56):\nThis episode is brought to you by Coda. I use Coda every day to coordinate my podcasting and newsletter workflows from collecting questions for guests to storing all my research to managing my newsletter content calendar, Coda is my go-to app and has been for years. Coda combines the best of documents, spreadsheets and apps to help me get more done and Coda can help your team to stay aligned and ship faster by managing your planning cycle in just one location. Set and measure OKRs with full visibility across teams and stakeholders, map dependencies, create progress visualizations, and identify risk areas.",
+      "zh": "Lenny Rachitsky (00:34:56):\n本期节目由 Coda 赞助。我每天都用 Coda 来协调播客和 newsletter 的工作流：从收集给嘉宾的问题，到存放所有调研资料，再到管理 newsletter 的内容日历，Coda 一直是我的首选应用，用了好多年。Coda 把文档、表格和应用三者最好的部分融合在一起，帮我完成更多事情。它也能帮你的团队保持一致、更快交付——把整个规划周期集中在一个地方管理：设定并衡量 OKR，让各团队和利益相关方都能完整看到进展；梳理依赖关系，生成进度可视化，识别风险区域。"
+    },
+    {
+      "en": "(00:35:31):\nYou can also access hundreds of pressure tested templates for everything from roadmap strategy, to final decision-making frameworks. See for yourself why companies like DoorDash, Figma and Qualtrics run on Coda. Take advantage of this special limited-time offer just for startups. Head over to coda.io/lenny and sign up to get six free months of the team plan. That's coda.io/lenny to sign up and get six months of the team plan, coda.io/lenny. On the topic of moving into management, you wrote maybe the definitive book on engineering manager career path, and so when someone moves from IC to management, what do you find is the most surprising thing to them? What do they most often not understand or are surprised by like, \"Oh man, I did not see this as part of my job or my life.\"",
+      "zh": "(00:35:31):\n你还可以使用数百个经过实战检验的模板，涵盖从路线图战略到最终决策框架的各种场景。DoorDash、Figma、Qualtrics 这些公司都在用 Coda，你可以亲自看看原因。现在还有一项专为创业公司准备的限时特别优惠：访问 coda.io/lenny 注册，即可免费获得六个月的 Team 套餐。也就是 coda.io/lenny，注册领取六个月 Team 套餐，coda.io/lenny。回到转做管理这个话题——你写了可能是关于工程管理者职业路径最权威的一本书。那么当一个人从 IC（个人贡献者）转向管理岗时，你觉得最让他们意外的是什么？他们最常没搞明白、或者感到惊讶的是什么，比如\"天哪，我没想到这也是我工作或生活的一部分\"？"
+    },
+    {
+      "en": "Camille Fournier (00:36:24):\nYeah, I mean I think there's a few things. I do think ... assuming that they're actually trying to do it well, I do think there are a lot of people who move into management and then just don't really understand the job at all and aren't even self-aware enough to know that they don't understand it, but for those who are trying to do it, trying to do it well. I think a few things that tend to surprise them are the fact that you really don't own your time as a manager. Your team and your management and the company owns your time. More and more the more senior you become as a manager. I think individual contributors often think that if they become a manager, they will still have some of the freedom that they have as a senior individual contributor.",
+      "zh": "Camille Fournier (00:36:24):\n嗯，我觉得有几件事。前提是假定他们真的想把这份工作做好——我确实觉得有很多人转去做管理之后，压根就没搞懂这份工作，甚至连\"自己没搞懂\"这件事都意识不到。但对那些真心想做、想做好的人来说，我觉得有几件事往往会让他们吃惊：其一，作为管理者，你其实并不拥有自己的时间。你的时间归你的团队、你的上级和公司所有。而且你作为管理者越资深，这一点就越明显。我想个人贡献者常常以为，自己当了管理者之后，还能保留一部分作为资深 IC 时享有的自由。"
+    },
+    {
+      "en": "(00:37:08):\nBut then they'll also be able to tell people what to do and they'll have all this authority. And the reality is, management is much more ... I'm not a huge fan of servant leadership exactly, but management really is a service job. You are serving the team, you are serving the company. Your job is to help make things better and that usually doesn't mean that you're making all the decisions. It usually doesn't mean that you snap your fingers and people jump. Because if you try that, especially in tech, right? People are just going to revolt. They're not going to listen to you. It's just too hard to have ... that's not the culture that we live in.",
+      "zh": "(00:37:08):\n同时他们还觉得，自己可以指挥别人做事，会拥有很大的权威。但现实是，管理工作更像是……我并不完全推崇\"仆人式领导\"这个说法，但管理确实是一份服务性的工作。你在服务团队，你在服务公司。你的职责是让事情变得更好，而这通常并不意味着所有决定都由你来做，也不意味着你打个响指别人就得跳起来照办。因为你要真这么干，尤其在科技行业，对吧？大家只会造反，根本不会听你的。那种做法太难行得通了……我们所处的文化不是那样的。"
+    },
+    {
+      "en": "(00:37:53):\nAnd I don't think that's a good culture. I don't think that command and control, I tell you what to do and you do it. It just doesn't create creativity, right? It's the same thing as like PMs, trying to have all the ideas, right? No, you've got all these brilliant people working for you on a team, your job as a manager is not to tell them what to do in every single case. Occasionally, yes, a lot more. If you're trying to convince them of what you think should happen. In some ways, you're sort of nudging, you're encouraging, you're directing, you're setting guardrails for processes or behaviors or whatever, but it's not this glorious fearless leader.",
+      "zh": "(00:37:53):\n我也不认为那是种好文化。我不觉得命令与控制、我告诉你做什么你就照着做，能激发创造力，对吧？这就跟产品经理试图把所有点子都自己想出来一样，不行。你团队里有这么多聪明绝顶的人在为你工作，你作为管理者的职责，不是在每一件事上都告诉他们该怎么做。偶尔是的，但更多时候，你是在努力说服他们接受你认为应该发生的事。某种意义上，你是在轻推、在鼓励、在引导，在为流程或行为之类的东西设定护栏，而不是当一个光芒万丈、无所畏惧的领袖。"
+    },
+    {
+      "en": "(00:38:36):\nI make all these decisions and everyone looks up to me and it's awesome kind of job. It's much more grueling, much more ... you are really just sort of reacting to things in the moment. And it can be very ... it's a hard job. I do think particularly management when done well, when you're really trying to do it in a thoughtful kind, but also, productive way is a very hard job.",
+      "zh": "(00:38:36):\n我做所有决定，所有人都仰望着我——听起来是份很棒的工作。但实际上要累得多、苦得多……你其实只是在不停地应对眼前冒出来的各种状况。这份工作很难。我确实觉得，管理尤其如此：当你想把它做好，既用心又要有产出，这是一份非常难的工作。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:39:06):\nI wonder if engineering is where most ... where the highest percentage of people that move into management move back to IC. I've seen that a bunch and I wonder if engineers are the most common.",
+      "zh": "Lenny Rachitsky (00:39:06):\n我在想，工程是不是那个……转去做管理之后又回到 IC（个人贡献者）比例最高的领域？这种情况我见过不少，我很好奇工程师是不是最常见的。"
+    },
+    {
+      "en": "Camille Fournier (00:39:16):\nI don't know, but-",
+      "zh": "Camille Fournier (00:39:16):\n我不知道，不过——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:39:18):\nAfter realizing what you just said is true, like, \"Oh, what I done-\"",
+      "zh": "Lenny Rachitsky (00:39:18):\n就是在意识到你刚才说的那些是真的之后，比如\"哦，我都干了些什么——\""
+    },
+    {
+      "en": "Camille Fournier (00:39:22):\nSo do you not think product managers also do this? Because I think product managers also actually suffer from exactly this kind of-",
+      "zh": "Camille Fournier (00:39:22):\n那你不觉得产品经理也会这样吗？因为我觉得产品经理其实也恰恰受这个问题困扰——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:39:28):\nThey do.",
+      "zh": "Lenny Rachitsky (00:39:28):\n确实会。"
+    },
+    {
+      "en": "Camille Fournier (00:39:28):\nMaybe sometimes-",
+      "zh": "Camille Fournier (00:39:28):\n也许有时候——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:39:28):\nThey do.",
+      "zh": "Lenny Rachitsky (00:39:28):\n确实会。"
+    },
+    {
+      "en": "Camille Fournier (00:39:28):\nYeah.",
+      "zh": "Camille Fournier (00:39:28):\n嗯。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:39:30):\nBut interestingly, I was an engineering manager earlier in my career. I really did not like it. I was very unhappy in that role. As a PM manager though, I was very happy, it was a lot easier.",
+      "zh": "Lenny Rachitsky (00:39:30):\n但有意思的是，我职业生涯早期做过工程经理，我真的不喜欢，在那个位置上很不开心。可后来做 PM 的管理者，我就很开心，也轻松得多。"
+    },
+    {
+      "en": "Camille Fournier (00:39:43):\nYeah, because PMs are way easier to manage. PMs are awesome to manage. PMs want to ... they're just so helpful. They want to do this ... they're good communicators. I love managing PMs. I have to say, I have to say, just my experience, engineers are such a pain. They're all primadonnas. I am an engineer, but PMs are more fun to manage my experience. So actually, you have a point. You have a point.",
+      "zh": "Camille Fournier (00:39:43):\n是啊，因为 PM 好管太多了。管 PM 特别舒服。PM 愿意……他们就是特别配合，愿意做事……沟通能力也强。我很喜欢管 PM。我得说，我得说，就我自己的经验而言，工程师真是让人头疼，一个个都是大少爷脾气。我自己也是工程师，但按我的经验，管 PM 更有意思。所以你说得有道理，确实有道理。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:40:12):\nBut I wonder. Yeah, because I haven't seen a lot of PM managers move back to IC product management. I find that once you can build product through teams and not sit there all day in Excel and check in on deadlines and things, it's hard to give that part up. You kind of enjoy being higher up in that chain. Yeah. Kind of along these lines, something that you have a really interesting perspective on is one-on-ones. Most people are like have one-on-ones with everyone, have them regularly, they're really important. You actually have this contrarian take that maybe you should have less one-on-ones, especially as an engineering manager, you talk about that.",
+      "zh": "Lenny Rachitsky (00:40:12):\n不过我还是好奇。是的，因为我没见过多少 PM 管理者回头去做 IC 的产品工作。我发现一旦你能通过团队来做产品，而不是整天坐在 Excel 前面盯截止日期这类事，就很难再放弃这一部分了。你会挺享受处在这条链条更上游的位置。嗯。顺着这个话题，还有一件事你的看法特别有意思，就是一对一（one-on-one）。大多数人的说法都是：跟每个人都做一对一，定期做，这非常重要。但你有个反主流的观点——也许应该少做一点一对一，尤其是作为工程经理。聊聊这个吧。"
+    },
+    {
+      "en": "Camille Fournier (00:40:46):\nYeah, so to be clear, you should have one-on-ones with your direct reports and your manager and you should hold those sacred ... I tend to do my weekly or maybe every other week. So this is not about that set of one-on-ones. So the one-on-ones of the people that you are directly managing and with your own manager. But I think there is this ... I don't know if it's the remote work, sort of explosion that's happened or it's big companies or what, but what I've seen and I've heard a lot of friends at many companies complain about is this idea that everybody is doing one-on-ones with everyone else. So the manager is doing one-on-ones with their team. They're also doing one-on-ones with all of their peers.",
+      "zh": "Camille Fournier (00:40:46):\n好，先说清楚：你应该和你的直接下属、以及你自己的上级做一对一，而且要把这些时间当成不可侵犯的……我一般是每周一次，或者两周一次。所以我说的不是这一类一对一，不是你直接管理的人和你自己上级的那一类。但我觉得现在有这么一种现象……我不知道是因为远程办公的爆发式增长，还是大公司的问题，还是别的什么，总之我看到、也听到很多在不同公司的朋友抱怨：现在每个人都在跟其他所有人做一对一。经理跟自己团队做一对一，同时还要跟所有平级同事做一对一。"
+    },
+    {
+      "en": "(00:41:35):\nThey're doing one-on-ones with all of their stakeholders. They're doing one-on-ones with product and design. And I think that it's just not a scalable approach, right? Linearly scale with the number of relationships you have. And so, as your company grows, as the number of things your team supports grow, as the team grows, you just can't scale that way. You cannot expect to maintain a one-on-one approach to kind of organizational relationship building and awareness passed a fairly small team/company. I also think that people think that one-on-ones will solve all of their problems. And I think the reality is you have this one-on-ones with people that don't really want to have a one-on-one with you.",
+      "zh": "(00:41:35):\n还要跟所有利益相关方做一对一，跟产品、跟设计做一对一。我觉得这种做法根本没法规模化，对吧？它随着你的关系数量线性增长。所以随着公司变大、团队支撑的事情变多、团队本身变大，你根本没法这么扩展下去。超过一个相当小的团队或公司规模之后，你就别指望还能靠一对一的方式来建立组织内的关系、维持对全局的了解。我还觉得，很多人以为一对一能解决他们所有的问题。但现实是，你在跟一些其实并不想跟你做一对一的人做一对一。"
+    },
+    {
+      "en": "(00:42:30):\nIf they're not in the mind to invest in your relationship, if they don't really care about what you're doing, they actually may not like it that you're asking them for a one-on-one, let me show up like, because it's like, okay, well I should do this to be a good corporate citizen or whatever. But they're just like, why are we doing this? What is the point of this? I also think that one-on-ones, particularly when you use them first of stakeholder management. So when you're meeting with people that's not your team, but other stakeholders that you may need to deal with, if you have a lot of stakeholders ... so I've been in a lot of positions where I have a lot of internal stakeholders because I build internal platforms is a big part of what my job has been in the last many years.",
+      "zh": "(00:42:30):\n如果对方没心思投入你们之间的关系，如果他们其实并不关心你在做什么，那你要求跟他们做一对一，他们可能反而不高兴——表面上还是会来，因为觉得\"好吧，做个合格的公司公民就该这样\"之类的。但他们心里想的是：我们为什么要开这个会？这有什么意义？我还觉得，尤其是当你把一对一用于利益相关方管理时——也就是跟不属于你团队、但你必须打交道的其他利益相关方开会——如果你的利益相关方很多……我待过很多这样的岗位，内部利益相关方特别多，因为过去这些年，搭建内部平台一直是我工作的很大一部分。"
+    },
+    {
+      "en": "(00:43:07):\nHaving all these meetings as one-on-ones with those stakeholders can actually be kind of a weakness because when your stakeholders just tell you in a one-on-one that they're happy or unhappy with things, your unhappy stakeholders aren't hearing that. So you may have one really unhappy stakeholder and five really happy ones and all you're saying to your unhappy one is, \"Well, everybody else is happy and they're not seeing it for themselves.\" And they're just having to say, \"Trust me, because I've had these other one-on-ones with all these people and they're saying it's fine.\" And it just kind of sounds whiny.",
+      "zh": "(00:43:07):\n把这些会都开成跟利益相关方的一对一，其实可能是个弱点。因为当利益相关方只在一对一里告诉你他们对现状满意还是不满意时，那些不满意的人是听不到别人的声音的。于是你可能有一个非常不满意的利益相关方，和五个非常满意的，而你对那个不满意的人说的只是：\"其他人都挺满意的。\"可他们并没有亲眼看到，只能听你说：\"相信我，我跟这些人分别都聊过了，他们都说没问题。\"这话听起来就有点像在抱怨、在辩解。"
+    },
+    {
+      "en": "(00:43:37):\nAnd so, when you're dealing with a lot of stakeholders and trying to just rely on one-on-one management of that is actually not very productive in a lot of ways. So in general, I guess I just think people should respect their own time more. As much as I just said management, you're kind of at everyone's mercy and that is true, but also respect your time. Don't just load yourself up with meetings because you're a manager and that's your job. Do you really have something to talk to a person about? Do you really need to ... when you have a one-on-one meeting with someone, you are asking for their time. You shouldn't just be doing that kind of haphazardly for fun.",
+      "zh": "(00:43:37):\n所以当你面对很多利益相关方，还想单纯依靠一对一来管理这些关系，在很多方面其实效率很低。总的来说，我想我就是觉得，大家应该更尊重自己的时间。虽然我刚才说做管理某种程度上是被所有人牵着走，这也是事实，但你还是要尊重自己的时间。不要仅仅因为你是经理、这就是你的工作，就把自己塞满会议。你真的有事要跟这个人聊吗？你真的需要……当你跟某个人开一对一时，你是在索取对方的时间。你不该随随便便、图个热闹就这么干。"
+    },
+    {
+      "en": "(00:44:24):\nThis is a little bit of my personality. I'm not a great company networker. Some people are really good at just like, let's go to get coffee, let's go to lunch and let's hang out and build a relationship. And honestly, those people are really successful in many ways that I am not. I do sort of envy that skill. I'm really good if I work with you. If I work with you on something, generally speaking, people really come to respect me because I'm very engaged and I'm a really good collaborator in various ways, but I'm really bad at just getting to know you random one-on-one, where we don't have a purpose to the meeting.",
+      "zh": "(00:44:24):\n这跟我的性格有点关系。我不太擅长在公司里搞人脉。有些人特别擅长那种\"我们去喝杯咖啡吧、去吃个午饭吧、一起聊聊建立关系\"，说实话，这些人在很多方面比我成功得多。我确实有点羡慕这种能力。如果是跟你共事，我很行。只要我们一起做某件事，一般来说人们都会很认可我，因为我投入度很高，在各方面都是很好的合作者。但那种没有明确目的、纯粹认识一下的随机一对一，我就特别不擅长。"
+    },
+    {
+      "en": "(00:44:57):\nAnd that's not to say those are always bad, but I do think that a lot of people with ... that's your comfort zone, if that getting to know you, random, relationship building one-on-one is your comfort zone, I should probably do more of them. You should probably do fewer of them because you should always be pushing yourself to get out of your comfort zone and are you really getting something out of that or are you just being able to tick a checkbox that says, I had eight meetings today, therefore I was productive.",
+      "zh": "(00:44:57):\n这并不是说这类会一定不好。但我确实觉得，很多人……如果那种随机的、纯认识一下、建立关系的一对一正是你的舒适区，那我大概应该多做一点，而你大概应该少做一点。因为你始终应该逼自己走出舒适区。而且你真的从中获得了什么吗？还是只是能打个勾，说\"我今天开了八个会，所以我很高效\"？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:45:26):\nYeah, that super resonates. Kind of pulling on this thread of how you operate and how you work something that I've heard you're really known for, is creating a work culture where people work really hard but also, have a really good work-life balance. And when we were chatting, you, you actually told me you're not a great believer in working too hard. Can you just talk about this philosophy on building a great culture where people don't work too hard but also, get stuff done and don't burn out?",
+      "zh": "Lenny Rachitsky (00:45:26):\n嗯，这点我特别有共鸣。顺着你如何做事、如何工作这条线，我听说你很有名的一点是：营造一种大家工作很努力、但同时工作与生活平衡也很好的文化。我们之前聊的时候，你其实跟我说，你并不太信奉拼命工作。能聊聊这套理念吗——怎么打造一种优秀的文化，让大家不用过度工作，却又能把事情做成，还不会倦怠？"
+    },
+    {
+      "en": "Camille Fournier (00:45:51):\nI think we all understand that if we could just figure out and focus on really the most important things, we would just ... everything would be better. And it's hard to figure out what the most important things are, but overwork kind of lets you just sidestep doing the hard work of figuring out what's important in the first place. I listened to one of your podcasts where you talked to someone who said, if you've never fired someone and regretted it, you don't know where the line is, of who you should and shouldn't buy. And I will admit I have mixed feelings about that, although I get what you're saying. If you don't regularly reset your expectations of what you should and shouldn't let slide, do you have any idea where the line of what is actually important to work on is?",
+      "zh": "Camille Fournier (00:45:51):\n我想我们都明白，如果能真正想清楚、并聚焦在最重要的事情上，一切都会变好。难的是搞清楚什么才是最重要的事，而过度工作恰恰让你绕开了这件最难的活儿——先想清楚什么重要。我听过你的一期播客，嘉宾说：如果你从来没有开除过一个人然后后悔，那你就不知道那条界线在哪里，不知道谁该留、谁不该留。我承认我对这话的感受比较复杂，虽然我理解他的意思。但如果你不定期重新校准自己的预期——什么可以放过、什么不能放过——那你真的知道那条线在哪儿吗？知道到底什么事情才真正值得投入吗？"
+    },
+    {
+      "en": "(00:46:41):\nI just think ... and the thing about that is it's not like firing people where you do it once or twice and you regret it and you learn pretty quickly, unfortunately. I think you actually have to kind of regularly test the circumstances and challenge with, am I really getting the most out of myself? Am I really producing the best value or am I just making ... swaging my internal guilt about I need to work 60-hour weeks, I need to sleep in the office, I need to whatever, to show that I'm a hard worker and I care. And so, I guess I do really think that people should challenge themselves to be focused and get the important stuff done and always be asking themselves what is important to do?",
+      "zh": "(00:46:41):\n我只是觉得……而且关键在于，这跟开人不一样。开人这事你做过一两次、后悔过，很快就学会了，很遗憾。但这件事你得经常去检验当下的情况，反复问自己：我真的把自己发挥到极致了吗？我真的在创造最大的价值，还是只是在缓解内心的愧疚——觉得自己必须一周工作 60 小时，必须睡在办公室，必须怎样怎样，才能证明我很拼、我很在乎？所以我想我确实认为，人应该逼自己保持专注，把重要的事做完，并且始终追问自己：什么才是值得做的事？"
+    },
+    {
+      "en": "(00:47:37):\nAnd what's important to do does change over time. But if you're not regularly doing an audit of your time and trying to knock things off that list that don't matter, you're probably wasting a lot of time on things that don't matter and okay, you don't want to work less. You love working a lot, that's fine, but you could probably just be getting a lot more valuable stuff done if you would do these audits regularly, right? I also think people don't delegate enough. So, if you don't delegate, then you get overwhelmed because your team doesn't know how to do anything, because you haven't bothered to spend the time delegating, which actually takes more time initially, usually, you have to teach people whatever it is that you're trying to get them to do.",
+      "zh": "(00:47:37):\n而\"什么值得做\"是会随时间变化的。但如果你不定期审视自己的时间，把清单上那些不重要的事划掉，那你很可能就是在大量浪费时间在不重要的事情上。好吧，你不想少工作，你就是热爱长时间工作，那也没问题，但如果你定期做这种盘点，你大概能完成多得多的有价值的事，对吧？我还觉得人们授权不够。你不授权，就会被压垮，因为你的团队什么都不会——而你之所以没教会他们，是因为你懒得花时间去授权。而授权这件事，通常一开始反而更费时间，因为你得手把手教他们你想让他们做的那件事。"
+    },
+    {
+      "en": "(00:48:19):\nNot always, sometimes they'll surprise you and they're better at it than you are, but maybe not. And so, you have to teach them, but then you finally ... you freed yourself up to scale. So I guess I'm just a real believer that working hard and a focused way for over fewer hours I think is a more productive way to approach work. And I think I have lived my career that way. I've been successful in it and I have encouraged it and people who have worked for me, and I think I've seen a lot of success through it, but it's not a thoughtless exercise. It's an active process of constant reflection to get to that focus.",
+      "zh": "(00:48:19):\n当然也不总是这样，有时他们会给你惊喜，做得比你还好，但也可能不会。所以你得教他们，但教完之后，你终于……把自己解放出来，可以规模化了。所以我真的很相信：用更少的工时、以专注的方式努力工作，是更高效的工作方式。我自己的职业生涯就是这么过来的，我也因此取得了成功；我一直鼓励在我手下工作的人这么做，我看到很多人因此受益。但这不是不动脑子就能做到的事，它是一个持续反思的主动过程，唯有如此才能达到那种专注。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:49:11):\nFor someone that is listening to this and is like, I want to start doing this, is there anything ... any specific practice you've found useful or any specific tactic to actually do this well?",
+      "zh": "Lenny Rachitsky (00:49:11):\n如果有人听到这里，心想\"我也想开始这么做\"，有没有什么……你觉得有用的具体做法，或者能把这件事做好的具体策略？"
+    },
+    {
+      "en": "Camille Fournier (00:49:23):\nI think there's different approaches you could take, right? One approach you could take is just like every Friday I'm going to stop working at 4 PM or something, let's say, and I am not, or I'm not going to let myself work this weekend. Forcing yourself to log off, forcing yourself to have boundaries and saying ... and then doing out of what did I get done, I think can help. That's scary. And people don't like doing that, but I do think that that's one of the best ways to do it is really just saying, I'm going to log off. I'm going to log off every day this week at 6 PM. I'm going to ... because your brain is probably going to keep thinking.",
+      "zh": "Camille Fournier (00:49:23):\n我觉得有好几种路径可以走，对吧？一种是，比如规定自己每周五下午 4 点就停止工作，或者这个周末绝不让自己加班。强迫自己下线，强迫自己设立边界，然后复盘一下：我到底完成了什么？我觉得这会有帮助。这挺吓人的，人们不喜欢这么干，但我确实认为这是最好的办法之一——就是明确告诉自己：我要下线了。这周每天下午 6 点我都要下线。我要……因为你的大脑多半还是会继续转。"
+    },
+    {
+      "en": "(00:50:10):\nYou might still be a little stressed out, you're still thinking about work, you're still worrying about it, but there is a difference between thinking about it and doing it, and particularly for those of you who are earlier in your careers, this was actually, I think one of the reasons that I did get to mastery was because I was extremely good at being focused when I was at work, when I was a hands-on programmer and really writing code for many of the hours of the day. And that meant I was not ... this was pre heavy social media. I was much less distracted, which I don't know if I would be able to do it in the modern era as easily, but having that real heavy focus time because I was like, \"I don't want to work on the weekend. I don't want to stay here until 9 PM every night. I just want to get this done.\" And it meant that I didn't do quite as many copies.",
+      "zh": "(00:50:10):\n你可能还是有点焦虑，还在想工作，还在担心，但\"想着它\"和\"做着它\"是有区别的。尤其对你们中职业生涯还处于早期的人来说——我觉得我之所以能达到精通，原因之一就是我在上班时极其擅长保持专注。那时我还是个一线程序员，一天里很多个小时都在真正写代码。这意味着我不会……那还是社交媒体泛滥之前的年代，我受到的干扰少得多。我不知道在今天这个时代我还能不能那么轻易做到，但当时我能有那种高强度的专注时间，是因为我心里想的是：\"我不想周末还工作，我不想每晚都待到 9 点，我就想把事情做完。\"这也意味着我没喝那么多咖啡。"
+    },
+    {
+      "en": "(00:50:58):\nI didn't go to lunch and chat with people all every day, but I was very, very productive and I learned to get a lot done in a short period of time. And I do think learning those skills earlier in your career and then continuing to apply them throughout your career is another piece of advice.",
+      "zh": "(00:50:58):\n我没有天天去吃午饭跟人闲聊，但我的产出非常非常高，我学会了在短时间内完成大量工作。我确实认为，在职业生涯早期就练成这些技能，然后在整个职业生涯中持续运用它们，是另一条建议。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:51:16):\nIn terms of staying and getting focused, is there anything that helps you focus? Is it like headphones, a drink? What gets you in the zone?",
+      "zh": "Lenny Rachitsky (00:51:16):\n说到保持专注，有什么东西能帮你进入状态吗？比如耳机、某种饮料？什么能让你进入心流？"
+    },
+    {
+      "en": "Camille Fournier (00:51:24):\nI mean, yeah, I have a lot of rituals. I have my caffeination rituals.",
+      "zh": "Camille Fournier (00:51:24):\n嗯，是的，我有很多仪式。我有自己的一套摄入咖啡因的仪式。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:51:31):\nSay more.",
+      "zh": "Lenny Rachitsky (00:51:31):\n展开说说。"
+    },
+    {
+      "en": "Camille Fournier (00:51:32):\nWell, I mean I can't drink coffee anymore because my stomach got messed up at some point, but I drink tea in the morning. I drink caffeinated water also. I have a Diet Coke at lunch, so I have these rituals of my caffeine hits that help me. I have to be in a quiet place. I do find non-music that is ... I really like Four Tet, for example, as music to focus or the new Andre 3000 Flute album is extremely good for focusing, where it's not quite predictable, no lyrics and not quite predictable. For me, that helps me focus a lot. I can't be listening to any words and focus. My brain just cannot ignore words. So those are some of the things I use to help folks.",
+      "zh": "Camille Fournier (00:51:32):\n是这样，我现在不能喝咖啡了，因为我的胃不知什么时候出了问题，但我早上喝茶。我也喝含咖啡因的水。午餐时来一罐健怡可乐。所以我有一套固定的咖啡因补给节奏，这对我很有帮助。我必须待在安静的地方。我确实发现某些非歌曲类的音乐……比如我很喜欢 Four Tet，用来专注特别好；或者 Andre 3000 新出的那张长笛专辑，也非常适合专注——它不那么可预测，没有歌词，走向也不完全在意料之中。对我来说，这特别有助于集中注意力。我没法一边听着有人声歌词的东西一边专注，我的大脑就是没办法忽略词语。这些就是我用来帮助自己的一些方法。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:52:24):\nThat is awesome. I have a similar caffeine strategy. I'm drinking tea always during these podcasts and this little thing I got here and then, my wife doesn't want me to drink Diet Coke because she thinks the sugar and it is not good, but I still drink it sometimes and it works great. I switched to green tea. That's my approach. Start with black tea and then switch to green tea.",
+      "zh": "Lenny Rachitsky (00:52:24):\n太棒了。我也有类似的咖啡因策略。录这些播客的时候我一直在喝茶，就用我手边这个小玩意儿。我太太不希望我喝健怡可乐，她觉得里面的糖不好，但我偶尔还是会喝，效果很好。我后来换成了绿茶，这就是我的做法：先喝红茶，再换成绿茶。"
+    },
+    {
+      "en": "Camille Fournier (00:52:40):\nThat's smart.",
+      "zh": "Camille Fournier (00:52:40):\n挺聪明的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:52:41):\nMan, there's so many things you shared that I wanted to dig into. Let me share a couple of things. Your point about delegating I thought was really important, and there's another benefit to learning to delegate, which is team members feel empowered. You give them a chance to take on responsibility and they feel like I have an opportunity to show I can do this other thing.",
+      "zh": "Lenny Rachitsky (00:52:41):\n天哪，你分享的东西里有太多我想深挖的了。我先说两点。你关于授权的观点我觉得特别重要，而且学会授权还有另一个好处：团队成员会感到被赋能。你给了他们承担责任的机会，他们会觉得\"我有机会证明自己也能做这件事\"。"
+    },
+    {
+      "en": "Camille Fournier (00:53:02):\nYeah, and you're never going to scale if you don't delegate.",
+      "zh": "Camille Fournier (00:53:02):\n是的，而且不授权你就永远无法规模化。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:53:06):\nYeah, and it's hard to start learning to do that, but once you get good at it, it becomes so great. I love just delegate everything every time, and people enjoy it. They're like, \"Amazing. You're giving me opportunity.\" The thing you said about how ... if you're not sometimes regretting something you cut or potentially firing someone you don't regret, Elon actually, Elon Musk has a great approach to this. I don't know if you've heard his philosophy on optimizing. He has this whole five-step process of figuring out how to optimize something, and one of them is try to cut things like, do we need this thing or not? And if you don't recognize that 10% of stuff you cut, it was a mistake, you're probably not cutting enough stuff.",
+      "zh": "Lenny Rachitsky (00:53:06):\n对，刚开始学着这么做很难，但一旦熟练了就特别爽。我喜欢每次都尽可能把事情授权出去，大家也很享受，他们会说：\"太好了，你在给我机会。\"你刚才说的那个……如果你从来没有为自己砍掉的某件事后悔过，或者从没开除过一个让你事后后悔的人——Elon，其实 Elon Musk 在这方面有个很好的方法论。不知道你听没听过他关于优化的那套理念。他有一整套五步流程来判断怎么优化一件事，其中一步就是尝试砍东西：我们到底需不需要这个？如果你砍掉的东西里没有 10% 事后被证明是砍错了，那你多半砍得还不够多。"
+    },
+    {
+      "en": "Camille Fournier (00:53:45):\nYou'll have to figure out your own metrics. But I definitely think testing the limits, it's scary though. I'm going to be honest. Doing that is always scary. It brings up like, I forgot to finish the assignment nightmares of school, especially for the overachievers that often end up in these kinds of companies and jobs. Again, you got to do things that scare you or you're never going to grow.",
+      "zh": "Camille Fournier (00:53:45):\n你得找到属于自己的衡量标准。但我确实认为要去试探边界——不过说实话，这挺吓人的。这么做永远让人害怕。它会勾起那种\"作业忘了写完\"的学生时代噩梦感，尤其是对那些常常最终进入这类公司和岗位的完美主义优等生来说。还是那句话，你得去做让自己害怕的事，否则你永远不会成长。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:54:14):\nOkay, I'm going to go in a whole different direction. You've got a book coming out about platform engineering and platform teams. This is something that I get a lot of questions about. A lot of people are thinking about moving to a platform team or struggling working on a platform team or struggling working with a platform team. So I have a bunch of questions along these lines. The first is I asked a bunch of people that worked with you what to ask you and someone that worked with you shared this quote about his frustration working with platform teams that he's often complaining to you about and he works on customer-facing products. And so, he said platform teams that are often slow.",
+      "zh": "Lenny Rachitsky (00:54:14):\n好，我要换个完全不同的方向了。你有一本关于平台工程和平台团队的书要出版。这是我收到大量提问的话题。很多人在考虑转到平台团队，或者在平台团队里干得很挣扎，或者跟平台团队协作时很挣扎。所以我这方面攒了一堆问题。第一个是这样的：我问了一圈跟你共事过的人该问你什么，其中一位跟你共事过的人分享了他常向你抱怨的、与平台团队合作时的挫败感——他做的是面向客户的产品。他说，平台团队往往很慢。"
+    },
+    {
+      "en": "(00:54:48):\nThey're often pushing us to compromise on features to adopt their systems. They often get infinite funding even though they don't have to show any ROI. And so, maybe from the perspective of working with a platform team, say you're building something customer-facing, any tips for effectively working with a platform team and building a great relationship there.",
+      "zh": "(00:54:48):\n他们常常逼我们在功能上妥协，好去适配他们的系统。他们往往能拿到无限的预算，却根本不需要证明任何 ROI。所以，也许可以从\"与平台团队合作\"的角度来讲——假设你在做面向客户的产品，有什么建议能帮你高效地与平台团队协作，并建立良好的关系？"
+    },
+    {
+      "en": "Camille Fournier (00:55:08):\nI'm very sympathetic to anybody who feels that way because part of the reason that I wrote this book, I co-wrote it with a friend, Ian Nolan, is that so many platform teams are guilty of all the things that he's complaining about, that my friend was complaining about, that they don't listen, they're not delivering effectively, they're not explaining their value to the company. And it is infuriating when you're dealing with that. And honestly, I'm very sympathetic. The thing that I would say though is the more you can, first of all, spend the time understanding that the platform team's problems a little bit and trying to collaborate and work with them and be clear about what it is you actually need and how you're willing to work with them, I think the better.",
+      "zh": "Camille Fournier (00:55:08):\n我特别能理解有这种感受的人。我写这本书——是和朋友 Ian Nolan 合写的——有一部分原因就在于，太多平台团队确实犯了他抱怨的那些毛病：不听别人的需求，交付效率低下，也说不清自己对公司到底有什么价值。碰上这种情况真的很让人窝火，说实话，我非常能共情。不过我想说的是，首先，你越是愿意花点时间去了解平台团队自己的难处，试着跟他们协作，把自己真正需要什么、愿意怎么配合讲清楚，结果就会越好。"
+    },
+    {
+      "en": "(00:56:01):\nI think if you get mad and you just try to avoid them or undermine them or whatever, that may work in the long run, but it's just going to make everything worse in the short run. So I do think that if you've got a platform team that you're frustrated with, some tips, I would put are like, \"Look, find the parts of that team that are good because I'm sure there are some,\" right? Maybe the databases team is awesome. And really make sure you are maintaining a good relationship with that part of the team and you can point to how you are collaborating extremely well with that part of the team. Help give them product feedback.",
+      "zh": "(00:56:01):\n我觉得，如果你一气之下就躲着他们，或者暗地里拆他们的台，长远看也许行得通，但短期内只会让所有事情都变得更糟。所以，如果你对一个平台团队很不满，我有几条建议。第一，找出这个团队里做得好的部分，因为我敢肯定一定有，对吧？也许数据库团队就很棒。那就务必跟这部分人保持好关系，并且能拿出证据，说明你和他们配合得非常顺畅。另外，帮他们提供产品层面的反馈。"
+    },
+    {
+      "en": "(00:56:44):\nThis is annoying but sometimes needs to happen because a lot of companies, I actually think product ... you need to have a product mindset and frankly, you need to have product managers to build good platforms, internal platforms. A lot of companies just don't do this. They don't believe that they should waste head count on product managers for internal teams. So you end up with this platform team that has a lot of smart engineers, but they don't really know what to build. So they're just sort of building whatever they think is right. And so sometimes your job is to product manage them, is to tell them, these are the problems that we have and this is what we need.",
+      "zh": "(00:56:44):\n这事挺烦人的，但有时候就是得有人做。因为我觉得很多公司在产品这块……你需要有产品思维，坦白说，要做好平台、做好内部平台，你需要产品经理。可很多公司就是不这么干，他们不认为应该把人头\"浪费\"在内部团队的产品经理身上。结果就是，平台团队里有一堆聪明的工程师，却不知道该做什么，只能凭自己的感觉，觉得什么对就做什么。所以有时候，你的工作就是替他们做产品管理：告诉他们，我们遇到的是这些问题，我们需要的是这些东西。"
+    },
+    {
+      "en": "(00:57:16):\nAnd the clearer you can be about that, particularly when they don't have a product team, oftentimes, you can kind of lead them from the side in that way. And so I think that's another approach that I would take when you're in that situation. Find the parts of the team that are working and working well with your team and make sure you develop those relationships and try to just get over the anger and frustration and just be clear about what it is that you need and help them understand what they should really be doing and building.",
+      "zh": "(00:57:16):\n你把这件事说得越清楚，尤其是当他们没有产品团队的时候，往往就能用这种方式从旁引导他们。所以我觉得，身处这种局面时，这是另一条可以走的路：找出团队中运转良好、和你们配合顺畅的那部分，把这些关系经营好；然后尽量放下愤怒和挫败感，把自己需要什么讲明白，帮他们搞清楚真正该做、该建的是什么。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:57:48):\nThat is really interesting advice. So especially, you're saying if they don't have a PM helping, make sure they're guiding things well, is you can help them ... basically help them think through stuff that will benefit them and also, help the stuff that you're trying to get done.",
+      "zh": "Lenny Rachitsky (00:57:48):\n这个建议很有意思。也就是说，尤其当他们没有 PM 帮忙把关方向的时候，你可以帮他们……本质上是帮他们把一些事情想清楚，既对他们有好处，也能推动你自己想完成的事。"
+    },
+    {
+      "en": "Camille Fournier (00:58:03):\nYeah.",
+      "zh": "Camille Fournier (00:58:03):\n对。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:58:04):\nThat's awesome advice. Okay, so what about from the leadership perspective, trying to build an effective platform team, do you have any advice on how to structure these teams and incentivize these teams to help them be successful?",
+      "zh": "Lenny Rachitsky (00:58:04):\n这建议太棒了。好，那换个角度，从领导者的视角看，要打造一支高效的平台团队，在团队怎么搭、怎么激励才能让他们成功这件事上，你有什么建议？"
+    },
+    {
+      "en": "Camille Fournier (00:58:17):\nFirst of all, I'm a very strong believer that platform engineering has to involve software engineering. If you don't have any software engineers on your platform team and you only have more operations systems engineers, DevOps, SRE, which I realize there are some SREs that are software engineers, but they tend to not want to write big software. I think you're kind of missing the picture. Platform engineering is not just maintaining cloud infrastructure and doing small scripts or blueprints or enablement projects for other teams, because that doesn't really create a cohesive and coherent platform. It doesn't create products and frankly you need to be ... platforms are products, ultimately.",
+      "zh": "Camille Fournier (00:58:17):\n首先，我非常坚信一点：平台工程必须包含软件工程。如果你的平台团队里一个软件工程师都没有，全是偏运维的系统工程师、DevOps、SRE——我知道有些 SRE 本身就是软件工程师，但他们通常不太愿意写大型软件——那我觉得你就没抓住要领。平台工程不只是维护云基础设施，写点小脚本、做点蓝图模板，或者给别的团队做些赋能项目，因为这些并不能真正形成一个内聚、连贯的平台，也造不出产品。说白了，你得意识到：平台归根结底就是产品。"
+    },
+    {
+      "en": "(00:59:04):\nYou should be thinking about how do I create coherent offerings that make this company more productive? So you need software engineers. Yes, you need sort of operations systems, SRE specialists as well. And of course, you need product people. I had product teams on ... product managers for all of my platform teams. I've really developed out that practice in the companies that I've worked for doing this because I just believe that you're not going to get great results if you just believe that to engineers and engineering management. They will do their best and you do occasionally find engineers that have really great product instincts in this space, but the actual details.",
+      "zh": "(00:59:04):\n你应该思考的是：我怎么做出连贯一致的能力供给，让这家公司更有生产力？所以你需要软件工程师。是的，你也需要运维系统、SRE 方面的专家。当然，你还需要产品人员。我带过的每一支平台团队都配了产品经理。在我待过的公司里，我是真的把这套做法建立起来了，因为我就是相信：如果你把这事全交给工程师和工程管理，指望他们尽力就好，你是拿不到好结果的。偶尔你确实能碰到在这个领域产品直觉极佳的工程师，但具体到那些细节……"
+    },
+    {
+      "en": "(00:59:49):\nAnd focus of the product work is just you can't write a bunch of code and/or manage a big software engineering team and be a product manager at the same time. That's actually just asking, I think, too much of people to do that really well, at least for very long. So I think when it comes to structuring a team, recognize this is not just like SRE V2. This is more than that. You want software engineers, you want systems engineers, you want product people. And then, one of the reasons you want product folks is because you want to be thinking about impact-based, outcome-based approaches, not just like, \"Well, we built this thing that seemed cool, we adopted this technology from this company because that's what everybody on the internet is talking about.\"",
+      "zh": "(00:59:49):\n产品工作的细节和专注度要求就是：你没法一边写大量代码、或者管一支庞大的软件工程团队，一边还兼任产品经理。我觉得这实际上是对人要求太高了，很难长期做好。所以在团队搭建上，要认识到这不是什么\"SRE 2.0\"，它远不止于此。你要软件工程师，要系统工程师，也要产品人员。而需要产品人的原因之一，是你希望团队用影响力导向、结果导向的方式思考，而不是\"我们做了个看起来挺酷的东西\"\"我们引入了某家公司的技术，因为网上人人都在聊它\"。"
+    },
+    {
+      "en": "(01:00:36):\nWhether it's VC funded or big company. We actually thought about what are the problems the engineers at my company are facing? How can we improve their productivity or deliver leverage to this business through whatever it is we're building, right? Are we reducing the cycle time for engineering tasks? Are we solving problems that are preventing products from launching and scaling? Are we making really meaningful cost reductions or efficiencies and, in our products or in our platforms? These are some examples of measurable contributions, but I think one of the challenges is that people create these platform teams and think that they can be sort of divorced from having an impact focus because it's like, \"Well, you just got to run the infrastructure and make sure it works.\"",
+      "zh": "(01:00:36):\n不管那家公司是拿了 VC 的钱，还是家大厂。我们真正该想的是：我公司的工程师正面临什么问题？我们做的这个东西，能不能提升他们的生产力，或者为业务带来杠杆？对吧？我们有没有缩短工程任务的周期时间？有没有解决那些阻碍产品上线和规模化的问题？有没有在产品或平台上带来实实在在的成本下降或效率提升？这些都是可衡量贡献的例子。但我觉得挑战之一在于，很多人组建了平台团队，却觉得它可以不必关注影响力，理由是\"你只要把基础设施跑起来、保证它能用就行了\"。"
+    },
+    {
+      "en": "(01:01:29):\nAnd it's like, \"No, you actually do still have to do ... if you do that OKR stuff or goal setting,\" or whatever, you've got to take a lot of the best practices of product. It's a little different in the internal world, but it's still very important if you want to do platforms.",
+      "zh": "(01:01:29):\n但不是这样的。你其实还是得做……如果你们搞 OKR 或者目标设定那一套，就得把产品领域的很多最佳实践搬过来。在内部场景里会有些不一样，但只要你想做平台，这些依然非常重要。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:01:45):\nOn the line of having PMs within the platform teams. Some of the best PMs I've ever worked with where PMs on platform teams, and that just tells me, it's not like where you put PMs that are just meant like that's ... where you could have some of the highest leverage because platform teams enable the rest of the company to move faster.",
+      "zh": "Lenny Rachitsky (01:01:45):\n说到在平台团队里配 PM——我合作过的一些最优秀的 PM，恰恰就是平台团队的 PM。这让我意识到，并不是说你把 PM 放到那儿只是……而是那里可能恰恰是杠杆最高的位置，因为平台团队能让公司其他所有人跑得更快。"
+    },
+    {
+      "en": "Camille Fournier (01:02:01):\nYeah.",
+      "zh": "Camille Fournier (01:02:01):\n嗯。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:02:02):\nAnd one difference there, I'm curious if you agree, is your ratio of PM to engineer can be a lot higher. You can have a lot more engineers per PM on platform teams.",
+      "zh": "Lenny Rachitsky (01:02:02):\n还有一点不同，不知道你是否认同：PM 和工程师的配比可以拉得更开，平台团队里一个 PM 可以对应更多工程师。"
+    },
+    {
+      "en": "Camille Fournier (01:02:10):\nYeah. Yeah, I think that's right because I think so much of the work in a platform team is not exactly product work. A lot of it is like scaling or really deep kind of technical, like I got to figure out how to actually do this technical thing or I've got to do this performance efficiency and you don't always need a product spec for that, right? It is often just a very engineering heavy task. So yes, I think the ratios do tend to be a bit different.",
+      "zh": "Camille Fournier (01:02:10):\n对，我觉得是这样。因为平台团队里很大一部分工作并不完全是产品工作，很多是扩容，或者非常深的技术问题——比如我得搞清楚这个技术难题到底怎么解，或者我得把性能效率做上去——这类事情并不总需要一份产品需求文档，对吧？它往往就是工程属性极强的任务。所以是的，我觉得配比确实会有些不一样。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:02:42):\nWe dove over right into this topic. Maybe it might be helpful to help people understand what is a platform team, just what are examples of teams that would be considered platform teams.",
+      "zh": "Lenny Rachitsky (01:02:42):\n我们一下子就扎进这个话题了。也许先帮大家理解一下什么是平台团队会更好——有哪些团队算是平台团队，能举些例子吗？"
+    },
+    {
+      "en": "Camille Fournier (01:02:51):\nI mean, I guess the high level definition that I have of platform engineering is if you are developing and operating platforms that ... where they're trying to manage overall system complexity and deliver leverage to your business. So a lot of the teams that people think about nowadays and when they're talking about platform teams, they're talking a lot about teams that may have formerly been called dev tools. For example, so your CI/CD tooling for the company, a lot of the cloud infrastructure provisioning and tooling. If you're at a company with certain technical problems, you may very well be building semi bespoke storage systems. For example, maybe part of your platform teams. I actually think that there are ... And then, actually web frameworks ... Web mobile framework and support for that.",
+      "zh": "Camille Fournier (01:02:51):\n我对平台工程的大致定义是：你在开发和运维一些平台，目的是管理整个系统的复杂度，并为业务提供杠杆。所以现在大家谈到平台团队时，很多时候说的其实是以前被叫做\"开发者工具\"的那类团队。比如公司内部的 CI/CD 工具链，大量的云基础设施配置和相关工具。如果你所在的公司有某些特定的技术难题，你可能真的在自建半定制化的存储系统——这也可能是平台团队的一部分。我其实觉得还有……另外就是 Web 框架，Web、移动端框架以及对它们的支持。"
+    },
+    {
+      "en": "(01:03:50):\nThat set of engineering can also be part of a platform offering. I actually kind of believe that there's also sort of what you might call integration platforms or platforms that are in between that infrastructurey developer tooly stuff and products. So billing platforms for example, if you have a single billing platform for all of the different products in your company, that shares a lot of overlaps in the challenges of those more dev tools, infrastructurey platform teams because you're probably supporting lots of different product lines that are using this system that needs to be able to scale with certain efficiencies. You need to still do the product discovery.",
+      "zh": "(01:03:50):\n这一类工程工作也可以算作平台的一部分。我其实还认为存在一种你可以称之为\"集成平台\"的东西，或者说介于基础设施、开发者工具那类工作和产品之间的平台。比如计费平台：如果公司里所有不同产品共用一个计费平台，它面临的挑战跟那些偏开发者工具、偏基础设施的平台团队高度重叠，因为你要支撑很多条不同的产品线，这个系统必须能在一定效率下扩展。同时你仍然需要做产品探索。"
+    },
+    {
+      "en": "(01:04:33):\nYou probably have a little bit more of a business product focus than the pure internal tools teams, but that gets to the blended area.",
+      "zh": "(01:04:33):\n相比纯粹的内部工具团队，你可能会更偏业务和产品一些，但这就进入了两者交融的地带。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:04:44):\nFor founders that are earlier stage or companies that are smaller hearing this and they're like, \"Oh, shit do I need a platform team?\" So yeah, you're shaking your head, if people aren't watching on YouTube. What's a sign that's time maybe to start creating a platform team and setting aside resources for something like that?",
+      "zh": "Lenny Rachitsky (01:04:44):\n那些处在更早期阶段的创始人，或者规模更小的公司，听到这些可能会想：\"糟糕，我是不是也需要一个平台团队？\"嗯，你在摇头——没在 YouTube 上看视频的朋友可能不知道。那么，什么信号说明该开始组建平台团队、为这类事情专门划出资源了？"
+    },
+    {
+      "en": "Camille Fournier (01:05:00):\nSo first of all, I think it gets to be like, you have 50 plus engineers. I don't think this is the kind of thing that you start when you are 10 engineers, right? But when you are ... so there's a lot of ad hoc coordination that's probably happening amongst your engineering groups right now, where maybe you just have one ... you have your GitHub and somebody is making sure that all of that stuff is sort of working. You have a few cloud databases and you got a couple of people on each team and they kind of share notes to figure out what's going on or whatever. Okay, it's all good, but at some point, you hit either a lot of inefficiency where you're seeing the same people across a bunch of different teams.",
+      "zh": "Camille Fournier (01:05:00):\n首先我觉得，大概得到你有 50 个以上工程师的时候。我不认为这是你在只有 10 个工程师时就该启动的事情，对吧？但当你是……现在你的各个工程小组之间大概有很多临时性的协调工作。也许你只有一个……你有 GitHub，有个人负责保证这些东西都能正常跑；你有几个云数据库，每个团队里有那么几个人，他们互相通个气，搞清楚状况之类的。好，这都没问题。但到了某个节点，你会遇到大量低效的情况：你发现同一类人分散在一堆不同的团队里。"
+    },
+    {
+      "en": "(01:05:54):\nEach team has the same kind of people having to solve the same kinds of problems. It just seems like why do I have three people in every team, dealing with this instead of centralizing it and making it a little more efficient. It also could be that you hit some core scaling issue that starts to really need a dedicated team to solve. Again, that could be developer productivity. Every development team is trying to do it their own way and everybody is just super slow because you just can't get code released and it all has to be coordinated across every different team and it's just like, what is going on? We need to fix that or you actually have a technical challenging area that needs a focused team to fix the scaling.",
+      "zh": "(01:05:54):\n每个团队都有同样类型的人，在解决同样类型的问题。你就会想，为什么我要在每个团队里放三个人处理这件事，而不是把它集中起来、做得更高效一点？另一种情况是，你撞上了某个核心的扩展性瓶颈，真的需要一个专门的团队来解决。同样，这可能是开发者效率问题：每个开发团队都按自己的一套来，所有人都慢得要命，因为代码根本发不出去，什么都得跨团队协调，你就会想，这到底怎么回事？我们得解决这个问题。或者你确实有一个技术上很有挑战的领域，需要一支专注的团队来解决扩展性问题。"
+    },
+    {
+      "en": "(01:06:36):\nThose are some of the signs that you may want to start thinking about a platform team, but it's really like ... generally speaking, I would not jump into it early. This is something for companies that have matured where it's worth investing and making people internally more productive and centralizing certain functions just from a cost and efficiency basis at minimum.",
+      "zh": "(01:06:36):\n这些都是你可能该开始考虑平台团队的信号。但说实话……总体而言，我不会太早跳进去。这是给已经成熟的公司准备的事情——到了那个阶段，投入资源提升内部人员效率、把某些职能集中起来，哪怕仅仅从成本和效率的角度看也是值得的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:07:02):\nSay you're on a platform team, say you're an engineer or even a PM, any advice for how to be successful and thrive within that environment and be a great platform team.",
+      "zh": "Lenny Rachitsky (01:07:02):\n假设你就在一个平台团队里，是工程师，甚至是 PM，对于如何在这种环境中做出成绩、如鱼得水，打造一支优秀的平台团队，你有什么建议？"
+    },
+    {
+      "en": "Camille Fournier (01:07:11):\nIf you want to do platforms. If you're an engineer, certainly if you're an engineer or an engineering manager, you've got to remember that half of the work is actually the operational quality, operational excellence of these things. Platform engineering is not just writing code and then throwing it over the walls to someone. Being interested and passionate about the operational challenges and scaling bits of systems I do think is fairly important, if you want to be a great platform engineer from a software engineer perspective, if you're more like a product manager, \"Look, you've got to really care about ...\" I think you got to be really both interested in working with really smart engineers who are going to know way more than you do about things.",
+      "zh": "Camille Fournier (01:07:11):\n如果你想做平台。如果你是工程师——当然，无论你是工程师还是工程经理——你必须记住，有一半的工作其实是运维质量、运维卓越性。平台工程不是写完代码就隔着墙扔给别人。对运维层面的挑战、对系统扩展性的那些细节抱有兴趣和热情，我认为相当重要，如果你想从软件工程师的角度成为一名出色的平台工程师的话。如果你更偏产品经理，\"听着，你得真正在意……\"我觉得你必须既乐于跟那些非常聪明的工程师共事——他们在很多事情上懂得比你多得多。"
+    },
+    {
+      "en": "(01:08:06):\nAnd almost being a really good, not necessarily zero to one but past one person because actually a lot of the best platform type offerings in companies start in individual application teams. An application team has a problem and they solve it for themselves and it turns out that that's actually a really good idea for how to solve that problem. So a good platform team is often looking around for those and then sort of taking them and then assimilating them and making them available to more and more people. And so, I think if you want to be in that kind of zero to one building the brand new stuff all the time, you may not be as happy in a platform team.",
+      "zh": "(01:08:06):\n而且你几乎得是一个很好的\"从一到多\"的人，而不一定是\"从零到一\"的人。因为公司里很多最好的平台型产品，其实最初都诞生于具体的应用团队。某个应用团队遇到一个问题，他们为自己解决了它，结果发现这个解法其实非常好。所以优秀的平台团队常常是在四处寻找这样的东西，把它们拿过来、吸收整合，再提供给越来越多的人。因此我觉得，如果你想要的是那种一直从零到一、不断造全新东西的感觉，你在平台团队里可能不会那么开心。"
+    },
+    {
+      "en": "(01:08:45):\nBut if you're really interested a little bit more of taking things over, stabilizing, scaling them, making them efficient, making them evolve as a company evolves, I think you'll be happier in that circumstance.",
+      "zh": "(01:08:45):\n但如果你更感兴趣的是接手已有的东西，把它稳定下来、扩展开来、变得更高效，让它随着公司的演进而演进，我想你在这种环境里会更快乐。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:09:01):\nAwesome. Is there anything else along these lines before we wrap up and yet a very exciting lightning round that you think might be helpful for folks working with platform teams or working on a platform team, building platform teams?",
+      "zh": "Lenny Rachitsky (01:09:01):\n太好了。在我们收尾、进入令人期待的快问快答环节之前，关于这条线还有什么你觉得对那些跟平台团队合作、在平台团队里工作、或者正在组建平台团队的人有帮助的吗？"
+    },
+    {
+      "en": "Camille Fournier (01:09:14):\nI think there are two things that we haven't touched on or maybe three that are really hard about platform teams and that I think don't get much press, which is running platform projects is a little bit different than running agile projects. You can take a lot of the best practices you may have learned from agile type product delivery, but you are running longer, running larger scale, more complex builds because a lot of the stuff that you build at the platform level just takes longer. It's a little bit more complicated. So you've got to be willing to get into that kind of stuff, especially if you're in a management job in that space.",
+      "zh": "Camille Fournier (01:09:14):\n我觉得有两件事我们还没聊到，也许是三件，都是平台团队真正难的地方，而且我认为很少被提及。第一，跑平台项目跟跑敏捷项目有点不一样。你可以沿用很多从敏捷式产品交付中学到的最佳实践，但你面对的是周期更长、规模更大、更复杂的构建，因为平台层面很多东西天然就是要花更长时间，也更复杂一些。所以你得愿意投身这类工作，尤其是当你在这个领域担任管理岗位时。"
+    },
+    {
+      "en": "(01:09:55):\nYou are going to deal with a lot of migrations as well. So it is very annoying. Migrations happen, even if you don't force them on people, your a cloud provider is going to say, oh, you've got to migrate from EKS view 19 to 121 or whatever, and that may require changes in code and then that's a real pain in the butt for all of the application teams. So people who are interested in how to smooth over the customer and company impact of this underlying change, I think we'll be very happy in platform teams. If you're not interested in that, you may not enjoy the work as much. There's just a lot of detail oriented work and platforms. And then of course, the final part is the stakeholders are a nightmare. My friend who wrote the question about how his product or his platform partners drive him crazy. I have no doubt he drives them crazies.",
+      "zh": "(01:09:55):\n你还会 dealing with 大量迁移。这非常烦人。迁移总会发生，就算你不强推给大家，你的云服务商也会说：哦，你得从 EKS 1.19 迁到 1.21 之类的，而这可能需要改代码，对所有应用团队来说都是件极其头疼的事。所以，那些有兴趣去平滑这类底层变更对客户和公司造成的影响的人，我想会在平台团队里过得很开心。如果你对此不感兴趣，可能就不会那么享受这份工作。平台工作里有大量注重细节的活儿。当然，最后一部分是：利益相关方简直是噩梦。我那位朋友提问说他的产品或平台搭档快把他逼疯了——我毫不怀疑他也把对方逼疯了。"
+    },
+    {
+      "en": "(01:10:55):\nBecause you've got all of these stakeholders, your peers and tech, maybe product managers, maybe executives that are like, what is this team? Are they really worth the money? Why are we spending so much on it? I don't understand what they're doing. I could do it better in some cases. So there's actually a big part of the job, particularly as either product managers or engineering leadership is stakeholder management and really learning how to do that well. And that is not always, that's probably I think universally agreed to be the least fun part of the job. I don't think anybody loves it, but it is certainly a skill set. I'm glad that I have. And so, I think if you are thinking about building one of these teams.",
+      "zh": "(01:10:55):\n因为你面对着一大堆利益相关方：技术上的同级同事，可能还有产品经理，可能还有高管，他们会问，这个团队是干嘛的？他们真的值这么多钱吗？我们为什么在这上面花这么多？我搞不懂他们在做什么。有些情况下甚至觉得我自己能做得更好。所以这份工作有很大一部分——尤其是对产品经理或工程负责人而言——是利益相关方管理，以及真正学会把这件事做好。而这并不总是……我想大家普遍公认这是工作中最没意思的部分。我不觉得有人喜欢它，但它确实是一项技能。我很庆幸自己具备这项技能。所以我觉得，如果你正在考虑组建这样一支团队……"
+    },
+    {
+      "en": "(01:11:40):\nAnd you're like, I can just do the fun tech stuff or the cool product stuff, I'm really passionate about engineering productivity or I'm really passionate about state scale storage systems and I don't want to think about any of the other stuff. You may not actually be happy in the long run in leadership positions. It may be fine as an individual contributor, but for leaders in particular, there's a lot more to it than the fun tech problems, the fun operations problems, even the product.",
+      "zh": "(01:11:40):\n而你想的是，我只想做那些有趣的技术活儿，或者酷炫的产品工作，我对工程效率特别有热情，或者我对超大规模存储系统特别有热情，其他那些事我一概不想操心。那么长远来看，你在领导岗位上未必会开心。做独立贡献者也许没问题，但对管理者来说，这份工作远不止是有趣的技术难题、有趣的运维难题，甚至不止是产品本身。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:12:07):\nYou said there's a few things we haven't touched on. Is there anything else?",
+      "zh": "Lenny Rachitsky (01:12:07):\n你说还有几件事我们没聊到。还有什么别的吗？"
+    },
+    {
+      "en": "Camille Fournier (01:12:13):\nThat's the fastest and anybody who's interested, my book will be coming out in the next couple of months from O'Reilly and covers all of this depth.",
+      "zh": "Camille Fournier (01:12:13):\n最快的方式就是——有兴趣的人可以关注一下，我的新书未来几个月内会由 O'Reilly 出版，里面把这些内容都讲得很深。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:12:22):\nYeah, is there a date specifically people should watch out for?",
+      "zh": "Lenny Rachitsky (01:12:22):\n好的，有没有具体的日期，大家可以留意一下？"
+    },
+    {
+      "en": "Camille Fournier (01:12:25):\nI think it's actually pre-order on Amazon now. It's called Platform Engineering, and then, there's ... I think it's like a guide for technical product and people leaders, something like that. But I think the release ... I don't know exactly when the Kindle release will be, but we're still in copy edits, but it should be done pretty soon.",
+      "zh": "Camille Fournier (01:12:25):\n我记得现在 Amazon 上已经可以预购了。书名叫《Platform Engineering》，副标题大概是……面向技术、产品和团队管理者的指南之类的。至于上市时间……我不确定 Kindle 版具体什么时候上线，我们还在做文字校订，不过应该很快就好了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:12:42):\nOkay, amazing. So you can pre-order it now. Rolling to it obviously in the show notes and description, it's called Platform Engineering. Before we get to a very exciting lightning round, I want to take us to a recurring segment on this podcast that I call AI Corner. AI is very top of mind for a lot of people and I'm always curious how people are finding it valuable in their work or in their life. So the question is there anything you've found AI to be helpful with ... in your AI work? Any way you use it in an interesting way?",
+      "zh": "Lenny Rachitsky (01:12:42):\n好，太棒了。所以现在就能预购。我当然会在节目笔记和简介里放上链接，书名是《Platform Engineering》。在进入激动人心的快问快答环节之前，我想先带大家来到本播客的一个固定栏目，我称之为\"AI 角\"（AI Corner）。AI 是很多人当下最关心的话题，我一直很好奇大家在工作或生活中是怎么用它、觉得它哪里有价值。所以问题是：你有没有发现 AI 在哪些方面帮到了你……在你的工作中？有没有什么有意思的用法？"
+    },
+    {
+      "en": "Camille Fournier (01:13:11):\nI find it helpful, for example, if I've written a sentence and I'm like, I like this sentence, but I feel like, I don't like the phrasing or the format that I've used, it needs to be edited, but I can't quite figure out how. I will often put it into ChatGPT and be like, \"Can you reframe this? Can you rephrase this for me?\" It doesn't always work well, but sometimes it does. It's like, \"Oh yeah, if I just switched this around or changed this word choice, it's a much easier to read sentence.\" I do think it's ... I think it's just before that and small. I think it's large, lots of texts I haven't had as much luck with. I'm a little bit of an AI novice still, I would say.",
+      "zh": "Camille Fournier (01:13:11):\n我觉得它挺有用的，举个例子，我写完一个句子，心想这句话我喜欢，但措辞或者句式我不太满意，需要改一改，可我又想不出怎么改。这时我常常把它丢进 ChatGPT，说：\"你能换个说法吗？能帮我重新表述一下吗？\"效果不总是好，但有时候确实不错。它会让我意识到：\"哦对，只要把这里调个顺序，或者换个词，这句话读起来就顺畅多了。\"我确实觉得它……我觉得也就限于这种小而短的场景。大段大段的文本，我用起来就没那么顺利了。我得说，我在 AI 方面还算是个新手。"
+    },
+    {
+      "en": "(01:13:52):\nWhat I will say is that AI is really bad, if you try to ask it for quotes or at least ChatGPT is. I haven't used a lot of the other ones that much. I actually saw there was some Twitter or some social media thing that's like, did Francis Ford Coppola get fake reviews from ChatGPT of the new, what is it, Agopolus.",
+      "zh": "(01:13:52):\n我要说的是，如果你让 AI 给你找引言，它非常不靠谱，至少 ChatGPT 是这样。其他几个我用得不多。我还真看到 Twitter 上、或者说社交媒体上有个事儿，说 Francis Ford Coppola 是不是从 ChatGPT 那儿拿到了新片的假影评，那部片子叫什么来着，Agopolus。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:14:14):\nYeah.",
+      "zh": "Lenny Rachitsky (01:14:14):\n是的。"
+    },
+    {
+      "en": "Camille Fournier (01:14:14):\nAgopolus maybe.",
+      "zh": "Camille Fournier (01:14:14):\n可能叫 Agopolus 吧。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:14:14):\nYeah.",
+      "zh": "Lenny Rachitsky (01:14:14):\n嗯。"
+    },
+    {
+      "en": "Camille Fournier (01:14:16):\nAnd I was like, I actually had that scenario where I was like, I need a quote ... I was looking for quotes for the book and I was like, maybe ChatGPT knows, but I was like, \"Can you give me any good quotes on ...\" I forget what it was. Let's just say it was on managing complexity or something like that, and it gave me these really interesting quotes. I was like, that's great, but I better double check that. And they were not real. They were never real, not a single quote. And I'd be like, that's not actually a real quote. Yes, you're right. That's not, so here's a different one.",
+      "zh": "Camille Fournier (01:14:16):\n我当时就想，我自己也遇到过这种情况。我在给书找引言，心想也许 ChatGPT 知道，于是我问：\"你能给我一些关于……的好引言吗？\"我忘了具体是什么主题了，就当是关于管理复杂性之类的吧。它给了我一些特别有意思的引言。我心想，太好了，不过我还是核实一下吧。结果全是假的。没有一句是真的，一句都没有。我就说，这根本不是真实的引言。它回：\"是的，你说得对，那不是真的，那我换一条。\""
+    },
+    {
+      "en": "(01:14:45):\nI was like, that's still not a real quote, so don't ask it for quotes because ... or if you do, make sure it's a real quote and not just an interestingly phrased ... I mean good summarization in some ways of the text, it was sort of quoting from, just not an actual quote.",
+      "zh": "(01:14:45):\n我说，这仍然不是真的引言。所以别让它给你找引言……如果非要这么做，一定要确认那是真实存在的引言，而不只是一句措辞巧妙的……我是说，从某种角度看它算是不错的总结，像是在引用原文，但那并不是真正的原话。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:15:06):\nThat's a good reminder of just generally don't assume what it's telling is true. Generally, it's not giving you real things. It's making things up and usually they're right, but often they might not be right. That's a really good reminder. On that first tactic, is there a prompt that you find helpful for how to actually feed it in there? Is it just here's a line, help me come up with a better version of it?",
+      "zh": "Lenny Rachitsky (01:15:06):\n这是个很好的提醒：总体上不要假定它告诉你的就是真的。它给你的通常不是真实的东西，而是编出来的，大多数时候是对的，但也常常可能不对。这个提醒非常好。回到你说的第一个用法，有没有你觉得好用的 prompt，具体怎么把内容喂给它？就是直接说\"这是一句话，帮我想个更好的版本\"吗？"
+    },
+    {
+      "en": "Camille Fournier (01:15:26):\nNo, I have not figured out the prompt engineering thing at all. I tried to get it to summarize a paper for me the other day, and it literally gave me the summary of a different paper, and then I asked friends and they were like, \"Well, here's a summary.\" I was like, \"Actually, that seems like a good summary.\" And they're like, \"Well, first I told the AI that it was an expert in the field and that it needed to read carefully and that it was really smart,\" and I'm just like, how do I have to manage the machine? I already have to manage all of these humans? Why are you making me manage machines now too, please?",
+      "zh": "Camille Fournier (01:15:26):\n没有，prompt engineering 这套我完全没搞明白。前几天我想让它帮我总结一篇论文，结果它给我的居然是另一篇论文的摘要。后来我去问朋友，他们说：\"喏，这是摘要。\"我说：\"这个看起来确实不错。\"他们说：\"首先我告诉 AI，它是这个领域的专家，需要仔细阅读，而且它非常聪明。\"我就想，我怎么还得管理机器？我已经要管这么多人类了，为什么现在还要让我管机器，拜托？"
+    },
+    {
+      "en": "Lenny Rachitsky (01:16:00):\nI thought this was going to solve all of our problems. Yeah, that role. There's an acronym for how to approach engineering, and there's always like give it the role. Here's the role you're going to play for me. You are an amazing writer and here's what I want from you. Yeah. I'm also very bad at it. By the way, Claude I here is really good at writing. That's one of its superpowers, so if you want to try writing, that's worth trying. Claude by Anthropic. On the second point you made of fake quote. So, yeah, Francis Ford Coppola is coming out with this movie with ... As you mentioned, this trailer is just full of all these quotes that people supposedly said about all his other movies that Godfather and stuff. And they're all like, these are terrible ... They're all terribly mean quotes about his movies.",
+      "zh": "Lenny Rachitsky (01:16:00):\n我还以为这能解决我们所有的问题呢。是啊，那个角色设定。有一套关于怎么写 prompt 的方法论缩写，其中总有一条是\"给它一个角色\"：这是你要为我扮演的角色，你是一位出色的写作者，以下是我希望你做的事。对，我也很不擅长这个。顺便说一句，我这边的 Claude 写作能力真的很强，这是它的超能力之一，所以如果你想试试写作类的任务，值得一试。就是 Anthropic 出的 Claude。再说你提到的第二点，假引言。是的，Francis Ford Coppola 要出一部新片……就像你说的，那支预告片里塞满了各种据称是别人评价他以往作品的引言，《教父》之类的。而那些引言全都……全是对他电影极其刻薄的评价。"
+    },
+    {
+      "en": "(01:16:41):\nIt turns out, yeah, they're all not real quotes, and they actually took down the trailer, I just read because he's just making up quotes by famous critics.",
+      "zh": "(01:16:41):\n结果呢，没错，那些引言全是假的。我刚看到消息，他们已经把预告片撤下来了，因为那些所谓知名影评人的话都是编出来的。"
+    },
+    {
+      "en": "Camille Fournier (01:16:49):\nWell, so maybe-",
+      "zh": "Camille Fournier (01:16:49):\n那也许——"
+    },
+    {
+      "en": "Lenny Rachitsky (01:16:50):\nMaybe it was ChatGPT.",
+      "zh": "Lenny Rachitsky (01:16:50):\n也许就是 ChatGPT 干的。"
+    },
+    {
+      "en": "Camille Fournier (01:16:54):\nYou can get fooled. I don't know if it was ChatGPT or a cheeky intern or something, but we can get-",
+      "zh": "Camille Fournier (01:16:54):\n人是会被骗的。我不知道到底是 ChatGPT，还是某个爱恶作剧的实习生之类的，但我们确实会——"
+    },
+    {
+      "en": "Lenny Rachitsky (01:16:58):\nOr very intentional marketing stint.",
+      "zh": "Lenny Rachitsky (01:16:58):\n或者是有意为之的营销噱头。"
+    },
+    {
+      "en": "Camille Fournier (01:17:04):\nOr that.",
+      "zh": "Camille Fournier (01:17:04):\n也有可能。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:17:04):\nYeah. Anyway, with that Camille, we have reached our very exciting lightning round. Are you ready?",
+      "zh": "Lenny Rachitsky (01:17:04):\n是啊。总之，Camille，我们终于来到了激动人心的快问快答环节。准备好了吗？"
+    },
+    {
+      "en": "Camille Fournier (01:17:08):\nYes.",
+      "zh": "Camille Fournier (01:17:08):\n准备好了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:17:09):\nAmazing. Okay. First question, what are two or three books that you've recommended most to other people?",
+      "zh": "Lenny Rachitsky (01:17:09):\n太好了。第一个问题：你最常推荐给别人的两三本书是什么？"
+    },
+    {
+      "en": "Camille Fournier (01:17:15):\nSo the first one is, What Got You Here Won't Get You There. I love it. I think anybody who is trying to challenge themselves and grow, should read it, it's fantastic. The second one is called When Things Fall Apart by Pema Chodron. That is when you are ... For me anyway, when I am struggling with whatever circumstances around me, I find it a very soothing or reminder that life is hard and the best way to ... you just sort of have to breathe with it and be with it and let it remind you of how life is hard for everyone and sort of make you a kinder person in the process.",
+      "zh": "Camille Fournier (01:17:15):\n第一本是《What Got You Here Won't Get You There》。我很喜欢。我觉得任何想要挑战自己、追求成长的人都该读一读，非常棒。第二本是 Pema Chodron 的《When Things Fall Apart》。当你……至少对我来说，当我被周围的种种处境困扰时，这本书能给我很大的安抚，或者说提醒：生活本就艰难，最好的办法就是……你得学着与它一同呼吸、与之共处，让它提醒你每个人的人生都不容易，并在这个过程中让你成为一个更温和的人。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:18:04):\nIs there a favorite recent movie or TV show you've really enjoyed?",
+      "zh": "Lenny Rachitsky (01:18:04):\n最近有没有特别喜欢的电影或电视剧？"
+    },
+    {
+      "en": "Camille Fournier (01:18:08):\nI loved Alien Romulus. It was great. If you like a scary alien movie, fantastic.",
+      "zh": "Camille Fournier (01:18:08):\n我特别喜欢《异形：夺命舰》（Alien Romulus）。很棒。如果你喜欢吓人的异形片，那这部绝对精彩。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:18:15):\nI hate scary movies, so that's a new Alien movie. Okay.",
+      "zh": "Lenny Rachitsky (01:18:15):\n我怕恐怖片，所以那是新的一部异形电影。好吧。"
+    },
+    {
+      "en": "Camille Fournier (01:18:18):\nYeah.",
+      "zh": "Camille Fournier (01:18:18):\n对。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:18:18):\nAnyone know there was a new Alien movie.",
+      "zh": "Lenny Rachitsky (01:18:18):\n有人知道出了新的异形电影吗。"
+    },
+    {
+      "en": "Camille Fournier (01:18:19):\nI loved it.",
+      "zh": "Camille Fournier (01:18:19):\n我超喜欢。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:18:21):\nAwesome. Is there a favorite product you've recently discovered that you really love, whether it's an app or even physical product?",
+      "zh": "Lenny Rachitsky (01:18:21):\n棒。有没有你最近发现的、特别喜欢的产品？不管是 App 还是实物产品都行。"
+    },
+    {
+      "en": "Camille Fournier (01:18:27):\nSo I don't know about recent, I'm a big Whoop fan. I got it during the pandemic and it is one of my ... I'm just a weird fan girl for it. I don't know. I just really ... I enjoy it. I use it every day. Maybe it's totally inaccurate, but it seems accurate enough and I just find it a very interesting and cool product.",
+      "zh": "Camille Fournier (01:18:27):\n算不算\"最近\"我说不好，我是 Whoop 的忠实粉丝。我在疫情期间买的，它是我……我就是对它有种奇怪的迷妹情结。说不上来，我就是真的……很喜欢。我每天都在用。也许数据完全不准确，但看起来够准了，我觉得这是个非常有意思、很酷的产品。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:18:48):\nI know Whoop product, people listen to this podcast, so I think they'll be happy to hear that. Two more questions. Do you have a favorite life motto that you often come back to, share with friends or family, find useful and work around life?",
+      "zh": "Lenny Rachitsky (01:18:48):\n我认识 Whoop 的人，他们也听这个播客，所以听到这个应该会很高兴。还有两个问题。你有没有特别喜欢的人生格言，经常回想起来、分享给朋友或家人，觉得在工作和生活中都用得上？"
+    },
+    {
+      "en": "Camille Fournier (01:18:59):\nIf you don't challenge yourself, if you don't take risks, you'll never grow. That's a big one. I think you've got to ... challenging yourself, taking risks is how you grow. I think the other one for me is stay curious. The more you can remember that there's more that you don't know than that you do know, and staying open-minded and being willing to be wrong, I think the happier you'll be and the better you'll be as a leader for sure.",
+      "zh": "Camille Fournier (01:18:59):\n如果你不挑战自己，不去冒险，你就永远不会成长。这一条很重要。我觉得你必须……挑战自己、承担风险，才是成长的方式。另一条对我来说是保持好奇。你越能记住自己不知道的东西远比知道的多，越能保持开放的心态、愿意承认自己错了，我想你就会越快乐，也一定会成为更好的领导者。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:19:29):\nFinal question, on the topic of working out, you're blocking it with your head generally during the podcast, when we moved ... Behind you is a very significant looking barbell set or dumbbell set, I don't know which one is which. Talk about your workout regimen or anything along the lines of how you work out.",
+      "zh": "Lenny Rachitsky (01:19:29):\n最后一个问题，聊聊健身。录播客的时候你的头基本挡住了那块地方，我们刚才挪动了一下……你身后是一套看起来相当专业的杠铃或者哑铃，我分不清哪个是哪个。说说你的健身习惯吧，或者任何跟你怎么锻炼有关的事。"
+    },
+    {
+      "en": "Camille Fournier (01:19:48):\nI have been lifting rates probably for longer than some of your podcast listeners have been alive, which says more about my age than anything else. So I used be ... I now have two kids, so I lift weights as sort of maintenance, but I used to be a very ... I could deadlift than twice my body weight and I was just a very, very strong person. Now of course, everybody is into weightlifting, which makes the gym really annoying. So partly why I have a set in here, a small set with a baby sized bar is ... so when I can't make it to the gym, I can at least lift a little bit at home.",
+      "zh": "Camille Fournier (01:19:48):\n我举铁的年头，大概比你的一些播客听众的年龄还长，这更能说明我的年纪，而不是别的什么。我以前……我现在有两个孩子，所以举铁算是维持状态，但我以前是个非常……我能硬拉起两倍于自己体重的重量，是个非常非常强壮的人。当然现在人人都迷上了力量训练，搞得健身房特别烦人。所以我这儿放了一套器械，一套小号的、配了细杆的，部分原因就是这个——去不了健身房的时候，我至少还能在家练一练。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:20:27):\nWhat's your favorite workout, lifting wise?",
+      "zh": "Lenny Rachitsky (01:20:27):\n举铁的话，你最喜欢练什么？"
+    },
+    {
+      "en": "Camille Fournier (01:20:29):\nI love really basic deadlift, squat, overhead press, that kind of very simple, the classic lifts.",
+      "zh": "Camille Fournier (01:20:29):\n我喜欢最基础的硬拉、深蹲、过头推举，就是那种很简单的经典动作。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:20:39):\nAmazing. Camille, this is awesome. As everything, I was hoping it'd be, we covered so much stuff. Two final questions. Where can folks find you online if they want to reach out, follow up on stuff and check out your books and how can listeners be useful to you?",
+      "zh": "Lenny Rachitsky (01:20:39):\n太棒了。Camille，这次聊得真好，跟我期待的一样，我们覆盖了这么多内容。最后两个问题：如果大家想联系你、跟进一些话题、看看你的书，在网上哪里能找到你？还有，听众能为你做点什么？"
+    },
+    {
+      "en": "Camille Fournier (01:20:51):\nYes, so with the weird state of social media now, that's actually a harder question to answer than it normally is. I am on LinkedIn, so you can always follow me on LinkedIn and I'll probably ... I haven't traditionally put that much there, but I'm expecting I'll probably start putting more there in the coming months. I also still use Medium when I write. I actually like Medium, so medium.com, scamille is my username. Those are two good ways. I have a Twitter/X account that it is currently locked, and I may or may not unlock it at some point, but social media, as I said, has gotten weird. So I think probably LinkedIn is the easiest way for this kind of stuff.",
+      "zh": "Camille Fournier (01:20:51):\n好，考虑到现在社交媒体这种奇怪的状态，这个问题其实比平时更难回答。我在 LinkedIn 上，所以你随时可以在 LinkedIn 上关注我，我大概……我以前不太在上面发东西，但估计接下来几个月会开始多发一些。我写作的时候也还在用 Medium。我其实挺喜欢 Medium 的，所以是 medium.com，用户名是 scamille。这是两个不错的途径。我有一个 Twitter/X 账号，目前是锁着的，将来会不会解锁不好说，但正如我说的，社交媒体已经变得很奇怪了。所以我觉得这类事情大概还是 LinkedIn 最方便。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:21:33):\nAnd I read somewhere that scamille is rooted in your love of ska music back when you were younger. Is that right?",
+      "zh": "Lenny Rachitsky (01:21:33):\n我在哪儿看到过，说 scamille 这个用户名源自你年轻时对 ska 音乐的热爱。是这样吗？"
+    },
+    {
+      "en": "Camille Fournier (01:21:39):\nIt's true, yes. It was from high school. I was a big ska fan.",
+      "zh": "Camille Fournier (01:21:39):\n是真的，没错。那是高中时候的事，我当时是个 ska 迷。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:21:43):\nIt's funny how our usernames just stick from, we were really young and that's the way we're represented online now forever.",
+      "zh": "Lenny Rachitsky (01:21:43):\n有意思的是，我们的用户名就那么沿用下来了——都是很小很年轻的时候起的，结果现在它就成了我们在网上永远的身份标识。"
+    },
+    {
+      "en": "Camille Fournier (01:21:49):\nYeah.",
+      "zh": "Camille Fournier (01:21:49):\n是啊。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:21:50):\nThat's absurd. And then, you didn't answer my final question, which is how can listeners be useful to you?",
+      "zh": "Lenny Rachitsky (01:21:50):\n太荒唐了。另外，我最后那个问题你还没回答呢：听众能为你做点什么？"
+    },
+    {
+      "en": "Camille Fournier (01:21:55):\nI have a new book coming out. I have another book that I've already written. Obviously, I love it when people buy my books so I love when people share my books with other people. My first book is translated into a bunch of languages, which is super exciting, and I hope that if you read it and enjoy it and learn something from it, you will let me know. Tag me on some social media. I think that's just awesome and stay tuned. Look, if you are looking for people potentially to come talk to your company about platform engineering, I could be interested in that, but I always love to meet interesting people. If you're in New York, reach out, who knows. This has been an amazing, amazing time getting to chat with you, Lenny. Thank you so much for inviting me on the show.",
+      "zh": "Camille Fournier (01:21:55):\n我有一本新书要出版，另外还有一本已经写好的书。显然，我很喜欢大家买我的书，也很喜欢大家把我的书分享给别人。我的第一本书已经被翻译成了好几种语言，这特别令人兴奋。我希望如果你读了、觉得喜欢、从中学到了什么，能告诉我一声，在社交媒体上 @ 我一下。我觉得那就太好了，也请持续关注。还有，如果你在找人去你们公司讲平台工程（platform engineering），我可能会有兴趣，不过我一直都很乐意认识有意思的人。如果你在纽约，联系我吧，谁知道会发生什么呢。Lenny，跟你聊天真的是一段非常非常愉快的时光。非常感谢你邀请我上节目。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:22:42):\nI feel the same way. Thank you for agreeing to come on the show, Camille, you're awesome. Thank you so much for being here.",
+      "zh": "Lenny Rachitsky (01:22:42):\n我也一样。谢谢你答应来上节目，Camille，你太棒了。非常感谢你来这里。"
+    },
+    {
+      "en": "Camille Fournier (01:22:48):\nTake care.",
+      "zh": "Camille Fournier (01:22:48):\n保重。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:22:49):\nBye everyone. Thank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com. See you in the next episode.",
+      "zh": "Lenny Rachitsky (01:22:49):\n各位再见。非常感谢收听。如果你觉得这期内容有价值，可以在 Apple Podcasts、Spotify 或你常用的播客应用上订阅本节目。也请考虑给我们打个分或留个评论，这真的能帮助其他听众找到这个播客。你可以在 lennyspodcast.com 上找到所有往期节目，或了解更多关于本节目的信息。下期再见。"
+    }
+  ]
+}

@@ -1,0 +1,1342 @@
+{
+  "id": "dwarkesh-mark-zuckerberg",
+  "title": "Mark Zuckerberg (Meta CEO) — Open Source AI, Llama & Smart Glasses",
+  "author": "Mark Zuckerberg × Dwarkesh Patel",
+  "org": "Meta / Dwarkesh Podcast",
+  "category": "AI 前沿访谈",
+  "type": "podcast",
+  "url": "https://www.dwarkesh.com/p/mark-zuckerberg",
+  "wordCount": 12061,
+  "zhCharCount": 23518,
+  "audioFile": "/data/audio/dwarkesh-mark-zuckerberg.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:42:01.378Z",
+  "summaryData": {
+    "title_zh": "扎克伯格谈 Llama 3、百亿美元模型与开源 AGI：算力之外，能源才是天花板",
+    "one_liner": "从 Reels 的算力焦虑到开源 AGI，扎克伯格押注的不只是模型，而是基础设施与生态主导权。",
+    "summary": "这是 Dwarkesh Patel 在 Llama 3 发布当天对扎克伯格的长访谈。表面话题是新模型：8B、70B 已开源，405B 稠密模型仍在训练，MMLU 已到约 85；Meta AI 接入 Google 与 Bing 实时知识，并能在你打字时实时生成图像。但真正的论证脉络在底层：当年为追赶 TikTok 的 Reels 推荐而超额囤积 H100，意外成了 AGI 时代的先手；做社交助手却被迫走向通用智能，因为客服与创作者互动本质是多步推理问题，而代码训练能提升模型在所有领域的严谨性。他进一步谈到能源而非芯片可能成为 scaling 的瓶颈、1GW 级数据中心、自研硅片先接管推理再攻训练，以及为何百亿美元级模型仍值得开源——开源既是安全与对齐的更优路径，也是防止权力集中于少数闭源实验室的手段。对产品与技术从业者的启发在于：真正的护城河常来自一次被动的补短板决策；能力储备要领先于可见需求；而在大公司里，最稀缺的资源不是钱，是 CEO 的注意力。",
+    "key_points": [
+      "Llama 3 三档并行：8B 与 70B 当日开源，405B 稠密模型仍在训练，训练中 MMLU 已达约 85，70B 约 82 且数学与推理领先；最小的 8B 已接近上一代最大的 Llama 2，后续路线图指向多模态、多语言与更长上下文。",
+      "GPU 囤货源于失败而非远见：Reels 把候选内容从数千量级扩到数亿量级，基础设施跟不上 TikTok，于是他决定「按需求下单，然后再翻一倍」——为看不清的下一件事预留算力，事后成了 AI 时代的关键先手。",
+      "通往 AGI 的路径是被产品逼出来的：WhatsApp 里没人问代码，但代码训练能让模型在各领域更严谨；商家与用户的交互不是问答而是多步推理，因此「别人解决了推理，我们还守着基础聊天机器人，产品就废了」。他还强调情感理解是一个被行业忽视的独立模态。",
+      "开源是战略而非慈善：Llama 许可对超大公司设限，Azure、AWS 等若要转售模型须来谈分成；自研硅片已承接 Reels/Feed/广告的推理，把昂贵的 NVIDIA GPU 全部留给训练，Llama 4 还不会用自研芯片训练；同时他认为当下更该投入的是诈骗、暴力等现实危害，而非只谈存在性风险。"
+    ],
+    "quotes": [
+      "大多数时候，我们做出后来看起来很正确的决定，恰恰是因为之前搞砸过某件事，只是不想再犯同样的错。",
+      "具体产品会演化、来来去去，但它为人类留下的进步会持续存在——这是我们这份工作最酷的部分。",
+      "对这种规模的公司来说，最稀缺的商品不是美元，而是专注。组织的能力上限，很大程度上取决于 CEO 和管理团队能真正盯住多少事。"
+    ],
+    "tags": [
+      "Llama 3",
+      "开源AI",
+      "Meta",
+      "AGI",
+      "算力与能源",
+      "自研芯片",
+      "AI安全",
+      "产品战略"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "Dwarkesh Podcast",
+      "zh": "Dwarkesh 播客"
+    },
+    {
+      "en": "Mark Zuckerberg — Llama 3, $10B models, Caesar Augustus, & 1 GW datacenters",
+      "zh": "Mark Zuckerberg —— Llama 3、百亿美元级模型、凯撒·奥古斯都，以及 1 GW 数据中心"
+    },
+    {
+      "en": "Current time: 0:00 / Total time: -1:17:54",
+      "zh": "当前时间：0:00 / 总时长：-1:17:54"
+    },
+    {
+      "en": "-1:17:54",
+      "zh": "-1:17:54"
+    },
+    {
+      "en": "Audio playback is not supported on your browser. Please upgrade.",
+      "zh": "你的浏览器不支持音频播放，请升级。"
+    },
+    {
+      "en": "## Mark Zuckerberg — Llama 3, $10B models, Caesar Augustus, & 1 GW datacenters",
+      "zh": "## Mark Zuckerberg —— Llama 3、百亿美元级模型、凯撒·奥古斯都，以及 1 GW 数据中心"
+    },
+    {
+      "en": "Caeser Augustus, intelligence explosion, bioweapons, $10b models, & much more",
+      "zh": "凯撒·奥古斯都、智能爆炸、生物武器、百亿美元级模型，等等"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Apr 18, 2024",
+      "zh": "2024 年 4 月 18 日"
+    },
+    {
+      "en": "Transcript",
+      "zh": "文字稿"
+    },
+    {
+      "en": "Mark Zuckerberg on:",
+      "zh": "Mark Zuckerberg 谈："
+    },
+    {
+      "en": "Llama 3",
+      "zh": "Llama 3"
+    },
+    {
+      "en": "open sourcing towards AGI",
+      "zh": "通往 AGI 路上的开源"
+    },
+    {
+      "en": "custom silicon, synthetic data, & energy constraints on scaling",
+      "zh": "自研芯片、合成数据，以及 scaling 的能源约束"
+    },
+    {
+      "en": "Caesar Augustus, intelligence explosion, bioweapons, $10b models, & much more",
+      "zh": "凯撒·奥古斯都、智能爆炸、生物武器、百亿美元级模型，等等"
+    },
+    {
+      "en": "Enjoy!",
+      "zh": "祝你听得开心！"
+    },
+    {
+      "en": "Watch on YouTube. Listen on Apple Podcasts, Spotify, or any other podcast platform. Human edited transcript with helpful links here.",
+      "zh": "在 YouTube 上观看。在 Apple Podcasts、Spotify 或任何其他播客平台收听。人工校订的文字稿（附有实用链接）见此处。"
+    },
+    {
+      "en": "## Timestamps",
+      "zh": "## 时间戳"
+    },
+    {
+      "en": "(00:00:00) - Llama 3",
+      "zh": "(00:00:00) - Llama 3"
+    },
+    {
+      "en": "(00:08:32) - Coding on path to AGI",
+      "zh": "(00:08:32) - 编程与通往 AGI 之路"
+    },
+    {
+      "en": "(00:25:24) - Energy bottlenecks",
+      "zh": "(00:25:24) - 能源瓶颈"
+    },
+    {
+      "en": "(00:33:20) - Is AI the most important technology ever?",
+      "zh": "(00:33:20) - AI 是有史以来最重要的技术吗？"
+    },
+    {
+      "en": "(00:37:21) - Dangers of open source",
+      "zh": "(00:37:21) - 开源的风险"
+    },
+    {
+      "en": "(00:53:57) - Caesar Augustus and metaverse",
+      "zh": "(00:53:57) - 凯撒·奥古斯都与元宇宙"
+    },
+    {
+      "en": "(01:04:53) - Open sourcing the $10b model & custom silicon",
+      "zh": "(01:04:53) - 开源百亿美元级模型与自研芯片"
+    },
+    {
+      "en": "(01:15:19) - Zuck as CEO of Google+",
+      "zh": "(01:15:19) - 假如 Zuck 出任 Google+ 的 CEO"
+    },
+    {
+      "en": "## Sponsors",
+      "zh": "## 赞助商"
+    },
+    {
+      "en": "If you’re interested in advertising on the podcast, fill out this form.",
+      "zh": "如果你有兴趣在本播客投放广告，请填写这份表单。"
+    },
+    {
+      "en": "This episode is brought to you by Stripe, financial infrastructure for the internet. Millions of companies from Anthropic to Amazon use Stripe to accept payments, automate financial processes and grow their revenue. Learn more at stripe.com.",
+      "zh": "本期节目由 Stripe 赞助——互联网的金融基础设施。从 Anthropic 到 Amazon，数百万家公司使用 Stripe 收款、自动化财务流程并提升营收。详情请访问 stripe.com。"
+    },
+    {
+      "en": "V7 Go is a tool to automate multimodal tasks using GenAI, reliably and at scale. Use code DWARKESH20 for 20% off on the pro plan. Learn more here.",
+      "zh": "V7 Go 是一款用生成式 AI 可靠、大规模地自动化多模态任务的工具。使用优惠码 DWARKESH20，Pro 套餐可享八折。详情见此。"
+    },
+    {
+      "en": "CommandBar is an AI user assistant that any software product can embed to non-annoyingly assist, support, and unleash their users. Used by forward-thinking CX, product, growth, and marketing teams. Learn more at commandbar.com.",
+      "zh": "CommandBar 是一款 AI 用户助手，任何软件产品都可以嵌入它，以不打扰用户的方式提供协助与支持，释放用户的潜能。众多有前瞻性的客户体验、产品、增长和营销团队都在使用。详情请访问 commandbar.com。"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 文字稿"
+    },
+    {
+      "en": "Thanks to Graham Bessellieu for editing this podcast. Transcript with lots of helpful links by Teddy Kim.",
+      "zh": "感谢 Graham Bessellieu 剪辑本期播客。附有大量实用链接的文字稿由 Teddy Kim 整理。"
+    },
+    {
+      "en": "### 00:00:00 - Llama 3",
+      "zh": "### 00:00:00 - Llama 3"
+    },
+    {
+      "en": "Dwarkesh Patel 00:00:00",
+      "zh": "Dwarkesh Patel 00:00:00"
+    },
+    {
+      "en": "Mark, welcome to the podcast.",
+      "zh": "Mark，欢迎来到播客。"
+    },
+    {
+      "en": "Mark Zuckerberg 0:00:01",
+      "zh": "Mark Zuckerberg 0:00:01"
+    },
+    {
+      "en": "Thanks for having me. Big fan of your podcast.",
+      "zh": "谢谢邀请。我是你播客的忠实听众。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:00:03",
+      "zh": "Dwarkesh Patel 00:00:03"
+    },
+    {
+      "en": "Thank you, that&#x27;s very nice of you to say. Let&#x27;s start by talking about the releases that will go out when this interview goes out. Tell me about the models and Meta AI. What’s new and exciting about them?",
+      "zh": "谢谢，你这么说太好了。我们先从这次访谈上线时同步发布的产品聊起吧。跟我说说这些模型和 Meta AI，它们有什么新鲜、令人兴奋的地方？"
+    },
+    {
+      "en": "Mark Zuckerberg 00:00:15",
+      "zh": "Mark Zuckerberg 00:00:15"
+    },
+    {
+      "en": "I think the main thing that most people in the world are going to see is the new version of Meta AI. The most important thing that we&#x27;re doing is the upgrade to the model. We&#x27;re rolling out Llama-3. We&#x27;re doing it both as open source for the dev community and it is now going to be powering Meta AI. There&#x27;s a lot that I&#x27;m sure we&#x27;ll get into around Llama-3, but I think the bottom line on this is that we think now that Meta AI is the most intelligent, freely-available AI assistant that people can use. We&#x27;re also integrating Google and Bing for real-time knowledge.",
+      "zh": "我想全世界大多数人会看到的，主要是新版 Meta AI。我们做的最重要的一件事是模型升级。我们正在推出 Llama-3，一方面面向开发者社区开源，另一方面它现在也将为 Meta AI 提供支持。关于 Llama-3，我相信我们后面会聊到很多，但底线是：我们认为 Meta AI 现在是人们能免费使用的最聪明的 AI 助手。我们还接入了 Google 和 Bing，以获取实时信息。"
+    },
+    {
+      "en": "We&#x27;re going to make it a lot more prominent across our apps. At the top of Facebook and Messenger, you&#x27;ll be able to just use the search box right there to ask any question. There&#x27;s a bunch of new creation features that we added that I think are pretty cool and that I think people will enjoy. I think animations is a good one. You can basically take any image and just animate it.",
+      "zh": "我们会让它在我们各个应用里更加显眼。在 Facebook 和 Messenger 的顶部，你可以直接用那里的搜索框提任何问题。我们还加了一批新的创作功能，我觉得挺酷的，大家应该会喜欢。动画化就是个不错的例子：基本上任何一张图片，你都可以让它动起来。"
+    },
+    {
+      "en": "One that people are going to find pretty wild is that it now generates high quality images so quickly that it actually generates it as you&#x27;re typing and updates it in real time. So you&#x27;re typing your query and it&#x27;s honing in. It’s like “show me a picture of a cow in a field with mountains in the background, eating macadamia nuts, drinking beer” and it&#x27;s updating the image in real time. It&#x27;s pretty wild. I think people are going to enjoy that. So I think that&#x27;s what most people are going to see in the world. We&#x27;re rolling that out, not everywhere, but we&#x27;re starting in a handful of countries and we&#x27;ll do more over the coming weeks and months. I think that’s going to be a pretty big deal and I&#x27;m really excited to get that in people&#x27;s hands. It&#x27;s a big step forward for Meta AI.",
+      "zh": "还有一个大家会觉得很夸张的功能：它现在生成高质量图像的速度快到，可以在你打字的同时就生成，并实时更新。也就是说，你一边输入查询，它一边逐步逼近你想要的画面。比如“给我一张图：一头牛在田野里，背景是群山，它在吃夏威夷果、喝啤酒”，图像会随着你的输入实时更新。相当疯狂。我觉得大家会很喜欢。所以这大概就是全世界大多数人会看到的东西。我们不是一次性在所有地方推出，而是先从少数几个国家开始，接下来几周、几个月再逐步扩大。我觉得这会是件挺大的事，我真的很期待把它交到人们手里。这是 Meta AI 向前迈出的一大步。"
+    },
+    {
+      "en": "But I think if you want to get under the hood a bit, the Llama-3 stuff is obviously the most technically interesting. We&#x27;re training three versions: an 8 billion parameter model and a 70 billion, which we&#x27;re releasing today, and a 405 billion dense model, which is still training. So we&#x27;re not releasing that today, but I&#x27;m pretty excited about how the 8B and the 70B turned out. They&#x27;re leading for their scale. We&#x27;ll release a blog post with all the benchmarks so people can check it out themselves. Obviously it&#x27;s open source so people get a chance to play with it.",
+      "zh": "但如果你想深入看看底层，Llama-3 显然是技术上最有意思的部分。我们在训练三个版本：80 亿参数模型和 700 亿参数模型，今天发布；还有一个 4050 亿参数的 dense 模型，仍在训练中，所以今天不发布。不过我对 8B 和 70B 的效果相当满意，它们在各自规模上都是领先的。我们会发一篇博客文章，附上所有 benchmark 结果，大家可以自己去看。当然它是开源的，大家有机会上手玩一玩。"
+    },
+    {
+      "en": "We have a roadmap of new releases coming that are going to bring multimodality, more multi-linguality, and bigger context windows as well. Hopefully, sometime later in the year we&#x27;ll get to roll out the 405B. For where it is right now in training, it is already at around 85 MMLU and we expect that it&#x27;s going to have leading benchmarks on a bunch of the benchmarks. I&#x27;m pretty excited about all of that. The 70 billion is great too. We&#x27;re releasing that today. It&#x27;s around 82 MMLU and has leading scores on math and reasoning. I think just getting this in people&#x27;s hands is going to be pretty wild.",
+      "zh": "我们后续还有一系列发布路线图，会带来多模态、更强的多语言能力，以及更大的上下文窗口。希望今年晚些时候能把 405B 推出来。就目前的训练进度而言，它的 MMLU 已经在 85 左右，我们预计它会在一批 benchmark 上取得领先成绩。这些我都挺兴奋的。700 亿那个也很棒，今天发布，MMLU 大约 82，在数学和推理上的分数领先。我觉得光是把它交到人们手里，就会是件很疯狂的事。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:03:42",
+      "zh": "Dwarkesh Patel 00:03:42"
+    },
+    {
+      "en": "Oh, interesting. That&#x27;s the first I’m hearing of it as a benchmark. That&#x27;s super impressive.",
+      "zh": "哦，有意思。这是我第一次听到这个 benchmark 分数。太惊人了。"
+    },
+    {
+      "en": "Mark Zuckerberg 00:03:45",
+      "zh": "Mark Zuckerberg 00:03:45"
+    },
+    {
+      "en": "The 8 billion is nearly as powerful as the biggest version of Llama-2 that we released. So the smallest Llama-3 is basically as powerful as the biggest Llama-2.",
+      "zh": "80 亿参数的版本，几乎和我们发布过的最大版本 Llama-2 一样强。也就是说，最小的 Llama-3 基本上和最大的 Llama-2 一样强。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:03:59",
+      "zh": "Dwarkesh Patel 00:03:59"
+    },
+    {
+      "en": "Before we dig into these models, I want to go back in time. I&#x27;m assuming 2022 is when you started acquiring these H100s, or you can tell me when. The stock price is getting hammered. People are asking what&#x27;s happening with all this capex. People aren&#x27;t buying the metaverse. Presumably you&#x27;re spending that capex to get these H100s. How did you know back then to get the H100s? How did you know that you’d need the GPUs?",
+      "zh": "在深入聊这些模型之前，我想把时间往回拨。我猜你们是在 2022 年开始采购这批 H100 的，具体时间你也可以告诉我。当时股价被砸得很惨，大家都在问这么多资本开支到底要干什么，没人买元宇宙的账。想必你花那些资本开支就是为了买这些 H100。你当时怎么就知道要买 H100？怎么就知道自己会需要这些 GPU？"
+    },
+    {
+      "en": "Mark Zuckerberg 00:04:22",
+      "zh": "Mark Zuckerberg 00:04:22"
+    },
+    {
+      "en": "I think it was because we were working on Reels. We always want to have enough capacity to build something that we can&#x27;t quite see on the horizon yet. We got into this position with Reels where we needed more GPUs to train the models. It was this big evolution for our services. Instead of just ranking content from people or pages you follow, we made this big push to start recommending what we call unconnected content, content from people or pages that you&#x27;re not following.",
+      "zh": "我想是因为我们当时在做 Reels。我们一直希望留有足够的算力，去做那些还看不清轮廓的事情。做 Reels 时我们就遇到了这种局面：需要更多 GPU 来训练模型。这对我们的服务来说是一次重大演进。以前只是给你关注的人或主页的内容排序，后来我们大力推进推荐我们所说的“非关注内容”（unconnected content），也就是来自你没有关注的人或主页的内容。"
+    },
+    {
+      "en": "The corpus of content candidates that we could potentially show you expanded from on the order of thousands to on the order of hundreds of millions. It needed a completely different infrastructure. We started working on doing that and we were constrained on the infrastructure in catching up to what TikTok was doing as quickly as we wanted to. I basically looked at that and I was like “hey, we have to make sure that we&#x27;re never in this situation again. So let&#x27;s order enough GPUs to do what we need to do on Reels and ranking content and feed. But let&#x27;s also double that.” Again, our normal principle is that there&#x27;s going to be something on the horizon that we can&#x27;t see yet.",
+      "zh": "可能展示给你的候选内容池，从几千量级扩大到了几亿量级。这需要一套完全不同的基础设施。我们开始着手做这件事，但在追赶 TikTok 的过程中，基础设施成了瓶颈，让我们没法按自己希望的速度推进。我看着这个局面就想：“不行，我们绝不能再陷入这种处境。那就订购足够多的 GPU，先满足 Reels、内容排序和信息流的需要——然后再翻一倍。”还是那句话，我们的一贯原则是：地平线上总会有某个我们还看不见的东西。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:05:51",
+      "zh": "Dwarkesh Patel 00:05:51"
+    },
+    {
+      "en": "Did you know it would be AI?",
+      "zh": "你当时知道那会是 AI 吗？"
+    },
+    {
+      "en": "Mark Zuckerberg 00:05:52",
+      "zh": "Mark Zuckerberg 00:05:52"
+    },
+    {
+      "en": "We thought it was going to be something that had to do with training large models. At the time I thought it was probably going to be something that had to do with content. It’s just the pattern matching of running the company, there&#x27;s always another thing. At that time I was so deep into trying to get the recommendations working for Reels and other content. That’s just such a big unlock for Instagram and Facebook now, being able to show people content that&#x27;s interesting to them from people that they&#x27;re not even following.",
+      "zh": "我们觉得那会是某种跟训练大模型有关的东西。当时我以为大概率还是跟内容有关。这就是经营公司积累下来的模式识别：总会有下一件事。那段时间我一门心思扑在把 Reels 和其他内容的推荐做好上。这件事如今对 Instagram 和 Facebook 是个巨大的解锁——能把用户没关注的人发的、但他们感兴趣的内容展示给他们。"
+    },
+    {
+      "en": "But that ended up being a very good decision in retrospect. And it came from being behind. It wasn&#x27;t like “oh, I was so far ahead.” Actually, most of the times where we make some decision that ends up seeming good is because we messed something up before and just didn&#x27;t want to repeat the mistake.",
+      "zh": "不过事后来看，那是个非常正确的决定。而它源于我们落后了，并不是“哦，我多有远见”。事实上，我们大多数事后看起来不错的决定，都是因为之前搞砸过某件事，不想再犯同样的错误。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:06:47",
+      "zh": "Dwarkesh Patel 00:06:47"
+    },
+    {
+      "en": "This is a total detour, but I want to ask about this while we&#x27;re on this. We&#x27;ll get back to AI in a second. In 2006 you didn&#x27;t sell for $1 billion but presumably there&#x27;s some amount you would have sold for, right? Did you write down in your head like “I think the actual valuation of Facebook at the time is this and they&#x27;re not actually getting the valuation right”? If they’d offered you $5 trillion, of course you would have sold. So how did you think about that choice?",
+      "zh": "这完全是个题外话，但既然聊到这儿了，我想顺便问一下。我们马上回到 AI 的话题。2006 年你没有以 10 亿美元的价格把公司卖掉，但想必总有一个价格是你愿意卖的，对吧？你当时心里有没有算过一笔账，比如\"我觉得 Facebook 当时的真实估值应该是多少，他们给的估值其实不对\"？如果他们出价 5 万亿美元，你当然会卖。所以你是怎么权衡这个选择的？"
+    },
+    {
+      "en": "Mark Zuckerberg 00:07:08",
+      "zh": "Mark Zuckerberg 00:07:08"
+    },
+    {
+      "en": "I think some of these things are just personal. I don&#x27;t know that at the time I was sophisticated enough to do that analysis. I had all these people around me who were making all these arguments for a billion dollars like “here&#x27;s the revenue that we need to make and here&#x27;s how big we need to be. It&#x27;s clearly so many years in the future.” It was very far ahead of where we were at the time. I didn&#x27;t really have the financial sophistication to really engage with that kind of debate.",
+      "zh": "我觉得有些事情就是很个人化的选择。我不确定当时的自己有没有足够的水平去做那种分析。我身边一堆人在为那 10 亿美元找理由，说什么\"我们需要做到多少收入、需要做到多大规模，而这显然是好多年以后的事了\"。那个目标离我们当时的状态非常遥远。我在财务上还没老练到能真正参与那种辩论的程度。"
+    },
+    {
+      "en": "Deep down I believed in what we were doing. I did some analysis like “what would I do if I weren’t doing this? Well, I really like building things and I like helping people communicate. I like understanding what&#x27;s going on with people and the dynamics between people. So I think if I sold this company, I&#x27;d just go build another company like this and I kind of like the one I have. So why?” I think a lot of the biggest bets that people make are often just based on conviction and values. It&#x27;s actually usually very hard to do the analyses trying to connect the dots forward.",
+      "zh": "但在内心深处，我相信我们正在做的事情。我也做过一些分析，比如\"如果不做这件事，我会去干什么？嗯，我真的很喜欢创造东西，喜欢帮助人们沟通。我喜欢理解人们在想什么、人和人之间是怎么互动的。所以我想，如果把公司卖了，我还是会去做一家类似的公司，而我还挺喜欢现在这家。那何必呢？\"我觉得人们下的很多最大的赌注，往往就是基于信念和价值观。真要做分析、把未来的那些点连起来，通常是非常难的。"
+    },
+    {
+      "en": "### 00:08:32 - Coding on path to AGI",
+      "zh": "### 00:08:32 - 通往 AGI 之路上的编程能力"
+    },
+    {
+      "en": "Dwarkesh Patel 00:08:32",
+      "zh": "Dwarkesh Patel 00:08:32"
+    },
+    {
+      "en": "You&#x27;ve had Facebook AI Research for a long time. Now it&#x27;s become seemingly central to your company. At what point did making AGI, or however you consider that mission, become a key priority of what Meta is doing?",
+      "zh": "你们做 Facebook AI Research 已经很久了。现在它似乎成了公司的核心。从什么时候开始，实现 AGI——或者不管你怎么定义这个使命——变成了 Meta 的一项关键优先事项？"
+    },
+    {
+      "en": "Mark Zuckerberg 00:08:49",
+      "zh": "Mark Zuckerberg 00:08:49"
+    },
+    {
+      "en": "It&#x27;s been a big deal for a while. We started FAIR about 10 years ago. The idea was that, along the way to general intelligence or whatever you wanna call it, there are going to be all these different innovations and that&#x27;s going to just improve everything that we do. So we didn&#x27;t conceive of it as a product. It was more of a research group. Over the last 10 years it has created a lot of different things that have improved all of our products. It’s advanced the field and allowed other people in the field to create things that have improved our products too. I think that that&#x27;s been great.",
+      "zh": "这件事重要已经有一阵子了。我们大约十年前成立了 FAIR。当时的想法是，在通往通用智能（或者你想怎么叫它都行）的路上，会不断涌现各种各样的创新，而这些创新会改进我们做的每一件事。所以我们一开始并没有把它当成一个产品，它更像是一个研究团队。过去十年里，它做出了很多不同的东西，改进了我们所有的产品；它也推动了整个领域的进步，让领域里的其他人做出了一些同样改进了我们产品的东西。我觉得这非常好。"
+    },
+    {
+      "en": "There&#x27;s obviously a big change in the last few years with ChatGPT and the diffusion models around image creation coming out. This is some pretty wild stuff that is pretty clearly going to affect how people interact with every app that&#x27;s out there. At that point we started a second group, the gen AI group, with the goal of bringing that stuff into our products and building leading foundation models that would power all these different products.",
+      "zh": "过去几年显然出现了一个大变化：ChatGPT 出来了，围绕图像生成的扩散模型也出来了。这些东西相当疯狂，而且很明显会改变人们与市面上每一个应用的交互方式。于是那时候我们成立了第二个团队，也就是生成式 AI 团队，目标是把这些东西引入我们的产品，并打造领先的基础模型，来驱动所有这些不同的产品。"
+    },
+    {
+      "en": "When we started doing that the theory initially was that a lot of the stuff we&#x27;re doing is pretty social. It&#x27;s helping people interact with creators, helping people interact with businesses, helping businesses sell things or do customer support. There’s also basic assistant functionality, whether it&#x27;s for our apps or the smart glasses or VR. So it wasn&#x27;t completely clear at first that you were going to need full AGI to be able to support those use cases. But in all these subtle ways, through working on them, I think it&#x27;s actually become clear that you do. For example, when we were working on Llama-2, we didn&#x27;t prioritize coding because people aren&#x27;t going to ask Meta AI a lot of coding questions in WhatsApp.",
+      "zh": "刚开始做的时候，我们最初的判断是：我们做的很多事情都相当社交化——帮助人们与创作者互动，帮助人们与商家互动，帮助商家卖东西或做客服。此外还有基础的助手功能，不管是用在我们的应用里，还是智能眼镜或 VR 上。所以一开始并不完全清楚，要支撑这些用例是不是非得有完整的 AGI。但在实际做这些事情的过程中，通过各种细微的方式，我觉得反而越来越清楚：确实需要。举个例子，我们做 Llama-2 的时候没有优先考虑编程能力，因为人们不会在 WhatsApp 里向 Meta AI 问大量编程问题。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:10:59",
+      "zh": "Dwarkesh Patel 00:10:59"
+    },
+    {
+      "en": "Now they will, right?",
+      "zh": "现在他们会问了，对吧？"
+    },
+    {
+      "en": "Mark Zuckerberg 00:11:00",
+      "zh": "Mark Zuckerberg 00:11:00"
+    },
+    {
+      "en": "I don&#x27;t know. I&#x27;m not sure that WhatsApp, or Facebook or Instagram, is the UI where people are going to be doing a lot of coding questions. Maybe the website, meta.ai, that we’re launching. But the thing that has been a somewhat surprising result over the last 18 months is that it turns out that coding is important for a lot of domains, not just coding. Even if people aren&#x27;t asking coding questions, training the models on coding helps them become more rigorous in answering the question and helps them reason across a lot of different types of domains. That&#x27;s one example where for Llama-3, we really focused on training it with a lot of coding because that&#x27;s going to make it better on all these things even if people aren&#x27;t asking primarily coding questions.",
+      "zh": "我不知道。我不确定 WhatsApp、Facebook 或 Instagram 会是人们大量提编程问题的那个界面。也许我们即将推出的网站 meta.ai 会是。但过去 18 个月里有个 somewhat 出人意料的结果：事实证明，编程能力对很多领域都很重要，不只是编程本身。即使用户不问编程问题，用代码训练模型也能让它回答问题时更严谨，帮助它在很多不同类型的领域中进行推理。这就是一个例子——做 Llama-3 时，我们真的着重用大量代码来训练它，因为这会让它在所有这些方面都变得更好，哪怕用户主要问的并不是编程问题。"
+    },
+    {
+      "en": "Reasoning is another example. Maybe you want to chat with a creator or you&#x27;re a business and you&#x27;re trying to interact with a customer. That interaction is not just like “okay, the person sends you a message and you just reply.” It&#x27;s a multi-step interaction where you&#x27;re trying to think through “how do I accomplish the person&#x27;s goals?” A lot of times when a customer comes, they don&#x27;t necessarily know exactly what they&#x27;re looking for or how to ask their questions. So it&#x27;s not really the job of the AI to just respond to the question.",
+      "zh": "推理是另一个例子。也许你想跟一位创作者聊天，或者你是一家商家，正在试着与客户互动。这种互动不是\"对方发来一条消息，你回一句就完了\"，而是一个多步骤的交互过程，你得琢磨\"我该怎么帮这个人达成他的目标？\"很多时候客户找上门来，并不一定清楚自己想要什么，或者该怎么提问。所以 AI 的工作并不只是回答那个问题。"
+    },
+    {
+      "en": "You need to kind of think about it more holistically. It really becomes a reasoning problem. So if someone else solves reasoning, or makes good advances on reasoning, and we&#x27;re sitting here with a basic chat bot, then our product is lame compared to what other people are building. At the end of the day, we basically realized we&#x27;ve got to solve general intelligence and we just upped the ante and the investment to make sure that we could do that.",
+      "zh": "你需要更全面地去思考这件事。它实际上变成了一个推理问题。所以如果别人解决了推理，或者在推理上取得了很好的进展，而我们还守着一个基础聊天机器人，那跟别人做出来的东西相比，我们的产品就很蹩脚了。归根结底，我们意识到必须解决通用智能这个问题，于是加大了赌注和投入，确保我们能做到。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:12:48",
+      "zh": "Dwarkesh Patel 00:12:48"
+    },
+    {
+      "en": "So the version of Llama that&#x27;s going to solve all these use cases for users, is that the version that will be powerful enough to replace a programmer you might have in this building?",
+      "zh": "那么，那个能为用户解决所有这些用例的 Llama 版本，是不是也就是强大到足以取代这栋楼里某位程序员的那个版本？"
+    },
+    {
+      "en": "Mark Zuckerberg 00:13:03",
+      "zh": "Mark Zuckerberg 00:13:03"
+    },
+    {
+      "en": "I just think that all this stuff is going to be progressive over time.",
+      "zh": "我只是觉得，这一切都会随时间渐进发展。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:13:05",
+      "zh": "Dwarkesh Patel 00:13:05"
+    },
+    {
+      "en": "But in the end case: Llama-10.",
+      "zh": "但说到最终形态：Llama-10 呢？"
+    },
+    {
+      "en": "Mark Zuckerberg 00:13:10",
+      "zh": "Mark Zuckerberg 00:13:10"
+    },
+    {
+      "en": "I think that there&#x27;s a lot baked into that question. I&#x27;m not sure that we&#x27;re replacing people as much as we’re giving people tools to do more stuff.",
+      "zh": "我觉得这个问题里预设了很多东西。我不确定我们是在取代人，还是在给人提供工具，让他们能做更多事情。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:13:18",
+      "zh": "Dwarkesh Patel 00:13:18"
+    },
+    {
+      "en": "Is the programmer in this building 10x more productive after Llama-10?",
+      "zh": "有了 Llama-10 之后，这栋楼里的程序员生产力会提高 10 倍吗？"
+    },
+    {
+      "en": "Mark Zuckerberg 00:13:20",
+      "zh": "Mark Zuckerberg 00:13:20"
+    },
+    {
+      "en": "I would hope more. I don&#x27;t believe that there&#x27;s a single threshold of intelligence for humanity because people have different skills. I think that at some point AI is probably going to surpass people at most of those things, depending on how powerful the models are. But I think it&#x27;s progressive and I don&#x27;t think AGI is one thing. You&#x27;re basically adding different capabilities. Multimodality is a key one that we&#x27;re focused on now, initially with photos and images and text but eventually with videos. Because we&#x27;re so focused on the metaverse, 3D type stuff is important too. One modality that I&#x27;m pretty focused on, that I haven&#x27;t seen as many other people in the industry focus on, is emotional understanding. So much of the human brain is just dedicated to understanding people and understanding expressions and emotions. I think that&#x27;s its own whole modality, right? You could say that maybe it&#x27;s just video or image, but it&#x27;s clearly a very specialized version of those two.",
+      "zh": "我希望不止。我不认为人类存在一个单一的智能门槛，因为每个人的技能各不相同。我觉得在某个时点，AI 大概会在其中大多数事情上超过人类，这取决于模型有多强。但我认为这是渐进的，而且我不认为 AGI 是某一个单一的东西。你基本上是在不断叠加不同的能力。多模态是我们现在重点关注的一项，最初是照片、图像和文本，最终会到视频。因为我们如此专注于元宇宙，3D 类的东西也很重要。还有一种模态我相当关注，但业内我没看到多少人重视，那就是情感理解。人脑有那么大一部分就是用来理解他人、理解表情和情绪的。我觉得这本身就是一整套独立的模态，对吧？你可以说它也许只是视频或图像，但它显然是这两者中非常专门化的一个分支。"
+    },
+    {
+      "en": "So there are all these different capabilities that you want to train the models to focus on, in addition to getting a lot better at reasoning and memory, which is its own whole thing. I don&#x27;t think in the future we&#x27;re going to be primarily shoving things into a query context window to ask more complicated questions. There will be different stores of memory or different custom models that are more personalized to people. These are all just different capabilities. Obviously then there’s making them big and small. We care about both. If you&#x27;re running something like Meta AI, that&#x27;s pretty server-based. We also want it running on smart glasses and there&#x27;s not a lot of space in smart glasses. So you want to have something that&#x27;s very efficient for that.",
+      "zh": "所以除了大幅提升推理和记忆能力（记忆本身又是一整套东西）之外，还有这么多不同的能力需要你去训练模型重点关注。我不认为未来我们主要还是靠往查询的上下文窗口里塞东西来问更复杂的问题。会有不同的记忆存储，或者更个性化的定制模型。这些都只是不同的能力。当然，还有把模型做大和做小的问题，两者我们都在意。如果你跑的是 Meta AI 这类东西，那基本是在服务器上；但我们也希望它能在智能眼镜上运行，而智能眼镜里没多少空间，所以你需要一个非常高效的版本。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:15:16",
+      "zh": "Dwarkesh Patel 00:15:16"
+    },
+    {
+      "en": "If you&#x27;re doing $10Bs worth of inference or even eventually $100Bs, if you&#x27;re using intelligence in an industrial scale what is the use case? Is it simulations? Is it the AIs that will be in the metaverse? What will we be using the data centers for?",
+      "zh": "如果你要做价值 100 亿美元、甚至最终 1000 亿美元的推理，如果你要在工业规模上使用智能，那用例是什么？是模拟吗？是元宇宙里的那些 AI 吗？我们会拿这些数据中心来做什么？"
+    },
+    {
+      "en": "Mark Zuckerberg 00:15:32",
+      "zh": "Mark Zuckerberg 00:15:32"
+    },
+    {
+      "en": "Our bet is that it&#x27;s going to basically change all of the products. I think that there&#x27;s going to be a kind of Meta AI general assistant product. I think that that will shift from something that feels more like a chatbot, where you ask a question and it formulates an answer, to things where you&#x27;re giving it more complicated tasks and then it goes away and does them. That&#x27;s going to take a lot of inference and it&#x27;s going to take a lot of compute in other ways too.",
+      "zh": "我们的判断是，它基本上会改变所有产品。我觉得会出现一种 Meta AI 通用助手产品。我认为它会从更像聊天机器人的形态——你问一个问题，它组织出一个答案——转变为你交给它更复杂的任务，然后它自己去把这些事做完。这需要大量的推理算力，在其他方面也需要大量算力。"
+    },
+    {
+      "en": "Then I think interacting with other agents for other people is going to be a big part of what we do, whether it&#x27;s for businesses or creators. A big part of my theory on this is that there&#x27;s not going to be just one singular AI that you interact with. Every business is going to want an AI that represents their interests. They&#x27;re not going to want to primarily interact with you through an AI that is going to sell their competitors’ products.",
+      "zh": "另外我觉得，与代表其他人的 agent 打交道，会是我们工作的一大块，无论是面向商家还是创作者。我的一个核心判断是：不会只有一个唯一的 AI 供你交互。每家企业都会想要一个代表自己利益的 AI。他们不会愿意主要通过一个会推销竞争对手产品的 AI 来跟你打交道。"
+    },
+    {
+      "en": "I think creators is going to be a big one. There are about 200 million creators on our platforms. They basically all have the pattern where they want to engage their community but they&#x27;re limited by the hours in the day. Their community generally wants to engage them, but they don&#x27;t know that they&#x27;re limited by the hours in the day. If you could create something where that creator can basically own the AI, train it in the way they want, and engage their community, I think that&#x27;s going to be super powerful. There&#x27;s going to be a ton of engagement across all these things.",
+      "zh": "我觉得创作者会是一个很大的场景。我们平台上大约有 2 亿创作者。他们基本都是同一种模式：想跟自己的社群互动，但受限于一天只有那么多小时。他们的社群通常也想跟他们互动，只是不知道对方受限于一天只有那么多小时。如果你能做出这样一个东西，让创作者真正拥有这个 AI，按自己想要的方式训练它，用它去跟社群互动，我觉得那会非常强大。所有这些场景里都会产生海量的互动。"
+    },
+    {
+      "en": "These are just the consumer use cases. My wife and I run our foundation, Chan Zuckerberg Initiative. We&#x27;re doing a bunch of stuff on science and there&#x27;s obviously a lot of AI work that is going to advance science and healthcare and all these things. So it will end up affecting basically every area of the products and the economy.",
+      "zh": "这些还只是消费级的用例。我和妻子运营着我们的基金会 Chan Zuckerberg Initiative（陈-扎克伯格倡议）。我们在科学领域做了不少事情，而显然有大量 AI 工作会推动科学、医疗健康等等方面的进步。所以它最终会影响到产品和经济的几乎每一个领域。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:17:41",
+      "zh": "Dwarkesh Patel 00:17:41"
+    },
+    {
+      "en": "You mentioned AI that can just go out and do something for you that&#x27;s multi-step. Is that a bigger model? With Llama-4 for example, will there still be a version that&#x27;s 70B but you&#x27;ll just train it on the right data and that will be super powerful? What does the progression look like? Is it scaling? Is it just the same size but different banks like you were talking about?",
+      "zh": "你提到 AI 可以自己出去替你完成多步骤的事情。那是靠更大的模型吗？比如 Llama-4，还会有一个 70B 的版本，只是用合适的数据训练，就能非常强大？演进路径是什么样的？是靠 scaling，还是规模不变、只是像你刚才说的那样换不同的数据组（banks）？"
+    },
+    {
+      "en": "Mark Zuckerberg 00:18:02",
+      "zh": "Mark Zuckerberg 00:18:02"
+    },
+    {
+      "en": "I don&#x27;t know that we know the answer to that. I think one thing that seems to be a pattern is that you have the Llama model and then you build some kind of other application specific code around it. Some of it is the fine-tuning for the use case, but some of it is, for example, logic for how Meta AI should work with tools like Google or Bing to bring in real-time knowledge. That&#x27;s not part of the base Llama model. For Llama-2, we had some of that and it was a little more hand-engineered. Part of our goal for Llama-3 was to bring more of that into the model itself. For Llama-3, as we start getting into more of these agent-like behaviors, I think some of that is going to be more hand-engineered. Our goal for Llama-4 will be to bring more of that into the model.",
+      "zh": "我不确定我们已经知道答案。我觉得有一个似乎反复出现的模式：你先有 Llama 模型，然后在它周围构建某种针对具体应用的代码。其中一部分是针对用例的微调，但另一部分，比如 Meta AI 该如何调用 Google 或 Bing 这类工具来获取实时知识的逻辑。这些并不属于基础的 Llama 模型。Llama-2 的时候我们做了一些这样的事，而且更多是手工搭建的。Llama-3 的一个目标，就是把更多这类能力放进模型本身。到了 Llama-3，随着我们开始涉足更多这类 agent 式的行为，我觉得其中一部分又会更多依赖手工搭建。而 Llama-4 的目标，是把更多这类东西收进模型里。"
+    },
+    {
+      "en": "At each step along the way you have a sense of what&#x27;s going to be possible on the horizon. You start messing with it and hacking around it. I think that helps you then hone your intuition for what you want to try to train into the next version of the model itself. That makes it more general because obviously for anything that you&#x27;re hand-coding you can unlock some use cases, but it&#x27;s just inherently brittle and non-general.",
+      "zh": "在每一步上，你都会对接下来可能实现什么有个大致感觉。你就开始动手折腾、各种试。我觉得这会帮你打磨直觉，判断哪些东西值得在下一版模型里直接训练进去。这样模型会更通用，因为凡是靠手写代码实现的，虽然能解锁一些用例，但本质上就是脆弱、不通用的。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:20:35",
+      "zh": "Dwarkesh Patel 00:20:35"
+    },
+    {
+      "en": "When you say “into the model itself,” you train it on the thing that you want in the model itself? What do you mean by “into the model itself”?",
+      "zh": "你说“放进模型本身”，是指用你想要的东西去训练模型本身？“放进模型本身”具体是什么意思？"
+    },
+    {
+      "en": "Mark Zuckerberg 00:20:42",
+      "zh": "Mark Zuckerberg 00:20:42"
+    },
+    {
+      "en": "For Llama- 2, the tool use was very specific, whereas Llama-3 has much better tool use. We don&#x27;t have to hand code all the stuff to have it use Google and go do a search. It can just do that. Similarly for coding and running code and a bunch of stuff like that. Once you kind of get that capability, then you get a peek at what we can start doing next. We don&#x27;t necessarily want to wait until Llama-4 is around to start building those capabilities, so we can start hacking around it. You do a bunch of hand coding and that makes the products better, if only for the interim. That helps show the way then of what we want to build into the next version of the model.",
+      "zh": "Llama-2 的工具使用非常局限，而 Llama-3 的工具使用要好得多。我们不必手写一堆代码才能让它去用 Google 搜索，它自己就能做。写代码、运行代码以及类似的一堆事情也是一样。一旦你有了这种能力，你就能窥见接下来可以开始做什么。我们不一定要等到 Llama-4 出来才开始构建这些能力，所以可以先动手折腾。你手写一堆代码，产品就变好了，哪怕只是过渡阶段的方案。这也为下一步该把什么能力做进新版模型指明了方向。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:21:37",
+      "zh": "Dwarkesh Patel 00:21:37"
+    },
+    {
+      "en": "What is the community fine tune of Llama-3 that you&#x27;re most excited for? Maybe not the one that will be most useful to you, but the one you&#x27;ll just enjoy playing with the most. They fine-tune it on antiquity and you&#x27;ll just be talking to Virgil or something. What are you excited about?",
+      "zh": "社区对 Llama-3 做的微调里，你最期待哪一个？也许不是对你最有用的那个，而是你自己最想拿来玩的那个。比如有人用古典时代的文献去微调它，你就可以跟维吉尔对话之类的。你期待什么？"
+    },
+    {
+      "en": "Mark Zuckerberg 00:21:50",
+      "zh": "Mark Zuckerberg 00:21:50"
+    },
+    {
+      "en": "I think the nature of the stuff is that you get surprised. Any specific thing that I thought would be valuable, we&#x27;d probably be building. I think you&#x27;ll get distilled versions. I think you&#x27;ll get smaller versions. One thing is that I think 8B isn’t quite small enough for a bunch of use cases. Over time I&#x27;d love to get a 1-2B parameter model, or even a 500M parameter model and see what you can do with that.",
+      "zh": "我觉得这类事情的特点就是会有惊喜。任何我能具体想到有价值的东西，我们大概自己就在做了。我想会出现蒸馏版本，也会出现更小的版本。有一点是，我觉得 8B 对不少用例来说还不够小。长远来看，我很希望有一个 10 亿到 20 亿参数的模型，甚至 5 亿参数的模型，看看能用它做些什么。"
+    },
+    {
+      "en": "If with 8B parameters we’re nearly as powerful as the largest Llama-2 model, then with a billion parameters you should be able to do something that&#x27;s interesting, and faster. It’d be good for classification, or a lot of basic things that people do before understanding the intent of a user query and feeding it to the most powerful model to hone in on what the prompt should be. I think that&#x27;s one thing that maybe the community can help fill in. We&#x27;re also thinking about getting around to distilling some of these ourselves but right now the GPUs are pegged training the 405B.",
+      "zh": "如果 8B 参数就已经接近最大的 Llama-2 模型的能力，那么 10 亿参数应该也能做出一些有意思的事情，而且更快。它可以用来做分类，或者做很多基础工作——在理解用户查询意图、把它交给最强模型去精确定位 prompt 之前，人们本来就要做的那些前置处理。我觉得这可能是社区可以帮忙填补的一块。我们自己也在考虑抽空做一些蒸馏，但现在 GPU 全都满负荷跑着 405B 的训练。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:23:12",
+      "zh": "Dwarkesh Patel 00:23:12"
+    },
+    {
+      "en": "So you have all these GPUs. I think you said 350,000 by the end of the year.",
+      "zh": "所以你有这么多 GPU。我记得你说过，到年底会有 35 万块。"
+    },
+    {
+      "en": "Mark Zuckerberg 00:23:18",
+      "zh": "Mark Zuckerberg 00:23:18"
+    },
+    {
+      "en": "That&#x27;s the whole fleet. We built two, I think 22,000 or 24,000 clusters that are the single clusters that we have for training the big models, obviously across a lot of the stuff that we do. A lot of our stuff goes towards training Reels models and Facebook News Feed and Instagram Feed. Inference is a huge thing for us because we serve a ton of people. Our ratio of inference compute required to training is probably much higher than most other companies that are doing this stuff just because of the sheer volume of the community that we&#x27;re serving.",
+      "zh": "那是整个机队的总量。我们建了两个集群，我记得是 2.2 万或 2.4 万块 GPU 的规模，这是我们用来训练大模型的单一集群，当然也服务于我们做的很多事情。我们大量算力用在训练 Reels 模型、Facebook News Feed 和 Instagram Feed 上。推理对我们来说是件大事，因为我们要服务海量用户。我们推理算力与训练算力的比例， probably 比大多数做这件事的公司都要高得多，纯粹是因为我们服务的社群体量太大。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:23:56",
+      "zh": "Dwarkesh Patel 00:23:56"
+    },
+    {
+      "en": "In the material they shared with me before, it was really interesting that you trained it on more data than is compute optimal just for training. The inference is such a big deal for you guys, and also for the community, that it makes sense to just have this thing and have trillions of tokens in there.",
+      "zh": "你们之前给我的材料里，很有意思的一点是：单就训练而言，你们喂的数据量超过了算力最优（compute optimal）的水平。推理对你们、对社区都太重要了，所以干脆就这么训，往里灌几万亿 token 是合理的。"
+    },
+    {
+      "en": "Mark Zuckerberg 00:24:08",
+      "zh": "Mark Zuckerberg 00:24:08"
+    },
+    {
+      "en": "Although one of the interesting things about it, even with the 70B, is that we thought it would get more saturated. We trained it on around 15 trillion tokens. I guess our prediction going in was that it was going to asymptote more, but even by the end it was still learning. We probably could have fed it more tokens and it would have gotten somewhat better.",
+      "zh": "不过有意思的一点是，即便是 70B，我们原以为它会更早饱和。我们用大约 15 万亿 token 训练它。我猜我们一开始的预期是它会更快趋于渐近线，但直到最后它还在学。我们大概还能再喂更多 token，它还会变得更好一些。"
+    },
+    {
+      "en": "At some point you&#x27;re running a company and you need to do these meta reasoning questions. Do I want to spend our GPUs on training the 70B model further? Do we want to get on with it so we can start testing hypotheses for Llama-4? We needed to make that call and I think we got a reasonable balance for this version of the 70B. There&#x27;ll be others in the future, the 70B multimodal one, that&#x27;ll come over the next period. But that was fascinating that the architectures at this point can just take so much data.",
+      "zh": "但到某个点上，你是在经营一家公司，就得做这些更高层面的权衡判断。我是想把 GPU 继续花在训练 70B 上，还是赶紧推进，好开始验证 Llama-4 的各种假设？我们必须做这个决定，我觉得这一版 70B 我们取得了还算合理的平衡。以后还会有别的版本，比如 70B 的多模态版本，会在接下来一段时间推出。但令人惊叹的是，现阶段的架构居然能吃下这么多数据。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:25:11",
+      "zh": "Dwarkesh Patel 00:25:11"
+    },
+    {
+      "en": "That&#x27;s really interesting. What does this imply about future models? You mentioned that the Llama-3 8B is better than the Llama-2 70B.",
+      "zh": "这真的很有意思。这对未来的模型意味着什么？你提到 Llama-3 8B 比 Llama-2 70B 更好。"
+    },
+    {
+      "en": "Mark Zuckerberg 00:25:19",
+      "zh": "Mark Zuckerberg 00:25:19"
+    },
+    {
+      "en": "No, no, it&#x27;s nearly as good. I don’t want to overstate it. It’s in a similar order of magnitude.",
+      "zh": "不不，是接近一样好。我不想夸大。它们处在同一个数量级。"
+    },
+    {
+      "en": "### 00:25:24 - Energy bottlenecks",
+      "zh": "### 00:25:24 - 能源瓶颈"
+    },
+    {
+      "en": "Dwarkesh Patel 00:25:24",
+      "zh": "Dwarkesh Patel 00:25:24"
+    },
+    {
+      "en": "Does that mean the Llama-4 70B will be as good as the Llama-3 405B? What does the future of this look like?",
+      "zh": "那是不是意味着 Llama-4 70B 会和 Llama-3 405B 一样好？这条路的未来会是什么样？"
+    },
+    {
+      "en": "Mark Zuckerberg 00:25:30",
+      "zh": "Mark Zuckerberg 00:25:30"
+    },
+    {
+      "en": "This is one of the great questions, right? I think no one knows. One of the trickiest things in the world to plan around is an exponential curve. How long does it keep going for? I think it&#x27;s likely enough that we&#x27;ll keep going. I think it’s worth investing the $10Bs or $100B+ in building the infrastructure and assuming that if it keeps going you&#x27;re going to get some really amazing things that are going to make amazing products. I don&#x27;t think anyone in the industry can really tell you that it will continue scaling at that rate for sure. In general in history, you hit bottlenecks at certain points. Now there&#x27;s so much energy on this that maybe those bottlenecks get knocked over pretty quickly. I think that’s an interesting question.",
+      "zh": "这是最重大的问题之一，对吧？我觉得没人知道答案。世界上最难据以做规划的，就是指数曲线。它还能持续多久？我认为继续下去的可能性足够大。所以值得投入几百亿甚至上千亿美元去建基础设施，并且假定：只要这条曲线还在往上走，你就会得到一些真正惊人的东西，做出惊人的产品。但我不认为业内有谁能确切告诉你，它一定会按那个速度继续 scaling。纵观历史，通常到了某些节点就会撞上瓶颈。只不过现在这件事上聚集的能量太大了，也许那些瓶颈会很快被推倒。这是个有意思的问题。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:26:24",
+      "zh": "Dwarkesh Patel 00:26:24"
+    },
+    {
+      "en": "What does the world look like where there aren&#x27;t these bottlenecks? Suppose progress just continues at this pace, which seems plausible. Zooming out and forgetting about Llamas…",
+      "zh": "如果没有这些瓶颈，世界会是什么样？假设进步就以这个速度持续下去——这看起来是有可能的。把视角拉远一点，先不谈 Llama……"
+    },
+    {
+      "en": "Mark Zuckerberg 00:26:33",
+      "zh": "Mark Zuckerberg 00:26:33"
+    },
+    {
+      "en": "Well, there are going to be different bottlenecks. Over the last few years, I think there was this issue of GPU production. Even companies that had the money to pay for the GPUs couldn&#x27;t necessarily get as many as they wanted because there were all these supply constraints. Now I think that&#x27;s sort of getting less. So you&#x27;re seeing a bunch of companies thinking now about investing a lot of money in building out these things. I think that that will go on for some period of time. There is a capital question. At what point does it stop being worth it to put the capital in?",
+      "zh": "嗯，会出现不同的瓶颈。过去几年里，我觉得问题是 GPU 产能。有些公司即便有钱买 GPU，也未必能拿到想要的数量，因为存在各种供给约束。现在我觉得这个问题在缓解。所以你会看到一批公司开始考虑砸大钱去建这些东西。我认为这会持续一段时间。这里有个资本的问题：到什么程度，再往里投资本就不划算了？"
+    },
+    {
+      "en": "I actually think before we hit that, you&#x27;re going to run into energy constraints. I don&#x27;t think anyone&#x27;s built a gigawatt single training cluster yet. You run into these things that just end up being slower in the world. Getting energy permitted is a very heavily regulated government function. You&#x27;re going from software, which is somewhat regulated and I&#x27;d argue it’s more regulated than a lot of people in the tech community feel. Obviously it’s different if you&#x27;re starting a small company, maybe you feel that less. We interact with different governments and regulators and we have lots of rules that we need to follow and make sure we do a good job with around the world. But I think that there&#x27;s no doubt about energy.",
+      "zh": "我其实觉得，在撞上那个临界点之前，你会先撞上能源约束。据我所知，还没人建成过吉瓦级的单一训练集群。你会碰到一些在现实世界里就是快不起来的事情。能源项目的审批是一项监管极重的政府职能。你从软件——软件也受一定监管，而且我认为它比科技圈很多人以为的管得更多。当然，如果你只是开一家小公司，可能感受没那么强。我们要跟各国政府和监管机构打交道，在全球范围内有一大堆规则需要遵守，并确保自己做到位。但能源这块，我觉得毫无疑问是个问题。"
+    },
+    {
+      "en": "If you&#x27;re talking about building large new power plants or large build-outs and then building transmission lines that cross other private or public land, that’s just a heavily regulated thing. You&#x27;re talking about many years of lead time. If we wanted to stand up some massive facility, powering that is a very long-term project. I think people do it but I don&#x27;t think this is something that can be quite as magical as just getting to a level of AI, getting a bunch of capital and putting it in, and then all of a sudden the models are just going to… You do hit different bottlenecks along the way.",
+      "zh": "如果你说的是新建大型电厂，或者大规模扩建，还要架设穿越他人私有土地或公共土地的输电线路，那就是个监管极重的事情，前置周期动辄好几年。如果我们想立起一个超大规模的设施，给它供电就是一个非常长期的工程。我觉得有人在做，但我不认为这事能像想象中那么神奇——好像只要 AI 到了某个水平，筹到一大笔钱投进去，模型就突然……一路上你确实会撞到各种不同的瓶颈。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:29:00",
+      "zh": "Dwarkesh Patel 00:29:00"
+    },
+    {
+      "en": "Is there something, maybe an AI-related project or maybe not, that even a company like Meta doesn&#x27;t have the resources for? Something where if your R&D budget or capex budget were 10x what it is now, then you could pursue it? Something that’s in the back of your mind but with Meta today, you can&#x27;t even issue stock or bonds for it? It&#x27;s just like 10x bigger than your budget?",
+      "zh": "有没有什么事情——可能是 AI 相关的项目，也可能不是——连 Meta 这样的公司都没有资源去做？就是说，如果你的研发预算或资本开支预算是现在的 10 倍，你就能推进的那种事？有没有什么一直搁在你心里，但以今天的 Meta，连为它增发股票或发债都做不到，因为它比你现有预算大 10 倍？"
+    },
+    {
+      "en": "Mark Zuckerberg 00:29:19",
+      "zh": "Mark Zuckerberg 00:29:19"
+    },
+    {
+      "en": "I think energy is one piece. I think we would probably build out bigger clusters than we currently can if we could get the energy to do it.",
+      "zh": "我觉得能源是其中一块。如果能拿到足够的电力，我们大概会建比现在更大的集群。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:29:34",
+      "zh": "Dwarkesh Patel 00:29:34"
+    },
+    {
+      "en": "That&#x27;s fundamentally money-bottlenecked in the limit? If you had $1 trillion…",
+      "zh": "那归根结底，极限情况下还是钱的瓶颈？如果你有 1 万亿美元……"
+    },
+    {
+      "en": "Mark Zuckerberg 00:29:39",
+      "zh": "Mark Zuckerberg 00:29:39"
+    },
+    {
+      "en": "I think it’s time. It depends on how far the exponential curves go. Right now a lot of data centers are on the order of 50 megawatts or 100MW, or a big one might be 150MW. Take a whole data center and fill it up with all the stuff that you need to do for training and you build the biggest cluster you can. I think a bunch of companies are running at stuff like that.",
+      "zh": "我觉得是时间。这取决于指数曲线能走多远。现在很多数据中心大概是 50 兆瓦或 100MW 的量级，大一点的可能 150MW。把一整个数据中心塞满训练所需的各种设备，建出你能建的最大集群。我觉得不少公司现在就是这个规模。"
+    },
+    {
+      "en": "But when you start getting into building a data center that&#x27;s like 300MW or 500MW or 1 GW, no one has built a 1GW data center yet. I think it will happen. This is only a matter of time but it&#x27;s not going to be next year. Some of these things will take some number of years to build out. Just to put this in perspective, I think a gigawatt would be the size of a meaningful nuclear power plant only going towards training a model.",
+      "zh": "但当你开始要建 300MW、500MW 乃至 1GW 的数据中心时——目前还没有人建成过 1GW 的数据中心。我认为这会发生，只是时间问题，但不会是明年。其中一些东西要花上好几年才能建起来。给你一个直观的概念：1 吉瓦差不多就是一座有相当规模的核电站的输出，而这些电只用来训练一个模型。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:30:51",
+      "zh": "Dwarkesh Patel 00:30:51"
+    },
+    {
+      "en": "Didn&#x27;t Amazon do this? They have a 950MW–",
+      "zh": "亚马逊不是做了吗？他们有一个 950MW 的——"
+    },
+    {
+      "en": "Mark Zuckerberg 00:30:55",
+      "zh": "Mark Zuckerberg 00:30:55"
+    },
+    {
+      "en": "I&#x27;m not exactly sure what they did. You&#x27;d have to ask them.",
+      "zh": "我不太清楚他们具体做了什么，你得问他们。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:31:00",
+      "zh": "Dwarkesh Patel 00:31:00"
+    },
+    {
+      "en": "But it doesn’t have to be in the same place, right? If distributed training works, it can be distributed.",
+      "zh": "但它不一定非得在同一个地方，对吧？如果分布式训练行得通，就可以分散开来。"
+    },
+    {
+      "en": "Mark Zuckerberg 00:31:03",
+      "zh": "Mark Zuckerberg 00:31:03"
+    },
+    {
+      "en": "Well, I think that is a big question, how that&#x27;s going to work. It seems quite possible that in the future, more of what we call training for these big models is actually more along the lines of inference generating synthetic data to then go feed into the model. I don&#x27;t know what that ratio is going to be but I consider the generation of synthetic data to be more inference than training today. Obviously if you&#x27;re doing it in order to train a model, it&#x27;s part of the broader training process. So that&#x27;s an open question, the balance of that and how that plays out.",
+      "zh": "嗯，我觉得这是个大问题：它到底会怎么运作。很有可能在未来，我们所说的大模型\"训练\"，会有更多部分其实是推理——用推理生成合成数据，再喂回模型。我不知道这个比例会是多少，但以今天的情况看，我把生成合成数据更多地算作推理而不是训练。当然，如果你做这件事是为了训练模型，那它就属于更广义的训练流程的一部分。所以这是个悬而未决的问题：两者如何配比，最终会怎么演化。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:31:44",
+      "zh": "Dwarkesh Patel 00:31:44"
+    },
+    {
+      "en": "Would that potentially also be the case with Llama-3, and maybe Llama-4 onwards? As in, you put this out and if somebody has a ton of compute, then they can just keep making these things arbitrarily smarter using the models that you&#x27;ve put out. Let’s say there’s some random country, like Kuwait or the UAE, that has a ton of compute and they can actually just use Llama-4 to make something much smarter.",
+      "zh": "这种情况会不会也适用于 Llama-3，乃至于 Llama-4 往后？也就是说，你把模型放出去，如果谁手里有大量算力，他就能基于你发布的模型，把这些东西不断变得更聪明，理论上没有上限。比如说某个国家，科威特或者阿联酋，手里有海量算力，他们完全可以用 Llama-4 做出聪明得多的东西。"
+    },
+    {
+      "en": "Mark Zuckerberg 00:32:08",
+      "zh": "Mark Zuckerberg 00:32:08"
+    },
+    {
+      "en": "I do think there are going to be dynamics like that, but I also think there is a fundamental limitation on the model architecture. I think like a 70B model that we trained with a Llama-3 architecture can get better, it can keep going. As I was saying, we felt that if we kept on feeding it more data or rotated the high value tokens through again, then it would continue getting better. We&#x27;ve seen a bunch of different companies around the world basically take the Llama-2 70B model architecture and then build a new model. But it&#x27;s still the case that when you make a generational improvement to something like the Llama-3 70B or the Llama-3 405B, there isn’t anything like that open source today. I think that&#x27;s a big step function. What people are going to be able to build on top of that I think can’t go infinitely from there. There can be some optimization in that until you get to the next step function.",
+      "zh": "我确实认为会出现这类动态，但我也认为模型架构本身存在根本性的限制。比如我们用 Llama-3 架构训练的那个 70B 模型，它可以变得更好，还能继续往上走。就像我之前说的，我们感觉如果继续喂更多数据，或者把高价值的 token 再过一遍，它还会继续变好。我们已经看到全球不少公司基本上是拿 Llama-2 70B 的模型架构，然后在此基础上构建新模型。但事实仍然是，当你做出一次代际级别的提升——比如 Llama-3 70B 或 Llama-3 405B——今天开源界还没有与之相当的东西。我认为那是一个很大的阶跃。人们在这个基础上能构建出什么，我觉得不可能无限延伸下去。在到达下一个阶跃之前，这里面还有一些优化空间。"
+    },
+    {
+      "en": "### 00:33:20 - Is AI the most important technology ever?",
+      "zh": "### 00:33:20 - AI 是有史以来最重要的技术吗？"
+    },
+    {
+      "en": "Dwarkesh Patel 00:33:20",
+      "zh": "Dwarkesh Patel 00:33:20"
+    },
+    {
+      "en": "Let&#x27;s zoom out a little bit from specific models and even the multi-year lead times you would need to get energy approvals and so on. Big picture, what&#x27;s happening with AI these next couple of decades? Does it feel like another technology like the metaverse or social, or does it feel like a fundamentally different thing in the course of human history?",
+      "zh": "我们把视角从具体模型、乃至拿能源审批所需的那几年前置周期上再拉远一点。从大局看，接下来这几十年 AI 会怎么发展？它感觉像是元宇宙或社交那样的又一项技术，还是在人类历史进程中属于根本不同的东西？"
+    },
+    {
+      "en": "Mark Zuckerberg 00:33:43",
+      "zh": "Mark Zuckerberg 00:33:43"
+    },
+    {
+      "en": "I think it&#x27;s going to be pretty fundamental. I think it&#x27;s going to be more like the creation of computing in the first place. You&#x27;ll get all these new apps in the same way as when you got the web or you got mobile phones. People basically rethought all these experiences as a lot of things that weren&#x27;t possible before became possible. So I think that will happen, but I think it&#x27;s a much lower-level innovation. My sense is that it&#x27;s going to be more like people going from not having computers to having computers.",
+      "zh": "我觉得它会相当根本性。我认为它更像是计算本身的诞生。你会看到各种新应用涌现，就像当年有了互联网、有了手机一样。很多以前做不到的事情变得可能，人们基本上把所有体验都重新想了一遍。所以我认为那种情况会重演，但我觉得这是一次层级更底层的创新。我的感觉是，它更像是人们从没有计算机到拥有计算机。"
+    },
+    {
+      "en": "It’s very hard to reason about exactly how this goes. In the cosmic scale obviously it&#x27;ll happen quickly, over a couple of decades or something. There is some set of people who are afraid of it really spinning out and going from being somewhat intelligent to extremely intelligent overnight. I just think that there&#x27;s all these physical constraints that make that unlikely to happen. I just don&#x27;t really see that playing out. I think we&#x27;ll have time to acclimate a bit. But it will really change the way that we work and give people all these creative tools to do different things. I think it&#x27;s going to really enable people to do the things that they want a lot more.",
+      "zh": "很难精确推演它会怎么走。放在宇宙尺度上，显然它会来得很快，也就几十年之类。有一批人担心它会失控，一夜之间从有点智能变成极度智能。我只是觉得，有那么多物理约束摆在那里，这种情况不太可能发生。我实在看不到那种局面。我认为我们会有时间去适应。但它确实会改变我们的工作方式，给人们提供各种创造工具去做不同的事。我觉得它会真正让人们更有能力去做自己想做的事情。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:35:18",
+      "zh": "Dwarkesh Patel 00:35:18"
+    },
+    {
+      "en": "So maybe not overnight, but is it your view that on a cosmic scale we can think of these milestones in this way? Humans evolved, and then AI happened, and then they went out into the galaxy. Maybe it takes many decades, maybe it takes a century, but is that the grand scheme of what&#x27;s happening right now in history?",
+      "zh": "所以也许不会一夜之间发生，但你是否认为，从宇宙的尺度来看，我们可以这样理解这些里程碑？人类进化出来，然后 AI 出现，接着他们走向银河系。也许要花几十年，也许要一个世纪，但这就是当下历史正在展开的宏大图景吗？"
+    },
+    {
+      "en": "Mark Zuckerberg 00:35:38",
+      "zh": "Mark Zuckerberg 00:35:38"
+    },
+    {
+      "en": "Sorry, in what sense?",
+      "zh": "抱歉，你指的是哪种意义上？"
+    },
+    {
+      "en": "Dwarkesh Patel 00:35:40",
+      "zh": "Dwarkesh Patel 00:35:40"
+    },
+    {
+      "en": "In the sense that there were other technologies, like computers and even fire, but the development of AI itself is as significant as humans evolving in the first place.",
+      "zh": "我是说，历史上出现过其他技术，比如计算机，甚至火，但 AI 本身的发展，其意义堪比人类最初的进化。"
+    },
+    {
+      "en": "Mark Zuckerberg 00:35:48",
+      "zh": "Mark Zuckerberg 00:35:48"
+    },
+    {
+      "en": "I think that&#x27;s tricky. The history of humanity has been people basically thinking that certain aspects of humanity are really unique in different ways and then coming to grips with the fact that that&#x27;s not true, but that humanity is actually still super special. We thought that the earth was the center of the universe and it&#x27;s not, but humans are still pretty awesome and pretty unique, right?",
+      "zh": "我觉得这个问题不好说。人类的历史基本上就是：人们总以为人性的某些方面以各种方式独一无二，然后又不得不接受事实并非如此——但人类依然极其特别。我们曾以为地球是宇宙的中心，结果不是，可人类仍然很了不起、很独特，对吧？"
+    },
+    {
+      "en": "I think another bias that people tend to have is thinking that intelligence is somehow fundamentally connected to life. It&#x27;s not actually clear that it is. I don&#x27;t know that we have a clear enough definition of consciousness or life to fully interrogate this. There&#x27;s all this science fiction about creating intelligence where it starts to take on all these human-like behaviors and things like that. The current incarnation of all this stuff feels like it&#x27;s going in a direction where intelligence can be pretty separated from consciousness, agency, and things like that, which I think just makes it a super valuable tool.",
+      "zh": "我觉得人们还有一种常见的偏见，就是认为智能在根本上与生命绑定在一起。其实未必如此。我不确定我们对意识或生命是否有足够清晰的定义，能把这件事彻底追问清楚。科幻小说里有大量关于创造智能的故事，那些智能会开始表现出种种类人的行为之类的东西。但目前这一整套技术的发展方向，感觉是智能可以与意识、自主性（agency）这些东西相当程度地分离开来——我觉得这恰恰让它成为一种极有价值的工具。"
+    },
+    {
+      "en": "### 00:37:21 - Dangers of open source",
+      "zh": "### 00:37:21 - 开源的风险"
+    },
+    {
+      "en": "Obviously it&#x27;s very difficult to predict what direction this stuff goes in over time, which is why I don&#x27;t think anyone should be dogmatic about how they plan to develop it or what they plan to do. You want to look at it with each release. We&#x27;re obviously very pro open source, but I haven&#x27;t committed to releasing every single thing that we do. I’m basically very inclined to think that open sourcing is going to be good for the community and also good for us because we&#x27;ll benefit from the innovations. If at some point however there&#x27;s some qualitative change in what the thing is capable of, and we feel like it&#x27;s not responsible to open source it, then we won&#x27;t. It&#x27;s all very difficult to predict.",
+      "zh": "显然，很难预测这些东西长期会朝什么方向发展，所以我认为任何人都不该对自己打算怎么开发它、打算做什么抱有教条式的态度。你应该在每次发布时重新审视。我们当然非常支持开源，但我并没有承诺把我们做的每一样东西都发布出去。我基本上倾向于认为，开源对社区有好处，对我们也有好处，因为我们能从这些创新中受益。但如果在某个节点上，它的能力发生了某种质变，而我们觉得开源不负责任，那我们就不开源。这一切都很难预测。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:38:07",
+      "zh": "Dwarkesh Patel 00:38:07"
+    },
+    {
+      "en": "What is a kind of specific qualitative change where you&#x27;d be training Llama-5 or Llama-4, and if you see it, it’d make you think “you know what, I&#x27;m not sure about open sourcing it”?",
+      "zh": "具体是什么样的质变？比如你在训练 Llama-5 或 Llama-4 时看到了什么，会让你想\"算了，我不确定该不该把它开源\"？"
+    },
+    {
+      "en": "Mark Zuckerberg 00:38:17",
+      "zh": "Mark Zuckerberg 00:38:17"
+    },
+    {
+      "en": "It&#x27;s a little hard to answer that in the abstract because there are negative behaviors that any product can exhibit where as long as you can mitigate it, it&#x27;s okay. There’s bad things about social media that we work to mitigate. There&#x27;s bad things about Llama-2 where we spend a lot of time trying to make sure that it&#x27;s not like helping people commit violent acts or things like that. That doesn&#x27;t mean that it&#x27;s a kind of autonomous or intelligent agent. It just means that it&#x27;s learned a lot about the world and it can answer a set of questions that we think would be unhelpful for it to answer. I think the question isn&#x27;t really what behaviors would it show, it&#x27;s what things would we not be able to mitigate after it shows that.",
+      "zh": "抽象地回答这个问题有点难，因为任何产品都可能表现出负面行为，只要你能缓解它，就还好。社交媒体有一些糟糕的地方，我们一直在努力缓解。Llama-2 也有一些问题，我们花了大量时间确保它不会帮人实施暴力行为之类的事情。这并不意味着它是某种自主的或智能的 agent，只是说它学到了很多关于世界的知识，能回答一些我们认为它不该回答的问题。我觉得真正的问题不在于它会表现出什么行为，而在于它表现出来之后，有哪些是我们无法缓解的。"
+    },
+    {
+      "en": "I think that there&#x27;s so many ways in which something can be good or bad that it&#x27;s hard to actually enumerate them all up front. Look at what we&#x27;ve had to deal with in social media and the different types of harms. We&#x27;ve basically gotten to like 18 or 19 categories of harmful things that people do and we&#x27;ve basically built AI systems to identify what those things are and to make sure that doesn&#x27;t happen on our network as much as possible. Over time I think you&#x27;ll be able to break this down into more of a taxonomy too. I think this is a thing that we spend time researching as well, because we want to make sure that we understand that.",
+      "zh": "我觉得一件事可能带来的好与坏有太多面向，很难提前把它们全部列举出来。看看我们在社交媒体上不得不应对的那些问题，以及各种类型的危害。我们基本上已经归纳出十八九类人们会做的有害行为，并且构建了 AI 系统来识别这些内容，尽可能确保它们不出现在我们的平台上。随着时间推移，我认为你也能把这件事拆解成更细致的分类体系。这也是我们投入时间去研究的课题，因为我们希望自己能真正理解它。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:41:04",
+      "zh": "Dwarkesh Patel 00:41:04"
+    },
+    {
+      "en": "It seems to me that it would be a good idea. I would be disappointed in a future where AI systems aren&#x27;t broadly deployed and everybody doesn&#x27;t have access to them. At the same time, I want to better understand the mitigations. If the mitigation is the fine-tuning, the whole thing about open weights is that you can then remove the fine-tuning, which is often superficial on top of these capabilities. If it&#x27;s like talking on Slack with a biology researcher… I think models are very far from this. Right now, they’re like Google search. But if I can show them my Petri dish and they can explain why my smallpox sample didn’t grow and what to change, how do you mitigate that? Because somebody can just fine-tune that in there, right?",
+      "zh": "在我看来这是个好主意。如果未来的 AI 系统没有被广泛部署、不是每个人都能用上，我会感到失望。但同时，我想更好地理解那些缓解措施。如果缓解手段是微调，那开放权重的问题就在于：别人可以把微调去掉，而微调往往只是浮在这些能力表面的一层东西。如果是像在 Slack 上跟一位生物学研究者对话那样……我觉得现在的模型离这个还很远，目前它们更像是谷歌搜索。但如果我能把我的培养皿给它看，它能解释为什么我的天花样本没长起来、该改哪里，那你怎么缓解？因为有人完全可以把这部分能力微调进去，对吧？"
+    },
+    {
+      "en": "Mark Zuckerberg 00:41:44",
+      "zh": "Mark Zuckerberg 00:41:44"
+    },
+    {
+      "en": "That&#x27;s true. I think a lot of people will basically use the off-the-shelf model and some people who have basically bad faith are going to try to strip out all the bad stuff. So I do think that&#x27;s an issue. On the flip side, one of the reasons why I&#x27;m philosophically so pro open source is that I do think that a concentration of AI in the future has the potential to be as dangerous as it being widespread. I think a lot of people think about the questions of “if we can do this stuff, is it bad for it to be out in the wild and just widely available?” I think another version of this is that it&#x27;s probably also pretty bad for one institution to have an AI that is way more powerful than everyone else&#x27;s AI.",
+      "zh": "确实如此。我觉得大多数人基本上会直接用现成的模型，而一些心怀恶意的人会试图把那些限制全都剥掉。所以我认为这的确是个问题。但反过来，我在理念上如此支持开源的原因之一是：我确实认为，未来 AI 高度集中，其危险性可能不亚于它广泛扩散。很多人思考的问题是\"如果我们能做出这些东西，让它流到外面、随处可得，是不是坏事？\"我觉得还有另一个版本的问题：让某一个机构拥有比其他所有人都强大得多的 AI，恐怕同样很糟糕。"
+    },
+    {
+      "en": "There’s one security analogy that I think of. There are so many security holes in so many different things. If you could travel back in time a year or two years, let&#x27;s say you just have one or two years more knowledge of the security holes. You can pretty much hack into any system. That’s not AI. So it&#x27;s not that far-fetched to believe that a very intelligent AI probably would be able to identify some holes and basically be like a human who could go back in time a year or two and compromise all these systems.",
+      "zh": "我常想到一个安全方面的类比。各种各样的系统里存在大量安全漏洞。假设你能回到一两年前，也就是说你比当时多掌握了一两年的漏洞知识，那你几乎可以黑进任何系统。这还不需要 AI。所以，相信一个非常聪明的 AI 大概能找出一些漏洞，基本上相当于一个能回到一两年前的人类、从而攻破所有这些系统，并不算天方夜谭。"
+    },
+    {
+      "en": "So how have we dealt with that as a society? One big part is open source software that makes it so that when improvements are made to the software, it doesn&#x27;t just get stuck in one company&#x27;s products but can be broadly deployed to a lot of different systems, whether they’re banks or hospitals or government stuff. As the software gets hardened, which happens because more people can see it and more people can bang on it, there are standards on how this stuff works. The world can get upgraded together pretty quickly.",
+      "zh": "那我们作为一个社会是怎么应对的？很大一部分靠的是开源软件：当软件有了改进，它不会只停留在某一家公司的产品里，而是能广泛部署到各种不同的系统中，无论是银行、医院还是政府系统。随着软件被不断加固——之所以能加固，是因为更多人能看到它、更多人来敲打它——关于这些东西该怎么运作就形成了标准。整个世界可以相当快地一起完成升级。"
+    },
+    {
+      "en": "I think that a world where AI is very widely deployed, in a way where it&#x27;s gotten hardened progressively over time, is one where all the different systems will be in check in a way. That seems fundamentally more healthy to me than one where this is more concentrated. So there are risks on all sides, but I think that&#x27;s a risk that I don&#x27;t hear people talking about quite as much. There&#x27;s the risk of the AI system doing something bad. But I stay up at night worrying more about an untrustworthy actor having the super strong AI, whether it&#x27;s an adversarial government or an untrustworthy company or whatever. I think that that&#x27;s potentially a much bigger risk.",
+      "zh": "我觉得，如果 AI 被非常广泛地部署，并且在过程中逐步得到加固，那么各种系统之间就会形成某种相互制衡。在我看来，这从根本上比高度集中的局面更健康。所以各方都有风险，但我觉得有一种风险人们谈得不够多。AI 系统本身做坏事是一种风险，但让我夜里睡不着的，更多是某个不可信的主体掌握了超强的 AI——不管是敌对政府、不可信的公司，还是别的什么。我认为那可能是大得多的风险。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:44:59",
+      "zh": "Dwarkesh Patel 00:44:59"
+    },
+    {
+      "en": "As in, they could overthrow our government because they have a weapon that nobody else has?",
+      "zh": "你是说，他们可能因为掌握了别人没有的武器，就能推翻我们的政府？"
+    },
+    {
+      "en": "Mark Zuckerberg 00:45:06",
+      "zh": "Mark Zuckerberg 00:45:06"
+    },
+    {
+      "en": "Or just cause a lot of mayhem. I think the intuition is that this stuff ends up being pretty important and valuable for both economic and security reasons and other things. If someone whom you don&#x27;t trust or an adversary gets something more powerful, then I think that that could be an issue. Probably the best way to mitigate that is to have good open source AI that becomes the standard and in a lot of ways can become the leader. It just ensures that it&#x27;s a much more even and balanced playing field.",
+      "zh": "或者只是制造大量混乱。我的直觉是，出于经济、安全以及其他种种原因，这些东西最终会变得相当重要、相当有价值。如果某个你不信任的人或对手拿到了更强大的东西，我觉得那就可能出问题。缓解这一点最好的办法，大概就是让优秀的开源 AI 成为标准，并在很多方面成为领跑者。这样才能确保竞争环境更加均衡、公平。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:45:49",
+      "zh": "Dwarkesh Patel 00:45:49"
+    },
+    {
+      "en": "That seems plausible to me. If that works out, that would be the future I prefer. I want to understand mechanistically how the fact that there are open source AI systems in the world prevents somebody causing mayhem with their AI system? With the specific example of somebody coming with a bioweapon, is it just that we&#x27;ll do a bunch of R&D in the rest of the world to figure out vaccines really fast? What&#x27;s happening?",
+      "zh": "这在我看来是说得通的。如果真能这样，那也是我更偏好的未来。我想从机制上搞清楚：世界上存在开源 AI 系统这件事，究竟如何阻止某人用自己的 AI 系统制造混乱？拿生物武器这个具体例子来说，是不是意味着世界其他地方会做大量研发，从而极快地搞出疫苗？到底是怎么运作的？"
+    },
+    {
+      "en": "Mark Zuckerberg 00:46:13",
+      "zh": "Mark Zuckerberg 00:46:13"
+    },
+    {
+      "en": "If you take the security one that I was talking about, I think someone with a weaker AI trying to hack into a system that is protected by a stronger AI will succeed less. In terms of software security–",
+      "zh": "就拿我刚才说的安全问题来说，我觉得一个用较弱 AI 的人想去攻破由更强 AI 保护的系统，成功的可能性会更低。就软件安全而言——"
+    },
+    {
+      "en": "Dwarkesh Patel 00:46:28",
+      "zh": "Dwarkesh Patel 00:46:28"
+    },
+    {
+      "en": "How do we know everything in the world is like that? What if bioweapons aren&#x27;t like that?",
+      "zh": "我们怎么知道世界上所有事情都是这样？万一生物武器不是这样呢？"
+    },
+    {
+      "en": "Mark Zuckerberg 00:46:32",
+      "zh": "Mark Zuckerberg 00:46:32"
+    },
+    {
+      "en": "I mean, I don&#x27;t know that everything in the world is like that. Bioweapons are one of the areas where the people who are most worried about this stuff are focused and I think it makes a lot of sense. There are certain mitigations. You can try to not train certain knowledge into the model. There are different things but at some level if you get a sufficiently bad actor, and you don&#x27;t have other AI that can balance them and understand what the threats are, then that could be a risk. That&#x27;s one of the things that we need to watch out for.",
+      "zh": "我是说，我也不知道世界上所有事情都是这样。生物武器正是那些最担心这类问题的人重点关注的领域之一，我觉得这很有道理。有一些缓解手段，比如你可以尽量不把某些知识训练进模型里。办法有好几种，但从某种程度上说，如果你面对的是一个足够恶劣的行为者，而你又没有其他 AI 来制衡他们、识别威胁是什么，那就可能构成风险。这是我们需要警惕的事情之一。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:47:19",
+      "zh": "Dwarkesh Patel 00:47:19"
+    },
+    {
+      "en": "Is there something you could see in the deployment of these systems where you&#x27;re training Llama-4 and it lied to you because it thought you weren&#x27;t noticing or something and you&#x27;re like “whoa what&#x27;s going on here?” This is probably not likely with a Llama-4 type system, but is there something you can imagine like that where you&#x27;d be really concerned about deceptiveness and billions of copies of this being out in the wild?",
+      "zh": "在这些系统的部署过程中，有没有可能出现某种情况：你在训练 Llama-4，它对你撒了谎，因为它以为你没注意到，然后你心想\"哇，这是怎么回事？\"这种事在 Llama-4 这个级别的系统上大概不太可能，但你能想象出类似的情形吗——让你真的开始担心模型的欺骗性，以及数十亿份这样的副本流散在外？"
+    },
+    {
+      "en": "Mark Zuckerberg 00:47:46",
+      "zh": "Mark Zuckerberg 00:47:46"
+    },
+    {
+      "en": "I mean right now we see a lot of hallucinations. It&#x27;s more so that. I think it&#x27;s an interesting question, how you would tell the difference between hallucination and deception. There are a lot of risks and things to think about. I try, in running our company at least, to balance these longer-term theoretical risks with what I actually think are quite real risks that exist today. So when you talk about deception, the form of that that I worry about most is people using this to generate misinformation and then pump that through our networks or others. The way that we&#x27;ve combated this type of harmful content is by building AI systems that are smarter than the adversarial ones.",
+      "zh": "我是说，现在我们看到更多的是大量幻觉，主要是这个问题。怎么区分幻觉和欺骗，我觉得是个有意思的问题。风险和需要考虑的事情很多。至少在经营我们公司时，我会努力把这些更长期的理论风险，和我认为当下确实存在的、相当真实的风险放在一起权衡。所以说到欺骗，我最担心的形式是人们用它来生成虚假信息，然后通过我们的网络或其他平台大量传播。我们应对这类有害内容的方式，就是构建比对手更聪明的 AI 系统。"
+    },
+    {
+      "en": "This informs part of my theory on this. If you look at the different types of harm that people do or try to do through social networks, there are ones that are not very adversarial. For example, hate speech is not super adversarial in the sense that people aren&#x27;t getting better at being racist. That&#x27;s one where I think the AIs are generally getting way more sophisticated faster than people are at those issues. And we have issues both ways. People do bad things, whether they&#x27;re trying to incite violence or something, but we also have a lot of false positives where we basically censor stuff that we shouldn&#x27;t. I think that understandably makes a lot of people annoyed. So I think having an AI that gets increasingly precise on that is going to be good over time.",
+      "zh": "这也构成了我在这个问题上的一部分思路。如果你看看人们通过社交网络做的、或者试图做的各种有害行为，有些其实对抗性并不强。比如仇恨言论就不算特别有对抗性，因为人们并没有越来越擅长搞种族歧视。在这类问题上，我认为 AI 变得精密的速度远远快于人。而且两头都有问题：人们会做坏事，比如煽动暴力之类；但我们也有大量误判，把本来不该删的内容给审查掉了。我觉得这让很多人不满，也是可以理解的。所以我认为，有一个在这方面越来越精准的 AI，长期来看是好事。"
+    },
+    {
+      "en": "But let me give you another example: nation states trying to interfere in elections. That&#x27;s an example where they absolutely have cutting edge technology and absolutely get better each year. So we block some technique, they learn what we did and come at us with a different technique. It&#x27;s not like a person trying to say mean things, They have a goal. They&#x27;re sophisticated. They have a lot of technology. In those cases, I still think about the ability to have our AI systems grow in sophistication at a faster rate than theirs do. It&#x27;s an arms race but I think we&#x27;re at least winning that arms race currently. This is a lot of the stuff that I spend time thinking about.",
+      "zh": "但我再举另一个例子：民族国家试图干预选举。这就是一个他们确实掌握着最前沿技术、而且确实每年都在进步的例子。我们封掉一种手法，他们就摸清我们做了什么，然后换一种手法再来。这不像某个人想说几句难听的话，他们是有目标的，很老练，手里有大量技术。在这类情况下，我想的仍然是让我们的 AI 系统以比他们更快的速度提升复杂度。这是一场军备竞赛，但我觉得至少目前我们在这场竞赛中是占上风的。这些就是我花很多时间思考的东西。"
+    },
+    {
+      "en": "Yes, whether it&#x27;s Llama-4 or Llama-6, we need to think about what behaviors we&#x27;re observing and it&#x27;s not just us. Part of the reason why you make this open source is that there are a lot of other people who study this too. So we want to see what other people are observing, what we’re observing, what we can mitigate, and then we&#x27;ll make our assessment on whether we can make it open source. For the foreseeable future I&#x27;m optimistic we will be able to. In the near term, I don&#x27;t want to take our eye off the ball in terms of what are actual bad things that people are trying to use the models for today. Even if they&#x27;re not existential, there are pretty bad day-to-day harms that we&#x27;re familiar with in running our services. That&#x27;s actually a lot of what we have to spend our time on as well.",
+      "zh": "是的，不管是 Llama-4 还是 Llama-6，我们都需要关注自己观察到了哪些行为，而且不只是我们自己在看。把它开源的部分原因就在于，还有很多其他人也在研究这些。所以我们想看看别人观察到了什么、我们自己观察到了什么、有哪些是可以缓解的，然后再评估能不能开源。在可预见的未来，我乐观地认为我们能做到。而在短期内，我不希望我们把注意力从真正的问题上移开——也就是今天人们正试图拿这些模型去做的那些坏事。即便它们不关乎人类存亡，我们在运营服务的过程中也见过不少相当糟糕的日常危害。这实际上也占用了我们大量精力。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:51:24",
+      "zh": "Dwarkesh Patel 00:51:24"
+    },
+    {
+      "en": "I found the synthetic data thing really curious. With current models it makes sense why there might be an asymptote with just doing the synthetic data again and again. But let’s say they get smarter and you use the kinds of techniques—you talk about in the paper or the blog posts that are coming out on the day this will be released—where it goes to the thought chain that is the most correct. Why do you think this wouldn&#x27;t lead to a loop where it gets smarter, makes better output, gets smarter and so forth. Of course it wouldn&#x27;t be overnight, but over many months or years of training potentially with a smarter model.",
+      "zh": "合成数据这件事我觉得特别有意思。以目前的模型来看，反复用合成数据训练可能会碰到一条渐近线，这是说得通的。但假设模型变得更聪明，而你用上你在论文里、或者在这期节目发布当天发出的博客文章里讲的那类技术——让它走向最正确的那条思维链。你为什么觉得这不会形成一个循环：它变得更聪明，产出更好的结果，然后变得更聪明，如此往复？当然这不会一夜之间发生，但如果用一个更聪明的模型持续训练几个月甚至几年呢？"
+    },
+    {
+      "en": "Mark Zuckerberg 00:52:00",
+      "zh": "Mark Zuckerberg 00:52:00"
+    },
+    {
+      "en": "I think it could, within the parameters of whatever the model architecture is. It&#x27;s just that with today&#x27;s 8B parameter models, I don&#x27;t think you&#x27;re going to get to be as good as the state-of-the-art multi-hundred billion parameter models that are incorporating new research into the architecture itself.",
+      "zh": "我觉得在给定模型架构的参数范围内，这是有可能的。只是以今天的 80 亿参数模型来说，我不认为它能达到那些数千亿参数、并且在架构本身不断融入新研究成果的最前沿模型的水平。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:52:28",
+      "zh": "Dwarkesh Patel 00:52:28"
+    },
+    {
+      "en": "But those will be open source as well, right?",
+      "zh": "但那些也会开源，对吧？"
+    },
+    {
+      "en": "Mark Zuckerberg 00:52:31",
+      "zh": "Mark Zuckerberg 00:52:31"
+    },
+    {
+      "en": "Well yeah, subject to all the questions that we just talked about but yes. We would hope that that&#x27;ll be the case. But I think that at each point, when you&#x27;re building software there&#x27;s a ton of stuff that you can do with software but then at some level you&#x27;re constrained by the chips that it&#x27;s running on. So there are always going to be different physical constraints. How big the models are is going to be constrained by how much energy you can get and use for inference. I&#x27;m simultaneously very optimistic that this stuff will continue to improve quickly and also a little more measured than I think some people are about it. I don’t think the runaway case is a particularly likely one.",
+      "zh": "嗯，是的，前提是我们刚才讨论的那些问题都能过关，但答案是肯定的。我们希望会是这样。不过我觉得，在每一个节点上，做软件的时候你能做的事情非常多，但到某个层面你还是会被运行它的芯片所限制。所以物理约束总是存在的，只是形式不同。模型能做多大，会受制于你能获取并用于推理的能源有多少。我一方面非常乐观地认为这些东西会继续快速进步，另一方面又比有些人稍微保守一点。我不认为失控式暴涨那种情形特别可能发生。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:53:32",
+      "zh": "Dwarkesh Patel 00:53:32"
+    },
+    {
+      "en": "I think it makes sense to keep your options open. There&#x27;s so much we don&#x27;t know. There&#x27;s a case in which it&#x27;s really important to keep the balance of power so nobody becomes a totalitarian dictator. There&#x27;s a case in which you don&#x27;t want to open source the architecture because China can use it to catch up to America&#x27;s AIs and there is an intelligence explosion and they win that. A lot of things seem possible. Keeping your options open considering all of them seems reasonable.",
+      "zh": "我觉得保留选择空间是合理的。我们不知道的东西太多了。有一种情形是，维持力量的均衡非常重要，这样才不会有人变成极权独裁者。也有另一种情形：你不希望把架构开源，因为中国可以借此追上美国的 AI，而如果出现智能爆炸，赢的会是他们。很多事情看起来都有可能。把所有可能性都考虑进去、保留选择空间， seems 是合理的。"
+    },
+    {
+      "en": "Mark Zuckerberg 00:53:57",
+      "zh": "Mark Zuckerberg 00:53:57"
+    },
+    {
+      "en": "### 00:53:57 - Caesar Augustus and metaverse",
+      "zh": "### 00:53:57 - 凯撒·奥古斯都与元宇宙"
+    },
+    {
+      "en": "Dwarkesh Patel 00:53:57",
+      "zh": "Dwarkesh Patel 00:53:57"
+    },
+    {
+      "en": "Let&#x27;s talk about some other things. Metaverse. What time period in human history would you be most interested in going into? 100,000 BCE to now, you just want to see what it was like?",
+      "zh": "我们聊点别的吧。元宇宙。人类历史上哪个时期你最想进去看看？从公元前 10 万年到现在，你就单纯想看看那时候是什么样子？"
+    },
+    {
+      "en": "Mark Zuckerberg 00:54:09",
+      "zh": "Mark Zuckerberg 00:54:09"
+    },
+    {
+      "en": "It has to be the past?",
+      "zh": "必须是过去吗？"
+    },
+    {
+      "en": "Dwarkesh Patel 00:54:12",
+      "zh": "Dwarkesh Patel 00:54:12"
+    },
+    {
+      "en": "Oh yeah, it has to be the past.",
+      "zh": "哦对，必须是过去。"
+    },
+    {
+      "en": "Mark Zuckerberg 00:54:13",
+      "zh": "Mark Zuckerberg 00:54:13"
+    },
+    {
+      "en": "I&#x27;m really interested in American history and classical history. I&#x27;m really interested in the history of science too. I actually think seeing and trying to understand more about how some of the big advances came about would be interesting. All we have are somewhat limited writings about some of that stuff. I&#x27;m not sure the metaverse is going to let you do that because it&#x27;s going to be hard to go back in time for things that we don&#x27;t have records of. I&#x27;m actually not sure that going back in time is going to be that important of a thing. I think it&#x27;s going to be cool for like history classes and stuff, but that&#x27;s probably not the use case that I&#x27;m most excited about for the metaverse overall.",
+      "zh": "我对美国历史和古典时代的历史很感兴趣，对科学史也很感兴趣。我其实觉得，能亲眼看看、更深入地理解某些重大突破是怎么发生的，会很有意思。关于那些事情，我们手上只有一些相当有限的文字记载。我不确定元宇宙能不能让你做到这一点，因为对于那些没有留下记录的年代，要回到过去是很难的。我其实也不确定回到过去会有多重要。我觉得用在历史课之类的场景上会很酷，但那大概不是我对元宇宙整体最兴奋的用例。"
+    },
+    {
+      "en": "The main thing is just the ability to feel present with people, no matter where you are. I think that&#x27;s going to be killer. In the AI conversation that we were having, so much of it is about physical constraints that underlie all of this. I think one lesson of technology is that you want to move things from the physical constraint realm into software as much as possible because software is so much easier to build and evolve. You can democratize it more because not everyone is going to have a data center but a lot of people can write code and take open source code and modify it. Τhe metaverse version of this is enabling realistic digital presence. That’s going to be an absolutely huge difference so people don&#x27;t feel like they have to be physically together for as many things. Now I think that there can be things that are better about being physically together. These things aren&#x27;t binary. It&#x27;s not going to be like “okay, now you don&#x27;t need to do that anymore.” But overall, I think it&#x27;s just going to be really powerful for socializing, for feeling connected with people, for working, for parts of industry, for medicine, for so many things.",
+      "zh": "最核心的，就是无论你身在何处，都能感到和别人同处一室。我觉得这会是杀手级的体验。回到我们刚才聊的 AI，其中很大一部分都关乎支撑这一切的物理约束。我认为技术给出的一个教训是：你要尽可能把东西从物理约束的领域搬进软件里，因为软件的构建和演进要容易得多。你也更容易让它普及——不是每个人都能拥有一座数据中心，但很多人都能写代码，能拿开源代码来改。元宇宙版本的这件事，就是让逼真的数字化临场成为可能。这会带来天壤之别，人们不必再觉得那么多事情都必须肉身到场。当然，我也认为有些事情确实是面对面更好。这些都不是非黑即白的，不会变成\"好了，以后你再也不用那么做了\"。但总体而言，我觉得它对社交、对与人建立连接、对工作、对某些工业环节、对医疗，对太多事情，都会非常强大。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:56:32",
+      "zh": "Dwarkesh Patel 00:56:32"
+    },
+    {
+      "en": "I want to go back to something you said at the beginning of the conversation. You didn&#x27;t sell the company for a billion dollars. And with the metaverse, you knew you were going to do this even though the market was hammering you for it. I&#x27;m curious. What is the source of that edge? You said “oh, values, I have this intuition,” but everybody says that. If you had to say something that&#x27;s specific to you, how would you express what that is? Why were you so convinced about the metaverse?",
+      "zh": "我想回到你在对话开头提到的一件事。当年有人出十亿美元买公司，你没卖。做元宇宙也是，明知道市场会因为这件事狠狠砸你的股价，你还是要做。我很好奇，这种\"狠劲\"的来源是什么？你说\"哦，价值观，我有这种直觉\"，可谁都这么说。如果一定要说点只属于你自己的东西，你会怎么描述它？你为什么对元宇宙如此笃定？"
+    },
+    {
+      "en": "Mark Zuckerberg 00:57:02",
+      "zh": "Mark Zuckerberg 00:57:02"
+    },
+    {
+      "en": "I think that those are different questions. What are the things that power me? We&#x27;ve talked about a bunch of the themes. I just really like building things. I specifically like building things around how people communicate and understanding how people express themselves and how people work. When I was in college I studied computer science and psychology. I think a lot of other people in the industry studied computer science. So, it&#x27;s always been the intersection of those two things for me.",
+      "zh": "我觉得这是两个不同的问题。驱动我的东西是什么？我们已经聊过不少主题了。我就是特别喜欢造东西。具体来说，我喜欢围绕人与人如何沟通去造东西，喜欢理解人们如何表达自己、如何工作。上大学时我学的是计算机和心理学。我想行业里很多人学的都是计算机。所以对我来说，一直是这两者的交叉地带。"
+    },
+    {
+      "en": "It’s also sort of this really deep drive. I don&#x27;t know how to explain it but I just feel constitutionally that I&#x27;m doing something wrong if I&#x27;m not building something new. Even when we were putting together the business case for investing a $100 billion in AI or some huge amount in the metaverse, we have plans that I think made it pretty clear that if our stuff works, it&#x27;ll be a good investment. But you can&#x27;t know for certain from the outset. There are all these arguments that people have, with advisors or different folks. It&#x27;s like, “how are you confident enough to do this?” Well the day I stop trying to build new things, I&#x27;m just done. I&#x27;m going to go build new things somewhere else. I&#x27;m fundamentally incapable of running something, or in my own life, and not trying to build new things that I think are interesting. That&#x27;s not even a question for me, whether we&#x27;re going to take a swing at building the next thing. I&#x27;m just incapable of not doing that. I don&#x27;t know.",
+      "zh": "这也是一种很深的驱动力。我不知道该怎么解释，但我从骨子里就觉得，如果我没在造新东西，那我就是在做错事。哪怕是在为投入一千亿美元做 AI、或者往元宇宙砸巨额资金论证商业逻辑的时候，我们也有方案，我觉得那些方案已经相当清楚地说明：只要我们的东西做成了，这就会是一笔好投资。但你没法在一开始就百分之百确定。人们会有各种各样的争论，跟顾问、跟不同的人。无非是\"你凭什么有这么大把握去做这件事？\"可哪天我不再尝试造新东西了，我这个人也就完了。我会跑去别的地方造新东西。我根本做不到只是运营一个东西——或者只是过自己的日子——而不去尝试造那些我觉得有意思的新东西。要不要去搏一把、去做下一件事，这对我来说压根不是个问题。我就是做不到不做。我也说不好。"
+    },
+    {
+      "en": "I&#x27;m kind of like this in all the different aspects of my life. Our family built this ranch in Kauai and I worked on designing all these buildings. We started raising cattle and I&#x27;m like “alright, I want to make the best cattle in the world so how do we architect this so that way we can figure this out and build all the stuff up that we need to try to do that.” I don&#x27;t know, that&#x27;s me. What was the other part of the question?",
+      "zh": "我生活的各个方面差不多都是这样。我们家在考艾岛建了个牧场，所有建筑的设计我都参与了。我们开始养牛，我就想：\"行，我要养出世界上最好的牛，那该怎么设计这套体系，让我们能摸索出来，把需要的所有东西都搭建起来，去试着做到这件事。\"我也不知道，这就是我。你问题的另一半是什么来着？"
+    },
+    {
+      "en": "Dwarkesh Patel 01:00:54",
+      "zh": "Dwarkesh Patel 01:00:54"
+    },
+    {
+      "en": "I&#x27;m not sure but I&#x27;m actually curious about something else. So a 19-year-old Mark reads a bunch of antiquity and classics in high school and college. What important lesson did you learn from it? Not just interesting things you found, but there aren&#x27;t that many tokens you consume by the time you&#x27;re 19. A bunch of them were about the classics. Clearly that was important in some way.",
+      "zh": "我也不确定了，不过我其实好奇另一件事。19 岁的 Mark 在高中和大学读了一大堆古代史和古典著作。你从中学到的重要一课是什么？不只是你觉得有意思的东西——一个人到 19 岁为止消耗的 token 总量并不多，而其中有相当一部分是古典作品。显然它在某种意义上很重要。"
+    },
+    {
+      "en": "Mark Zuckerberg 01:01:15",
+      "zh": "Mark Zuckerberg 01:01:15"
+    },
+    {
+      "en": "There aren&#x27;t that many tokens you consume... That&#x27;s a good question. Here’s one of the things I thought was really fascinating. Augustus became emperor and he was trying to establish peace. There was no real conception of peace at the time. The people&#x27;s understanding of peace was peace as the temporary time between when your enemies inevitably attack you. So you get a short rest. He had this view of changing the economy from being something mercenary and militaristic to this actually positive-sum thing. It was a very novel idea at the time.",
+      "zh": "到 19 岁为止消耗的 token 并不多……这是个好问题。有一件事我当时觉得特别有意思。奥古斯都当上皇帝后，试图建立和平。当时其实没有真正的\"和平\"概念。人们理解的和平，就是敌人下一次必然来袭之前的那段间歇，你得以短暂喘息。而他的想法是把经济从一种雇佣兵式的、军事化的东西，转变成真正正和的东西。这在当时是非常新颖的观念。"
+    },
+    {
+      "en": "That’s something that&#x27;s really fundamental: the bounds on what people can conceive of at the time as rational ways to work. This applies to both the metaverse and the AI stuff. A lot of investors, and other people, can&#x27;t wrap their head around why we would open source this. It’s like “I don&#x27;t understand, it’s open source. That must just be the temporary time between which you&#x27;re making things proprietary, right?” I think it&#x27;s this very profound thing in tech that it actually creates a lot of winners.",
+      "zh": "这一点其实非常根本：在特定时代，人们对于\"什么是合理的运作方式\"，想象力是有边界的。这既适用于元宇宙，也适用于 AI。很多投资人和其他人就是想不通我们为什么要开源。就像\"我不理解，居然开源了。那肯定只是你把东西转为专有之前的那段间歇期，对吧？\"我觉得科技里有一件很深刻的事：它其实能造就大量赢家。"
+    },
+    {
+      "en": "I don&#x27;t want to strain the analogy too much but I do think that a lot of the time, there are models for building things that people often can&#x27;t even wrap their head around. They can’t understand how that would be a valuable thing for people to do or how it would be a reasonable state of the world. I think there are more reasonable things than people think.",
+      "zh": "我不想把这个类比扯得太远，但我确实觉得，很多时候存在一些做事的模式，是人们根本无法理解的。他们想不明白为什么有人做这件事会有价值，或者那怎么会是世界的一种合理状态。我认为合理的事情比人们以为的要多。"
+    },
+    {
+      "en": "Dwarkesh Patel 01:03:36",
+      "zh": "Dwarkesh Patel 01:03:36"
+    },
+    {
+      "en": "That&#x27;s super fascinating. Can I give you what I was thinking in terms of what you might have gotten from it? This is probably totally off, but I think it’s just how young some of these people are, who have very important roles in the empire. For example, Caesar Augustus, by the time he’s 19, is already one of the most important people in Roman politics. He&#x27;s leading battles and forming the Second Triumvirate. I wonder if the 19-year-old you was thinking “I can do this because Caesar Augustus did this.”",
+      "zh": "这太有意思了。我能说说我猜你可能从中得到了什么吗？很可能完全不对，但我觉得就是：这些人有多年轻，却在帝国中扮演极其重要的角色。比如凯撒·奥古斯都，19 岁时就已经是罗马政坛最重要的人物之一了。他在带兵打仗，在组建后三头同盟。我在想，19 岁的你会不会想：\"我能做到，因为凯撒·奥古斯都做到了。\""
+    },
+    {
+      "en": "Mark Zuckerberg 01:04:01",
+      "zh": "Mark Zuckerberg 01:04:01"
+    },
+    {
+      "en": "That&#x27;s an interesting example, both from a lot of history and American history too. One of my favorite quotes is this Picasso quote that all children are artists and the challenge is to remain an artist as you grow up. When you’re younger, it’s just easier to have wild ideas. There are all these analogies to the innovator’s dilemma that exist in your life as well as for your company or whatever you’ve built. You’re earlier on in your trajectory so it&#x27;s easier to pivot and take in new ideas without disrupting other commitments to different things. I think that&#x27;s an interesting part of running a company. How do you stay dynamic?",
+      "zh": "这是个有意思的例子，很多历史里都有，美国史里也有。我最喜欢的一句话之一是毕加索说的：每个孩子都是艺术家，难的是长大之后依然是艺术家。年轻的时候，天马行空的想法就是更容易冒出来。创新者的窘境有各种各样的对应版本，既存在于你的人生里，也存在于你的公司或你造出来的任何东西里。你还处在轨迹的早期，所以更容易转向、更容易接纳新想法，而不至于打乱你对其他事情已有的承诺。我觉得这是经营公司里很有意思的一部分：你怎么保持活力？"
+    },
+    {
+      "en": "### 01:04:53 - Open sourcing the $10b model & custom silicon",
+      "zh": "### 01:04:53 - 开源百亿美元模型与自研芯片"
+    },
+    {
+      "en": "Dwarkesh Patel 01:04:53",
+      "zh": "Dwarkesh Patel 01:04:53"
+    },
+    {
+      "en": "Let’s go back to the investors and open source. The $10B model, suppose it&#x27;s totally safe. You&#x27;ve done these evaluations and unlike in this case the evaluators can also fine-tune the model, which hopefully will be the case in future models. Would you open source the $10 billion model?",
+      "zh": "我们回到投资人和开源的话题。那个一百亿美元的模型，假设它完全安全。你们做了那些评估，而且和这次不同的是，评估方也能对模型做微调——希望未来的模型都能这样。你会开源这个一百亿美元的模型吗？"
+    },
+    {
+      "en": "Mark Zuckerberg 01:05:11",
+      "zh": "Mark Zuckerberg 01:05:11"
+    },
+    {
+      "en": "As long as it&#x27;s helping us then yeah.",
+      "zh": "只要它对我们有帮助，那就会。"
+    },
+    {
+      "en": "Dwarkesh Patel 01:05:13",
+      "zh": "Dwarkesh Patel 01:05:13"
+    },
+    {
+      "en": "But would it? $10 billion of R&D and now it&#x27;s open source.",
+      "zh": "但它真的会有帮助吗？一百亿美元的研发，然后开源出去。"
+    },
+    {
+      "en": "Mark Zuckerberg 01:05:17",
+      "zh": "Mark Zuckerberg 01:05:17"
+    },
+    {
+      "en": "That’s a question which we’ll have to evaluate as time goes on too. We have a long history of open sourcing software. We don’t tend to open source our product. We don&#x27;t take the code for Instagram and make it open source. We take a lot of the low-level infrastructure and we make that open source. Probably the biggest one in our history was our Open Compute Project where we took the designs for all of our servers, network switches, and data centers, and made it open source and it ended up being super helpful. Although a lot of people can design servers the industry now standardized on our design, which meant that the supply chains basically all got built out around our design. So volumes went up, it got cheaper for everyone, and it saved us billions of dollars which was awesome.",
+      "zh": "这个问题也得随着时间推移再评估。我们有很长的开源软件的历史。但我们通常不会开源自己的产品。我们不会把 Instagram 的代码拿去开源。我们会把大量底层基础设施开源。我们历史上最大的一个大概是开放计算项目（Open Compute Project），我们把所有服务器、网络交换机和数据中心的设计都开源了，结果帮了大忙。虽然很多人都能设计服务器，但整个行业后来都以我们的设计为标准，这意味着供应链基本都是围绕我们的设计建起来的。于是出货量上去了，对所有人都更便宜了，还给我们省下了数十亿美元，非常棒。"
+    },
+    {
+      "en": "So there&#x27;s multiple ways where open source could be helpful for us. One is if people figure out how to run the models more cheaply. We&#x27;re going to be spending tens, or a hundred billion dollars or more over time on all this stuff. So if we can do that 10% more efficiently, we&#x27;re saving billions or tens of billions of dollars. That&#x27;s probably worth a lot by itself. Especially if there are other competitive models out there, it&#x27;s not like our thing is giving away some kind of crazy advantage.",
+      "zh": "所以开源对我们有好几种帮助方式。一种是别人琢磨出怎么更便宜地跑这些模型。我们在这上面长期要投入几百亿、上千亿美元甚至更多，如果效率能提高 10%，省下的就是几十亿甚至几百亿美元。光这一条价值就很大了。尤其是市面上还有别的有竞争力的模型，我们开源并不等于把什么了不得的优势白送出去。"
+    },
+    {
+      "en": "Dwarkesh Patel 01:06:38",
+      "zh": "Dwarkesh Patel 01:06:38"
+    },
+    {
+      "en": "So is your view that the training will be commodified?",
+      "zh": "那你的看法是，训练这件事最终会被商品化？"
+    },
+    {
+      "en": "Mark Zuckerberg 01:06:44",
+      "zh": "Mark Zuckerberg 01:06:44"
+    },
+    {
+      "en": "I think there&#x27;s a bunch of ways that this could play out and that&#x27;s one. So “commodity” implies that it&#x27;s going to get very cheap because there are lots of options. The other direction that this could go in is qualitative improvements. You mentioned fine-tuning. Right now it&#x27;s pretty limited what you can do with fine-tuning major other models out there. There are some options but generally not for the biggest models. There’s being able to do that, different app specific things or use case specific things or building them into specific tool chains. I think that will not only enable more efficient development, but it could enable qualitatively different things.",
+      "zh": "我觉得这事有好几种可能的走向，那是其中一种。“商品化”意味着因为选择很多，价格会变得很便宜。另一个方向是质量上的提升。你提到了微调。现在对外面那些主流大模型做微调，能做的事情相当有限。有一些选项，但最大的那些模型一般不行。能做微调、能针对具体应用或具体用例做定制、能把模型嵌进特定的工具链——我觉得这不仅能让开发更高效，还可能带来质上完全不同的东西。"
+    },
+    {
+      "en": "Here&#x27;s one analogy on this. One thing that I think generally sucks about the mobile ecosystem is that you have these two gatekeeper companies, Apple and Google, that can tell you what you&#x27;re allowed to build. There&#x27;s the economic version of that which is like when we build something and they just take a bunch of your money. But then there&#x27;s the qualitative version, which is actually what upsets me more. There&#x27;s a bunch of times when we&#x27;ve launched or wanted to launch features and Apple&#x27;s just like “nope, you&#x27;re not launching that.” That sucks, right? So the question is, are we set up for a world like that with AI? You&#x27;re going to get a handful of companies that run these closed models that are going to be in control of the APIs and therefore able to tell you what you can build?",
+      "zh": "打个比方。我觉得移动生态里普遍很糟的一点是，有 Apple 和 Google 这两家守门人公司，它们可以决定你能做什么。经济层面的版本是，我们做出点东西，它们就直接抽走你一大笔钱。但还有质量层面的版本，那才是更让我恼火的。有很多次我们发布了或者想发布某个功能，Apple 直接说“不行，这个你不能上”。这很难受，对吧？所以问题是，AI 会不会也变成这样一个世界？少数几家公司运营着闭源模型，控制着 API，因此能决定你可以做什么？"
+    },
+    {
+      "en": "For us I can say it is worth it to go build a model ourselves to make sure that we&#x27;re not in that position. I don&#x27;t want any of those other companies telling us what we can build. From an open source perspective, I think a lot of developers don&#x27;t want those companies telling them what they can build either. So the question is, what is the ecosystem that gets built out around that? What are interesting new things? How much does that improve our products? I think there are lots of cases where if this ends up being like our databases or caching systems or architecture, we&#x27;ll get valuable contributions from the community that will make our stuff better. Our app specific work that we do will then still be so differentiated that it won&#x27;t really matter. We&#x27;ll be able to do what we do. We&#x27;ll benefit and all the systems, ours and the communities’, will be better because it&#x27;s open source.",
+      "zh": "对我们来说，我可以说，自己造一个模型、确保我们不落在那个位置上，是值得的。我不想让任何其他公司来告诉我们能做什么。从开源的角度看，我觉得很多开发者也不希望那些公司来告诉他们能做什么。所以问题在于，围绕这一点会长出什么样的生态？会有什么有意思的新东西？这对我们的产品能有多大改善？我觉得很多情况下，如果它最后像我们的数据库、缓存系统或架构那样，我们会从社区拿到有价值的贡献，让我们的东西变得更好。而我们针对自家应用做的那些工作依然足够差异化，所以其实没什么影响。我们照样做自己的事，还能从中受益，而且所有系统——我们的和社区的——都会因为开源而变得更好。"
+    },
+    {
+      "en": "There is one world where maybe that’s not the case. Maybe the model ends up being more of the product itself. I think it&#x27;s a trickier economic calculation then, whether you open source that. You are commoditizing yourself then a lot. But from what I can see so far, it doesn&#x27;t seem like we&#x27;re in that zone.",
+      "zh": "也存在另一种可能：情况并非如此。也许模型本身更多地就是产品。那时候要不要开源，经济上的账就更难算了，因为你很大程度上是在把自己商品化。但就目前我看到的来说，我们似乎还不在那个区间里。"
+    },
+    {
+      "en": "Dwarkesh Patel 01:09:42",
+      "zh": "Dwarkesh Patel 01:09:42"
+    },
+    {
+      "en": "Do you expect to earn significant revenue from licensing your model to the cloud providers? So they have to pay you a fee to actually serve the model.",
+      "zh": "你预期能从把模型授权给云厂商那里获得可观的收入吗？也就是说，他们要付你一笔费用才能真正对外提供这个模型的服务。"
+    },
+    {
+      "en": "Mark Zuckerberg 01:09:49",
+      "zh": "Mark Zuckerberg 01:09:49"
+    },
+    {
+      "en": "We want to have an arrangement like that but I don&#x27;t know how significant it&#x27;ll be. This is basically our license for Llama. In a lot of ways it&#x27;s a very permissive open source license, except that we have a limit for the largest companies using it. This is why we put that limit in. We&#x27;re not trying to prevent them from using it. We just want them to come talk to us if they&#x27;re going to just basically take what we built and resell it and make money off of it. If you&#x27;re like Microsoft Azure or Amazon, if you&#x27;re going to be reselling the model then we should have some revenue share on that. So just come talk to us before you go do that. That&#x27;s how that&#x27;s played out.",
+      "zh": "我们希望有这样的安排，但我不知道会有多大规模。这基本上就是我们 Llama 的许可证。它在很多方面是一个非常宽松的开源许可，只是对使用它的最大规模的公司设了一个门槛。这就是我们加那条限制的原因。我们不是想阻止他们用，只是如果他们基本上就是拿走我们做的东西去转卖赚钱，我们希望他们先来跟我们聊聊。如果你是 Microsoft Azure 或者 Amazon，如果你要转卖这个模型，那我们应该从中分到一部分收入。所以在动手之前先来跟我们谈。事情就是这么运作的。"
+    },
+    {
+      "en": "So for Llama-2, we just have deals with basically all these major cloud companies and Llama-2 is available as a hosted service on all those clouds. I assume that as we release bigger and bigger models, that will become a bigger thing. It&#x27;s not the main thing that we&#x27;re doing, but I think if those companies are going to be selling our models it just makes sense that we should share the upside of that somehow.",
+      "zh": "所以对 Llama-2，我们基本上跟所有这些主要云厂商都签了协议，Llama-2 在那些云上都以托管服务的形式提供。我想随着我们发布越来越大的模型，这块会变得更大。这不是我们的主业，但我觉得如果那些公司要卖我们的模型，我们以某种方式分享其中的收益，是合情合理的。"
+    },
+    {
+      "en": "Dwarkesh Patel 01:10:55",
+      "zh": "Dwarkesh Patel 01:10:55"
+    },
+    {
+      "en": "Regarding other open source dangers, I think you have genuine legitimate points about the balance of power stuff and potentially the harms you can get rid of because we have better alignment techniques or something. I wish there were some sort of framework that Meta had. Other labs have this where they say “if we see this concrete thing, then that&#x27;s a no go on the open source or even potentially on deployment.” Just writing it down so the company is ready for it and people have expectations around it and so forth.",
+      "zh": "关于开源的其他风险，我觉得你在权力平衡这件事上，以及因为我们有了更好的对齐技术之类而能消除的危害上，确实提出了合理正当的观点。我希望 Meta 能有某种框架。别的实验室有，他们会说“如果我们看到某个具体的现象，那开源就不能做了，甚至连部署都可能不行”。就是把它写下来，让公司提前有准备，让大家对此有预期，等等。"
+    },
+    {
+      "en": "Mark Zuckerberg 01:11:25",
+      "zh": "Mark Zuckerberg 01:11:25"
+    },
+    {
+      "en": "That&#x27;s a fair point on the existential risk side. Right now we focus more on the types of risks that we see today, which are more of these content risks. We don&#x27;t want the model to be doing things that are helping people commit violence or fraud or just harming people in different ways. While it is maybe more intellectually interesting to talk about the existential risks, I actually think the real harms that need more energy in being mitigated are things where someone takes a model and does something to hurt a person. In practice for the current models, and I would guess the next generation and maybe even the generation after that, those are the types of more mundane harms that we see today, people committing fraud against each other or things like that. I just don&#x27;t want to shortchange that. I think we have a responsibility to make sure we do a good job on that.",
+      "zh": "在生存性风险这一侧，这是个公允的意见。目前我们更多关注今天就能看到的那类风险，也就是内容风险。我们不希望模型帮人去实施暴力、诈骗，或者以各种方式伤害别人。虽然聊生存性风险在思想上可能更有意思，但我其实认为，真正需要投入更多精力去缓解的危害，是有人拿模型去做伤害他人的事。就现在的模型而言——我猜下一代、甚至再下一代也是——实际发生的还是我们今天看到的这类更平常的危害，比如人和人之间的诈骗之类。我不想在这一块上打折扣。我觉得我们有责任把这件事做好。"
+    },
+    {
+      "en": "Dwarkesh Patel 01:12:33",
+      "zh": "Dwarkesh Patel 01:12:33"
+    },
+    {
+      "en": "Meta&#x27;s a big company. You can handle both.",
+      "zh": "Meta 是家大公司，两件事你们都能兼顾。"
+    },
+    {
+      "en": "As far as open source goes, I&#x27;m actually curious if you think the impact of open source, from PyTorch, React, Open Compute and other things, has been bigger for the world than even the social media aspects of Meta. I&#x27;ve talked to people who use these services and they think that it&#x27;s plausible because a big part of the internet runs on these things.",
+      "zh": "说到开源，我其实挺好奇：你觉得 PyTorch、React、Open Compute 这些开源项目对世界的影响，会不会比 Meta 社交媒体那部分还要大？我跟一些用这些东西的人聊过，他们觉得这是有可能的，因为互联网的很大一部分就跑在这些东西上。"
+    },
+    {
+      "en": "Mark Zuckerberg 01:12:55",
+      "zh": "Mark Zuckerberg 01:12:55"
+    },
+    {
+      "en": "It&#x27;s an interesting question. I mean almost half the world uses our consumer products so it&#x27;s hard to beat that. But I think open source is really powerful as a new way of building things. I mean, it&#x27;s possible. It may be one of these things like Bell Labs, where they were working on the transistor because they wanted to enable long-distance calling. They did and it ended up being really profitable for them that they were able to enable long-distance calling. 5 to 10 years out from that, if you asked them what was the most useful thing that they invented it&#x27;s like “okay, we enabled long distance calling and now all these people are long-distance calling.” But if you asked a hundred years later maybe it&#x27;s a different answer.",
+      "zh": "这是个有意思的问题。全世界差不多一半的人在用我们的消费级产品，要超过这个不容易。但我觉得开源作为一种新的构建方式，力量确实很强。我是说，有可能。这也许就像贝尔实验室那种情况：他们研究晶体管，是因为想实现长途电话。他们做到了，能打通长途电话对他们来说也确实非常赚钱。在那之后五到十年，你要是问他们发明过的最有用的东西是什么，答案大概是“好吧，我们实现了长途通话，现在这么多人都在打长途”。但一百年后再问，答案可能就不一样了。"
+    },
+    {
+      "en": "I think that&#x27;s true of a lot of the things that we&#x27;re building: Reality Labs, some of the AI stuff, some of the open source stuff. The specific products evolve, and to some degree come and go, but the advances for humanity persist and that&#x27;s a cool part of what we all get to do.",
+      "zh": "我觉得我们正在做的很多东西都是这样：Reality Labs、一些 AI 的工作、一些开源的工作。具体的产品会演化，某种程度上也会来了又走，但对人类的推进留了下来，这是我们所有人能参与其中的很酷的一部分。"
+    },
+    {
+      "en": "Dwarkesh Patel 01:14:14",
+      "zh": "Dwarkesh Patel 01:14:14"
+    },
+    {
+      "en": "By when will the Llama models be trained on your own custom silicon?",
+      "zh": "Llama 模型什么时候会用你们自研的芯片来训练？"
+    },
+    {
+      "en": "Mark Zuckerberg 01:14:19",
+      "zh": "Mark Zuckerberg 01:14:19"
+    },
+    {
+      "en": "Soon, not Llama-4. The approach that we took is we first built custom silicon that could handle inference for our ranking and recommendation type stuff, so Reels, News Feed ads, etc. That was consuming a lot of GPUs. When we were able to move that to our own silicon, we&#x27;re now able to use the more expensive NVIDIA GPUs only for training. At some point we will hopefully have silicon ourselves that we can be using for at first training some of the simpler things, then eventually training these really large models. In the meantime, I&#x27;d say the program is going quite well and we&#x27;re just rolling it out methodically and we have a long-term roadmap for it.",
+      "zh": "很快，但不是 Llama-4。我们的路径是先做能处理排序和推荐类推理任务的自研芯片，比如 Reels、News Feed 广告等等。那部分当时消耗了大量 GPU。等我们把它迁到自己的芯片上，就能把更贵的 NVIDIA GPU 只用于训练。将来某个时候，我们希望自己的芯片先能用来训练一些比较简单的东西，最终能训练这些真正的大模型。在此期间，我会说这个项目进展相当顺利，我们在有条不紊地推进，也有一份长期的路线图。"
+    },
+    {
+      "en": "### 01:15:19 - Zuck as CEO of Google+",
+      "zh": "### 01:15:19 - 如果扎克伯格当 Google+ 的 CEO"
+    },
+    {
+      "en": "Dwarkesh Patel 01:15:19",
+      "zh": "Dwarkesh Patel 01:15:19"
+    },
+    {
+      "en": "Final question. This is totally out of left field. If you were made CEO of Google+ could you have made it work?",
+      "zh": "最后一个问题。这个问题完全不着边际：如果让你去当 Google+ 的 CEO，你能把它做成吗？"
+    },
+    {
+      "en": "Mark Zuckerberg 01:15:24",
+      "zh": "Mark Zuckerberg 01:15:24"
+    },
+    {
+      "en": "Google+? Oof. I don&#x27;t know. That&#x27;s a very difficult counterfactual.",
+      "zh": "Google+？唉。我不知道。这是个很难回答的反事实假设。"
+    },
+    {
+      "en": "Dwarkesh Patel 01:15:35",
+      "zh": "Dwarkesh Patel 01:15:35"
+    },
+    {
+      "en": "Okay, then the real final question will be: when Gemini was launched, was there any chance that somebody in the office uttered: “Carthago delenda est”.",
+      "zh": "好吧，那真正的最后一个问题是：Gemini 发布的时候，办公室里有没有人说过一句\"Carthago delenda est\"（迦太基必须被毁灭）？"
+    },
+    {
+      "en": "Mark Zuckerberg 01:15:43",
+      "zh": "Mark Zuckerberg 01:15:43"
+    },
+    {
+      "en": "No, I think we&#x27;re tamer now. It&#x27;s a good question. The problem is there was no CEO of Google+. It was just a division within a company. You asked before about what are the scarcest commodities but you asked about it in terms of dollars. I actually think for most companies, of this scale at least, it&#x27;s focus. When you&#x27;re a startup maybe you&#x27;re more constrained on capital. You’re just working on one idea and you might not have all the resources. You cross some threshold at some point with the nature of what you&#x27;re doing. You&#x27;re building multiple things. You&#x27;re creating more value across them but you become more constrained on what you can direct to go well.",
+      "zh": "没有，我觉得我们现在温和多了。这是个好问题。问题在于，Google+ 根本没有 CEO，它只是一家公司里的一个部门。你之前问过最稀缺的东西是什么，但你是从钱的角度问的。我其实觉得，对大多数公司来说——至少是这个规模的公司——最稀缺的是专注力。当你还是一家创业公司时，可能更受资金约束。你就做一个想法，资源也未必齐全。但随着业务的性质发展，你会在某个时刻跨过一道门槛：你开始同时做好几件事，在更多方向上创造价值，但你能真正盯住、让它做好的事情反而变得更有限了。"
+    },
+    {
+      "en": "There are always the cases where something random awesome happens in the organization and I don&#x27;t even know about it. Those are great. But I think in general, the organization&#x27;s capacity is largely limited by what the CEO and the management team are able to oversee and manage. That&#x27;s been a big focus for us. As Ben Horowitz says “keep the main thing, the main thing” and try to stay focused on your key priorities.",
+      "zh": "当然，组织里总会有一些意外冒出来的好东西，我甚至都不知道它们的存在。那种情况很棒。但总体而言，我认为一个组织的产能上限，很大程度上取决于 CEO 和管理团队能 oversight 和管理多少事情。这一直是我们非常关注的重点。就像 Ben Horowitz 说的，\"让最重要的事始终是最重要的事\"，努力聚焦在你的核心优先事项上。"
+    },
+    {
+      "en": "Dwarkesh Patel 01:17:14",
+      "zh": "Dwarkesh Patel 01:17:14"
+    },
+    {
+      "en": "Awesome, that was excellent, Mark. Thanks so much. That was a lot of fun.",
+      "zh": "太棒了，聊得非常好，Mark。非常感谢，这次对话很有意思。"
+    },
+    {
+      "en": "Mark Zuckerberg 01:17:17",
+      "zh": "Mark Zuckerberg 01:17:17"
+    },
+    {
+      "en": "Yeah, really fun. Thanks for having me.",
+      "zh": "是的，确实很有意思。谢谢你邀请我。"
+    },
+    {
+      "en": "Dwarkesh Patel 01:17:19",
+      "zh": "Dwarkesh Patel 01:17:19"
+    },
+    {
+      "en": "Absolutely.",
+      "zh": "当然。"
+    },
+    {
+      "en": "#### Discussion about this episode",
+      "zh": "#### 关于本期节目的讨论"
+    },
+    {
+      "en": "CommentsRestacks",
+      "zh": "评论 Restacks"
+    },
+    {
+      "en": "Dwarkesh Podcast",
+      "zh": "Dwarkesh Podcast"
+    },
+    {
+      "en": "Deeply researched interviews",
+      "zh": "深度调研访谈"
+    },
+    {
+      "en": "Deeply researched interviews",
+      "zh": "深度调研访谈"
+    },
+    {
+      "en": "Subscribe",
+      "zh": "订阅"
+    },
+    {
+      "en": "Listen on",
+      "zh": "收听平台"
+    },
+    {
+      "en": "Substack App",
+      "zh": "Substack App"
+    },
+    {
+      "en": "Apple Podcasts",
+      "zh": "Apple Podcasts"
+    },
+    {
+      "en": "Spotify",
+      "zh": "Spotify"
+    },
+    {
+      "en": "YouTube",
+      "zh": "YouTube"
+    },
+    {
+      "en": "RSS Feed",
+      "zh": "RSS Feed"
+    },
+    {
+      "en": "Appears in episode",
+      "zh": "本期嘉宾"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Recent Episodes",
+      "zh": "近期节目"
+    },
+    {
+      "en": "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil",
+      "zh": "AI 研究者激辩：我们下一步该做什么 —— Daniel Kokotajlo 与 Ege Erdil"
+    },
+    {
+      "en": "Nov 27 • Dwarkesh Patel",
+      "zh": "11月27日 • Dwarkesh Patel"
+    },
+    {
+      "en": "Responding to objections to recursive self-improvement",
+      "zh": "回应针对递归自我改进的质疑"
+    },
+    {
+      "en": "Nov 24 • Dwarkesh Patel",
+      "zh": "11月24日 • Dwarkesh Patel"
+    },
+    {
+      "en": "Paul Christiano – We could be 12 months away from AIs that can overthrow the government",
+      "zh": "Paul Christiano —— 距离能推翻政府的 AI，可能只剩 12 个月"
+    },
+    {
+      "en": "Nov 16 • Dwarkesh Patel",
+      "zh": "11月16日 • Dwarkesh Patel"
+    },
+    {
+      "en": "What Robert Caro learned about power after studying it for 50 years",
+      "zh": "Robert Caro 研究权力 50 年后，对权力的领悟"
+    },
+    {
+      "en": "Oct 30 • Dwarkesh Patel",
+      "zh": "10月30日 • Dwarkesh Patel"
+    },
+    {
+      "en": "What I learned about power from LBJ and Robert Moses",
+      "zh": "我从 LBJ 和 Robert Moses 身上学到的权力之道"
+    },
+    {
+      "en": "Oct 29 • Dwarkesh Patel",
+      "zh": "10月29日 • Dwarkesh Patel"
+    },
+    {
+      "en": "What will computer chips look like in 2045?",
+      "zh": "2045 年的计算机芯片会是什么样？"
+    },
+    {
+      "en": "Oct 22 • Dwarkesh Patel",
+      "zh": "10月22日 • Dwarkesh Patel"
+    },
+    {
+      "en": "Si Sheppard – How did a few hundred Spanish soldiers topple two empires?",
+      "zh": "Si Sheppard —— 几百名西班牙士兵如何颠覆了两个帝国？"
+    },
+    {
+      "en": "Oct 1 • Dwarkesh Patel",
+      "zh": "10月1日 • Dwarkesh Patel"
+    },
+    {
+      "en": "Noam Brown – Agent swarms, alignment, & recursive self-improvement",
+      "zh": "Noam Brown —— Agent 集群、对齐与递归自我改进"
+    },
+    {
+      "en": "Sep 17 • Dwarkesh Patel",
+      "zh": "9月17日 • Dwarkesh Patel"
+    }
+  ]
+}

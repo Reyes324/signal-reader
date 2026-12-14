@@ -1,0 +1,1026 @@
+{
+  "id": "anthropic-claude-code-best-practices",
+  "title": "Claude Code: Best practices for agentic coding",
+  "author": "Anthropic Engineering",
+  "org": "Anthropic",
+  "category": "Claude / Anthropic",
+  "type": "essay",
+  "url": "https://www.anthropic.com/engineering/claude-code-best-practices",
+  "wordCount": 7586,
+  "zhCharCount": 21220,
+  "audioFile": "/data/audio/anthropic-claude-code-best-practices.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:12:35.033Z",
+  "summaryData": {
+    "title_zh": "Claude Code 最佳实践：把「模型自己决定」和「系统强制执行」分清楚",
+    "one_liner": "别再堆砌提示词强调语气，真正可靠的 agentic 编码靠的是可验证的检查与不可绕过的硬约束。",
+    "summary": "这是 Anthropic 工程团队对 Claude Code 使用方式的系统性梳理。文章的出发点很务实：默认配置在多数场景下已经够用——新会话自动进入 auto 模式、任务自动委派给子智能体、上下文将满时自动压缩。真正需要人工设置的，是那些代码里读不出来的东西：只存在于某个人脑子里的部署流程、绝不能被读取的文件、必须通过的验收检查、必须守住的预算。作者把一切指令划分为两类：非确定性的（提示词、CLAUDE.md、skill，由模型自行判断是否遵循）与确定性的（hook、deny 规则、托管设置，由 harness 强制执行）。围绕这条主线，文章给出四个动作：告诉 Claude 它看不到的信息、给它一个能跑出通过/失败的检查、把不容例外的规则做成硬约束、调整不合适的默认值。最后还列了一张「可以停止做的事」清单——大写 IMPORTANT、think harder、用子智能体省上下文、在 CLAUDE.md 里描述架构，大多是为旧模型能力不足打的补丁。对从业者的启发在于：与 AI 协作的工程重心，正从「怎么写提示词」转向「怎么设计可验证的闭环与边界」。",
+    "key_points": [
+      "指令分两类是全文骨架：非确定性指令（prompt / CLAUDE.md / skill）由模型裁量，几乎每条准则都有例外，模型看着真实代码往往比你预先写的规则判断更准；确定性指令（hook、deny 规则、managed settings）由 harness 每次强制执行，用于「永远要做」或「绝不能做」的项目专属约束，例如禁止编辑 src/gen/ 生成代码、新建文件后必须跑 license-header 脚本。",
+      "CLAUDE.md 要短，只写模型读代码得不到的东西：确认工作的确切命令（测试、typecheck、lint、单文件测试）、代码中具有误导性的地方、不在仓库里的团队决策、你已经纠正过两次的错误。记忆指南建议控制在 200 行以内；/init 生成初稿后主要工作是删行，/doctor 与 /doctor prompt-audit 会标出冗余、失效或为旧模型写的指令。局部规则用 .claude/rules/ 加 paths 过滤按需加载，团队流程放进 skill（只在需要时读全文），有副作用的流程加 disable-model-invocation: true 只能手动触发。",
+      "没有可运行的检查，你就成了测试套件：Claude 在「看起来做完了」时停下，每个错误都要等你偶然发现。给它任何能返回通过/失败的东西——测试、构建退出码、linter、对比 fixture 的脚本、与设计稿并列的截图——它就能自己闭环。严格程度分四档：提示词里要求跑到通过、/goal 由独立模型每轮校验、Stop hook 以退出码 2 强制打回、以及最终由人审批合并。",
+      "无人值守与并行有明确工程套路：claude -p 配 --bare、--allowedTools、--permission-mode dontAsk、--max-turns 做批量脚本，先在三个文件上试跑再放开；/loop 定时、/schedule 云端定时与事件触发，但离开前必须用 GitHub 分支保护规则守住 main；并行用 worktree 隔离（.worktreeinclude 复制 .env 等小文件，大目录用 symlinkDirectories），/batch 把大规模机械改动拆成 5~30 个单元各自开 PR。同时该淘汰的旧习惯要淘汰：1M token 窗口 + 自动压缩让上下文焦虑过时，IMPORTANT/ALL CAPS 只会导致过度套用规则，think hard 一类措辞并不能突破 effort 设定。"
+    ],
+    "quotes": [
+      "如果你在 CLAUDE.md 的某一行上不断加重语气，Claude 却仍然漏掉它，这说明这一行该搬进 hook 里。反过来也成立：如果某个 hook 管的只是偏好，删掉它，让 Claude 自己决定。",
+      "Claude 会在工作「看起来完成」时停下。如果它没有任何可运行的东西来判断工作是否真的完成，那它唯一能依据的就是「看起来」。实践中，这意味着你成了测试套件，而每个错误都会一直躺在那里，直到你碰巧注意到。"
+    ],
+    "tags": [
+      "Claude Code",
+      "Agentic Coding",
+      "AI 编程工程实践",
+      "提示词与上下文工程",
+      "开发者工具"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "Claude Code is built in a way that, in most cases, your first plain prompt in a fresh session already does the right thing, without any setup on your part.\nFor example:",
+      "zh": "Claude Code 的设计思路是：大多数情况下，你在新会话里随手写下的第一条 prompt 就已经能奏效，不需要你做任何设置。\n比如："
+    },
+    {
+      "en": "- To let commands run without you approving each one, new terminal and VS Code sessions start in auto mode.",
+      "zh": "- 为了让命令不必逐条等你批准就能运行，新开的终端和 VS Code 会话默认以 auto 模式启动。"
+    },
+    {
+      "en": "- To keep your main conversation focused while independent work happens in parallel, Claude delegates to subagents and checks in only when it has to.",
+      "zh": "- 为了在并行推进独立任务的同时让主对话保持聚焦，Claude 会把工作委派给 subagent，只在必要时才回来汇报。"
+    },
+    {
+      "en": "- To keep a long session going without you managing it, your conversation is compacted automatically before the context window fills.",
+      "zh": "- 为了让长会话不用你操心也能持续下去，上下文窗口填满之前，你的对话会被自动压缩（compact）。"
+    },
+    {
+      "en": "This page covers what to do when the defaults aren’t enough. That usually happens when your project has knowledge, rules, or constraints that Claude can’t see from the code alone:",
+      "zh": "本页讲的是默认设置不够用时该怎么办。这种情况通常出现在：你的项目里有一些知识、规则或约束，Claude 光看代码是看不出来的："
+    },
+    {
+      "en": "- A deploy process that lives in someone’s head",
+      "zh": "- 只存在于某个人脑子里的部署流程"
+    },
+    {
+      "en": "- A file that must never be read",
+      "zh": "- 一个绝对不能被读取的文件"
+    },
+    {
+      "en": "- A check that has to pass before anything counts as done",
+      "zh": "- 一项必须通过、否则就不算完成的检查"
+    },
+    {
+      "en": "- A budget you need to stay under",
+      "zh": "- 一条不能超出的预算线"
+    },
+    {
+      "en": "No default can know those things about your project, so this is where a small amount of setup on your side pays off.\nWhen a session doesn’t go the way you expected, it’s almost always one of these:",
+      "zh": "没有任何默认设置能了解你项目的这些情况，所以这时候花一点功夫做设置就很值得。\n当一个会话没有按你预期发展时，原因几乎总是下面几种之一："
+    },
+    {
+      "en": "- Claude built something different from what you had in mind, or it has to rediscover the same fact at the start of every session. It’s missing information it can’t get from reading the repo. See Tell Claude what it can’t see.",
+      "zh": "- Claude 做出来的东西和你想要的不一样，或者它每次开新会话都得重新摸索同一个事实。它缺的是读代码库拿不到的信息。参见「告诉 Claude 它看不到的东西」。"
+    },
+    {
+      "en": "- Claude said it was done and it wasn’t quite, usually because it had no way to check its own work. See Give Claude a check to run.",
+      "zh": "- Claude 说做完了，其实还差一点，通常是因为它没办法检验自己的成果。参见「给 Claude 一个可运行的检查」。"
+    },
+    {
+      "en": "- Claude did something that must never happen in this repo, or skipped a step that must always happen. A prompt alone can’t guarantee either of those. See Enforce the rules that can’t have exceptions.",
+      "zh": "- Claude 做了这个代码库里绝不允许发生的事，或者跳过了某个必须执行的步骤。单靠 prompt 无法保证这两点。参见「强制执行不容例外的规则」。"
+    },
+    {
+      "en": "- Claude got it right, but it took more time, tokens, or permission prompts than the task was worth. See Change a default.",
+      "zh": "- Claude 做对了，但花掉的时间、token 或权限确认次数超出了这个任务本身的价值。参见「改一个默认设置」。"
+    },
+    {
+      "en": "Let Claude run without you applies the same four points to unattended runs, and What you can stop doing lists the advice that current models have made unnecessary.",
+      "zh": "「让 Claude 无人值守地运行」把同样的四点应用到无人值守的运行场景；「你可以不再做的事」则列出了那些因为当前模型的能力而不再必要的建议。"
+    },
+    {
+      "en": "Setup for a whole team is on a separate page: Set up Claude Code for your organization.",
+      "zh": "面向整个团队的配置在另一页：「为你的组织配置 Claude Code」。"
+    },
+    {
+      "en": "## Deterministic and non-deterministic instructions",
+      "zh": "## 确定性指令与非确定性指令"
+    },
+    {
+      "en": "Every instruction you give Claude Code is one of these:",
+      "zh": "你给 Claude Code 的每一条指令，都属于以下两类之一："
+    },
+    {
+      "en": "- Non-deterministic: you write the instruction, and Claude (the model) reads it. This can be your prompt, CLAUDE.md, or a skill. The model then decides what to do with this information. It usually follows your commands, and current models are good at understanding your intent without much context, but there’s no guarantee that it’ll follow your instructions.",
+      "zh": "- 非确定性：你写下指令，由 Claude（模型）来读。它可以是你的 prompt、CLAUDE.md，或者一个 skill。之后由模型决定拿这些信息做什么。它通常会照你说的做，而且当前的模型不需要太多上下文就能理解你的意图，但并不保证它一定会遵循你的指令。"
+    },
+    {
+      "en": "- Deterministic: you configure the instruction, and Claude Code (the harness) has to execute this. This can be a hook, a deny rule, or a managed setting. Claude Code applies this every time, no matter what the model decided to do.",
+      "zh": "- 确定性：你配置好指令，由 Claude Code（这套执行框架）来强制执行。它可以是一个 hook、一条 deny 规则，或者一项托管设置（managed setting）。无论模型决定怎么做，Claude Code 每次都会执行它。"
+    },
+    {
+      "en": "Most things in Claude Code come in both forms:\nNon-deterministic (Claude decides)Deterministic (Claude Code enforces)",
+      "zh": "Claude Code 里的大多数事情都有这两种形式：\n非确定性（由 Claude 决定）确定性（由 Claude Code 强制）"
+    },
+    {
+      "en": "What to doYour prompt, CLAUDE.md, skills Claude picks up itselfHooks, and which skills only you can start",
+      "zh": "做什么你的 prompt、CLAUDE.md、Claude 自行调用的 skillHook，以及哪些 skill 只能由你来启动"
+    },
+    {
+      "en": "What it can touchAuto mode’s classifierDeny rules, the sandbox in strict mode, managed settings",
+      "zh": "能碰什么auto 模式的分类器deny 规则、strict 模式下的沙箱、托管设置"
+    },
+    {
+      "en": "When it’s doneA request for evidence, /goal, /code-reviewTests, typecheck, a Stop hook, CI",
+      "zh": "何时算完成要求提供证据、/goal、/code-review测试、类型检查、Stop hook、CI"
+    },
+    {
+      "en": "How much it spendsEffort level, Claude’s own pace--max-turns or --max-budget-usd with -p, a spend limit you’ve set",
+      "zh": "花多少effort 级别、Claude 自己的节奏配合 -p 使用的 --max-turns 或 --max-budget-usd、你设定的花费上限"
+    },
+    {
+      "en": "Who has the last wordClaude’s summary of what it didBranch protection, a person who approves the merge",
+      "zh": "谁说了算Claude 对自己所做工作的总结分支保护、批准合并的那个人"
+    },
+    {
+      "en": "Most of the time, you want Claude to decide. Almost every guideline has exceptions, and current models are good at reading the code in front of them and judging whether a guideline fits the situation. With the actual code in front of it, Claude is usually better placed to make that call than a rule you wrote in advance.\nThe deterministic kind is for when you want to make sure certain things always happen (or never happen), no matter what the model decides. This doesn’t have to be anything dramatic. Auto mode already blocks the dramatic things, like a production deploy or a force push over someone’s work. It’s usually something specific to your project, and it can be as niche as you want it to be:",
+      "zh": "大多数时候，你希望由 Claude 来决定。几乎每条准则都有例外，而当前的模型很擅长阅读眼前的代码、判断某条准则是否适用于当下情形。手里有真实代码时，Claude 通常比你事先写好的规则更适合做这个判断。\n确定性那一类，用在你想确保某些事一定发生（或绝不发生）、不管模型怎么决定的场合。这未必是什么惊天动地的大事——真正危险的操作，比如往生产环境部署、或者 force push 覆盖别人的工作，auto 模式已经拦住了。它通常是些跟你项目相关的具体事项，而且可以小众到任何程度："
+    },
+    {
+      "en": "- Never edit the generated client in src/gen/",
+      "zh": "- 永远不要修改 src/gen/ 里生成的客户端代码"
+    },
+    {
+      "en": "- Always run the license-header script after creating a file",
+      "zh": "- 每次新建文件后都要跑一遍 license-header 脚本"
+    },
+    {
+      "en": "You could’ve written either of these as a line in CLAUDE.md or in your prompt, and Claude would follow it nearly every time. But no matter how strongly you word it, whether Claude follows that line on a given turn is still Claude’s call.",
+      "zh": "这两条你都可以写成 CLAUDE.md 里的一行，或者写进 prompt，Claude 几乎每次都会照做。但无论你把措辞写得多重，某一轮里它到底遵不遵守这一行，仍然由 Claude 自己决定。"
+    },
+    {
+      "en": "If you keep adding emphasis to a CLAUDE.md line and Claude still misses it, that’s a sign the line belongs in a hook. The reverse holds too: if you have hooks for things that are only preferences, delete them and let Claude decide.",
+      "zh": "如果你一再给 CLAUDE.md 里的某一行加重语气，Claude 还是漏掉它，那就说明这一行该放进 hook 里。反过来也成立：如果某些只是偏好性的东西你也做成了 hook，那就删掉，交给 Claude 决定。"
+    },
+    {
+      "en": "## Tell Claude what it can’t see",
+      "zh": "## 告诉 Claude 它看不到的东西"
+    },
+    {
+      "en": "Only write down what Claude can’t find by reading the repo, or what it would otherwise spend time rediscovering every session.",
+      "zh": "只写那些 Claude 读代码库找不到、或者否则每次开会话都得花时间重新摸索的内容。"
+    },
+    {
+      "en": "Claude starts every task by reading your code, and current models are very good at this. They’ll find your file layout, your conventions, your test framework, and how existing components are built, usually faster than you could explain them. That means Claude already knows most of what you might be tempted to write down for it.\nWhat it can’t find is the information that was never in the repo:",
+      "zh": "Claude 每个任务都从读你的代码开始，而当前的模型非常擅长这件事。它会摸清你的文件布局、你的约定、你的测试框架，以及现有组件是怎么搭起来的，通常比你解释得还快。也就是说，你可能想写给它看的东西，大部分它本来就知道。\n它找不到的，是那些从来就没进过代码库的信息："
+    },
+    {
+      "en": "- A decision your team made in a meeting",
+      "zh": "- 团队在会上做出的某个决定"
+    },
+    {
+      "en": "- A deploy process that lives in one person’s head",
+      "zh": "- 只存在于某一个人脑子里的部署流程"
+    },
+    {
+      "en": "- The environment variable your integration tests need",
+      "zh": "- 集成测试所需的那个环境变量"
+    },
+    {
+      "en": "There’s also information that is in the repo but takes a few minutes of digging to find, and Claude has to redo that digging at the start of every session.\nA good test before you write anything down for Claude:",
+      "zh": "还有一类信息虽然在代码库里，但要挖上几分钟才能找到，而 Claude 每次开新会话都得重新挖一遍。\n在给 Claude 写下任何东西之前，有个不错的检验方法："
+    },
+    {
+      "en": "- Could it find this by reading the code?",
+      "zh": "- 它读代码能找到吗？"
+    },
+    {
+      "en": "- Would it actually go and look?",
+      "zh": "- 它真的会去找吗？"
+    },
+    {
+      "en": "If both are yes, leave it out.",
+      "zh": "如果两个答案都是「会」，那就别写。"
+    },
+    {
+      "en": "### Write a specific prompt",
+      "zh": "### 写具体的 prompt"
+    },
+    {
+      "en": "A specific prompt helps for the same reason, because it gives Claude information it doesn’t already have. If you name the file, describe the symptom, and say what “fixed” looks like up front, you usually save yourself a round of corrections later.\nThe same goes for a preference between two reasonable approaches: Claude can’t read that from the code, so if you care which one it picks, say so up front.\nInstead ofTry",
+      "zh": "具体的 prompt 之所以有用，道理是一样的：它给了 Claude 原本没有的信息。如果你一开始就点明文件名、描述症状、说清楚「修好了」是什么样，通常能省下后面一轮返工。\n在两种都说得通的方案之间有偏好时也一样：Claude 没法从代码里读出你的偏好，所以如果你在意它选哪个，就提前说出来。\n不要这样试试这样"
+    },
+    {
+      "en": "”fix the login bug\"\"users report login fails after the session times out. look at token refresh in src/auth/, write a failing test that reproduces it, then fix it\"",
+      "zh": "\"修一下登录 bug\"\"用户反馈会话超时后登录失败。看一下 src/auth/ 里的 token 刷新逻辑，先写一个能复现问题的失败测试，再修复它\""
+    },
+    {
+      "en": "\"add a calendar widget\"\"follow the pattern in HotDogWidget.php and build a calendar widget that lets you pick a month and page between years. no new libraries”",
+      "zh": "\"加一个日历组件\"\"参照 HotDogWidget.php 的写法做一个日历组件，能选月份、能在年份之间翻页。不要引入新的库\""
+    },
+    {
+      "en": "If you already have the thing Claude needs, hand it over instead of describing it:",
+      "zh": "如果 Claude 需要的东西你手上就有，直接给它，别用文字描述："
+    },
+    {
+      "en": "- A file: type @ and the path to include the file contents in your message.",
+      "zh": "- 文件：输入 @ 加路径，把文件内容带进你的消息里。"
+    },
+    {
+      "en": "- An image: paste the screenshot of the design or the error into the prompt.",
+      "zh": "- 图片：把设计稿或报错的截图直接粘进 prompt。"
+    },
+    {
+      "en": "- Command output: pipe it in from your shell with cat error.log | claude -p \"what's going on here\".",
+      "zh": "- 命令输出：在 shell 里用管道传进去，比如 cat error.log | claude -p \"这里发生了什么\"。"
+    },
+    {
+      "en": "Phrases like think step by step or be thorough are ordinary prompt text rather than keywords. The main control for how hard Claude thinks is the effort level, which Change the model and effort covers. Wording like that can still nudge Claude within its effort setting, but it won’t lift it past it.\nOne phrase that does still help is be ambitious. Claude tends to read a request conservatively and build the smallest thing that satisfies it, since it can’t see how much you were hoping for. When you want the fuller version, with the edge cases handled and the natural follow-on included, say so:",
+      "zh": "像 think step by step 或 be thorough 这样的说法只是普通的 prompt 文本，不是什么关键词。控制 Claude 思考强度的主要开关是 effort 级别，「更改模型与 effort」一节会讲。这类措辞仍能在当前 effort 设定内对 Claude 有所推动，但不会让它突破这个上限。\n有一个说法确实还有用：be ambitious（放开手脚去做）。Claude 倾向于保守地理解需求，做出刚好满足要求的最小版本，因为它看不出你期望的规模有多大。当你想要更完整的版本——边界情况都处理好、顺理成章的后续功能也一并带上——就直说："
+    },
+    {
+      "en": "build the settings page from the mockup. be ambitious: empty and error states, the save flow wired up, keyboard navigation, not just the layout",
+      "zh": "照着设计稿把设置页做出来。放开手脚去做：空状态和错误状态、接通的保存流程、键盘导航，不只是布局"
+    },
+    {
+      "en": "That’s telling Claude about scope, which only you know, rather than how hard to think.\nAnd when you’re exploring rather than fixing something specific, a vague prompt like what would you improve in this file? is completely fine. You’ll correct a bit more as you go, and that’s the trade-off.",
+      "zh": "这是在告诉 Claude 范围有多大——只有你知道——而不是告诉它该多用力思考。\n另外，当你是在探索而不是修某个具体问题时，像「这个文件你会怎么改进？」这样含糊的 prompt 完全没问题。你会在过程中多纠正几次，这就是代价。"
+    },
+    {
+      "en": "### Brainstorm with Claude first",
+      "zh": "### 先和 Claude 一起做头脑风暴"
+    },
+    {
+      "en": "When you don’t know exactly what you want yet, you don’t have to work it all out before you prompt. Ask Claude to interview you instead:",
+      "zh": "当你还没想清楚自己到底要什么时，不必在写 prompt 之前把一切想明白。可以让 Claude 反过来采访你："
+    },
+    {
+      "en": "I want to add rate limiting to the public API but haven't thought it through yet. Interview me until you could write the spec, then write it to SPEC.md.",
+      "zh": "我想给公开 API 加上限流，但还没想清楚。请你采访我，直到你能写出规格说明为止，然后把它写进 SPEC.md。"
+    },
+    {
+      "en": "Claude comes back with multiple-choice questions about the parts you haven’t pinned down: per-user versus per-key limits, what happens to requests over the limit, what’s out of scope. It keeps asking until the answers add up to a spec.\nOnce SPEC.md exists, start a fresh session to build from it, so the build begins with a clean context and a written definition of done. It’s also the file you’ll point the reviewer at later, in Give Claude a check to run.",
+      "zh": "Claude 会针对你还没想清楚的部分抛出选择题：限流是按用户还是按 key、超限的请求怎么处理、哪些不在范围内。它会一直问下去，直到这些答案能拼成一份规格说明。\nSPEC.md 写好之后，另开一个新会话来照着它实现，这样开发是从干净的上下文和一份书面的\"完成标准\"起步的。这个文件也是后面你要让审查者对照的东西，见\"给 Claude 一个可运行的检查\"一节。"
+    },
+    {
+      "en": "### Keep CLAUDE.md short",
+      "zh": "### 让 CLAUDE.md 保持简短"
+    },
+    {
+      "en": "Claude Code loads CLAUDE.md into every session, which means every line in it takes a little of Claude’s attention on every task, whether it’s relevant or not. That’s why the file works best when it only holds what Claude couldn’t work out from the code itself:",
+      "zh": "Claude Code 会把 CLAUDE.md 加载进每一个会话，这意味着文件里的每一行，无论与当前任务是否相关，都会在每次任务中占用一点 Claude 的注意力。所以这个文件最好只写那些 Claude 无法从代码本身推断出来的东西："
+    },
+    {
+      "en": "- How to confirm work in this repo: the exact test, typecheck, and lint commands, and how to run a single test file",
+      "zh": "- 在这个仓库里如何验证工作成果：确切的测试、类型检查和 lint 命令，以及怎么只跑单个测试文件"
+    },
+    {
+      "en": "- Places where the code is misleading: an old pattern that’s everywhere but that new code must not copy, or a directory that looks unused but isn’t",
+      "zh": "- 代码里容易误导人的地方：某个到处都是、但新代码绝不能照抄的老写法，或者某个看起来没在用、其实还在用的目录"
+    },
+    {
+      "en": "- Decisions that aren’t in the repo: which error helper the team settled on, how deploys work, what needs a migration review",
+      "zh": "- 仓库里没有记录的决策：团队最终选定了哪个错误处理辅助函数、部署流程是怎样的、什么情况下需要做 migration 评审"
+    },
+    {
+      "en": "- Anything you’ve had to correct twice already",
+      "zh": "- 任何你已经纠正过两次的问题"
+    },
+    {
+      "en": "A CLAUDE.md that passes that test stays short:\nCLAUDE.md",
+      "zh": "能通过这条检验的 CLAUDE.md 自然就很短：\nCLAUDE.md"
+    },
+    {
+      "en": "# Commands\n- Install: pnpm install\n- Run one test file: pnpm vitest run path/to/file.test.ts\n- Typecheck: pnpm tsc --noEmit",
+      "zh": "# Commands\n- Install: pnpm install\n- Run one test file: pnpm vitest run path/to/file.test.ts\n- Typecheck: pnpm tsc --noEmit"
+    },
+    {
+      "en": "# Conventions\n- Use the error helpers in src/lib/errors.ts, never throw raw strings\n- src/legacy/ is still live but don't copy its patterns into new code",
+      "zh": "# Conventions\n- Use the error helpers in src/lib/errors.ts, never throw raw strings\n- src/legacy/ is still live but don't copy its patterns into new code"
+    },
+    {
+      "en": "# Gotchas\n- Integration tests need DATABASE_URL set, see .env.example",
+      "zh": "# Gotchas\n- Integration tests need DATABASE_URL set, see .env.example"
+    },
+    {
+      "en": "In a session, run /context all to confirm that Claude loaded the file.\nNotice that the typecheck line is only the command. Claude needs to know the command so it can check its own work as it goes. If you also want Claude Code to enforce a passing typecheck before Claude finishes, that’s a job for a Stop hook. A line like Always typecheck before you finish in this file works most of the time, not every time.\nYou don’t have to write the file from scratch:",
+      "zh": "在会话里运行 /context all，确认 Claude 确实加载了这个文件。\n注意类型检查那一行只写了命令。Claude 需要知道这条命令，才能在干活的过程中随时自查。如果你还想让 Claude Code 强制要求 Claude 收工前必须通过类型检查，那就该交给 Stop hook 来做。在这个文件里写一句\"结束前务必做类型检查\"，大多数时候管用，但不是每次都管用。\n你不必从零开始写这个文件："
+    },
+    {
+      "en": "- /init generates a starting version from your codebase. From there the work is mostly removing lines. The memory guide recommends staying under 200.",
+      "zh": "- /init 会根据你的代码库生成一个初始版本。之后的工作主要是删行。memory 指南建议控制在 200 行以内。"
+    },
+    {
+      "en": "- /doctor suggests cuts for anything Claude can already work out from the code.",
+      "zh": "- /doctor 会建议删掉那些 Claude 已经能从代码里推断出来的内容。"
+    },
+    {
+      "en": "- /doctor prompt-audit flags instructions that were written for older models, point at files that no longer exist, or contradict each other.",
+      "zh": "- /doctor prompt-audit 会标出那些为老模型写的、指向已不存在的文件的、或者自相矛盾的指令。"
+    },
+    {
+      "en": "Your personal preferences go in CLAUDE.local.md instead of CLAUDE.md, and you add that file to .gitignore so it stays out of the repo.",
+      "zh": "你的个人偏好应该放进 CLAUDE.local.md 而不是 CLAUDE.md，并把这个文件加进 .gitignore，让它不进仓库。"
+    },
+    {
+      "en": "If Claude keeps ignoring a line that is in CLAUDE.md, adding IMPORTANT probably won’t fix it. Either the file has grown long enough that the line gets lost, or the line is a rule that can’t have exceptions, in which case it belongs in a hook.",
+      "zh": "如果 Claude 老是忽略 CLAUDE.md 里的某一行，加上 IMPORTANT 多半也解决不了。要么是文件已经长到让这一行被淹没了，要么这一行是一条不容有例外的规则——那样的话，它就该放进 hook 里。"
+    },
+    {
+      "en": "### Scope rules to one part of the codebase",
+      "zh": "### 把规则限定在代码库的某一部分"
+    },
+    {
+      "en": "If a rule only matters in one part of the codebase, put it in .claude/rules/ with a paths: filter so it only loads when Claude is actually working there. For example, this .claude/rules/api.md loads for TypeScript files under src/api/:\n.claude/rules/api.md",
+      "zh": "如果某条规则只在代码库的某一部分才适用，就把它放进 .claude/rules/，配上 paths: 过滤器，这样只有 Claude 真的在那部分工作时才会加载。比如下面这个 .claude/rules/api.md，只对 src/api/ 下的 TypeScript 文件生效：\n.claude/rules/api.md"
+    },
+    {
+      "en": "---\npaths:\n- \"src/api/**/*.ts\"\n---\n- Validate request bodies with the zod schemas in src/api/schemas/, don't hand-roll checks\n- Every new endpoint needs an entry in openapi.yaml, CI fails without it",
+      "zh": "---\npaths:\n- \"src/api/**/*.ts\"\n---\n- Validate request bodies with the zod schemas in src/api/schemas/, don't hand-roll checks\n- Every new endpoint needs an entry in openapi.yaml, CI fails without it"
+    },
+    {
+      "en": "### Put team procedures in skills",
+      "zh": "### 把团队流程放进 skill"
+    },
+    {
+      "en": "A more capable model knows more about engineering, but not how your team does a release, what your incident runbook says, or how you want API docs written. That kind of knowledge goes in a skill: a procedure or a piece of team knowledge saved at .claude/skills/<name>/SKILL.md.\nSkills are also lighter on context than CLAUDE.md for this kind of thing. For a skill Claude can start on its own, it sees the name and description in every session, but only reads the full file when the task calls for it. A long release procedure sitting in a skill doesn’t weigh on your unrelated bug fix the way it would in CLAUDE.md.",
+      "zh": "更强的模型懂得更多工程知识，但它不知道你们团队怎么发版、你们的故障处理手册写了什么、你希望 API 文档写成什么样。这类知识应该放进 skill：也就是一份流程或一条团队知识，保存在 .claude/skills/<name>/SKILL.md。\n对于这类内容，skill 对上下文的占用也比 CLAUDE.md 更轻。对于 Claude 可以自行启用的 skill，它在每个会话里只看得到名称和描述，只有当任务确实需要时才读取完整文件。一份冗长的发版流程放在 skill 里，不会像放在 CLAUDE.md 里那样，拖累你手头毫不相关的 bug 修复。"
+    },
+    {
+      "en": "The CLAUDE.md rule applies to skills too: only write down what Claude can’t find on its own.",
+      "zh": "CLAUDE.md 的那条原则同样适用于 skill：只写 Claude 自己找不到的东西。"
+    },
+    {
+      "en": "For a workflow with side effects, like actually cutting that release, add disable-model-invocation: true. Claude then can’t start the skill on its own, and it only runs when you type /release yourself. Saved as .claude/skills/release/SKILL.md, it could look like this:\n.claude/skills/release/SKILL.md",
+      "zh": "对于有副作用的工作流，比如真的去发一个版本，要加上 disable-model-invocation: true。这样 Claude 就不能自行启用这个 skill，只有你亲手输入 /release 时它才会运行。保存为 .claude/skills/release/SKILL.md，内容大致如下：\n.claude/skills/release/SKILL.md"
+    },
+    {
+      "en": "---\nname: release\ndescription: Cut a new release. Bumps the version, writes the changelog entry, tags it and pushes the tag so CI can publish.\ndisable-model-invocation: true\n---\n1. Make sure you're on main with a clean tree. If not, stop and ask.\n2. Run `pnpm changeset version` and commit the result.\n3. Summarize the PRs merged since the last tag into CHANGELOG.md, one line each, user-facing changes only.\n4. Tag `v<new version>` and push the tag. CI publishes from there, never publish from your machine.",
+      "zh": "---\nname: release\ndescription: Cut a new release. Bumps the version, writes the changelog entry, tags it and pushes the tag so CI can publish.\ndisable-model-invocation: true\n---\n1. Make sure you're on main with a clean tree. If not, stop and ask.\n2. Run `pnpm changeset version` and commit the result.\n3. Summarize the PRs merged since the last tag into CHANGELOG.md, one line each, user-facing changes only.\n4. Tag `v<new version>` and push the tag. CI publishes from there, never publish from your machine."
+    },
+    {
+      "en": "### Connect the tools Claude needs",
+      "zh": "### 接上 Claude 需要的工具"
+    },
+    {
+      "en": "Some of what Claude can’t see lives in another system entirely, like your issue tracker or your error dashboard. If that system has a CLI, that’s usually the easiest way in. With gh installed and signed in, for example, Claude will open pull requests and read review comments without any explanation from you. For a CLI it hasn’t seen before, pointing it at --help is enough.\nFor systems without a CLI, there’s MCP. You add a server from your shell:",
+      "zh": "有些 Claude 看不到的东西压根就在另一个系统里，比如你的 issue 跟踪系统或错误监控面板。如果那个系统有 CLI，通常这就是最省事的接入方式。举例来说，只要装好 gh 并登录，Claude 就能开 pull request、读评审意见，完全不需要你额外解释。碰上它没见过的 CLI，让它去看 --help 就够了。\n对于没有 CLI 的系统，还有 MCP。你可以在 shell 里添加一个 server："
+    },
+    {
+      "en": "claude mcp add --transport http notion https://mcp.notion.com/mcp",
+      "zh": "claude mcp add --transport http notion https://mcp.notion.com/mcp"
+    },
+    {
+      "en": "The server then shows up under /mcp inside a session. Connected servers add their tool names and instructions to the context even when you’re not using them, so it’s worth turning off the ones you don’t need there.\nAnd if you work in a typed language, a code intelligence plugin lets Claude jump straight to a definition instead of reading through many files to find it.",
+      "zh": "之后这个 server 就会出现在会话内的 /mcp 里。已连接的 server 即便你没在用，也会把自己的工具名和说明塞进上下文，所以值得在那里把用不到的关掉。\n另外，如果你用的是带类型的语言，装一个代码智能插件，能让 Claude 直接跳到定义处，而不必翻遍一堆文件去找。"
+    },
+    {
+      "en": "## Give Claude a check to run",
+      "zh": "## 给 Claude 一个可运行的检查"
+    },
+    {
+      "en": "Claude stops when the work looks done. If it has nothing to run that tells it whether the work actually is done, “looks done” is all it has to go on. In practice that makes you the test suite, and every mistake sits there until you happen to notice it.\nIf you give it something that comes back pass or fail, Claude can close that loop itself. It makes the change, runs the check, and if something broke it reads the output and fixes it before running the check again.",
+      "zh": "Claude 会在活儿\"看起来干完了\"的时候停下。如果它手上没有任何能判断工作是否真的完成的可执行手段，那\"看起来干完了\"就是它唯一的依据。实际结果就是：你成了那套测试用例，每个错误都摆在那儿，直到你碰巧发现为止。\n如果你给它一个能返回通过或失败的东西，Claude 就能自己把这个闭环走完：改代码、跑检查，一旦哪里坏了就读输出、修好，然后再跑一遍检查。"
+    },
+    {
+      "en": "Give Claude something it can run that comes back pass or fail. Once it has that, it can keep going on its own and you don’t have to watch.",
+      "zh": "给 Claude 一个它能运行、且会返回通过或失败的东西。有了它，Claude 就能自己接着干下去，你不用盯着。"
+    },
+    {
+      "en": "The check can be almost anything, as long as Claude can read the result:",
+      "zh": "这个检查几乎可以是任何东西，只要 Claude 能读懂结果："
+    },
+    {
+      "en": "- A test file",
+      "zh": "- 一个测试文件"
+    },
+    {
+      "en": "- A build’s exit code",
+      "zh": "- 构建的退出码"
+    },
+    {
+      "en": "- A linter",
+      "zh": "- 一个 linter"
+    },
+    {
+      "en": "- A script that diffs output against a fixture",
+      "zh": "- 一个把输出与基准样例（fixture）做 diff 的脚本"
+    },
+    {
+      "en": "- A browser screenshot next to the mockup",
+      "zh": "- 一张浏览器截图，和设计稿摆在一起对比"
+    },
+    {
+      "en": "If your repo already has one of these, the single most useful line in your CLAUDE.md is the command that runs it.\nHow strict you make the check is up to you. The options go from Claude deciding for itself all the way to Claude Code enforcing it:",
+      "zh": "如果你的仓库里已经有其中之一，那么 CLAUDE.md 里最有用的一行，就是运行它的那条命令。\n检查要多严格，由你决定。选项从\"Claude 自己判断\"一直到\"由 Claude Code 强制执行\"："
+    },
+    {
+      "en": "- In the prompt: run the auth tests after, and keep going until they pass. Claude decides for itself when it’s satisfied. This works for any task, today, with no setup.",
+      "zh": "- 写在 prompt 里：改完之后跑 auth 测试，一直改到全部通过。什么时候算满意由 Claude 自己判断。这一招适用于任何任务，今天就能用，不需要任何配置。"
+    },
+    {
+      "en": "- As a goal: /goal all tests in tests/auth pass and lint is clean sets a condition that a separate model checks against the conversation after every turn, and Claude keeps going until it’s met. You rarely need this in the session yourself. It matters for long background runs, where Claude sometimes ends a turn with a progress summary while items are still open, and the goal sends it back.",
+      "zh": "- 设为目标：/goal all tests in tests/auth pass and lint is clean 会设定一个条件，由一个独立的模型在每一轮结束后对照对话进行检查，不满足就让 Claude 继续干。你自己在会话里很少需要用到它。它的价值在于长时间的后台运行——那种场景下 Claude 有时会在还有事项没做完时就以一段进度总结结束本轮，而 goal 会把它赶回去接着做。"
+    },
+    {
+      "en": "- As a Stop hook: a Stop hook runs your script whenever Claude tries to end its turn, and sends Claude back to work if the script exits with code 2. This one is enforced by Claude Code (the harness), with exceptions such as the block limit and structured output that matches your schema. There’s an example further down.",
+      "zh": "- 做成 Stop hook：每当 Claude 试图结束本轮时，Stop hook 都会运行你的脚本；如果脚本以退出码 2 退出，就把 Claude 打发回去继续干活。这一层是由 Claude Code（也就是 harness）强制执行的，也有例外情况，比如触发次数上限，以及结构化输出已符合你的 schema。下文有一个示例。"
+    },
+    {
+      "en": "- By someone who didn’t write the code: in the terminal, /code-review reviews the diff in a fresh subagent that hasn’t seen your conversation.",
+      "zh": "- 交给没写过这段代码的人：在终端里，/code-review 会在一个全新的、没看过你们对话的 subagent 里审查这次 diff。"
+    },
+    {
+      "en": "Whichever option you use, ask Claude for evidence: the command it ran and its output, or the screenshot. “All tests pass” on its own tells you very little, and reading the output is faster than rerunning the check yourself. For a session you weren’t watching, it’s also the only evidence you have.",
+      "zh": "无论你用哪种方式，都要向 Claude 索要证据：它跑了什么命令、输出是什么，或者那张截图。光一句\"所有测试都通过了\"说明不了什么，而读输出比你自己重跑一遍检查更快。对于你没盯着看的会话，这也是你唯一能拿到的证据。"
+    },
+    {
+      "en": "Once Claude says it’s done, you can also run /verify in the session, which has Claude build and run the app and look at the result. That catches the kind of problem that tests and typechecks miss.",
+      "zh": "Claude 说自己做完了之后，你还可以在会话里运行 /verify，让 Claude 构建并运行应用，然后看实际结果。这能抓出测试和类型检查漏掉的那类问题。"
+    },
+    {
+      "en": "### Review against your spec",
+      "zh": "### 对照你的规格说明来审查"
+    },
+    {
+      "en": "If you’d rather have the review check the work against your plan than hunt for bugs in general, write the review prompt yourself:",
+      "zh": "如果你更希望审查是对照你的计划来核对成果，而不是泛泛地找 bug，那就自己写审查 prompt："
+    },
+    {
+      "en": "use a subagent to review the rate limiter diff against SPEC.md, check every requirement is implemented and the listed edge cases have tests, report gaps that affect correctness and skip style",
+      "zh": "用一个 subagent 对照 SPEC.md 审查 rate limiter 的 diff，检查每条需求是否都已实现、列出的边界情况是否都有测试，报告影响正确性的缺口，跳过风格问题"
+    },
+    {
+      "en": "Don’t drop the skip style part of that prompt. A reviewer that’s asked to find problems will always find something. If you fix every finding, you end up with extra abstraction layers and tests for cases that can’t happen.",
+      "zh": "别把这条 prompt 里\"跳过风格问题\"那部分删掉。一个被要求找问题的审查者，总能找出点什么。如果你把每个发现都修一遍，最后就会多出一堆抽象层，以及为根本不可能发生的情况写的测试。"
+    },
+    {
+      "en": "### Enforce the check with a Stop hook",
+      "zh": "### 用 Stop hook 强制执行检查"
+    },
+    {
+      "en": "The Stop hook version of the typecheck rule is a few lines in .claude/settings.json. Exit code 2 is what blocks the stop. Whatever the command prints to stderr goes back to Claude as the reason it can’t finish yet, which is why the compiler output is redirected there:\n.claude/settings.json",
+      "zh": "typecheck 规则的 Stop hook 版本，就是 .claude/settings.json 里的几行配置。退出码 2 才是阻止停止的关键。命令打印到 stderr 的内容会作为\"还不能结束\"的原因回传给 Claude，这也是为什么要把编译器输出重定向到那里：\n.claude/settings.json"
+    },
+    {
+      "en": "{\n\"hooks\": {\n\"Stop\": [\n{\n\"hooks\": [\n{ \"type\": \"command\", \"command\": \"pnpm tsc --noEmit 1>&2 || exit 2\" }\n]\n}\n]\n}\n}",
+      "zh": "{\n\"hooks\": {\n\"Stop\": [\n{\n\"hooks\": [\n{ \"type\": \"command\", \"command\": \"pnpm tsc --noEmit 1>&2 || exit 2\" }\n]\n}\n]\n}\n}"
+    },
+    {
+      "en": "To see it work, ask Claude for a change that breaks a type: instead of finishing, it gets the compiler errors back and keeps going until tsc passes. If the hook blocks eight stops in a row with no tool call between them, Claude Code overrides the next block and ends the turn. To raise the cap, set CLAUDE_CODE_STOP_HOOK_BLOCK_CAP.",
+      "zh": "想看它怎么起作用，就让 Claude 做一个会破坏类型的改动：它不会就此收尾，而是收到编译器报错继续改，直到 tsc 通过。如果 hook 连续八次阻止停止、且这中间没有任何工具调用，Claude Code 会无视下一次阻止并结束这一轮。想提高这个上限，设置 CLAUDE_CODE_STOP_HOOK_BLOCK_CAP。"
+    },
+    {
+      "en": "## Enforce the rules that can’t have exceptions",
+      "zh": "## 强制执行那些不容例外的规则"
+    },
+    {
+      "en": "If something has to happen every time, make it a hook, a deny rule, or a managed setting. CLAUDE.md is for guidelines, and Claude is allowed to decide a guideline doesn’t apply.",
+      "zh": "如果某件事必须每次都发生，就把它做成 hook、deny 规则或托管设置（managed setting）。CLAUDE.md 是给指导原则用的，而 Claude 有权判断某条原则在当前情况下不适用。"
+    },
+    {
+      "en": "Take three rules you might have in CLAUDE.md today: Never read .env, Always run the formatter after editing, Don't touch the migrations folder. Claude will follow these almost every time. For the few where “almost” isn’t good enough, move them out of CLAUDE.md and into configuration that Claude Code (the harness) applies itself. From then on, the outcome doesn’t depend on what the model remembers or decides.",
+      "zh": "拿你今天可能写在 CLAUDE.md 里的三条规则来说：绝不读取 .env、编辑后总是运行格式化工具、不要碰 migrations 文件夹。Claude 几乎每次都会遵守。但对于少数\"几乎\"还不够好的情况，就把它们从 CLAUDE.md 挪出来，放进由 Claude Code（也就是 harness）自己执行的配置里。从此以后，结果就不再取决于模型记住了什么、又决定了什么。"
+    },
+    {
+      "en": "### Enforce steps with hooks",
+      "zh": "### 用 hook 强制执行步骤"
+    },
+    {
+      "en": "Hooks run something of yours at fixed points in Claude’s loop: before or after a tool call, when Claude tries to stop, when a session starts, and so on. That something can be:",
+      "zh": "Hook 会在 Claude 循环中的固定节点运行你自己的东西：工具调用之前或之后、Claude 试图停止时、会话开始时，等等。这个\"东西\"可以是："
+    },
+    {
+      "en": "- A shell command (the usual case)",
+      "zh": "- 一条 shell 命令（最常见的情况）"
+    },
+    {
+      "en": "- A POST to an HTTP endpoint",
+      "zh": "- 向某个 HTTP 端点发一个 POST 请求"
+    },
+    {
+      "en": "- A tool call on one of your MCP servers",
+      "zh": "- 在你自己的某个 MCP server 上发起一次工具调用"
+    },
+    {
+      "en": "- A prompt or agent hook, which lets a model decide",
+      "zh": "- 一个 prompt 或 agent hook，让模型来做判断"
+    },
+    {
+      "en": "A prompt or agent hook asks another model to decide, so it isn’t deterministic either. For real enforcement, use a command, http, or mcp_tool hook, and add onFailure: \"block\" if the action should also be stopped when the hook itself crashes or times out. For a hook that scans commits for secrets, say, you’d rather block the commit than let it through unscanned while the scanner is down.\nHere’s the formatter rule as a PostToolUse hook. It runs after every Edit or Write, and whether Claude remembers the rule no longer matters, because Claude isn’t the one running it:\n.claude/settings.json",
+      "zh": "prompt 或 agent hook 是让另一个模型来判断，所以它同样不是确定性的。要真正做到强制执行，就用 command、http 或 mcp_tool 类型的 hook；如果 hook 本身崩溃或超时时也应该阻止该动作，再加上 onFailure: \"block\"。比如一个扫描提交中是否含密钥的 hook，你宁可拦住这次提交，也不愿在扫描器挂掉时让它未经扫描就放行。\n下面是把格式化工具那条规则写成 PostToolUse hook。它在每次 Edit 或 Write 之后运行，Claude 记不记得这条规则已经不重要了，因为执行它的不是 Claude：\n.claude/settings.json"
+    },
+    {
+      "en": "{\n\"hooks\": {\n\"PostToolUse\": [\n{\n\"matcher\": \"Edit|Write\",\n\"hooks\": [\n{ \"type\": \"command\", \"command\": \"f=$(jq -r '.tool_input.file_path') && npx prettier --write --ignore-unknown \\\"$f\\\"\" }\n]\n}\n]\n}\n}",
+      "zh": "{\n\"hooks\": {\n\"PostToolUse\": [\n{\n\"matcher\": \"Edit|Write\",\n\"hooks\": [\n{ \"type\": \"command\", \"command\": \"f=$(jq -r '.tool_input.file_path') && npx prettier --write --ignore-unknown \\\"$f\\\"\" }\n]\n}\n]\n}\n}"
+    },
+    {
+      "en": "To check the hook, ask Claude to add a badly indented line to a file Prettier formats. The saved file comes back with the indentation fixed. To also format files that Claude changes with a shell command such as sed -i, add a hook that scans the working tree for changed files.\nThe migrations rule becomes a PreToolUse hook that exits with code 2 for paths under migrations/. Ask Claude to write a hook that blocks edits to the migrations folder, then check /hooks. To block edits by some shell commands too, add an Edit(./migrations/**) deny rule. Don’t overdo it, though: a hook is for a rule with zero exceptions, and Prefer named exports has plenty, so that one stays in CLAUDE.md.",
+      "zh": "要验证这个 hook，就让 Claude 往一个 Prettier 会格式化的文件里加一行缩进乱七八糟的代码。保存后的文件回来时缩进已经被修正了。如果还想格式化 Claude 用 sed -i 之类 shell 命令改动的文件，就再加一个扫描工作区变更文件的 hook。\nmigrations 那条规则则变成一个 PreToolUse hook：对 migrations/ 下的路径以退出码 2 退出。让 Claude 写一个阻止编辑 migrations 文件夹的 hook，然后查看 /hooks。如果还想拦住某些 shell 命令的编辑，就加一条 Edit(./migrations/**) 的 deny 规则。不过别做过头：hook 是给零例外的规则用的，而\"优先使用具名导出\"例外一大堆，那条就留在 CLAUDE.md 里。"
+    },
+    {
+      "en": "### Limit access with permission rules and the sandbox",
+      "zh": "### 用权限规则和沙箱限制访问"
+    },
+    {
+      "en": "Permission rules decide what Claude is allowed to run, read, and fetch. deny rules hold in every permission mode, including auto and bypassPermissions, which is exactly why the .env rule belongs there:\n.claude/settings.json",
+      "zh": "权限规则决定 Claude 可以运行什么、读取什么、抓取什么。deny 规则在所有权限模式下都生效，包括 auto 和 bypassPermissions——这正是 .env 那条规则该放在这里的原因：\n.claude/settings.json"
+    },
+    {
+      "en": "{\n\"permissions\": {\n\"allow\": [\"Bash(pnpm tsc --noEmit)\"],\n\"ask\": [\"Bash(git push *)\"],\n\"deny\": [\"Read(./.env)\", \"Read(./.env.local)\", \"Read(./secrets/**)\"]\n}\n}",
+      "zh": "{\n\"permissions\": {\n\"allow\": [\"Bash(pnpm tsc --noEmit)\"],\n\"ask\": [\"Bash(git push *)\"],\n\"deny\": [\"Read(./.env)\", \"Read(./.env.local)\", \"Read(./secrets/**)\"]\n}\n}"
+    },
+    {
+      "en": "To check the deny rules, ask Claude to open .env with the Read tool. Claude Code blocks the call.\nRules match tool calls, not intent, so it’s worth knowing where the edges are:",
+      "zh": "要验证 deny 规则，就让 Claude 用 Read 工具打开 .env。Claude Code 会拦下这次调用。\n规则匹配的是工具调用，而不是意图，所以值得搞清楚边界在哪："
+    },
+    {
+      "en": "- Claude Code also applies the Read rule to some Bash commands, such as cat .env.",
+      "zh": "- Claude Code 也会把 Read 规则应用到某些 Bash 命令上，比如 cat .env。"
+    },
+    {
+      "en": "- The rule doesn’t apply to a script that opens the file.",
+      "zh": "- 但这条规则不适用于一个自己去打开该文件的脚本。"
+    },
+    {
+      "en": "- A WebFetch deny rule for a domain does nothing about curl to that same domain, unless the sandbox is on.",
+      "zh": "- 针对某个域名的 WebFetch deny 规则，对 curl 访问同一域名毫无作用，除非开了沙箱。"
+    },
+    {
+      "en": "For an OS-level limit on filesystem or network access, turn on the sandbox with /sandbox in a session. It limits Claude’s shell commands on macOS, Linux, and WSL2 and picks up your Read deny rules and WebFetch(domain:...) rules too.\nBy default Claude can still ask to retry a blocked command outside the sandbox, and that request goes through the normal permission flow. Strict sandbox mode, in the /sandbox Overrides tab, turns that retry off.",
+      "zh": "想在操作系统层面限制文件系统或网络访问，就在会话里用 /sandbox 打开沙箱。它在 macOS、Linux 和 WSL2 上限制 Claude 的 shell 命令，同时也会接管你的 Read deny 规则和 WebFetch(domain:...) 规则。\n默认情况下，Claude 仍然可以申请在沙箱外重试被拦下的命令，而这个申请会走正常的权限流程。/sandbox 的 Overrides 标签页里的严格沙箱模式（strict sandbox mode）会关掉这种重试。"
+    },
+    {
+      "en": "Auto mode is a classifier model that judges actions. It’s good at that, but like any judgment call it can be wrong. You can also tune what it treats as risky, and your org can turn it off entirely, so your “never” rules belong in deny rules or hooks.",
+      "zh": "auto 模式是一个对动作做判断的分类器模型。它这方面做得不错，但和任何主观判断一样，它也可能出错。你还可以调整它认定什么算高风险，你的组织也可以把它整个关掉——所以你那些\"绝不\"级别的规则，应该放进 deny 规则或 hook 里。"
+    },
+    {
+      "en": "### Choose who a rule applies to",
+      "zh": "### 选择规则适用于谁"
+    },
+    {
+      "en": "Where a rule lives decides who it applies to:",
+      "zh": "规则放在哪里，决定了它适用于谁："
+    },
+    {
+      "en": "- .claude/settings.local.json and ~/.claude/settings.json are yours alone. When you select Yes, and don’t ask again for a command, Claude Code saves that rule to the local file.",
+      "zh": "- .claude/settings.local.json 和 ~/.claude/settings.json 只属于你自己。当你对某条命令选择\"是，且不再询问\"时，Claude Code 就把这条规则存到本地文件里。"
+    },
+    {
+      "en": "- .claude/settings.json and the hooks in it belong to the repo. Once you commit them, they apply to everyone who works in the repo. Its deny rules apply right away. Its allow rules wait until each person accepts the trust dialog for that folder, and workspace trust also decides when its hooks start running on their machine.",
+      "zh": "- .claude/settings.json 及其中的 hook 属于代码仓库。一旦提交，它们就适用于所有在这个仓库里工作的人。其中的 deny 规则立即生效；allow 规则则要等每个人对该文件夹接受信任对话框后才生效，而工作区信任（workspace trust）也决定了这些 hook 何时开始在他们的机器上运行。"
+    },
+    {
+      "en": "- Managed settings belong to the organization. They come from the admin console, MDM, or a managed-settings.json file, and no personal settings file can override them, which makes them the only place for a security team’s policy. If you are the person who sets them, see Set up Claude Code for your organization.",
+      "zh": "- 托管设置属于组织。它们来自管理控制台、MDM 或 managed-settings.json 文件，任何个人设置文件都无法覆盖它们——这使它们成为安全团队策略的唯一落点。如果你就是负责设置这些的人，参见《为你的组织配置 Claude Code》（Set up Claude Code for your organization）。"
+    },
+    {
+      "en": "Whatever the scope, keep the enforced set small. Every hook and deny rule will occasionally fire when it shouldn’t, and someone has to maintain each one. If you ever find yourself at forty of them, most are probably preferences that Claude could have weighed on its own.",
+      "zh": "不论作用范围如何，都要把强制执行的规则集保持精简。每一条 hook 和 deny 规则都偶尔会在不该触发的时候触发，而且每一条都得有人维护。如果你哪天发现自己已经有四十条了，那其中大多数大概只是偏好问题，Claude 本来完全可以自己权衡。"
+    },
+    {
+      "en": "## Change a default",
+      "zh": "## 改一个默认值"
+    },
+    {
+      "en": "The defaults are good enough to leave alone until a task costs more time, tokens, or interruptions than it should. When that happens, run /usage in the session to see where it went.",
+      "zh": "默认设置足够好，可以先不去动它，直到某个任务花掉的时间、token 或打断次数超出应有水平。真到那时，在会话里运行 /usage，看看都花到哪儿去了。"
+    },
+    {
+      "en": "A new session already makes a handful of decisions for you:",
+      "zh": "一个新会话已经替你做了好几个决定："
+    },
+    {
+      "en": "- Interactive terminal and VS Code sessions start in auto mode.",
+      "zh": "- 交互式终端和 VS Code 会话以 auto 模式启动。"
+    },
+    {
+      "en": "- It runs Claude Opus 5.5 at medium effort on most plans and providers.",
+      "zh": "- 在大多数套餐和供应商上，它运行 Claude Opus 5.5，effort 设为 medium。"
+    },
+    {
+      "en": "- It delegates work to subagents when it sees a reason to.",
+      "zh": "- 当它认为有理由时，会把工作委派给 subagent。"
+    },
+    {
+      "en": "- It compacts the conversation as it grows.",
+      "zh": "- 随着对话变长，它会压缩对话。"
+    },
+    {
+      "en": "Most of the time you never think about these. When a task does cost more than it should, one of these four is usually why.",
+      "zh": "大多数时候你根本不会想到这些。而当某个任务确实开销超标时，原因通常就在这四条里的某一条。"
+    },
+    {
+      "en": "### Change the permission mode",
+      "zh": "### 更改权限模式"
+    },
+    {
+      "en": "Both ends of the permission range have a cost:",
+      "zh": "权限范围的两个极端都有代价："
+    },
+    {
+      "en": "- Manual mode: you approve every edit and every command that isn’t read-only yourself. Safe, but after the tenth prompt you start approving without reading, and nothing moves while you’re away from the keyboard.",
+      "zh": "- Manual 模式：每一次编辑、每一条非只读命令都要你亲自批准。安全，但到第十次弹窗时你就开始不看内容直接点同意了，而且你一离开键盘，什么都推进不了。"
+    },
+    {
+      "en": "- bypassPermissions: approves everything your deny and ask rules don’t cover, which only makes sense in a disposable container.",
+      "zh": "- bypassPermissions：凡是你的 deny 和 ask 规则没覆盖到的，一律批准——这只在用完即弃的容器里才说得通。"
+    },
+    {
+      "en": "Auto mode sits between the two, and it’s what interactive terminal and VS Code sessions start in. Claude works without stopping for routine approvals, and a classifier model checks actions in a fixed order before they run. It concentrates on the things you’d want a person to stop:",
+      "zh": "auto 模式介于两者之间，也是交互式终端和 VS Code 会话的起始模式。Claude 干活时不会为常规审批停下来，而一个分类器模型会在动作执行前按固定顺序检查它们。它重点关注那些你会希望有人出面拦一下的事情："
+    },
+    {
+      "en": "- curl | bash",
+      "zh": "- curl | bash"
+    },
+    {
+      "en": "- Production deploys and migrations",
+      "zh": "- 生产环境部署和迁移"
+    },
+    {
+      "en": "- Force pushes over other people’s work",
+      "zh": "- 强推覆盖别人的工作"
+    },
+    {
+      "en": "- Sensitive data sent to external endpoints",
+      "zh": "- 把敏感数据发往外部端点"
+    },
+    {
+      "en": "- Actions that look driven by content Claude read rather than by you",
+      "zh": "- 看起来是被 Claude 读到的内容驱动、而不是被你驱动的动作"
+    },
+    {
+      "en": "When auto mode blocks an action, the action shows up under Recently blocked in /permissions, where you can approve the action so Claude may retry. After three blocks in a row (or twenty in total), auto mode pauses and goes back to asking you.\nThe sandbox still confines the shell commands it wraps.",
+      "zh": "当 auto 模式拦下一个动作时，该动作会出现在 /permissions 的\"最近拦截\"（Recently blocked）里，你可以在那里批准它，让 Claude 重试。连续三次拦截（或累计二十次）之后，auto 模式会暂停，退回到向你询问的状态。\n沙箱依然会约束它所包裹的那些 shell 命令。"
+    },
+    {
+      "en": "You can also say don't push until I've reviewed in the conversation, and the classifier treats that as a block signal. It’s still a model reading the transcript, and the sentence can get lost when the conversation compacts, so anything that matters belongs in a deny rule.",
+      "zh": "你也可以在对话里说\"我审查完之前不要 push\"，分类器会把这句话当作拦截信号。但它终究是一个模型在读对话记录，而这句话在对话压缩时可能被丢掉——所以真正要紧的东西，还是该放进 deny 规则里。"
+    },
+    {
+      "en": "The opposite problem is the classifier repeatedly stopping something that’s routine in your setup. Rather than approving it manually every time, add it to autoMode.allow or describe your trusted infrastructure in the auto mode configuration. It’s plain English rather than patterns, and /auto-mode-setup can draft the environment part for you from your project and recent sessions:\n~/.claude/settings.json",
+      "zh": "相反的问题是，分类器反复拦下在你的环境里本来很常规的操作。与其每次都手动批准，不如把它加进 `autoMode.allow`，或者在 auto mode 配置里描述你信任的基础设施。这里写的是自然语言而不是匹配模式，而且 `/auto-mode-setup` 可以根据你的项目和最近的会话，帮你起草 environment 那部分：\n~/.claude/settings.json"
+    },
+    {
+      "en": "{\n\"autoMode\": {\n\"environment\": [\n\"$defaults\",\n\"Source control: github.com/example-org and every repo under it\",\n\"Trusted internal domains: *.internal.example.com\"\n],\n\"allow\": [\n\"$defaults\",\n\"Deploying to the staging namespace is fine, it's isolated from production and resets nightly\"\n]\n}\n}",
+      "zh": "{\n\"autoMode\": {\n\"environment\": [\n\"$defaults\",\n\"Source control: github.com/example-org and every repo under it\",\n\"Trusted internal domains: *.internal.example.com\"\n],\n\"allow\": [\n\"$defaults\",\n\"Deploying to the staging namespace is fine, it's isolated from production and resets nightly\"\n]\n}\n}"
+    },
+    {
+      "en": "Keep \"$defaults\" in every list you set, because without it your entries can replace that list’s built-in rules instead of adding to them. You can lose the built-in context in environment, the exceptions in allow, and the blocks on force pushes and production deploys in soft_deny.The autoMode block also has to live in ~/.claude/settings.json rather than the project, because the classifier ignores autoMode in project settings.",
+      "zh": "你设置的每个列表里都要保留 `\"$defaults\"`，否则你写的条目会替换掉该列表的内置规则，而不是在其基础上追加。这样你可能会丢掉 environment 里的内置上下文、allow 里的例外，以及 soft_deny 中对强制推送（force push）和生产环境部署的拦截。另外，autoMode 这一段必须放在 `~/.claude/settings.json` 里，不能放在项目里，因为分类器会忽略项目设置中的 autoMode。"
+    },
+    {
+      "en": "If you’d rather see an edit or command before it happens, Shift+Tab in the session cycles through the permission modes, Manual included, or start with claude --permission-mode manual from your shell. If Manual then asks too often, /fewer-permission-prompts scans your recent transcripts for common read-only Bash and MCP calls and adds them to an allowlist in .claude/settings.json.",
+      "zh": "如果你更希望在改动或命令执行之前先看一眼，可以在会话中按 Shift+Tab 循环切换权限模式（其中包含 Manual），或者在 shell 里用 `claude --permission-mode manual` 启动。如果 Manual 模式下询问得太频繁，`/fewer-permission-prompts` 会扫描你最近的对话记录，找出常见的只读 Bash 和 MCP 调用，把它们加入 `.claude/settings.json` 中的允许列表。"
+    },
+    {
+      "en": "### Change the model and effort",
+      "zh": "### 调整模型与 effort"
+    },
+    {
+      "en": "Effort is the main control for how long Claude thinks, and it replaces most of what people used to do with prompt wording. Claude Fable 5.2, Opus 5.5, Sonnet 5.5, and Haiku 5.5 default to medium, which is plenty for everyday feature work with a clear scope. The times you’d move it, with /effort in the session:",
+      "zh": "effort 是控制 Claude 思考时长的主要开关，它取代了以往人们靠提示词措辞实现的大部分效果。Claude Fable 5.2、Opus 5.5、Sonnet 5.5 和 Haiku 5.5 默认都是 medium，对于范围清晰的日常功能开发已经足够。需要调整的时候，在会话里用 `/effort`："
+    },
+    {
+      "en": "- Raise it with /effort high or /effort xhigh when getting it right depends on cases that are quick to overlook. Think of a bug in code you didn’t write, a flaky test, or a schema change where Claude has to find every reader of the old shape. Claude then checks more edge cases and verifies more of its work before answering, which is where the extra time and tokens go.",
+      "zh": "- 当成败取决于那些容易被一眼略过的情况时，用 `/effort high` 或 `/effort xhigh` 调高。比如别人写的代码里的 bug、时好时坏的测试，或者一次 schema 变更——Claude 必须找出所有读取旧结构的地方。这时 Claude 会检查更多边界情况，在给出答案前验证更多自己的工作，多花的时间和 token 就花在这里。"
+    },
+    {
+      "en": "- Lower it with /effort low when you’re going back and forth quickly and reviewing each result anyway: brainstorming, a first sketch, a rename across a few files. Claude gets you a starting point sooner, and since you’re steering every step, the extra deliberation wouldn’t have changed much besides the wait.",
+      "zh": "- 当你在快速来回迭代、而且每个结果反正都会亲自过一遍时，用 `/effort low` 调低：头脑风暴、初稿草图、跨几个文件的重命名。Claude 能更快给你一个起点，而既然每一步都由你把关，额外的深思除了让你多等一会儿，也改变不了多少。"
+    },
+    {
+      "en": "- Save max for a hard problem you want Claude to work through without you, like hunting for a security vulnerability. On ordinary tasks it tends to overthink, so the answer costs more and may be no better than high would have given you.",
+      "zh": "- 把 max 留给那种你希望 Claude 独立啃下来的难题，比如排查安全漏洞。在普通任务上它往往想过头，答案更贵，却未必比 high 给出的更好。"
+    },
+    {
+      "en": "- When only the next message needs it, like one tricky question in the middle of otherwise routine work, put ultrathink in that prompt instead of changing the setting.",
+      "zh": "- 如果只有下一条消息需要它，比如在一堆常规工作中间冒出一个棘手问题，那就在那条提示词里写上 ultrathink，而不必改设置。"
+    },
+    {
+      "en": "For the model itself, the default Opus 5.5 handles most coding well and Sonnet costs less on routine work. To use Claude Fable 5.2, run /model fable. Haiku is a good fit for subagents doing simple jobs. Model configuration has the full list per plan and provider.",
+      "zh": "至于模型本身，默认的 Opus 5.5 能很好地应付大多数编码任务，而 Sonnet 在常规工作上更便宜。要用 Claude Fable 5.2，运行 `/model fable`。Haiku 很适合让子 agent 去做简单活儿。各套餐、各供应商可用的完整模型列表见 Model configuration。"
+    },
+    {
+      "en": "### Know what subagents cost",
+      "zh": "### 了解子 agent 的成本"
+    },
+    {
+      "en": "Claude delegates to subagents on its own:",
+      "zh": "Claude 会自行把任务委派给子 agent："
+    },
+    {
+      "en": "- Broad codebase searches go to the built-in Explore agent.",
+      "zh": "- 大范围的代码库搜索交给内置的 Explore agent。"
+    },
+    {
+      "en": "- Side tasks get forked while fork mode is on (the default).",
+      "zh": "- 开启 fork mode（默认开启）时，支线任务会被 fork 出去。"
+    },
+    {
+      "en": "- The subagents it starts run in the background by default, so your main conversation keeps moving.",
+      "zh": "- 它启动的子 agent 默认在后台运行，因此你的主对话可以继续推进。"
+    },
+    {
+      "en": "You rarely need to ask for any of this, but it helps to know what you’re getting and what it costs.\nSubagents pay off in these situations:",
+      "zh": "这些你几乎不需要主动要求，但知道自己得到了什么、代价是什么，还是有用的。\n子 agent 在以下场景中划得来："
+    },
+    {
+      "en": "- Running independent pieces of work at the same time, so the whole task finishes sooner",
+      "zh": "- 让相互独立的工作同时跑，整个任务更早完成"
+    },
+    {
+      "en": "- Keeping long output, like a full test run or a wide search, out of your main conversation, where it would otherwise ride along for the rest of the session",
+      "zh": "- 把冗长的输出（比如完整的测试运行结果或大范围搜索）挡在主对话之外，否则它们会在本次会话余下的时间里一直跟着你"
+    },
+    {
+      "en": "- Getting a reviewer that hasn’t seen how the code was written",
+      "zh": "- 得到一个没看过代码是怎么写出来的评审者"
+    },
+    {
+      "en": "- Giving a task fewer tools than the main session has, like a reviewer that can read but not edit",
+      "zh": "- 给某个任务比主会话更少的工具，比如一个只能读、不能改的评审者"
+    },
+    {
+      "en": "What they cost you is mostly tokens, since every subagent sends its own requests and they count against the same usage as your main conversation. Sometimes it’s time as well: a fresh subagent first has to gather context your conversation already had, so it can end up slower than doing the task where you are.\nAnd by default it’s the same model (or a smaller one) on the same task. You get parallelism or a fresh pair of eyes out of it, but not a smarter answer.\nTo spend less on them:",
+      "zh": "它们的代价主要是 token，因为每个子 agent 都发自己的请求，而这些请求和主对话计入同一份用量。有时还要付出时间：一个全新的子 agent 得先把你对话里已有的上下文重新收集一遍，所以最后可能比就地做完还慢。\n而且默认情况下，是同一个模型（或更小的模型）做同一件事。你换来的是并行，或者一双全新的眼睛，而不是更聪明的答案。\n想在它们身上少花点钱："
+    },
+    {
+      "en": "- Set model: haiku in a subagent’s definition if its work is simple, like collecting the files that import a module or checking links in the docs. That kind of job doesn’t need the bigger model, and Haiku costs a lot less per request.",
+      "zh": "- 如果子 agent 的活儿很简单，比如收集导入了某个模块的文件，或检查文档里的链接，就在它的定义里设 `model: haiku`。这类工作不需要更大的模型，而 Haiku 每次请求便宜得多。"
+    },
+    {
+      "en": "- Ask for short summaries back, so twenty results don’t fill your context anyway.",
+      "zh": "- 要求它返回简短摘要，免得二十条结果照样把你的上下文塞满。"
+    },
+    {
+      "en": "- Check /usage to see what share of your usage each subagent type takes, so you can tell which ones are earning their cost.",
+      "zh": "- 用 `/usage` 看看各类子 agent 各占你用量的多少，从而判断哪些值这个价。"
+    },
+    {
+      "en": "- Give a custom subagent in .claude/agents/ only tools: Read, Grep, Glob. Now it’s a reviewer that can’t edit anything, and that limit is enforced by Claude Code rather than requested in a prompt.",
+      "zh": "- 给 `.claude/agents/` 里的自定义子 agent 只配 `tools: Read, Grep, Glob`。这样它就是个改不了任何东西的评审者，而且这个限制由 Claude Code 强制执行，而不是靠在提示词里请求。"
+    },
+    {
+      "en": "That reviewer is one short file, .claude/agents/reviewer.md:\n.claude/agents/reviewer.md",
+      "zh": "这个评审者就是一个很短的文件，`.claude/agents/reviewer.md`：\n.claude/agents/reviewer.md"
+    },
+    {
+      "en": "---\nname: reviewer\ndescription: Reviews changed files against the spec they were built from. Use after implementing a feature, before opening the PR.\ntools: Read, Grep, Glob\n---\nYou're reviewing code you didn't write. Compare the changed files against the spec you're given,\ncheck that every requirement is implemented and the listed edge cases have tests,\nand report only the gaps that affect correctness. Skip style.",
+      "zh": "---\nname: reviewer\ndescription: Reviews changed files against the spec they were built from. Use after implementing a feature, before opening the PR.\ntools: Read, Grep, Glob\n---\nYou're reviewing code you didn't write. Compare the changed files against the spec you're given,\ncheck that every requirement is implemented and the listed edge cases have tests,\nand report only the gaps that affect correctness. Skip style."
+    },
+    {
+      "en": "Ask Claude to have the reviewer compare the rate limiter against SPEC.md and the gaps come back into your session, where Claude can fix them.",
+      "zh": "让 Claude 叫这个评审者拿限流器对照 SPEC.md 检查一遍，发现的缺口就会回到你的会话里，Claude 可以顺手修掉。"
+    },
+    {
+      "en": "### Keep cost and context down",
+      "zh": "### 压低成本与上下文占用"
+    },
+    {
+      "en": "With a 1M-token window on most current models and auto-compaction before it fills, you’ll rarely run out of context. You can still pay for context you don’t need, though. Every request sends the whole conversation, so a session that’s collected three unrelated tasks re-reads all three on every turn of the fourth. That’s discounted while the cache is warm and full price once it expires.\n/usage is the first place to look. On Pro, Max, Ultra, Team, and Enterprise it breaks your usage down by skill, subagent, plugin, and MCP server. It also flags patterns like long context or frequent cache misses once one of them passes 10% of your usage. From there, the usual fixes:",
+      "zh": "当前多数模型都有 1M token 的窗口，而且在填满之前会自动压缩，所以你很少会用光上下文。但你仍然可能为不需要的上下文付费。每次请求都会发送整段对话，所以一个攒了三件不相干任务的会话，在做第四件事的每一轮里都要把前三件重读一遍。缓存还热着的时候这部分有折扣，一旦过期就是全价。\n`/usage` 是第一个该看的地方。在 Pro、Max、Ultra、Team 和 Enterprise 上，它会按 skill、子 agent、插件和 MCP server 拆分你的用量。它还会标出一些模式，比如上下文过长或频繁缓存未命中——只要其中某一项超过你用量的 10%。接下来是常规的几招："
+    },
+    {
+      "en": "- /clear between unrelated tasks. It costs nothing, and it means the next task doesn’t keep paying for the previous one’s history. /clear oauth-migration names the session you’re leaving, so you can come back to it later.",
+      "zh": "- 在不相干的任务之间用 `/clear`。它不花钱，而且意味着下一个任务不必继续为上一个任务的历史付费。`/clear oauth-migration` 给你正在离开的会话起个名字，方便以后回来接着做。"
+    },
+    {
+      "en": "- /compact with a focus, like /compact keep the API changes and the test commands. On a long session /compact is itself a big request, since it reads the whole conversation to summarize it, and even more so once the cache has expired.",
+      "zh": "- 带重点地用 `/compact`，比如 `/compact keep the API changes and the test commands`。在长会话里，`/compact` 本身就是个大请求，因为它要读完整段对话才能做摘要；缓存过期之后更是如此。"
+    },
+    {
+      "en": "- Keep an eye on background work: a /loop, a goal’s check after every turn, and Claude’s own subagents all keep sending requests while you aren’t typing.",
+      "zh": "- 留意后台工作：`/loop`、每轮结束后对 goal 的检查，以及 Claude 自己启动的子 agent，都会在你没打字的时候持续发请求。"
+    },
+    {
+      "en": "The prompt cache lasts about an hour on a subscription and five minutes on an API key, cloud provider, or usage credits. Subagents get five minutes unless you change it.On the one-hour cache, a session past about 200K tokens that sits idle is compacted shortly before the cache expires, so after lunch you continue from a summary. If you don’t need the history at all, a fresh session still costs less.",
+      "zh": "提示词缓存在订阅套餐下大约维持一小时，在 API key、云服务商或用量额度（usage credits）下是五分钟。子 agent 除非你另行更改，否则都是五分钟。在一小时缓存的情况下，超过约 200K token 的会话如果闲置着，会在缓存即将过期前不久被压缩，所以午饭回来你是从一份摘要接着往下做。如果你压根不需要那段历史，开个新会话还是更省。"
+    },
+    {
+      "en": "## Steer the session",
+      "zh": "## 掌控会话"
+    },
+    {
+      "en": "Watch the first minute, press Esc the moment Claude drifts, and after two failed corrections run /clear and write a better prompt instead of a third.",
+      "zh": "盯住第一分钟，Claude 一跑偏就立刻按 Esc；纠正两次都没用，就运行 `/clear` 重写一条更好的提示词，而不是再纠正第三次。"
+    },
+    {
+      "en": "No amount of configuration replaces watching the first minute and stepping in when Claude heads somewhere you didn’t intend. There are only a few controls for that, and they’re worth knowing by heart:",
+      "zh": "再多的配置也替代不了盯住第一分钟、在 Claude 走向你没打算去的方向时及时介入。这方面的控制手段只有几个，值得记熟："
+    },
+    {
+      "en": "- Esc stops Claude mid-action and keeps everything up to that point, so you can redirect without losing work.",
+      "zh": "- Esc 会在动作中途叫停 Claude，并保留到那一刻为止的所有内容，让你能在不丢失工作的前提下重新指方向。"
+    },
+    {
+      "en": "- /rewind, or Esc twice on an empty prompt, opens the rewind menu, where you roll the code, the conversation, or both back to an earlier prompt. That makes it low-risk to try the bolder approach first and rewind if it doesn’t work out. The same menu can also summarize part of the conversation when it has gone stale.",
+      "zh": "- `/rewind`，或在空提示符下连按两次 Esc，会打开回退菜单，你可以把代码、对话，或两者一起回滚到 earlier 的某条提示词处。这样一来，先大胆试一把、不行再回退，风险就很低了。同一个菜单还能在对话的某部分已经过时时，把它摘要掉。"
+    },
+    {
+      "en": "- /clear starts over. If you’ve corrected the same thing twice and it’s still wrong, a third correction mostly adds to a conversation that already contains two failed attempts for Claude to keep re-reading. /clear plus one new prompt that folds in what you learned works better almost every time.",
+      "zh": "- /clear 是重新开始。如果同一件事你已经纠正了两次，它还是错的，那么第三次纠正基本上只是往对话里再堆一条——而这段对话里已经有两次失败的尝试，Claude 会反复重读它们。用 /clear，再加上一条把你已经学到的东西一并写进去的新提示词，几乎每次效果都更好。"
+    },
+    {
+      "en": "Checkpoints cover the files Claude edited with its own file tools in your main conversation, so a file that only a Bash command touched isn’t restored. They work alongside git rather than replacing it.",
+      "zh": "检查点覆盖的是 Claude 在主对话中用自己的文件工具编辑过的文件，所以只被某条 Bash 命令改动过的文件不会被还原。它是与 git 配合使用的，而不是取代 git。"
+    },
+    {
+      "en": "Two smaller ones: /btw answers a quick question without adding anything to the history. And for work that spans several days, /rename oauth-migration in the session names it, so that claude --resume oauth-migration from your shell picks it back up later, checkpoints included. claude --continue resumes the most recent one.",
+      "zh": "还有两个小功能：/btw 可以回答一个临时的小问题，不往历史记录里添加任何内容。对于要跨好几天的工作，在会话里执行 /rename oauth-migration 给它起个名字，之后在 shell 里用 claude --resume oauth-migration 就能把它接回来，检查点也一并保留。claude --continue 则恢复最近的那个会话。"
+    },
+    {
+      "en": "## Let Claude run without you",
+      "zh": "## 让 Claude 在你不在场时自己跑"
+    },
+    {
+      "en": "Before a run goes unattended, make sure it knows what done looks like, can check its own work, and can only touch what it should. Give it a cap on turns or spend, and have a person approve the result at the end.",
+      "zh": "在让一次运行无人值守之前，先确认它知道\"完成\"是什么样子、能自己检查工作成果，并且只能碰它该碰的东西。给它设一个轮次或花费的上限，最后让人来验收结果。"
+    },
+    {
+      "en": "Everything on this page matters a little more once you’re not around to catch mistakes. While you’re watching, Claude missing some piece of context isn’t a big deal: you notice within a message or two and tell it. In a run you started before going to bed, nobody tells it, and you find out the next morning that it spent the whole night building on the wrong assumption.\nBefore you leave a task running on its own, it’s worth going through these five questions with that specific task in mind:",
+      "zh": "一旦你不在旁边盯着、没法及时抓住错误，这一页上的每一条都会变得更重要一些。你在看着的时候，Claude 漏掉某块上下文不算什么大事：一两条消息之内你就会发现并告诉它。而在你睡前启动的那次运行里，没人会告诉它，第二天早上你才发现，它整晚都建立在一个错误的假设上。\n在把一个任务放手让它自己跑之前，值得针对这个具体任务过一遍下面五个问题："
+    },
+    {
+      "en": "- Does it know what done looks like? A goal condition, a spec file, or a failing test it has to turn green.",
+      "zh": "- 它知道\"完成\"是什么样子吗？一个目标条件、一份规格文件，或者一个必须由它变绿的失败测试。"
+    },
+    {
+      "en": "- Can it check its own work? The test suite, a Stop hook, some kind of review step.",
+      "zh": "- 它能检查自己的工作吗？测试套件、一个 Stop hook，或者某种审查环节。"
+    },
+    {
+      "en": "- What’s it allowed to touch? Permission rules, dontAsk, the sandbox, a worktree, the one branch it may push to.",
+      "zh": "- 它被允许碰哪些东西？权限规则、dontAsk、沙箱、一个 worktree、它唯一可以推送的那个分支。"
+    },
+    {
+      "en": "- What stops it? --max-turns, --max-budget-usd, a spend limit.",
+      "zh": "- 什么能让它停下来？--max-turns、--max-budget-usd、一个花费上限。"
+    },
+    {
+      "en": "- Where does the result go, and who signs off? A PR, a comment, or a summary, and then a person approving the merge, the deploy, or anything else you can’t take back.",
+      "zh": "- 结果交到哪里，由谁签字？一个 PR、一条评论或一份总结，然后由人来批准合并、部署，或任何其他无法撤回的操作。"
+    },
+    {
+      "en": "Once it’s going, Claude will carry a long task through on its own. The parts that stay with you are starting it, deciding what “done” means this time, and approving the merge at the end.",
+      "zh": "一旦跑起来，Claude 会自己把一个长任务做到底。留给你的部分是：启动它、决定这次的\"完成\"意味着什么，以及最后批准合并。"
+    },
+    {
+      "en": "### Run Claude from a script",
+      "zh": "### 从脚本里运行 Claude"
+    },
+    {
+      "en": "claude -p \"prompt\" runs once and exits, which is how Claude Code ends up in CI jobs, git hooks, and shell loops.\nIn a script you’ll almost always want a few more flags:",
+      "zh": "claude -p \"prompt\" 运行一次就退出，这也是 Claude Code 得以进入 CI 任务、git hook 和 shell 循环的方式。\n在脚本里，你几乎总会想再加上几个参数："
+    },
+    {
+      "en": "- --bare skips your hooks, skills, MCP servers, and CLAUDE.md files from the repo and your home directory. Set ANTHROPIC_API_KEY, pass an apiKeyHelper in the --settings file, or use your cloud provider’s credentials, because bare mode doesn’t use your claude.ai login.",
+      "zh": "- --bare 会跳过你的 hooks、skills、MCP 服务器，以及仓库和主目录里的 CLAUDE.md 文件。请设置 ANTHROPIC_API_KEY、在 --settings 文件里传入 apiKeyHelper，或者使用你云服务商的凭据，因为 bare 模式不会使用你的 claude.ai 登录态。"
+    },
+    {
+      "en": "- --append-system-prompt, --mcp-config, and --settings explicitly pass in what the run does need. Hooks you pass with --settings don’t run under --bare, so don’t use --bare for a run that needs them.",
+      "zh": "- --append-system-prompt、--mcp-config 和 --settings 用来显式传入这次运行确实需要的东西。通过 --settings 传入的 hooks 在 --bare 下不会执行，所以需要 hooks 的运行不要用 --bare。"
+    },
+    {
+      "en": "- --allowedTools pre-approves its tools, and --permission-mode dontAsk refuses most other calls that would have prompted.",
+      "zh": "- --allowedTools 预先批准它可用的工具，--permission-mode dontAsk 则会拒绝大多数本来会弹出询问的其他调用。"
+    },
+    {
+      "en": "- --output-format json gives you a single result object to parse, and stream-json with --verbose streams events as they happen.",
+      "zh": "- --output-format json 给你一个可供解析的单一结果对象；stream-json 配合 --verbose 则在事件发生时实时流式输出。"
+    },
+    {
+      "en": "Put together, that looks like this:",
+      "zh": "组合起来大概是这样："
+    },
+    {
+      "en": "for file in $(cat files.txt); do\nclaude --bare -p \"Migrate $file to the new logger API and commit. Reply OK or FAIL.\" \\\n--allowedTools \"Read,Edit,Bash(git add *),Bash(git commit *)\" \\\n--permission-mode dontAsk \\\n--max-turns 20\ndone",
+      "zh": "for file in $(cat files.txt); do\nclaude --bare -p \"Migrate $file to the new logger API and commit. Reply OK or FAIL.\" \\\n--allowedTools \"Read,Edit,Bash(git add *),Bash(git commit *)\" \\\n--permission-mode dontAsk \\\n--max-turns 20\ndone"
+    },
+    {
+      "en": "When a run finishes, Claude replies OK or FAIL, and a run that hits the turn limit exits with an error instead. Try it on three files first, see what goes wrong, fix the prompt, then run the rest.\nAuto mode works with -p too if you pass --permission-mode auto. In a non-interactive run, a classifier block denies that one action and Claude carries on, and repeated blocks don’t pause the run the way they do in a terminal. Read how the thresholds apply there before you rely on it.",
+      "zh": "一次运行结束时，Claude 会回复 OK 或 FAIL；而触及轮次上限的运行会以错误退出。先在三个文件上试一下，看看哪里出了问题，改好提示词，再跑剩下的。\n只要传入 --permission-mode auto，Auto 模式也能配合 -p 使用。在非交互式运行中，分类器拦截只会否掉那一个动作，Claude 会继续往下做；反复被拦截也不会像在终端里那样暂停整个运行。在依赖它之前，先读一读那些阈值在这种场景下是怎么生效的。"
+    },
+    {
+      "en": "### Start runs on a schedule or an event",
+      "zh": "### 按计划或按事件启动运行"
+    },
+    {
+      "en": "Once a run is going, Claude can handle the rest by itself. The one thing it can’t do is decide to start, so something has to: you, a timer, or an event like a failed CI check or a new PR.\nInside an open session that’s /loop, which repeats a prompt on an interval:",
+      "zh": "一旦运行开始，剩下的 Claude 都能自己搞定。它唯一做不到的是决定\"开始\"，所以总得有个东西来触发：你、一个定时器，或者某个事件，比如 CI 检查失败或一个新 PR。\n在一个已打开的会话里，这件事由 /loop 来做，它按固定间隔重复执行一条提示词："
+    },
+    {
+      "en": "/loop 15m check CI on this branch, and if it's red pull the failing job's log, fix it and push",
+      "zh": "/loop 15m check CI on this branch, and if it's red pull the failing job's log, fix it and push"
+    },
+    {
+      "en": "Each run is another turn in the same session, so don’t leave one going in a long conversation. For anything that should happen while your laptop is closed, /schedule sets up a cloud scheduled task that runs on a timer. It needs a claude.ai login rather than an API key. You can add a GitHub-event trigger by asking Claude, or an API trigger at claude.ai/code/routines.",
+      "zh": "每次运行都是同一个会话里的又一个轮次，所以别在一个很长的对话里让它一直跑下去。对于需要在你合上笔记本电脑时也照常发生的事情，/schedule 会创建一个按定时器运行的云端定时任务。它需要 claude.ai 登录态，而不是 API key。你可以直接让 Claude 帮你加一个 GitHub 事件触发器，或者到 claude.ai/code/routines 添加一个 API 触发器。"
+    },
+    {
+      "en": "Before you leave a cloud scheduled task running, protect main with a GitHub branch rule the task can’t bypass. And watch the first few runs of anything new before trusting it unattended.",
+      "zh": "在放手让一个云端定时任务跑起来之前，先用一条该任务无法绕过的 GitHub 分支规则保护 main。另外，任何新东西都先盯着看头几次运行，再放心交给它无人值守地跑。"
+    },
+    {
+      "en": "### Run sessions in parallel",
+      "zh": "### 并行运行多个会话"
+    },
+    {
+      "en": "When you have separate pieces of work going at once, give each its own checkout so the edits can’t collide. claude -w feature-auth starts a session in a new worktree, the desktop app runs several of these side by side, and cloud sessions run them in the cloud instead of on your machine.\nA worktree is a fresh checkout, which means gitignored files like .env aren’t there and dependencies aren’t installed. For the first, list the gitignored files you need in a .worktreeinclude at the repo root (same syntax as .gitignore) and Claude Code copies them into every worktree it creates:\n.worktreeinclude",
+      "zh": "当你同时有几块彼此独立的工作要做时，给每一块单独一份 checkout，这样改动就不会互相冲突。claude -w feature-auth 会在一个新的 worktree 里启动会话；桌面应用可以同时并排跑好几个这样的会话；云端会话则把它们放在云上跑，而不是你的机器上。\nworktree 是一份全新的 checkout，这意味着 .env 这类被 gitignore 的文件不在里面，依赖也没装。对于前者，在仓库根目录的 .worktreeinclude 里列出你需要的被 gitignore 的文件（语法与 .gitignore 相同），Claude Code 会把它们复制进它创建的每一个 worktree：\n.worktreeinclude"
+    },
+    {
+      "en": ".env\n.env.local\nconfig/dev-credentials.json",
+      "zh": ".env\n.env.local\nconfig/dev-credentials.json"
+    },
+    {
+      "en": "Keep it to small files: it copies rather than links, so node_modules in there would mean a full copy per worktree. For large directories there’s the worktree.symlinkDirectories setting, or keep the install command in CLAUDE.md so Claude runs it whenever it starts in a new checkout.\nYou rarely have to clean any of this up yourself:",
+      "zh": "只放小文件：它是复制而不是链接，所以把 node_modules 写进去就意味着每个 worktree 都要完整复制一份。对于大目录，可以用 worktree.symlinkDirectories 设置，或者把安装命令写在 CLAUDE.md 里，这样 Claude 每次在新的 checkout 里启动时都会执行它。\n这些基本上都不需要你亲自清理："
+    },
+    {
+      "en": "- When you exit an unnamed worktree session, Claude Code can remove a worktree it created with git if git status is clean and there are no new commits. Otherwise, or if you named the session with -n or /rename, Claude Code asks first.",
+      "zh": "- 当你退出一个未命名的 worktree 会话时，如果 git status 干净且没有新提交，Claude Code 可以直接删掉它用 git 创建的那个 worktree。否则，或者你用 -n 或 /rename 给会话起过名字，Claude Code 会先问你一声。"
+    },
+    {
+      "en": "- Subagent and background-session worktrees that get left behind can be removed automatically once they’re older than cleanupPeriodDays and hold no work.",
+      "zh": "- 遗留下来的 subagent 和后台会话 worktree，一旦存在时间超过 cleanupPeriodDays 且里面没有任何工作成果，就可以被自动删除。"
+    },
+    {
+      "en": "A claude -p --worktree run is one you clean up yourself, since it exits without asking. Remove those with git worktree remove <path>, and if git refuses because the worktree is locked, git worktree unlock <path> first.",
+      "zh": "claude -p --worktree 的运行则需要你自己清理，因为它退出时不会询问。用 git worktree remove <path> 删除它们；如果 git 因为 worktree 被锁定而拒绝，先执行 git worktree unlock <path>。"
+    },
+    {
+      "en": "For one big mechanical change across many files, /batch migrate every handler to the v2 response helpers splits the work into 5 to 30 units and shows you the plan. Once you approve it, each unit gets its own worktree and opens a PR or reports what happened. From your shell, claude agents (still a research preview) gives you one screen for everything running in the background on your machine.\nA second session is also the easiest independent reviewer you can get. One session writes the rate limiter, another reviews @src/middleware/rateLimiter.ts without having watched it being written, and you paste the findings back into the first. Same idea as /code-review, with you carrying the messages.",
+      "zh": "对于一次跨很多文件的大型机械式改动，/batch migrate every handler to the v2 response helpers 会把工作拆成 5 到 30 个单元，并把计划展示给你。你批准后，每个单元各自获得一个 worktree，然后开一个 PR 或汇报发生了什么。在 shell 里，claude agents（仍是研究预览版）给你一个统一的界面，查看本机后台正在运行的一切。\n第二个会话也是你能得到的最省事的独立评审者。一个会话写限流器，另一个在没有旁观写作过程的情况下评审 @src/middleware/rateLimiter.ts，然后你把发现的问题粘回第一个会话。思路和 /code-review 一样，只是由你来传递消息。"
+    },
+    {
+      "en": "## What you can stop doing",
+      "zh": "## 哪些事你可以不用再做了"
+    },
+    {
+      "en": "Every one of these was good advice when it was written. Most were workarounds for something the model couldn’t reliably do yet, and the models have since caught up. If a few are still habits, here’s why it’s safe to drop them.\nThe old adviceWhy it’s gone",
+      "zh": "下面每一条在写出来的时候都是好建议。其中大多数是为了绕开模型当时还做不好的事情，而模型后来已经跟上了。如果其中几条还留在你的习惯里，这里说说为什么可以放心丢掉它们。\n过去的建议为什么不再适用"
+    },
+    {
+      "en": "The context window is your main constraint, manage it aggressivelyMost current models have a 1M-token window and compaction happens on its own, so running out is rare. /clear between tasks is still worth doing, because a focused context gets you better answers and costs less.",
+      "zh": "上下文窗口是你的主要约束，要积极管理它当前多数模型都有 100 万 token 的窗口，而且压缩会自动发生，所以用完的情况很少见。任务之间用 /clear 仍然值得做，因为聚焦的上下文能给你更好的答案，成本也更低。"
+    },
+    {
+      "en": "Add IMPORTANT or ALL CAPS to instructions Claude keeps missingOlder models sometimes needed the emphasis. Current ones follow a plainly worded line, and piling on emphasis mostly makes Claude over-apply the rule. If it’s a rule that can’t bend, turn it into a hook or a deny rule. If the line is getting lost in a long file, the file needs to be shorter.",
+      "zh": "对 Claude 老是漏掉的指令加上 IMPORTANT 或全大写老一些的模型有时确实需要这种强调。现在的模型照着一条平实措辞的句子就能执行，而堆叠强调大多只会让 Claude 过度套用这条规则。如果这是一条不能通融的规则，就把它变成一个 hook 或一条 deny 规则。如果这句话在一个很长的文件里被淹没了，那说明这个文件该短一点。"
+    },
+    {
+      "en": "Use subagents to protect your context windowRunning out of context is rarely the problem anymore. Subagents are still great for parallel work, keeping noisy output out of your way, and independent review, but each of those costs extra tokens.",
+      "zh": "用 subagent 来保护你的上下文窗口上下文用完如今很少再是问题所在。subagent 在并行工作、把嘈杂输出挡在你视线之外、以及独立评审这几件事上依然很好用，但这几件事每一件都要额外消耗 token。"
+    },
+    {
+      "en": "Delegate to a subagent for a better answerHanding the same task to a subagent doesn’t make the answer any better. A fresh reviewer does help, because it hasn’t seen your reasoning, which is a different thing from delegating.",
+      "zh": "把任务交给子 Agent 就能得到更好的答案——并不会。把同一个任务丢给子 Agent，答案不会因此变好。换一个全新的审阅者确实有帮助，因为它没看过你的推理过程，但这和\"委派任务\"是两回事。"
+    },
+    {
+      "en": "think hard, think harder, be thorough in the promptEffort is the control for that. Those phrases are ordinary prompt text that nudges Claude within its effort setting rather than keywords that raise it. ultrathink still works: it asks for deeper reasoning on that single turn without touching your effort setting.",
+      "zh": "在提示词里写 think hard、think harder、be thorough——控制思考深度的是 effort（努力程度）设置。这些说法只是普通的提示文本，会在既定的 effort 档位内推动 Claude 多想一点，而不是能调高档位的关键词。ultrathink 仍然有效：它只在那一轮请求里要求更深入的推理，不会改动你的 effort 设置。"
+    },
+    {
+      "en": "Tell Claude to keep going, loop until done, don’t be lazyCurrent models usually carry on through an agreed task without being told, and lines like that are more likely to cause over-work than fix a stall. Giving Claude a check to pass is different, and still worth doing. If a run does stop short, say continue, and for runs nobody’s watching, /goal or a Stop hook enforces it.",
+      "zh": "让 Claude \"继续干\"\"循环到做完为止\"\"别偷懒\"——当前的模型通常不用你催就会把商定好的任务做完，这类话更容易导致过度加工，而不是解决卡住的问题。给 Claude 一个必须通过的检查项则是另一回事，仍然值得做。如果某次运行真的中途停了，就说 continue；对于没人盯着的运行，用 /goal 或 Stop hook 来强制执行。"
+    },
+    {
+      "en": "Describe your architecture and file layout in CLAUDE.mdClaude reads the repo itself. Only write down what isn’t in there.",
+      "zh": "在 CLAUDE.md 里描述你的架构和文件布局——Claude 自己会读仓库。只写仓库里没有的东西。"
+    },
+    {
+      "en": "If any other advice on this page ever starts to feel like busywork, that’s probably a sign it belongs in this table too.",
+      "zh": "如果本页上的其他建议开始让你觉得是在做无用功，那多半说明它也该进这张表了。"
+    },
+    {
+      "en": "## Related resources",
+      "zh": "## 相关资源"
+    },
+    {
+      "en": "- How Claude Code works: the loop, the tools, and what loads at startup",
+      "zh": "- Claude Code 的工作原理：循环、工具，以及启动时加载了什么"
+    },
+    {
+      "en": "- Explore the context window: what uses space in a session and when it loads",
+      "zh": "- 探索上下文窗口：一次会话中什么占用空间、何时加载"
+    },
+    {
+      "en": "- Extend Claude Code: the choice between skills, hooks, MCP, subagents, and plugins",
+      "zh": "- 扩展 Claude Code：在 skills、hooks、MCP、子 Agent 和插件之间如何选择"
+    },
+    {
+      "en": "- Choose a permission mode and Configure permissions",
+      "zh": "- 选择权限模式，以及配置权限"
+    },
+    {
+      "en": "- Manage costs effectively",
+      "zh": "- 有效管理成本"
+    },
+    {
+      "en": "- Run Claude Code programmatically and Automate work with cloud scheduled tasks",
+      "zh": "- 以编程方式运行 Claude Code，以及用云端定时任务自动化工作"
+    },
+    {
+      "en": "- For team leads and admins: Set up Claude Code for your organization",
+      "zh": "- 面向团队负责人和管理员：为你的组织配置 Claude Code"
+    }
+  ]
+}

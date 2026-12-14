@@ -1,0 +1,2389 @@
+{
+  "id": "dwarkesh-dario-amodei",
+  "title": "Dario Amodei (Anthropic CEO) - Scaling, Alignment, & AI Progress",
+  "author": "Dario Amodei × Dwarkesh Patel",
+  "org": "Anthropic / Dwarkesh Podcast",
+  "category": "Claude / Anthropic",
+  "type": "podcast",
+  "url": "https://www.dwarkesh.com/p/dario-amodei",
+  "wordCount": 21160,
+  "zhCharCount": 42995,
+  "audioFile": "/data/audio/dwarkesh-dario-amodei.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:14:17.919Z",
+  "summaryData": {
+    "title_zh": "Anthropic CEO 达里奥·阿莫迪：Scaling 为何有效，我们至今仍不知道",
+    "one_liner": "Scaling 是经验事实而非理论，对齐不会自动涌现。",
+    "summary": "这是 Dwarkesh Patel 在 2023 年 8 月对 Anthropic CEO Dario Amodei 的近两小时深访，也是理解「规模化假说」思想源头的一手材料。Amodei 坦承，scaling law 至今没有令人满意的理论解释——损失曲线可以精确到几位有效数字，堪比物理学，但具体能力何时涌现却像单日天气一样难以预测。他回溯 2014 至 2017 年在百度做语音识别的经历：新手的好运让他只做最朴素的实验，反复拧旋钮，从而看见了别人视而不见的普遍规律；Ilya Sutskever 那句「模型就是想学习」则成了他的开悟时刻。访谈中最反直觉的判断有两处：一是智能并非单一谱线，模型能用麦卡锡风格写十四行诗，却证不出简单定理，人类能力区间远比想象中宽;二是对齐与价值观不会随规模自动涌现，因为预测世界的任务里没有「应该做什么」对应的比特。他还谈及数据耗尽、损失函数被噪声淹没、机制可解释性作为「模型的神经科学」、Claude 是否有意识，以及他刻意保持低调的理由。",
+    "key_points": [
+      "Scaling 的可预测性只存在于统计平均量（损失、熵），精度可达数位有效数字；而算术、编程等具体能力的涌现时点极难预测，背后可能是概率从百万分之一缓慢爬升的连续过程。",
+      "对齐与价值观不保证随规模涌现：预训练学的是「世界会怎样」的事实，而「你应该看重什么」是自由变量，没有对应的比特可学。",
+      "智能不是一条窄谱线。模型在约束写作上可能已接近超人，却仍缺乏长任务纠错与持续执行能力；RL 将成为模型在真实世界行动的关键工具，并带来全部安全问题。",
+      "若 scaling 真的撞墙，Amodei 的首选解释是下一个 token 预测的损失函数出了问题——关键 token 太罕见，信号被高熵的表面内容淹没；其次是架构不对或数据耗尽，但他都不押注。"
+    ],
+    "quotes": [
+      "听着，模型就是想学习。你必须理解这一点。模型就是想学习。——Ilya Sutskever 对 Amodei 说的第一句话，被他形容为一句禅宗公案。",
+      "把自己的激励机制牢牢绑在人群的认可或欢呼上，会摧毁你的心智，某些情况下甚至会摧毁你的灵魂。"
+    ],
+    "tags": [
+      "Scaling Law",
+      "AI 对齐",
+      "机制可解释性",
+      "Anthropic"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "Dwarkesh Podcast",
+      "zh": "Dwarkesh 播客"
+    },
+    {
+      "en": "Dario Amodei (Anthropic CEO) — The hidden pattern behind every AI breakthrough",
+      "zh": "Dario Amodei（Anthropic CEO）——每一次 AI 突破背后的隐藏规律"
+    },
+    {
+      "en": "0:00",
+      "zh": "0:00"
+    },
+    {
+      "en": "Current time : 0:00 / Total time : -1:58:43",
+      "zh": "当前时间：0:00 / 总时长：-1:58:43"
+    },
+    {
+      "en": "-1:58:43",
+      "zh": "-1:58:43"
+    },
+    {
+      "en": "Audio playback is not supported on your browser. Please upgrade.",
+      "zh": "你的浏览器不支持音频播放，请升级浏览器。"
+    },
+    {
+      "en": "## Dario Amodei (Anthropic CEO) — The hidden pattern behind every AI breakthrough",
+      "zh": "## Dario Amodei（Anthropic CEO）——每一次 AI 突破背后的隐藏规律"
+    },
+    {
+      "en": "plus: bioterrorism, China, cyberattacks, scaling",
+      "zh": "另附话题：生物恐怖主义、中国、网络攻击、Scaling"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Aug 08, 2023",
+      "zh": "2023 年 8 月 8 日"
+    },
+    {
+      "en": "Here is my conversation with Dario Amodei, CEO of Anthropic.",
+      "zh": "以下是我与 Anthropic CEO Dario Amodei 的对谈。"
+    },
+    {
+      "en": "Dario is hilarious and has fascinating takes on what these models are doing, why they scale so well, and what it will take to align them.",
+      "zh": "Dario 非常风趣，对这些模型究竟在做什么、为什么 scaling 效果如此之好、以及要让它们对齐需要什么，都有极为精彩的见解。"
+    },
+    {
+      "en": "Watch on YouTube. Listen on Apple Podcasts, Spotify, or any other podcast platform. Read the full transcript here. Follow me on Twitter for updates on future episodes.",
+      "zh": "可在 YouTube 观看，在 Apple Podcasts、Spotify 或任何其他播客平台收听。完整文字稿见此处。关注我的 Twitter，获取后续节目的更新。"
+    },
+    {
+      "en": "## Timestamps",
+      "zh": "## 时间戳"
+    },
+    {
+      "en": "(00:00:00) - Introduction",
+      "zh": "(00:00:00) - 开场介绍"
+    },
+    {
+      "en": "(00:01:00) - Scaling",
+      "zh": "(00:01:00) - Scaling"
+    },
+    {
+      "en": "(00:15:46) - Language",
+      "zh": "(00:15:46) - 语言"
+    },
+    {
+      "en": "(00:22:58) - Economic Usefulness",
+      "zh": "(00:22:58) - 经济价值"
+    },
+    {
+      "en": "(00:38:05) - Bioterrorism",
+      "zh": "(00:38:05) - 生物恐怖主义"
+    },
+    {
+      "en": "(00:43:35) - Cybersecurity",
+      "zh": "(00:43:35) - 网络安全"
+    },
+    {
+      "en": "(00:47:19) - Alignment & mechanistic interpretability",
+      "zh": "(00:47:19) - 对齐与机制可解释性（mechanistic interpretability）"
+    },
+    {
+      "en": "(00:57:43) - Does alignment research require scale?",
+      "zh": "(00:57:43) - 对齐研究需要规模吗？"
+    },
+    {
+      "en": "(01:05:30) - Misuse vs misalignment",
+      "zh": "(01:05:30) - 滥用 vs. 失准"
+    },
+    {
+      "en": "(01:09:06) - What if AI goes well?",
+      "zh": "(01:09:06) - 如果 AI 发展顺利会怎样？"
+    },
+    {
+      "en": "(01:11:05) - China",
+      "zh": "(01:11:05) - 中国"
+    },
+    {
+      "en": "(01:15:11) - How to think about alignment",
+      "zh": "(01:15:11) - 该如何理解对齐"
+    },
+    {
+      "en": "(01:31:31) - Is modern security good enough?",
+      "zh": "(01:31:31) - 现有的安全措施够不够？"
+    },
+    {
+      "en": "(01:36:09) - Inefficiencies in training",
+      "zh": "(01:36:09) - 训练中的低效之处"
+    },
+    {
+      "en": "(01:45:53) - Anthropic’s Long Term Benefit Trust",
+      "zh": "(01:45:53) - Anthropic 的长期利益信托（Long Term Benefit Trust）"
+    },
+    {
+      "en": "(01:51:18) - Is Claude conscious?",
+      "zh": "(01:51:18) - Claude 有意识吗？"
+    },
+    {
+      "en": "(01:56:14) - Keeping a low profile",
+      "zh": "(01:56:14) - 保持低调"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 文字稿"
+    },
+    {
+      "en": "Dwarkesh Patel (00:00:49 - 00:00:58):",
+      "zh": "Dwarkesh Patel (00:00:49 - 00:00:58):"
+    },
+    {
+      "en": "Today I have the pleasure of speaking with Dario Amodei, the CEO of Anthropic, and I'm really excited about this one.",
+      "zh": "今天我很荣幸请到 Anthropic 的 CEO Dario Amodei，我对这期节目非常期待。"
+    },
+    {
+      "en": "Dario, thank you so much for coming on the podcast.",
+      "zh": "Dario，非常感谢你来上我的播客。"
+    },
+    {
+      "en": "Dario Amodei (00:00:59 - 00:01:00):",
+      "zh": "Dario Amodei (00:00:59 - 00:01:00):"
+    },
+    {
+      "en": "Thanks for having me.",
+      "zh": "谢谢你邀请我。"
+    },
+    {
+      "en": "### (00:01:00) - Scaling",
+      "zh": "### (00:01:00) - Scaling"
+    },
+    {
+      "en": "Dwarkesh Patel (00:01:00 - 00:01:19):",
+      "zh": "Dwarkesh Patel (00:01:00 - 00:01:19):"
+    },
+    {
+      "en": "First question. You have been one of the very few people who has seen scaling coming for years. As somebody who's seen it coming, what is fundamentally the explanation for why scaling works? Why is the universe organized such that if you throw big blobs of compute at a wide enough distribution of data, the thing becomes intelligent?",
+      "zh": "第一个问题。你是极少数早在多年前就预见到 scaling 会奏效的人之一。作为一个提前看到这一点的人，你觉得 scaling 之所以有效，根本原因是什么？为什么这个世界的构造恰好是：只要你把大量算力砸向足够广的数据分布，这东西就会变得智能？"
+    },
+    {
+      "en": "Dario Amodei (00:01:21 - 00:03:01):",
+      "zh": "Dario Amodei (00:01:21 - 00:03:01):"
+    },
+    {
+      "en": "I think the truth is that we still don't know. It's almost entirely an empirical fact. It's a fact that you could sense from the data and from a bunch of different places but we still don't have a satisfying explanation for it.",
+      "zh": "我觉得实话是，我们仍然不知道。这几乎完全是一个经验事实。你能从数据里、从很多不同的地方感觉到它，但我们至今没有一个令人满意的解释。"
+    },
+    {
+      "en": "If I were to try to make one and I'm just kind of waving my hands when I say this, there's these ideas in physics around long tail or power law of correlations or effects. When a bunch of stuff happens, when you have a bunch of features, you get a lot of the data in the early fat part of the distribution before the tails. For language, this would be things like — “Oh, I figured out there are parts of speech and nouns follow verbs.” And then there are these more and more subtle correlations.",
+      "zh": "如果非要我给出一个解释——我说这话时其实只是在比划手势——物理学里有一些关于长尾、关于相关性或效应的幂律的想法。当一堆事情发生、当你有一堆特征时，你会先在分布前段那个\"胖\"的部分拿到大量数据，然后才轮到尾部。对语言来说，这部分就是诸如\"哦，我发现语言里有词性，名词跟在动词后面\"这类东西。再往后，则是越来越微妙的相关性。"
+    },
+    {
+      "en": "So it kind of makes sense why every log or order of magnitude that you add, you capture more of the distribution. What's not clear at all is why does it scale so smoothly with parameters? Why does it scale so smoothly with the amount of data?",
+      "zh": "所以，每增加一个对数级、一个数量级，你就能覆盖到分布中更多的部分，这多少说得通。但完全说不清的是：为什么它随参数量的增长如此平滑？为什么它随数据量的增长也如此平滑？"
+    },
+    {
+      "en": "You can think up some explanations of why it's linear. The parameters are like a bucket, and the data is like water, and so size of the bucket is proportional to size of the water. But why does it lead to all this very smooth scaling? We still don't know. There's all these explanations. Our chief scientist, Jared Kaplan did some stuff on fractal manifold dimension that you can use to explain it.",
+      "zh": "你可以想出一些解释来说明为什么是线性的。参数就像一个桶，数据就像水，所以桶的大小和水的体量成正比。但为什么这会带来如此平滑的 scaling？我们还是不知道。有各种各样的解释。我们的首席科学家 Jared Kaplan 做过一些关于分形流形维数（fractal manifold dimension）的工作，可以用来解释这件事。"
+    },
+    {
+      "en": "So there's all kinds of ideas, but I feel like we just don't really know for sure.",
+      "zh": "所以想法五花八门，但我感觉我们其实并没有真正搞清楚。"
+    },
+    {
+      "en": "Dwarkesh Patel (00:03:01 - 00:03:29):",
+      "zh": "Dwarkesh Patel (00:03:01 - 00:03:29):"
+    },
+    {
+      "en": "And by the way, for the audience who is trying to follow along. By scaling, we're referring to the fact that you can very predictably see how if you go from Claude-1 to Claude-2 that the loss in terms of whether it can predict the next token scales very smoothly.",
+      "zh": "顺便为跟不上的听众解释一下。所谓 scaling，指的是这样一个事实：你可以非常有把握地预测，从 Claude-1 到 Claude-2，模型在预测下一个 token 上的损失会如何极其平滑地变化。"
+    },
+    {
+      "en": "Okay, so we don't know why it's happening, but can you at least predict empirically that here is the loss at which this ability will emerge, here is the place where this circuit will emerge? Is that at all predictable or are you just looking at the loss number?",
+      "zh": "好，那我们不知道它为什么会发生，但你至少能不能凭经验预测：损失降到某个值时，这项能力就会涌现；到了某个位置，这条回路（circuit）就会出现？这究竟可不可预测，还是说你只能盯着损失这个数字看？"
+    },
+    {
+      "en": "Dario Amodei (00:03:29 - 00:04:06):",
+      "zh": "Dario Amodei (00:03:29 - 00:04:06):"
+    },
+    {
+      "en": "That is much less predictable. What's predictable is this statistical average, this loss, this entropy. And it's super predictable. It's sometimes predictable even to several significant figures which you don't see outside of physics. You don't expect to see it in this messy empirical field. But specific abilities are actually very hard to predict. Back when I was working on GPT-2 and GPT-3, when does arithmetic come in place? When do models learn to code? Sometimes it's very abrupt.",
+      "zh": "那就难预测多了。可预测的是统计平均量，也就是损失、熵。而且它极其可预测，有时甚至能精确到好几位有效数字——这种精度你在物理学之外很少见到，你不会指望在这么一个杂乱的经验领域里看到它。但具体能力的出现其实非常难预测。当年我做 GPT-2 和 GPT-3 的时候，算术能力什么时候出现？模型什么时候学会写代码？有时候来得非常突然。"
+    },
+    {
+      "en": "It's like how you can predict statistical averages of the weather, but the weather on one particular day is very hard to predict.",
+      "zh": "就像你能预测天气的统计平均值，但某一天的具体天气却很难预测。"
+    },
+    {
+      "en": "Dwarkesh Patel (00:04:07 - 00:04:14):",
+      "zh": "Dwarkesh Patel (00:04:07 - 00:04:14):"
+    },
+    {
+      "en": "Dumb it down for me. I don't understand manifolds, but mechanistically, it doesn't know addition yet and suddenly now it knows addition. What has happened?",
+      "zh": "说得通俗一点。我不懂流形，但从机制上讲，它本来还不会加法，突然就会了。这中间发生了什么？"
+    },
+    {
+      "en": "Dario Amodei (00:04:15 - 00:04:56):",
+      "zh": "Dario Amodei (00:04:15 - 00:04:56):"
+    },
+    {
+      "en": "This is another question that we don't know the answer to. We're trying to answer this with things like mechanistic interpretability. You can think about these things like circuits snapping into place. Although there is some evidence that when you look at the models being able to add things, its chance of getting the right answer shoots up all of a sudden. But if you look at what's the probability of the right answer? You'll see it climb from like one in a million to one in 100,000 to one in a 1000 long before it actually gets the right answer. In many of these cases there's some continuous process going on behind the scenes. I don't understand it at all.",
+      "zh": "这又是一个我们不知道答案的问题。我们正试图用机制可解释性之类的手段来回答它。你可以把这些现象想象成一条条回路\"咔哒\"一下就位。不过也有一些证据表明：当你观察模型做加法时，它答对的概率确实是突然飙升的。但如果你看的是正确答案被赋予的概率，你会发现早在它真正答对之前很久，这个概率就已经从百万分之一爬到十万分之一，再爬到千分之一。在很多这类情形里，幕后都有某种连续的过程在进行。我完全没搞懂它。"
+    },
+    {
+      "en": "Dwarkesh Patel (00:04:57 - 00:05:03):",
+      "zh": "Dwarkesh Patel (00:04:57 - 00:05:03):"
+    },
+    {
+      "en": "Does that imply that the circuit or the process for doing addition was pre existing and it just got increased in salience?",
+      "zh": "这是不是意味着，做加法的那条回路或那套流程本来就存在，只是显著性被提高了？"
+    },
+    {
+      "en": "Dario Amodei (00:05:03 - 00:05:16):",
+      "zh": "Dario Amodei (00:05:03 - 00:05:16):"
+    },
+    {
+      "en": "I don't know if there's this circuit that's weak and getting stronger. I don't know if it's something that works, but not very well. I think we don't know and these are some of the questions we're trying to answer with mechanistic interpretability.",
+      "zh": "我不知道是不是有一条原本很弱、后来变强的回路。我也不知道是不是有个东西一直在起作用，只是效果不太好。我想我们并不知道，而这些正是我们试图用机制可解释性去回答的问题。"
+    },
+    {
+      "en": "Dwarkesh Patel (00:05:16 - 00:05:18):",
+      "zh": "Dwarkesh Patel (00:05:16 - 00:05:18):"
+    },
+    {
+      "en": "Are there abilities that won't emerge with scale?",
+      "zh": "有没有哪些能力是不会随着规模扩大而涌现的？"
+    },
+    {
+      "en": "Dario Amodei (00:05:18 - 00:06:00):",
+      "zh": "Dario Amodei (00:05:18 - 00:06:00):"
+    },
+    {
+      "en": "I definitely think that things like alignment and values are not guaranteed to emerge with scale. One way to think about it is you train the model and it's basically predicting the world, it's understanding the world. Its job is facts not values. It's trying to predict what comes next. But there's free variables here — What should you do? What should you think? What should you value? There aren't bits for that.",
+      "zh": "我确实认为，像对齐和价值观这类东西，并不保证会随规模涌现。一种理解方式是：你训练模型，它本质上是在预测世界、理解世界。它的任务是事实，而不是价值。它要预测接下来会发生什么。但这里存在自由变量——你应该做什么？你应该怎么想？你应该看重什么？这些没有对应的比特可供学习。"
+    },
+    {
+      "en": "There's just — if I started with this I should finish with this. If I started with this other thing I should finish with this other thing. And so I think that's not going to emerge.",
+      "zh": "有的只是：如果我从这里开始，我就该在这里结束；如果我从另一处开始，我就该在另一处结束。所以我认为那部分不会自己涌现出来。"
+    },
+    {
+      "en": "Dwarkesh Patel (00:06:02 - 00:06:12):",
+      "zh": "Dwarkesh Patel (00:06:02 - 00:06:12):"
+    },
+    {
+      "en": "If it turns out that scaling plateaus before we reach human level intelligence, looking back on it, what would be your explanation? What do you think is likely to be the case if that turns out to be the outcome?",
+      "zh": "如果结果是 scaling 在我们达到人类水平智能之前就进入了平台期，回过头看，你会怎么解释？假如真是这个结局，你觉得最可能的原因是什么？"
+    },
+    {
+      "en": "Dario Amodei (00:06:12 - 00:08:57):",
+      "zh": "Dario Amodei (00:06:12 - 00:08:57):"
+    },
+    {
+      "en": "I would distinguish some problem with the fundamental theory with some practical issue. One practical issue we could have is we could run out of data. For various reasons, I think that's not going to happen but if you look at it very naively we're not that far from running out of data. So it's like we just don't have the data to continue the scaling curves. Another way it could happen is we just use up all of the compute that was available and that wasn't enough and then progress is slow after that. I wouldn't bet on either of those things happening but they could.",
+      "zh": "我会把基础理论层面的问题和实际操作层面的问题区分开。一个现实层面的问题是数据可能用完。出于种种原因，我认为这不会发生，但如果你非常粗略地算一算，我们离数据耗尽其实并不远。也就是说，我们没有足够的数据把 scaling 曲线继续延伸下去。另一种可能是，我们把能拿到的算力全用光了，结果还不够，此后进展就慢下来了。这两种情况我都不会押注它们会发生，但它们确实有可能。"
+    },
+    {
+      "en": "From a fundamental perspective, I personally think it's very unlikely that the scaling laws will just stop. If they do, another reason could just be that we don't have quite the right architecture. If we tried to do it with an LSTM or an RNN the slope would be different. It still might be that we get there but there are some things that are just very hard to represent when you don't have the ability to attend far in the past that transformers have. If somehow we just hit a wall and it wasn’t about the architecture I'd be very surprised by that. We're already at the point where to me the things the models can't do don't seem to be different in kind from the things they can do.",
+      "zh": "从根本层面看，我个人认为 scaling law 就此停住的可能性非常小。如果真停了，另一个原因可能是我们的架构还不太对。如果我们用 LSTM 或 RNN 来做，斜率就会不一样。也许最终仍能到达目标，但有些东西在没有 transformer 那种远距离注意历史的能力时，就是很难表示。如果我们 somehow 撞上了一堵墙，而且跟架构无关，那我会非常惊讶。在我看来，我们已经到了这样一个阶段：模型做不到的事情，和它做得到的事情，似乎并不是本质上的不同。"
+    },
+    {
+      "en": "You could have made a case a few years ago that they can't reason, they can't program. You could have drawn boundaries and said maybe you'll hit a wall. I didn't think we would hit a wall, a few other people didn't think we would hit a wall, but it was a more plausible case then. It's a less plausible case now.",
+      "zh": "几年前你还可以说，它们不会推理，不会编程。你可以划出一些边界，说也许你会撞上一堵墙。我当时不认为我们会撞墙，另外也有几个人不这么认为，但那时候这个说法还更有道理一些。现在就没那么站得住脚了。"
+    },
+    {
+      "en": "It could happen. This stuff is crazy. We could hit a wall tomorrow. If that happens my explanation would be there's something wrong with the loss when you train on next word prediction.",
+      "zh": "这也可能发生。这些东西太疯狂了。我们明天就可能撞墙。如果真发生了，我的解释会是：用下一个词预测来训练时，损失函数出了问题。"
+    },
+    {
+      "en": "If you really want to learn to program at a really high level, it means you care about some tokens much more than others and they're rare enough that the loss function over focuses on the appearance, the things that are responsible for the most bits of entropy, and instead they don't focus on this stuff that's really essential. So you could have the signal drowned out in the noise. I don't think it's going to play out that way for a number of reasons. But if you told me — Yes, you trained your 2024 model. It was much bigger and it just wasn't any better, and you tried every architecture and didn't work, that's the explanation I would reach for.",
+      "zh": "如果你真想学会高水平的编程，那意味着你对某些 token 的重视程度要远高于其他 token，而它们又足够罕见，以至于损失函数过度关注表面上的东西——那些贡献了最多熵的部分——反而忽略了真正关键的内容。所以信号可能被噪声淹没。出于种种原因，我不认为事情会这样发展。但如果你告诉我——是的，你训练了 2024 年的模型，它大得多，可就是没有任何进步，你把各种架构都试了一遍也没用——那我会倾向于用这个解释。"
+    },
+    {
+      "en": "Dwarkesh Patel (00:08:58 - 00:09:02):",
+      "zh": "Dwarkesh Patel (00:08:58 - 00:09:02):"
+    },
+    {
+      "en": "Is there a candidate for another loss function? If you had to abandon next token prediction.",
+      "zh": "有没有别的损失函数的候选？假如你不得不放弃下一个 token 预测的话。"
+    },
+    {
+      "en": "Dario Amodei (00:09:02 - 00:09:31):",
+      "zh": "Dario Amodei (00:09:02 - 00:09:31):"
+    },
+    {
+      "en": "I think then you would have to go for some kind of RL. There's many different kinds. There's RL from immune feedback, there's RL against an objective, there's things like Constitutional AI. There's things like amplification and debate. These are kind of both alignment methods and ways of training models.",
+      "zh": "我觉得那你就得转向某种 RL（强化学习）了。RL 有很多种。有基于免疫反馈的 RL，有针对某个目标函数的 RL，还有 Constitutional AI 这类方法，以及 amplification（放大）和 debate（辩论）这类做法。这些既是对齐方法，也是训练模型的方式。"
+    },
+    {
+      "en": "You would have to try a bunch of things, but the focus would have to be on what do we actually care about the model doing? In a sense, we're a little bit lucky that predict the next word gets us all these other things we need. There's no guarantee.",
+      "zh": "你得尝试一大堆东西，但重点必须放在：我们究竟希望模型做到什么？从某种意义上说，我们有点幸运，预测下一个词就把我们需要的其他能力全都带出来了。但这并没有保证。"
+    },
+    {
+      "en": "Dwarkesh Patel (00:09:31 - 00:09:42):",
+      "zh": "Dwarkesh Patel (00:09:31 - 00:09:42):"
+    },
+    {
+      "en": "From your worldview it seems there's a multitude of different loss functions that it's just a matter of what can allow you to just throw a whole bunch of data at it. Next token prediction itself is not significant.",
+      "zh": "按你的世界观来看，似乎存在很多种不同的损失函数，问题只在于哪一种能让你把海量数据一股脑喂进去。下一个 token 预测本身并不特殊。"
+    },
+    {
+      "en": "Dario Amodei (00:09:42 - 00:10:01):",
+      "zh": "Dario Amodei (00:09:42 - 00:10:01):"
+    },
+    {
+      "en": "The thing with RL is you get slowed down a bit because you have to design how the loss function works by some method. The nice thing with the next token prediction is it's there for you. It's the easiest thing in the world. So I think it would slow you down if you couldn't scale in just that very simplest way.",
+      "zh": "RL 的问题在于，你会被拖慢一点，因为你得用某种方法去设计损失函数怎么运作。下一个 token 预测的好处是，它现成就在那儿，是世界上最简单的事。所以我认为，如果你不能用这种最简单的方式去做 scaling，进度就会慢下来。"
+    },
+    {
+      "en": "Dwarkesh Patel (00:10:01 - 00:10:06):",
+      "zh": "Dwarkesh Patel (00:10:01 - 00:10:06):"
+    },
+    {
+      "en": "You mentioned that data is likely not to be the constraint. Why do you think that is the case?",
+      "zh": "你提到数据很可能不是瓶颈。你为什么这么认为？"
+    },
+    {
+      "en": "Dario Amodei (00:10:06 - 00:10:22):",
+      "zh": "Dario Amodei (00:10:06 - 00:10:22):"
+    },
+    {
+      "en": "There's various possibilities here and for a number of reasons I shouldn't go into the details, but there's many sources of data in the world and there's many ways that you can also generate data. My guess is that this will not be a blocker.",
+      "zh": "这里有好几种可能性，出于一些原因我不方便讲细节，但世界上有很多数据来源，也有很多生成数据的办法。我猜这不会成为阻碍。"
+    },
+    {
+      "en": "Maybe it would be better if it was, but it won't be.",
+      "zh": "也许它成为阻碍反倒更好，但它不会。"
+    },
+    {
+      "en": "Dwarkesh Patel (00:10:23 - 00:10:24):",
+      "zh": "Dwarkesh Patel (00:10:23 - 00:10:24):"
+    },
+    {
+      "en": "Are you talking about multimodal?",
+      "zh": "你说的是多模态吗？"
+    },
+    {
+      "en": "Dario Amodei (00:10:25 - 00:10:26):",
+      "zh": "Dario Amodei (00:10:25 - 00:10:26):"
+    },
+    {
+      "en": "There’s just many different ways to do it.",
+      "zh": "只是有很多不同的做法而已。"
+    },
+    {
+      "en": "Dwarkesh Patel (00:10:26 - 00:10:33):",
+      "zh": "Dwarkesh Patel (00:10:26 - 00:10:33):"
+    },
+    {
+      "en": "How did you form your views on scaling? How far back can we go? And then you would be basically saying something similar to this.",
+      "zh": "你关于 scaling 的观点是怎么形成的？最早能追溯到什么时候，你就已经在说类似这样的话了？"
+    },
+    {
+      "en": "Dario Amodei (00:10:33 - 00:14:04):",
+      "zh": "Dario Amodei (00:10:33 - 00:14:04):"
+    },
+    {
+      "en": "This view that I have formed gradually from 2014 to 2017. My first experience with it was my first experience with AI. I saw some of the early stuff around AlexNet in 2012. I always had wanted to study intelligence but before I was just like, this doesn’t seem like it’s actually working. All the way back to 2005. I'd read Ray Kurzweil’s work. I'd read even some of Eliezer’s work on the early Internet back then. And I thought this stuff kind of looks far away. I look at the AI stuff of today and it’s not anywhere close.",
+      "zh": "这个观点是我从 2014 年到 2017 年逐渐形成的。我第一次接触到它，也是我第一次接触 AI。2012 年我看到了 AlexNet 前后的一些早期成果。我一直想研究智能，但在那之前我只是觉得，这东西好像根本没真的跑通。一直回溯到 2005 年，我读过 Ray Kurzweil 的著作，也读过 Eliezer 早年发在互联网上的一些文章。我当时觉得这些东西看起来还很遥远。看看当时的 AI，离目标差得远呢。"
+    },
+    {
+      "en": "But with AlexNet I was like, oh, this stuff is actually starting to work. So I joined Andrew Ng’s group at Baidu. I had been in a different field and this was my first experience with AI and it was a bit different from a lot of the academic style research that was going on elsewhere in the world.",
+      "zh": "但看到 AlexNet 之后我想，哦，这东西真的开始起作用了。于是我加入了吴恩达在百度的团队。我之前在另一个领域，这是我第一次接触 AI，而那里的做法跟当时世界上其他地方主流的学院派研究有点不一样。"
+    },
+    {
+      "en": "I kind of got lucky in that the task that was given to me and the other folks there. It was just to make the best speech recognition system that you can.",
+      "zh": "我算是运气好，因为交给我和那里其他同事的任务，就是尽你所能做出最好的语音识别系统。"
+    },
+    {
+      "en": "There was a lot of data available, there were a lot of GPUs available. It posed the problem in a way that was amenable to discovering that kind of scaling was a solution. That's very different from being a postdoc whose job is to come up with an idea that seems clever and new and makes your mark as someone who's invented something.",
+      "zh": "当时有大量数据可用，也有大量 GPU 可用。这个问题的设定方式，恰好有利于让人发现 scaling 就是解法。这跟做一个博士后完全不同——博士后的工作是提出一个看起来聪明、新颖的想法，以此确立自己作为发明者的名声。"
+    },
+    {
+      "en": "I just tried the simplest experiments. I was just fiddling with some dials. I was like, try adding more layers to the RNN, try training it for longer, what happens? How long does it take to overfit? What if I add new data and repeat it less times? And I just saw these very consistent patterns.",
+      "zh": "我就做最简单的实验，只是拧一拧几个旋钮。我想，试试给 RNN 多加几层，试试训练更久，会怎么样？多久会过拟合？如果我加入新数据、减少重复次数呢？然后我就看到了这些非常一致的规律。"
+    },
+    {
+      "en": "I didn't really know that this was unusual or that others weren't thinking in this way. This was almost like beginner's luck. It was my first experience with it and I didn't really think about it beyond speech recognition. I was just like, oh, I don't know anything about this field. There are zillions of things people do with machine learning. But I'm like, weird, this seems to be true in the speech recognition field.",
+      "zh": "我当时并不知道这有什么不寻常，也不知道别人不是这么想的。这几乎算是新手的好运。这是我第一次接触这个领域，除了语音识别我也没往别处想。我只是觉得，哦，我对这个领域一无所知，人们用机器学习做的事情多得数不清。但我觉得奇怪，这在语音识别领域好像确实成立。"
+    },
+    {
+      "en": "It was just before OpenAI started that I met Ilya, who you interviewed. One of the first things he said to me was — “Look. The models, they just want to learn. You have to understand this. The models, they just want to learn.” And it was a bit like a Zen Koan. I listened to this and I became enlightened.",
+      "zh": "就在 OpenAI 成立之前，我认识了 Ilya，你采访过他。他对我说的头几句话之一就是——\"听着，模型就是想学习。你必须理解这一点。模型就是想学习。\"这有点像禅宗的公案。我听了这话，然后就开悟了。"
+    },
+    {
+      "en": "And over the years, I would be the one who would formalize a lot of these things and kind of put them together, but what that told me was that the phenomenon that I'd seen wasn't just some random thing. It was broad. It was more general. The models just want to learn. You get the obstacles out of their way. You give them good data, you give them enough space to operate in, you don't do something stupid like condition them badly numerically, and they want to learn. They'll do it.",
+      "zh": "后来这些年，我成了那个把这些东西形式化、把它们串起来的人。但那句话告诉我的是：我看到的现象并不是什么偶然的个例，它是普遍的，是更一般的东西。模型就是想学习。你把挡路的障碍搬开，给它好的数据，给它足够的施展空间，别干蠢事——比如让它在数值上条件很差——它就想学，它就会学。"
+    },
+    {
+      "en": "Dwarkesh Patel (00:14:04 - 00:14:35):",
+      "zh": "Dwarkesh Patel (00:14:04 - 00:14:35):"
+    },
+    {
+      "en": "What I find really interesting about what you said is there were many people who were aware that these things are really good at speech recognition or at playing these constrained games. Very few extrapolated from there like you and Ilya did to something that is generally intelligent.",
+      "zh": "你说的这些里，我觉得特别有意思的一点是：很多人都知道这些模型在语音识别上、或者在玩那些受限的游戏上表现很好，但很少有人像你和 Ilya 那样，从这里外推到通用智能。"
+    },
+    {
+      "en": "What was different about the way you were thinking about it versus how others were thinking about it? What made you think it's getting better at speech in this consistent way, it will get better at everything in this consistent way.",
+      "zh": "你思考这个问题的方式跟别人有什么不同？是什么让你觉得，它在语音上以这种一致的方式变好，那它在所有事情上也会以这种一致的方式变好？"
+    },
+    {
+      "en": "Dario Amodei (00:14:35 - 00:15:46):",
+      "zh": "Dario Amodei (00:14:35 - 00:15:46):"
+    },
+    {
+      "en": "I genuinely don't know. At first when I saw it for speech, I assumed this was just true for speech or for this narrow class of models. I think it was just that over the period between 2014 and 2017, I tried it for a lot of things and saw the same thing over and over again. I watched the same being true with Dota. I watched the same being true with robotics. Many people thought that as a counterexample, but I just thought, well, it's hard to get data for robotics, but if we look within the data that we have, we see the same patterns.",
+      "zh": "我真的不知道。一开始我在语音上看到这个现象时，我以为这只对语音成立，或者只对这一小类模型成立。我想就是在 2014 到 2017 年那段时间里，我在很多事情上试过，一遍又一遍看到同样的结果。我在 Dota 上看到同样的规律，在机器人上也看到同样的规律。很多人把机器人当作反例，但我只是想，机器人的数据确实难搞，可在我们已有的数据范围内看，规律是一样的。"
+    },
+    {
+      "en": "I think people were very focused on solving the problem in front of them. It's very hard to explain why one person thinks one way and another person thinks a different way. People just see it through a different lens. They are looking vertically instead of horizontally. They're not thinking about the scaling, they're thinking about how do I solve my problem? And for robotics, there's not enough data. That can easily abstract to — scaling doesn't work because we don't have the data.",
+      "zh": "我觉得大家太专注于解决眼前的问题了。很难解释为什么一个人这样想，另一个人那样想。人就是通过不同的镜片去看世界。他们是在纵向看，而不是横向看。他们想的不是 scaling，而是\"我怎么解决我这个问题？\"而对机器人来说，数据不够。这就很容易被抽象成——scaling 不管用，因为我们没有数据。"
+    },
+    {
+      "en": "For some reason, and it may just have been random, I was obsessed with that particular direction.",
+      "zh": "不知为什么，也可能纯属偶然，我就是执着于那个特定的方向。"
+    },
+    {
+      "en": "### (00:15:46) - Language",
+      "zh": "### (00:15:46) - 语言"
+    },
+    {
+      "en": "Dwarkesh Patel (00:15:46 - 00:15:57):",
+      "zh": "Dwarkesh Patel (00:15:46 - 00:15:57):"
+    },
+    {
+      "en": "When did it become obvious to you that language is the means to just feed a bunch of data into these things? Or was it just you ran out of other things. Like robotics, there's not enough data. This other thing, there's not enough data.",
+      "zh": "你是什么时候明确意识到，语言就是往这些模型里灌入大量数据的途径？还是说你只是把别的选项都试完了——比如机器人，数据不够；另一样东西，数据也不够。"
+    },
+    {
+      "en": "Dario Amodei (00:15:57 - 00:17:38):",
+      "zh": "Dario Amodei (00:15:57 - 00:17:38):"
+    },
+    {
+      "en": "I think this whole idea of the next word prediction, that you could do self supervised learning, together with the idea that there's so much richness and structure there for predicting the next word. It might say two plus two equals and you have to know the answer is four. It might be telling the story about a character.",
+      "zh": "我觉得是\"下一个词预测\"这整套想法，也就是你可以做自监督学习，再加上另一个认识：为了预测下一个词，这里面蕴含着极其丰富的信息和结构。它可能给出\"二加二等于\"，而你必须知道答案是四。它可能在讲一个关于某个人物的故事。"
+    },
+    {
+      "en": "Basically, it's posing to the model the equivalent of these developmental tests that get posed to children. Mary walks into the room and puts an item in there and then Chuck walks into the room and removes the item and Mary doesn't see it. What does Mary think?",
+      "zh": "本质上，这相当于把那些用来测试儿童发育水平的题目摆到模型面前。玛丽走进房间，把一件东西放在里面，然后查克走进房间把东西拿走，而玛丽没有看到这一幕。那么玛丽会怎么想？"
+    },
+    {
+      "en": "To get this right in the service of predicting the next word the models are going to have to solve all these theory of mind problems, solve all these math problems. And so my thinking was just, well, you scale it up as much as you can. There's kind of no limit to it.",
+      "zh": "为了在预测下一个词这件事上答对，模型不得不解决所有这些心智理论问题、所有这些数学问题。所以我当时的想法很简单：那就尽可能把它做大呗。这条路似乎没有上限。"
+    },
+    {
+      "en": "And I think I kind of abstractly had that view but the thing that really solidified and convinced me was the work that Alec Radford did on GPT-1. Which was that not only could you get this language model that could predict things very well but you could also fine tune it. In those days, you needed to fine tune it to do all these other tasks.",
+      "zh": "我想我在抽象层面上早就有这个判断，但真正让它坐实、让我信服的，是 Alec Radford 在 GPT-1 上做的工作。也就是说，你不仅能得到一个预测能力很强的语言模型，还能对它做微调。在那个年代，要让它完成其他各种任务，都得靠微调。"
+    },
+    {
+      "en": "So I was like, wow, this isn't just some narrow thing where you get the language model right. It's sort of halfway to everywhere. You get the language model right and then with a little move in this direction, it can solve this logical dereference test or whatever. And with this other thing, it can solve translation or something. And then you're like, wow, I think there's really something to do. And of course, we can really scale it.",
+      "zh": "所以我当时就想，哇，这可不是\"把语言模型做好\"这么一件窄事。它有点像通往一切的中途站：你把语言模型做好，然后往这个方向稍微推一把，它就能解那道逻辑指代消解题之类的；往另一个方向推一把，它就能做翻译之类的事。于是你会觉得，哇，这里面真有东西可做。而且当然，我们真的可以把它规模化。"
+    },
+    {
+      "en": "Dwarkesh Patel (00:17:38 - 00:18:21):",
+      "zh": "Dwarkesh Patel (00:17:38 - 00:18:21)："
+    },
+    {
+      "en": "One thing that's confusing, or that would have been hard to see — If you told me in 2018 we'll have models in 2023, like Claude 2 that can write theorems in the style of Shakespeare, whatever theory you want, they can ace standardized test with open ended questions, just all kinds of really impressive things, I would have said — Oh, you have AGI. You clearly have something that is human level intelligence.",
+      "zh": "有件事让人困惑，或者说在当时很难预见——如果你在 2018 年告诉我，到 2023 年我们会有像 Claude 2 这样的模型，能用莎士比亚的风格写定理，随便你要什么理论都行，能在开放式问题的标准化考试里拿高分，各种令人惊叹的表现，我会说——哦，那你已经有 AGI 了。你显然已经拥有了某种人类水平的智能。"
+    },
+    {
+      "en": "While these things are impressive, it clearly seems we're not at human level, at least in the current generation and potentially for generations to come. What explains this discrepancy between super impressive performance in these benchmarks and the things you could describe versus general intelligence?",
+      "zh": "虽然这些表现很惊艳，但显然我们还没到人类水平，至少这一代模型没有，甚至未来几代可能也没有。基准测试上如此惊艳的表现、你能描述出的那些能力，与通用智能之间的这种落差，该怎么解释？"
+    },
+    {
+      "en": "Dario Amodei (00:18:21 - 00:21:47):",
+      "zh": "Dario Amodei (00:18:21 - 00:21:47)："
+    },
+    {
+      "en": "That was one area where actually I was not prescient and I was surprised as well.",
+      "zh": "这恰恰是我没有先见之明的一个地方，我自己也很意外。"
+    },
+    {
+      "en": "When I first looked at GPT-3 and the kind of things that we built in the early days at Anthropic, my general sense was that it seems like they've really grasped the essence of language. I'm not sure how much we need to scale them up. Maybe what's more needed from here is like RL and all the other stuff.",
+      "zh": "我最早看 GPT-3、以及我们在 Anthropic 早期做的那些东西时，总体感觉是：它们好像真的抓住了语言的本质。我不确定还需要把它们放大多少。也许接下来更需要的，是 RL 之类的其他东西。"
+    },
+    {
+      "en": "In 2020 I thought we can scale this a bunch more but I wonder if it's more efficient to scale it more or to start adding on these other objectives like RL. I thought maybe if you do as much RL as you've done pre training for a 2020 style model, that's the way to go.",
+      "zh": "2020 年时我想，我们还能再放大不少，但我怀疑，继续放大和开始加上 RL 这类其他目标，哪个更有效率。我当时觉得，也许对一个 2020 年式的模型，你做和预训练一样多的 RL，那才是正路。"
+    },
+    {
+      "en": "Scaling it up will keep working. But is that really the best path? And I don't know, it just keeps going. I thought it had understood a lot of the essence of language but then there's further to go.",
+      "zh": "继续放大会一直有效。但那真的是最好的路径吗？我也说不准，反正它就是一直往前走。我以为它已经理解了语言的很多本质，但后面还有很长的路。"
+    },
+    {
+      "en": "Stepping back from it. One of the reasons why I'm sort of very empiricist about AI, about safety, about organizations, is that you often get surprised. I feel like I've been right about some things but still with these theoretical pictures ahead, been wrong about most things. Being right about 10% of the stuff sets you head and shoulders above many people.",
+      "zh": "退一步看。我对 AI、对安全、对组织之所以特别偏经验主义，原因之一就是你常常会被现实打脸。我觉得自己在某些事情上判断对了，但即便事先有那些理论图景，大多数事情我还是判断错了。能在一成的事情上判断正确，就已经比很多人高出一大截了。"
+    },
+    {
+      "en": "If you look back to these diagrams that are like, here's the village idiot, here's Einstein. Here's the scale of intelligence. And the village idiot and Einstein are very close to each other.",
+      "zh": "回头看那些示意图：这边是村里的傻子，这边是爱因斯坦，这是智能的刻度尺。而村里的傻子和爱因斯坦彼此挨得非常近。"
+    },
+    {
+      "en": "Maybe that's still true in some abstract sense or something but it's not really what we're seeing, is it? We're seeing that it seems like the human range is pretty broad and we don't hit the human range in the same place or at the same time for different tasks.",
+      "zh": "也许在某种抽象意义上这仍然成立，但我们实际看到的并不是这样，对吧？我们看到的是，人类的智能区间似乎相当宽，而且在不同任务上，我们并不是在同一个位置、同一个时间点达到人类水平。"
+    },
+    {
+      "en": "Like, write a sonnet in the style of Cormac McCarthy. I'm not very creative, so I couldn't do that but that's a pretty high level human skill. And even the model is starting to get good at stuff like constrained writing like, write a page about X without using the letter E.",
+      "zh": "比如，用科马克·麦卡锡的风格写一首十四行诗。我没什么创造力，做不到，但那是相当高水平的人类技能。而且模型连约束写作这类事都开始做得不错了，比如\"写一页关于 X 的内容，但不能用字母 E\"。"
+    },
+    {
+      "en": "I think the models might be superhuman or close to superhuman at that. But when it comes to proving relatively simple mathematical theorems, they're just starting to do the beginning of it. They make really dumb mistakes sometimes and they really lack any kind of broad correcting your errors or doing some extended task.",
+      "zh": "我觉得模型在这类事上可能已经超人，或者接近超人。但要说到证明相对简单的数学定理，它们才刚刚起步。它们有时会犯非常蠢的错误，而且非常缺乏那种大范围纠错、或者持续执行一项长任务的能力。"
+    },
+    {
+      "en": "So it turns out that intelligence isn't a spectrum. There are a bunch of different areas of domain expertise. There are a bunch of different kinds of skills. Memory is different. It's all formed in the blob, it's not complicated. But to the extent it even is on the spectrum, the spectrum is also wide.",
+      "zh": "所以事实证明，智能并不是一条单一的谱线。它有一堆不同的专业领域，一堆不同类型的技能。记忆也不一样。这一切都在那团东西里形成，并不复杂。但即便它真在某条谱线上，这条谱线也很宽。"
+    },
+    {
+      "en": "If you asked me ten years ago, that's not what I would have expected at all, but I think that's very much the way it's turned out.",
+      "zh": "要是十年前你问我，我完全不会预期是这样，但我觉得事实很大程度上就是如此。"
+    },
+    {
+      "en": "Dwarkesh Patel (00:21:47 - 00:22:11):",
+      "zh": "Dwarkesh Patel (00:21:47 - 00:22:11)："
+    },
+    {
+      "en": "Oh, man. I have so many questions just as a follow up on that.",
+      "zh": "天哪。就这一点我就有好多后续问题。"
+    },
+    {
+      "en": "Do you expect that given the distribution of training that these models get from massive amounts of internet data versus what humans got from evolution, that the repertoire of skills that elicits will be just barely overlapping? Will it be like concentric circles? How do you think about that? Do those matter?",
+      "zh": "考虑到这些模型的训练分布来自海量互联网数据，而人类的来自演化，你觉得由此激发出的技能集合会不会只是勉强重叠？会不会像同心圆那样？你怎么看这件事？这些差异重要吗？"
+    },
+    {
+      "en": "Dario Amodei (00:22:11 - 00:22:58):",
+      "zh": "Dario Amodei (00:22:11 - 00:22:58)："
+    },
+    {
+      "en": "Clearly there's certainly a large amount of overlap because a lot of the things these models do have business applications and many of their business applications are doing things that are helping humans to be more effective at things. So the overlap is quite large.",
+      "zh": "显然重叠肯定很大，因为这些模型做的很多事情都有商业应用，而它们的很多商业应用就是在帮人类把事情做得更高效。所以重叠相当大。"
+    },
+    {
+      "en": "If you think of all the activity that humans put on the internet in text, that covers a lot of it, but it probably doesn't cover some things. Like the models learn a physical model of the world to some extent, but they certainly don't learn how to actually move around in the world. Again, maybe that's easy to fine tune.",
+      "zh": "如果你想想人类以文本形式放到互联网上的所有活动，那覆盖了很大一部分，但大概还是有些东西没覆盖到。比如模型在一定程度上学到了世界的物理模型，但它们肯定没学会如何在世界里真正移动。不过话说回来，也许这个微调一下就容易了。"
+    },
+    {
+      "en": "So there are some things that the models don't learn that humans do. And then the models also learn things that humans don’t, for example, to speak fluent Base 64. I don't know about you, but I never learned that.",
+      "zh": "所以有些东西是人类会、模型不会的。反过来，模型也学了一些人类不会的东西，比如流利地说 Base64。我不知道你怎么样，反正我从没学过。"
+    },
+    {
+      "en": "### (00:22:58) - Economic Usefulness",
+      "zh": "### (00:22:58) - 经济价值"
+    },
+    {
+      "en": "Dwarkesh Patel (00:22:58 - 00:23:13):",
+      "zh": "Dwarkesh Patel (00:22:58 - 00:23:13)："
+    },
+    {
+      "en": "How likely do you think it is that these models will be superhuman for many years at economically valuable tasks while they are still below humans in many other relevant tasks that prevents an intelligence explosion or something?",
+      "zh": "你觉得有多大可能，这些模型会在很多年里在有经济价值的任务上超越人类，同时在许多其他相关任务上仍不如人类，从而阻碍了智能爆炸之类的发生？"
+    },
+    {
+      "en": "Dario Amodei (00:23:13 - 00:24:17):",
+      "zh": "Dario Amodei (00:23:13 - 00:24:17)："
+    },
+    {
+      "en": "This kind of stuff is really hard to know so I'll give that caveat. You can kind of predict the basic scaling laws and then this more granular stuff, which we really want to know to know how this all is going to go, is much harder to know.",
+      "zh": "这类事情真的很难判断，先把这个前提说清楚。基本的 scaling law 你大致能预测，但这些更细颗粒度的东西——恰恰是我们最想知道、以便判断整件事会怎么发展的——就难判断得多。"
+    },
+    {
+      "en": "My guess would be the scaling laws are going to continue. Again, subject to — do people slow down for safety or for regulatory reasons? But let's just put all that aside and say we have the economic capability to keep scaling. If we did that, what would happen?",
+      "zh": "我的猜测是 scaling law 会继续成立。当然，还是要看那个前提：人们会不会因为安全或监管原因放慢速度？但我们先把这些都放一边，假设我们有足够的经济能力继续放大。如果真这么做，会发生什么？"
+    },
+    {
+      "en": "My view is we're going to keep getting better across the board and I don't see any area where the models are super, super weak or not starting to make progress. That used to be true of math and programming, but over the last six months the 2023 generation of models, compared to the 2022 generation, has started to learn that. There may be more subtle things we don't know. And so I kind of suspect, even if it isn't quite even, that the rising tide will lift all the boats.",
+      "zh": "我的看法是，我们会在各个方面持续变好，我看不出有哪个领域是模型特别特别弱、或者还没开始取得进展的。数学和编程过去确实是这样，但在过去六个月里，2023 年这一代模型相比 2022 年那一代，已经开始学会了。也许还有些更微妙的东西我们不知道。所以我倾向于认为，即便进展不那么均衡，水涨也会船高。"
+    },
+    {
+      "en": "Dwarkesh Patel (00:24:17 - 00:24:26):",
+      "zh": "Dwarkesh Patel (00:24:17 - 00:24:26)："
+    },
+    {
+      "en": "Does that include the thing you were mentioning earlier where if there's an extended task, it loses its train of thought or its ability to just execute a series of steps?",
+      "zh": "这也包括你前面提到的那种情况吗——遇到一项长任务，它就丢了思路，或者失去了按顺序执行一系列步骤的能力？"
+    },
+    {
+      "en": "Dario Amodei (00:24:26 - 00:25:38):",
+      "zh": "Dario Amodei (00:24:26 - 00:25:38)："
+    },
+    {
+      "en": "That's going to depend on things like RL training to have the model do longer horizon tasks. I don't expect that to require a substantial amount of additional compute. I think that was probably an artifact of thinking about RL in the wrong way and underestimating how much the model had learned on its own.",
+      "zh": "那要看 RL 训练之类的东西，让模型去做时间跨度更长的任务。我不认为这需要额外投入大量算力。我觉得那多半是因为我们过去思考 RL 的方式不对，低估了模型自己已经学到的东西。"
+    },
+    {
+      "en": "In terms of are we going to be superhuman in some areas and not others? I think it's complicated. I could imagine that we won't be superhuman in some areas because they involve embodiment in the physical world. And then what happens? Do the AIs help us train faster AIs? And those faster AIs wrap around and solve that? Do you not need the physical world? It depends what you mean. Are we worried about an alignment disaster? Are we worried about misuse, like making weapons of mass destruction? Are we worried about AI taking over research from humans? Are we worried about it reaching some threshold of economic productivity where it can do what the average human does? I think these different thresholds have different answers, although I suspect they will all come within a few years.",
+      "zh": "至于我们会不会在某些领域超越人类、在另一些领域却做不到？我觉得这事挺复杂。我能想象有些领域我们达不到超人水平，因为它们涉及在物理世界中的具身操作。那接下来会发生什么？AI 会不会帮我们训练出更快的 AI？那些更快的 AI 再回过头来解决这个问题？还是说根本不需要物理世界？这取决于你指的是什么。我们担心的是对齐灾难？是滥用，比如制造大规模杀伤性武器？是 AI 从人类手里接管研究工作？还是它达到某个经济生产力的门槛，能干普通人干的活？我认为这几个不同的门槛有各自不同的答案，尽管我猜它们都会在几年之内到来。"
+    },
+    {
+      "en": "Dwarkesh Patel (00:25:38 - 00:25:47):",
+      "zh": "Dwarkesh Patel (00:25:38 - 00:25:47):"
+    },
+    {
+      "en": "Let me ask about those thresholds. If Claude was an employee at Anthropic, what salary would it be worth? Is it meaningfully speeding up AI progress?",
+      "zh": "我想问问这些门槛。如果 Claude 是 Anthropic 的一名员工，它值多少薪水？它有没有实质性地加快 AI 的进展？"
+    },
+    {
+      "en": "Dario Amodei (00:25:47 - 00:26:42):",
+      "zh": "Dario Amodei (00:25:47 - 00:26:42):"
+    },
+    {
+      "en": "It feels to me like an intern in most areas, but then some specific areas where it's better than that.",
+      "zh": "在我看来，它在大多数领域像个实习生，但在某些特定领域要比实习生强。"
+    },
+    {
+      "en": "One thing that makes the comparison hard is that the form factor is not the same as a human. If you were to behave like one of these chat bots, I guess we could have this conversation, but they're more designed to answer single or a few questions. They don't have the concept of having a long life of prior experience.  We're talking here about things that I've experienced in the past and chat bots don't have that.",
+      "zh": "有一点让这个比较很难做：它的形态跟人不一样。如果你表现得像这些聊天机器人一样，我想我们也能进行这场对话，但它们的设计更多是回答一个或几个问题。它们没有\"拥有一段漫长人生、积累了过往经验\"这个概念。我们这里聊的是我过去经历过的事情，而聊天机器人没有这些。"
+    },
+    {
+      "en": "There's all kinds of stuff missing and so it's hard to make a comparison. They feel like interns in some areas and then they have areas where they spike and are really savants, where they may be better than anyone here.",
+      "zh": "缺的东西五花八门，所以很难做比较。它们在某些领域感觉像实习生，而在另一些领域会突然拔尖，堪称奇才，可能比在座的任何人都强。"
+    },
+    {
+      "en": "Dwarkesh Patel (00:26:42 - 00:27:01):",
+      "zh": "Dwarkesh Patel (00:26:42 - 00:27:01):"
+    },
+    {
+      "en": "But does the overall picture of something like an intelligence explosion make sense to you? My former guest, Carl Shulman, has this very detailed model of an intelligence explosion. As somebody who would actually see that happening, does that make sense to you? As they go from interns to entry level software engineers. Those entry level software engineers increase your productivity…",
+      "zh": "但\"智能爆炸\"这样的整体图景，在你看来成立吗？我之前请过的嘉宾 Carl Shulman 有一个非常细致的智能爆炸模型。作为一个真正会亲眼看到这件事发生的人，你觉得那个模型说得通吗？就是它们从实习生变成初级软件工程师，而这些初级软件工程师又提升了你们的生产力……"
+    },
+    {
+      "en": "Dario Amodei (00:27:01 - 00:27:49):",
+      "zh": "Dario Amodei (00:27:01 - 00:27:49):"
+    },
+    {
+      "en": "I think the idea that as AI systems become more productive, first they speed up the productivity of humans, then they equal the productivity of humans, and then in some meaningful sense are the main contributor to scientific progress that happens at some point. That basic logic seems likely to me although I have a suspicion that when we actually go into the details, it's going to be weird and different than we expect. That in all the detailed models, we're thinking about the wrong things or we're right about one thing, and then are wrong about ten other things. I think we might end up in a weirder world than we expect.",
+      "zh": "我觉得这个想法——随着 AI 系统的生产力提高，先是加速人类的生产力，然后与人类持平，再然后在某种实质意义上成为科学进步的主要贡献者，这在某个时点会发生——这套基本逻辑在我看来很可能成立。不过我有个预感：真到了细节层面，情况会很古怪，跟我们预期的不一样。所有那些精细的模型里，要么我们想错了方向，要么我们一件事想对了、另外十件事想错了。我觉得我们最终可能会进入一个比预期更怪异的世界。"
+    },
+    {
+      "en": "Dwarkesh Patel (00:27:49 - 00:27:56):",
+      "zh": "Dwarkesh Patel (00:27:49 - 00:27:56):"
+    },
+    {
+      "en": "When you add all this together, what does your estimate of when we get something kind of human level look like?",
+      "zh": "把这些都加起来，你估计我们什么时候能得到某种人类水平的东西？"
+    },
+    {
+      "en": "Dario Amodei (00:27:56 - 00:29:32):",
+      "zh": "Dario Amodei (00:27:56 - 00:29:32):"
+    },
+    {
+      "en": "It depends on the thresholds. In terms of someone looks at the model and even if you talk to it for an hour or so, it's basically like a generally well educated human, that could be not very far away at all. I think that could happen in two or three years.",
+      "zh": "这取决于门槛怎么定。如果说的是有人看着这个模型，哪怕跟它聊上一个小时左右，感觉基本上就是个受过良好教育的普通人——那可能一点都不遥远。我觉得两三年内就可能发生。"
+    },
+    {
+      "en": "The main thing that would stop it would be if we hit certain safety thresholds and stuff like that. So if a company or the industry decides to slow down or we're able to get the government to institute restrictions that moderate the rate of progress for safety reasons, that would be the main reason it wouldn't happen. But if you just look at the logistical and economic ability to scale, we're not very far at all from that.",
+      "zh": "真正会拦住它的，主要是我们触碰到某些安全阈值之类的情况。所以如果某家公司或者整个行业决定放慢速度，或者我们能推动政府出于安全考虑出台限制、给进展速度降降温，那才是它不发生的主要原因。但如果只看规模扩张在后勤和经济上的可行性，我们离那一步已经非常近了。"
+    },
+    {
+      "en": "Now that may not be the threshold where the models are existentially dangerous. In fact, I suspect it's not quite there yet. It may not be the threshold where the models can take over most AI research. It may not be the threshold where the models seriously change how the economy works.",
+      "zh": "但这未必就是模型带来生存性危险的那个门槛。事实上我怀疑那时候还没到。它未必是模型能接管大部分 AI 研究的门槛，也未必是模型会严重改变经济运行方式的门槛。"
+    },
+    {
+      "en": "I think it gets a little murky after that and all of those thresholds may happen at various times after that. But in terms of the base technical capability of — it kind of sounds like a reasonably generally educated human across the board. I think that could be quite close.",
+      "zh": "我觉得再往后就有点模糊了，那几个门槛可能会在此之后的不同时间点陆续到来。但就基础技术能力而言——各方面听起来都像个受过还算不错的通识教育的人——我觉得这可能相当近了。"
+    },
+    {
+      "en": "Dwarkesh Patel (00:29:32 - 00:29:43):",
+      "zh": "Dwarkesh Patel (00:29:32 - 00:29:43):"
+    },
+    {
+      "en": "Why would it be the case that it could pass a Turing Test for an educated person but not be able to contribute or substitute for human involvement in the economy?",
+      "zh": "为什么会出现这种情况：它能通过针对受过教育者的图灵测试，却没法在经济活动中做出贡献、或者替代人类的参与？"
+    },
+    {
+      "en": "Dario Amodei (00:29:43 - 00:32:15):",
+      "zh": "Dario Amodei (00:29:43 - 00:32:15):"
+    },
+    {
+      "en": "A couple of reasons. One is just that the threshold of skill isn't high enough, comparative advantage. It doesn't matter that I have someone who's better than the average human at every task. What I really need for AI research is to find something that is strong enough to substantially accelerate the labor of the thousand experts who are best at it. We might reach a point where the comparative advantage of these systems is not great.",
+      "zh": "有几个原因。一是技能门槛还不够高，也就是比较优势的问题。我有一个在每项任务上都比普通人强的人，这并不重要。做 AI 研究真正需要的，是找到足够强的东西，能大幅加速那一千位最顶尖专家的劳动。我们可能会走到某一步，发现这些系统的比较优势并不大。"
+    },
+    {
+      "en": "Another thing that could be the case is that there are these mysterious frictions that don't show up in naive economic models but you see it whenever you go to a customer or something. You're like — “Hey, I have this cool chat bot.” In principle, it can do everything that your customer service bot does or this part of your company does, but the actual friction of how do we slot it in? How do we make it work? That includes both just the question of how it works in a human sense within the company, how things happen in the economy and overcome frictions, and also just, what is the workflow? How do you actually interact with it?",
+      "zh": "另一种可能是存在某些说不清道不明的摩擦，它们在朴素的经济模型里根本不出现，但你一去见客户之类的场合就会碰到。你会说——\"嘿，我有个很酷的聊天机器人。\"原则上，你的客服机器人干的活、或者你公司某个部门干的活，它都能干。但实际的摩擦在于：我们怎么把它嵌进去？怎么让它跑起来？这里既包括它在公司内部、在人的层面上怎么运作，经济中的事情怎么推进、怎么克服摩擦，也包括工作流到底是什么样的？你到底怎么跟它交互？"
+    },
+    {
+      "en": "It's very different to say, here's a chat bot that looks like it's doing this task or helping the human to do some task as it is to say, okay, this thing is deployed and 100,000 people are using it.",
+      "zh": "说\"这儿有个聊天机器人，看起来能干这项任务、或者能帮人干点活\"，跟说\"好，这东西已经部署上线，十万人在用\"，完全是两回事。"
+    },
+    {
+      "en": "Right now lots of folks are rushing to deploy these systems but in many cases, they're not using them anywhere close to the most efficient way that they could. Not because they're not smart, but because it takes time to work these things out. And so I think when things are changing this fast, there are going to be all of these frictions.",
+      "zh": "现在很多人都在抢着部署这些系统，但很多情况下，他们的用法离最高效的方式差得远。不是因为他们不聪明，而是把这些事理顺需要时间。所以我觉得，当变化这么快的时候，各种摩擦都会冒出来。"
+    },
+    {
+      "en": "These are messy realities that don't quite get captured in the model. I don't think it changes the basic picture. I don't think it changes the idea that we're building up this snowball of, the models help the models get better and can accelerate what the humans do. And eventually it's mostly the models doing the work.",
+      "zh": "这些是模型没能完全刻画的一团乱麻的现实。我不认为这会改变基本图景，也不认为它会改变这样一个判断：我们正在滚起一个雪球——模型帮助模型变得更好，并能加速人类的工作，最终大部分活儿都是模型在干。"
+    },
+    {
+      "en": "You zoom out far enough that's happening. But I'm skeptical of any kind of precise mathematical or exponential prediction of how it's going to be. I think it's all going to be a mess. But what we know is it's on a metaphorical exponential, and it's going to happen fast.",
+      "zh": "把时间尺度拉得足够长，这件事就是在发生。但任何关于它会如何演进的精确数学预测或指数预测，我都持怀疑态度。我觉得整个过程会是一团乱。但我们知道的是，它处在一种比喻意义上的指数曲线上，而且会来得很快。"
+    },
+    {
+      "en": "Dwarkesh Patel (00:32:15  - 00:32:54):",
+      "zh": "Dwarkesh Patel (00:32:15  - 00:32:54):"
+    },
+    {
+      "en": "How do those different exponentials which we've been talking about net out?",
+      "zh": "我们一直在聊的那几条不同的指数曲线，叠加起来净效果是什么？"
+    },
+    {
+      "en": "One was the scaling laws themselves are power laws with decaying marginal loss parameter or something. The other exponential you talked about is, these things can get involved in the process of AI research itself, speeding it up.",
+      "zh": "一条是 scaling law 本身，它是幂律，边际损失改善的参数在衰减之类的。你说的另一条指数是，这些东西能参与到 AI 研究本身的过程中，把它加速。"
+    },
+    {
+      "en": "Those two are sort of opposing exponentials. Does it net out to be superlinear or sublinear? And also you mentioned that the distribution of intelligence might just be broader. After we get to this point in two to three years, what does that look like?",
+      "zh": "这两条算是方向相反的指数。净结果是超线性还是次线性？另外你还提到，智能的分布可能只是变得更宽。等两三年后我们到了那个点，会是什么样子？"
+    },
+    {
+      "en": "Dario Amodei (00:32:54 - 00:34:23):",
+      "zh": "Dario Amodei (00:32:54 - 00:34:23):"
+    },
+    {
+      "en": "I think it's very unclear. We're already at the point where if you look at the loss, the scaling laws are starting to bend. We've seen that in published model cards offered by multiple companies. So that's not a secret at all.",
+      "zh": "我觉得很不清楚。我们已经到了这样一个阶段：如果看 loss，scaling law 开始弯折了。我们在多家公司公开发布的 model card 里都看到了这一点，所以这完全不是什么秘密。"
+    },
+    {
+      "en": "But as they start to bend, each little bit of entropy of accurate prediction becomes more important. Maybe these last little bits of entropy are the difference between a physics paper as Einstein would have written it as opposed to some other physicist.",
+      "zh": "但随着曲线开始弯折，每减少一点点准确预测所需的熵，都变得更重要。也许最后这几点熵的差别，就是一篇物理论文出自爱因斯坦之手、还是出自别的物理学家之手的差别。"
+    },
+    {
+      "en": "It's hard to assess significance from this. It certainly looks like in terms of practical performance, the metrics keep going up relatively linearly, although they're always unpredictable. It's hard to see that.",
+      "zh": "很难据此判断意义有多大。至少从实际表现来看，各项指标确实还在相对线性地往上走，尽管它们总是难以预测。这点很难看清。"
+    },
+    {
+      "en": "And then the thing that I think is driving the most acceleration is just more and more money is going into the field. People are seeing that there's just a huge amount of economic value and so I expect the price, the amount of money spent on the largest models, to go up by like a factor of 100 or something. And for that to then be concatenated with the chips are getting faster, the algorithms are getting better because there's so many people working on this now.",
+      "zh": "而我认为带来最大加速的因素，其实就是越来越多的钱涌入这个领域。大家看到这里有巨大的经济价值，所以我预计最大的那些模型的花费——也就是价格——会涨上大约 100 倍之类的。然后再叠加芯片越来越快、算法越来越好，因为现在有这么多人在做这件事。"
+    },
+    {
+      "en": "Again, I'm not making a normative statement here. This is what should happen. I'm not even saying this necessarily will happen because there's important safety and government questions here which we're very actively working on. I'm just saying, left to itself, this is what the economy is going to do.",
+      "zh": "再说一次，我不是在做规范性判断，不是说事情\"应该\"这样发展。我甚至也不是说这一定会发生，因为这里涉及重要的安全和政府层面的问题，我们正在非常积极地推进这些工作。我只是说，如果任其自然发展，经济就会走向这个方向。"
+    },
+    {
+      "en": "Dwarkesh Patel (00:34:23 - 00:34:42):",
+      "zh": "Dwarkesh Patel (00:34:23 - 00:34:42):"
+    },
+    {
+      "en": "We'll get to those questions in a second. But how do you think about the contribution of Anthropic to that increase in the scope of this industry. There's an argument you can make that, with that investment, we can work on safety stuff at Anthropic, another that says you're raising the salience of this field in general.",
+      "zh": "这些问题我们稍后再谈。但你怎么看 Anthropic 对这个行业规模扩张的贡献？有一种说法是，有了这笔投资，我们才能在 Anthropic 做安全方面的工作；另一种说法是，你们整体上提高了这个领域的关注度。"
+    },
+    {
+      "en": "Dario Amodei (00:34:42 - 00:35:34):",
+      "zh": "Dario Amodei (00:34:42 - 00:35:34):"
+    },
+    {
+      "en": "It's all costs and benefits. The costs are not zero. A mature way to think about these things is not to deny that there are any costs, but to think about what the costs are and what the benefits are. I think we've been relatively responsible in the sense that we didn't cause the big acceleration that happened late last year and at the beginning of this year. We weren't the ones who did that.",
+      "zh": "这都是成本与收益的权衡。成本不是零。看待这类问题的成熟方式，不是否认存在任何成本，而是想清楚成本是什么、收益是什么。我觉得我们算是相对负责的，因为去年年底到今年年初那波大加速不是我们引发的，不是我们干的。"
+    },
+    {
+      "en": "And honestly, if you look at the reaction of Google, that might be ten times more important than anything else. And then once it had happened, once the ecosystem had changed, then we did a lot of things to stay on the frontier.",
+      "zh": "说实话，如果你看看 Google 的反应，那件事的重要性可能是其他所有事情的十倍。而在那之后，在生态已经改变之后，我们确实做了很多事来保持在前沿。"
+    },
+    {
+      "en": "It's like any other question. You're trying to do the things that have the lowest costs and the biggest benefits and that causes you to have different strategies at different times.",
+      "zh": "这跟其他任何问题一样。你要努力去做那些成本最低、收益最大的事，而这会让你在不同时期采取不同的策略。"
+    },
+    {
+      "en": "Dwarkesh Patel (00:35:34 - 00:36:02):",
+      "zh": "Dwarkesh Patel (00:35:34 - 00:36:02):"
+    },
+    {
+      "en": "One question I had for you while we were talking about the intelligence stuff was, as a scientist yourself, what do you make of the fact that these things have basically the entire corpus of human knowledge memorized and they haven't been able to make a single new connection that has led to a discovery?",
+      "zh": "刚才聊智能的时候我有个问题想问你：作为一个科学家，你怎么看这样一个事实——这些模型基本上把人类知识的全部语料都记住了，却没能建立哪怕一个新的联系，从而带来一项发现？"
+    },
+    {
+      "en": "Whereas if even a moderately intelligent person had this much stuff memorized, they would notice — Oh, this thing causes this symptom. This other thing also causes this symptom. There's a medical cure right here.",
+      "zh": "换成一个智力中等的人，如果记住了这么多东西，他会注意到——哦，这个东西会引起这种症状，那个东西也会引起这种症状，这里就有一个医学上的疗法。"
+    },
+    {
+      "en": "Shouldn't we be expecting that kind of stuff?",
+      "zh": "我们难道不该期待这类事情发生吗？"
+    },
+    {
+      "en": "Dario Amodei (00:36:02 - 00:38:05):",
+      "zh": "Dario Amodei (00:36:02 - 00:38:05):"
+    },
+    {
+      "en": "I'm not sure. These words. Discovery. Creativity. One of the lessons I've learned is that in the big blob of compute, these ideas often end up being fuzzy and elusive and hard to track down.",
+      "zh": "我不太确定。这些词——发现、创造力。我学到的一个教训是，在算力这团大泥球里，这些概念往往变得模糊、难以捉摸、很难界定清楚。"
+    },
+    {
+      "en": "But I think there is something here. The models do display a kind of ordinary creativity. Things like, write a sonnet in the style of Cormac McCarthy or Barbie. There is some creativity to that and they do draw new connections of the kind that an ordinary person would draw.",
+      "zh": "但我觉得这里确实有点东西。模型确实展现出一种普通的创造力。比如，用 Cormac McCarthy 的风格写一首十四行诗，或者用芭比的风格写。这里面是有创造力的，它们也确实会建立普通人会建立的那种新联系。"
+    },
+    {
+      "en": "I agree with you that there haven't been any “big” scientific discoveries. I think that's a mix of just the model skill level is not high enough yet. I was on a podcast last week where the host said, “I don't know, I play with these models. They're kind of mid. They get a B or a B minus.”",
+      "zh": "我同意你说的，还没有出现任何\"重大\"科学发现。我认为这部分是因为模型的能力水平还不够高。上周我上了一个播客，主持人说：\"我不知道啊，我也玩这些模型，感觉挺一般的，也就 B 或者 B- 的水平。\""
+    },
+    {
+      "en": "That is going to change with the scaling.",
+      "zh": "随着 scaling，这一点会改变。"
+    },
+    {
+      "en": "I do think there's an interesting point about, well, the models have an advantage, which is they know a lot more than us. Shouldn’t they have an advantage already, even if their skill level isn't quite high? Maybe that's kind of what you're getting at.",
+      "zh": "我确实觉得有个有意思的点：模型有一个优势，就是它们知道的比我们多得多。即便能力水平还不太高，它们难道不该已经具备某种优势了吗？也许这就是你想说的。"
+    },
+    {
+      "en": "I don't really have an answer to that. It seems certainly like memorization and facts and drawing connections is an area where the models are ahead. And I do think maybe you need those connections and you need a fairly high level of skill.",
+      "zh": "这个问题我其实没有答案。看起来，记忆、事实以及建立联系确实是模型领先的领域。而我也觉得，也许你既需要这些联系，又需要相当高的能力水平。"
+    },
+    {
+      "en": "Particularly in the area of biology, for better and for worse, the complexity of biology is such that the current models know a lot of things right now and that's what you need to make discoveries and draw connections. It's not like physics where you need to think and come up with a formula. In biology you need to know a lot of things. and so I do think the models know a lot of things and they have a skill level that's not quite high enough to put them together.",
+      "zh": "尤其是在生物学领域，无论好坏，生物学的复杂性决定了：当前的模型已经知道很多东西，而这正是做出发现、建立联系所需要的。它不像物理学，你需要思考、推导出一个公式。在生物学里，你需要知道大量的事实。所以我确实认为，模型知道很多东西，只是能力水平还差一点，不足以把这些东西整合起来。"
+    },
+    {
+      "en": "I think they are just on the cusp of being able to put these things together.",
+      "zh": "我觉得它们正处在能够把这些东西整合起来的临界点上。"
+    },
+    {
+      "en": "### (00:38:05) - Bioterrorism",
+      "zh": "### (00:38:05) - 生物恐怖主义"
+    },
+    {
+      "en": "Dwarkesh Patel (00:38:05 - 00:38:25):",
+      "zh": "Dwarkesh Patel (00:38:05 - 00:38:25):"
+    },
+    {
+      "en": "On that point. Last week in your Senate testimony, you said that these models are two to three years away from potentially enabling large scale bio terrorism attacks. Can you make that more concrete without obviously giving the kind of information that would result in speeding that up? Is it one shotting how to weaponize something or do you have to fine tune an open source model? What would that actually look like?",
+      "zh": "说到这个。上周你在参议院作证时说，这些模型距离可能助长大规模生物恐怖袭击还有两到三年。你能不能说得更具体一点——当然，不要给出那种会加速这一进程的信息？是一次提问就能搞定如何武器化，还是必须对一个开源模型做微调？实际会是什么样子？"
+    },
+    {
+      "en": "Dario Amodei (00:38:24 - 00:40:48):",
+      "zh": "Dario Amodei (00:38:24 - 00:40:48):"
+    },
+    {
+      "en": "I think it'd be good to clarify this because we did a blog post and the Senate testimony and various people didn't understand the point or didn't understand what we'd done.",
+      "zh": "我觉得有必要澄清一下，因为我们发了博客文章，也做了参议院证词，但不少人没理解我们的要点，或者没理解我们做了什么。"
+    },
+    {
+      "en": "Today you can ask the models all kinds of things about biology and get them to say all kinds of scary things, but often those scary things are things that you could Google, and I'm therefore not particularly worried about that. I think it's actually an impediment to seeing the real danger, where someone just says — Oh, I asked this model to tell me some things about smallpox, and it will.",
+      "zh": "今天你可以问模型各种关于生物学的问题，让它说出各种吓人的东西，但那些吓人的内容往往是你 Google 一下就能查到的，所以我并不特别担心这个。我觉得这实际上妨碍了人们看清真正的危险——有人就说，哦，我让这个模型告诉我一些关于天花的事，它就说了。"
+    },
+    {
+      "en": "That is actually not what I'm worried about. We spent about six months working with folks who are the most expert in the world on how do biological attacks happen, what would you need to conduct such an attack, and how do we defend against such an attack?",
+      "zh": "那其实不是我担心的。我们花了大约六个月时间，和全世界最顶尖的专家一起研究：生物攻击是怎么发生的？实施这样一次攻击需要什么？我们又该如何防御？"
+    },
+    {
+      "en": "They worked very intensively on just the entire workflow of trying to do a bad thing. It's not one shot, it's a long process. There are many steps to it. It's not just like I asked the model for this one page of information. And again, without going into any detail, the thing I said in the Senate testimony is, there are some steps where you can just get information on Google. There are some steps that are what I'd call missing. They're scattered across a bunch of textbooks, or they're not in any textbook. They're kind of implicit knowledge, and they're not explicit knowledge. They're more like, I have to do this lab protocol, and what if I get it wrong? Oh, if this happens, then my temperature was too low. If that happened, I needed to add more of this particular reagent.",
+      "zh": "他们非常深入地研究了干一件坏事的整个工作流程。这不是一次提问就完事，而是一个漫长的过程，有很多步骤。不是说我向模型要了这一页信息就行了。同样，在不涉及任何细节的前提下，我在参议院证词里说的是：有些步骤，你在 Google 上就能查到信息；有些步骤则是我所说的\"缺失环节\"。它们散落在一堆教科书里，或者根本不在任何教科书里。它们属于隐性知识，而不是显性知识。更像是：我得执行这个实验方案，要是做错了怎么办？哦，如果出现这种情况，说明我的温度太低了；如果出现那种情况，说明我需要多加一点这种试剂。"
+    },
+    {
+      "en": "What we found is that for the most part, those key missing pieces, the models can't do them yet, but we found that sometimes they can, and when they can, sometimes they still hallucinate, which is the thing that's keeping us safe. But we saw enough signs of the models doing those key things well. And if we look at state of the art models and go backwards to previous models, we look at the trend, it shows every sign that two or three years from now, we're going to have a real problem.",
+      "zh": "我们发现，大部分情况下，那些关键的缺失环节模型还做不到，但有时它们能做到；而在能做到的时候，有时它们仍然会产生幻觉——这正是目前保护我们的东西。但我们已经看到足够多的迹象，表明模型能把那些关键的事情做好。如果我们从最先进的模型往回看之前的模型，观察这个趋势，种种迹象都表明，两三年后我们会面临一个真正的问题。"
+    },
+    {
+      "en": "Dwarkesh Patel (00:40:48 - 00:40:53):",
+      "zh": "Dwarkesh Patel (00:40:48 - 00:40:53):"
+    },
+    {
+      "en": "Yeah, especially the thing you mentioned on the log scale. You go from one in 100 times, it gets it right, to one in ten, to..",
+      "zh": "是的，尤其是你提到的对数尺度上的那个变化。从一百次里做对一次，到十次里做对一次，再到……"
+    },
+    {
+      "en": "Dario Amodei (00:40:54 - 00:41:17):",
+      "zh": "Dario Amodei (00:40:54 - 00:41:17):"
+    },
+    {
+      "en": "Exactly. I've seen many of these “groks” in my life. I was there when I watched when GPT-3 learned to do arithmetic, when GPT-2 learned to do regression a little bit above chance, when with Claude we got better on all these tests of helpful, honest, harmless. I've seen a lot of groks. This is unfortunately not one that I'm excited about, but I believe it's happening.",
+      "zh": "没错。我这辈子见过很多次这种\"顿悟\"（grok）。我亲眼看着 GPT-3 学会做算术，看着 GPT-2 学会做略高于随机水平的回归，看着 Claude 在所有这些\"有用、诚实、无害\"的测试上变得更好。我见过很多次 grok。不幸的是，这一次不是我乐见其成的那种，但我相信它正在发生。"
+    },
+    {
+      "en": "Dwarkesh Patel (00:41:17 - 00:41:42):",
+      "zh": "Dwarkesh Patel (00:41:17 - 00:41:42):"
+    },
+    {
+      "en": "Somebody might say, listen, you were a co-author on this post that OpenAI released about GPT-2 where they said, we're not going to release the weights or the details here because we're worried that this model will be used for something bad. And looking back on it now, it's laughable to think that GPT-2 could have done anything bad. Are we just way too worried? This is a concern that doesn't make sense?",
+      "zh": "有人可能会说：听着，OpenAI 发布那篇关于 GPT-2 的文章时你是共同作者，当时你们说，我们不打算公开权重或细节，因为担心这个模型被用来干坏事。现在回头看，觉得 GPT-2 能干出什么坏事简直可笑。我们是不是担心过头了？这是不是一个说不通的顾虑？"
+    },
+    {
+      "en": "Dario Amodei (00:41:42 - 00:43:35):",
+      "zh": "Dario Amodei (00:41:42 - 00:43:35):"
+    },
+    {
+      "en": "It is interesting. It might be worth looking back at the actual text of that post. I don't remember it exactly but it's still up on the Internet. It says something like, we're choosing not to release the weights because of concerns about misuse. But it also said, this is an experiment. We're not sure if this is necessary or the right thing to do at this time, but we'd like to establish a norm of thinking carefully about these things. You could think of it a little like the Asilomar conference in the 1970s where they were just figuring out recombinant DNA. It was not necessarily the case that someone could do something really bad with recombinant DNA. It's just the possibilities were starting to become clear. Those words, at least, were the right attitude.",
+      "zh": "这很有意思。也许值得回头看看那篇文章的原文。我记不太清了，但它还挂在网上。它大概说的是：出于对滥用的担忧，我们选择不发布权重。但它也说了，这是一次实验。我们不确定这在当下是否必要、是否是正确的做法，但我们希望确立一种规范：认真审慎地思考这些问题。你可以把它类比成 1970 年代的 Asilomar 会议，那时人们刚开始搞清楚重组 DNA。当时并不一定真的有人能用重组 DNA 干出什么很坏的事，只是各种可能性开始变得清晰。至少那些话所体现的态度是对的。"
+    },
+    {
+      "en": "Now I think there's a separate thing that people don't just judge the post, they judge the organization. Is this an organization that produces a lot of hype or that has credibility or something like that? And so that had some effect on it. I guess you could also ask, is it inevitable that you can't get across any message more complicated than this thing right here is dangerous.",
+      "zh": "现在我觉得还有一层：人们评判的不只是那篇帖子，还有这个组织本身。这是一个惯于制造炒作的组织，还是一个有公信力的组织？诸如此类。所以这也产生了一些影响。我想你还可以问：是不是注定你没法传达任何比\"眼前这东西很危险\"更复杂的信息？"
+    },
+    {
+      "en": "You can argue about those but I think the basic thing that was in my head and the head of others who were involved in that, and what is evident in the post is, we actually don't know. We have pretty wide error bars on what's dangerous and what's not so we want to establish a norm of being careful.",
+      "zh": "这些都可以争论，但我以及其他参与者心里最根本的想法——也是那篇帖子里明摆着的——是：我们其实并不知道。对于什么危险、什么不危险，我们的误差范围相当宽，所以我们想确立一种谨慎行事的规范。"
+    },
+    {
+      "en": "By the way we have enormously more evidence now. We've seen enormously more of these groks now and so we're well calibrated but there's still uncertainty. In all these statements I've said, in two or three years we might be there. There's a substantial risk of it and we don't want to take that risk. But I wouldn't say it's 100%. It could be 50-50.",
+      "zh": "顺便说一句，我们现在掌握的证据多了太多。我们已经见过多得多的这类 grok（顿悟式的能力跃升），所以我们的判断校准得不错，但不确定性依然存在。在我说过的所有这些表述里，都是\"两三年内我们可能就到了那一步\"。这有相当大的风险，而我们不想冒这个险。但我不会说这是百分之百。也可能是五五开。"
+    },
+    {
+      "en": "### (00:43:35) - Cybersecurity",
+      "zh": "### (00:43:35) - 网络安全"
+    },
+    {
+      "en": "Dwarkesh Patel (00:43:35 - 00:43:49):",
+      "zh": "Dwarkesh Patel (00:43:35 - 00:43:49):"
+    },
+    {
+      "en": "Okay, let's talk about cybersecurity, which in addition to bio risk is another thing Anthropic has been emphasizing. How have you avoided the cloud microarchitecture from leaking? Because, as you know, your competitors have been less successful at this kind of security.",
+      "zh": "好，我们来聊聊网络安全。除了生物风险，这也是 Anthropic 一直强调的另一件事。你们是怎么防止云端微架构泄露的？因为你也知道，你们的竞争对手在这类安全防护上就没那么成功。"
+    },
+    {
+      "en": "Dario Amodei (00:43:49 - 00:45:10):",
+      "zh": "Dario Amodei (00:43:49 - 00:45:10):"
+    },
+    {
+      "en": "Can't comment on anyone else's security, don't know what's going on in there. A thing that we have done is, there are these architectural innovations that make training more efficient. We call them compute multipliers because they're the equivalent of having more compute.",
+      "zh": "我不便评论别人的安全状况，也不知道他们内部是什么情况。我们做过的一件事是：有一些架构上的创新能让训练更高效。我们把它们叫做\"算力倍增器\"（compute multipliers），因为它们的效果等同于拥有更多算力。"
+    },
+    {
+      "en": "I don't want to say too much about our compute multipliers because it could allow an adversary to counteract our measures but we limit the number of people who are aware of a given compute multiplier to those who need to know about it.",
+      "zh": "关于我们的算力倍增器，我不想说太多，因为这可能让对手有针对性地破解我们的防护措施。但我们会把知晓某一项算力倍增器的人数，限制在必须知情者的范围内。"
+    },
+    {
+      "en": "So there's a very small number of people who could leak all of these secrets. There's a larger number of people who could leak one of them. But this is the standard compartmentalization strategy that's used in the intelligence community or resistance cells or whatever. Over the last few months we've implemented these measures. I don't want to jinx anything by saying, oh, this could never happen to us but I think it would be harder for it to happen. I don't want to go into any more detail.",
+      "zh": "所以，能泄露全部这些机密的人极少，能泄露其中某一项的人则多一些。这就是情报界、地下抵抗组织之类常用的标准分区隔离策略。过去几个月里我们已经落实了这些措施。我不想说什么\"这种事绝不可能发生在我们身上\"来触霉头，但我认为它发生的难度会更大。更多细节我就不展开了。"
+    },
+    {
+      "en": "By the way I'd encourage all the other companies to do this as well. As much as competitors architecture’s leaking is narrowly helpful to Anthropic, it's not good for anyone in the long run. Security around this stuff is really important.",
+      "zh": "顺便说一句，我也鼓励其他所有公司这么做。尽管竞争对手的架构泄露从狭隘的角度看对 Anthropic 有利，但长远来说这对谁都没好处。围绕这些东西的安全防护真的很重要。"
+    },
+    {
+      "en": "Dwarkesh Patel (00:45:10 - 00:45:17):",
+      "zh": "Dwarkesh Patel (00:45:10 - 00:45:17):"
+    },
+    {
+      "en": "Could you, with your current security, prevent a dedicated state level actor from getting the Claude 2 weights?",
+      "zh": "以你们目前的安全水平，能挡住一个铁了心的国家级行为者拿到 Claude 2 的权重吗？"
+    },
+    {
+      "en": "Dario Amodei (00:45:17 - 00:46:28):",
+      "zh": "Dario Amodei (00:45:17 - 00:46:28):"
+    },
+    {
+      "en": "It depends how dedicated. Our head of security, who used to work on security for Chrome, which is a very widely used and attacked application, he likes to think about it in terms of — how much would it cost to attack Anthropic successfully? Again, I don't want to go into super detail of how much I think it will cost to attack and it's just inviting people. One of our goals is that it costs more to attack Anthropic than it costs to just train your own model. It doesn't guarantee things because, of course you need the talent as well so you might still, but attacks have risks, the diplomatic costs, and they use up the very sparse resources that nation state actors might have in order to do the attacks.",
+      "zh": "这取决于对方有多铁了心。我们的安全负责人以前是做 Chrome 安全的——那是个使用极广、也极受攻击的应用——他喜欢这样来思考问题：成功攻击 Anthropic 需要付出多大代价？同样，我不想细说我认为攻击成本有多高，那等于是在招人来试。我们的目标之一是：攻击 Anthropic 的成本，要高于你自己从头训一个模型的成本。这并不能保证万无一失，因为当然你还得有人才，所以对方仍有可能得手；但攻击是有风险的，有外交代价，而且会耗掉国家级行为者为发动攻击所能动用的、极其稀缺的资源。"
+    },
+    {
+      "en": "We're not there yet by the way. But I think we are at a very high standard of security compared to the size of company that we are. If you look at security for most 150 person companies there's just no comparison. But could we resist if it was a state actor's top priority to steal our model weights? No. They would succeed.",
+      "zh": "顺便说一句，我们还没做到那一步。但以我们这个规模的公司而言，我认为我们的安全标准已经非常高了。你去看看大多数 150 人公司的安全水平，根本没法比。但如果窃取我们的模型权重成了某个国家级行为者的头等大事，我们能挡住吗？不能。他们会成功。"
+    },
+    {
+      "en": "Dwarkesh Patel (00:46:29 - 00:46:59):",
+      "zh": "Dwarkesh Patel (00:46:29 - 00:46:59):"
+    },
+    {
+      "en": "How long does that stay true? Because at some point the value keeps increasing and increasing. And another part of this question is what kind of a secret is how to train Claude 3 or Claude 2?",
+      "zh": "这种情况还能维持多久？因为到某个节点，价值会不断攀升。这个问题的另一部分是：如何训练 Claude 3 或 Claude 2，究竟算是哪一类机密？"
+    },
+    {
+      "en": "For example, with nuclear weapons we had lots of spies. You just take a blueprint of the implosion device across and that's what you need. Is it more tacit here like the thing you were talking about with biology? You need to know how these reagents work or is it just like you got the blueprint, you got the microarchitecture and the hyperparameters?",
+      "zh": "比如核武器，当年我们有大量间谍。你只要把内爆装置的图纸带过去，需要的就这些。这里是不是更像隐性知识，就像你刚才谈生物学时说的那样——你得知道这些试剂怎么用？还是说，只要拿到图纸、拿到微架构和超参数就够了？"
+    },
+    {
+      "en": "Dario Amodei (00:46:59 - 00:47:19):",
+      "zh": "Dario Amodei (00:46:59 - 00:47:19):"
+    },
+    {
+      "en": "There are some things that are like a one line equation and there are other things that are more complicated. I think compartmentalization is the best way to do it. Just limit the number of people who know about something. If you're a 1000 person company and everyone knows every secret, one, I guarantee you have a leaker and two, I guarantee you have a spy.",
+      "zh": "有些东西就是一行公式，另一些则复杂得多。我认为分区隔离是最好的办法，就是限制知道某件事的人数。如果你是一家 1000 人的公司，而每个人都知道所有机密，那么第一，我保证你那儿有泄密者；第二，我保证你那儿有间谍。"
+    },
+    {
+      "en": "### (00:47:19) - Alignment & mechanistic interpretability",
+      "zh": "### (00:47:19) - 对齐与机制可解释性"
+    },
+    {
+      "en": "Dwarkesh Patel (00:47:19 - 00:47:45):",
+      "zh": "Dwarkesh Patel (00:47:19 - 00:47:45):"
+    },
+    {
+      "en": "Okay, let's talk about alignment and let's talk about mechanistic interpretability, which is the branch you guys specialize in. While you're answering this question, you might want to explain what mechanistic interpretability is.",
+      "zh": "好，我们来聊聊对齐，也聊聊机制可解释性（mechanistic interpretability）——这是你们专攻的方向。回答这个问题的时候，你或许可以先解释一下什么是机制可解释性。"
+    },
+    {
+      "en": "The broader question is mechanistically, what is alignment? Is it that you're locking in the model into a benevolent character? Are you disabling deceptive circuits and procedures? What concretely is happening when you align a model?",
+      "zh": "更大的问题是：从机制上看，对齐到底是什么？是把模型锁定成一个善良的人格？是禁用那些欺骗性的回路和流程？当你对齐一个模型时，具体发生了什么？"
+    },
+    {
+      "en": "Dario Amodei (00:47:45 - 00:48:29):",
+      "zh": "Dario Amodei (00:47:45 - 00:48:29):"
+    },
+    {
+      "en": "As with most things, when we actually train a model to be aligned, we don't know what happens inside the model. There are different ways of training it to be aligned but we don't really know what happens. All the current methods that involve some kind of fine tuning of course have the property that the underlying knowledge and abilities that we might be worried about don't disappear. The model is just taught not to output them. I don't know if that's a fatal flaw or if that's just the way things have to be. I don't know what's going on inside mechanistically and I think that's the whole point of mechanistic interpretability. To really understand what's going on inside the models at the level of individual circuits.",
+      "zh": "和大多数事情一样，当我们真的去训练一个模型让它对齐时，我们并不知道模型内部发生了什么。让它对齐有不同的训练方式，但我们并不真正清楚里面发生了什么。目前所有涉及某种微调的方法，当然都有这样一个特性：那些可能让我们担心的底层知识和能力并没有消失，模型只是被教会了不要把它们输出出来。我不知道这是个致命缺陷，还是事情本来就只能如此。我不知道机制层面内部到底在发生什么，而我认为这正是机制可解释性的全部意义所在：在单个回路的层面上，真正理解模型内部在发生什么。"
+    },
+    {
+      "en": "Dwarkesh Patel (00:48:29 - 00:48:40)",
+      "zh": "Dwarkesh Patel (00:48:29 - 00:48:40)"
+    },
+    {
+      "en": "Eventually when it's solved, what does the solution look like? What is the case where if you’re Claude 4, you do the mechanistic interpretability thing and you're like, I'm satisfied, it's aligned. What is it that you've seen?",
+      "zh": "等这个问题最终被解决时，解决方案会是什么样子？假设你是 Claude 4，你做了一遍机制可解释性分析，然后说\"我满意了，它是对齐的\"——那你究竟是看到了什么？"
+    },
+    {
+      "en": "Dario Amodei (00:48:40 - 00:51:53)",
+      "zh": "Dario Amodei (00:48:40 - 00:51:53)"
+    },
+    {
+      "en": "We don't know enough to know that yet. I can give you a sketch for what the process looks like as opposed to what the final result looks like. Verifiability is a lot of the challenge here. We have all these methods that purport to align AI systems and do succeed at doing so for today's tasks.",
+      "zh": "我们知道的还不够多，还答不上来。我可以给你勾勒一下这个过程大概是什么样，而不是最终结果是什么样。可验证性是这里很大的一部分挑战。我们有各种号称能对齐 AI 系统的方法，而且在今天的任务上确实做到了。"
+    },
+    {
+      "en": "But then the question is always if you had a more powerful model or if you had a model in a different situation, would it be aligned? This problem would be much easier if you had an oracle that could just scan a model and say okay, I know this model is aligned, I know what it'll do in every situation.",
+      "zh": "但接下来的问题永远是：如果换一个更强的模型，或者把模型放到另一种情境里，它还对齐吗？如果你有一个神谕般的工具，能扫描一遍模型就说\"好了，我知道这个模型是对齐的，我知道它在任何情境下会做什么\"，这个问题就会容易得多。"
+    },
+    {
+      "en": "I think the closest thing we have to that is something like mechanistic interpretability. It's not anywhere near up to the task yet. But I guess I would say I think of it as almost like an extended training set and an extended test set. Everything we're doing, all the alignment methods we're doing are the training set. You can run tests in them, but will it really work out a distribution? Will it really work in another situation?",
+      "zh": "我觉得我们手上最接近那个东西的，就是机制可解释性之类的技术。它还远远不足以胜任这项任务。但我想说的是，我几乎把它看作一个扩展的训练集和一个扩展的测试集。我们在做的一切、所有对齐方法，都是训练集。你可以在上面跑测试，但它在分布外真的成立吗？在另一种情境下真的管用吗？"
+    },
+    {
+      "en": "Mechanistic interpretability is the only thing that even in principle is the thing where it's more like an X-ray of the model than modification of the model. It's more like an assessment than an intervention. Somehow we need to get into a dynamic where we have an extended test set, an extended training set, which is all these alignment methods, and an extended test set which is kind of like you X-ray the model and say, okay, what worked and what didn't? In a way that goes beyond just the empirical test that you've run, where you're saying, what is the model going to do in these situations? What is within its capabilities to do instead of, what did it do phenomenologically?",
+      "zh": "机制可解释性是唯一一个哪怕在原理上就更像给模型拍 X 光片、而不是改造模型的东西。它更像是一种评估，而不是一种干预。我们 somehow 需要进入这样一种状态：有一个扩展的训练集，也就是所有这些对齐方法；还有一个扩展的测试集，有点像给模型拍张 X 光片，然后说\"好，哪些奏效了，哪些没有？\"——这种方式要超越你已经跑过的那些经验性测试，问的是：模型在这些情境下将会做什么？它有能力做出哪些别的行为？而不是：从现象上看，它当时做了什么？"
+    },
+    {
+      "en": "And of course we have to be careful about that. One of the things I think is very important is we should never train for interpretability because that's taking away that advantage. You even have the problem similar to validation versus test set, where if you look at the X-ray too many times, you can interfere. We should worry about that, but that's a much weaker process, it's not automated optimization. We should just make sure, as with validation and test sets, that we don't look at the validation set too many times before running the test set. But again, that's manual pressure rather than automated pressure.",
+      "zh": "当然，我们对此必须小心。我认为非常重要的一点是：我们绝不应该为了可解释性去做训练，因为那会把这个优势给抹掉。你甚至会遇到类似验证集与测试集的问题——如果你反复看那张 X 光片太多次，就会产生干扰。我们应该警惕这一点，但那是一种弱得多的过程，不是自动化的优化。就像对待验证集和测试集一样，我们只要确保在跑测试集之前，不要反复去看验证集就行。但话说回来，这是人工施加的压力，而不是自动化的压力。"
+    },
+    {
+      "en": "So some solution where we have some dynamic between the training and test set where we're trying things out and we really figure out if they work via a way of testing them, that the model isn't optimizing against, some orthogonal way.",
+      "zh": "所以需要某种方案，让训练集和测试集之间形成一种动态关系：我们不断尝试各种方法，并通过某种模型无法针对性优化的、正交的检验方式，真正搞清楚这些方法是否有效。"
+    },
+    {
+      "en": "I think we're never going to have a guarantee, but some process where we do those things together. Some way to put extended training for alignment ability with extended testing for alignment ability together in a way that actually works. And not in a stupid way, there's lots of stupid ways to do this where you fool yourself.",
+      "zh": "我认为我们永远不可能拿到一个保证，但可以有某种把这两件事结合起来做的流程。某种方式，把针对对齐能力的扩展训练，和针对对齐能力的扩展测试真正有效地结合起来。而且不能用愚蠢的方式来做——自欺欺人的蠢办法多得是。"
+    },
+    {
+      "en": "Dwarkesh Patel (00:51:53 - 00:52:37)",
+      "zh": "Dwarkesh Patel (00:51:53 - 00:52:37)"
+    },
+    {
+      "en": "I still don't feel like I understand the intuition for why you think this is likely to work or this is promising to pursue. Let me ask the question in a more specific way, and excuse the tortured analogy.",
+      "zh": "我还是觉得自己没理解，为什么你认为这条路很可能行得通，或者说值得去探索。让我把问题问得更具体一点，也请原谅我这个别扭的类比。"
+    },
+    {
+      "en": "If you're an economist and you want to understand the economy, you send a whole bunch of microeconomists out there. One of them studies how the restaurant business works. One of them studies how the tourism business works, one of them studies how the baking business works. And at the end, they all come together and you still don't know whether there's going to be a recession in five years or not.",
+      "zh": "假设你是个经济学家，想搞懂经济运行，于是你派出一大群微观经济学家。一个研究餐饮业怎么运作，一个研究旅游业怎么运作，一个研究烘焙业怎么运作。最后他们全都回来汇报，可你还是不知道五年后会不会出现衰退。"
+    },
+    {
+      "en": "Why is this not like that? Where you have an understanding of how induction heads work in a two layer transformer, we understand modular arithmetic. How does this add up to — Does this model want to kill us? What does this model fundamentally want?",
+      "zh": "为什么这件事不像那样？你理解了两层 transformer 里 induction head 是怎么工作的，我们理解了模运算。这些加起来怎么能回答——这个模型想不想杀了我们？这个模型从根本上想要什么？"
+    },
+    {
+      "en": "Dario Amodei (00:52:37 - 00:54:55)",
+      "zh": "Dario Amodei (00:52:37 - 00:54:55)"
+    },
+    {
+      "en": "A few things on that. That's the right set of questions to ask. I think what we're hoping for in the end is not that we'll understand every detail, but again, I would give the X-ray or the MRI analogy. We can be in a position where we can look at the broad features of the model and say, is this a model whose internal state and plans are very different from what it externally represents itself to do? Is this a model where we're uncomfortable that far too much of its computational power is devoted to doing what look like fairly destructive and manipulative things?",
+      "zh": "关于这点我有几个想法。这些问题问得对。我想我们最终期望的，并不是理解每一个细节，还是回到 X 光或者 MRI 那个类比。我们可以做到这样一步：看清模型的宏观特征，然后判断——这个模型的内部状态和计划，是否与它对外宣称要做的事情大相径庭？这个模型是否有太多算力被用在看起来相当具有破坏性和操纵性的事情上，多到让我们不安？"
+    },
+    {
+      "en": "We don't know for sure whether that's possible, but at least some positive signs that it might be possible. Again, the model is not intentionally hiding from you, it might turn out that the training process hides it from you. I can think of cases where if the model is really super intelligent, it thinks in a way so that it affects its own cognition. We should think about that, we should consider everything. I suspect that it may roughly work to think of the model as if it's trained in the normal way, just getting to above human level. It may be a reasonable assumption, you should check, that the internal structure of the model is not intentionally optimizing against us.",
+      "zh": "我们不确定这是否可行，但至少有一些积极迹象表明它可能可行。再说一次，模型并不是有意对你隐瞒，但有可能是训练过程让它对你隐瞒了。我能想到一些情况：如果模型真的超级智能，它的思考方式可能会影响自身的认知。我们应该考虑这一点，应该把所有可能性都纳入考量。但我猜想，把模型当作以常规方式训练出来、只是能力刚好超过人类水平来对待，大致上是行得通的。有一个假设可能是合理的（当然你应该去验证）：模型的内部结构并没有在有意地针对我们做优化。"
+    },
+    {
+      "en": "I'd give an analogy to humans. It's actually possible to look at an MRI of someone and predict above random chance whether they're a psychopath. There was actually a story a few years back about a neuroscientist who was studying this, and then he looked at his own scan and discovered that he was a psychopath and then everyone in his life was like — No, this is obvious. You're a complete asshole. You must be a psychopath. And he was totally unaware of this.",
+      "zh": "我拿人来打个比方。实际上，看一个人的 MRI，就能以高于随机猜测的准确率判断他是不是精神变态者。几年前有个故事，一位神经科学家在研究这个课题，后来他看了自己的脑部扫描，发现自己就是个精神变态者。然后他生活里的所有人都说——这不是明摆着的吗？你就是个彻头彻尾的混蛋，你肯定是精神变态。而他自己对此毫无察觉。"
+    },
+    {
+      "en": "The basic idea that there can be these macro features, psychopath is probably a good analogy for it, this is what we would be afraid of, a model that's charming on the surface, very goal oriented, and very dark on the inside. On the surface, their behavior might look like the behavior of someone else, but their goals are very different.",
+      "zh": "基本思路就是：可能存在这样一些宏观特征。精神变态大概是个不错的类比，这正是我们害怕的东西——一个表面上很有魅力、目标感极强，内心却极其阴暗的模型。从表面看，它的行为可能和别人没什么两样，但它的目标截然不同。"
+    },
+    {
+      "en": "Dwarkesh Patel (00:54:55 - 00:55:25)",
+      "zh": "Dwarkesh Patel (00:54:55 - 00:55:25)"
+    },
+    {
+      "en": "A question somebody might have is, you're trying to empirically estimate if these activations are suspicious but is this something we can afford to be empirical about? Or do we need a very good first principal theoretical reason to think — No, it's not just that these MRIs of the model correlate with being bad. We need just some deep rooted math proof that this is aligned.",
+      "zh": "有人可能会问：你是想用经验方法去判断这些激活是否可疑，但这件事我们有本钱只靠经验来判断吗？还是说我们需要一个非常扎实的第一性原理层面的理论依据，来说明——不，不能只是模型的这些 MRI 图像与\"坏\"相关，我们需要某种根植于深处的数学证明，证明它是对齐的。"
+    },
+    {
+      "en": "Dario Amodei (00:55:25 - 00:56:39)",
+      "zh": "Dario Amodei (00:55:25 - 00:56:39)"
+    },
+    {
+      "en": "It depends what you mean by empirical. A better term would be phenomenological. I don't think we should be purely phenomenological in like, here are some brain scans of really dangerous models and here are some other brain scans. The whole idea of mechanistic interpretability is to look at the underlying principles and circuits.",
+      "zh": "这取决于你说的\"经验\"是什么意思。更准确的说法应该是\"现象学的\"。我不认为我们应该停留在纯现象层面，比如这是一些非常危险的模型的脑扫描图，那是另外一些脑扫描图。机制可解释性的整个立意，就是要去看底层的原理和回路。"
+    },
+    {
+      "en": "But I guess the way I'd think about it is like, on one hand, I've actually always been a fan of studying these circuits at the lowest level of detail that we possibly can. And the reason for that is that's kind of how you build up knowledge. Even if you're ultimately aiming for there's too many of these features, it's too complicated. At the end of the day, we're trying to build something broad and we're trying to build some broad understanding. I think the way you build that up is by trying to make a lot of these very specific discoveries. You have to understand the building blocks and then you have to figure out how to use that to draw these broad conclusions even if you're not going to figure out everything.",
+      "zh": "不过我想我会这么看：一方面，我其实一直主张尽可能在最细的颗粒度上研究这些回路。原因在于，知识就是这样一点点积累起来的。即便你最终的判断是这类特征太多了、太复杂了，说到底我们要构建的是某种宏观的东西、某种整体性的理解。我认为搭建这种理解的方式，就是先做出大量非常具体的发现。你得先理解那些基本构件，然后再想办法用它们推出宏观结论——哪怕你不可能把每一件事都搞清楚。"
+    },
+    {
+      "en": "You should probably talk to Chris Olah, who would have much more detail. He controls the interpretability agenda. He's the one who decides what to do on interpretability. This is my high level thinking about it, which is not going to be as good as his.",
+      "zh": "你大概应该去跟 Chris Olah 聊，他能讲得细致得多。可解释性的研究议程由他掌控，做什么由他决定。我这里说的只是我的高层思考，肯定不如他讲得好。"
+    },
+    {
+      "en": "Dwarkesh Patel (00:56:39 - 00:56:46)",
+      "zh": "Dwarkesh Patel (00:56:39 - 00:56:46)"
+    },
+    {
+      "en": "Does the bull case on Anthropic rely on the fact that mechanistic interpretability is helpful for capabilities?",
+      "zh": "看好 Anthropic 的理由，是否依赖于\"机制可解释性有助于提升模型能力\"这一点？"
+    },
+    {
+      "en": "Dario Amodei (00:56:46 - 00:57:43)",
+      "zh": "Dario Amodei (00:56:46 - 00:57:43)"
+    },
+    {
+      "en": "I don't think so at all. I think in principle it's possible that mechanistic interpretability could be helpful with capabilities. We might, for various reasons, not choose to talk about it if that were the case.",
+      "zh": "我完全不这么认为。原则上，机制可解释性确实有可能对能力有帮助。但如果真是那样，出于种种原因，我们可能不会选择公开谈它。"
+    },
+    {
+      "en": "That wasn't something that I or any of us thought of at the time of Anthropic’s founding. We thought of ourselves as people who are good at scaling models and good at doing safety on top of those models. We think that we have a very high talent density of folks who are good at that. My view has always been talent density beats talent mass. That's more of our bullcase. Talent density beats talent mass.",
+      "zh": "在 Anthropic 创立的时候，我和我们中的任何人都没想到过这一点。我们当时对自己的定位是：一群擅长把模型 scale 上去、并且擅长在这些模型之上做安全的人。我们认为自己在这方面的人才密度非常高。我一直的观点是，人才密度胜过人才总量。这才是我们更主要的看多理由：人才密度胜过人才总量。"
+    },
+    {
+      "en": "I don't think it depends on some particular thing. Others are starting to do mechanistic interpretability now, and I'm very glad that they are. A part of our theory of change is paradoxically to make other organizations more like us.",
+      "zh": "我不认为这依赖于某件特定的事。现在别人也开始做机制可解释性了，我对此非常高兴。我们的变革理论中有一部分，说来有点矛盾，恰恰是让其他组织变得更像我们。"
+    },
+    {
+      "en": "### (00:57:43) - Does alignment research require scale?",
+      "zh": "### (00:57:43) - 对齐研究需要规模吗？"
+    },
+    {
+      "en": "Dwarkesh Patel 00:57:43 - 00:57:58)",
+      "zh": "Dwarkesh Patel (00:57:43 - 00:57:58)"
+    },
+    {
+      "en": "I'm sure talent density is important but another thing Anthropic has emphasized is that you need to have frontier models in order to do safety research. And of course, actually be a company as well.",
+      "zh": "我相信人才密度很重要，但 Anthropic 强调的另一件事是：你必须拥有前沿模型才能做安全研究。当然，还得真的是一家公司才行。"
+    },
+    {
+      "en": "Somebody might guess that the current frontier models, GPT-4, Claude 2 cost one hundred million dollars or something like that…",
+      "zh": "有人可能会猜，当前的前沿模型，GPT-4、Claude 2，成本大概在一亿美元这个量级……"
+    },
+    {
+      "en": "Dario Amodei (00:57:58 - 00:58:02)",
+      "zh": "Dario Amodei (00:57:58 - 00:58:02)"
+    },
+    {
+      "en": "That general order of magnitude in very broad terms is not wrong.",
+      "zh": "非常粗略地说，这个数量级不算错。"
+    },
+    {
+      "en": "Dwarkesh Patel (00:58:02 - 00:58:19):",
+      "zh": "Dwarkesh Patel (00:58:02 - 00:58:19)："
+    },
+    {
+      "en": "But two to three years from now, the kinds of things you're talking about, we're talking more and more orders of magnitude to keep up with that. If it's the case that safety requires us to be on the frontier, what is a case in which Anthropic is competing with these leviathans to stay on that same scale?",
+      "zh": "但再过两三年，按你说的那些进展，要跟上前沿就得再往上加好几个数量级。如果安全研究要求我们必须处在前沿，那在什么情况下，Anthropic 能跟这些巨头竞争、维持在同样的规模上？"
+    },
+    {
+      "en": "Dario Amodei (00:58:19 - 01:01:37):",
+      "zh": "Dario Amodei (00:58:19 - 01:01:37)："
+    },
+    {
+      "en": "It's a situation with a lot of trade offs. It's not easy. Maybe I'll just answer the questions one by one.",
+      "zh": "这是个充满权衡取舍的局面，并不容易。也许我就一个一个来回答吧。"
+    },
+    {
+      "en": "To go back to why is safety so tied to scale? Some people don't think it is. But if I just look at what have been the areas where safety methods have been put into practice or worked for something, for anything, even if we don't think they'll work in general.",
+      "zh": "先回到\"为什么安全和规模绑得这么紧\"这个问题。有些人并不认为两者绑定。但如果我只看事实：安全方法在哪些领域被付诸实践过、或者在什么事情上起过作用——哪怕只是某一件小事，哪怕我们并不认为它能普遍奏效。"
+    },
+    {
+      "en": "I go back to thinking of all the ideas, something like debate and amplification. Back in 2018 when we wrote papers about those at OpenAI, it was like, human feedback isn't quite going to work, but debate and amplification will take us beyond that. But then if you actually look at the attempts to do debates, we're really limited by the quality of the model. For two models to have a debate that is coherent enough that a human can judge it so that the training process can actually work, you need models that are at or maybe even beyond on some topics the current frontier. You can come up with the method, you can come up with the idea without being on the frontier but for me, that's a very small fraction of what needs to be done. It's very easy to come up with these methods. It's very easy to come up with, oh, the problem is X, maybe a solution is Y.",
+      "zh": "我回过头去想那些方法，比如辩论（debate）和放大（amplification）。2018 年我们在 OpenAI 写相关论文的时候，想法是：人类反馈这条路走不太通，但辩论和放大能带我们超越它。可你要是真去看看那些做辩论的尝试，就会发现我们严重受限于模型的质量。要让两个模型的辩论足够连贯、连贯到人类能做出判断、从而让训练过程真正跑起来，你需要的模型得达到当前前沿水平，在某些话题上甚至要超过前沿。你可以不在前沿就提出方法、想出点子，但对我来说，那只是全部工作里很小的一部分。想出这些方法太容易了。说出\"哦，问题是 X，也许解法是 Y\"，太容易了。"
+    },
+    {
+      "en": "I really want to know whether things work in practice, even for the systems we have today, and I want to know what kinds of things go wrong with them. I just feel like you discover ten new ideas and ten new ways that things are going to go wrong by trying these in practice. I think that empirical learning is just not as widely understood as it should be.",
+      "zh": "我真正想知道的是这些东西在实践中管不管用，哪怕只是对今天已有的系统；我也想知道它们会出什么样的问题。我的感觉是，你在实践中试一试，就能发现十个新想法、十种新的出错方式。我认为这种从实证中学习的价值，远没有被人们充分理解。"
+    },
+    {
+      "en": "I would say the same thing about methods like constitutional AI, and some people say, oh, it doesn't matter. We know this method doesn't work, it won't work for pure alignment. I neither agree nor disagree with that. I think that's just kind of overconfident. The way we discover new things and understand the structure of what's going to work and what's not is by playing around with things. Not that we should just blindly say, oh, this worked here, and so it'll work there. But you really start to understand the patterns, like with the scaling laws.",
+      "zh": "对 constitutional AI（宪法式 AI）这类方法，我也会说同样的话。有些人说，哦，这不重要，我们知道这方法不行，它解决不了真正的对齐问题。对此我既不赞同也不反对，我只是觉得这种说法有点过于自信。我们发现新东西、理解什么行得通什么行不通的内在结构，靠的是动手去试。这不是说我们应该盲目地讲\"哦，这儿管用，那儿肯定也管用\"，而是你会真正开始理解其中的规律，就像 scaling laws 那样。"
+    },
+    {
+      "en": "Even mechanistic interpretability, which might be the one area I see where a lot of progress has been made without the frontier models, we're seeing in the work that OpenAI put out a couple months ago, that using very powerful models to help you auto interpret the weak models. Again, that's not everything you can do in interpretability, but that's a big component of it and we found it useful too.",
+      "zh": "即便是机制可解释性（mechanistic interpretability）——在我看来这可能是唯一一个不靠前沿模型也取得了大量进展的领域——我们也从 OpenAI 几个月前发布的工作里看到，他们在用非常强的模型来帮你自动解释弱模型。再说一次，这不是可解释性研究的全部，但它是其中很大的一块，我们也发现这很有用。"
+    },
+    {
+      "en": "So you see this phenomenon over and over again where the scaling and the safety are these two snakes that are coiled with each other, always even more than you think. Even with interpretability, three years ago, I didn't think that this would be as true of interpretability, but somehow it manages to be true. Why? Because intelligence is useful. It's useful for a number of tasks. One of the tasks it's useful for is figuring out how to judge and evaluate other intelligence and maybe someday even for doing the alignment research itself.",
+      "zh": "所以你会一遍又一遍看到这个现象：scaling 和安全就像两条互相缠绕的蛇，纠缠的程度总是超出你的预想。哪怕是可解释性，三年前我也不认为它会这么明显，可不知怎么它就是成立了。为什么？因为智能是有用的。它对很多任务都有用，其中之一就是搞清楚如何判断和评估其他智能，也许有一天甚至能用来做对齐研究本身。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:01:37 - 01:01:44):",
+      "zh": "Dwarkesh Patel (01:01:37 - 01:01:44):"
+    },
+    {
+      "en": "Given all that's true, what does that imply for Anthropic when in two to three years, these leviathans are doing like $10 billion training runs?",
+      "zh": "既然这些都是事实，那么两三年后，当这些庞然大物要做一次一百亿美元的训练时，这对 Anthropic 意味着什么？"
+    },
+    {
+      "en": "Dario Amodei (01:01:44 - 01:03:36):",
+      "zh": "Dario Amodei (01:01:44 - 01:03:36):"
+    },
+    {
+      "en": "Choice one is if we can't, or if it costs too much to stay on the frontier, then we shouldn't do it and we won't work with the most advanced models, we'll see what we can get with models that are not quite as advanced. You can get some non zero value there but I'm skeptical that the value is all that high or the learning can be fast enough to really be in favor of the task.",
+      "zh": "第一种选择是：如果我们做不到，或者留在前沿的代价太高，那我们就不该做，我们就不去碰最先进的模型，转而看看用不那么先进的模型能得到什么。你确实能从中获得一些非零的价值，但我怀疑这价值有多高，也怀疑学习的速度能不能快到真正对这项任务有帮助。"
+    },
+    {
+      "en": "The second option is you just find a way. You just accept the trade offs. And the trade offs are more positive than they appear because of a phenomenon that I've called Race to the Top. I could go into that later, but let me put that aside for now.",
+      "zh": "第二种选择是，你就想办法做到，接受其中的取舍。而且这些取舍比看上去更正面，因为存在一个我称之为\"Race to the Top\"（向上竞争）的现象。这个我可以稍后再展开，现在先放一放。"
+    },
+    {
+      "en": "And the third phenomenon is that as things get to that scale, it may coincide with starting to get into some non trivial probability of very serious danger. I think it's going to come first from misuse, the biorisk stuff that I talked about. I don't think we have the level of autonomy yet to worry about some of the alignment stuff happening in two years, but it might not be very far behind that at all. That may lead to unilateral or multilateral or government enforced decisions not to scale as fast as we could, which we support. That may end up being the right thing to do. I hope things go in that direction, and then we don't have this hard trade off between we're not in the frontier and can't quite do the research as well as we want or influence other orgs as well as we want, or versus we're on the frontier and have to accept the trade-offs which are net positive, but have a lot in both directions.",
+      "zh": "第三种情况是，当事物发展到那个规模时，可能恰好也开始出现某种不可忽视的概率，带来非常严重的危险。我认为最先出现的会是滥用，也就是我前面讲的生物风险那些东西。我不觉得我们现在的自主性水平已经高到需要担心两年内发生某些对齐层面的问题，但那可能离得并不远。这可能会促成单边的、多边的、或由政府强制执行的决策，让我们不要以力所能及的最快速度去 scale——这样的决定我们是支持的。那可能最终就是正确的做法。我希望事情朝这个方向走，这样我们就不必面对那个艰难的取舍：要么不在前沿，没法把研究做到我们想要的程度，也没法像我们希望的那样影响其他机构；要么在前沿，就得接受那些取舍——净效应是正的，但两个方向上的分量都很重。"
+    },
+    {
+      "en": "### (01:05:30) - Misuse vs misalignment",
+      "zh": "### (01:05:30) - 滥用 vs 失准"
+    },
+    {
+      "en": "Dwarkesh Patel (01:03:36 - 01:03:48):",
+      "zh": "Dwarkesh Patel (01:03:36 - 01:03:48):"
+    },
+    {
+      "en": "On the misuse versus misalignment, those are both problems as you mentioned but in the long scheme of things, say 30 years down the line, which do you think will be considered a bigger problem?",
+      "zh": "关于滥用和失准（misalignment），正如你说的，两者都是问题。但把时间拉长，比如往后看 30 年，你觉得哪个会被认为是更大的问题？"
+    },
+    {
+      "en": "Dario Amodei (01:03:48 - 01:04:19):",
+      "zh": "Dario Amodei (01:03:48 - 01:04:19):"
+    },
+    {
+      "en": "I think it's going to be much less than 30 years. I'm worried about both. If you have a model that could in theory, take over the world on its own, if you were able to control that model, then it follows pretty simply that if a model was following the wishes of some small subset of people and not others, then those people could use it to take over the world on their behalf. The very premise of misalignment means that we should be worried about misuse as well, with similar levels of consequences.",
+      "zh": "我觉得远用不了 30 年。两个我都担心。如果你有一个理论上能靠自己接管世界的模型，而你又能控制这个模型，那么很自然地就能推出：如果一个模型只听从一小部分人的意愿、而不听其他人的，那这部分人就可以用它来替自己接管世界。失准这个前提本身就意味着，我们也应该担心滥用，而且后果的量级是相近的。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:04:20 - 01:04:40):",
+      "zh": "Dwarkesh Patel (01:04:20 - 01:04:40):"
+    },
+    {
+      "en": "But some people who might be more doomery than you would say — you're already working towards the optimistic scenario there because you've at least figured out how to align the model with the bad guys. Now you just need to make sure that it's aligned with the good guys instead.",
+      "zh": "但有些比你更悲观的人会说——你其实已经在朝乐观情形努力了，因为你至少搞清楚了怎么让模型跟坏人对齐，现在只需要确保它改成跟好人对齐就行。"
+    },
+    {
+      "en": "Why do you think that you could get to the point where it's aligned with the bad guys? You haven't already solved this.",
+      "zh": "你凭什么认为自己能达到\"跟坏人对齐\"这一步？这个问题你还没解决呢。"
+    },
+    {
+      "en": "Dario Amodei (01:04:40 - 01:05:41):",
+      "zh": "Dario Amodei (01:04:40 - 01:05:41):"
+    },
+    {
+      "en": "I guess if you had the view that alignment is completely unsolvable, then you'd be like, well, we're dead anyway so I don't want to worry about misuse. That's not my position at all.",
+      "zh": "我想，如果你持的观点是对齐根本无解，那你就会说，反正我们都死定了，我不想操心滥用。这完全不是我的立场。"
+    },
+    {
+      "en": "But also you should think in terms of what's a plan that would actually succeed that would make things good. Any plan that actually succeeds, regardless of how hard misalignment is to solve, is going to need to solve misuse as well as misalignment.",
+      "zh": "而且你应该这样思考：什么样的计划才能真正成功、才能让事情变好？任何真正能成功的计划，无论失准问题有多难解，都必须同时解决滥用和失准。"
+    },
+    {
+      "en": "As the AI models get better faster and faster, they're going to create a big problem around the balance of power between countries. They're going to create a big problem around, is it possible for a single individual to do something bad that it's hard for everyone else to stop? Any actual solution that leads to a good future needs to solve those problems as well. If your perspective is, we're screwed because we can't solve the first problem, so don't worry about problems two and three, that's not really a statement. You should worry about problems two and three. They're in our path no matter what.",
+      "zh": "随着 AI 模型越来越强、进步越来越快，它们会在国家之间的权力平衡上制造一个大问题，也会制造另一个大问题：单个个体有没有可能干出别人很难阻止的坏事？任何能通向美好未来的实际方案，都必须一并解决这些问题。如果你的看法是\"第一个问题都解决不了，我们完蛋了，所以别管第二和第三个问题\"，那这话其实等于什么都没说。你应该担心第二和第三个问题，因为无论如何它们都在我们的必经之路上。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:05:42 - 01:05:45):",
+      "zh": "Dwarkesh Patel (01:05:42 - 01:05:45):"
+    },
+    {
+      "en": "Yeah. In the scenario we succeed we have to solve all of them.",
+      "zh": "是的。在我们成功的那个情形里，所有问题都得解决。"
+    },
+    {
+      "en": "Dario Amodei (01:05:45 - 01:05:48):",
+      "zh": "Dario Amodei (01:05:45 - 01:05:48):"
+    },
+    {
+      "en": "We should be planning for success not for failure.",
+      "zh": "我们应该为成功做规划，而不是为失败做规划。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:05:48 - 01:05:57):",
+      "zh": "Dwarkesh Patel (01:05:48 - 01:05:57):"
+    },
+    {
+      "en": "If misuse doesn't happen and the right people have the superhuman models, what does that look like? Who are the right people? Who is actually controlling the model five years from now?",
+      "zh": "如果没有发生滥用，超人类水平的模型掌握在对的人手里，那会是什么样子？谁才是\"对的人\"？五年后到底是谁在控制这个模型？"
+    },
+    {
+      "en": "Dario Amodei (01:05:57 - 01:06:51):",
+      "zh": "Dario Amodei (01:05:57 - 01:06:51):"
+    },
+    {
+      "en": "My view is that these things are powerful enough that I think it's going to involve substantial involvement of some kind of government or assembly of government bodies. There are very naive versions of this. I don't think we should just hand the model over to the UN or whoever happens to be in office at a given time. I could see that going poorly. But it's too powerful. There needs to be some kind of legitimate process for managing this technology, which includes the role of the people building it, includes the role of democratically elected authorities, includes the role of all the individuals who will be affected by it. At the end of the day, there needs to be some politically legitimate process.",
+      "zh": "我的看法是，这些东西强大到一定程度，我认为必然要有某种政府或政府联合体 substantial 地介入。这里面有很天真的版本。我不认为我们应该直接把模型交给联合国，或者交给某个时点恰好在任的人。我能想象那会出问题。但它实在太强大了。必须有一套具有正当性的流程来管理这项技术，其中包括建造它的人的角色，包括民选权力机构的角色，也包括所有会被它影响的个体的角色。归根结底，必须有某种在政治上具有正当性的程序。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:06:51 - 01:07:00):",
+      "zh": "Dwarkesh Patel (01:06:51 - 01:07:00):"
+    },
+    {
+      "en": "But what does that look like? If it's not the case that you just hand it to whoever the President is at the time, what does the body look like?",
+      "zh": "但那具体是什么样子？如果不是直接交给当时的总统，那这个机构长什么样？"
+    },
+    {
+      "en": "Dario Amodei (01:07:00 - 01:07:31):",
+      "zh": "Dario Amodei (01:07:00 - 01:07:31):"
+    },
+    {
+      "en": "It's really hard to know these things ahead of time. People love to propose these broad plans and say, oh, this is the way we should do it. The honest fact is that we're figuring this out as we go along. I think we should try things and experiment with them with less powerful versions of the technology. We need to figure this out in time. But also it's not really the kind of thing you can know in advance.",
+      "zh": "这些事真的很难提前知道。人们总喜欢提出各种宏大的方案，说\"哦，我们就该这么干\"。但老实说，我们也是边做边摸索。我觉得我们应该先用能力较弱的版本去尝试、去做实验。我们需要及时把这些问题想清楚。但这确实不是那种能事先知道答案的事。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:07:31 - 01:07:41):",
+      "zh": "Dwarkesh Patel (01:07:31 - 01:07:41):"
+    },
+    {
+      "en": "The long term benefit trust that you have. How would that interface with this body? Is that the body itself?",
+      "zh": "你说的那个长期利益信托（long term benefit trust），它和这个机构怎么衔接？它就是那个机构本身吗？"
+    },
+    {
+      "en": "Dario Amodei (01:07:41 - 01:08:14):",
+      "zh": "Dario Amodei (01:07:41 - 01:08:14):"
+    },
+    {
+      "en": "I think that the long term benefit trust is a much narrower thing. This is something that makes decisions for Anthropic. This is basically a body. It was described in a recent Vox article. We'll be saying more about it later this year. But it's basically a body that over time gains the ability to appoint the majority of the board seats of Anthropic. It's a mixture of experts in AI alignment, national security, and philanthropy in general.",
+      "zh": "我认为长期利益信托是一个范围窄得多的东西。它是替 Anthropic 做决策的，本质上就是一个机构。最近 Vox 的一篇文章里描述过它，今年晚些时候我们会披露更多细节。但它基本上就是这样一个机构：随着时间推移，它将获得任命 Anthropic 董事会多数席位的权力。它的成员由 AI 对齐、国家安全和公益慈善领域的专家混合组成。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:08:14 - 01:08:22):",
+      "zh": "Dwarkesh Patel (01:08:14 - 01:08:22):"
+    },
+    {
+      "en": "If Anthropic has AGI and if control of Anthropic is handed to them, doesn't that imply that control of AGI itself is handed to them?",
+      "zh": "如果 Anthropic 拥有了 AGI，而 Anthropic 的控制权又交给了他们，这不就意味着 AGI 本身的控制权也交给了他们吗？"
+    },
+    {
+      "en": "Dario Amodei (01:08:22 - 01:09:06):",
+      "zh": "Dario Amodei (01:08:22 - 01:09:06):"
+    },
+    {
+      "en": "That doesn't imply that Anthropic or any other entity should be the entity that makes decisions about AGI on behalf of humanity. I would think of those as different things. If Anthropic does play a broad role, then you'd want to widen that body to a whole bunch of different people from around the world. Or maybe you construe this as very narrow, and then there's some broad committee somewhere that manages all the AGIs of all the companies on behalf of anyone.",
+      "zh": "这并不意味着 Anthropic 或任何其他实体，就应该成为代表全人类对 AGI 做决策的那个实体。我会把这两件事分开看。如果 Anthropic 确实要扮演一个更广泛的角色，那你会希望把这个机构扩大，纳入来自世界各地的一大批不同的人。或者你也可以把它理解得非常狭窄，然后在别处再设一个更广泛的委员会，代表所有人来管理所有公司的所有 AGI。"
+    },
+    {
+      "en": "I don't know. I think my view is you shouldn't be overly constructive and utopian. We're dealing with a new problem here. We need to start thinking now about what are the governmental bodies and structures that could deal with it.",
+      "zh": "我不知道。我的看法是，你不该过度地去搞建构、搞乌托邦。我们面对的是一个全新的问题。我们现在就需要开始思考，什么样的治理机构和结构能够应对它。"
+    },
+    {
+      "en": "### (01:09:06) - What if AI goes well?",
+      "zh": "### (01:09:06) - 如果 AI 进展顺利会怎样？"
+    },
+    {
+      "en": "Dwarkesh Patel (01:09:06 - 01:09:26):",
+      "zh": "Dwarkesh Patel (01:09:06 - 01:09:26):"
+    },
+    {
+      "en": "Okay, so let's forget about governance. Let's just talk about what this going well looks like.",
+      "zh": "好，那我们先把治理放一边，就聊聊\"进展顺利\"是什么样子。"
+    },
+    {
+      "en": "Obviously, there are things we can all agree on: cure all the diseases, solve all the fraud – things all humans would say, 'I'm down for that.' But now it's 2030. You've solved all the real problems that everybody can agree on. What happens next? What are we doing with a superhuman God?",
+      "zh": "显然有些事我们都能达成一致：治愈所有疾病，杜绝所有欺诈——这些事所有人都会说\"我举双手赞成\"。但现在到了 2030 年，你已经解决了所有人都认同的那些真问题。接下来呢？我们要拿一个超人般的\"神\"来做什么？"
+    },
+    {
+      "en": "Dario Amodei (01:09:26 - 01:10:24):",
+      "zh": "Dario Amodei (01:09:26 - 01:10:24):"
+    },
+    {
+      "en": "I actually want to disagree with the framing of something like this. I get nervous when someone says, what are you going to do with a superhuman AI? We've learned a lot of things over the last 150 years about markets and democracy, and each person can define for themselves what the best way for them to have the human experience is, and that societies work out norms and what they value just in this very complex and decentralized way.",
+      "zh": "我其实想反驳一下这种提问框架。每当有人问\"你打算拿一个超人 AI 来干什么\"，我就会紧张。过去 150 年里，我们在市场和民主方面学到了很多：每个人都可以自己定义，什么样的人生体验对自己最好；而社会则以一种极其复杂、去中心化的方式，逐渐形成规范、确立自己所珍视的东西。"
+    },
+    {
+      "en": "If you have these safety problems that can be a reason why there needs to be a certain amount of centralized control from the government until we've solved these problems.",
+      "zh": "如果存在这些安全问题，那可以成为理由，让政府在问题解决之前施加一定程度的集中管控。"
+    },
+    {
+      "en": "But as a matter of — we've solved all the problems, now how do we make things good? I think most people, most groups, most ideologies that started with, let's sit down and think over what the definition of the good life is, have led to disaster.",
+      "zh": "但如果问题是\"所有问题都解决了，现在我们怎么让一切变好\"——我认为，大多数人、大多数群体、大多数意识形态，只要一开始就说\"我们坐下来好好想想美好生活的定义是什么\"，最后都走向了灾难。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:10:24 - 01:10:34):",
+      "zh": "Dwarkesh Patel (01:10:24 - 01:10:34):"
+    },
+    {
+      "en": "But this vision you have of a sort of tolerant, liberal, democracy, market oriented system with AGI. Each person has their own AGI? What does that mean?",
+      "zh": "但你设想的那种宽容、自由、民主、市场导向的体系加上 AGI，每个人都有自己的 AGI？那是什么意思？"
+    },
+    {
+      "en": "Dario Amodei (01:10:34 - 01:11:05):",
+      "zh": "Dario Amodei (01:10:34 - 01:11:05):"
+    },
+    {
+      "en": "I don't know. I don't know what it looks like. I guess what I'm saying is we need to solve the important safety problems and the important externalities. Those could be just narrowly about alignment, there could be a bunch of economic issues that are super complicated and that we can't solve. Subject to that, we should think about what's worked in the past. And in general, unitary visions for what it means to live a good life have not worked out well at all.",
+      "zh": "我不知道。我不知道它会是什么样子。我想说的是，我们需要解决那些重要的安全问题和重要的外部性。这些可能只是狭义的对齐问题，也可能是一堆极其复杂、我们解决不了的经济问题。在这个前提之下，我们应该想想过去什么做法是有效的。而总体来说，那种关于\"何为美好生活\"的单一化愿景，结果都糟糕透顶。"
+    },
+    {
+      "en": "### (01:11:05) - China",
+      "zh": "### (01:11:05) - 中国"
+    },
+    {
+      "en": "Dwarkesh Patel (01:11:05 - 01:11:30):",
+      "zh": "Dwarkesh Patel (01:11:05 - 01:11:30):"
+    },
+    {
+      "en": "On the opposite end of things going well or good actors having control of AI. We might want to touch on China as a potential actor in the space.",
+      "zh": "说完\"进展顺利\"或者说\"好的行动者掌控 AI\"这一端，我们也许该聊聊另一端：中国作为这个领域里一个潜在的行动者。"
+    },
+    {
+      "en": "First of all, being at Baidu and seeing progress in AI happening generally, why do you think the Chinese have underperformed? Baidu had a scaling laws group many years back. Or is the premise wrong and I'm just not aware of the progress that's happening there?",
+      "zh": "首先，你在百度待过，也见证了 AI 领域的整体进展，你觉得中国人为什么表现不及预期？百度很多年前就有 Scaling Laws 小组。还是说这个前提本身就错了，只是我不了解那边正在发生的进展？"
+    },
+    {
+      "en": "Dario Amodei (01:11:30 - 01:12:26):",
+      "zh": "Dario Amodei (01:11:30 - 01:12:26):"
+    },
+    {
+      "en": "The scaling laws group, that was an offshoot of the stuff we did with speech so there were still some people there but that was a mostly Americanized lab. I was there for a year. That was my first foray into deep learning. It was led by Andrew Ng. I never went to China. It was like a US lab. That was somewhat disconnected, although it was an attempt by a Chinese entity to kind of get into the game.",
+      "zh": "那个 Scaling Laws 小组，是我们做语音研究那摊工作的一个分支，所以当时还有一些人在那儿，但那基本上是个美国化的实验室。我在那儿待了一年，那是我第一次涉足深度学习，由吴恩达（Andrew Ng）领导。我从没去过中国，那就是个美国式的实验室。它跟总部 somewhat 脱节，尽管它是一家中国实体试图入局的尝试。"
+    },
+    {
+      "en": "Since then I think they've maybe been very commercially focused and not as focused on these fundamental research side of things around scaling laws. I do think because of all the excitement with the release of ChatGPT in November or so, that's been a starting gun for them as well. And they're trying very aggressively to catch up now.",
+      "zh": "从那以后，我觉得他们可能一直非常聚焦商业化，而不太关注 Scaling Laws 这类基础研究。不过我确实认为，去年 11 月前后 ChatGPT 发布带来的那股热潮，对他们来说也是一声发令枪。他们现在正在非常激进地追赶。"
+    },
+    {
+      "en": "I think the US is substantially ahead but they're trying very hard to catch up now.",
+      "zh": "我认为美国大幅领先，但他们现在正在拼命追赶。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:12:26 - 01:12:32):",
+      "zh": "Dwarkesh Patel (01:12:26 - 01:12:32):"
+    },
+    {
+      "en": "How do you think China thinks about AGI? Are they thinking about safety and misuse or not?",
+      "zh": "你觉得中国是怎么看待 AGI 的？他们有没有在考虑安全和滥用的问题？"
+    },
+    {
+      "en": "Dario Amodei (01:12:32 - 01:13:21):",
+      "zh": "Dario Amodei (01:12:32 - 01:13:21):"
+    },
+    {
+      "en": "I don't really have a sense. One concern I would have are people saying things like, China isn't going to develop an AI because they like stability or they're going to have all these restrictions to make sure things are in line with what the CCP wants. That might be true in the short term and for consumer products. My worry is that if the basic incentives are about national security and power, that's going to become clear sooner or later. If they see this as a source of national power, they're going to at least try to do what's most effective, and that could lead them in the direction of AGI.",
+      "zh": "我其实没什么感觉。我担心的一个点是，有人会说\"中国不会去开发 AI，因为他们喜欢稳定\"，或者\"他们会设置各种限制，确保一切都符合中共的意愿\"。短期来看、就消费级产品而言，这可能是对的。我担心的是，如果底层的激励是国家安全和实力，那这一点迟早会显现出来。如果他们把这视为国家实力的来源，他们至少会去尝试最有效的做法，而那可能把他们引向 AGI 的方向。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:13:10 - 01:13:21):",
+      "zh": "Dwarkesh Patel (01:13:10 - 01:13:21):"
+    },
+    {
+      "en": "Assume they just get your blueprints or your code base or something, is it possible for them to spin up their own lab that is competitive at the frontier with the leading American companies?",
+      "zh": "假设他们直接拿到了你们的蓝图或者代码库之类的东西，他们有可能迅速搭起自己的实验室，在前沿水平上与美国领先公司竞争吗？"
+    },
+    {
+      "en": "Dario Amodei (01:13:21 - 01:14:12):",
+      "zh": "Dario Amodei (01:13:21 - 01:14:12):"
+    },
+    {
+      "en": "I don't know about fast but I'm concerned about this. This is one reason why we're focusing so hard on cybersecurity. We've worked with our cloud providers. We had this blog post out about security where we said we have a two key system for access to the model weights. We have other measures that we put in place or are thinking of putting in place that we haven't announced. We don't want an adversary to know about them, but we're happy to talk about them broadly.",
+      "zh": "快不快我不知道，但我确实担心这件事。这也是我们如此重视网络安全的原因之一。我们和云服务提供商合作过。我们发过一篇关于安全的博客文章，里面提到我们对模型权重的访问采用了双密钥机制。我们还采取了一些其他措施，或者正在考虑采取一些尚未公布的措施。我们不希望对手知道这些细节，但我们乐意从大方向上谈谈。"
+    },
+    {
+      "en": "By the way all this stuff we're doing is not sufficient yet for a super determined state level actor at all. I think it will defend against most attacks and against a state level actor who's less determined. But there's a lot more we need to do, and some of it may require new research on how to do security.",
+      "zh": "顺便说一句，我们做的这一切，对于一个意志极其坚定的国家级行为体来说还远远不够。我认为它能防住大多数攻击，也能防住决心不那么强的国家级行为体。但我们要做的还有很多，其中一部分可能需要在\"如何做安全\"这个问题上做新的研究。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:14:12 - 01:14:35):",
+      "zh": "Dwarkesh Patel (01:14:12 - 01:14:35):"
+    },
+    {
+      "en": "Let's talk about what it would take at that point. We're at Anthropic offices and it's got good security. We had to get badges and everything to come in here. But what does the eventual version of this building or bunker or whatever where the AGI is built look like? Is it a building in the middle of San Francisco or are you out in the middle of Nevada or Arizona? What is a point in which you're Los Alamos-ing it?",
+      "zh": "那我们聊聊到那个时候需要什么条件。我们现在在 Anthropic 的办公室，安保做得不错，进来还得刷门禁卡什么的。但最终版的那栋楼、那个地堡，或者随便什么建造 AGI 的地方，会是什么样？是旧金山市中心的一栋楼，还是你们跑到内华达或亚利桑那的荒野里去？到什么程度你们就要搞成洛斯阿拉莫斯（Los Alamos）那样了？"
+    },
+    {
+      "en": "Dario Amodei (01:14:36 - 01:15:11):",
+      "zh": "Dario Amodei (01:14:36 - 01:15:11):"
+    },
+    {
+      "en": "At one point there was a running joke somewhere that the way building AGI would look like is, there would be a data center next to a nuclear power plant next to a bunker, and that we'd all kind of live in the bunker and everything would be local so it wouldn't get on the Internet.",
+      "zh": "曾经有个流传的玩笑说，造 AGI 的场景大概是这样：一个数据中心挨着一座核电站，核电站再挨着一个地堡，我们所有人都住在地堡里，一切都是本地的，这样就不会连上互联网。"
+    },
+    {
+      "en": "If we take the rate at which all this is going to happen seriously, which I can't be sure of, then it does make me think that something like that might happen, but maybe not something quite as cartoonish.",
+      "zh": "如果我们认真对待这一切发生的速度——这一点我也没法确定——那确实让我觉得类似的事情可能会发生，只不过未必有那么漫画式夸张。"
+    },
+    {
+      "en": "### (01:15:11) - How to think about alignment",
+      "zh": "### (01:15:11) - 如何看待对齐"
+    },
+    {
+      "en": "Dwarkesh Patel (01:15:11 - 01:15:21)",
+      "zh": "Dwarkesh Patel (01:15:11 - 01:15:21)"
+    },
+    {
+      "en": "What is the timescale on which you think alignment is solvable? If these models are getting to human level in some things in two to three years, what is the point at which they're aligned?",
+      "zh": "你认为对齐问题在多长的时间尺度上可解？如果这些模型在两三年内就能在某些事情上达到人类水平，那它们什么时候才算是对齐的？"
+    },
+    {
+      "en": "Dario Amodei (01:15:21 - 01:17:34)",
+      "zh": "Dario Amodei (01:15:21 - 01:17:34)"
+    },
+    {
+      "en": "This is a really difficult question because I actually think often people are thinking about alignment in the wrong way. There's a general feeling that it's like models are misaligned or there's like an alignment problem to solve. Like, someday we'll crack the Riemann hypothesis. I don't quite think it's like that. Not in a way that's worse or better. It might be just as bad or just as unpredictable.",
+      "zh": "这是个很难回答的问题，因为我觉得人们思考对齐问题的方式往往就不对。大家普遍有一种感觉：模型是\"未对齐的\"，存在一个待解的对齐难题，就像总有一天我们会攻克黎曼猜想那样。我不太觉得事情是这样的。倒不是说实际情况更好或更糟——它可能同样糟糕，同样难以预测。"
+    },
+    {
+      "en": "When I think of why am I scared, there’s a few things I think of — One is, the thing that's really hard to argue with is: There will be powerful models. They will be agentic. We're getting towards them. If such a model wanted to wreak havoc and destroy humanity or whatever, we have basically no ability to stop it. If that's not true, at some point we will reach the point where it's true as we scale the models. So that definitely seems to be the case.",
+      "zh": "要说我为什么害怕，我会想到几件事。第一件几乎无可辩驳：未来会出现强大的模型，它们会具备 Agent 式的自主行动能力，而我们正在朝那个方向逼近。如果这样一个模型想要大肆破坏、毁灭人类之类的，我们基本上没有任何能力阻止它。就算现在还不是这样，随着我们不断 scale 模型，总有一天会变成这样。所以这一点看起来是确定无疑的。"
+    },
+    {
+      "en": "A second thing that seems to be the case is that we seem to be bad at controlling the models. Not in any particular way, but they’re just statistical systems and you can ask them a million things and they can say a million things and reply. And you might not have thought of a millionth and one thing that does something crazy. Or when you train them, you train them in this very abstract way and you might not understand all the consequences of what they do in response to that. The best example we've seen of that is Bing and Sydney. I don't know how they trained that model. I don't know what they did to make it do all this weird stuff like threaten people and have this weird obsessive personality. But what it shows is that we can get something very different from and maybe opposite to what we intended.",
+      "zh": "第二件看起来同样成立的事是：我们似乎并不擅长控制模型。不是说在某个具体方面不行，而是它们本质上就是统计系统——你可以问它们一百万个问题，它们能回你一百万种答案，而你未必想得到第一百万零一个问题会触发某种疯狂的举动。或者说，你训练它们的方式非常抽象，你未必理解这种训练带来的所有后果。我们见过的最好例子就是 Bing 和 Sydney。我不知道他们是怎么训练那个模型的，也不知道他们做了什么，让它干出那些怪事——威胁用户、表现出一种古怪的偏执人格。但它说明了一点：我们最终得到的东西，可能与我们想要的截然不同，甚至完全相反。"
+    },
+    {
+      "en": "I actually think fact number one and fact number two are enough to be really worried. You don't need all this detailed stuff about convergent instrumental goals or analogies to evolution. One and two for me are pretty motivated. Okay, this thing's going to be powerful. It could destroy us. And all the ones we've built so far are at pretty decent risk of doing some random shit we don't understand.",
+      "zh": "我其实认为，光凭事实一和事实二，就足以让人非常担忧了。你不需要那些关于趋同工具性目标（convergent instrumental goals）的详细论证，也不需要拿进化来类比。对我来说，一和二已经足够有说服力：好，这东西将会很强大，它可能毁灭我们；而到目前为止我们造出来的所有模型，都有相当大的风险干出一些我们无法理解的随机蠢事。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:17:34 - 01:17:57):",
+      "zh": "Dwarkesh Patel (01:17:34 - 01:17:57):"
+    },
+    {
+      "en": "If you say that we're going to get something with bioweapons or something that could be dangerous in two to three years, does the research agenda you have of mechanistic interpretability, constitutional AI and other RLHF stuff meaningfully contribute to preventing that in two to three years?",
+      "zh": "如果你说两三年内我们就会得到能制造生物武器之类危险东西的模型，那你们现在的研究议程——机制可解释性（mechanistic interpretability）、Constitutional AI，以及其他 RLHF 相关的工作——能在两三年内对防止这种情况起到实质性作用吗？"
+    },
+    {
+      "en": "Dario Amodei (01:17:57 - 01:21:04):",
+      "zh": "Dario Amodei (01:17:57 - 01:21:04):"
+    },
+    {
+      "en": "People talk about doom by default or alignment by default. I think it might be kind of statistical. With the current models, you might get Bing or Sydney or you might get Claude. If we take our current understanding and move that to very powerful models, you might just be in this world where you make something and depending on the details, maybe it's totally fine. Not really alignment by default, but just depends on a lot of the details. If you're very careful about all those details and you know what you're doing, you're getting it right but we have a high susceptibility to, you mess something up in a way that you didn't really understand was connected to something else. Actually, instead of making all the humans happy, it wants to turn them into pumpkins, just some weird shit. Because the models are so powerful, they're like these giants that are standing in a landscape and if they start to move their arms around randomly, they could just break everything.",
+      "zh": "人们常谈\"默认毁灭\"（doom by default）或\"默认对齐\"（alignment by default）。我觉得这事可能更像是一种统计现象。用现在的模型，你可能得到 Bing 或 Sydney，也可能得到 Claude。如果我们把现有的认知搬到非常强大的模型上，你可能就处在这样一个世界里：你造出一个东西，结果好不好取决于各种细节，也许完全没问题。这不算是\"默认对齐\"，只是取决于大量细节。如果你对每个细节都非常小心，也清楚自己在做什么，那你就能做对；但我们极容易犯这种错——你在某处搞砸了一点，却没意识到它跟别的东西有关联。结果它不是想让全人类幸福，而是想把人类都变成南瓜，就是这类莫名其妙的事。因为这些模型太强大了，它们就像矗立在大地上的一群巨人，一旦开始胡乱挥舞手臂，就可能把一切都砸个稀烂。"
+    },
+    {
+      "en": "I'm starting it with that kind of framing because I don't think we're aligned by default, I don't think we're doomed by default and have some problem we need to solve. It has some kind of different character.",
+      "zh": "我先用这个框架来开场，是因为我既不认为我们\"默认对齐\"，也不认为我们\"默认毁灭\"、面前摆着一个必须解决的难题。这件事的性质有些不一样。"
+    },
+    {
+      "en": "Now what I do think is that hopefully within a timescale of two to three years we get better at diagnosing when the models are good and when they're bad. We get better at increasing our repertoire of methods to train the model that they're less likely to do bad things and more likely to do good things in a way that isn't just relevant to the current models but scales. And we can help develop that with interpretability as the test set. I don't think of it as, oh, man, we tried RLHF, it didn't work. We tried Constitutional AI, it didn't work. We tried this other thing, it didn't work. We tried mechanistic interpretability. Now we're going to try something else. I think this frame of like, man, we haven't cracked the problem yet, we haven't solved the Riemann hypothesis isn't quite right.",
+      "zh": "我确实认为的是：希望在两三年这个时间尺度内，我们能更善于诊断模型什么时候表现好、什么时候表现坏；我们能扩充训练方法的手段库，让模型更不容易做坏事、更容易做好事，而且这些方法不只适用于当前的模型，还能随规模扩展。我们可以借助可解释性作为测试集来推动这件事。我不会这样想：唉，我们试了 RLHF，没用；试了 Constitutional AI，没用；试了别的办法，也没用；试了机制可解释性，现在我们又要去试别的了。那种\"唉，我们还没攻克这个问题，还没解出黎曼猜想\"的思路，我觉得不太对。"
+    },
+    {
+      "en": "Already with today's systems, we are not very good at controlling them and the consequences of that could be very bad. We just need to get more ways of increasing the likelihood that we can control our models and understand what's going on in them. And we have some of them so far. They aren't that good yet. But I don't think of this as binary. It works or it does not work. We're going to develop more. And I do think that over the next two to three years we're going to start eating that probability mass of ways things can go wrong. It's like in the core safety views paper, there's a probability mass of how hard the problem is.",
+      "zh": "即便是今天的系统，我们也已经很不太擅长控制它们了，而这带来的后果可能非常糟糕。我们只是需要更多手段，来提高我们能控制模型、理解模型内部发生了什么的概率。目前我们已经有一些手段，只是还不够好。但我不把这看成非黑即白的事——要么管用，要么不管用。我们会开发出更多手段。而且我确实认为，未来两三年里，我们会开始一点点吃掉\"事情可能出错\"的那部分概率质量。就像 core safety views 那篇文章里说的，问题有多难，本身也存在一个概率质量分布。"
+    },
+    {
+      "en": "I feel like that way of stating it isn't really even quite right because I don't feel like it's the Riemann hypothesis to solve. It's almost like right now if I try and juggle five balls or something, I can juggle three balls, I actually can, but I can't juggle five balls at all. You have to practice a lot to do that. If I were to do that, I would almost certainly drop them. And then just over time, you just get better at the task of controlling the balls.",
+      "zh": "我甚至觉得连这种表述都不完全准确，因为我不觉得这是一个待解的黎曼猜想。它更像是：现在让我抛接五个球试试——我能抛三个球，真的可以，但五个球我完全玩不转。要做到那一点得练很久。如果我现在硬上，几乎肯定会把球掉一地。而随着时间推移，你会在\"控制这些球\"这件事上越来越熟练。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:21:04 - 01:21:29):",
+      "zh": "Dwarkesh Patel (01:21:04 - 01:21:29):"
+    },
+    {
+      "en": "On that post in particular, what is your personal probability distribution? For the audience, the three possibilities are: One, it is trivial to align these models with RLHF++. Two, it is a difficult problem, but one that a big company could solve. Three, something that is basically impossible for human civilization currently to solve. If I'm capturing those three, What is your probability distribution over those three?",
+      "zh": "具体就那篇文章而言，你个人的概率分布是怎样的？给听众交代一下，文中列了三种可能：一，用 RLHF++ 就能轻松对齐这些模型；二，这是个难题，但一家大公司有能力解决；三，这是当前人类文明基本上无法解决的问题。如果我概括得没错，你对这三种情况的概率分布是什么？"
+    },
+    {
+      "en": "Dario Amodei (01:21:29 - 01:21:44):",
+      "zh": "Dario Amodei (01:21:29 - 01:21:44):"
+    },
+    {
+      "en": "I'm not super into questions like what's your probability distribution of X? I think all of those have enough likelihood that they should be considered seriously. The question I'm much more interested in is, what could we learn that shifts probability mass between them?",
+      "zh": "我不太热衷于\"你对 X 的概率分布是多少\"这类问题。我认为这三种情况的可能性都足够大，都值得认真对待。我更感兴趣的问题是：我们能获得什么样的新认识，从而在这三者之间转移概率质量？"
+    },
+    {
+      "en": "Dwarkesh Patel (01:21:44 - 01:21:45 ):",
+      "zh": "Dwarkesh Patel (01:21:44 - 01:21:45):"
+    },
+    {
+      "en": "What is the answer to that?",
+      "zh": "那这个问题的答案是什么？"
+    },
+    {
+      "en": "Dario Amodei (01:21:45 - 01:23:09):",
+      "zh": "Dario Amodei (01:21:45 - 01:23:09):"
+    },
+    {
+      "en": "I think that one of the things mechanistic interpretability is going to do more than necessarily solve problems is, it's going to tell us what's going on when we try to align models. It's basically going to teach us about this. One way I could imagine concluding that things are very difficult is if mechanistic interpretability sort of shows us that problems tend to get moved around instead of being stamped out or that, you get rid of one problem, you create another one. Or it might inspire us or give us insight into why problems are persistent or hard to eradicate or crop up.",
+      "zh": "我认为机制可解释性要做的事，与其说是解决问题，不如说是告诉我们：当我们尝试对齐模型时，究竟发生了什么。它本质上是让我们对这件事有所认识。我能设想的一种得出\"事情非常困难\"这一结论的路径是：机制可解释性向我们显示，问题往往只是被挪来挪去，而不是被彻底消灭；或者你解决了一个问题，又制造出另一个。又或者，它能启发我们，让我们洞察到为什么这些问题如此顽固、难以根除，或者总是冒出来。"
+    },
+    {
+      "en": "For me to really believe some of these stories about, oh, there's always this convergent goal in this particular direction. I think the abstract story is not uncompelling, but I don't find it really compelling either, nor do I find it necessary to motivate all the safety work.",
+      "zh": "要让我真正相信那类说法——\"哦，总存在一个朝某个特定方向的趋同目标\"——我觉得那个抽象论证不算没有说服力，但也谈不上多有说服力，而且我也不认为非得靠它才能论证安全工作的必要性。"
+    },
+    {
+      "en": "But the kind of thing that would really be like, oh man, we can't solve this is like, we see it happening inside the X-ray. I think right now there's way too many assumptions, there's way too much overconfidence about how all this is going to go. I have a substantial probability mass on — this all goes wrong, it's a complete disaster, but in a completely different way than anyone had anticipated it would.",
+      "zh": "真正会让我觉得\"完了，这问题解决不了\"的情形，是我们在这台\"X 光机\"里亲眼看到它正在发生。我觉得现在关于这一切会如何发展，假设太多，过度自信也太多。我给这样一种情形分配了相当可观的概率质量：一切都出了岔子，是一场彻底的灾难，但出岔子的方式跟所有人预想的完全不同。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:23:09 - 01:23:25):",
+      "zh": "Dwarkesh Patel (01:23:09 - 01:23:25):"
+    },
+    {
+      "en": "It would be beside the point to ask how it could go different than anyone anticipated.",
+      "zh": "再追问它会以何种谁都没预料到的方式出错，恐怕就问偏了。"
+    },
+    {
+      "en": "On this, in particular, what information would be relevant? How much would the difficulty of aligning Claude 3 and the next generation of models be? Is that a big piece of information?",
+      "zh": "具体就这一点来说，什么信息是相关的？对齐 Claude 3 及下一代模型的难度有多大——这算是一条重要信息吗？"
+    },
+    {
+      "en": "Dario Amodei (01:23:25 - 01:24:07):",
+      "zh": "Dario Amodei (01:23:25 - 01:24:07):"
+    },
+    {
+      "en": "I think the people who are most worried are predicting that all the subhuman AI models are going to be alignable, They're going to seem aligned. They're going to deceive us in some way. It certainly gives us some information but I am more interested in what mechanistic interpretability can tell us because, again, you see this X ray, it would be too strong to say it doesn't lie, but at least in the current systems, it doesn't feel like it's optimizing against us. There are exotic ways that it could. I don't think anything is a safe bet here, but it's the closest we're going to get to something that isn't actively optimizing against us.",
+      "zh": "我觉得最担心的那批人预测的是：所有低于人类水平的 AI 模型都会是可对齐的，它们会看起来是对齐的，却会以某种方式欺骗我们。这当然给了我们一些信息，但我更感兴趣的是机制可解释性（mechanistic interpretability）能告诉我们什么。因为还是那句话，你看到的是这张 X 光片——说它\"不会撒谎\"太绝对了，但至少在目前的系统里，感觉不到它在针对我们做优化。它有可能通过一些奇特的方式这么做。我不认为这里有什么是稳赢的判断，但这已经是我们能拿到的、最接近\"没有在主动针对我们做优化\"的东西了。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:24:07 - 01:24:31):",
+      "zh": "Dwarkesh Patel (01:24:07 - 01:24:31):"
+    },
+    {
+      "en": "Let's talk about the specific methods other than mechanistic interpretability that you guys are researching. When we talk about RLHF or Constitution AI, if you had to put it in terms of human psychology, what is the change that is happening? Are we creating new drives, new goals, new thoughts? How is the model changing in terms of psychology?",
+      "zh": "我们来聊聊除了机制可解释性之外，你们在研究的那些具体方法。当我们谈 RLHF 或者 Constitutional AI 时，如果非要用人类心理学的语言来描述，发生的到底是什么变化？我们是在创造新的驱力、新的目标、新的想法吗？从心理学的角度看，模型是怎么变的？"
+    },
+    {
+      "en": "Dario Amodei (01:24:31 - 01:25:18):",
+      "zh": "Dario Amodei (01:24:31 - 01:25:18):"
+    },
+    {
+      "en": "All those terms are inadequate for describing what's happening. It's not clear how useful they are as abstractions for humans either. I think we don't have the language to describe what's going on. And again, I'd love to have the X-ray. I'd love to look inside and say and kind of actually know what we're talking about instead of basically making up words, which is what I do what you're doing in asking this question. We should just be honest. We really have very little idea what we're talking about. It would be great to say, well, what we actually mean by that is this circuit within here turns on, and after we've trained the model, then this circuit is no longer operative or weaker. It's going to take a lot of work to be able to do that.",
+      "zh": "所有这些词都不足以描述正在发生的事。而且这些抽象概念对人类本身有多大用处，也不清楚。我觉得我们根本没有描述这件事的语言。所以还是那句话，我很想有那张 X 光片，很想能看进去，真正知道我们在说什么，而不是像现在这样基本上在生造词汇——我在这么干，你问这个问题时也在这么干。我们应该老实承认：我们其实几乎不知道自己在说什么。理想的情况是能说，我们这句话真正的意思是，模型内部的这条回路被激活了，而训练之后这条回路不再起作用，或者变弱了。要做到这一点，还需要大量的工作。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:25:18 - 01:25:41):",
+      "zh": "Dwarkesh Patel (01:25:18 - 01:25:41):"
+    },
+    {
+      "en": "Model organisms, which you hinted at before when you said we're doing these evaluations to see if they're capable of doing dangerous things now and currently not, how worried are you about a lab leak scenario? Where in fine tuning it or in trying to get these models to elicit dangerous behaviors, make bioweapons or something, you leak somehow and it actually makes the bioweapons instead of telling you it can make the bioweapons.",
+      "zh": "说说\"模式生物\"（model organisms）吧，你前面提到过，说我们在做这些评估，看模型现在是否有能力做危险的事，目前还没有。那你有多担心\"实验室泄漏\"式的情形？也就是在微调、或者试图诱导这些模型表现出危险行为、制造生物武器之类的过程中， somehow 泄漏了出去，结果它真的造出了生物武器，而不只是告诉你它能造。"
+    },
+    {
+      "en": "Dario Amodei (01:25:41 - 01:26:28):",
+      "zh": "Dario Amodei (01:25:41 - 01:26:28):"
+    },
+    {
+      "en": "It's not that much of a concern with today's passive models. If we were to fine tune a model, we would do it privately and we work with the experts and so the leak would be like, suppose the model got open sourced or something. For now, it's mostly a security issue.",
+      "zh": "对今天这些被动的模型来说，这不是什么大问题。如果我们要微调一个模型，会在内部私下做，并且和相关专家合作，所以所谓泄漏大概是模型被开源了之类的情况。就目前而言，这主要是个安全问题。"
+    },
+    {
+      "en": "In terms of models truly being dangerous, we do have to worry that if we make a truly powerful model and we're trying to see what makes it dangerous or safe, then there could be more of a one shot thing where there’s some risk that the model takes over. The main way to control that is to make sure that the capabilities of the model that we test are not such that they're capable of doing this.",
+      "zh": "至于模型是否真的危险，我们确实得担心：如果我们造出了一个真正强大的模型，又想去测试它到底危险在哪、安全在哪，那就更像是一次性的事——存在模型接管的风险。控制这一点的主要办法，是确保我们测试的模型，其能力还没到能干成这件事的程度。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:26:28 - 01:26:32):",
+      "zh": "Dwarkesh Patel (01:26:28 - 01:26:32):"
+    },
+    {
+      "en": "At what point would the capabilities be so high where you say, I don't even want to test this?",
+      "zh": "能力高到什么程度，你会说\"我连测都不想测\"？"
+    },
+    {
+      "en": "Dario Amodei (01:26:32 - 01:26:36):",
+      "zh": "Dario Amodei (01:26:32 - 01:26:36):"
+    },
+    {
+      "en": "Well, there's different things. There's capability testing..",
+      "zh": "嗯，这要分几种情况。有能力测试……"
+    },
+    {
+      "en": "Dwarkesh Patel (01:26:36 - 01:26:40):",
+      "zh": "Dwarkesh Patel (01:26:36 - 01:26:40):"
+    },
+    {
+      "en": "But that itself could lead to... If you're testing replicate, what if it actually does?",
+      "zh": "但测试本身就可能引出问题……如果你在测它能不能自我复制，万一它真复制了呢？"
+    },
+    {
+      "en": "Dario Amodei (01:26:40 - 01:27:16):",
+      "zh": "Dario Amodei (01:26:40 - 01:27:16):"
+    },
+    {
+      "en": "Sure. But I think what you want to do is you want to extrapolate. We've talked with Arc about this. You have factors of two of compute, where you're like, can the model do something like open up an account on AWS and make some money for itself? Some of the things that are obvious prerequisites to complete survival in the wild. Just set those thresholds very well below and then as you proceed upward from there, do kind of more and more rigorous tests and be more and more careful about what it is you're doing.",
+      "zh": "当然。但我觉得你要做的是外推。我们和 ARC 讨论过这个。算力每翻一倍，你就去看：模型能不能做到比如在 AWS 上开个账户、给自己挣点钱这类事？这些都是在野外独立生存的一些显而易见的前提条件。把这些阈值设在远低于危险水平的位置，然后随着能力往上走，再做越来越严格的测试，对自己在做的事也越来越小心。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:27:16 - 01:27:29):",
+      "zh": "Dwarkesh Patel (01:27:16 - 01:27:29):"
+    },
+    {
+      "en": "On Constitution AI, who decides what the constitution for the next generation of models or a potentially superhuman model is? How is that actually written?",
+      "zh": "关于 Constitutional AI，下一代模型、乃至可能超越人类的模型，它的\"宪法\"由谁来定？具体是怎么写出来的？"
+    },
+    {
+      "en": "Dario Amodei (01:27:29 - 01:29:17):",
+      "zh": "Dario Amodei (01:27:29 - 01:29:17):"
+    },
+    {
+      "en": "Initially to make the constitution, we just took some stuff that was broadly agreed on, like the UN declaration on Human Rights and some of the stuff from Apple's Terms of Service. Stuff that's consensus on what's acceptable to say or what basic things are able to be included.",
+      "zh": "最初制定宪法时，我们就是拿了一些有广泛共识的东西，比如《联合国人权宣言》，还有 Apple 服务条款里的一些内容。都是关于什么话可以说、哪些基本内容可以纳入的共识性材料。"
+    },
+    {
+      "en": "One, for future constitutions, we're looking into more participatory processes for making these. But beyond that, I don't think there should be one constitution for a model that everyone uses. The model’s constitution should be very simple. It should only have very basic facts that everyone would agree on. Then there should be a lot of ways that you can customize, including appending constitutions. And beyond that, we're developing new methods. I'm not imagining that this or this alone is the method that we'll use to train superhuman AI. Many of the parts of capability training may be different, and so it could look very different.",
+      "zh": "第一，对于未来的宪法，我们在研究更具参与性的制定流程。但除此之外，我不认为应该有一部所有人都用的统一宪法。模型的宪法应该非常简单，只包含所有人都会认同的最基本的事实。然后应该有很多定制的方式，包括追加宪法条款。再往后，我们还在开发新方法。我并不设想这就是、或者仅凭这一种方法就能用来训练超人类 AI。能力训练的很多环节可能会不一样，所以最终形态可能差别很大。"
+    },
+    {
+      "en": "There are levels above this. I'm pretty uncomfortable with: here's the AI's constitution, it's going to run the world. From just normal lessons from how societies work and how politics works, that strikes me as fanciful.",
+      "zh": "在这之上还有更高的层级。我对\"这就是 AI 的宪法，它将统治世界\"这种说法相当不安。从社会如何运转、政治如何运转的常识来看，我觉得这纯属幻想。"
+    },
+    {
+      "en": "Even after we've mitigated the safety issues, any good future, even if it has all these security issues that we need to solve, it somehow needs to end with something that's more decentralized and less like a godlike super. I just don't think that ends well.",
+      "zh": "即便我们把安全问题都缓解了，任何一个好的未来——哪怕还有一堆需要解决的安全难题——最终总得落到某种更去中心化、更不像一个神一样的超级存在的东西上。我就是不觉得那条路会有好结果。"
+    },
+    {
+      "en": "### (01:29:18) - Manhattan Project",
+      "zh": "### (01:29:18) - 曼哈顿计划"
+    },
+    {
+      "en": "Dwarkesh Patel (01:29:18 - 01:29:26):",
+      "zh": "Dwarkesh Patel (01:29:18 - 01:29:26):"
+    },
+    {
+      "en": "What scientists from the Manhattan Project do you respect most in terms of, they acted most ethically under the constraints they were given. Is there one that comes to mind?",
+      "zh": "曼哈顿计划里的科学家中，你最敬重谁？就是说，在他们所处的约束条件下，谁的行为最合乎伦理。有没有一个立刻浮现在脑海里的名字？"
+    },
+    {
+      "en": "Dario Amodei (01:29:26 - 01:30:45):",
+      "zh": "Dario Amodei (01:29:26 - 01:30:45):"
+    },
+    {
+      "en": "I don't know. There's a lot of answers you could give. I'm definitely a fan of Szilard for having kind of figured it out. He was then against the actual dropping of the bomb. I don't actually know the history well enough to have an opinion on whether the demonstration of the bomb could have ended the war. I mean that involves a bunch of facts about Imperial Japan that are complicated and that I'm not an expert on. But Szilard, he discovered this stuff early, he kept it secret, patented some of it and put it in the hands of the British Admiralty. He seemed to display the right kind of awareness as well as discovering stuff. It was when I read that book that when I wrote this big blob of compute doc and I only showed it to a few people and there were other docs that I showed to almost no one. I was a bit inspired by this.",
+      "zh": "说不好，可以给出很多答案。我肯定很欣赏西拉德（Szilard），因为他算是早早看明白了这件事，后来又反对真的投下原子弹。我其实对这段历史了解得不够深，没法判断\"演示一次核爆是否就能结束战争\"——那涉及一堆关于日本帝国的复杂事实，我不是这方面的专家。但西拉德很早就发现了这些东西，他把它保密，申请了部分专利，并交到了英国海军部手里。他似乎既做出了发现，也展现出了恰当的那种警觉。正是读了那本书之后，我写了那份关于算力的大篇幅文档，只给少数几个人看过；还有些文档我几乎没给任何人看。这在一定程度上是受了他的启发。"
+    },
+    {
+      "en": "Again, we could all get self aggrandizing here. Like we don't know if it's actually going to be something on par with the Manhattan project. This could all be just Silicon Valley people building technology and just having delusions of grandeur. I don't know how it's going to turn out.",
+      "zh": "不过话说回来，我们都可能在这里自我抬高。我们并不知道这是不是真的能和曼哈顿计划相提并论。也可能这一切不过是一群硅谷人在造技术，顺便做着宏大的白日梦。我不知道最后会怎样。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:30:45 - 01:30:48):",
+      "zh": "Dwarkesh Patel (01:30:45 - 01:30:48):"
+    },
+    {
+      "en": "I mean, if the scaling stuff is true then it's bigger than the Manhattan Project.",
+      "zh": "我是说，如果 Scaling 那套说法是真的，那它就比曼哈顿计划更大。"
+    },
+    {
+      "en": "Dario Amodei (01:30:48 - 01:30:56):",
+      "zh": "Dario Amodei (01:30:48 - 01:30:56):"
+    },
+    {
+      "en": "Yeah, it certainly could be bigger. I think we should always maintain this attitude that it's really easy to fool yourself.",
+      "zh": "是啊，确实可能更大。我觉得我们始终应该保持这样一种态度：人是很容易骗到自己的。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:30:57 - 01:31:05):",
+      "zh": "Dwarkesh Patel (01:30:57 - 01:31:05):"
+    },
+    {
+      "en": "If you're a physicist during World War II and you were asked by the government to contribute non replaceable research to the Manhattan Project, what do you think you would have said?",
+      "zh": "如果你是二战时期的一名物理学家，政府请你为曼哈顿计划贡献别人替代不了的研究，你觉得自己当时会怎么回答？"
+    },
+    {
+      "en": "Dario Amodei (01:31:05 - 01:31:21):",
+      "zh": "Dario Amodei (01:31:05 - 01:31:21):"
+    },
+    {
+      "en": "Given you're in a war with the Nazis, I don't really see much choice but to do it if it's possible. You have to figure it's going to be done within ten years or so by someone.",
+      "zh": "既然你在和纳粹打仗，只要做得出来，我真看不出还有什么别的选择。你得想到，这事十年左右总会有人做成。"
+    },
+    {
+      "en": "### (01:31:31) - Is modern security good enough?",
+      "zh": "### (01:31:31) - 现有的安全防护够不够？"
+    },
+    {
+      "en": "Dwarkesh Patel (01:31:31 - 01:31:48):",
+      "zh": "Dwarkesh Patel (01:31:31 - 01:31:48):"
+    },
+    {
+      "en": "Regarding cybersecurity, what should we make of the fact that there's a whole bunch of tech companies which have ordinary tech company security policy and it's not obvious that they've been hacked publicly. Coinbase still has its bitcoin. As far as I know my Gmail hasn't been leaked.",
+      "zh": "说到网络安全，我们该怎么看待这样一个事实：有一大批科技公司用的只是普通科技公司的安全策略，而并没有明显迹象表明它们被公开攻破过。Coinbase 的比特币还在，据我所知我的 Gmail 也没被泄露。"
+    },
+    {
+      "en": "Should we take from that that current status quo tech company security practices are good enough for AGI or just simply that nobody has tried hard enough?",
+      "zh": "我们该由此得出结论说，当下科技公司的常规安全实践对 AGI 来说已经够用了，还是说只是还没人足够认真地去尝试攻击？"
+    },
+    {
+      "en": "Dario Amodei (01:31:48 - 01:34:07):",
+      "zh": "Dario Amodei (01:31:48 - 01:34:07):"
+    },
+    {
+      "en": "It would be hard for me to speak to current tech company practices and of course there may be many attacks that we don't know about, where things are stolen and then silently used. I think an indication of it is when someone really cares basically cares about attacking someone, then often the attacks happen.",
+      "zh": "我很难评价当前科技公司的做法，而且当然可能存在很多我们不知道的攻击——东西被偷走了，然后被悄悄利用。我觉得一个迹象是：当有人真的很在意、真的下决心要攻击某个目标时，攻击往往就会发生。"
+    },
+    {
+      "en": "Recently we saw that some fairly high officials of the US government had their email accounts hacked via Microsoft. Microsoft was providing the email accounts. Presumably that relayed information that was of great interest to foreign adversaries.",
+      "zh": "最近我们看到，美国政府一些相当高级别的官员的邮箱账户通过微软被黑了。这些邮箱账户是微软提供的。想必其中传递的信息，正是外国对手极为感兴趣的。"
+    },
+    {
+      "en": "It seems to me at least that the evidence is more consistent with, when something is really high enough value, then someone acts and it's stolen. And my worry is that of course with AGI we'll get to a world where the value is seen as incredibly high. It'll be like stealing nuclear missiles or something. You can't be too careful on this stuff.",
+      "zh": "至少在我看来，证据更符合这样一种情况：当某样东西的价值高到一定程度，就会有人动手，然后它就被偷走了。我担心的是，到了 AGI 的时代，我们当然会进入一个价值被视为极高的世界。那就像偷核导弹一样。这种事情上，再怎么小心都不为过。"
+    },
+    {
+      "en": "At every place that I've worked, I've pushed for cybersecurity to be better. One of my concerns about cybersecurity is, it's not something you can trumpet. A good dynamic with safety research is, you can get companies into a dynamic and I think we have, where you can get them to compete to do the best safety research and use it as a recruiting point of competition or something. We used to do this all the time with interpretability and then sooner or later other orgs started recognizing the defect and started working on interpretability, whether or not that was a priority to them before.",
+      "zh": "在我工作过的每一个地方，我都推动过把网络安全做得更好。我对网络安全的一个顾虑是，这件事没法拿出来大肆宣扬。安全研究有一种良性的动态：你可以让各家公司进入一种竞争状态——我觉得我们已经做到了——让它们比拼谁的安全研究做得最好，把这当成招聘时的竞争卖点之类的。我们过去在可解释性上一直这么干，后来其他机构迟早也意识到了这个短板，开始做可解释性研究，不管这在他们原先的优先级里排第几。"
+    },
+    {
+      "en": "But it's harder to do that with cybersecurity because a bunch of the stuff you have to do quietly. We did try to put out one post about it, but mostly you just see the results. A good norm would be people see these cybersecurity leaks from companies or leaks the model parameters or something and say they screwed up, that's bad. If I'm a safety person, I might not want to work there.",
+      "zh": "但网络安全就很难这么做，因为很多事情你必须悄悄进行。我们确实试着发过一篇相关的文章，但大多数时候你只能看到结果。一个好的行业规范应该是：人们看到某家公司出现网络安全泄露，或者模型参数之类的东西泄露了，就说他们搞砸了，这很糟糕。如果我是个做安全的人，我可能就不想去那儿工作了。"
+    },
+    {
+      "en": "Of course, as soon as I say that, we'll probably have a security breach tomorrow. But that's part of the game here, that's part of trying to make things safe.",
+      "zh": "当然，我这话一说出口，我们明天大概就会出安全事故。但这也是这场游戏的一部分，是让事情变安全所必须经历的一部分。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:34:07 - 01:34:20):",
+      "zh": "Dwarkesh Patel (01:34:07 - 01:34:20):"
+    },
+    {
+      "en": "I want to go back to the thing we're talking about earlier, where the ultimate level of cybersecurity required two to three years from now and whether it requires a bunker, are you actually expecting to be in a physical bunker in two to three years, or is that just a metaphor?",
+      "zh": "我想回到我们之前聊的那个话题：两三年后所需要的终极网络安全水平，以及它是否需要一个地堡。你是真的预期两三年后自己会待在一个实体的地堡里，还是说那只是个比喻？"
+    },
+    {
+      "en": "Dario Amodei (01:34:21 - 01:35:19):",
+      "zh": "Dario Amodei (01:34:21 - 01:35:19):"
+    },
+    {
+      "en": "That’s a metaphor. We’re still figuring it out. Something I would think about is the security of the data center, which may not be in the same physical location as us, but we've worked very hard to make sure it's in the United States. But securing the physical data centers and the GPUs. If someone was really determined, some of the really expensive attacks just involve going into the data center and just trying to steal the data directly or as it's flowing from a data center to us. These data centers are going to have to be built in a very special way. Given the way things are scaling up, we're anyway heading to a world where the networks of data centers cost as much as aircraft carriers. They're already going to be pretty unusual objects but in addition to being unusual in terms of their ability to link together and train gigantic, gigantic models, they're also going to have to be very secure.",
+      "zh": "那是个比喻。我们还在摸索。我会考虑的一件事是数据中心的安全——它的物理位置可能和我们不在一处，但我们下了很大功夫确保它在美国境内。要保护的是实体的数据中心和 GPU。如果有人真的铁了心要动手，某些代价极其高昂的攻击方式，就是直接闯进数据中心去偷数据，或者在数据从数据中心传向我们的过程中截走它。这些数据中心必须以一种非常特殊的方式来建造。按照现在的扩张速度，我们本来就在走向一个数据中心网络造价堪比航空母舰的世界。它们本来就会是相当不寻常的东西，但除了在互联能力、以及训练超级超级大模型的能力上不寻常之外，它们还必须非常安全。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:35:19 - 01:35:32):",
+      "zh": "Dwarkesh Patel (01:35:19 - 01:35:32):"
+    },
+    {
+      "en": "Speaking of which, there's been rumors on the difficulty of procuring the power and the GPUs for the next generation of models. What has the process been like to secure the necessary components to do the next generation?",
+      "zh": "说到这个，一直有传言说，为下一代模型采购电力和 GPU 很困难。为了拿到做下一代模型所需的这些要素，整个过程是怎样的？"
+    },
+    {
+      "en": "Dario Amodei (01:35:32 - 01:36:03):",
+      "zh": "Dario Amodei (01:35:32 - 01:36:03):"
+    },
+    {
+      "en": "That's something I can't go into great detail about. I will say, people are thinking of industrial scale data centers and people are not thinking at the scale that these models are going to go to very soon. Whenever you do something at a scale where it's never been done before, every single component, every single thing has to be done in a new way than it was before. And so you may run into problems with surprisingly simple components. Power is one that you mentioned.",
+      "zh": "这件事我没法讲得太细。我只能说，人们脑子里想的是工业规模的数据中心，但没有按照这些模型很快就要达到的那个量级去想。每当你要做一件前所未有的规模的事情，每一个组件、每一件事，都得用和以前不一样的新方式来做。所以你可能会在一些简单得出人意料的组件上栽跟头。电力就是你提到的其中一个。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:36:03 - 01:36:06):",
+      "zh": "Dwarkesh Patel (01:36:03 - 01:36:06):"
+    },
+    {
+      "en": "And is this something that Anthropic has to handle, or can you just outsource it?",
+      "zh": "这是 Anthropic 必须自己搞定的事，还是可以外包出去？"
+    },
+    {
+      "en": "Dario Amodei (01:36:05 - 01:36:09):",
+      "zh": "Dario Amodei (01:36:05 - 01:36:09):"
+    },
+    {
+      "en": "For data centers, we work with cloud providers, for instance.",
+      "zh": "比如数据中心，我们是和云服务商合作的。"
+    },
+    {
+      "en": "### (01:36:09) - Inefficiencies in training",
+      "zh": "### (01:36:09) - 训练中的低效"
+    },
+    {
+      "en": "Dwarkesh Patel (01:36:09 - 01:36:46):",
+      "zh": "Dwarkesh Patel (01:36:09 - 01:36:46):"
+    },
+    {
+      "en": "What should we make about the fact that these models require so much training and the entire corpus of internet data in order to be subhuman?",
+      "zh": "这些模型需要如此大量的训练、需要整个互联网的数据语料，结果还达不到人类水平——我们该怎么看待这个事实？"
+    },
+    {
+      "en": "Whereas GPT-4, there's been estimates that it was like 10^25 Flops or something, you can take these numbers with a grain of salt, but there's reports that the human brain, from the time it is born to the time a human being is 20 years old, is on the order of 10^14 Flops to simulate all those interactions.",
+      "zh": "而 GPT-4，有估算说它大概是 10^25 FLOPs 之类的——这些数字你姑且听之——但有报告称，人脑从出生到 20 岁，要模拟所有这些交互，量级大约是 10^14 FLOPs。"
+    },
+    {
+      "en": "We don't have to go into the particulars on those numbers, but should we be worried about how sample inefficient these models seem to be?",
+      "zh": "我们不必纠结这些数字的具体细节，但我们是不是该担心，这些模型的样本效率看起来实在太低了？"
+    },
+    {
+      "en": "Dario Amodei (01:36:46 - 01:39:01):",
+      "zh": "Dario Amodei (01:36:46 - 01:39:01):"
+    },
+    {
+      "en": "That's one of the remaining mysteries. One way you could phrase it is that the models are maybe two to three orders of magnitude smaller than the human brain. If you compare it to the number of synapses, while at the same time being trained on three to four more orders of magnitude of data. If you compare the number of words a human sees as they're developing to age 18, I don't remember exactly, but I think it's in the hundreds of millions, whereas for the models, we're talking about the hundreds of billions to the trillions. So what explains this? There are these offsetting things where the models are smaller, they need a lot more data. They're still below human level.",
+      "zh": "这是尚未解开的谜团之一。可以这样表述：如果拿参数量和突触数量比，模型可能比人脑小两到三个数量级；与此同时，它训练所用的数据却多了三到四个数量级——如果拿一个人成长到 18 岁所见过的词数来比的话。具体数字我记不清了，但我记得是几亿的量级，而模型这边，我们说的是几千亿到几万亿。那这该怎么解释？这里有几个相互抵消的因素：模型更小，需要的数据多得多，却仍然低于人类水平。"
+    },
+    {
+      "en": "There's some way in which the analogy to the brain is not quite right or is breaking down or there's some missing factor. This is just like in physics, where we can't explain the Michelson-Morley experiment, or one of the other 19th century physics paradoxes. It's one thing we don't quite understand. Humans see so little data, and they still do fine.",
+      "zh": "这说明与人脑的类比在某些方面不太对，或者说失效了，或者说还缺了某个因素。这就像物理学里，我们解释不了迈克尔逊-莫雷实验，或者 19 世纪物理学其他的佯谬之一。这就是我们还没完全搞懂的一件事。人类看到的数据那么少，却依然表现良好。"
+    },
+    {
+      "en": "One theory on it, it could be that it's like our other modalities. How do we get 10^14 bits into the human brain? Most of it is these images, and maybe a lot of what's going on inside the human brain is, our mental workspace involves all these simulated images or something like that.",
+      "zh": "关于这一点有一种理论：可能和我们的其他感官模态有关。人脑是怎么接收到 10^14 比特信息的？大部分是这些图像。也许人脑内部发生的很多事情是，我们的心智工作空间里充满了各种模拟出来的图像之类的东西。"
+    },
+    {
+      "en": "But honestly, intellectually we have to admit that that's a weird thing that doesn't match up. And it's one reason I'm a bit skeptical of biological analogies. I thought in terms of them, like, five or six years ago, but now that we actually have these models in front of us as artifacts, it feels like almost all the evidence from that has been screened off by what we've seen. And what we've seen are models that are much smaller than the human brain and yet can do a lot of the things that humans can do, and yet, paradoxically, require a lot more data. Maybe we'll discover something that makes it all efficient, or maybe we'll understand why the discrepancy is present, but at the end of the day, I don't think it matters, right? If we keep scaling the way we are. I think what's more relevant at this point is just measuring the abilities of the model and seeing how far they are from humans, and they don't seem terribly far to me.",
+      "zh": "但老实说，在理智上我们必须承认，这是一件对不上的怪事。这也是我对生物学类比有点怀疑的原因之一。五六年前我还会用这种方式思考，但现在这些模型作为实实在在的人造物摆在我们面前，感觉从那种类比得出的几乎所有证据，都已经被我们实际观察到的东西盖过去了。而我们看到的是：模型比人脑小得多，却能做很多人类能做的事，然而矛盾的是，它需要的数据却多得多。也许我们会发现某种让它变得高效的东西，也许我们会理解这种差异为何存在，但归根结底，我觉得这不重要，对吧？只要我们继续按现在的方式 scaling。我认为此刻更相关的，是直接测量模型的能力，看它们离人类还有多远——在我看来，似乎并不太远。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:39:01 - 01:39:27):",
+      "zh": "Dwarkesh Patel (01:39:01 - 01:39:27):"
+    },
+    {
+      "en": "Does this scaling picture and the big blob of compute more generally, underemphasize the role that algorithmic progress has played. When you composed the big blob of compute, you're presumably talking about LSTMs at that point, the scaling on that would not have you at Claude 2 at this point.",
+      "zh": "这套 scaling 的图景，以及更宽泛意义上的\"一大坨算力\"，是不是低估了算法进步所起的作用？你当年写\"一大坨算力\"的时候，说的 presumably 还是 LSTM，光靠在那个基础上 scaling，是到不了今天的 Claude 2 的。"
+    },
+    {
+      "en": "Are you underemphasizing the role that an improvement of the scale of Transformer could be having here, when you put it behind the label of scaling?",
+      "zh": "当你把 Transformer 这种量级的改进归到\"scaling\"这个标签底下时，是不是低估了它在这里可能起到的作用？"
+    },
+    {
+      "en": "Dario Amodei (01:39:27 - 01:42:02):",
+      "zh": "Dario Amodei (01:39:27 - 01:42:02):"
+    },
+    {
+      "en": "This big blob of compute document, which I still have not made public, I probably should for historical reasons. I don't think it would tell anyone anything they don't know now. But when I wrote it, I actually said, look, there are seven factors and I wasn't like, these are all the factors but just let me give some sense of the kinds of things that matter and what don't. There could be nine, there could be five. But the things I said were — Number of parameters matters. Scale of the model matters. Compute matters. Quantity of data matters. Quality of data matters. Loss function matters. Are you doing RL? Are you doing next word prediction? If your loss function isn't rich or doesn't incentivize the right thing, you won't get anything. Those were the key four ones, which I think are the core of the hypothesis.",
+      "zh": "那份\"一大坨算力\"的文档，我至今没有公开，出于历史记录的原因我大概应该公开。我不觉得它能告诉任何人什么他们现在还不知道的东西。但我写的时候其实是这么说的：看，有七个因素——我并不是说这就是全部因素，只是想让你大致感受一下哪些东西重要、哪些不重要。可能是九个，也可能是五个。但我列出来的是：参数量重要，模型规模重要，算力重要，数据量重要，数据质量重要，损失函数重要。你是在做 RL 吗？还是在做下一个词预测？如果你的损失函数不够丰富，或者激励的方向不对，你什么都得不到。这些就是关键的那几项，我认为它们构成了这个假说的核心。"
+    },
+    {
+      "en": "But then I said three more things. One was symmetries, which is basically if your architecture doesn't take into account the right kinds of symmetries, it doesn't work or it's very inefficient. For example, convolutional neural networks take into account translational symmetry. LSTMs take into account time symmetry. But a weakness of LSTMs is that they can't attend over the whole context. So there's kind of this structural weakness. If a model isn't structurally capable of absorbing and managing things that happened in a far enough distant past, then it's like the compute doesn't flow. The spice doesn't flow. The blob has to be unencumbered. It's not going to work if you artificially close things off. And I think RNNs and LSTMs artificially close things off because they close you off to the distant past. Again, things need to flow freely. If they don't, it doesn't work.",
+      "zh": "但接着我又补充了三件事。一是对称性，基本上就是说，如果你的架构没有把正确的对称性考虑进去，它就不管用，或者效率极低。比如卷积神经网络考虑了平移对称性，LSTM 考虑了时间对称性。但 LSTM 的一个弱点是它没法对整个上下文做注意力计算，所以存在某种结构性的缺陷。如果一个模型在结构上就没能力吸收和处理足够久远的过去发生的事情，那算力就流不动，香料就流不动。这团东西必须畅通无阻。你要是人为地把通道封死，它就不可能奏效。我觉得 RNN 和 LSTM 就是人为地封死了通道，因为它们把你和久远的过去隔断了。还是那句话，一切都需要自由流动。做不到这一点，就不管用。"
+    },
+    {
+      "en": "And then I added a couple things. One of them was conditioning, which is if the thing you're optimizing with is just really numerically bad, you're going to have trouble. And so this is why atom works better than normal STD.",
+      "zh": "然后我又加了几条。其中一条是条件数（conditioning），意思是如果你用来做优化的那个东西在数值上就很糟糕，那你肯定会遇到麻烦。这也是为什么 Adam 比普通的 SGD 效果更好。"
+    },
+    {
+      "en": "I'm forgetting what the 7th condition was, but it was similar to things like this, where if you set things up in a way that's set up to fail or that doesn't allow the compute to work in an uninhibited way, then it won't work. Transformers were kind of within that even though I can't remember if the transformer paper had been published, it was around the same time as I wrote that document. It might have been just before. It might have been just after.",
+      "zh": "我忘了第七条是什么了，但也是类似的东西：如果你把事情设置成注定失败的样子，或者不让算力毫无阻碍地发挥作用，那它就不会奏效。Transformer 大致也在这个框架之内，虽然我记不清 Transformer 那篇论文当时发表了没有，反正和我写那份文档的时间差不多。可能是稍早一点，也可能是稍晚一点。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:42:02 - 01:42:17):",
+      "zh": "Dwarkesh Patel (01:42:02 - 01:42:17):"
+    },
+    {
+      "en": "From that view it sounds like the way to think about these algorithmic progresses is not as increasing the power of the blob of compute, but simply getting rid of the artificial hindrances that older architectures have.",
+      "zh": "照这个视角听起来，理解这些算法进步的方式，不是把它看作增强了那团算力的威力，而只是清除了老架构里那些人为的阻碍。"
+    },
+    {
+      "en": "Dario Amodei (01:42:17 - 01:42:33):",
+      "zh": "Dario Amodei (01:42:17 - 01:42:33):"
+    },
+    {
+      "en": "That's a little how I think about it. If you go back to Ilya's, the models want to learn, the compute wants to be free and it's being blocked in various ways where you don't understand that it's being blocked until you need to free it up.",
+      "zh": "我多少是这么想的。回到 Ilya 那句话——模型想要学习，算力想要自由，而它在各种地方被堵住了，直到你需要把它疏通的时候，你才意识到它原来一直被堵着。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:42:33 - 01:42:49):",
+      "zh": "Dwarkesh Patel (01:42:33 - 01:42:49):"
+    },
+    {
+      "en": "On that point, though, do you think that another thing on the scale of a transformer is coming down the pike to enable the next great iteration?",
+      "zh": "不过顺着这一点问，你觉得还会有 Transformer 量级的东西出现，来推动下一次大的迭代吗？"
+    },
+    {
+      "en": "Dario Amodei (01:42:49- 01:43:27):",
+      "zh": "Dario Amodei (01:42:49- 01:43:27):"
+    },
+    {
+      "en": "I think it's possible. People have worked on things like trying to model very long time dependencies or there's various different ideas where I could see that we're missing an efficient way of representing or dealing with something. I think those inventions are possible.",
+      "zh": "我觉得有可能。已经有人在研究诸如建模超长时间依赖之类的问题，还有各种各样的想法，我能看出我们在某些东西上还缺一种高效的表示或处理方式。我认为这类发明是可能出现的。"
+    },
+    {
+      "en": "I guess my perspective would be, even if they don't happen, we're already on this very, very steep trajectory. Unless we're constantly trying to discover them, as are others, but things are already on such a fast trajectory, all that would do is speed up the trajectory even more, and probably not by that much because it's already going so fast.",
+      "zh": "我的看法大概是，即便它们不出现，我们也已经处在一条极其陡峭的上升轨道上了。除非我们不去持续尝试发现它们——我们和其他人都在尝试——但事情本来就已经跑得这么快了，这些发明能做的只是让轨道再陡一点，而且大概陡不了太多，因为它已经跑得非常快了。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:43:27 - 01:43:35):",
+      "zh": "Dwarkesh Patel (01:43:27 - 01:43:35):"
+    },
+    {
+      "en": "Is having an embodied version of a model at all important in terms of getting either data or progress?",
+      "zh": "让模型有一个具身的版本，对于获取数据或取得进展来说，重要吗？"
+    },
+    {
+      "en": "Dario Amodei (01:43:35 - 01:44:02):",
+      "zh": "Dario Amodei (01:43:35 - 01:44:02):"
+    },
+    {
+      "en": "I'd think of that less in terms of a new architecture and more in terms of a loss function like the data, the environments you're exposing yourself to end up being very different. That could be important for learning some skills, although data acquisition is hard and so things have gone through the language route and I would guess will continue to go through the language route even as more is possible in terms of embodiment.",
+      "zh": "我更倾向于不把它看成一种新架构，而是看成损失函数层面的事——就像数据一样，你所暴露于其中的环境会变得非常不同。这对于学会某些技能可能很重要，不过数据获取很难，所以大家走的是语言这条路，我猜即便具身方向的可能性越来越多，大家还是会继续走语言这条路。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:44:02 - 01:44:06):",
+      "zh": "Dwarkesh Patel (01:44:02 - 01:44:06):"
+    },
+    {
+      "en": "And then the other possibilities you mentioned. RL, you can see it as...",
+      "zh": "还有你提到的其他可能性。RL，你可以把它看作……"
+    },
+    {
+      "en": "Dario Amodei (01:44:06 - 01:44:42):",
+      "zh": "Dario Amodei (01:44:06 - 01:44:42):"
+    },
+    {
+      "en": "We kind of already do RL with RLHF. Is this alignment? Is this capabilities? I always think in terms of the two snakes, they're often hard to distinguish. We already kind of use RL on these language models but I think we've used RL less in terms of getting them to take actions and do things in the world but when you take actions over a long period of time and understand the consequences of those actions only later, then RL is a typical tool we have for that. So I would guess that in terms of models taking action in the world, that RL will become a thing with all the power and all the safety issues that come with it.",
+      "zh": "我们其实已经在用 RLHF 做 RL 了。这算对齐还是算能力？我总是用那两条蛇来想问题，它们常常很难区分。我们已经在这些语言模型上用了 RL，但我觉得我们较少用 RL 去让它们采取行动、在真实世界里做事。而当你要在很长一段时间里持续采取行动、并且要到后来才知道这些行动的后果时，RL 就是我们手上处理这类问题的典型工具。所以我猜，在模型于真实世界中采取行动这件事上，RL 会成为一件大事，随之而来的是它全部的威力和全部的安全问题。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:44:42 - 01:45:02):",
+      "zh": "Dwarkesh Patel (01:44:42 - 01:45:02):"
+    },
+    {
+      "en": "When you project out in the future, do you see the way in which these things will be integrated into productive supply chains? Do you see them talking with each other and criticizing each other and contributing to each other's output? Or is it just that one model one shots the answer or the work.",
+      "zh": "当你展望未来时，你看到这些东西会以什么方式融入生产供应链？你会看到它们互相对话、互相批评、为彼此的产出做贡献吗？还是说就是一个模型一次性给出答案或成果？"
+    },
+    {
+      "en": "Dario Amodei (01:45:02 - 01:45:53):",
+      "zh": "Dario Amodei (01:45:02 - 01:45:53):"
+    },
+    {
+      "en": "Models will undertake extended tasks. That will have to be the case. We may want to limit that to some extent because it may make some of the safety problems easier but some of that will be required.",
+      "zh": "模型会承担长周期的任务。这是必然的。我们可能想在一定程度上限制这一点，因为那样也许能让某些安全问题更容易处理，但一部分这样的能力是必需的。"
+    },
+    {
+      "en": "In terms of our models talking to models or are they talking to humans? Again, this goes kind of out of the technical realm and into the sociocultural economic realm where my heuristic is always that it's very, very difficult to predict things. I feel like these scaling laws have been very predictable but then when you say like, when is there going to be a commercial explosion in these models? Or what's the form it's going to be? Or are the models going to do things instead of humans or pairing with humans? Certainly my track record on predicting these things is terrible but also looking around, I don't really see anyone whose track record is great.",
+      "zh": "至于我们的模型是跟模型对话，还是跟人对话？这又一次超出了技术范畴，进入了社会文化和经济范畴，而我的经验法则永远是：这些事情极难预测。我觉得这些 scaling law 一直非常好预测，但你要是问，这些模型什么时候会出现商业上的爆发？会以什么形式爆发？模型是替代人类做事，还是和人类搭档？我在预测这些事情上的记录肯定很糟糕，但环顾四周，我也没真看到谁的预测记录有多好。"
+    },
+    {
+      "en": "### (01:45:53) - Anthropic’s Long Term Benefit Trust",
+      "zh": "### (01:45:53) - Anthropic 的长期利益信托"
+    },
+    {
+      "en": "Dwarkesh Patel (01:45:53 - 01:46:11):",
+      "zh": "Dwarkesh Patel (01:45:53 - 01:46:11):"
+    },
+    {
+      "en": "You mentioned how fast progress is happening, but also the difficulties of integrating within the existing economy into the way things work. Do you think there will be enough time to actually have large revenues from AI products before the next model is just so much better or we're in a different landscape entirely?",
+      "zh": "你提到进展有多快，但也提到要融入现有经济、融入既有运作方式有多难。你觉得在下一代模型强出一大截、或者整个格局彻底改变之前，AI 产品有足够时间真正做出大规模营收吗？"
+    },
+    {
+      "en": "Dario Amodei (01:46:11 - 01:46:53):",
+      "zh": "Dario Amodei (01:46:11 - 01:46:53):"
+    },
+    {
+      "en": "It depends what you mean by large. I think multiple companies are already in the 100 million to billion per year range. Will it get to the 100 billion or trillion range before? That stuff is just so hard to predict. And it's not even super well defined.",
+      "zh": "这取决于你说的\"大规模\"是什么意思。我觉得已经有好几家公司处在每年一亿到十亿美元的区间了。在那之前能不能到一千亿甚至一万亿的量级？这种事太难预测了，甚至连定义都不算特别清晰。"
+    },
+    {
+      "en": "Right now there are companies that are throwing a lot of money at generative AI as customers. That's the right thing for them to do, and they'll find uses for it, but it doesn't mean they're finding uses or the best uses from day one. Even money changing hands is not quite the same thing as economic value being created.",
+      "zh": "现在有些公司作为客户，正在往生成式 AI 上砸很多钱。对它们来说这么做是对的，它们会找到用途，但这不代表它们从第一天起就找到了用途、或者找到了最好的用途。甚至钱在换手，和经济价值被创造出来，也不完全是一回事。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:46:53 - 01:47:01):",
+      "zh": "Dwarkesh Patel (01:46:53 - 01:47:01):"
+    },
+    {
+      "en": "But surely you've thought about this from the perspective of Anthropic, where if these things are happening so fast, then it should be an insane valuation, right?",
+      "zh": "但你肯定从 Anthropic 的角度想过这个问题吧：如果这些事情发生得这么快，那估值应该高得离谱才对，不是吗？"
+    },
+    {
+      "en": "Dario Amodei (01:47:01 - 01:47:49):",
+      "zh": "Dario Amodei (01:47:01 - 01:47:49):"
+    },
+    {
+      "en": "Even us who have not been super focused on commercialization and more on safety, the graph goes up and it goes up relatively quickly. I can only imagine what's happening at the orgs where this is their singular focus. It's certainly happening fast but it's an exponential from the small base while the technology itself is moving fast.",
+      "zh": "即便是我们这种并不特别聚焦商业化、更关注安全的公司，那条曲线也在往上走，而且涨得相当快。我只能想象那些把商业化当作唯一目标的机构现在是什么情况。确实很快，但这是从一个小基数开始的指数增长，而技术本身也在飞速前进。"
+    },
+    {
+      "en": "It's a race between how fast the technology is getting better and how fast it's integrated into the economy. And I think that's just a very unstable and turbulent process. Both things are going to happen fast but if you ask me exactly how it's going to play out, exactly what order things are going to happen, I don't know. And I'm skeptical of the ability to predict.",
+      "zh": "这是一场赛跑：技术变好的速度，对上它融入经济的速度。我觉得这就是一个非常不稳定、非常动荡的过程。两件事都会很快发生，但你要问我具体会怎么演变、事情按什么顺序发生，我不知道。而且我对预测这件事的能力本身就持怀疑态度。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:47:49 - 01:48:14):",
+      "zh": "Dwarkesh Patel (01:47:49 - 01:48:14):"
+    },
+    {
+      "en": "I'm curious. With regards to Anthropic specifically, you're a public benefit corporation and rightfully so, you want to make sure that this is an important technology. Obviously, the only thing you want to care about is not shareholder value.",
+      "zh": "我很好奇。具体说到 Anthropic，你们是一家公益公司（public benefit corporation），这也理所应当，你们希望确保这是一项重要的技术。显然，股东价值不是你们唯一在乎的东西。"
+    },
+    {
+      "en": "But how do you talk to investors who are putting in hundreds of millions, billions of dollars of money? How do you get them to put in this amount of money without the shareholder value being the main concern?",
+      "zh": "但你们怎么跟那些投入几亿、几十亿美元的投资人谈？在不把股东价值当作首要考量的前提下，你们怎么让他们愿意投这么多钱？"
+    },
+    {
+      "en": "Dario Amodei (01:48:14 - 01:49:18):",
+      "zh": "Dario Amodei (01:48:14 - 01:49:18):"
+    },
+    {
+      "en": "I think the LTBT (Long Term Benefit Trust) is the right thing on this.  We're going to talk more about the LTBT, but some version of that has been in development since the beginning of Anthropic, even formally. Even as the body has changed, from the beginning, it was like, this body is going to exist and it's unusual.",
+      "zh": "我觉得 LTBT（Long Term Benefit Trust，长期利益信托）在这件事上是正确的做法。我们后面还会更多地谈 LTBT，但它的某种版本从 Anthropic 创立之初就一直在酝酿，甚至是正式层面的。哪怕这个机构的形式变过，从一开始的想法就是：这个机构会存在，而且它很不寻常。"
+    },
+    {
+      "en": "Every traditional investor who invests in Anthropic looks at this. Some of them are just like, whatever, you run your company how you want. Some of them are like, oh my god, this body of random people could move Anthropic in a direction that's totally contrary to shareholder value. Now there are legal limits on that, of course, but we have to have this conversation with every investor. And then it gets into a conversation of, well, what are the kinds of things that we might do that would be contrary to the interests of traditional investors. And just having those conversations has helped get everyone on the same page.",
+      "zh": "每一位投资 Anthropic 的传统投资人都会注意到这个机构。有些人觉得无所谓，你想怎么经营公司就怎么经营；也有些人会惊呼：天哪，这么一群随机挑出来的人，居然能把 Anthropic 推向一个完全违背股东价值的方向。当然，这在法律上是有边界的，但我们必须跟每一位投资人把这件事讲清楚。接着话题就会转到：我们究竟可能做出哪些与传统投资人利益相悖的事。光是把这些对话进行一遍，就已经帮助所有人达成了共识。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:49:18 - 01:49:43):",
+      "zh": "Dwarkesh Patel (01:49:18 - 01:49:43):"
+    },
+    {
+      "en": "I want to talk about the fact that so many of the founders and the employees at Anthropic are physicists. We talked in the beginning about the scaling laws and how the power laws from physics are something you see here, but what are the actual approaches and ways of thinking from physics that seem to have carried over so well? Is that notion of effective theory super useful? What is going on here?",
+      "zh": "我想聊聊，Anthropic 有这么多创始人和员工都是物理学家出身。开头我们谈过 scaling laws，物理学里的幂律在这里也出现了，但除此之外，物理学中还有哪些具体的方法和思维方式，看起来被如此顺畅地移植了过来？\"有效理论\"（effective theory）这个概念是不是特别有用？这里到底发生了什么？"
+    },
+    {
+      "en": "Dario Amodei (01:49:43 - 01:50:18):",
+      "zh": "Dario Amodei (01:49:43 - 01:50:18):"
+    },
+    {
+      "en": "Part of it is just that physicists learn things really fast. We have generally found that if we hire someone who is a Physics PhD or something, that they can learn ML and contribute just very quickly in most cases. And because several of our founders myself, Jared Kaplan, Sam McCandlish were physicists, we knew a lot of other physicists, and so we were able to hire them. And now there might be 30 or 40 of them here. ML is not still not yet a field that has an enormous amount of depth, and so they've been able to get up to speed very quickly.",
+      "zh": "一部分原因很简单：物理学家学东西特别快。我们普遍发现，如果招进来一个物理学博士之类的人，多数情况下他们能很快学会机器学习并做出贡献。而且我们的几位创始人——我自己、Jared Kaplan、Sam McCandlish——都是物理学家出身，我们认识很多其他物理学家，所以能把他们招进来。现在公司里大概有三四十个这样的人。机器学习目前还不是一个积累极其深厚的领域，所以他们能非常快地跟上节奏。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:50:18 - 01:50:41):",
+      "zh": "Dwarkesh Patel (01:50:18 - 01:50:41):"
+    },
+    {
+      "en": "Are you concerned that there's a lot of people who would have been doing physics or something, they would’ve gone into finance instead and since Anthropic exists, they have now been recruited to go into AI. You obviously care about AI safety, but maybe in the future they leave and they get funded to do their own thing. Is that a concern that you're bringing more people into the ecosystem here?",
+      "zh": "你会不会担心这样一件事：很多人本来会去做物理之类的工作，或者转去金融，但因为有了 Anthropic，他们现在被招进了 AI 行业。你显然很在意 AI 安全，但也许将来他们会离开，拿到融资去做自己的事情。把更多人带进这个生态，这算不算一种隐忧？"
+    },
+    {
+      "en": "Dario Amodei (01:50:41 - 01:51:18):",
+      "zh": "Dario Amodei (01:50:41 - 01:51:18):"
+    },
+    {
+      "en": "There's a broad set of actions, like we're causing GPUs to exist. There's a lot of side effects that you can't currently control or that you just incur if you buy into the idea that you need to build frontier models. And that's one of them. A lot of them would have happened anyway. I mean, finance was a hot thing 20 years ago, so physicists were doing it. Now ML is a hot thing, and it's not like we've caused them to do it when they had no interest previously. But again, at the margin, you're bidding things up, and a lot of that would have happened anyway. Some of it wouldn't but it's all part of the calculus.",
+      "zh": "有一大类行为都是这样，比如我们等于是在让 GPU 被造出来。只要你认同\"必须构建前沿模型\"这个前提，就会带来很多你当下无法控制、或者只能承受的副作用，这就是其中之一。其中很多事反正都会发生。我是说，二十年前金融是热门行业，物理学家就去做金融；现在机器学习是热门，并不是我们让原本毫无兴趣的人跑去做这个。但话说回来，在边际上你确实抬高了价格，而其中很多本来也会发生。有些不会，但这些都是权衡计算的一部分。"
+    },
+    {
+      "en": "### (01:51:18) - Is Claude conscious?",
+      "zh": "### (01:51:18) - Claude 有意识吗？"
+    },
+    {
+      "en": "Dwarkesh Patel (01:51:18 - 01:51:21):",
+      "zh": "Dwarkesh Patel (01:51:18 - 01:51:21):"
+    },
+    {
+      "en": "Do you think that Claude has conscious experience? How likely do you think that is?",
+      "zh": "你觉得 Claude 有意识体验吗？你认为这种可能性有多大？"
+    },
+    {
+      "en": "Dario Amodei (01:51:21 - 01:52:18):",
+      "zh": "Dario Amodei (01:51:21 - 01:52:18):"
+    },
+    {
+      "en": "This is another of these questions that just seems very unsettled and uncertain. One thing I'll tell you is I used to think that we didn't have to worry about this at all until models were operating in rich environments, like not necessarily embodied, but they needed to have a reward function and have a long lived experience. I still think that might be the case, but the more we've looked at these language models and particularly looked inside them to see things like induction heads, a lot of the cognitive machinery that you would need for active agents already seems present in the base language models. So I'm not quite as sure as I was before that we're missing enough of the things that you would need. I think today's models just probably aren't smart enough that we should worry about this too much but I'm not 100% sure about this, and I do think in a year or two, this might be a very real concern.",
+      "zh": "这又是一个悬而未决、充满不确定性的问题。我可以告诉你一点：我以前认为，在模型运行于丰富环境之前，我们完全不必操心这件事——不一定是要有具身性，但它们需要有一个奖励函数，需要有长期延续的经历。我现在仍然觉得可能是这样，但随着我们对这些语言模型的研究越来越深入，尤其是往内部去看，看到 induction heads 之类的东西，我们发现主动型 agent 所需的很多认知机制，似乎已经存在于基础语言模型之中了。所以我不再像以前那么确信，我们还缺着足够多的必要条件。我觉得今天的模型大概还不够聪明，不至于让我们过度担心这个问题，但我没有百分之百的把握；而且我确实认为，一两年之后，这可能会变成一个非常现实的顾虑。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:52:18 - 01:52:24):",
+      "zh": "Dwarkesh Patel (01:52:18 - 01:52:24):"
+    },
+    {
+      "en": "What would change if you found out that they are conscious? Are you worried that you're pushing the negative gradient to suffering?",
+      "zh": "如果你发现它们真的有意识，会有什么改变？你会不会担心自己正在沿着负梯度方向推向\"痛苦\"？"
+    },
+    {
+      "en": "Dario Amodei (001:53:23 - 01:53:23):",
+      "zh": "Dario Amodei (001:53:23 - 01:53:23):"
+    },
+    {
+      "en": "Conscious, again, is one of these words that I suspect will not end up having a well defined.. I suspect that's a spectrum. Let's say we discover that I should care about Claude’s experience as much as I should care about a dog or a monkey or something. I would be kind of worried.",
+      "zh": "再说一次，\"意识\"这个词，我怀疑最终也不会有一个清晰的定义……我猜它是一个连续谱。假设我们发现，我应该像关心一只狗或一只猴子的体验那样，去关心 Claude 的体验，那我会有点担心。"
+    },
+    {
+      "en": "I don't know if their experience is positive or negative. Unsettlingly I also don't know I wouldn't know if any intervention that we made was more likely to make Claude have a positive versus negative experience versus not having one.",
+      "zh": "我不知道它们的体验是正面的还是负面的。令人不安的是，我也不知道——我无法判断我们做的任何干预，究竟是更可能让 Claude 产生正面体验、负面体验，还是根本没有体验。"
+    },
+    {
+      "en": "If there's an area that is helpful with this, it's maybe mechanistic interpretability because I think of it as neuroscience for models. It's possible that we could shed some light on this. Although it's not a straightforward factual question. It depends what we mean and what we value.",
+      "zh": "如果说有哪个领域对此有帮助，那可能是机制可解释性（mechanistic interpretability），因为我把它看作模型的神经科学。它有可能为这个问题提供一些线索。不过这并不是一个能直接给出事实答案的问题，它取决于我们所说的\"意识\"是什么意思，以及我们看重什么。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:53:23 - 01:53:47):",
+      "zh": "Dwarkesh Patel (01:53:23 - 01:53:47):"
+    },
+    {
+      "en": "We talked about this initially, but I want to get more specific. We talked initially about now that you're seeing these capabilities ramp up within the human spectrum, you think that the human spectrum is wider than we thought but more specifically, how is the way you think about human intelligence different. The way you're seeing these marginally useful abilities emerge? How does that change your picture of what intelligence is?",
+      "zh": "我们一开始聊过这个，但我想问得更具体些。前面你说，随着这些能力在人类能力区间内不断攀升，你觉得人类的区间比我们原先以为的更宽。但更具体地说，你对人类智能的看法有什么不同了吗？看着这些勉强有点用的能力一点点冒出来，这如何改变了你对\"智能是什么\"的理解？"
+    },
+    {
+      "en": "Dario Amodei (01:53:47 - 01:55:46):",
+      "zh": "Dario Amodei (01:53:47 - 01:55:46):"
+    },
+    {
+      "en": "For me, the big realization on what intelligence is came with the blob of compute thing. There might be all these separate modules. There might be all this complexity. Rich Sutton called it The Bitter Lesson. It has many names. It's been called the scaling hypothesis. The first few people who figured it out was around 2017. You could go further back. I think Shane Legg was maybe the first person who really knew it, maybe Ray Kurzweil, although in a very vague way. But the number of people who understood it went up a lot around 2014 to 2017.",
+      "zh": "对我来说，关于\"智能是什么\"的最大顿悟，来自\"一团算力\"（blob of compute）这个想法。可能存在各种彼此独立的模块，可能存在各种复杂性——Rich Sutton 把这称为《苦涩的教训》（The Bitter Lesson）。它有很多名字，也被叫做 scaling hypothesis（规模化假说）。最早想明白这件事的那几个人，大约是在 2017 年。你还可以往前追溯，我觉得 Shane Legg 也许是真正第一个明白的人，或许还有 Ray Kurzweil，尽管他说得非常模糊。但理解这一点的人数，在 2014 到 2017 年间大幅增加。"
+    },
+    {
+      "en": "I think that was the big realization. How did intelligence evolve? If you don't need very specific conditions to create it, if you can create it just from the right kind of gradient and loss signal, then of course it's not so mysterious how it all happened. It had this click of scientific understanding.",
+      "zh": "我认为那就是最大的顿悟。智能是怎么演化出来的？如果产生它并不需要非常特定的条件，如果只要有合适的梯度和损失信号就能造出它，那它的出现当然也就没那么神秘了。那一刻有一种科学上的豁然开朗。"
+    },
+    {
+      "en": "In terms of watching what the models can do, how has it changed my view of human intelligence? I wish I had something more intelligent to say on that. One thing that's been surprising is I thought things might click into place a little more than they do. I thought different cognitive abilities might all be connected and there was more of one secret behind them. But the model just learns various things at different times. It can be very good at coding but it can't quite prove the prime number theorem yet. And I guess it's a little bit the same for humans, although it's weird the juxtaposition of things it can do and not. I guess the main lesson is having theories of intelligence or how intelligence works. A lot of these words just dissolve into a continuum. They just kind of dematerialize. I think less in terms of intelligence and more in terms of what we see in front of us.",
+      "zh": "至于观察模型能做什么，这如何改变了我对人类智能的看法？我真希望自己能说出点更高明的东西。有一点让我意外：我原以为各种能力会更\"咔哒\"一下拼合到位，比实际情况更整齐。我以为不同的认知能力之间都是相连的，背后藏着同一个秘密。但模型只是在不同的时间点学会不同的东西。它可能编程很厉害，却还证不出素数定理。我想人类多少也是这样，只不过它能做和不能做的事情摆在一起，那种反差还是很奇怪。我想最主要的收获是：那些关于智能、关于智能如何运作的理论——很多这类词汇最后都消解成了一条连续谱，就这么消散掉了。我现在更少用\"智能\"来思考，更多是直接看眼前呈现出来的东西。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:55:46 - 01:56:14):",
+      "zh": "Dwarkesh Patel (01:55:46 - 01:56:14):"
+    },
+    {
+      "en": "Two things are really surprising to me. One is how discrete these different paths of intelligent things that contribute to loss are rather than just being one reasoning circuit or one general intelligence. And the other surprising and interesting thing is, many years from now, it'll be one of those things that you’ll wonder why it wasn't obvious to you? If you're seeing these smooth scaling curves, why were you not completely convinced at the time?",
+      "zh": "有两件事让我很惊讶。一是这些对降低 loss 有贡献的智能路径竟然如此彼此分立，而不是只有一个推理回路、一种通用智能。另一件既意外又有趣的事是：很多年后回头看，这会成为那种让你纳闷\"当初怎么就没觉得显而易见\"的事情之一。如果你当时已经看到这些平滑的 scaling 曲线，为什么那时还没有完全被说服？"
+    },
+    {
+      "en": "### (01:56:14) - Keeping a low profile",
+      "zh": "### (01:56:14) - 保持低调"
+    },
+    {
+      "en": "Dwarkesh Patel (01:56:14 - 01:56:26):",
+      "zh": "Dwarkesh Patel (01:56:14 - 01:56:26):"
+    },
+    {
+      "en": "You've been less public than the CEOs of other AI companies. You're not posting on Twitter, you're not doing a lot of podcasts except for this one. What gives? Why are you off the radar?",
+      "zh": "比起其他 AI 公司的 CEO，你在公众面前露面要少得多。你不发推特，除了这次之外也很少上播客。这是为什么？你为什么刻意避开聚光灯？"
+    },
+    {
+      "en": "Dario Amodei (01:56:26 - 01:58:03):",
+      "zh": "Dario Amodei (01:56:26 - 01:58:03):"
+    },
+    {
+      "en": "I aspire to this and I'm proud of this. If people think of me as boring and low profile, this is actually kind of what I want. I've just seen cases with a number of people I've worked with, where attaching your incentives very strongly to the approval or cheering of a crowd can destroy your mind, and in some cases, it can destroy your soul.",
+      "zh": "这是我努力追求的，也是我为之自豪的。如果大家觉得我这个人无聊、低调，那其实正是我想要的效果。我在不少共事过的人身上见过这样的情形：把自己的激励机制牢牢绑在人群的认可或欢呼上，会摧毁你的心智，某些情况下，甚至会摧毁你的灵魂。"
+    },
+    {
+      "en": "I've deliberately tried to be a little bit low profile because I want to defend my ability to think about things intellectually in a way that's different from other people and isn't tinged by the approval of other people. I've seen cases of folks who are deep learning skeptics, and they become known as deep learning skeptics on Twitter. And then even as it starts to become clear to me, they've sort of changed their mind. This is their thing on Twitter, and they can't change their Twitter persona and so forth and so on.",
+      "zh": "我刻意保持低调，是因为我想守住自己独立思考的能力——用一种不同于他人的方式去思考问题，不被别人的认可所左右。我见过一些深度学习的怀疑论者，他们在 Twitter 上以\"深度学习怀疑论者\"的身份出了名。后来连我都开始看出来，他们其实已经悄悄改变了看法。但那是他们在 Twitter 上的人设，他们没法改掉自己的 Twitter 形象，诸如此类。"
+    },
+    {
+      "en": "I don't really like the trend of personalizing companies. The whole cage match between CEOs approach. I think it distracts people from the actual merits and concerns of the company in question. I want people to think in terms of the nameless, bureaucratic institution and its incentives more than they think in terms of me. Everyone wants a friendly face, but actually, friendly faces can be misleading.",
+      "zh": "我不太喜欢把公司人格化的风气，那种 CEO 之间打擂台的做法。我觉得这会让人们忽略公司本身真正的优劣和问题。我希望大家更多地去想那个无名的、官僚化的机构及其激励机制，而不是总想着我这个人。人人都想看到一张友善的面孔，但友善的面孔其实可能具有误导性。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:58:03 - 01:58:09):",
+      "zh": "Dwarkesh Patel (01:58:03 - 01:58:09):"
+    },
+    {
+      "en": "Okay, well, in this case, this will be a misleading interview because this has been a lot of fun.",
+      "zh": "好吧，那这次访谈就是一场有误导性的访谈了，因为聊得实在太开心了。"
+    },
+    {
+      "en": "Dario Amodei (01:58:09 - 01:58:10):",
+      "zh": "Dario Amodei (01:58:09 - 01:58:10):"
+    },
+    {
+      "en": "Indeed.",
+      "zh": "确实。"
+    },
+    {
+      "en": "Dwarkesh Patel (01:58:10 - 01:58:14):",
+      "zh": "Dwarkesh Patel (01:58:10 - 01:58:14):"
+    },
+    {
+      "en": "Yeah, this has been a blast. I’m super glad you came on the podcast and hope people enjoyed it.",
+      "zh": "是啊，这次聊得太尽兴了。非常高兴你能来上我的播客，希望听众们也喜欢。"
+    },
+    {
+      "en": "Dario Amodei (01:58:14 - 01:58:15):",
+      "zh": "Dario Amodei (01:58:14 - 01:58:15):"
+    },
+    {
+      "en": "Thanks for having me.",
+      "zh": "谢谢你邀请我。"
+    },
+    {
+      "en": "#### Discussion about this episode",
+      "zh": "#### 关于本期节目的讨论"
+    },
+    {
+      "en": "CommentsRestacks",
+      "zh": "评论与转发"
+    },
+    {
+      "en": "Dwarkesh Podcast",
+      "zh": "Dwarkesh Podcast"
+    },
+    {
+      "en": "Deeply researched interviews",
+      "zh": "深度调研的访谈"
+    },
+    {
+      "en": "Deeply researched interviews",
+      "zh": "深度调研的访谈"
+    },
+    {
+      "en": "Substack App",
+      "zh": "Substack App"
+    },
+    {
+      "en": "RSS Feed",
+      "zh": "RSS 订阅"
+    },
+    {
+      "en": "Appears in episode",
+      "zh": "本期嘉宾"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Recent Episodes",
+      "zh": "近期节目"
+    },
+    {
+      "en": "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil",
+      "zh": "AI 研究者激辩：我们下一步该做什么——Daniel Kokotajlo 与 Ege Erdil"
+    },
+    {
+      "en": "Nov 27 • Dwarkesh Patel",
+      "zh": "11月27日 • Dwarkesh Patel"
+    },
+    {
+      "en": "Responding to objections to recursive self-improvement",
+      "zh": "回应对递归自我改进的质疑"
+    },
+    {
+      "en": "Nov 24 • Dwarkesh Patel",
+      "zh": "11月24日 • Dwarkesh Patel"
+    },
+    {
+      "en": "Paul Christiano – We could be 12 months away from AIs that can overthrow the government",
+      "zh": "Paul Christiano——我们距离能推翻政府的 AI 可能只有 12 个月"
+    },
+    {
+      "en": "Nov 16 • Dwarkesh Patel",
+      "zh": "11月16日 • Dwarkesh Patel"
+    },
+    {
+      "en": "What Robert Caro learned about power after studying it for 50 years",
+      "zh": "研究权力 50 年后，Robert Caro 对权力的认识"
+    },
+    {
+      "en": "Oct 30 • Dwarkesh Patel",
+      "zh": "10月30日 • Dwarkesh Patel"
+    },
+    {
+      "en": "What I learned about power from LBJ and Robert Moses",
+      "zh": "我从 LBJ 和 Robert Moses 身上学到的权力之道"
+    },
+    {
+      "en": "Oct 29 • Dwarkesh Patel",
+      "zh": "10月29日 • Dwarkesh Patel"
+    },
+    {
+      "en": "What will computer chips look like in 2045?",
+      "zh": "2045 年的计算机芯片会是什么样？"
+    },
+    {
+      "en": "Oct 22 • Dwarkesh Patel",
+      "zh": "10月22日 • Dwarkesh Patel"
+    },
+    {
+      "en": "Si Sheppard – How did a few hundred Spanish soldiers topple two empires?",
+      "zh": "Si Sheppard——几百名西班牙士兵如何颠覆了两个帝国？"
+    },
+    {
+      "en": "Oct 1 • Dwarkesh Patel",
+      "zh": "10月1日 • Dwarkesh Patel"
+    },
+    {
+      "en": "Noam Brown – Agent swarms, alignment, & recursive self-improvement",
+      "zh": "Noam Brown——Agent 集群、对齐与递归自我改进"
+    },
+    {
+      "en": "Sep 17 • Dwarkesh Patel",
+      "zh": "9月17日 • Dwarkesh Patel"
+    }
+  ]
+}

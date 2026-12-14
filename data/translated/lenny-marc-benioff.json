@@ -1,0 +1,718 @@
+{
+  "id": "lenny-marc-benioff",
+  "title": "Marc Benioff (Salesforce CEO): Enterprise AI agents & category creation",
+  "author": "Marc Benioff × Lenny Rachitsky",
+  "org": "Salesforce CEO",
+  "category": "AI 前沿访谈",
+  "type": "podcast",
+  "url": "https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/marc-benioff/transcript.md",
+  "wordCount": 10543,
+  "zhCharCount": 22902,
+  "audioFile": "/data/audio/lenny-marc-benioff.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:46:40.915Z",
+  "summaryData": {
+    "title_zh": "Salesforce CEO Marc Benioff：企业级 AI Agent、品类创造，与永远期待下一件事的初心",
+    "one_liner": "从云端颠覆到 Agent 浪潮，Benioff 用初心与持续改善把技术变革变成品类机会。",
+    "summary": "在这期 Lenny's Podcast 中，市值约 3500 亿美元、年营收 350 亿美元的 Salesforce 联合创始人兼 CEO Marc Benioff，回望了公司 25 年的创业历程与当下最热的 AI Agent 转向。他从早年囤积 appstore.com 等域名讲起，还原了乔布斯给他的三条「禅宗式」指令——24 个月内规模扩大十倍、拿下大客户、去建一个「应用经济」，以及他后来把 appstore.com 域名和商标赠予乔布斯的往事。核心论点是：创业没有一路向右上的直线，真正的护城河是心态——用日本禅的「初心」（Shoshin）保持新手视角，用丰田的「改善」（Kaizen）持续迭代；面对 AI 与 Agent，不该抱怨「刚适应又要重来」，而要兴奋地说「下一件事来了，我等不及了」。他还强调，Google、微软、Oracle、SAP 都来做 Agent 是好事：孤家寡人的品类不是市场，竞争才让品类成立。对产品与技术从业者的启发是：品类创造靠的是叙事、生态与竞争共振，而非单点技术领先。",
+    "key_points": [
+      "乔布斯曾给陷入瓶颈的 Benioff 三条指令：24 个月内公司规模扩大十倍、签下像 Avon 这样的大客户、去构建一个「应用经济」——后者直接催生了 AppExchange，也让他提前买下 appstore.com 并注册商标，最终连域名带商标一起送给了乔布斯。",
+      "Agent 是全行业方向而非一家独占：Google 推出 Agentspace，微软、Oracle、SAP 纷纷跟进。Benioff 认为「只有你一家在做才是问题」，你需要的是一个有人与你竞逐的市场，就像汽车产业一样在竞争中变强。",
+      "两种日本哲学构成他的方法论：Shoshin（初心）让你始终以新手视角看世界，Kaizen（改善）来自丰田章男的「Better, better, better. Never best」——永远更好，永不最好。",
+      "不看股价、不迷信线性增长：Benioff 说自己从不看股票，因为「股价不是目标」；引用 Michael Bell 的「没有线性的成功」，苹果也没有一路向右上的曲线，创业本就是摇滚式的过山车。"
+    ],
+    "quotes": [
+      "你要的是那种心态：『哦，下一件事要来了，我等不及了。』某种意义上，你得说：我等不及下一次失败，等不及下一次成功，等不及下一次创新。",
+      "我想先抵达未来，然后在那里迎接我们的客户。"
+    ],
+    "tags": [
+      "AI Agent",
+      "Salesforce",
+      "品类创造",
+      "创始人思维",
+      "企业级 SaaS"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# Behind the founder: Marc Benioff",
+      "zh": "# 创始人背后：Marc Benioff"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 访谈实录"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00):\nI want to zoom back to the beginning of Salesforce. One of the most legendary launch events in startup history. Just looking back at that, any lessons from what you did right to get people to pay attention?",
+      "zh": "Lenny Rachitsky (00:00)：\n我想把时间拉回到 Salesforce 创立之初。那是创业史上最富传奇色彩的发布活动之一。回头看那段经历，你做对了什么才让人们注意到你们？有什么经验可以分享？"
+    },
+    {
+      "en": "Marc Benioff (00:09):\nI'm throwing everything against the wall. I'm looking at what's going to stick. I am looking to try to find the winning tactic and turn it into a winning strategy.",
+      "zh": "Marc Benioff (00:09)：\n我把所有东西都往墙上扔，看哪个能粘住。我在找那个能奏效的战术，然后把它变成一套制胜的战略。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:17):\nYour stock is at an all-time high. I'm curious just what you believe is most contributed to you being able to stay on top and continue to grow.",
+      "zh": "Lenny Rachitsky (00:17)：\n你们的股价正处于历史最高点。我很好奇，你觉得是什么让你能一直站在顶端、持续增长？"
+    },
+    {
+      "en": "Marc Benioff (00:24):\nI actually never look at the stock. I find the stock to be very distracting. The stock isn't the goal. That's not why we're doing this.",
+      "zh": "Marc Benioff (00:24)：\n我其实从来不看股价。我觉得股价非常让人分心。股价不是目标，我们做这件事不是为了它。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:30):\nAI is the defining technology of our lifetime and probably any lifetime. When was the moment for you where you started to realize this?",
+      "zh": "Lenny Rachitsky (00:30)：\nAI 是我们这一生、甚至可能是任何一生中最重要的技术。你是从哪一刻开始意识到这一点的？"
+    },
+    {
+      "en": "Marc Benioff (00:38):\nI keep having these existential freakout moments about AI. This is really moving fast.",
+      "zh": "Marc Benioff (00:38)：\n我一直在经历那种关于 AI 的、关乎存在意义的抓狂时刻。这东西真的跑得太快了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:44):\nAs a founder, you're just like, \"Goddamn, I just got used to AI, and everyone is wanting to work on AI in my company. Now, we got to freaking figure out agents?\"",
+      "zh": "Lenny Rachitsky (00:44)：\n作为创始人，你大概就是那种感觉：\"见鬼，我刚习惯 AI，公司里所有人都想做 AI，现在我们又得他妈的去搞明白 Agent？\""
+    },
+    {
+      "en": "Marc Benioff (00:50):\nNo, no, no, no, no. That's a mistake. You want the mindset of, \"Oh, the next thing is coming. I can't wait for the next thing.\"",
+      "zh": "Marc Benioff (00:50)：\n不不不不不。这是个错误。你需要的心态是：\"哦，下一个东西要来了。我等不及要看下一个了。\""
+    },
+    {
+      "en": "Lenny Rachitsky (01:01):\nToday, my guest is Marc Benioff. He's co-founder and CEO of Salesforce, which is the second largest B2B SaaS company in the world worth around $350 billion at the time of this recording, making $35 billion a year in revenue, and 25 years later, is still growing like crazy and dominating the market. In our conversation, we talk about leadership, AI, domain names, beginner's mind, marketing, product, sales, the hardest moment in Marc's journey of building Salesforce. Also, what exactly is an agent and so much more. If you enjoy this podcast, don't forget to subscribe and follow it in your favorite podcasting app or YouTube. It's the best way to avoid missing future episodes, and it helps the podcast tremendously. With that, I bring you Marc Benioff.",
+      "zh": "Lenny Rachitsky (01:01)：\n今天我的嘉宾是 Marc Benioff。他是 Salesforce 的联合创始人兼 CEO——全球第二大 B2B SaaS 公司，录制本期节目时市值约 3500 亿美元，年营收 350 亿美元，成立 25 年后依然在疯狂增长、主导市场。在这次对话中，我们聊到了领导力、AI、域名、初学者心态、营销、产品、销售，以及 Marc 打造 Salesforce 过程中最艰难的时刻。此外还有：Agent 到底是什么，以及更多内容。如果你喜欢这档播客，别忘了在你常用的播客 App 或 YouTube 上订阅关注。这是避免错过后续节目最好的方式，也对这档播客帮助极大。接下来，有请 Marc Benioff。"
+    },
+    {
+      "en": "(01:49):\nThis episode is brought to you by Cloudinary, the foundational technology for all images and video on the internet. Trusted by over 2 million developers and many of the world's leading brands, Cloudinary is the API-first image and video management platform built for product leaders who rely on visual storytelling to express their unique product value, who are building engaging web and app experiences, and who understand that harnessing the power of AI to automate is the only way forward.",
+      "zh": "(01:49)：\n本期节目由 Cloudinary 赞助播出。Cloudinary 是互联网上所有图片和视频的基础技术，受到超过 200 万开发者以及众多全球领先品牌的信赖。它是一个 API 优先的图片与视频管理平台，专为这样的产品负责人打造：他们依靠视觉叙事来表达独特的产品价值，正在构建引人入胜的网页和 App 体验，并且明白借助 AI 实现自动化是唯一的前进方向。"
+    },
+    {
+      "en": "(02:19):\nGil Grossman, Engineering Team Lead at Fiverr, says that our users share billions of images, video, and audio files. Cloudinary's ability to automate our post-production work at scale amounts to a savings of up to 92,000 work days per month. Think bold, build big, ship fast. Let Cloudinary handle your media needs. Start your free plan today at cloudinary.com/lenny.",
+      "zh": "(02:19)：\nFiverr 工程团队负责人 Gil Grossman 说，我们的用户会分享数十亿计的图片、视频和音频文件。Cloudinary 大规模自动化我们后期制作工作的能力，相当于每月节省多达 92,000 个工作日。大胆构想，放手去做，快速交付。把媒体处理的需求交给 Cloudinary。今天就到 cloudinary.com/lenny 开启你的免费方案。"
+    },
+    {
+      "en": "(02:44):\nThis episode is brought to you by Enterpret, interpret, unifies all your customer interactions from Gong calls to Zendesk tickets to Twitter threads to App Store reviews and makes it available for analysis. It's trusted by leading product orgs like Canva, Notion, Loom, Linear, Monday.com, and Strava to bring the voice of the customer into the product development process, helping you build best-in-class products faster.",
+      "zh": "(02:44)：\n本期节目由 Enterpret 赞助播出。Enterpret 把你所有的客户互动统一起来——从 Gong 通话、Zendesk 工单，到 Twitter 讨论串、App Store 评论——并让它们可供分析。Canva、Notion、Loom、Linear、Monday.com 和 Strava 等领先的产品团队都在用它，把客户的声音带入产品开发流程，帮你更快地打造一流产品。"
+    },
+    {
+      "en": "(03:07):\nWhat makes Enterpret special is its ability to build and update customer-specific AI models that provide the most granular and accurate insights into your business, connect customer insights to revenue and operational data in your CRM or data warehouse to map the business impact of each customer need and prioritize confidently, and empower your entire team to easily take action on use cases like win-loss analysis, critical bug detection, and identifying drivers of churn with Enterpret's AI system wisdom. Looking to automate your feedback loops and prioritize your roadmap with confidence like Notion, Canva, and Linear? Visit E-N-T-E-R-P-R-E-T.com/lenny to connect with the team and to get two free months when you sign up for an annual plan. This is a limited-time offer. That's enterpret.com/lenny.",
+      "zh": "(03:07)：\nEnterpret 的特别之处在于：它能构建并持续更新针对特定客户的 AI 模型，为你的业务提供最细颗粒度、最准确的洞察；能把客户洞察与你 CRM 或数据仓库中的营收和运营数据打通，从而映射出每一项客户需求对业务的影响，让你有底气地排定优先级；还能借助 Enterpret 的 AI 系统 wisdom，让整个团队轻松地在赢单/丢单分析、关键 bug 检测、识别流失驱动因素等场景上采取行动。想像 Notion、Canva 和 Linear 那样自动化你的反馈闭环、有把握地确定路线图优先级吗？访问 E-N-T-E-R-P-R-E-T.com/lenny 与团队联系，订阅年度方案还可获赠两个月免费使用。这是限时优惠。网址是 enterpret.com/lenny。"
+    },
+    {
+      "en": "(03:57):\nMarc, thank you so much for being here. Welcome to the podcast.",
+      "zh": "(03:57)：\nMarc，非常感谢你能来。欢迎来到这档播客。"
+    },
+    {
+      "en": "Marc Benioff (04:00):\nExcited to finally get connected with you and excited to do this podcast with you too.",
+      "zh": "Marc Benioff (04:00)：\n很高兴终于和你连上线，也很期待和你一起做这期播客。"
+    },
+    {
+      "en": "Lenny Rachitsky (04:04):\nI'm even more excited, and I actually want to start with something that I think most people don't know about you, but to me, it's almost like a microcosm of how far ahead you look and almost how... basically, how visionary you are, and that's that you've owned a number of epic domain names. For example, bill.com, you.com-",
+      "zh": "Lenny Rachitsky (04:04)：\n我更兴奋。我想先从一件大多数人可能都不知道的事说起——但在我看来，它几乎是你眼光有多超前的一个缩影，也基本体现了你多有远见：你曾拥有过一批堪称史诗级的域名。比如 bill.com、you.com——"
+    },
+    {
+      "en": "Marc Benioff (04:26):\nYou.",
+      "zh": "Marc Benioff (04:26)：\nYou。"
+    },
+    {
+      "en": "Lenny Rachitsky (04:26):\n... code.com, appstore.com. First of all, are there others I don't know about?",
+      "zh": "Lenny Rachitsky (04:26)：\n……code.com、appstore.com。首先，还有别的我不知道的吗？"
+    },
+    {
+      "en": "Marc Benioff (04:28):\nThere's a lot.",
+      "zh": "Marc Benioff (04:28)：\n有很多。"
+    },
+    {
+      "en": "Lenny Rachitsky (04:29):\nOkay.",
+      "zh": "Lenny Rachitsky (04:29)：\n好的。"
+    },
+    {
+      "en": "Marc Benioff (04:30):\nSalesforce.com.",
+      "zh": "Marc Benioff (04:30)：\nSalesforce.com。"
+    },
+    {
+      "en": "Lenny Rachitsky (04:30):\nSalesforce.com.",
+      "zh": "Lenny Rachitsky (04:30)：\nSalesforce.com。"
+    },
+    {
+      "en": "Marc Benioff (04:32):\nThat all came from... I'll tell you. It's a good story actually because what happened was I was working at Oracle for 10 years from 1986, and 1996 rolled around like it was a snap of the fingers. All of a sudden, I realized, \"Whoa, what has just happened to the last decade?\" The decade just flew by. It was crazy. It was a big moment for me in my career, and I had a... It was a huge acceleration. I went from being a kid right out of college to working for Larry Ellison. But after 10 years, I was pretty trashed, and so I said to Larry, \"Hey, I need to go and take some time off.\"",
+      "zh": "Marc Benioff (04:32)：\n这些都源于……我跟你讲。这其实是个不错的故事。事情是这样的：我从 1986 年起在 Oracle 工作了 10 年，一转眼 1996 年就到了，快得像打了个响指。我突然意识到：\"哇，过去这十年到底发生了什么？\"十年就这么飞过去了，太疯狂了。那是我职业生涯中的一个重要时刻，我经历了……那是一次巨大的加速。我从一个刚毕业的大学生，变成了为 Larry Ellison 工作的人。但十年之后，我已经相当疲惫不堪了，于是我对 Larry 说：\"嘿，我得去休个假。\""
+    },
+    {
+      "en": "(05:13):\nSo I went to Hawaii and rented a little house on the beach. I had done some angel investing, and it was a cool moment where some of my companies started to go public, including Siebel Systems and others, and Saba Software, and people I had met at Oracle like Tom Siebel and Bobby Yazdani. Then, I was just fascinated at that point with the internet. I had been working on it at Oracle for a couple years, so I started buying a bunch of domain names of companies that I thought companies. They weren't companies yet. Now, they are companies. But ideas that I thought the names would be great companies one day and reflected where I thought things were going. Yeah. It's a long time ago now. It's a really long, long time ago. I think almost 30 years.",
+      "zh": "(05:13)：\n于是我去了夏威夷，在海滩边租了一间小屋。我之前做过一些天使投资，那段时间很妙，我投的一些公司开始上市，包括 Siebel Systems 等等，还有 Saba Software——这些创始人都是我在 Oracle 认识的人，比如 Tom Siebel 和 Bobby Yazdani。那时候我对互联网着了迷。我在 Oracle 已经做了几年相关的工作，于是我开始大量买入域名，买的是我认为将来会成为公司的那些名字。它们当时还不是公司，现在都成了公司。但那些是我觉得有一天会变成伟大公司的想法，也反映了我认为事物发展的方向。是啊，那已经是很久以前的事了。真的非常非常久远了，我想差不多有 30 年了。"
+    },
+    {
+      "en": "Lenny Rachitsky (06:00):\nSo one of the domain names you owned was appstore.com, which I know you gifted to Steve Jobs, I read in your book. Is there a story there that you could share because that's an epic domain just to gift?",
+      "zh": "Lenny Rachitsky (06:00)：\n你拥有的域名之一是 appstore.com，我在你的书里读到，你把它送给了 Steve Jobs。这背后有什么故事可以分享吗？毕竟这么史诗级的域名，说送就送了。"
+    },
+    {
+      "en": "Marc Benioff (06:09):\nIt's a great story, but it's really a story about my relationship with Steve Jobs. When I was in college in 1984, I had the opportunity to be an intern at Apple. I wrote the first native assembly language on the Macintosh. It's a crazy thing to be able to say, but it's true that I was writing these example programs for this Macintosh 68000 Development System on these Apple headquarter buildings in Bandley, Bandley Road in Cupertino and started to have a relationship with Steve Jobs in that... Not that I was actually talking to him. I was like this snot-nosed 19-year-old kid, but he's running around the building. We have this refrigerator over here with all these fruit juices. There's a masseuse over here doing shots and massages. There's a motorcycle in the lobby. There's a pirate flag on the roof, and there's Steve Jobs running around, yelling at everybody, and it was freaking cool.",
+      "zh": "Marc Benioff (06:09)：\n这是个很棒的故事，但它其实是关于我和 Steve Jobs 之间关系的故事。1984 年我还在上大学时，有机会去 Apple 实习。我在 Macintosh 上写了第一个原生汇编语言程序。这话听起来很疯狂，但确实是真的：我当时在库比蒂诺 Bandley Road 的 Apple 总部大楼里，为 Macintosh 68000 开发系统编写示例程序，也就在那时开始和 Steve Jobs 有了交集……倒不是说我真的跟他说过话。我就是个乳臭未干的 19 岁小子，而他在楼里到处跑。这边有个冰箱，里面塞满各种果汁；那边有个按摩师，在做推拿和按摩；大堂里停着一辆摩托车；屋顶上飘着海盗旗；还有 Steve Jobs 到处跑，冲每个人吼——简直酷毙了。"
+    },
+    {
+      "en": "(07:10):\nOkay. So you can just imagine like you're like, \"Whoa, this is like I'm in a movie.\" There's a lot of other cool parts of a movie too that were going on, and it started my relationship with him, and then I actually got to know him then as I eventually got to Oracle. Then, eventually, I started Salesforce, and I had this moment at Salesforce. It was, I think, 2000, 2001. I cannot remember exactly what it was, and we were at the opening of one of his movies for Pixar, and we're having dinner. There's a lot of details around the dinner. It'll be a hugely long story if I go forever.",
+      "zh": "(07:10)：\n好，你可以想象一下那种感觉，你会想：\"哇，这就像我在演电影一样。\"当时还有很多其他像电影一样的酷炫片段在上演，那就是我和他关系的开端。后来我进了 Oracle，才真正认识了他。再后来，我创办了 Salesforce，在 Salesforce 期间有过这么一个时刻。我想是 2000 年、2001 年吧，具体记不清了。我们去参加他一部 Pixar 电影的首映，然后一起吃晚饭。那顿晚饭有很多细节，如果我一直讲下去，这会变成一个超级长的故事。"
+    },
+    {
+      "en": "(07:56):\nHe says to me, \"Well, Marc, now, listen to me. You're doing so great. You've got your company, Salesforce. If you need any help, you make sure you call me, okay?\" I'm like, \"Yes, sir. I will do that.\" He took out his... He had just introduced the iPod, and he's like, \"I got a thousand songs in my pocket here. Look at this, and that, and all that.\" It's this cool device. I'm like, \"That's such a cool screen. Steve.\" He goes, \"Oh, thanks so much.\" I go, \"Steve, you could do movies on there too, not just... or photos. You didn't have to do songs.\" \"No, Marc. I will never do a device like that. Absolutely not.\"",
+      "zh": "(07:56)：\n他对我说：\"Marc，你听我说。你现在做得很好，有了自己的公司 Salesforce。要是需要什么帮助，一定要打电话给我，好吗？\"我说：\"好的，先生，我一定打。\"他掏出他的……他当时刚发布了 iPod，他说：\"我口袋里装着一千首歌。你看这个，看那个，还有这些。\"那是个很酷的设备。我说：\"Steve，这屏幕太酷了。\"他说：\"哦，太谢谢你了。\"我说：\"Steve，你在上面还能放电影，不只是……或者照片。不一定非得放歌。\"\"不，Marc。我绝不会做那样的设备。绝对不会。\""
+    },
+    {
+      "en": "(08:34):\nThat's a little insight into his personality that he would never ever exactly say, \"Oh, yeah, I'm going to do the movie device that have the photo, the phone, the this.\" So, anyway. Things were moving along at Salesforce, and so I was like, \"I'm stuck, and I need to get through my block, writer's block, entrepreneur's block. I'm going to reach out to him.\" He's like, \"Come down here right away.\"",
+      "zh": "(08:34)：\n这就是他性格的一个小侧写——他绝不会明说\"哦，对，我要做一个能放电影、能看照片、能打电话、能干这个那个的设备\"。总之，Salesforce 那边一切都在推进，而我当时的状态是：\"我卡住了，我得突破我的瓶颈，写作瓶颈、创业者瓶颈。我要去找他。\"他说：\"马上下来。\""
+    },
+    {
+      "en": "(09:03):\nSo, literally, I got in my car, brought a few of my team with me, and we go down, and he's like, \"Oh, yeah. Oh, yeah, you're blocked. There's three things you need to do right now.\" I'm like, \"Okay. What are they?\" He go, \"Your company, it better get 10 times larger than it is now in 24 months or it's over.\" \"Oh, okay. Yes, sir. Yes, sir.\" \"Number two, you better sign a huge customer for this Salesforce automation product like Avon. They're a great salesforce.\" The CEO of Avon was on his board at the time, so that was on his mind. \"And one last thing I'm going to tell you you must do.\" I'm like, \"Yes, sir. What is it?\" \"You better go build an application economy.\" \"An application economy?\" \"Yes.\" \"What does that mean?\" \"I don't know, but you're going to go figure it out.\"",
+      "zh": "(09:03)：\n于是我真的上了车，带上团队里几个人，一路开下去。他说：\"哦，对。哦，对，你卡住了。有三件事你现在就得做。\"我说：\"好，哪三件？\"他说：\"你的公司，24 个月内必须比现在大十倍，否则就完了。\"\"哦，好的。是的，先生。是的，先生。\"\"第二，你得给你这个销售自动化产品签下一个大客户，比如雅芳（Avon）。他们有一支很棒的销售队伍。\"当时雅芳的 CEO 就在他的董事会里，所以他脑子里想着这家公司。\"还有最后一件事，我必须告诉你，你一定要做。\"我说：\"好的，先生，是什么？\"\"你得去建一个应用经济（application economy）。\"\"应用经济？\"\"对。\"\"那是什么意思？\"\"我不知道，但你去把它搞明白。\""
+    },
+    {
+      "en": "(09:55):\nIt was like meeting with your guru and getting a Zencon or something where you're... Now, you have a puzzle I have to solve. I literally went away, and I had all the notes from the meeting. I went through it over and over again. Then, finally, I'm like, \"I think he wants me to build an app store.\" At that moment, I went to the domain registry, and I bought appstore.com. Then, I started working on it at Salesforce so that we would have the ability with our platform to build apps, and then sell them, and that you could do all these things.",
+      "zh": "(09:55)：\n那感觉就像去见自己的上师，得了个禅宗公案之类的东西——现在你有一道谜题要解。我真的就回去了，手里握着那次会面的全部笔记，一遍又一遍地翻。最后我想：\"我觉得他是想让我做一个应用商店。\"那一刻，我就去了域名注册网站，买下了 appstore.com。然后我在 Salesforce 开始动手，让我们的平台具备开发应用、再把应用卖出去的能力，把这一整套事情都做成。"
+    },
+    {
+      "en": "(10:34):\nSo I did all that and launched AppExchange in 2005 or 2006. We didn't call it App Store because when we tested the App Store name in focus groups, customers are like, \"This is not an app store. This is an app exchange. We're all going to exchange apps and capabilities with each other.\" Anyway, it rolled out, iPhone rolled out, and then he basically said to me one day, \"Hey, come down and see me.\" This is maybe a year after iPhone. I'm like, \"I'll be right down.\"",
+      "zh": "(10:34)：\n我把这些都做了，在 2005 年或 2006 年推出了 AppExchange。我们没叫它 App Store，因为我们在焦点小组里测试 App Store 这个名字时，客户说：\"这不是应用商店，这是应用交易所。我们是要互相交换应用和能力。\"总之，产品上线了，iPhone 也发布了。后来有一天他对我说：\"嘿，下来见见我。\"那大概是 iPhone 发布一年之后。我说：\"我马上下来。\""
+    },
+    {
+      "en": "(11:08):\nI get down there, and I have some team members with me. They'd heard this story before, et cetera, and then we're sitting there like this in the Apple Auditorium. It's not like in a hotel or anything. I remember it very clearly like it was yesterday. He said, \"I brought you all down here today.\" It's very good theatrical performance. I could never do what he does. It's incredible. He's got the thing, and then he says, \"And I'm here to reveal to you the App Store.\" All of our people go, \"Huh.\" They're doing break breath, and they're all like... go white because they're like, \"Oh, Marc has been talking about App Store for years. How could Steve even...\"",
+      "zh": "(11:08)：\n我到了那儿，带了几个团队成员。他们之前听过这个故事，等等。然后我们就那样坐在苹果的礼堂里——不是在酒店之类的地方。我记得非常清楚，就像昨天发生的一样。他说：\"我今天把你们全都请到这里来。\"那是非常精彩的舞台表演。我永远做不到他那样，太不可思议了。他有那种气场，然后他说：\"今天我要向你们揭晓 App Store。\"我们所有人都是\"啊？\"他们倒吸一口气，脸色全白了，因为他们心里想：\"Marc 讲 App Store 讲了好几年了，Steve 怎么会……\""
+    },
+    {
+      "en": "(11:51):\nThen, at the end of it... It's all over. Everyone leaves the auditorium. They're all going out to play with the App Store and all these things. I walked down. He's sitting down there by himself working on something. He's in the corner of the stage. I go, \"Hey, Steve. Can I talk to you for a second?\" He goes, \"Of course.\" Very generous with me. Very kind with me. I go, \"Steve, I'm going to give you a gift.\" \"Wow, but Marc, what are you are going to give me?\" \"Steve, I'm going to give you something you don't have, but maybe you'll need, which is the appstore.com URL, appstore.com, and the trademark for App Store because after that meeting we had six years ago, I ended up trademarking these things and buying this URL.\" He's like, \"Oh, it's very nice, but you know this App Store thing isn't going to be very big. Whatever, but thank you very much.\" That was the story of App Store. It's amazing. It was a very amazing relationship that I had with him. Very grateful to have that relationship and dramatically influenced me in my career and my whole life.",
+      "zh": "(11:51)：\n然后，到最后……一切都结束了。所有人走出礼堂，都跑去体验 App Store 和那些新东西。我走下去，他一个人坐在那儿摆弄着什么，就在舞台的一角。我说：\"嘿，Steve，能跟你说句话吗？\"他说：\"当然。\"他对我一直非常大方，非常友善。我说：\"Steve，我要送你一份礼物。\"\"哇，Marc，你要送我什么？\"\"Steve，我要送你一样你没有、但也许会用得上的东西，就是 appstore.com 这个网址，appstore.com，还有 App Store 的商标。因为六年前那次会面之后，我把这些商标都注册了，也把这个网址买下来了。\"他说：\"哦，你太好了，不过你知道，App Store 这东西不会做多大。随便吧，但还是非常感谢你。\"这就是 App Store 的故事。太神奇了。我和他之间是一段非常了不起的关系。我很感激有过这样一段关系，它极大地影响了我的职业生涯和我的一生。"
+    },
+    {
+      "en": "Lenny Rachitsky (12:59):\nThere's one thread that I love about everything you shared. Here is how generosity was at the center of so much of this, him helping you, you helping him, just wanting to help each other.",
+      "zh": "Lenny Rachitsky (12:59)：\n你讲的这一切里，有一条线我特别喜欢：慷慨始终是核心。他帮你，你帮他，彼此就是想帮对方。"
+    },
+    {
+      "en": "Marc Benioff (13:08):\nHe is a very generous person, and I'll tell you that he never turned down anything that I asked him to do. I have so many stories, but one story was I was thinking about buying this house, and I wasn't sure should I buy this house, Should I not buy this house, whatever, and so he went... He said, \"I'll go look at it for you.\" So he went, he is looking at this house, and then he calls me, and he goes, \"Well, I don't know if you should do this or that, but this might be good. Maybe it is good. Maybe it is a good idea.\"",
+      "zh": "Marc Benioff (13:08)：\n他是个非常慷慨的人。我可以告诉你，我请他做的任何事，他从来没有拒绝过。我有太多故事，其中一个是：我当时在考虑买一栋房子，拿不定主意该不该买、要不要买，诸如此类。于是他说：\"我去帮你看看。\"他就真的去了，去看那栋房子，然后打电话给我，说：\"嗯，我不知道你该这样还是那样，但这个可能不错。也许挺好。也许是个好主意。\""
+    },
+    {
+      "en": "(13:41):\nThen, I'm emailing with him after that, and he's very sick, and it's all very sad. Then, he sends me an email, and the last email he sent to me was he said... I said, \"Wow. Well, this has worked out better than I thought.\" He goes, \"Marc, everything has worked out so much better than we could have ever imagined.\" It was just a beautiful thought and incredibly sad all at the same moment, and that was my last correspondence with him.",
+      "zh": "(13:41)：\n后来我跟他邮件往来，那时他已经病得很重，整件事都很让人难过。后来他给我发了一封邮件，也是他发给我的最后一封。我说：\"哇，结果比我原先想的还要好。\"他回我：\"Marc，所有事情的结果，都比我们能想象到的好得多。\"那句话既美好，同时又让人无比难过。那就是我和他最后一次通信。"
+    },
+    {
+      "en": "Lenny Rachitsky (14:14):\nI feel like we could do Steve Jobs stories all day.",
+      "zh": "Lenny Rachitsky (14:14)：\n我感觉 Steve Jobs 的故事我们能聊一整天。"
+    },
+    {
+      "en": "Marc Benioff (14:16):\nYeah. Oh, no, I have hours.",
+      "zh": "Marc Benioff (14:16)：\n是啊。哦，天哪，我能讲好几个小时。"
+    },
+    {
+      "en": "Lenny Rachitsky (14:19):\nYes, you can.",
+      "zh": "Lenny Rachitsky (14:19)：\n是的，你能。"
+    },
+    {
+      "en": "Marc Benioff (14:20):\nI have a lot of Steve Jobs stories, but-",
+      "zh": "Marc Benioff (14:20)：\n我有一大堆 Steve Jobs 的故事，不过——"
+    },
+    {
+      "en": "Lenny Rachitsky (14:21):\nOh, man.",
+      "zh": "Lenny Rachitsky (14:21)：\n哦，天哪。"
+    },
+    {
+      "en": "Marc Benioff (14:22):\nYeah. Anyway, those are a couple of them.",
+      "zh": "Marc Benioff (14:22)：\n是啊。总之，这就是其中两个。"
+    },
+    {
+      "en": "Lenny Rachitsky (14:24):\nBy the way, I also love that he had B2B SaaS advice here like, \"You need a big customer. You need to hire ACVs, build the marketplace.\"",
+      "zh": "Lenny Rachitsky (14:24)：\n顺便说一句，我还很喜欢他在这儿给出的其实是 B2B SaaS 的建议，比如\"你需要一个大客户，你需要提高 ACV（年度合同价值），把交易市场建起来\"。"
+    },
+    {
+      "en": "Marc Benioff (14:30):\nOh, he hated those. He hated SaaS, and he hated that I was doing enterprise software.",
+      "zh": "Marc Benioff (14:30)：\n哦，他讨厌那些东西。他讨厌 SaaS，也讨厌我做企业软件。"
+    },
+    {
+      "en": "Lenny Rachitsky (14:31):\nYeah, he did.",
+      "zh": "Lenny Rachitsky (14:31)：\n是啊，他确实讨厌。"
+    },
+    {
+      "en": "Marc Benioff (14:35):\nHe's trying to talk me out of being an enterprise software executive. He's like, \"Now, Marc, what are you going to do? You're going to go home and tell your kids that you're working on enterprise software? Who do you sell to, CIOs? Have you had met them? How can you be doing this? I can't imagine a more horrible career.\" I'm like, \"I love it, Steve.\" \"No, Marc, you cannot love this. This is not great.\" It was really a funny thing. He really disliked that, but yet, he was incredibly supportive of me. He would call me all the time. It was really amazing, actually.",
+      "zh": "Marc Benioff (14:35)：\n他一直想劝我别当企业软件公司的高管。他说：\"Marc，你打算怎么办？你要回家告诉孩子你在做企业软件？你卖给谁，CIO？你见过他们吗？你怎么能干这个？我想不出比这更糟糕的职业了。\"我说：\"我喜欢啊，Steve。\"\"不，Marc，你不能喜欢这个。这不怎么样。\"真的很有意思。他非常不喜欢这件事，但同时又极其支持我。他会时不时给我打电话。其实真的很了不起。"
+    },
+    {
+      "en": "Lenny Rachitsky (15:06):\nYeah. It feels like a place he was wrong in the end here, which is cool, cool to know. I want to go in a different direction.",
+      "zh": "Lenny Rachitsky (15:06)：\n是啊。感觉这是他最终判断错了的一个领域，知道这一点还挺有意思的。我想换个方向聊。"
+    },
+    {
+      "en": "Marc Benioff (15:12):\nHe was rarely wrong, by the way, so.",
+      "zh": "Marc Benioff (15:12)：\n顺便说一句，他很少判断错，所以嘛。"
+    },
+    {
+      "en": "Lenny Rachitsky (15:14):\nHe was rarely wrong with B2B SaaS. $350 billion of value. Who would've known it existed? Speaking of that, so I want to zoom back to the beginning of Salesforce and when you launched Salesforce. It's crazy to think back to that when basically, you were trying to convince people the future of software was not desktop software, it was going to be in the cloud, it was SaaS. You had all these end of software logos. You had mascots walking around with this no software thing. You hired fake protesters at... I think it was Siebel's conference. It was very hard.",
+      "zh": "Lenny Rachitsky (15:14)：\n在 B2B SaaS 上他确实很少看错。3500 亿美元的价值，谁能想到会有这么大一块。说到这个，我想把镜头拉回 Salesforce 最初的时候，你刚推出 Salesforce 那会儿。现在回想起来挺疯狂的：当时你基本上是在说服人们，软件的未来不是桌面软件，而是在云上，是 SaaS。你们做了各种\"软件终结\"的标志，让吉祥物举着\"No Software\"的牌子到处走，还雇了假抗议者去……我记得是 Siebel 的大会。那真是很难。"
+    },
+    {
+      "en": "Marc Benioff (15:44):\nI think you read one of my books, Lenny.",
+      "zh": "Marc Benioff (15:44)：\nLenny，我看你读过我的某一本书。"
+    },
+    {
+      "en": "Lenny Rachitsky (15:46):\nI know the history of a lot of these things.",
+      "zh": "Lenny Rachitsky (15:46)：\n这些事的历史我大多都知道。"
+    },
+    {
+      "en": "Marc Benioff (15:48):\nOh, okay.",
+      "zh": "Marc Benioff (15:48)：\n哦，好吧。"
+    },
+    {
+      "en": "Lenny Rachitsky (15:49):\nIt's one of the most legendary launch events in startup history, so I've heard of it many times at this point.",
+      "zh": "Lenny Rachitsky (15:49)：\n那是创业史上最传奇的产品发布之一，到现在我已经听过很多遍了。"
+    },
+    {
+      "en": "Marc Benioff (15:54):\nIt was a crazy moment. I mean, Siebel, who was really the enterprise software company doing CRM, was doing a user conference. I was looking for an opportunity to launch our product, so we hired a bunch of actors. They were doing this event in San Francisco, and San Francisco is very woke, so people expect a good protest. So we got some picket signs at Home Depot and made some signs that said, \"The end of software is near,\" and all kinds of other... \"No software,\" and all these things. We had a lot of funny things on signs. We were running a protest outside of Siebel that they were in the software business, but we were like, \"Oh, no, we've got to get out of software. We've got to create the end of software.\" So we have picketers outside of the streets.",
+      "zh": "Marc Benioff (15:54):\n那是个疯狂的时刻。当时 Siebel——真正做 CRM 的那家企业软件公司——正在办用户大会。我在找机会发布我们的产品，于是雇了一帮演员。他们在旧金山办这场活动，而旧金山这地方特别\"觉醒\"（woke），大家本来就期待看到一场像样的抗议。所以我们去 Home Depot 买了些举牌用的牌子，写上\"软件的终结近了\"，还有各种别的……\"不要软件\"之类的。牌子上写了好多搞笑的话。我们就在 Siebel 会场外面搞抗议：他们做的是软件生意，而我们喊的是\"哦不，我们得摆脱软件，我们要创造软件的终结\"。街上就这么站满了举牌抗议的人。"
+    },
+    {
+      "en": "(16:50):\nAnyway, he comes out himself out of the building and really gets super upset. Right then, we hit a button, and we have other actors in a van who come out, and they are staging themselves as news crew. So they are like KNMS, K No More Software, and we're like... They're interviewing the protesters. So now he thinks that it's a media thing. He calls the police. He got very upset. He's a great guy. By the way, I love Tom Siebel. I think he's also one of the great entrepreneurs of our generation. He's just fuming, and he doesn't know what's going on. He doesn't exactly know it's us, and we're just having the best time. That night, we had our huge launch event at one of the top theaters in San Francisco. We hired a great band, and it was really... We just had so much fun. It was just a really great time. That was all happened. I remember very well. It was February 22nd of 2001 or 2000, 2000, February 22nd, 2000.",
+      "zh": "(16:50):\n结果他本人从楼里出来了，气得不行。就在这时，我们按下按钮，另一批演员从一辆厢式车里出来，扮成新闻摄制组。台标叫 KNMS——K No More Software（不再有软件）。然后他们就去采访那些抗议者。这下他以为真是媒体来报道了，直接报了警。他非常恼火。他人其实很好。顺便说一句，我很喜欢 Tom Siebel，我觉得他也是我们这一代最了不起的企业家之一。当时他就是气得冒烟，完全不知道发生了什么，也不确定这事是我们干的，而我们玩得开心极了。那天晚上，我们在旧金山最好的剧院之一办了盛大的发布会，还请了一支很棒的乐队，真的……我们玩得太尽兴了，那是一段特别美好的时光。这一切我都记得很清楚。是 2001 年 2 月 22 日，或者 2000 年——2000 年，2000 年 2 月 22 日。"
+    },
+    {
+      "en": "Lenny Rachitsky (18:06):\nI love this. I haven't heard that interview, the reporter part of that story before.",
+      "zh": "Lenny Rachitsky (18:06):\n我太喜欢这个故事了。假扮记者那一段，我以前还真没听过。"
+    },
+    {
+      "en": "Marc Benioff (18:10):\nIt was crazy.",
+      "zh": "Marc Benioff (18:10):\n太疯狂了。"
+    },
+    {
+      "en": "Lenny Rachitsky (18:12):\nI love it, and it sounds frivolous potentially, but I think the genius of this that I want to touch on is-",
+      "zh": "Lenny Rachitsky (18:12):\n我很喜欢。这听起来可能有点\"胡闹\"，但我想聊的恰恰是这里面的高明之处——"
+    },
+    {
+      "en": "Marc Benioff (18:18):\n\"Frivolous\" is a good word. It probably was frivolous.",
+      "zh": "Marc Benioff (18:18):\n\"胡闹\"这个词用得挺好。当时大概确实挺胡闹的。"
+    },
+    {
+      "en": "Lenny Rachitsky (18:21):\nSo what I imagine is you're trying to get people to even know Salesforce exists, to differentiate, to get the name out, and I feel like that's something a lot of founders struggle with. They don't really know how to get their name out, how to get people to pay attention. Just looking back at that success, I guess, just any lessons from what you did right to get the word \"Salesforce\" out to get people to pay attention at all to what you were doing?",
+      "zh": "Lenny Rachitsky (18:21):\n我想象的是，你当时要做的，是先让人知道 Salesforce 这家公司存在，做出差异化，把名字打出去。我觉得这恰恰是很多创始人头疼的地方：他们不知道该怎么把名字传出去，怎么让人注意到自己。回头看那次成功，你有没有什么经验可以分享——你做对了什么，才让\"Salesforce\"这个名字传开，让人们愿意关注你在做的事？"
+    },
+    {
+      "en": "Marc Benioff (18:42):\nWell, it's a noisy world, Lenny, and you can see that. You can get on Twitter. It's like... I mean, there's a lot of noise, and how do you break through? We have that challenge today. We're introducing a huge new product called Agentforce. I've only been working on it for a couple months now. I introduced it at our Dreamforce Conference, and that was one way to break through, which was I took our conference and said, \"It's just going to be about Agentforce.\" I'm trying to think about, \"What are all the things I need to do to get my company 100% on Agentforce, my customers, everyone?\" because I know I have a window of opportunity here.",
+      "zh": "Marc Benioff (18:42):\n这个世界太嘈杂了，Lenny，你也看得到。你上 Twitter 看看就知道……噪音太多了，你怎么才能穿透它？我们今天也面临同样的挑战。我们正在推一款重磅新产品，叫 Agentforce。我做这件事才几个月。我是在 Dreamforce 大会上发布它的，那也是一种突围方式：我把整场大会拿过来，说\"这次就只讲 Agentforce\"。我一直在想：\"要让我的公司、我的客户、所有人 100% 押注 Agentforce，我需要做哪些事？\"因为我知道，眼前的机会窗口是有限的。"
+    },
+    {
+      "en": "(19:25):\nWe're first, we're ahead. We have hundreds of customers on this now. We're on it, which is amazing. We've moved our whole help infrastructure to Agentforce. We're seeing incredible results. We've cut our human escalation from our support infrastructure down by 50%. We're resolving 83% of all of our inquiries robotically. It's incredible. So, now, how do I get that message out? How do I do it globally? How do I find my KNMS moment where I can come up with something that's viral and exciting?",
+      "zh": "(19:25):\n我们是第一个做的，我们领先。现在已经有数百家客户在用。我们自己也在用，这一点很了不起——我们把整个客服支持体系都迁到了 Agentforce 上，效果惊人。支持体系里需要转人工的比例下降了 50%，83% 的咨询都由机器自动解决。太不可思议了。那么现在，我怎么把这个信息传出去？怎么在全球范围内传出去？我怎么找到属于我的那个 KNMS 时刻，做出点能病毒式传播、让人兴奋的东西？"
+    },
+    {
+      "en": "(20:04):\nI'm trying lots of different things. I have Matthew McConaughey and Woody Harrelson who are two friends of mine helping me. So they said, \"We'll cut ads for you.\" They have not been together in an ad ever, and they haven't done anything together since True Detective. They're friends of mine. Again, very generous people to agree to do this. We've shot three ads so far. I put them out on Twitter to get feedback from folks. Is this a good idea?",
+      "zh": "(20:04):\n我在试各种不同的办法。Matthew McConaughey 和 Woody Harrelson 是我的两个朋友，他们在帮我。他们说：\"我们来给你拍广告。\"这两人从来没在同一支广告里出现过，自《真探》（True Detective）之后也没再合作过。他们是我的朋友，愿意答应做这件事，真的非常慷慨。到目前为止我们拍了三支广告。我把它们发到 Twitter 上，听听大家的反馈：这是个好主意吗？"
+    },
+    {
+      "en": "(20:35):\nI am running this help.salesforce.com to show what we can do with it. Is that a good idea? I'm training all my salespeople in how to sell it. Is that a good idea? I'm running aggressive marketing against Microsoft because they have really a terrible product, Copilot, that I have to position against and market against. Is that a good idea? Should I be marketing and positioning against them?",
+      "zh": "(20:35):\n我在运营 help.salesforce.com，用它来展示我们能做到什么。这是个好主意吗？我在培训所有销售人员怎么卖它。这是个好主意吗？我在对微软发起激进的营销攻势，因为他们的 Copilot 实在是个糟糕的产品，我必须针对它做定位、做营销。这是个好主意吗？我该不该这样针对他们做营销和定位？"
+    },
+    {
+      "en": "(20:58):\nI'm trying lots of things, and what I'm trying to do, Lenny, is what I recommend to all entrepreneurs. The message is really in the medium here, which is that I am looking to try to find the winning tactic and turn it into a winning strategy. I don't know actually which one of those things is going to be the most important thing in launching this product, so I'm trying a lot of things with that old expression. I'm throwing everything against the wall. I'm looking at what's going to stick. Then, once I find that thing, I will then grow that as my strategy, and that is what I'm trying to do.",
+      "zh": "(20:58):\n我在试很多东西。Lenny，我现在做的这件事，也是我给所有创业者的建议：这里真正的关键在于——信息本身就藏在媒介里，也就是我在寻找那个能奏效的战术，然后把它变成制胜的战略。我其实并不知道这些做法里哪一个会成为发布这款产品最关键的一环，所以我什么都试。就像那句老话说的：把所有东西都往墙上扔，看哪个能粘住。一旦找到那个能粘住的，我就把它做大，变成我的战略。这就是我正在做的事。"
+    },
+    {
+      "en": "(21:33):\nI'm even expanding my distribution organization. I'm trying to hire an additional one to 2,000 account executives just to focus on Agentforce. So I'm trying to do everything I can to get that light switch to go on where I can show customers this is an incredible opportunity to lower your cost, to make things better, and to show that for the first time, we can have digital labor, that Salesforce isn't just managing your data, but we're a digital labor provider. So this is that moment.",
+      "zh": "(21:33):\n我甚至在扩充我的分销组织。我打算再招一千到两千名客户经理，专门只做 Agentforce。所以我在竭尽所能，就为了让那个开关\"啪\"地打开，让客户看到：这是一个绝佳的机会，能降低成本、把事情做得更好；也让他们第一次看到，我们可以拥有数字劳动力——Salesforce 不只是帮你管理数据，我们是数字劳动力的提供者。这就是那个时刻。"
+    },
+    {
+      "en": "Lenny Rachitsky (22:03):\nThere's so much there that I love, this idea of trying a bunch of things, looking for the tactic that becomes your strategy. It feels like also there's this focus of just go all in and focus on this one thing, and then try a bunch of different ways for this one thing that you're focused on to win. There's also an element of... I just had Seth Godin on the podcast, and one of his big lessons is be remarkable. Create something people remark about. So this celeb-oriented ad that you're working on, I think, is a really good example of that.",
+      "zh": "Lenny Rachitsky (22:03):\n这里面有太多我喜欢的东西了。比如先试一堆做法，再从中找出那个能升级为战略的战术。我感觉这里还有一层：全力押注、聚焦在这一件事上，然后围绕这件你聚焦的事，尝试各种不同打法让它赢。还有一点……我刚请 Seth Godin 上过播客，他很重要的一条经验就是\"要值得被谈论\"（be remarkable）——做出让人们会议论的东西。所以你正在做的这支明星广告，我觉得就是个很好的例子。"
+    },
+    {
+      "en": "Marc Benioff (22:31):\nWell, that is a key thought though that he's saying, which is you got to find it, but finding that is the hard part, so you got to be like... One of my friends is Chris Rock, the comedian. So what he'll do is he just doesn't go out and do a Netflix special with all of his jokes. He's out there testing his jokes in clubs and doing all kinds of crazy things. I won't go through all the crazy stuff he does to test his jokes, but by the time it gets to the big Netflix special, he knows what works and what doesn't work. So that is something that we all have to do as entrepreneurs. We need to be testing lots of things. We need a lot of experimentation, and we can't be too arrogant.",
+      "zh": "Marc Benioff (22:31):\n他说的这一点确实关键：你得找到那个东西，但难就难在怎么找到。所以你得像……我有个朋友是喜剧演员 Chris Rock。他的做法是，不会一上来就带着一整套段子去录 Netflix 专场。他会先在小俱乐部里试段子，用各种疯狂的辦法打磨。他为了试段子干的那些疯狂事我就不一一说了，但等到真正上 Netflix 大专场的时候，他已经清楚哪些有效、哪些无效。这是我们作为创业者都必须做的：不断测试大量东西，做大量实验，而且不能太自负。"
+    },
+    {
+      "en": "(23:15):\nI think another thing that's extremely important is... I have a pretty deep meditation practice for three, four decades which is we have to be cultivating our beginner's mind. We have to use our mindfulness in a way to clear everything out and then get back to, \"What is my beginner's mind?\" In the beginner's mind, I have every possibility, but in the expert's mind, I have few, and in some cases, maybe none. So I've been doing this a long time. I've been writing software since I'm 15. I'm now 60. That's 45 years. I don't want to have an expert's mind. I want to have a beginner's mind, and how do I have that beginner's mind? Because those ideas will come at me if I can go, \"What could work?\" rather than saying, \"Oh, I know what is going to work,\" or, \"This is the one thing that is going to definitely work,\" or, \"We have to do this.\"",
+      "zh": "(23:15):\n我觉得还有一件事极其重要……我坚持冥想已经三四十年了，那就是我们必须培养自己的\"初学者之心\"。我们要用正念把脑子里的东西清空，然后回到那个问题：\"我的初学者之心是什么？\"在初学者心里，可能性是无限的；而在专家心里，可能性很少，有时候甚至一个都没有。我做这行很久了，15 岁就开始写软件，现在 60 岁，整整 45 年。我不想有一颗专家的心，我想要一颗初学者的心。那我该怎么保有这颗初学者之心？因为只有当我问\"什么可能会奏效？\"，而不是说\"哦，我知道什么会奏效\"、\"这就是那个一定会成功的办法\"、\"我们必须这么干\"的时候，那些想法才会向我涌来。"
+    },
+    {
+      "en": "(24:10):\nAs soon as you start using words like that, you know that you're going to completely implode and fail. You have to say, \"Here, we have to do all these things.\" Like in my company right now, we just did this all-hands call. I was like, \"There's six things I really want to get done,\" but one thing is I didn't get everybody focused on Agentforce and really watch the energy. Number two is I need to find more fuel in the company to fuel this idea because this is clearly a breakthrough product, so how do I get everyone focused on it? Number three, where I think it's really important, we need more distribution capability. We don't sell through franchises. We're not selling through dealers, resellers. We sell direct, so I know I need more account executives.",
+      "zh": "（24:10）：\n一旦你开始用那样的措辞，你就知道自己一定会彻底崩盘、失败。你得说：\"来，这些事我们都得做。\"比如我公司现在，我们刚开了一次全员大会。我说：\"有六件事我特别想做成。\"第一件，我没能让所有人都聚焦到 Agentforce 上，真正盯住那股劲头。第二件，我得在公司内部找到更多燃料来推动这个想法，因为这显然是个突破性产品，那我怎么让每个人都聚焦到它上面？第三件，我觉得非常关键的一点，我们需要更强的分销能力。我们不通过特许经营卖，也不通过经销商、代理商卖。我们是直销，所以我知道我需要更多的客户经理。"
+    },
+    {
+      "en": "(24:56):\nNumber four is I need to be telling lots of customer stories. So, number one, customer zero, me, and number two is I need to tell you all the stories. Like, you can see the story of Disney. I'm doing a huge amount of AI work for them and Agentforce work. Let me tell you the story about Disney. I need to tell you that story, and then we have this whole ecosystem of people around the company called Trailblazers, millions of them, who know our platform. They all have to become agentblazers.",
+      "zh": "（24:56）：\n第四件，我得讲大量的客户故事。所以第一，零号客户就是我自己；第二，我得把所有故事都讲给你听。比如你能看到迪士尼的故事。我在为他们做大量的 AI 工作和 Agentforce 相关工作。让我给你讲讲迪士尼的故事。我得把这个故事讲给你听。然后，公司周围还有一整个生态的人群，叫 Trailblazers（开拓者），有几百万人，他们都懂我们的平台。他们全都得变成 agentblazers（智能体开拓者）。"
+    },
+    {
+      "en": "(25:23):\nThe last thing is I just shipped the product into all 135,000 Salesforce customers. So it's their nascent, and they need to flick it on. I need to motivate them to turn it on. These are the six things I'm thinking about all the time. So it's not just one thing. I'm trying to figure out what it is, and I need a beginner's mind to assess how do I move forward, how do I evolve, how do I inspire, how do I motivate, how do I energize.",
+      "zh": "（25:23）：\n最后一件，我刚把产品交付给了 Salesforce 全部 13.5 万家客户。所以对他们来说这还是新生事物，他们得把它打开。我得激励他们去开启它。这就是我一直在想的六件事。所以不是只有一件事。我在琢磨它到底是什么，而我需要一颗初学者之心来判断：我怎么往前走，怎么演进，怎么鼓舞人，怎么激励人，怎么点燃大家的能量。"
+    },
+    {
+      "en": "Lenny Rachitsky (25:51):\nThis episode is brought to you by Coda. I use Coda every day to coordinate my podcasting and newsletter workflows from collecting questions for guests to storing all my research to managing my newsletter content calendar. Coda is my go-to app and has been for years. Coda combines the best of documents, spreadsheets, and apps to help me get more done, and Coda can help your team to stay aligned and ship faster by managing your planning cycle in just one location, set and measure OKRs with full visibility across teams and stakeholders, map dependencies, create progress visualizations, and identify risk areas.",
+      "zh": "Lenny Rachitsky（25:51）：\n本期节目由 Coda 赞助。我每天都用 Coda 来协调我的播客和 newsletter 工作流——从收集给嘉宾的问题，到存放所有调研资料，再到管理我的 newsletter 内容日历。Coda 是我的首选应用，而且已经用了好多年。Coda 把文档、表格和应用三者最好的部分结合起来，帮我完成更多事情。它也能帮你的团队保持一致、更快交付：把规划周期集中在一个地方管理，设定并衡量 OKR，让各团队和利益相关方都能完整看到进展，梳理依赖关系，生成进度可视化，识别风险点。"
+    },
+    {
+      "en": "(26:26):\nYou can also access hundreds of pressure test templates for everything from roadmap strategy to final decision-making frameworks. See for yourself why companies like DoorDash, Figma, and Qualtrics run on Coda. Take advantage of this special limited time offer just for startups. Head over to coda.io/lenny and sign up to get six free months of the team plan. That's coda.io/lenny to sign up and get six months of the team plan. Coda.io/lenny.",
+      "zh": "（26:26）：\n你还可以使用数百个经过实战检验的模板，涵盖从路线图战略到最终决策框架的各种场景。自己来看看，为什么 DoorDash、Figma、Qualtrics 这样的公司都在用 Coda 运转。抓住这个专为初创公司准备的限时特别优惠：访问 coda.io/lenny 注册，即可免费获得六个月的 team 套餐。也就是 coda.io/lenny，注册即享六个月 team 套餐。Coda.io/lenny。"
+    },
+    {
+      "en": "(26:57):\nI love this idea of beginner's mind. I imagine it's very difficult to operationalize, especially for a company at 25 years old at this point. Obviously, you meditate. You put a lot of effort and focus into building this. It's hard to do that within a company. Is there anything you do with meetings, with leadership, with the way you operate that spreads this way of thinking within the org?",
+      "zh": "（26:57）：\n我很喜欢\"初学者之心\"这个想法。我想它落地执行起来一定很难，尤其对一家如今已经 25 岁的公司来说。显然，你会冥想，你在这上面投入了大量精力和专注。但在公司内部做到这一点很难。在会议、领导层、或者你的运作方式上，你有没有做什么，把这种思维方式扩散到整个组织里？"
+    },
+    {
+      "en": "Marc Benioff (27:18):\nWell, Salesforce is now the second largest software company in the world, but also the second largest software company in Japan, and that's a country where I put a lot of time and energy into. I love going there. I love going to Kyoto. When I go to Kyoto, I like to go to some of these amazing Zen temples. By the way, that's one of the things that Steve Jobs love to do, and he used to go to these great sushi restaurants. There's a great one in Kyoto named Sushiiwa. If you go in there, you'll see he's signed something for them. It says, \"All good things. Steve Jobs.\" I said, \"What did he do over here?\" He would go to this great sushi restaurant, and then he would go to Ryōan-ji, the Rock Garden Temple. Incredible metaphysical temple.",
+      "zh": "Marc Benioff（27:18）：\nSalesforce 现在是全球第二大软件公司，同时也是日本第二大软件公司，而日本是我投入了大量时间和精力的国家。我喜欢去那儿。我喜欢去京都。到了京都，我喜欢去一些非常棒的禅寺。顺便说一句，这也是 Steve Jobs 喜欢做的事之一，他还常去那些很棒的寿司店。京都有一家很棒的，叫 Sushiiwa（寿司岩）。你走进店里，会看到他给店家签过名的东西，上面写着：\"All good things. Steve Jobs.\"（一切美好。Steve Jobs。）我问：\"他在这儿都干什么？\"他会去这家很棒的寿司店，然后去龙安寺，那座枯山水石庭的寺院。一座不可思议的、充满形而上意味的寺院。"
+    },
+    {
+      "en": "(28:04):\nI've gone there. I've gone there for decades. I've brought a lot of friends of mine there. Yeah. You got to clear your mind and let it come in. You got to receive it. You need to listen. I remember I even brought Neil Young there, the musician. He's one of my favorite people in the world, and obviously, I love his music. His soundtrack is the soundtrack of my entire life. We were sitting there, and he was so deep in meditation, and then he started walking around. The temple was closing, and then he was in the zone, and I didn't want to bother him, but I'm like, \"You know, I think we got to go.\"",
+      "zh": "（28:04）：\n我去过那里，去了几十年了。我带过很多朋友去。是的，你得清空自己的头脑，让它进来。你得去接收它。你需要倾听。我记得我甚至带过 Neil Young 去，那位音乐人。他是这世上我最喜欢的人之一，当然，我也爱他的音乐。他的配乐就是我整个人生的配乐。我们当时坐在那儿，他冥想得非常深，然后开始四处走动。寺院要关门了，他还在那个状态里，我不想打扰他，但我心里想：\"你知道，我觉得我们该走了。\""
+    },
+    {
+      "en": "(28:38):\nAnyway, it turned out he had written a whole album while we were there in his head, and he was basically transcribing it all. This incredible creative process. Look, we're all writing an album in our head. What album are you writing? What music are you writing? How are you getting into that zone yourself? You want to be a great entrepreneur. You want to be a great CEO. You got to clear your mind, and you got to be ready to write that music.",
+      "zh": "（28:38）：\n结果呢，原来我们在那儿的时候，他在脑子里写完了整整一张专辑，基本上就是在把它誊写下来。多么不可思议的创作过程。你看，我们每个人都在脑子里写一张专辑。你在写哪张专辑？你在写什么音乐？你自己是怎么进入那个状态的？你想成为一位伟大的创业者，你想成为一位伟大的 CEO，你就得清空头脑，准备好写下那段音乐。"
+    },
+    {
+      "en": "(29:06):\nThat music could be your business plan, your product plan, your product launch plan like we're talking about for my Agentforce product. That's what we're all trying to do, and I use a place like Kyoto as a place to do that also because geography is important. Where you are matters. I know you're in Marin, so Marin County. Maybe you can go out to the top of Mount Tam. Maybe you go to Spirit Rock with Jack Kornfield and go clear your mind there, but you got to find the place to do that and create the location. It may not be in the office. It may be somewhere else.",
+      "zh": "（29:06）：\n那段音乐可以是你的商业计划、产品计划、产品发布计划——就像我们在聊的我的 Agentforce 产品那样。这就是我们都在努力做的事。我把京都这样的地方当作做这件事的场所，也因为地理位置很重要。你身在何处是有影响的。我知道你在 Marin，马林县。也许你可以去塔姆山（Mount Tam）山顶，也许你去 Spirit Rock，跟 Jack Kornfield 一起在那儿清空头脑。但你得找到那个地方，创造出那个场所。它可能不在办公室，可能在别的什么地方。"
+    },
+    {
+      "en": "Lenny Rachitsky (29:41):\nBy the way, you have the most amazing friends list. All these folks you mentioned, I've met.",
+      "zh": "Lenny Rachitsky（29:41）：\n顺便说一句，你的朋友圈名单实在太惊人了。你提到的这些人，我都见过。"
+    },
+    {
+      "en": "Marc Benioff (29:41):\nOkay.",
+      "zh": "Marc Benioff（29:41）：\n好的。"
+    },
+    {
+      "en": "Lenny Rachitsky (29:49):\nI don't know how long this goes. [inaudible 00:29:49].",
+      "zh": "Lenny Rachitsky（29:49）：\n我不知道这能追溯到多久以前。[听不清 00:29:49]。"
+    },
+    {
+      "en": "Marc Benioff (29:48):\nThey are cool. I am lucky that I've met a lot of cool people. Yeah. I don't know how I got so lucky to meet some of these people.",
+      "zh": "Marc Benioff（29:48）：\n他们都很酷。我很幸运，遇到过很多很酷的人。是啊，我也不知道自己怎么这么幸运，能认识其中一些人。"
+    },
+    {
+      "en": "Lenny Rachitsky (29:53):\nI want to zoom out a little bit and talk about... Every month or so, I hear about a startup, I do a bunch of angel investing, that's trying to basically disrupt Salesforce, come after Salesforce. They bash your... don't kill me for saying this, your user experience. They're like, \"Oh, so complicated. It's been around three to five years.\"",
+      "zh": "Lenny Rachitsky（29:53）：\n我想稍微拉远一点聊聊……大概每个月我都会听说一家初创公司——我做不少天使投资——基本上就是想颠覆 Salesforce、来抢 Salesforce 的地盘。他们会吐槽你的……别因为我说这个就杀了我……你的用户体验。他们会说：\"哦，太复杂了。这东西都有三到五年了。\""
+    },
+    {
+      "en": "Marc Benioff (30:11):\nWe are too complicated. I agree.",
+      "zh": "Marc Benioff（30:11）：\n我们确实太复杂了。我同意。"
+    },
+    {
+      "en": "Lenny Rachitsky (30:12):\nOkay. I'm curious just what you believe is most contributed to you being able to stay on top and continue to grow. We're recording this today, and your stock is at an all-time high basically even now.",
+      "zh": "Lenny Rachitsky（30:12）：\n好。我很好奇，你觉得是什么最关键地让你们能一直保持在顶端、持续增长。我们今天录这期节目的时候，你们的股价基本上就在历史最高点，哪怕是现在。"
+    },
+    {
+      "en": "Marc Benioff (30:25):\nWow, I didn't even know that.",
+      "zh": "Marc Benioff（30:25）：\n哇，我都不知道。"
+    },
+    {
+      "en": "Lenny Rachitsky (30:27):\nRoughly.",
+      "zh": "Lenny Rachitsky（30:27）：\n大致上是。"
+    },
+    {
+      "en": "Marc Benioff (30:29):\nI actually never look at the stock.",
+      "zh": "Marc Benioff（30:29）：\n我其实从来不看股价。"
+    },
+    {
+      "en": "Lenny Rachitsky (30:29):\nOkay.",
+      "zh": "Lenny Rachitsky（30:29）：\n好的。"
+    },
+    {
+      "en": "Marc Benioff (30:31):\nI find the stock to be very distracting, and I encourage my employees also don't look at the stock because the stock is just a reflection. Money isn't the goal, right? The stock isn't the goal. It's coming at the end of the journey. It's like that's not why we're doing this. The journey is the reward. That's also something Steve Jobs would say all the time. Another bow to Steve Jobs here. I think that this is really important, and I look at myself as a startup.",
+      "zh": "Marc Benioff（30:31）：\n我觉得股价非常让人分心，我也劝我的员工别看股价，因为股价只是一种反映。钱不是目标，对吧？股价不是目标。它是旅程结束时才到来的东西。我们不是为这个而做这件事的。旅程本身就是奖赏。这也是 Steve Jobs 常说的话。这里再向 Steve Jobs 鞠一躬。我觉得这真的很重要，而我把自己看作一家初创公司。"
+    },
+    {
+      "en": "(31:05):\nI am a startup CEO. I'm a startup entrepreneur. I'm still at the beginning of Salesforce. No matter what I'm doing at Salesforce, whether I'm the CEO, I'm sometimes the chair of the board. Like, last week, we had a board meeting. Sometimes I'm a product manager. This is a startup, and we're a 25-year-old, 75,000-person, $38 billion, $300 something billion market cap startup, but we're a startup nonetheless. We have some great products, but we are just starting. As an example, Lenny, we are just starting the digital labor industry, and we have a product called Agentforce, and we are just starting. We are just at the beginning.",
+      "zh": "（31:05）：\n我是个初创公司 CEO，我是个初创企业创业者。我还在 Salesforce 的起点上。不管我在 Salesforce 担任什么角色——我是 CEO，有时是董事长，比如上周我们开了董事会；有时我是产品经理。这就是一家初创公司，我们是一家 25 岁、7.5 万人、380 亿美元营收、市值三千几百亿美元的初创公司，但无论如何我们还是一家初创公司。我们有一些很棒的产品，但我们才刚刚开始。举个例子，Lenny，我们才刚刚开启数字劳动力这个行业，我们有一款叫 Agentforce 的产品，我们才刚刚起步。我们还在最开头。"
+    },
+    {
+      "en": "Lenny Rachitsky (31:47):\nI want to bounce around a little bit, but let's talk about Agentforce. I know this is, as you've said, the thing you're most focused on right now. It's a big bet you all are taking. When people hear this word \"agent,\" I think a lot of people are embarrassed to even ask like, \"What does that even look like? What is an agent beyond what LLMs are today?\" Is there an example you could give of something you've seen that maybe blew your mind of what an agent can do?",
+      "zh": "Lenny Rachitsky（31:47）：\n我想来回跳着聊，不过先说说 Agentforce 吧。我知道，正如你说的，这是你现在最聚焦的东西，是你们下的一个大注。当人们听到\"agent\"这个词，我觉得很多人都不好意思开口问：\"它到底长什么样？相比今天的 LLM，agent 究竟多了什么？\"你能不能举个例子，讲讲你见过的、可能让你震撼的 agent 能做到的事？"
+    },
+    {
+      "en": "Marc Benioff (32:09):\nYeah. I saw it in the movies. I saw it in Minority Report, which was a movie that was co-written by our futurist, Peter Schwartz. Tom Cruise runs into the Gap store, and all of a sudden, it says, \"Hey. Hey, Tom. Have you thought about this new shirt? Look at these jeans. You bought this last time. Now, you could try this. You could try that. What about this? What about that?\" It knew his history. It understood him. It knew what was going on. This is 20 years ago. This whole store changes digitally to reflect his interest, his ideas, and it's starting to talk to him and work with him.",
+      "zh": "Marc Benioff (32:09):\n是的。我在电影里见过。《少数派报告》里就有，那部片子的编剧之一是我们的未来学家 Peter Schwartz。汤姆·克鲁斯跑进一家 Gap 门店，突然之间店里就开口了：\"嘿，汤姆，这件新衬衫考虑一下？看看这条牛仔裤。你上次买了这个，现在可以试试那个，试试这个。这个怎么样？那个呢？\"它知道他的历史，理解他这个人，清楚正在发生什么。这是二十年前的事了。整家店都在数字化地变化，去呼应他的兴趣、他的想法，开始跟他对话、跟他协作。"
+    },
+    {
+      "en": "(32:51):\nThat is an agent. It isn't just the agent that we saw in the Matrix, Mr. Smith, or whatever it is. It's someone that's working with you, someone. That's an interesting, for you, slip. It's something that is working with you. It could be your piece of software in your phone. It could be a robot that's going to be in your home. It could be your car that knows you, understands your preferences, has an institutional memory of you, and now is helping to advise you.",
+      "zh": "(32:51):\n那就是 agent。它不只是我们在《黑客帝国》里看到的那种 agent——史密斯先生之类的。它是跟你一起工作的某个存在，某个人。这是个有意思的……对你来说，是个口误。它是跟你一起工作的东西。可能是你手机里的一个软件，可能是将来放在你家里的一个机器人，也可能是你的车——它认识你，懂你的偏好，存着关于你的长期记忆，现在开始给你出主意。"
+    },
+    {
+      "en": "(33:22):\nI'll give you an example that I'm going to... I go into UCSF all the time. I'm actually just getting through an Achilles rupture right now, so I've had a lot of interactions, and the hospital... or you're getting your healthcare, getting your labs done, getting your physical done, getting your scans done, whatever it is. There's always these pre-operative and post-operative or pre-procedure and post-procedure things, and you're getting these phone calls. Every time I get a phone call, I'm like, \"Ugh, that probably just cost them a hundred bucks, and we probably could do that a lot cheaper and a lot easier with an agent.\"",
+      "zh": "(33:22):\n我举个例子，我要……我经常去 UCSF（加州大学旧金山分校医学中心）。其实我现在刚经历跟腱断裂的恢复期，所以跟医院打了很多交道——看病、做化验、做体检、做扫描，各种事情。总会有术前术后、或者操作前操作后的那些流程，然后你就接到一堆电话。每次接到这种电话我都想：\"唉，这一通电话大概花了他们一百美元，用 agent 来做，肯定能便宜得多、也轻松得多。\""
+    },
+    {
+      "en": "(33:58):\nThen, when I talk to my doctors and nurses at UCSF, they're all burnt out post-pandemic because they're scheduling pajama time to go through all their digital messages at night. It's like a lot of this could be done a lot easier with agents and AI, and we're going to make their lives a lot better, a lot easier, simpler. Some of those things that they're doing, they don't need to talk to me about what my cholesterol number is because I got my labs, and the cholesterol number is this number or that number. A lot of this can be done with technology, and then save the parts that are important for them like when I come to see them or I want to have a real, deeper, more empathetic conversation face-to-face with a deeply experienced doctor. That's a whole another opportunity for me.",
+      "zh": "(33:58):\n再说 UCSF 的医生和护士，我跟他们聊的时候发现，疫情之后他们全都精疲力竭，因为他们得安排\"睡衣时间\"，晚上熬夜处理所有电子信息。很多事情用 agent 和 AI 来做会轻松得多，我们能让他们的日子好过很多、轻松很多、简单很多。有些事情根本不需要他们来跟我讲——比如我的胆固醇是多少，我做完化验，数值就是这个数或那个数。这些完全可以交给技术，把真正重要的部分留给他们：比如我去看诊的时候，或者我想跟一位经验深厚的医生面对面进行一次更深入、更有共情的交流。那对我来说是另一回事。"
+    },
+    {
+      "en": "(34:45):\nThat is an agent or the agent is like... Here's an example. I had a CT scan, and you have to drink this contrast, and then all of a sudden, the... drink it, but they give it to you through an IV, and then they're taking better pictures. But then, you have to drink water to flush the contrast out of your body. Do you think anyone called me and said, \"Hey, did you drink the water?\" No, nobody calls me to drink the water. You have to remember. You're on your own in healthcare in the US. So the agent is going to call you and say, \"Hey, did you drink the water? Did you take your meds? Do you need to have a repeat lab? Do you need to go see your doctor again?\" So the agent is going to be there by your side. So that's an healthcare example. There's a lot of examples that we can probably have.",
+      "zh": "(34:45):\n那就是 agent，或者说 agent 就像……举个例子。我做了个 CT，你得喝造影剂，然后突然……喝下去，但他们是通过静脉注射给你的，这样拍出来的片子更清楚。可之后你还得喝水，把造影剂冲出体外。你觉得有人打电话问我\"嘿，你喝水了吗\"？没有，没人打电话提醒我喝水。你得自己记着。在美国看病，你就是孤军奋战。而 agent 会打电话给你说：\"嘿，水喝了吗？药吃了吗？需不需要复查化验？要不要再去看一次医生？\"agent 会一直在你身边。这是医疗的例子。这样的例子我们大概能举出一大堆。"
+    },
+    {
+      "en": "Lenny Rachitsky (35:25):\nThere's just a story in The New York Times which isn't about agents specifically. It was about comparing ChatGPT to a doctor where they tested a doctor's ability to diagnose versus a ChatGPT directly or a doctor plus ChatGPT. By far, the best was just ChatGPT, removing the doctor from the equation.",
+      "zh": "Lenny Rachitsky (35:25):\n《纽约时报》刚有篇报道，倒不是专门讲 agent 的。它比较了 ChatGPT 和医生：测试医生的诊断能力，对比单用 ChatGPT，以及医生加 ChatGPT。结果最好的是纯 ChatGPT，把医生从等式里拿掉反而最好。"
+    },
+    {
+      "en": "Marc Benioff (35:43):\nYeah. They wrote up a clinical study where they actually did look at, in a semi-peer-reviewed way, that ChatGPT, in many cases, was giving more accurate diagnoses than a doctor because the doctor had a more bias coming in working with the patient. So that's super interesting and I think something that we should probably all look at that study and think about that.",
+      "zh": "Marc Benioff (35:43):\n对。他们写成了一项临床研究，算是半同行评议的方式，确实发现 ChatGPT 在很多情况下给出的诊断比医生更准确，因为医生在面对病人时带进来的偏见更多。这非常有意思，我觉得我们所有人都该去看看那项研究，好好想一想。"
+    },
+    {
+      "en": "Lenny Rachitsky (36:09):\nSpeaking of The New York Times, there's actually this quote I found. You did this op-ed talking about AI. So the quote is, \"Throughout my career in Silicon Valley, I've witnessed numerous waves of innovation, but none compared to the profound impact of AI. AI is the defining technology of our lifetime and probably any lifetime.\" When was the moment for you where you started to realize this where it's like, \"Oh shit, this is not just another cool toy?\"",
+      "zh": "Lenny Rachitsky (36:09):\n说到《纽约时报》，我还找到一段引文。你写过一篇谈 AI 的专栏文章。原话是：\"在我在硅谷的整个职业生涯中，我见证过无数波创新浪潮，但没有哪一波能与 AI 的深远影响相比。AI 是我们这一生、乃至任何一生中最重要的技术。\"你是从哪个时刻开始意识到这一点，觉得\"我靠，这可不只是一个好玩的新玩具\"？"
+    },
+    {
+      "en": "Marc Benioff (36:33):\nWell, I keep having these existential freakout moments about AI, and it's happened over a series of decades. But for those of us who grew up with these movies like WarGames and Minority Report or Her or... across the board or read some of these books. One of my favorite books on AI is Ghost Fleet. You think about, \"Where are we going with AI? Where are we going with AI?\" With Salesforce, I think about our journey, and I've been waiting for this to happen and trying to bring us along, especially in the last decade with the development of our Einstein platform, and now the development of our Agentforce platform.",
+      "zh": "Marc Benioff (36:33):\n这么说吧，关于 AI，我一次又一次陷入那种存在主义式的抓狂时刻，几十年来一直如此。对我们这些看着《战争游戏》《少数派报告》或者《她》这类电影长大、或者读过一些相关书籍的人来说——我最喜欢的一本关于 AI 的书是《幽灵舰队》（Ghost Fleet）——你会不停地想：\"AI 要把我们带向哪里？AI 要把我们带向哪里？\"就 Salesforce 而言，我会想到我们这一路的历程，我一直在等这件事发生，也一直努力带着公司往前走，尤其是过去十年，先是开发 Einstein 平台，现在是开发 Agentforce 平台。"
+    },
+    {
+      "en": "(37:18):\nThis week, at Salesforce, we'll probably do about 2 trillion AI transactions. With our total now, Einstein and Agentforce platforms, we're definitely the largest provider of enterprise AI transactions in the world as far as I could tell, and I keep thinking, \"Wow, this is going to get more and more intense.\" One step was we had to automate all these customer touch points. So like wearing my Disney fanboy shirt here, we run the Disney Store and the Disney Guides, and there's Disney Real Estate, and there's the DisneyQuest call center, and there's... Every aspect of Disney. When you're a customer, you're interfacing with Salesforce.",
+      "zh": "(37:18):\n这一周，Salesforce 大概会处理约 2 万亿次 AI 事务。把 Einstein 和 Agentforce 两个平台加起来，据我所知，我们肯定是全球最大的企业级 AI 事务提供商。我一直在想：\"哇，这只会越来越猛。\"第一步是我们必须把所有客户触点自动化。就像我今天穿着这件迪士尼粉丝 T 恤——我们运营着 Disney Store 和 Disney Guides，还有 Disney Real Estate、DisneyQuest 呼叫中心，等等，迪士尼的方方面面。你作为客户，接触到的都是 Salesforce。"
+    },
+    {
+      "en": "(38:00):\nSo that's what we've loved doing, automating all these customer touch points: sales, service, marketing, analytics, Slack, integrating it all with MuleSoft. That's what we do, and then aggregating it all into a big database where we call it data cloud, and then federating that data cloud to other data sources. So that's the two steps we've been doing, automate the customer touch points, aggregate the data, and then step three is the agentic platform on top of that.",
+      "zh": "(38:00):\n这就是我们最爱做的事：把所有客户触点自动化——销售、服务、营销、分析、Slack，再用 MuleSoft 把它们全部打通。这就是我们干的活，然后把这些数据汇聚到一个大数据库里，我们叫它 Data Cloud，再把这个 Data Cloud 与其他数据源联邦打通。这是我们一直在做的两步：自动化客户触点，聚合数据。第三步，就是架在这之上的 agentic 平台。"
+    },
+    {
+      "en": "(38:29):\nWhen you think about what's happening now that you can go to help.salesforce.com and have your issues resolved with that on the agentic layer, that's amazing. Then, the fourth layer that will come will be the robotic drone layer where those robots and drones will then feed off of the platform and all of these capabilities. That vision of the future is something that we've all had in the industry for years. It's not my magic vision. This is a vision that's been around. It's been the fundamentals of computer science that we would move from having... We'd go from data to automation, and that is what we're all driving, and we're driving that industry. We're going lower cost, easier to use, and more automated constantly. That's powerful. This is really moving fast.",
+      "zh": "(38:29):\n想想现在发生的事：你可以上 help.salesforce.com，在这个 agentic 层上就把问题解决掉，这太惊人了。接下来会出现的第四层，是机器人和无人机层——那些机器人和无人机会从这个平台和这些能力中取用所需。这样的未来图景，行业里所有人已经想了很多年。这不是我独创的神奇愿景，它一直都在。这本来就是计算机科学的基本逻辑：我们会从数据走向自动化。这就是我们所有人都在推进的方向，也是我们在推动整个行业前进的方向——成本更低、更易用、更自动化，持续不断。这很有力量。而且真的进展飞快。"
+    },
+    {
+      "en": "Lenny Rachitsky (39:21):\nYou mentioned Einstein briefly. I'll also mention my dog is named Einstein, and I got Einstein swag once with the socks, and I love them, so. Also, that's also an example of you bought einstein.com very early.",
+      "zh": "Lenny Rachitsky (39:21):\n你刚才提到了 Einstein。顺便说一句，我的狗也叫 Einstein，我还拿到过一次 Einstein 的周边，有双袜子，我特别喜欢。另外，这也是个例子——你很早就买下了 einstein.com。"
+    },
+    {
+      "en": "Marc Benioff (39:33):\nYeah.",
+      "zh": "Marc Benioff (39:33):\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (39:34):\nThat was another domain name that you owned.",
+      "zh": "Lenny Rachitsky (39:34):\n那是你手里另一个域名。"
+    },
+    {
+      "en": "Marc Benioff (39:36):\nWell, I just thought Einstein would be a great name to talk about artificial intelligence, and it really has been. There. You can see him behind me right on my shelf, on my bookshelf. I keep him back there. You see Einstein? I think they were [inaudible 00:39:50].",
+      "zh": "Marc Benioff (39:36):\n我当时就觉得，Einstein 会是谈论人工智能的一个绝佳名字，事实也确实如此。喏，你能看到我身后书架上就摆着他。我一直把他放在那儿。看到爱因斯坦了吗？我想他们当时是[听不清 00:39:50]。"
+    },
+    {
+      "en": "Lenny Rachitsky (39:36):\nMy view is blocked.",
+      "zh": "Lenny Rachitsky (39:36):\n我这边被挡住了。"
+    },
+    {
+      "en": "Marc Benioff (39:36):\nOh, I'll go grab him.",
+      "zh": "Marc Benioff (39:36):\n哦，我去把他拿过来。"
+    },
+    {
+      "en": "Lenny Rachitsky (39:52):\nTotally. Okay. Let's check it out.",
+      "zh": "Lenny Rachitsky (39:52):\n没问题。好，来看看。"
+    },
+    {
+      "en": "Marc Benioff (39:54):\nThere he is. Ugh.",
+      "zh": "Marc Benioff (39:54):\n他在这儿。呃。"
+    },
+    {
+      "en": "Lenny Rachitsky (39:55):\nShow and tell Segment in the podcast.",
+      "zh": "Lenny Rachitsky (39:55):\n播客里的\"展示与分享\"环节。"
+    },
+    {
+      "en": "Marc Benioff (39:55):\nOh, yeah.",
+      "zh": "Marc Benioff (39:55):\n哦，是啊。"
+    },
+    {
+      "en": "Lenny Rachitsky (39:59):\nOh, cute.",
+      "zh": "Lenny Rachitsky (39:59):\n哦，好可爱。"
+    },
+    {
+      "en": "Marc Benioff (40:00):\nYeah.",
+      "zh": "Marc Benioff (40:00):\n嗯。"
+    },
+    {
+      "en": "Lenny Rachitsky (40:00):\nThat's a big old Einstein.",
+      "zh": "Lenny Rachitsky (40:00):\n这爱因斯坦个头可真不小。"
+    },
+    {
+      "en": "Marc Benioff (40:02):\nThat's a key part of our vision for Salesforce, our Einstein platform was everything we're doing. We wouldn't get to Agentforce without getting to good old Einstein here.",
+      "zh": "Marc Benioff (40:02):\n他是我们 Salesforce 愿景中关键的一部分，我们的 Einstein 平台就是我们做的一切的基础。没有这位老伙计爱因斯坦，我们就走不到 Agentforce。"
+    },
+    {
+      "en": "Lenny Rachitsky (40:12):\nVery cute. As you talk about all this, I imagine many people are thinking, \"Oh shit, we're not going to have as many people working. What are we going to do with our jobs? AI as agents.\" I know anything you say could be taken way out of context and just like, \"Marc Benioff says everyone is not working,\" but I guess just... I know you've said you're not going to be hiring as many engineers next year. I guess anything there to help people understand how the workforce will change in the future?",
+      "zh": "Lenny Rachitsky (40:12):\n太可爱了。听你讲这些，我猜很多人心里在想：\"完了，以后不需要这么多人干活了。我们的工作怎么办？AI 变成 Agent 了。\"我知道你说的任何一句话都可能被断章取义，变成\"Marc Benioff 说所有人都要失业了\"。不过我还是想问……我知道你说过明年不会招那么多工程师了。关于未来的劳动力会怎么变化，有没有什么能帮大家理解的？"
+    },
+    {
+      "en": "Marc Benioff (40:35):\nWell, I can tell you about my own company and what I'm telling my own employees, which is that, yeah, we're going to have to rebalance some of our workforce because you can see it in the numbers I just gave you which is we need less support engineers because we have a robotic support layer with Agentforce. So that is very real, and we all need to adapt. At the same time, I'm hiring a lot more account executives and folks to grow the company. So I just encouraged everybody on the all-hands call to think about that.",
+      "zh": "Marc Benioff (40:35):\n我只能讲讲我自己的公司，以及我在跟自己员工说的话：是的，我们得对人员结构做一些再平衡。从我刚才给你的那些数字里就能看出来——我们需要的支持工程师变少了，因为 Agentforce 提供了一层机器人式的支持服务。这是实实在在发生的，我们所有人都得适应。与此同时，我在大量招聘客户经理（account executive），招人是为了把公司做大。所以我在全员会上就是鼓励大家往这个方向去想。"
+    },
+    {
+      "en": "(41:06):\nThen, I just gave you the idea of healthcare. The interesting thing about healthcare though is that a lot of the jobs that I think that are going to get created just... we don't have people for, and I think there's a lot of things that we need help with in the world that we don't have people for. So I think a lot of these jobs will not necessarily get replaced, and I think that... I have a home in a small town, and in this small town... It's very much a blue-collar town. Folks are still working in the restaurants, driving trucks, working in the supermarket, and working on their homes, building, construction, gardening.",
+      "zh": "(41:06):\n然后我刚才还举了医疗的例子。医疗有意思的地方在于，我认为将会被创造出来的很多岗位……我们根本没有人去做。我觉得这世界上有很多需要人手的事情，而我们并没有足够的人。所以我认为，很多岗位未必会被替代。我在一个小镇上有套房子，那个小镇……是个非常典型的蓝领小镇。人们还是在餐厅打工、开卡车、在超市上班，或者打理自己的房子——建筑、施工、园艺。"
+    },
+    {
+      "en": "(41:56):\nLook, it's going to be a long time before, I think, jobs in the small town where I have a home will ever get impacted. But in the large town where I have a home, San Francisco, well, then I just gave you an example where I think that jobs will get impacted. So it'll be a tale of two cities, literally, and I think you will see different impacts in different places.",
+      "zh": "(41:56):\n我觉得，我有房子的那个小镇上的工作，要过很久很久才会受到冲击。但在我有房子的大城市，也就是旧金山，我刚才就给你举了一个我认为会受到冲击的例子。所以这真的会是\"双城记\"，我认为不同地方受到的影响会很不一样。"
+    },
+    {
+      "en": "Lenny Rachitsky (42:21):\nSo what I'm hearing there is support people trending down, account executive sales trending up?",
+      "zh": "Lenny Rachitsky (42:21):\n所以我听到的是：支持类岗位在往下走，销售类的客户经理在往上走？"
+    },
+    {
+      "en": "Marc Benioff (42:27):\nRight now, that is Salesforce in a nutshell.",
+      "zh": "Marc Benioff (42:27):\n眼下，这就是 Salesforce 的缩影。"
+    },
+    {
+      "en": "Lenny Rachitsky (42:31):\nThat touches on something I wanted to touch on also which is that you're... A lot of founders today are very product-minded, very product-oriented founders, and they want to build product-first companies, grow product-led, all these things. Salesforce, I think, very publicly, is very sales-led, very marketing-led, not product-led. Obviously, product is a core part of it, and it all works together, and all these things. But I guess just any advice for founders that are very product-oriented and maybe are hesitant to lean into sales, into cust-",
+      "zh": "Lenny Rachitsky (42:31):\n这也正好触及我一直想聊的一点：今天很多创始人是非常产品思维、非常产品导向的，他们想做产品优先的公司，靠产品驱动增长，诸如此类。而 Salesforce，我觉得在外界看来是很鲜明的销售驱动、营销驱动，而不是产品驱动。当然，产品是核心的一部分，这些东西是彼此配合、共同起作用的。我想问的是，对于那些非常产品导向、可能对投入销售、投入客……有所犹豫的创始人，你有什么建议？"
+    },
+    {
+      "en": "Marc Benioff (42:57):\nYeah. I would say we're not sales-led. Well, I think let's just use Agentforce as an example, right?",
+      "zh": "Marc Benioff (42:57):\n嗯。我要说，我们并不是销售驱动的。这样吧，我们就拿 Agentforce 举个例子，好吗？"
+    },
+    {
+      "en": "Lenny Rachitsky (43:01):\nMm.",
+      "zh": "Lenny Rachitsky (43:01):\n嗯。"
+    },
+    {
+      "en": "Marc Benioff (43:01):\nSo we're running the year, we're running this year. This is our fiscal year 25. Okay? It ends in the end of January next year. Lenny, this is the year of data cloud. This was not supposed to be the year of Agentforce. So it's the year of data cloud. I just gave you the pitch. We've automated all the customer touch points. Now, we're adding the data cloud to all of our customer implementations. We have 135,000 customers. We've implemented data cloud into all of them. They all need to turn it on. Our teams need to show our customers how to build data cloud and how it's going to help our customers have a better data structure. I almost combined \"beta\" and \"data\" together. So they need a better data structure, data architectures, data cultures.",
+      "zh": "Marc Benioff (43:01):\n我们现在正在跑的这一年，是我们的 25 财年，明白吗？它在明年一月底结束。Lenny，这一年本来是 Data Cloud 之年，本来不该是 Agentforce 之年。所以这是 Data Cloud 之年。我刚才已经把那套说辞讲给你听了：我们把所有客户触点都自动化了，现在我们要给所有客户的实施部署加上 Data Cloud。我们有 135,000 家客户，我们已经把 Data Cloud 部署到了所有这些客户那里，他们都需要把它启用起来。我们的团队需要教客户怎么搭建 Data Cloud，以及它如何帮客户建立更好的数据结构。我差点把 \"beta\" 和 \"data\" 两个词混到一起说了。总之，他们需要更好的数据结构、数据架构、数据文化。"
+    },
+    {
+      "en": "(43:51):\nThen, we had our breakthrough, and I can tell you the story where all of a sudden, I'm like, \"Wow, this agent technology is happening much faster than I thought it was going to, and we are going to market now.\" By the time we get to Dreamforce, we are going to take this incredible technology. We accelerated it radically because we bought this company called Airkit, which is one of our Ohana... It's a great story.",
+      "zh": "(43:51):\n然后，我们迎来了突破。我可以给你讲讲这个故事：突然之间我就意识到，\"哇，Agent 技术的发展比我预想的快得多，我们现在就要推向市场。\"等到 Dreamforce 大会的时候，我们要把这项了不起的技术拿出来。我们之所以能大幅提速，是因为我们收购了一家叫 Airkit 的公司，它属于我们 Ohana（大家庭）的一员……这是个很棒的故事。"
+    },
+    {
+      "en": "(44:18):\nGreat entrepreneur have this company, fantastic company called RelateIQ that we bought many years ago, about 10 years ago, stayed with us for many years, like six or seven years, wanted to leave, and we said, \"Great.\" We gave them the investment to leave, invested in the company through Salesforce Ventures, built this amazing platform, and then we said, \"Now, we want to buy it back.\" Then, he came back about a year ago, and then it just accelerated the agent vision, and then we delivered Agentforce production code at the end of October. So, all of a sudden, now, we are releasing this product.",
+      "zh": "(44:18):\n有位很出色的创业者，做过一家非常棒的公司叫 RelateIQ，我们很多年前收购了它，大概十年前。他在我们这儿待了很多年，六七年吧，后来想离开，我们说：\"没问题。\"我们给了他离开的投资，通过 Salesforce Ventures 投了这家新公司，他们做出了一个了不起的平台。然后我们说：\"现在，我们想把它买回来。\"于是他大约一年前回来了，这直接加速了我们的 Agent 愿景，我们在十月底交付了 Agentforce 的生产级代码。所以，突然之间，我们现在就在发布这个产品了。"
+    },
+    {
+      "en": "(44:56):\nI think it's very important, if you're an entrepreneur, to realize it's not just about the product. It's not just about sales. It's not just about marketing. It's not just about accounting. It's not just about your investors. It's not just about your employees. It's not just about your stakeholders. It's about everything, so you better be ready to be an orchestra leader. You can't just be playing the clarinet.",
+      "zh": "(44:56):\n我认为，作为创业者，非常重要的一点是要意识到：这不只是产品的事，不只是销售的事，不只是营销的事，不只是财务的事，不只是投资人的事，不只是员工的事，不只是利益相关方的事。它关乎一切，所以你最好准备好当一个乐团指挥，不能只顾着吹自己那支单簧管。"
+    },
+    {
+      "en": "(45:20):\nI think that's what you're getting to, which is that there's entrepreneurs who are like, \"I'm just going to play the clarinet.\" For those, I don't think they're going to go as far as they could go. You want to be playing the whole symphony, and you want to get everyone running. That symphony is sales, service, marketing, product. Every part of your shareholders, your stakeholders, your customers. You have to be constantly playing the whole symphony, and you have to have a big mind to think about, \"Whoa, I have a lot of stakeholders in my company, not just one stakeholder.\" It's not just about product and technology. If you're going to narrowcast yourself, you're doing a disservice not just to yourself, but to everybody else as well.",
+      "zh": "(45:20):\n我想这正是你要问的：有些创业者会说，\"我就吹我的单簧管就行了。\"对这种人，我不认为他们能走到自己本可以走到的那么远。你要演奏的是整部交响乐，你要让所有人都动起来。这部交响乐包括销售、服务、营销、产品，包括你的股东、利益相关方、客户的每一个部分。你必须持续不断地演奏整部交响乐，你必须有一个足够大的心智去想：\"哇，我公司里有很多利益相关方，不止一个。\"这不只是产品和技术的事。如果你把自己局限在一个狭窄的频道里，你不仅对不起自己，也对不起其他所有人。"
+    },
+    {
+      "en": "Lenny Rachitsky (46:02):\nSpeaking of big mind and beginner's mind, we have a recurring segment on this podcast that I call Fail Corner. Where it comes from is people come on this podcast, they share all these stories of, \"Everything is going great. We're killing it. I've had all these successes,\" and people get discouraged because they hear just people only succeeding when they often fail. So I try to ask guests to share a story, and let me ask you this. Is there a story you could share when it was a big struggle for you when you're struggling when something went super wrong that you worked through and learned something from?",
+      "zh": "Lenny Rachitsky (46:02):\n说到\"大心\"（big mind）和\"初心\"（beginner's mind），我们这个播客有个固定环节，我管它叫\"失败角\"（Fail Corner）。它的由来是：嘉宾上节目，分享的都是\"一切都很好，我们做得风生水起，我取得了这些成功\"这类故事，听众听了反而泄气，因为他们只听到别人成功，可实际上人常常是失败的。所以我会请嘉宾分享一个故事。我想问你：有没有哪一段，是你特别艰难、特别挣扎的时候，某件事出了大问题，而你熬了过来，并从中学到了东西？"
+    },
+    {
+      "en": "Marc Benioff (46:35):\nSure. Well, I'll just give this example. About two years ago, we went through this huge transformation in our company, and there were a lot of crazy things that were happening, but it was a little bit like we're all on this Airplane, and everything is going really well. Then, something seems to be going really wrong, and we look up front, and the two pilots seemed to be missing. Then, the one guy with the parachute jumped out of the plane, and then we're all like, \"Whoa, what are we going to do?\" We had to do some really crazy and somewhat destructive things at the moment to basically get the regeneration of the company.",
+      "zh": "Marc Benioff (46:35):\n当然。我就举这个例子吧。大约两年前，我们公司经历了一场巨大的转型，当时发生了很多疯狂的事。那种感觉有点像：我们都坐在一架飞机上，一切都很顺利，然后好像有什么地方出了严重的问题，我们往前一看，两位飞行员似乎都不见了。接着，那个背着降落伞的家伙跳出了飞机，我们所有人都傻眼了：\"天啊，我们该怎么办？\"为了让公司重获新生，我们当时不得不做一些非常疯狂、甚至带有破坏性的事情。"
+    },
+    {
+      "en": "(47:12):\nOne of those things that we did two years ago was we had to architect a layoff, and we had never done a scaled layoff before. We had to lay off 10% of the company to save the company, and I didn't want to do it. I mean, it's the last thing I want to do as an entrepreneur, which is to adjust our headcount, but we were coming out of the pandemic, and we had just hired too many people.",
+      "zh": "(47:12):\n两年前我们做的事情之一，就是不得不设计一场裁员，而我们此前从没做过大规模裁员。为了保住公司，我们必须裁掉 10% 的员工，我并不想这么做。我是说，作为一个创业者，调整人员规模是我最不愿意做的事。但我们刚走出疫情，之前实在是招了太多人。"
+    },
+    {
+      "en": "(47:33):\nNow, it turned out that a lot of companies in Silicon Valley all did that same maneuver during the pandemic. Things were so robust in the pandemic that we were overhiring. By the time the pandemic was over, we had too many people. I mean, what did I know? It was my first pandemic. All of a sudden, my next pandemic, I'll know that there's an economic cycle associated with it and an inflation cycle too.",
+      "zh": "(47:33):\n后来发现，硅谷很多公司在疫情期间都做了同样的动作。疫情期间形势太好了，我们都在超额招聘。等疫情结束时，人就已经太多了。我是说，我懂什么呢？那是我第一次经历大流行。等我下一次遇上大流行，我就会知道，它背后还伴随着一轮经济周期，以及一轮通胀周期。"
+    },
+    {
+      "en": "(47:58):\nSo I learned a lot in the pandemic, and now, we're here. Now, all of a sudden, we're architecting two years ago this layoff. Then, when we did the layoff, then I'm trying to overcommunicate. I'm having all employee meetings. It's a complete dumpster fire. It's a nightmare. I'm getting bashed in the press, on Twitter. Everyone is shooting at me. It's like, \"Oh, boy.\" If I had a thick skin, it got a lot thicker during that moment because it's never going to go well no matter what, and it didn't go well but we got through it to the point where you're giving me these accolades, wonderful, on this podcast about where we are today financially and from a structural standpoint or now from product innovation standpoint, but that's not where we were two years ago.",
+      "zh": "(47:58):\n所以我在疫情里学到了很多，然后我们走到了今天。可就在两年前，我们还在筹划那场裁员。真到了裁员的时候，我拼命想把话说透，开全员大会，结果整个就是一团糟，一场噩梦。媒体骂我，Twitter 上骂我，所有人都朝我开火。我只能想：\"唉，天哪。\"如果说我原本脸皮就厚，那段时间它又厚了好几层——因为不管你怎么做，这事都不可能顺利收场。事实也确实不顺利，但我们熬过来了，熬到你今天在这档播客里给我这些赞誉，说我们现在的财务状况、组织结构，还有产品创新都做得很好。可两年前，我们不是这个样子。"
+    },
+    {
+      "en": "(48:51):\nIt was clear we had to go through a financial transformation, which included an adjustment of our head count, and we had to go through a technology, and a product, and an innovation transformation. Those two things were going to require us to do a number of things, and they were going to be painful. So we all had to go through some of that pain to get the gain that we have now, and that was not easy.",
+      "zh": "(48:51):\n当时很清楚，我们必须完成一次财务上的转型，其中包括调整员工人数；同时还必须完成一次技术、产品和创新上的转型。这两件事要求我们做很多动作，而且都会很痛。所以我们所有人都得先熬过那份痛，才能换来今天的收获。这一点都不轻松。"
+    },
+    {
+      "en": "(49:17):\nI was in shock that I was going through this two years ago because I had already been running the company for 23 years. Things were going pretty well. Yes, there were a lot of failures during that period. I just didn't expect another massive issue to hit me. But guess what? There're constantly massive issues coming at you, and there's more coming, and that's the nature.",
+      "zh": "(49:17):\n两年前经历这些的时候，我是懵的，因为我已经把这家公司经营了 23 年，一直走得挺顺。是的，这期间也有很多失败，但我没想到还会有一场巨大的危机砸到我头上。可你猜怎么着？巨大的危机会源源不断地朝你扑来，后面还有更多，这就是常态。"
+    },
+    {
+      "en": "(49:39):\nMy friend, Michael Bell, is probably the best entrepreneur I know. He says, \"There is no linear success.\" So what that means is that stock chart that you just referred to, there's no up-and-to-the-right perfect chart where it's just one line. I don't care who you are. Apple doesn't have one. No one has one. Okay? There's going to be changes. It could be economic changes. It could be societal changes. It could be the pandemic. There's no up-and-to-the-right. If you think it's only going to be about up and to the right, you're in the wrong business or you have the wrong life. Right? Hey, the monastic life is maybe more for you where you're just out living in that more of that steady state. Right? But if you want more variation where it's not steady state, the entrepreneurial life is a rock-and-roll roller coaster, and you get ready because it's going to be pounding you all the time.",
+      "zh": "(49:39):\n我的朋友 Michael Bell，大概是我认识的最厉害的创业者。他说：\"成功从来不是一条直线。\"意思就是，你刚才提到的那张股价图，不存在一条完美的一路向右上方走的直线。我不在乎你是谁，苹果没有这样的曲线，谁都没有。明白吗？变化一定会来。可能是经济的变化，可能是社会的变化，也可能是一场疫情。没有一路向右上方这回事。如果你以为人生只有一路上扬，那你要么入错了行，要么过错了日子。对吧？也许修道院的生活更适合你，待在那种更平稳的状态里。但如果你想要起伏、不要一成不变，创业这条路就是一趟摇滚过山车，你得做好准备，因为它会一直不停地捶打你。"
+    },
+    {
+      "en": "Lenny Rachitsky (50:33):\nOne of these people that you described that jumped out of the airplane speaking on the roller coaster ride is your co-CEO, Bret Taylor. What's interesting to me is he's also all-in on agents, and what it makes me think about is there's this meme of what did Ilya see when he left and tried to kick out Sam Altman. I'm curious just like what did you guys see about agents being the future that you're both so committed to this? So interesting.",
+      "zh": "Lenny Rachitsky (50:33):\n你说的这些从飞机上跳下来、把创业当过山车的人里，有一位是你的联席 CEO Bret Taylor。有意思的是，他也全力押注 Agent。这让我想起那个梗：Ilya 当初离开、试图把 Sam Altman 赶下台的时候，他到底\"看到了什么\"？我很好奇，你们在 Agent 身上看到了什么，让你们俩都如此笃定它就是未来？太有意思了。"
+    },
+    {
+      "en": "Marc Benioff (50:54):\nWell, I just think that this idea that agents are one of the most important things that we're all going to work on, and I think everyone is going to go to agents. Look, I just heard about Google today has Agentspace. At first, I was like, \"Well, I guess they like the Agentforce name.\" I love Sundar. He's one of my favorite people in the world. We heard Microsoft now has agents. I read Oracle has agents now. SAP has agents. Everybody's got agents, and good. That's what we want. We don't want to be the only one.",
+      "zh": "Marc Benioff (50:54):\n我只是觉得，Agent 是我们所有人接下来要做的最重要的事情之一，而且我认为每个人都会走向 Agent。你看，我今天刚听说 Google 推出了 Agentspace。我第一反应是：\"看来他们挺喜欢 Agentforce 这个名字。\"我很喜欢 Sundar，他是这世上我最喜欢的人之一。我们又听说微软现在也有 Agent 了，我看到 Oracle 也有了，SAP 也有。人人都有 Agent，这很好，这正是我们想要的。我们不想成为唯一的那一个。"
+    },
+    {
+      "en": "(51:30):\nIf you're the only one and no one else is working on it, you've got a problem, actually. So you don't want to be the only one. You want to be in a market. You don't want to be one company offering a solution and the only one. You want to be in a competitive market where people are competing with you, and you're selling against somebody else, and you're getting better, and you're moving forward. It's like the automobile industry. One of my favorite people is Akio Toyoda. Toyoda-san was now the Chairman of Toyota, was the CEO of Toyota. His grandfather started Toyota. He says, \"Better, better, better. Never best.\" It's the Japanese motto of Kaizen.",
+      "zh": "(51:30):\n如果只有你在做，别人都没在做，那其实说明你有麻烦了。所以你不想当唯一的那一个，你想身处一个市场之中。你不希望全市场只有一家公司在提供这个解决方案，而那家就是你。你希望这是一个有竞争的市场：有人跟你竞争，你要跟别人抢单，你在这个过程中变得更好、不断往前走。就像汽车行业。我最喜欢的人之一是丰田章男（Akio Toyoda）。丰田先生现在是丰田的董事长，之前是丰田的 CEO，丰田是他祖父创办的。他说：\"更好，更好，更好，永远没有最好。\"这就是日本的\"改善\"（Kaizen）理念。"
+    },
+    {
+      "en": "(52:10):\nSo we talked about Japanese Shoshin, which means beginner's mind. Now, we're learning another Japanese word here, Kaizen. Kaizen is continuous improvement, and you need to be doing continuous improvement. With where we are right now with agents, every software industry is going to move to agents. We have to just like every software industry... Well, at least in CRM or automating customer touchpoints, data and managing data, and building that data infrastructure, agents. It's all related. We're all moving in the same direction.",
+      "zh": "(52:10):\n我们之前聊过日语里的\"初心\"（Shoshin），意思是初学者之心。现在我们又学到一个日语词：Kaizen，改善。Kaizen 就是持续改进，而你必须持续改进。就 Agent 而言，我们现在所处的位置是：每一个软件领域都会转向 Agent。我们都得这样，就像每个软件领域……至少在 CRM，或者说在客户触点的自动化、数据与数据管理、以及搭建数据基础设施这些方面，都是 Agent。这些全都彼此相关，我们都在朝同一个方向走。"
+    },
+    {
+      "en": "Lenny Rachitsky (52:47):\nI'm just thinking as a founder, you're just like, \"Goddamn, I just got used to AI, and everyone is wanting to work on AI in my company. Now, we got to freaking figure out agents?\"",
+      "zh": "Lenny Rachitsky (52:47):\n我只是在想，作为一个创始人，你大概会是这种反应：\"我的天，我好不容易才适应了 AI，公司里人人都想做 AI，现在还得他妈的去搞明白 Agent？\""
+    },
+    {
+      "en": "Marc Benioff (52:54):\nNo, no, no, no, no. That's a mistake. That is the mindset you want. You want that mindset. You want the mindset of, \"Oh, the next thing is coming. I can't wait for the next thing.\" In some ways, you have to be saying, \"I can't wait for the next failure. I can't wait for the next success. I can't wait for the next innovation.\" Oh, well, that's innovation overall, right?",
+      "zh": "Marc Benioff (52:54):\n不不不不不。这么想就错了。你要的恰恰就是那种心态。你要的就是：\"哦，下一个东西要来了，我等不及了。\"某种程度上，你得这么说：\"我等不及迎接下一次失败，等不及迎接下一次成功，等不及迎接下一次创新。\"说到底，这不就是创新本身嘛，对吧？"
+    },
+    {
+      "en": "(53:18):\nSee, we're in an industry where technology is constantly getting lower cost, easier to use, and more automated. So if you're doing for two and a half decades, or four decades, or four and a half decades now that I've been doing it... When I started in this industry, I started on a computer called the TRS-80 Model I with 4K of RAM. I was doing a podcast recently, and they're like, \"Well, who did you sell your first piece of software to?\" I said, \"Well, I sold it to CLOAD Magazine in Goleta, California and-",
+      "zh": "(53:18):\n你看，我们这个行业，技术在不断变得更便宜、更好用、更自动化。所以如果你干了二十五年、四十年，或者像我这样已经干了四十五年……我刚入行的时候，用的是一台叫 TRS-80 Model I 的电脑，内存只有 4K。我最近录一档播客，他们问：\"你卖出的第一款软件，卖给了谁？\"我说：\"我卖给了加州 Goleta 的 CLOAD 杂志，然后——\""
+    },
+    {
+      "en": "Lenny Rachitsky (53:54):\nFor $75.",
+      "zh": "Lenny Rachitsky (53:54):\n75 美元。"
+    },
+    {
+      "en": "Marc Benioff (53:54):\nFor $75, and they said, \"Thank you for...\" and then they said, \"Oh, that's great, and did you send them the disk?\" I'm like, \"No, no. There was no disk. CLOAD standard for Cassette Load in BASIC. That was the command in BASIC, C-L-O-A-D, Cassette Load, CLOAD. That was the command. So that was the name of their magazine, and then you would get the cassette every month with five or six things that they had bought from people like me.\" I mean, they didn't know they were buying it from a 15-year-old kid in high school in Burlingame High School California. But I had written the How to Juggle thing, and they bought it for $75. They sent me the one-page agreement, and I signed it. Then, I told my parents, and they're like, \"What? Huh? You're doing what? Oh, okay. That's nice, honey. Great job.\"",
+      "zh": "Marc Benioff (53:54):\n75 美元。他们说\"谢谢你……\"，接着又说：\"哦，太棒了，那你把磁盘寄给他们了吗？\"我说：\"没有没有，根本没有磁盘。CLOAD 是 BASIC 里 Cassette Load（磁带加载）的意思，那是 BASIC 的一条命令，C-L-O-A-D，Cassette Load，CLOAD，就是这条命令。所以他们杂志就叫这个名字。你每个月会收到一盘磁带，里面有五六个程序，都是他们从我这样的人手里买来的。\"他们并不知道，自己是在向一个 15 岁的高中生买软件，那孩子就读于加州的 Burlingame 高中。我写了一个教人玩杂耍抛接的程序，他们花 75 美元买了下来。他们寄给我一页纸的协议，我签了字。然后我告诉父母，他们的反应是：\"啥？啊？你在干什么？哦，好吧，挺好的，宝贝，干得不错。\""
+    },
+    {
+      "en": "(54:45):\nSo they didn't understand. Nobody knew. It was crazy. It was like 1979 or 1978, so nobody knew I was selling software. I was in high school. It was just a moment in time, but I need to have that mindset all the way along which is, \"What is the next great thing? What is the next great success? What is the next great failure?\" You're growing. You're evolving. You're learning from that. That's what you want. You want to have that growth mindset. Right? You want to embrace that. Does it make sense what I said?",
+      "zh": "(54:45):\n所以他们并不理解，没人知道这件事，太疯狂了。那大概是 1979 年或者 1978 年，没人知道我在卖软件，我还在上高中。那只是时间里的一个瞬间，但我一路走来都需要保持那种心态：\"下一个了不起的东西是什么？下一次巨大的成功是什么？下一次惨痛的失败是什么？\"你在成长，在进化，在从中学习。这才是你想要的，你想要那种成长型心态。对吧？你要去拥抱它。我说的这些，讲得通吗？"
+    },
+    {
+      "en": "Lenny Rachitsky (55:21):\nAbsolutely.",
+      "zh": "Lenny Rachitsky (55:21):\n完全讲得通。"
+    },
+    {
+      "en": "Marc Benioff (55:22):\nI jumped on that one little thought. \"Oh, gee, yeah. I've got this now under control, but now I've got agents, so now, what am I going to...\" It's like, \"No, that's what you want.\" By the way, I want what's after that too, and what's after that, and what's after that. That's what's really exciting about the future. It's coming.",
+      "zh": "Marc Benioff (55:22):\n我就是抓住了你那一个小念头：\"哎呀，是啊，这个我总算搞定了，可现在又来了 Agent，那我接下来该怎么办……\"我想说的是：\"不，这正是你想要的。\"顺便说一句，我还想要 Agent 之后的那个东西，再之后的那个，再再之后的那个。这才是未来真正让人兴奋的地方。它正在到来。"
+    },
+    {
+      "en": "Lenny Rachitsky (55:43):\nWhy?",
+      "zh": "Lenny Rachitsky (55:43):\n为什么？"
+    },
+    {
+      "en": "Marc Benioff (55:43):\nI want to be... One of our customers said this, and people think I said it. It wasn't me. I want to get to the future first and welcome our customers there. That's what I think is... By the way, that's what I think Elon Musk does so well. He is like... I don't know all the crazy things he's doing to see the future. He's clearly doing some unusual things, but then he's like, \"Yeah, we're going to have robots in the future, and brain machine interfaces, and driving electric cars. All of these things are going to be happening in the future, and I'm going to have 10 companies that are going to do all of them.\" Wow.",
+      "zh": "Marc Benioff (55:43):\n我想要……这句话其实是我们的一个客户说的，大家以为是我说的，不是我。\"我要最先抵达未来，然后在那里迎接我们的客户。\"我觉得这就是……顺便说一句，我觉得 Elon Musk 把这件事做得特别好。他就像……我不知道他为了看见未来在做的那些疯狂的事，他显然在做一些非同寻常的事情，但他会说：\"对，未来我们会有机器人，会有脑机接口，会开电动车。所有这些都会在未来发生，而我要开十家公司，把它们全都做出来。\"哇。"
+    },
+    {
+      "en": "Lenny Rachitsky (56:23):\nHe's not only thinking about it, he's doing them each.",
+      "zh": "Lenny Rachitsky (56:23):\n他不只是在想，他是每一件都在真的做。"
+    },
+    {
+      "en": "Marc Benioff (56:26):\nAmazing,",
+      "zh": "Marc Benioff (56:26):\n太惊人了。"
+    },
+    {
+      "en": "Lenny Rachitsky (56:27):\nAmazing.",
+      "zh": "Lenny Rachitsky (56:27):\n太惊人了。"
+    },
+    {
+      "en": "Marc Benioff (56:27):\nNo one like this.",
+      "zh": "Marc Benioff (56:27):\n没有第二个人像他这样。"
+    },
+    {
+      "en": "Lenny Rachitsky (56:29):\nYeah.",
+      "zh": "Lenny Rachitsky (56:29):\n是啊。"
+    },
+    {
+      "en": "Marc Benioff (56:29):\nNever seen anything like it. I don't understand how it is even possible.",
+      "zh": "Marc Benioff (56:29):\n从没见过这样的东西。我都不明白这怎么可能做到。"
+    },
+    {
+      "en": "Lenny Rachitsky (56:34):\nSame. Marc, I know you have to run. This was incredible. I think this is a beautiful place to end it.",
+      "zh": "Lenny Rachitsky (56:34):\n我也一样。Marc，我知道你得走了。这次聊得太棒了。我觉得在这里收尾正合适。"
+    },
+    {
+      "en": "Marc Benioff (56:40):\nOh, Lenny, you're so much fun. I've been looking forward to being on your podcast and talk about entrepreneurship, and thanks for everything you're doing for the industry and for entrepreneurs everywhere.",
+      "zh": "Marc Benioff (56:40):\n哦，Lenny，跟你聊天太有意思了。我一直很期待上你的播客聊聊创业，也谢谢你为这个行业、为各地创业者所做的一切。"
+    },
+    {
+      "en": "Lenny Rachitsky (56:49):\nSame, Marc Benioff.",
+      "zh": "Lenny Rachitsky (56:49):\n彼此彼此，Marc Benioff。"
+    },
+    {
+      "en": "Marc Benioff (56:50):\nWe're all so grateful to you. Goodbye now, and welcome.",
+      "zh": "Marc Benioff (56:50):\n我们都很感谢你。再见了，欢迎你再来。"
+    },
+    {
+      "en": "Lenny Rachitsky (56:53):\nI feel the same. Thank you. Bye. Bye, everyone.",
+      "zh": "Lenny Rachitsky (56:53):\n我也一样。谢谢你。再见。大家再见。"
+    },
+    {
+      "en": "(56:56):\nThank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com. See you in the next episode.",
+      "zh": "(56:56):\n非常感谢你的收听。如果你觉得这期内容有价值，可以在 Apple Podcasts、Spotify 或你常用的播客应用上订阅本节目。也请考虑给我们打个分或留个评论，这真的能帮助更多听众找到这档播客。你可以在 lennyspodcast.com 上找到所有往期节目，或了解更多关于本节目的信息。下期再见。"
+    }
+  ]
+}

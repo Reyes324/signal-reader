@@ -1,0 +1,1247 @@
+{
+  "id": "lenny-ryan-singer",
+  "title": "Ryan Singer (Shape Up): How to shape product work before writing code",
+  "author": "Ryan Singer × Lenny Rachitsky",
+  "org": "《Shape Up》作者",
+  "category": "Figma & 产品设计",
+  "type": "podcast",
+  "url": "https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/ryan-singer/transcript.md",
+  "wordCount": 19774,
+  "zhCharCount": 39536,
+  "audioFile": "/data/audio/lenny-ryan-singer.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:43:35.233Z",
+  "summaryData": {
+    "title_zh": "Ryan Singer 谈 Shape Up：写代码之前，先把产品「塑形」清楚",
+    "one_liner": "别给大概念估工期，先定愿意投入的时间上限，再把方案塑形成能按时交付的形状。",
+    "summary": "Ryan Singer 是 37signals 最早期的几位员工之一，参与 Basecamp 从 2003 年第一版起的构建，17 年经验凝结成 2019 年出版的《Shape Up》。在这期 Lenny 的播客里，他回溯这套方法的真实起点：三人小团队、DHH 每周只有 10 小时编程时间、Jason 对「必须尽快看到能发布的东西」的极度不耐烦——正是这种资源约束与紧迫感，逼出了「用 appetite（胃口/时间预算）替代 estimate（估算）」的反向逻辑。核心主张是：不从一个大概念出发去问「这要多久」，而是先确定业务愿意花多少时间，再倒推出一个能在期限内做完的方案；在 shaping 阶段让产品、设计、工程同处一室，产出各方都看得懂的粗粒度图示，确认「墙里到底有没有电」这类技术前提，而不是先写长 PRD 或把设计稿做到像素级。他也坦言书的空白：Basecamp 式的团队结构极少见，设计师不写代码、工程时间难争取的公司需要额外适配，这正是他做「Shaping in Real Life」课程与咨询的原因。最后他把 Shape Up 定位为「供给侧」，前置的问题定义与需求洞察应交给 Jobs-to-be-Done。对 AI 时代重新思考协作方式的产品团队，这是一份可落地的操作指南。",
+    "key_points": [
+      "方法诞生于极端约束：Basecamp V1 时 DHH 每周只投入 10 小时编程（Rails 正是从这个项目中抽取出来的），加上 Jason「只要看到前进」的紧迫感，逼迫团队杜绝返工与拖延。",
+      "反转估算逻辑：不问「这个大概念要多久」，而先问「我们最多愿意花多久才必须交付」，再设计出能在这个时间预算内成立的方案——appetite 而非 deadline。",
+      "Shaping 的产出是一张产品、设计、工程都说「我们看懂了」的图示。他用装修比喻：效果图再美，若没确认那面墙里有没有电线，成本与工期会彻底改变。",
+      "书出版后靠口碑慢慢扩散，因为 CPO/CTO 不愿公开承认「我们公司发不出东西」；且几乎没有团队结构与 Basecamp 相同，设计师不写代码、工程时间难争取等现实缺口，是他如今课程与试点咨询要补的部分。",
+      "项目发不出去的根因常在输入端：不知道客户真正在意什么。他建议先用 Bob Moesta 的 Jobs-to-be-Done / 需求侧方法（推荐《Demand-Side Sales 101》，入门可读《Competing Against Luck》）做问题框定，Shape Up 负责供给侧的落地。"
+    ],
+    "quotes": [
+      "第一件事是：除非我们能从一开始就看见终点，否则绝不动手。我们不会拿一个大概念然后问『这个要估多久』，而是反过来问：在真正做完一件事之前，我们最多愿意投入多少时间？",
+      "你可以有全世界最美的卧室效果图，床头两侧要装从墙里伸出来的壁灯。但如果你没检查那面墙里到底有没有电，成本、时间和一切都会彻底改变。"
+    ],
+    "tags": [
+      "Shape Up",
+      "产品管理",
+      "研发流程",
+      "37signals",
+      "Jobs-to-be-Done"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# A better way to plan, build, and ship products | Ryan Singer (creator of “Shape Up\")",
+      "zh": "# 一种更好的产品规划、开发与交付方式 | Ryan Singer（《Shape Up》作者）"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 逐字稿"
+    },
+    {
+      "en": "Ryan Singer (00:00:00):\nI often use this analogy of if you're doing a home renovation, you can have the most beautiful rendering of the new bedroom and we're going to have these lamps on the side of the bed that are coming out from the wall. But if you haven't checked if there's electricity in that wall there or not, it's going to drastically change the cost and the time and everything.",
+      "zh": "Ryan Singer (00:00:00):\n我经常用这样一个类比：假设你在装修房子，你可以拿到一张漂亮至极的新卧室效果图——床边会有从墙上伸出来的壁灯。但如果你没确认过那面墙里到底有没有电线，成本、工期，一切都会天差地别。"
+    },
+    {
+      "en": "(00:00:16):\nWhat we need to do in a shaping session is we come out with some kind of diagram where engineers, product and design, they're saying, \"We understand that.\" So the first thing is we are not going to start something unless we can see the end from the beginning. We're not going to take a big concept and then say, \"What's the estimate for this thing?\"",
+      "zh": "(00:00:16):\n在一次 shaping（塑形）会议里，我们要做的是拿出某种示意图，让工程、产品和设计的人都能说：\"这个我们看懂了。\"所以第一条原则是：除非我们能在一开始就看到终点，否则不动手。我们不会先抛出一个大概念，然后问：\"这个东西要多久？\""
+    },
+    {
+      "en": "(00:00:37):\nWe're going to go the other way around and we're going to say, what is the maximum amount of time we're willing to go before we actually finish something? How do we come up with a idea that's going to work in the amount of time that the business is interested in spending?",
+      "zh": "(00:00:37):\n我们会反过来做：在真正做完一件事之前，我们愿意投入的时间上限是多少？在这个业务愿意花的时间范围内，怎么想出一个行得通的方案？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:54):\nToday my guest is Ryan Singer. Ryan was one of the first few hires at 37signals, and through his experience of building Basecamp and 17 years of building product at 37signals, he wrote a book called Shape Up, which shares a very different approach to building software.",
+      "zh": "Lenny Rachitsky (00:00:54):\n今天的嘉宾是 Ryan Singer。Ryan 是 37signals 最早招的几个人之一，凭借打造 Basecamp 的经历以及在 37signals 做了 17 年产品的积累，他写了一本书叫《Shape Up》，分享了一种非常不一样的软件开发方法。"
+    },
+    {
+      "en": "(00:01:10):\nAppetites instead of deadlines. A big focus on bringing design engine product together into a room to shape the plan versus writing long PRDs or trying to finalize designs before you start building.",
+      "zh": "(00:01:10):\n用\"胃口\"（appetite）代替截止日期。重点是把设计、工程、产品拉到同一个房间里一起把方案塑形出来，而不是写冗长的 PRD，或者在动手开发之前就试图把设计定稿。"
+    },
+    {
+      "en": "(00:01:22):\nI've noticed more and more teams adopting the Shape Up method, and especially with AI starting to change how we work and build product, there's this shift coming in how product teams will operate. And so I thought this was the perfect time to do a deep dive into the Shape Up method.",
+      "zh": "(00:01:22):\n我注意到越来越多团队在采用 Shape Up 方法，尤其是 AI 开始改变我们工作和做产品的方式，产品团队的运作方式正在发生转变。所以我觉得，现在正是深入聊聊 Shape Up 方法的最佳时机。"
+    },
+    {
+      "en": "(00:01:37):\nThis episode is basically going to give you everything you need to give Shape Up a shot on your team or at your company to see if it fixes the problems that you're having shipping great products.",
+      "zh": "(00:01:37):\n这一期基本上会给你所需的一切，让你能在自己的团队或公司里试一试 Shape Up，看看它能不能解决你在交付优秀产品时遇到的问题。"
+    },
+    {
+      "en": "(00:01:46):\nA big thank you to Des Trainer, Bob Moesta and Chris Speck for suggesting questions and topics for this conversation. If you enjoy this podcast, don't forget to subscribe and follow it in your favorite podcasting app or YouTube.",
+      "zh": "(00:01:46):\n特别感谢 Des Trainer、Bob Moesta 和 Chris Speck 为这次对话提供的问题和话题建议。如果你喜欢这档播客，别忘了在你常用的播客应用或 YouTube 上订阅关注。"
+    },
+    {
+      "en": "(00:01:57):\nAlso, if you become a paid subscriber of my newsletter, you get an entire year free of Perplexity Pro, Notion, Superhuman, Linear and Granola. Check it out at lenny'snewsletter.com. With that, I bring you Ryan Singer.",
+      "zh": "(00:01:57):\n另外，如果你成为我 newsletter 的付费订阅者，可以免费获得整整一年的 Perplexity Pro、Notion、Superhuman、Linear 和 Granola。详情见 lennysnewsletter.com。接下来，有请 Ryan Singer。"
+    },
+    {
+      "en": "(00:02:14):\nThis episode is brought to you by WorkOS. If you're building a SaaS app, at some point your customers will start asking for enterprise features like SAML authentication and SCIM provisioning. That's where WorkOS comes in, making it fast and painless to add enterprise features to your app.",
+      "zh": "(00:02:14):\n本期节目由 WorkOS 赞助。如果你在做 SaaS 应用，迟早会有客户开始要求企业级功能，比如 SAML 认证和 SCIM 用户开通。这就是 WorkOS 的用武之地——它能让你快速、无痛地为应用加上企业级功能。"
+    },
+    {
+      "en": "(00:02:31):\nTheir APIs are easy to understand so that you can ship quickly and get back to building other features. Today, hundreds of companies are already powered by WorkOS, including ones you probably know like Versel, Webflow and Loom. WorkOS also recently acquired Warrant. The fine-grain authorization service.",
+      "zh": "(00:02:31):\n他们的 API 很好理解，你可以迅速上线，然后回去继续做别的功能。如今已有数百家公司在用 WorkOS，其中不乏你可能听过的名字，比如 Vercel、Webflow 和 Loom。WorkOS 最近还收购了 Warrant——一家细粒度授权服务公司。"
+    },
+    {
+      "en": "(00:02:51):\nWarrant's product is based on a groundbreaking authorization system called Zanzibar, which was originally designed for Google to power Google Docs and YouTube. This enables fast authorization checks at enormous scale while maintaining a flexible model that can be adapted to even the most complex use cases.",
+      "zh": "(00:02:51):\nWarrant 的产品基于一套开创性的授权系统 Zanzibar，它最初是为 Google 设计的，用来支撑 Google Docs 和 YouTube。这套系统能在超大规模下实现快速的权限校验，同时保持灵活的模型，连最复杂的使用场景也能适配。"
+    },
+    {
+      "en": "(00:03:09):\nIf you're currently looking to build role-based access control or other enterprise features like single sign-on SCIM or user management, you should consider WorkOS. It's a drop-in replacement for Auth0 and supports up to 1 million monthly active users for free. Check it out at workos.com to learn more. That's workos. com.",
+      "zh": "(00:03:09):\n如果你正打算做基于角色的访问控制，或者单点登录、SCIM、用户管理之类的企业级功能，不妨考虑 WorkOS。它可以无缝替换 Auth0，并且在月活 100 万以内免费。访问 workos.com 了解更多。就是 workos.com。"
+    },
+    {
+      "en": "(00:03:33):\nThis episode is brought to you by Merge. Product leaders, yes, like you, cringe when they hear the word integration. They're not fun for you to scope, build, launch or maintain, and integrations probably aren't what led you to product work in the first place?",
+      "zh": "(00:03:33):\n本期节目由 Merge 赞助。产品负责人——没错，就是你——一听到\"集成\"这个词就头皮发麻。无论是界定范围、开发、上线还是维护，集成都不好玩，而且当初让你走上产品这条路的，大概也不是集成吧？"
+    },
+    {
+      "en": "(00:03:48):\nLucky for you the folks at Merge are obsessed with integrations. Their single API helps SaaS companies launch over 200 product integrations in weeks, not quarters. Think of Merge like Plaid, but for everything B2B SaaS.",
+      "zh": "(00:03:48):\n好在 Merge 的团队对集成这件事痴迷不已。他们的单一 API 能帮 SaaS 公司在几周内、而不是几个季度内上线 200 多种产品集成。可以把 Merge 想象成 Plaid，只不过覆盖的是 B2B SaaS 的方方面面。"
+    },
+    {
+      "en": "(00:04:02):\nOrganizations like RAMP, Dorada and Electric use Merge to access their customer's accounting data to reconcile bill payments, file storage data to create searchable databases and their product or HRAS data to auto-provision and deprovision access for the customer's employees.",
+      "zh": "(00:04:02):\nRamp、Dorada 和 Electric 这样的公司用 Merge 获取客户的会计数据来对账付款，获取文件存储数据来构建可搜索的数据库，以及获取产品或 HRIS 数据，为客户的员工自动开通和回收访问权限。"
+    },
+    {
+      "en": "(00:04:18):\nAnd yes, if you need AI-ready data for your SaaS product, then Merge is the fastest way to get it. So, want to solve your organization's integration dilemma once and for all? Book and attend a meeting at merge.dev/lenny and receive a $50 Amazon gift card. That's merge.dev/lenny.",
+      "zh": "(00:04:18):\n还有，如果你的 SaaS 产品需要 AI 可用的数据，Merge 是最快的获取途径。所以，想一劳永逸地解决你们公司的集成难题？到 merge.dev/lenny 预约并参加一次会议，就能拿到 50 美元的亚马逊礼品卡。网址是 merge.dev/lenny。"
+    },
+    {
+      "en": "(00:04:42):\nRyan, thank you so much for being here. Welcome to the podcast.",
+      "zh": "(00:04:42):\nRyan，非常感谢你来这里。欢迎来到这档播客。"
+    },
+    {
+      "en": "Ryan Singer (00:04:46):\nI am really happy to be here. Thanks a lot.",
+      "zh": "Ryan Singer (00:04:46):\n我很高兴能来。多谢邀请。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:04:48):\nI think this is going to be a legendary episode. There's a lot of interest these days in different ways of working, especially ways that are Agile and SAFe and Scrum and all these ways that people hear about working. Especially in this world of AI where everything's just changing. It feels like there's just an increased interest in exploring different ways of working and specifically it feels like there's been a rise in interest in Shape Up the stuff that you talk about.",
+      "zh": "Lenny Rachitsky (00:04:48):\n我觉得这会是一期传奇级别的节目。最近大家对各种工作方式都很感兴趣，尤其是 Agile、SAFe、Scrum 这些人们听说过的工作方法。特别是在 AI 时代，一切都在变。感觉大家探索不同工作方式的兴趣越来越浓，具体来说，对你讲的 Shape Up 的关注度似乎在上升。"
+    },
+    {
+      "en": "(00:05:14):\nSo, I am really excited to basically help people understand what is this way of working, is it right for them? What are ways to start implementing it? What are maybe some pitfalls you may run into? And as much as possible get into a lot of real talk about how things are actually going on product teams that people often don't like to hear.",
+      "zh": "(00:05:14):\n所以我特别期待能帮大家搞清楚：这种工作方式到底是什么？适不适合自己？有哪些着手落地的办法？可能会踩到哪些坑？并且尽可能多聊一些产品团队里真实发生、但大家往往不太愿意听的大实话。"
+    },
+    {
+      "en": "(00:05:31):\nSo, first of all, have you also seen this increased interest in Shape Up?",
+      "zh": "(00:05:31):\n那么首先，你也感受到大家对 Shape Up 的兴趣在增加吗？"
+    },
+    {
+      "en": "Ryan Singer (00:05:38):\nYeah, I think it's interesting that we're talking now. I mean, the book came out in 2019 and it's, I've been hearing more and more like, \"Oh, we know somebody who's trying it or we're hearing it when we go talk to other companies.\" So, I think, it's a wave that's slowly building.",
+      "zh": "Ryan Singer (00:05:38):\n是的，我觉得我们现在聊这个挺有意思。书是 2019 年出的，而我越来越多地听到类似的话：\"哦，我们认识有人在试这个方法\"，或者去别的公司交流时听人提起。所以我觉得，这是一股正在慢慢积聚的浪潮。"
+    },
+    {
+      "en": "(00:05:57):\nAnd it's funny, when it came out, I even tried to have an online forum to get everyone who's interested to talk together and what I started to learn pretty early on is that people don't like to talk about their struggles shipping.",
+      "zh": "(00:05:57):\n有意思的是，书刚出来的时候，我还试着建了一个线上论坛，想把所有感兴趣的人聚到一起讨论。但我很早就发现一件事：人们不愿意谈自己在交付上的挣扎。"
+    },
+    {
+      "en": "(00:06:13):\nEspecially CPOs and CTOs don't like to go on a public forum and say, \"Our company isn't shipping or our engineering team is stuck, or our team is always lost in the weeds.\" That's not an easy community topic on an online forum.",
+      "zh": "(00:06:13):\n尤其是 CPO 和 CTO，他们不愿意跑到公开论坛上说：\"我们公司交付不出来\"，或者\"我们的工程团队卡住了\"，或者\"我们团队总是陷在细节里出不来\"。这在线上论坛里不是个容易展开的话题。"
+    },
+    {
+      "en": "(00:06:28):\nSo, I think, there's also some reasons why it's been word of mouth slowly gathering steam.",
+      "zh": "(00:06:28):\n所以我想，这也是为什么它一直靠口口相传慢慢积累势能。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:06:33):\nThat's something I struggle with on this podcast. As you said, it's a product and product teams don't want to be sharing when things aren't going great. That's why I introduced Failure Corner on the podcast where it's like, \"Okay, but tell me a time things didn't go well.\"",
+      "zh": "Lenny Rachitsky (00:06:33):\n这也是我做这档播客时的一个难题。就像你说的，这是产品人的天性，事情不顺利的时候，产品团队不愿意讲出来。所以我在播客里设了一个\"失败角\"（Failure Corner）环节，就是说：\"好吧，那给我讲一次不顺利的经历。\""
+    },
+    {
+      "en": "Ryan Singer (00:06:46):\nOh yeah, that's great. Yeah, because it's so hard to get to that, right? And it's not all just this golden path, rosy, where we're all shipping beautiful, meaningful things all day.",
+      "zh": "Ryan Singer (00:06:46):\n哦对，这个太棒了。因为要聊到那一层真的很难，对吧？现实并不全是金光大道、一片玫瑰色，不是我们整天都在交付漂亮又有意义的东西。"
+    },
+    {
+      "en": "(00:06:55):\nIt's a hard business and there's no perfect school either that produces expert product managers and CPOs and CTOs and stuff like that. So we're all trying to figure this out and we don't have a lot of sources, so there is a lot of struggle.",
+      "zh": "(00:06:55):\n这是个难做的行当，也没有什么完美的学校能量产出专家级的产品经理、CPO、CTO 之类的人才。所以我们都在摸索，可参考的来源又不多，因此挣扎是大量存在的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:07:12):\nAnd there aren't many options for how to build product. All people really read about is Scrum/Agile/SAFe as they scale and then there's Waterfall, which, \"No, I never do Waterfall.\" Then there's the start up way of just ship and maybe one or two week cycles and then there's Shape Up, so it feels like it's one of the rare other options that exists. And so-",
+      "zh": "Lenny Rachitsky (00:07:12):\n而且做产品的方法选项本来就不多。大家真正读到的，是随着规模扩大而采用的 Scrum／Agile／SAFe；然后是瀑布式——\"不，我绝不用瀑布式\"；再然后是创业公司那种\"先发了再说\"、也许一两周一个周期的做法；接着就是 Shape Up。所以感觉它是现存为数不多的其他选项之一。所以——"
+    },
+    {
+      "en": "Ryan Singer (00:07:33):\nThat's one of the things I've been hearing. It's, I hear like, \"Oh, we thought there was only Scrum or Kanban, and then we heard there was this Shape Up thing. What's that?",
+      "zh": "Ryan Singer (00:07:33):\n这正是我听到的说法之一。我会听到：\"哦，我们以为只有 Scrum 或者 Kanban，后来听说还有个叫 Shape Up 的东西。那是什么？\""
+    },
+    {
+      "en": "Lenny Rachitsky (00:07:42):\nAnd I think it's always been connected to Basecamp. We're going to talk about that. Just, it works for companies that are nothing like Basecamp. Maybe just touch on that briefly.",
+      "zh": "Lenny Rachitsky (00:07:42):\n我觉得它一直和 Basecamp 绑在一起。这个我们待会儿会聊。只是，它对那些和 Basecamp 完全不像的公司也管用。或许先简单说说这一点。"
+    },
+    {
+      "en": "Ryan Singer (00:07:53):\nWell, I mean, that came as a surprise to me. I mean, when I wrote the book, I had been in Basecamp at that time, I think 15 years, and I actually didn't even know the outside world. I mean, it was Jason's idea to even write the book. Because he said, \"Look, a lot of people are going to want to know about this. A lot of people are struggling.\" And I'm like, \"Well, okay.\"",
+      "zh": "Ryan Singer (00:07:53):\n说实话，这让我挺意外的。我写那本书的时候，已经在 Basecamp 待了大概 15 年，对外面的世界其实一无所知。写书这件事本身也是 Jason 的主意。他说：\"你看，很多人会想了解这套做法，很多人正卡在这儿。\"我就说：\"那好吧。\""
+    },
+    {
+      "en": "(00:08:16):\nI knew our inside story of we had some growing pains and we had to be able to formalize the way that we were working and shipping so that as we brought new people in that they could participate in that and we could stay fast. So, I knew our internal struggles, but I honestly didn't know anything about the outside world.",
+      "zh": "(00:08:16):\n我知道的是我们自己内部的故事：我们经历过成长的阵痛，必须把工作和交付的方式固化下来，这样新人进来才能参与其中，我们也才能保持速度。所以我了解我们内部的挣扎，但对外面的世界，我真的什么都不知道。"
+    },
+    {
+      "en": "(00:08:33):\nAnd it was only after the book came out that it gave me this excuse to start talking to people from all kinds of different companies, and it's been really interesting. There are some really amazing cases of companies of very different characteristics from Basecamp, like VC funded, significantly bigger, very different pressures, different team structure, different skills who are doing it.",
+      "zh": "(00:08:33):\n直到书出版之后，我才有了个由头去跟各种各样公司的人聊，这个过程特别有意思。有些案例真的很惊人——那些公司的特征跟 Basecamp 完全不同：拿了 VC 的钱、规模大得多、面临的压力完全不一样、团队结构不同、技能构成也不同，但他们照样在用这套方法。"
+    },
+    {
+      "en": "(00:08:58):\nAt the same time, there is also a lot of questions that are coming in my way because honestly, there are so few teams that are structured just like Basecamp, that there are a lot of gaps in the book of like, \"Well, what about this, and what about that, and how do we do that in our situation?\"",
+      "zh": "(00:08:58):\n与此同时，也有大量问题涌到我面前。因为老实说，团队结构跟 Basecamp 一模一样的实在太少了，所以书里留下了很多空白，比如\"那这种情况怎么办？那种情况又怎么办？在我们的处境下该怎么做？\""
+    },
+    {
+      "en": "(00:09:11):\nSo, a lot of my focus today is actually closing those gaps and helping people figure out how can I make this work for me or for our team?",
+      "zh": "(00:09:11):\n所以我现在的重心，很大程度上就是补上这些空白，帮大家搞清楚：我怎么才能让这套方法为我所用，或者为我们团队所用？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:09:19):\nAnd you specifically told me, you just now call it instead of Shape Up it's Shape Up In Real Life or Shape Up For Real Life.",
+      "zh": "Lenny Rachitsky (00:09:19):\n你还专门跟我说过，你现在不叫它 Shape Up 了，而是叫 Shape Up In Real Life，或者 Shape Up For Real Life（现实生活中的 Shape Up）。"
+    },
+    {
+      "en": "Ryan Singer (00:09:24):\nYeah. Well, my wife heard me saying the same thing over and over again on every phone call. And she's overhearing me and she's like, \"You have to make a course, you have to do something. You always are saying the same thing.\"",
+      "zh": "Ryan Singer (00:09:24):\n对。我太太听我在每一通电话里翻来覆去讲同样的话，她在旁边听着，就说：\"你得做个课程，得做点什么。你老是说同样的东西。\""
+    },
+    {
+      "en": "(00:09:37):\nSo then this led to this course that we made, which is called Shaping and Real Life. And well, yeah, the idea is the real life part, right? How do I make this work if my designers don't code? It's very contentious to get engineering time. You know what I mean? When there's all these different pressures that Basecamp didn't have.",
+      "zh": "(00:09:37):\n于是就有了我们做的这门课，叫 Shaping in Real Life。核心就在\"现实生活\"这几个字上，对吧？如果我的设计师不写代码，这套方法怎么用？想争取到工程师的时间难如登天。你懂我意思吧？就是那些 Basecamp 当年根本不存在、却实实在在压在你身上的各种压力。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:09:56):\nWe're going to get into the nitty gritty of how this actually works and the key elements, but can you just give a very short overarching summary of how Shape Up is different from how other product approaches are?",
+      "zh": "Lenny Rachitsky (00:09:56):\n我们待会儿会深入聊它具体怎么运作、有哪些关键要素。不过你能不能先简短地概括一下：Shape Up 和其他产品方法论相比，到底不一样在哪儿？"
+    },
+    {
+      "en": "Ryan Singer (00:10:07):\nI think the way it's different starts with how the way we were working was a little bit different. So, I started working with Jason and David on the first version of Basecamp, which was the flagship product of 37signals back in 2003. We were a team of three.",
+      "zh": "Ryan Singer (00:10:07):\n我觉得这个差异，得从我们当年的工作方式说起。我是从 Basecamp 第一个版本开始跟 Jason 和 David 一起干的，那是 2003 年，Basecamp 是 37signals 的旗舰产品。当时我们就三个人。"
+    },
+    {
+      "en": "(00:10:25):\nAnd, I mean, I think, it's for any really small team, when you're just starting out, you don't need a process. You don't need a way of working. It just happens organically because you're together. You don't have to explain it to other people, it just happens on its own, right?",
+      "zh": "(00:10:25):\n我想，对任何一个刚起步的超小团队来说，你不需要流程，也不需要一套工作方法。因为大家就在一起，事情自然而然就发生了，你不用向别人解释什么，它自己就转起来了，对吧？"
+    },
+    {
+      "en": "(00:10:40):\nBut there was always this really intense urgency from both Jason and David, \"We've got to get to something we can ship. We have to finish this and move on. We have to get to something that's done.\" There was just no tolerance for big things that got fuzzy and started to drag. There was always this sharpening to get to what is this thing really and when are we going to get to the end soon?",
+      "zh": "(00:10:40):\n但 Jason 和 David 身上始终有一种极强的紧迫感：\"我们得赶紧做出能发布的东西。得把这个做完，然后往下走。得做到'完成'为止。\"他们完全无法容忍那种越做越大、越做越模糊、开始拖沓的事情。始终有一股力量在把事情削尖：这东西到底是什么？我们什么时候能尽快做到头？"
+    },
+    {
+      "en": "(00:11:03):\nAnd on top of that, even when we were building V1, David wasn't actually full-time as our only technical person. He was programming 10 hours a week. So, we had this really intense pressure of how can we really use David's time well?",
+      "zh": "(00:11:03):\n除此之外，哪怕在做 V1 的时候，David 作为我们唯一的技术人员，其实也不是全职的。他每周只写 10 个小时的代码。所以我们面临一个非常尖锐的压力：怎样才能真正用好 David 的时间？"
+    },
+    {
+      "en": "(00:11:20):\nWe don't want to ever give something that this is the thing we want to build, and then it turns out not to be what we want and we have to throw it away and then come back again or you know what I mean? Those bad cycles of waste.",
+      "zh": "(00:11:20):\n我们绝不希望出现这种情况：交出去一个东西，说这就是我们要做的，结果做出来发现根本不是我们想要的，只能扔掉重来。你懂我意思吧？就是那种浪费的恶性循环。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:11:32):\nLet me actually ask about this because this is really interesting. So this is DHH. He was working part-time when he started 37signal.",
+      "zh": "Lenny Rachitsky (00:11:32):\n这点我得问一下，因为太有意思了。你说的就是 DHH 吧。他创办 37signals 的时候是兼职在做？"
+    },
+    {
+      "en": "Ryan Singer (00:11:40):\n10 hours a week. Yeah.",
+      "zh": "Ryan Singer (00:11:40):\n每周 10 小时。对。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:11:41):\nWas he working on Ruby basically and that whole thing?",
+      "zh": "Lenny Rachitsky (00:11:41):\n那他当时基本上是在搞 Ruby 那一整套东西吗？"
+    },
+    {
+      "en": "Ryan Singer (00:11:45):\nWell, Rails came out of the first... So, he told Jason, \"I want to try building this in Ruby,\" because before they had done some collaboration and David had done things in PHP before that and he had this new idea, he wanted to try Ruby, this language he fell in love with.",
+      "zh": "Ryan Singer (00:11:45):\nRails 是从第一个版本里长出来的……当时他跟 Jason 说：\"我想试试用 Ruby 来做这个。\"因为在那之前他们合作过一些项目，David 用的是 PHP，而他有了新想法，想试试 Ruby——他爱上了这门语言。"
+    },
+    {
+      "en": "(00:12:04):\nAnd then the framework, Ruby on Rails, he ended up releasing that after Basecamp was standing. Because it was extracted from the things that were necessary to give V1 of Basecamp to stand up.",
+      "zh": "(00:12:04):\n至于 Ruby on Rails 这个框架，他是在 Basecamp 跑起来之后才发布的。因为它是从\"让 Basecamp V1 立起来所必需的那些东西\"里抽取出来的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:12:16):\nSo that's what he was doing the rest of his time instead of-",
+      "zh": "Lenny Rachitsky (00:12:16):\n所以他剩下的时间都在干这个，而不是——"
+    },
+    {
+      "en": "Ryan Singer (00:12:19):\nI don't know. I don't know what he was doing the rest of his time.",
+      "zh": "Ryan Singer (00:12:19):\n我不知道。他剩下的时间在干什么，我真不知道。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:12:19):\nProbably something great. Something-",
+      "zh": "Lenny Rachitsky (00:12:19):\n估计在做什么了不起的事吧。某种——"
+    },
+    {
+      "en": "Ryan Singer (00:12:23):\nBut he's always been like that. He's always doing something interesting. He's either racing or who knows what, you know what I mean? But all I knew was that we got 10 hours of that time.",
+      "zh": "Ryan Singer (00:12:23):\n但他一直就是这样，总在做点有意思的事。要么在赛车，要么在干别的什么，谁知道呢，你懂我意思吧？我只知道，我们能拿到其中 10 个小时。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:12:33):\nYeah, I love that that was a constraint to design a way of working that uses engineering time most efficiently.",
+      "zh": "Lenny Rachitsky (00:12:33):\n是啊，我很喜欢这一点：正是这个约束，逼出了一套能把工程师时间用到极致的工作方式。"
+    },
+    {
+      "en": "Ryan Singer (00:12:39):\nYeah, I mean, put that together. So, David's constraint of 10 hours a week and then Jason has this, I mean, I think, many really successful founders and especially CEOs have this thing, it's like all they want to see is movement. You know what I mean? Forward, forward, forward.",
+      "zh": "Ryan Singer (00:12:39):\n对，你把这两件事放一起看。一边是 David 每周只有 10 小时的约束，另一边是 Jason——我觉得很多非常成功的创始人，尤其是 CEO，都有这个特点：他们只想看到进展。你懂我意思吧？往前，往前，往前。"
+    },
+    {
+      "en": "(00:12:55):\nSo when do we get to see it? When do we get to try it? When do I get to put it into somebody's hands? So that combination, there was just so much urgency even though there was no outside pressure. You know what I mean? It was completely just let's say cultural energy of how do we keep getting somewhere and getting to something that we can celebrate and get excited about.",
+      "zh": "(00:12:55):\n我们什么时候能看到它？什么时候能试用它？我什么时候能把它交到别人手里？这两者一叠加，即便没有任何外部压力，紧迫感也强得不得了。你懂我意思吧？那完全是一种文化上的能量：我们怎么不断往前走，做出点值得庆祝、值得兴奋的东西。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:13:17):\nI love that. That's an attribute, I think, of a lot of successful founders. So that makes sense to hear that.",
+      "zh": "Lenny Rachitsky (00:13:17):\n我很喜欢这个说法。我觉得这是很多成功创始人共有的特质，听你这么说就很说得通了。"
+    },
+    {
+      "en": "Ryan Singer (00:13:22):\nTotally, totally. And that's why where I come back to you, this is the part of the story where, I think, so many companies would say, \"Yeah, I know that experience,\" right? Because, I think, that's probably the seedling of, as you said, of successful companies.",
+      "zh": "Ryan Singer (00:13:22):\n完全是，完全是。这也是我要回应你的地方——故事讲到这儿，我想很多公司都会说：\"对，这种体验我懂。\"因为我觉得，这大概就是你说的那种成功公司的萌芽。"
+    },
+    {
+      "en": "(00:13:34):\nIs that combination of urgency and also that those guys were so talented and that they had a clear vision of what they wanted to do and all of that. It's this amazing time actually, these early days.",
+      "zh": "(00:13:34):\n就是那种紧迫感，加上那两个人极有才华，对自己想做什么有清晰的愿景，等等。早期那段日子，其实是一段非常美妙的时光。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:13:44):\nIs there anything more to the backstory that's important to share or super interesting?",
+      "zh": "Lenny Rachitsky (00:13:44):\n这段前史里还有什么重要的、或者特别有意思的部分值得分享吗？"
+    },
+    {
+      "en": "Ryan Singer (00:13:47):\nYeah, I mean, the other big piece of it was, so Jason and I were this product, what do you call it? The two thirds. So, I was doing UX at the time and I was doing hands-on coding as well. So we're very, very integrated. Everybody does a little bit of everything. All of us were coding.",
+      "zh": "Ryan Singer (00:13:47):\n有。另一大块是：Jason 和我算是产品这边的——怎么说呢——三分之二。我当时做 UX，同时也亲手写代码。所以我们高度融合，每个人都什么都干一点，我们所有人都在写代码。"
+    },
+    {
+      "en": "(00:14:09):\nJason was in the actual app templates as well doing HTML and CSS to do the views. He's doing hands-on design. We're all very much connected with why are we building this? What is this? David's doing the bulk of the programming, and Jason and I were having these little sessions.",
+      "zh": "(00:14:09):\nJason 也会直接进到应用的模板里，写 HTML 和 CSS 来做视图层。他是真的动手做设计。我们所有人都紧紧连着同一个问题：我们为什么要做这个？这到底是个什么东西？编程的大头由 David 承担，而 Jason 和我会开一些小小的讨论。"
+    },
+    {
+      "en": "(00:14:28):\nThese little sessions where we would really figure out what the idea was and there would be this moment where you would have a few strokes of this Sharpie pen on a big pad of paper and all of a sudden you'd be like, \"Oh yeah, that's the idea. That's the thing we want to go try to build.\"",
+      "zh": "(00:14:28):\n就是在这些小讨论里，我们才真正弄清楚想法是什么。总会有那么一刻，你拿 Sharpie 粗头笔在一大张纸上画上几笔，突然间就冒出一句：\"对，就是这个想法。这就是我们要去做出来试试的东西。\""
+    },
+    {
+      "en": "(00:14:46):\nAnd for me, those sessions with Jason, they were these short, very, very intense sessions where you're trying to crack the nut together. Where's the idea? What's the concept? How can we go... What's this thing that we're going to go and 10 hours later, right, David's going to come back and we're going to be like, \"This is awesome. This thing works and it does something we're excited about,\" right?",
+      "zh": "(00:14:46):\n对我来说，跟 Jason 的这些讨论都很短，但强度极高，两个人一起想办法把这颗坚果敲开。想法在哪儿？概念是什么？我们该怎么……我们要交出去的到底是个什么东西，好让 10 小时之后——对吧——David 回来时，我们能说：\"太棒了，这东西跑起来了，而且做到了让我们兴奋的事。\""
+    },
+    {
+      "en": "(00:15:10):\nThat was really the seedling. I mean, actually that continued over years and years and years, those sessions. And that's the seedling of this word in the book shaping. What does it mean to do shaping? It wasn't sitting alone writing a document, it wasn't making a bunch of requirements.",
+      "zh": "(00:15:10):\n那才是真正的种子。事实上这样的讨论持续了一年又一年。而这就是书里\"shaping\"（塑形）这个词的源头。做 shaping 是什么意思？它不是一个人坐着写文档，也不是列一堆需求。"
+    },
+    {
+      "en": "(00:15:31):\nIt wasn't making a beautiful Figma file to represent a concept that could maybe be a feature. It was this super intense, really exciting collaborative, \"What about this? What about that? Oh, maybe this.\" So that was a really big part of how we worked also.",
+      "zh": "(00:15:31):\n也不是做一个漂亮的 Figma 文件，去呈现某个也许能变成功能的构想。它是一种极其投入、非常令人兴奋的协作过程：\"这个怎么样？那个呢？哦，也许可以这样。\"所以这也是我们工作方式中很重要的一部分。"
+    },
+    {
+      "en": "(00:15:51):\nVery intensely collaborative sessions to figure out what the idea is and getting it sharp enough and crispy enough that we could very confidently get a yes from David. That he would know exactly what it is and what it means and come back.",
+      "zh": "(00:15:51):\n那是强度很高的协作讨论，目的是把想法弄清楚，打磨得足够锐利、足够清晰，让我们能很有把握地从 David 那里拿到一个\"通过\"。他能准确知道这是什么、意味着什么，然后给出反馈。"
+    },
+    {
+      "en": "(00:16:06):\nIt would be what we pictured and it would work the way that we hoped so that we would keep going and we wouldn't have to reverse or go back to the drawing board.",
+      "zh": "(00:16:06):\n做出来的东西会是我们设想的样子，运行方式也符合我们的预期，这样我们就能继续往前走，不必推翻重来，也不必回到画板前从头再来。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:16:15):\nWhat it sounds like is essentially you're trying to maintain the startup way of working as the company grows. Everything you're describing is how it feels to be at a startup, and this is a method to keep that. Does that sound right?",
+      "zh": "Lenny Rachitsky (00:16:15):\n听起来，你们本质上是在公司不断变大的过程中，努力保留创业公司的那套工作方式。你描述的一切，正是身处创业公司的那种感觉，而这是一套把它留住的方法。我这么理解对吗？"
+    },
+    {
+      "en": "Ryan Singer (00:16:28):\nThat's exactly what became Shape Up, was how do we hold onto that as much as possible? I mean, one big ingredient, we had an advantage also, which was that Jason and David hired so deliberately slowly, and this is a fortunate side effect of the fact that they didn't take investment money.",
+      "zh": "Ryan Singer (00:16:28):\nShape Up 就是这么来的——我们怎样才能尽可能地把那种状态保留下来？其中一个重要因素，也是我们的一个优势：Jason 和 David 招人极其克制、极其缓慢。而这又是他们没拿投资款所带来的一个幸运副作用。"
+    },
+    {
+      "en": "(00:16:51):\nSo there was never that moment of now's the moment when we grow. It was always one person. And then the organism adapts. One more person. And so, this natural way of working, it was organically spreading. There were, I think, maybe 10 years before we had the first, \"Wait a minute, what just happened?\" That project didn't go well, that's not how things normally run.",
+      "zh": "(00:16:51):\n所以从来没有出现过\"现在是我们扩张的时刻\"这种节点。永远是加一个人，然后整个组织自我调适；再加一个人。于是这套自然的工作方式就有机地扩散开来。我记得大概过了十年，我们才第一次遇到\"等一下，刚才发生了什么？\"——那个项目进展不顺，这可不是我们平时的运作方式。"
+    },
+    {
+      "en": "(00:17:26):\nOf course there were always ups and downs, but it was about 10 years later when we had the first project. I mean, I remember the project. I remember being at the end of... It was at that time already, it had been maybe six weeks or seven weeks. We hadn't yet completely locked the six-week thing that went into Shape Up.",
+      "zh": "(00:17:26):\n当然，起起伏伏一直都有，但大约十年之后，我们才碰上第一个这样的项目。那个项目我印象很深。我记得当时快收尾了……那时候已经做了大概六周还是七周。我们当时还没完全定下后来写进 Shape Up 的六周周期。"
+    },
+    {
+      "en": "(00:17:47):\nAnd I remember we had a review session and there was a fairly new person who's doing half of the work on that team, and we had the review session and it was like instead of, \"Oh, look, this is about ready to ship.\" It was like, \"There are a lot of open questions here.\"",
+      "zh": "(00:17:47):\n我记得我们开了一次评审会，团队里有个比较新的人，承担了这个团队一半的工作。评审会上，本该是\"看，这个差不多可以上线了\"，结果却变成了\"这里还有一大堆悬而未决的问题\"。"
+    },
+    {
+      "en": "(00:18:06):\n\"And not only are there a lot of open questions here, we're not getting quick answers as we're asking.\" And what we're starting to realize is like, \"Oh, not only is this not going to ship, but we can't even see the end of this.\"",
+      "zh": "(00:18:06):\n\"而且不只是问题多，我们提出问题时还得不到快速的答复。\"我们开始意识到：\"这不光是要延期上线的问题，我们连终点在哪儿都看不到。\""
+    },
+    {
+      "en": "(00:18:26):\nThat was one of those moments where you're like, \"Oh, this isn't going to automatically, organically just keep it spreading as we hire forever.\" You know what I mean? We did reach a point where it's like, \"Oh, we're going to have to figure out when this goes well, why does it go well and what do we do differently and how do we formalize that so it's reproducible as we keep onboarding more people?\"",
+      "zh": "(00:18:26):\n那就是让你恍然大悟的时刻之一：\"原来随着我们不断招人，这套东西并不会自动地、有机地一直扩散下去。\"你懂我意思吧？我们确实走到了一个节点：\"我们得搞清楚，事情顺利的时候为什么顺利，我们做对了什么，怎么把它固化下来，让它在不断有新人加入时还能复现。\""
+    },
+    {
+      "en": "(00:18:52):\nThat's actually when Shape Up as a framework started. That's when I really started to lean in and I took over that responsibility of, \"Okay, how do I systematize this?\"",
+      "zh": "(00:18:52):\nShape Up 作为一套框架，其实就是从那时开始的。也正是那时我才真正投入进去，接下了这份责任：\"好，我怎么把它系统化？\""
+    },
+    {
+      "en": "Lenny Rachitsky (00:19:03):\nThat's a great segue to let's actually talk about how the Shape Up method works. Maybe just at a high level, what are the core ingredients to the Shape Up method?",
+      "zh": "Lenny Rachitsky (00:19:03):\n这是个很好的过渡，我们就实际聊聊 Shape Up 这套方法是怎么运作的。先从大处说，Shape Up 的核心要素有哪些？"
+    },
+    {
+      "en": "Ryan Singer (00:19:10):\nThere's basically three maybe big things. So, the first thing is this notion of we are not going to start something unless we can see the end from the beginning. So, we're not going to take a big concept and then say, \"What's the estimate for this thing?\" We're not going to say, \"Oh, we need to build a calendar and then do a whole bunch of Figma files or write a whole bunch of requirements and then ask for an estimate.\"",
+      "zh": "Ryan Singer (00:19:10):\n基本上有三个大的部分。第一点是这样一个理念：除非我们从一开始就能看到终点，否则就不动手。也就是说，我们不会先拿一个大概念，然后问\"这个东西估时要多久？\"我们不会说\"我们要做个日历功能\"，接着画一大堆 Figma 文件、写一大堆需求文档，然后再去要一个工期估算。"
+    },
+    {
+      "en": "(00:19:39):\nWe're going to go the other way around and we're going to say, \"What is our appetite for this? What is the maximum amount of time we're willing to go before we actually finish something?\" And we have that startup moment that we talked about. That moment of like, \"Ah, you know what I mean? It works. We got somewhere.\" At least this, if not the whole project, this meaningful piece, we can literally walk away from.",
+      "zh": "(00:19:39):\n我们会反过来问：\"我们对这件事的胃口（appetite）有多大？在真正做出点东西之前，我们最多愿意投入多长时间？\"这就回到了我们前面聊的那个创业时刻——那种\"啊，你懂我意思吧？成了，我们做出东西了\"的感觉。哪怕不是整个项目，至少这个有意义的部分，我们是可以真正交付、就此收手的。"
+    },
+    {
+      "en": "(00:20:03):\nSo then what we found was that there was a lot of experimentation. We found that six weeks is the maximum that we can see into the future where we could actually say, \"How do we work backward and figure out something we could build in that six weeks and really land it?\"",
+      "zh": "(00:20:03):\n后来我们发现，中间经历了大量试验。我们发现六周是我们能看清未来的极限——在这个范围内，我们才能说：\"怎么倒推回来，找出一个能在六周内做出来、并且真正落地的东西？\""
+    },
+    {
+      "en": "(00:20:21):\nThat's the first piece. Is working backward from the amount of time we actually want to spend on something and say, \"What can we do? What could we shape so that after that amount of time we've gotten to somewhere we want to be?\"",
+      "zh": "(00:20:21):\n这是第一部分：从我们实际愿意花的时间倒推，然后问：\"我们能做什么？我们能塑造出什么，使得这段时间结束后，我们已经抵达了自己想去的地方？\""
+    },
+    {
+      "en": "(00:20:36):\nIt's like if you're going to buy a car or you're going to buy a house or you're going to rent a new flat or whatever, you have to have a budget in mind, right? And the budget then is how you choose between all kinds of alternatives and make a lot of hard choices and trade-offs to figure out like, \"Well, I want the faster engine, but I have to give this up, or I want it to be fun to drive, but we also need space for longer road trips.\" You're making all these trade-offs, right?",
+      "zh": "(00:20:36):\n就好比你要买车、买房，或者租一套新公寓，你心里总得有个预算，对吧？预算就是你在各种选项之间做取舍的依据，让你做出一堆艰难的选择和权衡：\"我想要更强的发动机，但就得放弃这个；或者我想要驾驶乐趣，可我们也需要空间来跑长途。\"你就是在做这些取舍，对吧？"
+    },
+    {
+      "en": "(00:21:07):\nSo, this second piece is this work that we call shaping and the shaping work is, how do we actually take this fixed amount of time that we've given for ourselves and vary the scope? How do we come up with a idea, some version of this that's going to work in the amount of time that the business is interested in spending?",
+      "zh": "(00:21:07):\n第二部分，就是我们称之为 shaping（塑形）的工作。所谓 shaping，就是：在给自己定死的时间额度内，我们怎么去调整范围？怎么想出一个方案、一个某种版本的构想，让它能在业务愿意投入的时间内跑得通？"
+    },
+    {
+      "en": "(00:21:34):\nSo, this is those creative sessions that I was talking about where we're jumping all over the room in front of the whiteboard and getting to an idea. And there, the really key thing is that we're getting to an idea where we can see the idea. We understand why we're doing this.",
+      "zh": "(00:21:34):\n这就是我前面说的那些创造性讨论——我们在白板前满屋子跳来跳去，最后收敛到一个想法。这里最关键的是，我们得到的这个想法是看得见的，我们清楚自己为什么要做这件事。"
+    },
+    {
+      "en": "(00:21:52):\nWe're wrestling with the problem and we're wrestling with the solution until we have an idea that we can actually say, \"This is what we want to go build.\" So it's not just calendar or dashboard or newsletter builder, but it's this idea of how we're going to tackle this problem about the calendar request, right? So that's the shaping.",
+      "zh": "(00:21:52):\n我们跟问题较劲，也跟解决方案较劲，直到得出一个能让我们说\"这就是我们要去做的东西\"的想法。所以它不只是\"日历\"\"仪表盘\"\"newsletter 生成器\"这种名词，而是\"我们打算怎么解决日历这个需求\"的具体构想，对吧？这就是 shaping。"
+    },
+    {
+      "en": "(00:22:15):\nAnd then the third piece is when we've actually carved out a fixed amount of time, when we've shaped a solution that is from a experience standpoint, from a functionality standpoint, from a technical standpoint, doable and desirable, something that we can make happen in that amount of time, then we can give it to a team.",
+      "zh": "(00:22:15):\n第三部分是：当我们划出了固定的时间额度，当我们塑造出的方案在体验层面、功能层面、技术层面都既可行又值得做，是能在这段时间内实现的，我们就可以把它交给一个团队。"
+    },
+    {
+      "en": "(00:22:41):\nWe don't have to do the sometimes called scrum, the paper shredder. That's where you take an idea and then you split it into 100 tickets, right, and you hope that it all glues together still after you've done that step. We don't want to do that.",
+      "zh": "(00:22:41):\n我们不必去做那种有时被称为 scrum 的\"碎纸机\"式操作——把一个想法拆成一百张 ticket，然后指望拆完之后它们还能拼回一个整体。我们不想那么干。"
+    },
+    {
+      "en": "(00:22:57):\nInstead, we want to have a whole idea, give it to a team so they see the whole, they really understand it, right? And then they can come up with their tasks and they can figure out how to track that and break it into pieces so they can actually take more responsibility.",
+      "zh": "(00:22:57):\n相反，我们希望把一个完整的想法交给团队，让他们看到全貌、真正理解它，对吧？然后由他们自己列出任务，自己决定怎么跟踪、怎么拆分，这样他们才能承担更多责任。"
+    },
+    {
+      "en": "(00:23:13):\nAnd so what we see is way more engagement, especially from the technical team, right? Because instead of, \"Here's your ticket,\" or \"Here's your user story,\" it's like, \"Here's the thing you understand, that makes sense, and now you're going to have freedom to figure out how to actually make this a reality.\"",
+      "zh": "(00:23:13):\n我们看到的结果是投入度高得多，尤其是技术团队，对吧？因为不再是\"这是你的 ticket\"\"这是你的用户故事\"，而是\"这是你能理解、也说得通的东西，接下来你有自由去决定怎么把它变成现实\"。"
+    },
+    {
+      "en": "(00:23:32):\nThere's going to be a million things to solve in the implementation detail, and now you have a bunch of fun problems and you don't have to keep asking questions to other people to understand what this is or how do I make a trade off or that thing.",
+      "zh": "(00:23:32):\n实现细节里会有无数问题要解决，而现在你手上是一堆有意思的难题，你不用反复去问别人\"这到底是什么\"\"这个取舍该怎么做\"之类的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:23:44):\nOne of the core elements of this, and I want to confirm is that you can pick and choose these things into your team. You don't need to do this wholesale, correct?",
+      "zh": "Lenny Rachitsky (00:23:44):\n我想确认其中一个核心点：这些做法是可以挑选着用到自己团队里的，不需要整套照搬，对吗？"
+    },
+    {
+      "en": "Ryan Singer (00:23:54):\nYou don't need to do any of it. So, this is where it helps to look at what's going wrong and what are we trying to fix? And then what do I want to bring into this, right?",
+      "zh": "Ryan Singer (00:23:54):\n你甚至可以一点都不用。所以这时候有用的思路是：先看看到底哪里出了问题、我们想修的是什么？然后再决定我要引入哪一部分，对吧？"
+    },
+    {
+      "en": "(00:24:08):\nAnd usually, what I notice is that people, they like to start sometimes with, \"Oh, I want to give the team, let's say six weeks and I want to give the team more latitude or let's say more creative freedom, that they're going to be responsible in this six weeks to figure out how to make it happen.\"",
+      "zh": "(00:24:08):\n我注意到，人们通常喜欢从这样的想法入手：\"我想给团队比如说六周时间，给他们更大的自主空间，或者说更多的创造自由——在这六周里，由他们负责想办法把事情做成。\""
+    },
+    {
+      "en": "(00:24:24):\nAnd usually a lot of the drive for that is, \"I'm getting tired of having so many meetings and rituals and things that are not actually working on the problem and doing the work.\" I mean, especially scrum teams, they often complain about that.",
+      "zh": "(00:24:24):\n通常，这种想法背后很大一部分动力是：\"我受够了开这么多会、走这么多流程仪式，这些根本没在解决问题、没在真正干活。\"我是说，尤其是 Scrum 团队，他们经常抱怨这一点。"
+    },
+    {
+      "en": "(00:24:40):\nSo, what they sometimes see in this is like, \"Oh, I love this idea that the team is just going to be cooking for six weeks and they're not going to, we're going to meet as needed and we're going to workshop things, but we're not going to be busy with all these rituals all the time,\" right?",
+      "zh": "(00:24:40):\n所以他们有时看到的是：\"哦，我太喜欢这个想法了——团队就闷头干六周，我们按需碰头、一起研讨，不用整天被这些流程仪式占着时间。\"对吧？"
+    },
+    {
+      "en": "(00:24:54):\nNow, the thing that's tricky is that if you want that reality of the team happily buzzing and humming like some happy bee colony for this six weeks, they need to have a lot more clarity around what's the thing that we're solving, right?",
+      "zh": "(00:24:54):\n但棘手的地方在于：如果你真想要那种画面——团队在这六周里像一群快乐的蜜蜂一样嗡嗡忙碌、其乐融融——那他们就必须对\"我们到底要解决什么问题\"清楚得多，对吧？"
+    },
+    {
+      "en": "(00:25:12):\nAnd so when we start working backward from that, then what we see is that, \"Oh, well, if we don't shape better, then the team isn't going to have the clarity that they need to take over that responsibility, so they can make choices and make decisions and make trade offs so that they can get to the end of this thing.\" And the worst is that sometimes see cases where people are like, \"Okay, we're doing Shape Up. So, you guys are going to build the newsletter builder, okay? But you only get six weeks to do it. So use your fixed time, vary your scope and enjoy your responsibility.\" You know what I mean? Which is just cruel, right?",
+      "zh": "(00:25:12):\n所以当我们从这个目标往回倒推，就会发现：\"哦，如果我们不把事情 shape 得更好，团队就不会有接手这份责任所需的清晰度，也就没法做选择、做决定、做取舍，从而把这件事做到收尾。\"最糟的是，有时会看到这样的情况：有人说\"好，我们在做 Shape Up。那你们就去做那个 newsletter builder（邮件通讯编辑器），好吧？但你们只有六周时间。所以固定时间、灵活调整范围，好好享受你们的责任吧。\"你懂我意思吧？这简直太残忍了，对吧？"
+    },
+    {
+      "en": "(00:25:50):\nBecause I think I'll quote Bob Moesta, who's been on your show a couple times, \"You can't put 10 pounds of crap in a five pound bag.\" So, it's a high academic statement and we can't just take any project, no matter how giant it is, and then throw it at a team and say, \"Figure it out and ship something meaningful in six weeks by cutting away scope,\" right?",
+      "zh": "(00:25:50):\n因为我想引用 Bob Moesta 的话，他上过你的节目好几次：\"你没法把十磅的东西塞进五磅的袋子里。\"这是一句很有学理意味的说法。我们不能随便拿一个项目，不管它多庞大，扔给团队然后说：\"自己想办法，靠砍范围在六周内交付点有意义的东西。\"对吧？"
+    },
+    {
+      "en": "(00:26:13):\nSo, it starts to raise questions about how do we actually decide together what this project is? Do we actually have clarity around what the idea is and what we're going to build?",
+      "zh": "(00:26:13):\n所以这就引出了问题：我们究竟该如何一起确定这个项目到底是什么？我们对这个想法是什么、我们要造什么，真的有清晰的共识吗？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:26:30):\nLet me follow up on a couple of the elements. So appetites, I think for any product manager, engineer, designer, anyone that has experienced, \"Okay, we estimate this landing page is going to take a couple of weeks. Great, let's work on it,\" and then it ends up being six weeks can understand why this makes sense.",
+      "zh": "Lenny Rachitsky (00:26:30):\n让我追问其中几个点。先说 appetite（投入预算）。我想任何产品经理、工程师、设计师，只要经历过\"好，我们估了一下，这个落地页大概要两周。行，那就开工吧\"，结果最后花了六周的人，都能理解为什么这个做法说得通。"
+    },
+    {
+      "en": "(00:26:47):\nIt's just like, \"This landing page is not that important to us. Let us just say we will commit two weeks to it. We'll do as much as we can in two weeks and then we move on. And scope is not allowed to go beyond that.\" Makes total sense. This just makes so much sense as you listen to this, especially for people that have...",
+      "zh": "(00:26:47):\n它就相当于说：\"这个落地页对我们没那么重要。我们就定下来投两周，两周内能做多少做多少，然后就往下走。范围不允许超出这个界限。\"完全说得通。听你这么讲，这真的太合理了，尤其是对那些……"
+    },
+    {
+      "en": "Lenny Rachitsky (00:27:00):\nSo much sense as you listen to this, especially for people that have just fallen into the problems of estimates not being accurate. Then there's a six-week element and the key there is your, and this is counter to maybe two-week sprints like Scrum, is that kind of the where this comes?",
+      "zh": "Lenny Rachitsky (00:27:00):\n……尤其是那些刚吃过估算不准的苦头的人来说，听起来太合理了。然后是六周这个要素，关键在于你的——这一点可能跟 Scrum 那种两周 sprint 相反——六周这个数字是从哪儿来的？"
+    },
+    {
+      "en": "Ryan Singer (00:27:18):\nSo, actually, it turns out that the six-week is only a maximum and that's really where this number does some work for us. If we think of six weeks as a maximum, that's going to force us to ask some really good questions to ourselves about what piece of this do we really think we can land? Because if you try to say, in six months, we're going to ship this thing, you can't get your arms around all of the problems that have to get solved for an entire six-month chunk of work to actually happen. There are so many unknowns, there are so many ticking time bombs of things that we didn't understand or couldn't foresee, but if we set a ceiling at six weeks, we have a much better chance of, I think that's the size of something where we can actually shape it and surface enough unknowns and reveal that complexity before we're in the middle of it.",
+      "zh": "Ryan Singer (00:27:18):\n其实，六周只是一个上限，而这正是这个数字真正发挥作用的地方。如果我们把六周当作上限，就会逼着自己问一些非常好的问题：这里面哪一块是我们真的认为能落地的？因为如果你说\"六个月后我们要把这个东西发出去\"，你根本没法把整整六个月的工作量里所有必须解决的问题都摸清楚。未知太多，还有太多定时炸弹——那些我们没搞懂或预见不到的东西。但如果我们把天花板设在六周，我认为这个体量恰好是我们真能把它 shape 出来、在陷进去之前就把足够多的未知挖出来、把复杂性暴露出来的规模，成功的机会大得多。"
+    },
+    {
+      "en": "(00:28:15):\nIt doesn't mean that we can't use this technique to do a two-week project, especially if you're on a growth team, you don't want to wait six weeks or, you know what I mean? You're going to have to artificially bundle things together to do six weeks. It's like, look, I've got something I want to ship in the next week and then I've got a thing that might take two weeks after that and then a week after that. So, it's more a question of what we're trying to take on. It's really that upper limit.",
+      "zh": "(00:28:15):\n这并不意味着我们不能用这套方法做一个两周的项目。尤其如果你在增长团队，你不会想等六周，你懂我意思吧？为了凑够六周，你得人为地把事情打包在一起。就像：看，我有个东西下周就想发，然后还有个可能要两周，再往后还有一周的。所以更多是看我们打算承担多大的事。六周真的是那个上限。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:28:39):\nOkay. So, it could be a two-week cycle and the appetite is-",
+      "zh": "Lenny Rachitsky (00:28:39):\n好。所以也可以是一个两周的周期，appetite 就是——"
+    },
+    {
+      "en": "Ryan Singer (00:28:41):\nIt could be a two-week thing.",
+      "zh": "Ryan Singer (00:28:41):\n可以是个两周的事。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:28:43):\nCool. So, it's like we're going to build this new landing page, we're going to give it two weeks and then do a shaping session on that.",
+      "zh": "Lenny Rachitsky (00:28:43):\n酷。所以就是：我们要做这个新落地页，给它两周，然后针对它做一次 shaping。"
+    },
+    {
+      "en": "Ryan Singer (00:28:48):\nNow, the other side of that is when it comes to feature development or building something that's going to be needy enough to sell, then there's very few things that are going to be a substantial value add to a product that you can do in two weeks. So, then you get into a point where, well now, we're just sprinting and we're just taking one bite after the other. And then that's where we can land in that situation where we feel like, \"Ah, I can never see the end of this. I just keep going back and saying, one more sprint, one more sprint, one more sprint.\" But six weeks is this long enough chunk or sometimes, four weeks that the question is kind of, what's big enough that we can actually get somewhere with this amount of time?",
+      "zh": "Ryan Singer (00:28:48):\n不过另一面是，如果涉及功能开发，或者要做出一个足够有分量、能拿去卖的东西，那能在两周内完成、又能给产品带来实质价值增量的事情非常少。于是你就落到那种状态：我们只是在 sprint，只是一口接一口地啃。然后就陷入那种感觉：\"啊，我永远看不到这件事的尽头。我只能不断回头说，再来一个 sprint，再来一个 sprint，再来一个 sprint。\"但六周——有时是四周——是一段足够长的时间，问题就变成了：多大的事情，才配得上我们用这么长一段时间真正做出点名堂？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:29:32):\nAnd there's an implied element to this that I think is worth highlighting. The whole idea is you commit to the appetite and if you are not on track to hit that instead of extending the date you cut in order to still hit it.",
+      "zh": "Lenny Rachitsky (00:29:32):\n这里还有一个隐含的要素，我觉得值得强调一下。整套思路是：你承诺了这个 appetite，如果进度赶不上，你不是延长期限，而是砍掉一部分，以便仍然按时交付。"
+    },
+    {
+      "en": "Ryan Singer (00:29:48):\nThis is a tricky one.",
+      "zh": "Ryan Singer (00:29:48):\n这一点很棘手。"
+    },
+    {
+      "en": "(00:29:51):\nSo, you're right that it's implied, but the thing is, in real life, if you make a commitment and you get alignment that we are going to spend six weeks of engineering time building this thing, if you get to that end of that six weeks and something is going wrong, it wasn't shaped, we can't see the end of it. It's more complicated than we thought. All these different things. And by the way, we can also talk about why those things happen, but when we get in that situation, if we're at the end of the six weeks and it's not looking good, we can't just cut off what we agreed to that made this thing valuable. We can't just cut the scope and say, \"Oh, well now, we managed to ship inside of six weeks.\" That's going to kill everybody's morale. Everyone's going to feel disappointed. We're going to feel like this wasn't really worthwhile.",
+      "zh": "(00:29:51):\n你说得对，这是隐含的意思。但问题在于，现实中如果你做了承诺，也达成了共识——我们要花六周的工程时间来做这个东西——等到六周结束，却出了岔子：当初没 shape 好，看不到尽头，比想象的复杂，各种各样的状况。顺便说，我们也可以聊聊这些情况为什么会发生。但当我们身处那种局面，六周到了、形势不妙时，我们不能把当初大家一致认可、让这件事有价值的那部分直接砍掉。我们不能只是砍范围，然后说：\"哦，这下我们总算在六周内交付了。\"那会把所有人的士气打垮。每个人都会失望，我们会觉得这事根本不划算。"
+    },
+    {
+      "en": "(00:30:43):\nAnd now, we go into the next cycle with this debt feeling that we didn't actually finish the thing we were supposed to finish, so now, we're like overtime. None of that is good. And if we also go the other extreme and just say, well, should we say in the book, we had this principle at base camp which was this notion of the circuit breaker. If a project is not on track to actually finish after the six weeks, we're just going to cancel it and rethink. Almost no teams have the stomach for that, but the version of that that's more stomachable is look, we can't just cancel the project and then say, \"Let's see what comes next.\" But what we can do is say, \"We're not going to keep reinvesting in something that we don't understand.\"",
+      "zh": "(00:30:43):\n然后我们带着一种欠债感进入下一个周期——我们其实没做完本该做完的事，于是现在等于在加班还债。这些都不是好事。而如果走到另一个极端，我们在书里写过 Basecamp 的一条原则，叫\"熔断器\"（circuit breaker）：如果一个项目在六周后没有走上能真正完成的轨道，我们就直接取消它，重新思考。几乎没有团队有这个胆量。但更容易接受的一个版本是：我们不能就这么取消项目，然后说\"看看接下来做什么吧\"。我们能做的是说：\"我们不会继续往一件自己都没搞懂的事情上追加投入。\""
+    },
+    {
+      "en": "(00:31:34):\nSo, let's take this out of build mode and bring this back into shaping mode, which might mean different people, a different conversation asking different questions, doing a different kind of work to suss out what is it that's fuzzy here? What is it that we couldn't see? What do we not understand? How do we get to the clarity that we need, so that we can actually say this thing is going to happen if we give it another whack.",
+      "zh": "(00:31:34):\n所以，把它从\"建造模式\"里拿出来，退回到\"shaping 模式\"。这可能意味着换一批人、换一场对话、问不同的问题、做另一种类型的工作，去弄清楚：这里到底什么地方是模糊的？什么是我们当初没看见的？我们哪里没搞懂？怎样才能获得所需的清晰度，让我们能真正说：再试一次，这件事就能成。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:32:02):\nI love just how real this approach is not this theoretical. Okay, cool. After six weeks, use just the scope and it's all that's cool.",
+      "zh": "Lenny Rachitsky (00:32:02):\n我很喜欢这套方法有多贴近现实，而不是那种理论化的说法——好，酷，六周到了，砍范围就完事了，一切都很酷。"
+    },
+    {
+      "en": "Ryan Singer (00:32:10):\nYeah, you just cut the scope.",
+      "zh": "Ryan Singer (00:32:10):\n是啊，你就砍范围。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:32:11):\nYeah.",
+      "zh": "Lenny Rachitsky (00:32:11):\n嗯。"
+    },
+    {
+      "en": "Ryan Singer (00:32:11):\nNo problem.",
+      "zh": "Ryan Singer (00:32:11):\n没问题。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:32:12):\nShape your gut, put your gut.",
+      "zh": "Lenny Rachitsky (00:32:12):\nShape your gut, put your gut.（此处语音转写不清）"
+    },
+    {
+      "en": "Ryan Singer (00:32:13):\nI've seen some Shape Up adoptions that looked like that by the way, and that's not the way. The shaping step is crucial. And what you mentioned with your landing page example, by the way, it's so seductive because we can imagine, oh, Parkinson's law, right? If you give me six weeks to do the landing page, I'll find a way to use it, but if you give me two weeks, then I'll stop after two weeks. But when it comes to real product work, where there's some functionality that we have to figure out how to make it exist, we can't just cut the scope if we run out of time. So, what it means is that the shaping work is really working hard together to figure out what are the main moving pieces of this thing. How do we narrow down our understanding of the problem and how do we identify what the moving parts are of the solution and what actually connects together for this feature to work?",
+      "zh": "Ryan Singer (00:32:13):\n顺便说一句，我见过一些 Shape Up 的落地实践就长这样，但那不是正确的做法。塑形（shaping）这一步至关重要。你刚才举的落地页例子之所以特别诱人，是因为我们会想：帕金森定律嘛，对吧？给我六周做落地页，我就能把六周用满；只给两周，我两周就收工。但真正的产品工作不一样——有些功能我们得先想清楚怎么让它存在，时间不够时不能简单地砍掉范围。所以塑形工作的本质，是一起下苦功搞清楚：这件事的主要活动部件有哪些？我们如何收窄对问题的理解？如何识别解决方案里的那些活动部件，以及它们究竟怎样连接起来，才能让这个功能真正跑通？"
+    },
+    {
+      "en": "(00:33:19):\nAnd when we really get to the level where we can say, \"Oh, we need to do this, this, and then the engine is going to turn,\" that's the place where we can say, \"Oh, this is well-shaped.\" And it's a different kind of work. In shaping in real life, we call it, we actually teach it as doing live shaping sessions, and this was how I did it for years with Jason. We'd get into the room and I had both the technical and the UX side, so both sides were represented there in one person in that case, but for a lot of teams today, we actually teach them how to bring the senior engineering person who isn't just senior in title, the one who actually knows where the bodies are buried, how the old stuff works and what's truly possible and what's hard and what's easy in our infrastructure, like the person that really knows.",
+      "zh": "(00:33:19):\n当我们真的深入到能说\"哦，我们得做这个、这个，然后引擎就转起来了\"的程度，那就是可以说\"这个东西塑形到位了\"的时刻。这是另一种性质的工作。在真实场景里做塑形，我们把它称为\"现场塑形会议\"（live shaping sessions），我们实际教学也是这么教的。我和 Jason 多年来就是这么干的：我们进到一个房间里，技术和 UX 两侧都由我覆盖——在那个情况下，两边集中在一个人身上。但对今天的很多团队，我们会教他们把那位资深工程师拉进来——不是头衔上的资深，而是真正知道\"尸体埋在哪儿\"的那个人：老系统是怎么运作的，在我们的基础设施里什么是真正可行的、什么难、什么容易，就是那个真正门儿清的人。"
+    },
+    {
+      "en": "(00:34:12):\nYou bring that person together with the product person who deeply understands the backstory of why this is an opportunity and what we're trying to solve with this. And then a designer in the room and they're whiteboarding and wrestling with each other to get to what's a version of this thing that we believe in that's real that we can actually finish in that time.",
+      "zh": "(00:34:12):\n你把这个人，和那位深刻理解背景的产品人放在一起——他清楚为什么这是个机会、我们想借此解决什么问题。再加一位设计师，三个人在白板上边画边互相较劲，最终得出一个我们自己相信、真实可行、并且能在规定时间内做完的版本。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:34:30):\nThis is great. Let's go one level deeper on this shaping session. So, a few tactical questions. How long are these sessions? It sounds like the people that join are a designer and an engineer and an NPM. So, add anything else there. And when do they happen is at the end of a... Do you call it a cycle by the way or sprint, the six-ish week period?",
+      "zh": "Lenny Rachitsky (00:34:30):\n太好了。我们把塑形会议再往下挖一层，问几个具体的操作性问题。这种会议一般开多久？听起来参与者是一位设计师、一位工程师，还有一位 NPM（产品经理），如果还有别的角色请补充。另外，它们什么时候发生？是在一个……顺便问一句，你们管那六周左右的周期叫 cycle 还是 sprint？是在一个周期结束的时候吗？"
+    },
+    {
+      "en": "Ryan Singer (00:34:51):\nWhat I actually like is time box actually, because the thing is that some teams need regular cycles because they have parallel teams and they need that cadence in order to reduce management overhead. But if you're small and you only have one or two teams, you might not need to be on a fixed cadence or a cycle plan. You might be able to just set one time box after another. So, the key thing is actually that that time is pushing back at you and that you're being intentional about, what's my time budget that I need to shape into?",
+      "zh": "Ryan Singer (00:34:51):\n我其实更喜欢\"time box\"（时间盒）这个说法。因为有些团队需要固定的周期节奏——他们有多个并行团队，需要这种节拍来降低管理开销。但如果你规模小，只有一两个团队，你可能并不需要固定节拍或周期计划，完全可以一个时间盒接一个时间盒地排。关键在于：那段时间要能反过来对你形成压力，而你要有意地问自己——我的时间预算是多少，我要把方案塑形到这个预算之内？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:35:24):\nLet me take a quick tangent because if you're, that's so interesting that the time boxes can be very different lengths. Imagine at a larger company, this gets complicated when other teams are trying, there's dependencies and timelines launch and go to market dates and all these things. What's the largest company this approach has worked at? What's the ideal company stage for Shape Up?",
+      "zh": "Lenny Rachitsky (00:35:24):\n让我稍微岔开一下，因为时间盒长度可以差别很大这点太有意思了。可以想象，在大公司里这会变复杂：其他团队有依赖关系、有各自的时间线、发布日期、上市日期等等。这套方法在多大的公司里成功跑通过？Shape Up 最理想的公司阶段是什么？"
+    },
+    {
+      "en": "Ryan Singer (00:35:47):\nIt can function in very large companies. We have, for example, I have some friends at a, what is it called? They're doing clinical trials. So, they're in the pharmaceutical industry and the companies, thousands of people, and it's not that every team is doing this, but they have a few teams that are working in important areas and they're doing this and it's completely possible in that context, if you have someone who's at a senior level on the engineering side who is able to make the right architectural choices and also do some negotiating and be the backstop to make sure that someone isn't going to get pulled away onto something else, if you can carve out, oh, this system can be worked on independently of that system. This was actually what David at Basecamp has always been amazing at is this dependency, how...",
+      "zh": "Ryan Singer (00:35:47):\n它在非常大的公司里也能运转。举个例子，我有几个朋友在一家……叫什么来着？他们是做临床试验的，属于制药行业，公司有几千号人。并不是每个团队都这么做，但他们有几个团队在重要领域里用这套方法，在那种环境下完全可行——前提是工程侧有一位足够资深的人，能做出正确的架构选择，也能去做一些协调谈判，并充当后盾，确保团队成员不会被临时抽调去干别的事；前提是你还能划出边界：\"这个系统可以独立于那个系统来开发。\"Basecamp 的 David 一直特别擅长的就是这个——依赖关系，怎么……"
+    },
+    {
+      "en": "(00:36:47):\nIt's actually not. It's not. So many people are used to it and they think that it's just how it is, but it's actually not. It is possible for engineering leadership, good engineering leadership untangles things, so we can work on this system without having to be thinking about this other system somewhere else. So, when you have some untangling with your infrastructure and with your architecture from an engineering standpoint, then you have some freedom. And then if you can also figure out the capacity management side of I'm going to protect this team from that other work for this number of weeks, you can really get a lot done.",
+      "zh": "(00:36:47):\n其实并非如此。真的不是。太多人习惯了那种状态，以为事情本来就该那样，但其实不是。工程领导层是可以做到的——好的工程领导层会把纠缠的东西解开，让我们能在开发这个系统时，不必同时惦记着别处的另一个系统。所以当你从工程角度把基础设施和架构做了一些解耦，你就获得了一定的自由度。再加上产能管理这一侧——\"在这几周里，我要保护这个团队不被其他工作占用\"——你就能真正做成很多事。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:37:23):\nThis insight that you can operate this way at a larger company and the whole company doesn't have to operate this way, I think is really freeing to a lot of people. What's the adapter? And I want to come back to the actual shaping process, but I can't help but ask this. Say the company's operating a quarterly cadence or six month cadence and then there's a team operating in a two week, sometimes six weeks, sometimes four week cadence advice on how to, what's the adapter that connects those two cadences?",
+      "zh": "Lenny Rachitsky (00:37:23):\n\"大公司里也能这么干，而且不需要全公司都这么干\"——我觉得这个洞察会让很多人松一口气。那个衔接机制是什么？我想回到具体的塑形流程，但忍不住先问这个：假设公司按季度或半年的节奏运作，而某个团队按两周、有时六周、有时四周的节奏走，关于如何衔接这两种节奏，你有什么建议？中间的\"适配器\"是什么？"
+    },
+    {
+      "en": "Ryan Singer (00:37:50):\nSo, there's two different things. So, I've seen cases where they've decided on a four-week plus two-week or so they'll do five-week and then one week of cool down in between and then they time it so that it adds up to a quarter. I've seen that. The other thing I've seen is when the team is just continuously delivering meaningful things, it doesn't have to line up because from the executive level, if you are CP or CTO or in these bigger cases, it's more like a VP in some area, but you're coming to the table where you're supposed to be reporting of what your group is doing. And when you are consistently saying, \"We said we were going to do this and nothing finished and now, we're doing this and it's going to finish,\" and the next time you say, \"We said we were going to do that and it's finished, without excuses and without, well, maybe another few more months or we're working at it,\" that's what everyone wants to see is that movement.",
+      "zh": "Ryan Singer (00:37:50):\n这里有两种不同的情况。我见过有的团队定成四周加两周，或者五周开发加中间一周冷却期（cool down），然后把时间掐好，让总和正好凑成一个季度。这种我见过。另一种情况是，团队持续不断地交付有意义的成果，那就根本不需要对齐。因为从高管层面看——如果你是 CPO 或 CTO，在更大的公司里可能是某个领域的 VP——你要去参加那种汇报你所辖团队进展的会议。当你每次都能说\"我们说了要做这个，现在做完了\"，而不是\"我们说了要做这个，结果什么都没完成，现在我们在做那个，它会完成的\"；下一次也不是\"我们说过要做那个，嗯……可能还得几个月，我们还在弄\"——没有借口，没有拖延。大家想看到的就是这种推进感。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:38:52):\nYeah, if you're doing great, people will leave you alone. That makes sense.",
+      "zh": "Lenny Rachitsky (00:38:52):\n是啊，你要是干得漂亮，别人就不会来烦你。这很合理。"
+    },
+    {
+      "en": "Ryan Singer (00:38:54):\nFor sure. For sure.",
+      "zh": "Ryan Singer (00:38:54):\n当然，当然。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:38:56):\nI love that. I love that point. Okay, coming back to shaping, maybe one way that would make it real easy for people to understand, what's the output of the shaping session?",
+      "zh": "Lenny Rachitsky (00:38:56):\n我喜欢这点，特别喜欢。好，回到塑形。也许有个办法能让大家一下子理解：塑形会议的产出物到底是什么？"
+    },
+    {
+      "en": "Ryan Singer (00:39:05):\nThe output of the shaping session is, and by the way, about shaping session, maybe we can talk a little bit about what shaping is not because we need the contrast sometimes. So, very often, when people try Shape Up, what I see is a product team creating either a lot of Figma files or maybe a lot of documentation, like a PRD with a bunch of requirements and a bunch of backstory and good reasons why we're doing this and stuff like that. And what you see is that when you give that to a team as this is what we shaped, what happens is it blows out. So, you probably know about what happens when the Figma file makes first contact with the engineering team. There's a reality check that happens there and very often, there's a back to the drawing board. So, when there's a lot of solutioning all the way down to detail without engineering involved, usually, that's a painful recipe and then it's like, \"No, we can't do that,\" or, \"Actually, it doesn't work like that.\"",
+      "zh": "Ryan Singer (00:39:05):\n塑形会议的产出物是……顺便说，讲到塑形会议，也许我们可以先聊聊塑形\"不是\"什么，因为有时候需要对照才看得清。人们尝试 Shape Up 时，我经常看到的是：产品团队产出一大堆 Figma 文件，或者一大堆文档，比如一份 PRD，里面塞满需求、背景故事、我们为什么要做这件事的充分理由等等。然后你把这堆东西交给团队，说\"这就是我们塑形好的方案\"，结果就是爆掉。你大概知道 Figma 文件第一次和工程团队接触时会发生什么：那里会有一次现实检验，而且往往得推倒重来。所以，在没有工程参与的情况下，一路把解决方案细化到细节，通常是个痛苦的配方——接着就是\"不行，我们做不了这个\"，或者\"实际上它不是那么运作的\"。"
+    },
+    {
+      "en": "(00:40:16):\nAnd then on top of it, the other big challenge is that there's so much that you can't see on the surface of a UI. How do we flow from here to there? What are the different cases of logic? In which case do we move from here to here to here in the flow? What is happening behind the scenes? It's like the engineering team, they have to put on their x-ray goggles and study this thing to try and understand what's happening underneath. I often use this analogy of if you're doing a home renovation, you can have the most beautiful rendering of here's the new bedroom, and we're going to have these lamps on the side of the bed that are coming out from the wall, and you can have the perfect rendering and the perfect lamp and the perfect color, but if you haven't checked if there's electricity in that wall there or not, it's going to drastically change the cost and the time and everything if you're going to have to rip open those walls to feed some lines up to those lamps.",
+      "zh": "(00:40:16):\n除此之外，另一个大挑战是：UI 表面上看不到的东西太多了。我们怎么从这里流转到那里？有哪些不同的逻辑分支？在什么情况下，流程会从这里走到这里、再走到这里？幕后到底发生了什么？工程团队就像得戴上 X 光眼镜，把这个东西透视一遍，才能搞明白底下究竟是怎么回事。我常打这样一个比方：假如你在装修房子，你可以有一张最漂亮的效果图——这是新卧室，床头两侧的墙上会伸出这样两盏灯。效果图完美，灯完美，颜色也完美。但如果你没确认过那面墙里到底有没有电，那么一旦你得把墙砸开、拉线上去接那两盏灯，成本、工期，一切都会天翻地覆。"
+    },
+    {
+      "en": "(00:41:15):\nSo, what we need to do in a shaping session when it's going well is we come out with some kind of drawing or diagram where engineers, product, and design are all looking at that and they're saying, \"We understand that. I know exactly what to go build.\" I'll use the example of the calendar from the book. So, what is a calendar? So, first of all, there was this work that we had to do before we could even shape it, which is like, can we actually narrow down this problem? In shaping in real life, we call this framing. And in the book, there's a chapter called Setting the Boundaries where we get into this and it's like, look, we are not going to just build calendar, which is Google Calendar. Who knows where it ends? We narrowed it down to we understand that for our specific customers who are requesting this again and again, it's more about I need to see empty spaces and in the existing agenda view, I can only see things that are already scheduled and I can't see free spaces where I could book something.",
+      "zh": "(00:41:15):\n所以，一次顺利的 shaping（塑形）会议，结束时应该产出某种草图或示意图，工程、产品、设计三方看着它都能说：\"这个我们看懂了，我很清楚该去构建什么。\"我拿书里那个日历的例子来说。什么叫\"日历\"？首先，在我们能开始 shape 之前，还有一步工作要做：我们能不能把这个问题收窄？在实际的 shaping 工作中，我们把这一步叫做 framing（框定问题）。书里有一章叫《设定边界》（Setting the Boundaries），专门讲这件事。意思是：听着，我们不会去做一个\"日历\"——那就是 Google Calendar 了，谁知道要做到哪儿才算完？我们把它收窄到：那些反复提出这个需求的特定客户，他们真正想要的是\"我需要看到空白时段\"。而在现有的日程视图里，我只能看到已经排上的事，看不到那些我可以用来预约的空闲时段。"
+    },
+    {
+      "en": "(00:42:21):\nSo, we got to that point of what we're trying to solve here is the empty spaces. So, that's a good frame. Then what are we actually going to build? We came to, here's a good rule of thumb. If it's shaped well, you can usually describe it in less than 10 moving pieces. If I can say, \"It's going to have this, this, this, this, this, and this,\" and that's how we're going to let people see the empty spaces, that's a good indicator that it's clear enough that it's shaped well. So, in this case, when you go to an airline and you want to book something, you see this two-month grid. So, it's like there's going to be two months side by side, but they're just going to have dots in them to indicate if there's a free day or not, if there's something in that day or not, like the iPhone calendar, I think still has this where it's just dots on the month view.",
+      "zh": "(00:42:21):\n于是我们明确了：这里要解决的问题是\"空白时段\"。这就是一个好的 frame。那接下来，我们究竟要做什么？我们摸索出一条不错的经验法则：如果 shape 得好，你通常能用不到十个活动部件把它描述清楚。如果我能说\"它会有这个、这个、这个、这个、这个，还有这个\"，而这就是我们让用户看到空白时段的方式，那这就是个好信号，说明它足够清晰、shape 得到位。在这个例子里，你去航空公司网站订票时，会看到一个两个月的网格。所以就是：两个月并排放着，里面只有小圆点，用来标示某一天是不是空闲、那天有没有安排——就像 iPhone 日历，我记得月视图上至今还是只有小圆点。"
+    },
+    {
+      "en": "(00:43:17):\nAnd then if you tap a day with a dot in it or without a dot in it, there's going to be an agenda view that slides underneath, which is going to show you what's scheduled in that day. And then there's going to be navigation to go forward and back in the months, there's going to be a create button to create an event, and that's more or less it. So, what you can see here is it's not like, what is a calendar? It's not a calendar. It's a two-month dot grid with scrolling agenda view underneath and the ability to hit new when you're looking at an empty space to create something in what you're viewing. So, that's the kind of thing where that's shaped and we can talk about what that means and what it entails, and we can have a really practical, realistic conversation about, is that a thing we can do in six weeks?",
+      "zh": "(00:43:17):\n然后，不管你点的那一天有没有圆点，下方都会滑出一个日程视图，显示那天已排的事项。再加上前后翻月的导航，以及一个用来创建事件的\"新建\"按钮，基本就这些了。你看，这就不是\"日历是什么？\"那种问题了。它不是一个日历，它是\"一个两月制的圆点网格 + 下方可滚动的日程视图 + 当你看着某个空白时段时可以点'新建'、在当前所看的位置创建内容\"。这就是所谓 shape 好了的东西：我们可以讨论它意味着什么、包含哪些工作，可以非常务实、非常现实地聊一句——这件事我们六周内做得完吗？"
+    },
+    {
+      "en": "(00:44:12):\nThat's going to be a real conversation and not looking at a whole bunch of mock-ups and trying to x-ray to figure out what's actually the intent here and what's really real and what's not and what's possible and what's not.",
+      "zh": "(00:44:12):\n那会是一场真实的对话，而不是对着一大堆视觉稿做 X 光透视，去猜这里真正的意图是什么、哪些是真的哪些不是、哪些做得到哪些做不到。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:44:23):\nThat was a great example. This is really helpful. So, if I were to try to describe this, essentially what you're coming out of it with a shaping session with is like the user experience with just wire frames/sketches of the screens and the key buttons and flows. So, it's like the architecture with key components, not like a dock of spec and not final design, and also not just a user story. As a user, I need to be able to see empty spaces.",
+      "zh": "Lenny Rachitsky (00:44:23):\n这个例子太棒了，真的很有帮助。如果让我来概括一下：一次 shaping 会议产出的东西，本质上就是用户体验——用线框图/草图勾出界面、关键按钮和流程。相当于带有关键组件的架构，而不是一沓规格文档，也不是最终设计稿；同时也不只是一句用户故事：\"作为用户，我需要能看到空白时段。\""
+    },
+    {
+      "en": "Ryan Singer (00:44:56):\nExactly. So, because the thing where it goes wrong. If we're going to commit engineering time and it's like we believe there's some way to see empty spaces, but the way is a question mark, it's a really risky way to spend that time.",
+      "zh": "Ryan Singer (00:44:56):\n完全正确。因为出问题就出在这儿：如果我们要投入工程时间，却只是\"我们相信总有某种办法能看到空白时段\"，而具体是什么办法还是个问号，那这段时间花得就太冒险了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:45:11):\nBecause you're committing, right? It's like-",
+      "zh": "Lenny Rachitsky (00:45:11):\n因为你是在做承诺，对吧？就像是——"
+    },
+    {
+      "en": "Ryan Singer (00:45:12):\nYeah, we're committing and that time is really valuable. That's six weeks of engineer's time, and that time wasn't easy to get in the first place because, of course, there's all these other forces in the company that want to be doing something with the engineers. So, if we want that team to be really using that time well where they are moving, they understand what they're solving and they're creatively engaged because they know what it's supposed to be doing, they need to have that clarity both on the problem side of this is about the empty spaces and on the solution side of it's a dot grid with two months and a scrolling agenda view and a button. There's still a million interesting creative tasks there in the actual high fidelity design in the code. There's so many things to solve there, but that is something that they can all hold in their heads and understand and work on.",
+      "zh": "Ryan Singer (00:45:12):\n对，我们是在做承诺，而这段时间极其宝贵。那是工程师六周的时间，而且这时间本来就不好争取——公司里当然还有一堆别的力量，都想让工程师去做点什么。所以，如果我们希望这个团队真正用好这段时间：能推进、清楚自己在解决什么、并且因为知道它该做成什么样而保持创造性的投入，那他们就必须在两端都足够清晰——问题端是\"这件事关乎空白时段\"，方案端是\"两个月圆点网格 + 可滚动日程视图 + 一个按钮\"。真正的高保真设计和代码实现里，仍然有无数有意思的创造性工作，有太多东西要解决。但前面那个东西，是他们所有人都能装进脑子里、理解得了、也能据此干活的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:46:06):\nThis episode is brought to you by Airtable ProductCentral, the unified system that brings your entire product org together in one place. No more scattered tools, no more misaligned teams. If you're like most product leaders, you're tired of constant context switching between tools. That's why Airtable built ProductCentral after decades of working with world-class product companies. Think of it as mission control for your entire product organization. Unlike rigid point solutions, ProductCentral powers, everything from resourcing to voice of customer to road mapping to launch execution. And because it's built on Airtable's no-code platform, you can customize every workflow to match exactly how your team works. No limitations, no compromises. Ready to see it in action? Head to airtable.com/lenny to book a demo. That's airtable.com/lenny.",
+      "zh": "Lenny Rachitsky (00:46:06):\n本期节目由 Airtable ProductCentral 赞助——这是一套统一的系统，把你整个产品组织聚到一处。不再有零散的工具，不再有各自为战的团队。如果你和大多数产品负责人一样，早就厌倦了在工具之间不停切换上下文，那你正需要它。Airtable 在服务世界级产品公司数十年之后，打造了 ProductCentral。你可以把它想象成整个产品组织的任务控制中心。不同于僵化的单点解决方案，ProductCentral 能支撑从资源调配、客户之声，到路线图规划、发布执行的每一环。而且因为它建立在 Airtable 的无代码平台之上，你可以定制每一条工作流，让它精确匹配团队的做事方式。没有限制，无需妥协。想看它实际跑起来是什么样？访问 airtable.com/lenny 预约演示。网址是 airtable.com/lenny。"
+    },
+    {
+      "en": "(00:46:58):\nYou mentioned, and I think a lot of people listening to this are going to be like, \"Oh, I'm scared of doing this,\" is if you get too detailed, the engineers and designers on the team are just like, \"What the hell? You're just telling me what to build. That sucks. I don't want that kind of work.\" So, is the solution to that the engineering lead was super involved and detailed, and the design lead was super involved, and so you can trust that you're not just the code monkey building the thing they told you to build?",
+      "zh": "(00:46:58):\n你刚才提到的这点，我想很多听众听了会有点发怵：\"我怕这么干。\"因为一旦做得太细，团队里的工程师和设计师就会说：\"搞什么啊？你这不就是直接告诉我该做什么吗？太糟了，我不想干这种活。\"那解决办法是不是：工程负责人深度参与了细节，设计负责人也深度参与了，所以你就能确信自己不是个只会照着别人吩咐敲代码的代码猴子？"
+    },
+    {
+      "en": "Ryan Singer (00:47:26):\nThat's really interesting. I got to tell you, the dominant failure case that I see in the real world is always, again and again, not enough detail. And it's also the most common failure mode where the engineers run back to the product folks and say, \"I'm not getting enough from you.\" It is really like that, but I can understand why the hair stands up on the back of the neck a little bit thinking about it because, of course, if you give a senior engineer like, \"Here's how I want you to go implement the schema for this database change for this model,\" they're going to be like, \"What do you think? Who are you? Who are you?\" You know what I mean? But what's really interesting is it's not a universal thing. The amount of detail that the team is going to feel helps them is a dial that we can turn that depends on who's on the team.",
+      "zh": "Ryan Singer (00:47:26):\n这个问题很有意思。我得告诉你，我在现实中看到的、反复出现的主要失败情形，恰恰都是细节不够。最常见的失败模式也是这个：工程师跑回去找产品的人说，\"你给我的信息不够。\"实际情况真是这样。不过我也能理解，为什么一想到这事，人后脖颈的汗毛会稍微竖起来一点——毕竟，如果你对一位资深工程师说\"这个模型要做数据库变更，schema 我希望你这么实现\"，他肯定会想：\"你以为你是谁？你算老几？\"你懂我意思吧？但真正有意思的是，这并不是一个放之四海皆准的标准。团队觉得\"多少细节才帮得上忙\"，是一个可以调节的旋钮，取决于团队里都有谁。"
+    },
+    {
+      "en": "(00:48:28):\nSo, if you have a more junior person who's on the build team and then you have a more senior engineer who's involved in the shaping, they can make that junior engineer much more successful with additional detail. So, we're going to do this and I would suggest approaching it like this, this, this, and this. That junior person is, when they don't know how to do it, they're not going to ask because they don't want to show that they don't know, and they're going to hide the fact that they're lost and it's going to blow up later in the project. And on the other hand, if they are given more guidance, they're going to be able to be successful. They're going to learn about this is how this person who knows well, kind of approached it and then in the next round or a few projects later, you can dial it back and say, \"Well, let's give less detail and see how they handle it.\"",
+      "zh": "(00:48:28):\n所以，如果构建团队里有个比较初级的人，而参与 shaping（塑形）的是一位更资深的工程师，那么这位资深工程师完全可以通过补充更多细节，让那位初级工程师做得顺利得多。比如：我们要做这件事，我建议按这样、这样、这样、这样的思路来推进。因为初级的人在不知道怎么做的时候，往往不会开口问——他们不想暴露自己不懂，于是把\"我卡住了\"这件事藏起来，结果在项目后期爆雷。反过来，如果一开始就给他更多指引，他就能做成事，还能学到\"原来真正懂行的人是这么切入的\"。等到下一轮，或者再过几个项目，你就可以把这个旋钮往回调，说：\"那我们这次少给点细节，看看他自己能处理到什么程度。\""
+    },
+    {
+      "en": "(00:49:19):\nSo, you can really give people bigger shoes to grow into and help them to be successful. And then, of course, you can also do it the other way around where if you've got some really stellar talent on the team and you have a long history and you have a lot of trust that they are going to be able to understand and solve it, then of course, you can leave things out.",
+      "zh": "(00:49:19):\n所以，你其实可以给人一双更大的鞋，让他慢慢长进去，同时帮他先把事情做成。当然，反过来也成立：如果团队里有非常出色的人才，你们又有很长的共事历史，彼此高度信任，确信他们能理解并解决问题，那你当然可以把一些东西留白。"
+    },
+    {
+      "en": "(00:49:40):\nBut the thing that I often see is if there's someone on the build team who really feels that they should be involved in the fundamental decisions about the approach, then a better solution would be to actually bring them into the shaping and have them play that technical role in the shaping session. If they have the right skills and the right perspective and the right knowledge to play that role well, then just bring them into the shaping. So, it's all about how do we bring people into a moment where we are using their strengths and then we're giving them an input, so that whatever their work step is that they're able to apply the maximum creativity, but also have the maximum clarity, so that they can really use that time well and also feel good about what they're doing.",
+      "zh": "(00:49:40):\n但我经常看到的情况是：如果构建团队里有人真心觉得自己应该参与那些关于技术路线的根本性决策，那更好的解法其实是把他拉进 shaping，让他在 shaping 环节里承担那个技术角色。只要他具备相应的能力、视角和知识，能把这个角色演好，那就直接把他请进 shaping。所以说到底，关键在于：我们怎么把人放到一个能发挥其长处的时刻，并给他一份恰当的输入，让他无论接下来做的是哪一步工作，都能既释放最大的创造力，又拥有最大的清晰度——这样他才能把那段时间用好，也才能对自己正在做的事感觉良好。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:50:29):\nIt feels like the core of this is de-risk the biggest risks and address the biggest unknowns as much as possible. There's probably this 80% of here are the risks. Let's just understand them deeply before we commit to this appetite.",
+      "zh": "Lenny Rachitsky (00:50:29):\n听起来这套做法的核心就是：尽可能提前排除最大的风险、解决最大的未知。大概有那么 80% 的工作是\"这些就是风险所在，在我们承诺这个 appetite（投入预算）之前，先把它们彻底搞明白\"。"
+    },
+    {
+      "en": "Ryan Singer (00:50:42):\nThat is exactly right. There are these, we can call them rabbit holes, we can call them time bombs. There are these things where we say, \"Oh, it'll be fine.\" One example, simple example, I worked with a team and they had a step of onboarding in a FinTech product and there was this step of onboarding and they would lose a lot of people in the funnel at that step because you had to fill out a whole bunch of information, and they figured out that they could actually pipe that data in from one of the partners that they had. They were partnered with banks and they're like, \"Oh, we don't even need to be asking people this. So, we're going to fix conversion. We're going to eliminate a step from our user experience. It's going to be great.\"",
+      "zh": "Ryan Singer (00:50:42):\n完全正确。有些东西我们可以叫它\"兔子洞\"，也可以叫它\"定时炸弹\"——就是那种你会说\"哦，这个没问题的\"的地方。举个简单的例子：我曾和一个团队合作，他们做的是一款金融科技产品，其中有一个注册引导（onboarding）步骤，用户在这一步大量流失，因为你得填一大堆信息。后来他们发现，这些数据其实可以从合作的一家伙伴那里直接导进来——他们和银行有合作关系。于是他们说：\"哦，我们根本不用问用户这些信息。这下转化率能修好了，用户体验里能砍掉一个步骤，太棒了。\""
+    },
+    {
+      "en": "(00:51:26):\nThe thing that they didn't look at was if you go into the code on that step of the onboarding, it's not actually one step. There's like three different branches of that step depending on which bank the customer is integrated on. And so, that's the kind of thing where it all sounds so great and simple, and then you get into the weeds and you realize like, \"Oh, wait a minute.\" You know what I mean? So, now, we have decisions to make. Now, if you're in the middle of a project and it's already been resourced and people are already on the hook that we're supposed to be doing this, and you already got the alignment that the engineering time is happening for this, and you're finding that out in week four. You know what I mean? You did all these beautiful drawings, by the way, and now, you're finding this out in week four, that's a bad place to be.",
+      "zh": "(00:51:26):\n他们没去看的是：如果你打开那个引导步骤的代码，会发现它其实不是一个步骤。根据客户接的是哪家银行，这一步实际上分成了三条不同的分支。这就是那种听起来无比美好、无比简单，等你一头扎进细节才发现\"哦，等一下\"的情况。你懂我意思吧？于是现在你有决策要做了。可如果你已经在项目中途，资源已经配好，大家已经背上了\"我们必须交付这个\"的责任，工程时间的排期也已经对齐了，而你到第四周才发现这件事——你懂我意思吧？顺便说一句，你还画了一堆漂亮的图，然后到第四周才发现这个，那处境就相当糟糕了。"
+    },
+    {
+      "en": "(00:52:14):\nBut if we're in the shaping room and we didn't kick this thing off yet, we didn't even green light the project yet, and we have an engineer there, not just the product people, not just the designer, but we have that engineer who really insists on sometimes, I like to think of it like the grumpy old plumber who's seen everything and he insists on opening up the walls and looking at the pipes before he'll give you a quote. So, it's like when you've got that person in the room, they're saying, \"Yeah, that all sounds great. Let's take a quick look at the code and figure out what screen you're actually talking about. Just let's just take a quick look.\" And it only takes a moment to open up the code, find this thing that we're talking about, and really look at it and say, \"Oh, it's more complicated than we thought.\"",
+      "zh": "(00:52:14):\n但如果我们还在 shaping 的房间里，这事还没启动，项目甚至都还没被批准放行，而且房间里有一位工程师——不只是产品的人，不只是设计师，而是那位有时候特别较真的工程师。我喜欢把他想象成一个脾气古怪的老水管工，什么场面都见过，非得先把墙拆开、看清里面的管道，才肯给你报价。当这样一个人坐在房间里，他会说：\"嗯，听着都挺好。我们先快速看一眼代码，搞清楚你说的到底是哪个页面。就看一眼。\"而打开代码、找到我们在说的那个东西、真正看一遍，其实只花一小会儿，然后就能得出结论：\"哦，这比我们想的复杂。\""
+    },
+    {
+      "en": "(00:52:59):\nAnd now, it's not like, \"Okay, now, we're screwed and the project is going to be bigger.\" Now, we can have a really cool conversation about trade-offs. So, let's say we've got three different integrations here, three different segments integrated into different banks. How big are they relative to each other in terms of the deals we made or the percentage of customers who flow through those three different conditions? If we just did this on one of those branches, would it be a win? And if we did it on all three, how much more time would we have to negotiate for and would it feel worth it? You see, we're getting into this horse-trading of what is important, what's worth it, what do we need to get out of it? And that's really productive. And when you're doing that before the project starts off, that feels like, \"Oh, we're talking about the important things. We're not failing right now. We are engaged in the hard questions that are going to enable us to really ship something that's successful later.\"",
+      "zh": "(00:52:59):\n这时候，情况就不是\"完了，我们栽了，项目要变大了\"，而是我们可以展开一场非常有意思的取舍讨论。比如说，这里有三套不同的集成，三类客户分别接在不同的银行上。按我们签下的合作规模，或者按走这三条不同路径的客户占比来看，它们彼此的体量差多少？如果我们只在其中一条分支上做，算不算赢？如果三条都做，我们还得额外争取多少时间，值不值？你看，我们进入了一种讨价还价的状态：什么是重要的，什么是值得的，我们到底要从里面拿到什么。这种讨论非常有产出。而且当你是在项目启动之前做这件事，感觉就会是：\"哦，我们在谈真正重要的事。我们此刻不是在失败，我们是在啃那些硬骨头问题，正是这些问题能让我们后面真正交付一个成功的东西。\""
+    },
+    {
+      "en": "Lenny Rachitsky (00:53:54):\nWell, let's go one level deeper on this shaping session, because clearly, that is so core to this working, and I know you have a whole book about how to actually do this. So, we're not going to-",
+      "zh": "Lenny Rachitsky (00:53:54):\n那我们就把 shaping session 再往下挖一层吧，因为显然它是整套方法能跑通的核心，而且我知道你专门写了一整本书讲怎么做这件事。所以我们不打算——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:54:00):\n... to this working, and I know you have a whole book about how to actually do this, so we're not going to answer all the questions, and there's a lot of detail and nuance. But a few questions, how long do these usually take? It sounds like a whole day experience, and then it sounds like you invite as few people as possible, but not too few people. What's your guidance on who should join?",
+      "zh": "Lenny Rachitsky (00:54:00):\n……不打算把所有问题都答完，这里面有大量细节和微妙之处。但有几个问题想问：这种会通常要开多久？听上去像是整整一天的体验。还有，听起来你要邀请的人越少越好，但又不能太少。关于谁该参加，你的建议是什么？"
+    },
+    {
+      "en": "Ryan Singer (00:54:21):\nIn this shaping and real life course, we've been doing workshops where we try to help people to learn what it's like in a shaping session. One of the things that's always interesting to me is how... So Kathy and I will be running the session and we have to... People aren't used to working so fast. What are we actually doing right now? What's the decision? What's an idea right now? We're not going to go away and draw something, and then I'll comment on a document and then come back and get together tomorrow. What ideas do we actually have right now starting from zero? So imagine, we've narrowed down the calendar problem too. It's about empty spaces. We are willing, from a business standpoint, to spend six weeks on a whack at this where it's solved. We believe there's a way that's possible, so what can we come up with?",
+      "zh": "Ryan Singer (00:54:21):\n在我们这门 shaping 实战课里，我们会做一些工作坊，帮大家体会 shaping session 到底是什么感觉。有一点一直让我觉得很有意思……Kathy 和我会主持这场会，而我们不得不面对一个现实：大家不习惯以这么快的节奏工作。我们现在到底在干什么？要做的决策是什么？此刻手上有什么想法？不是\"我们各自回去画点东西，然后我在文档里留几条评论，明天再碰头\"，而是：从零开始，我们此刻究竟能拿出哪些想法？设想一下，我们已经把日历这个问题收窄了——它关乎空白时段。从业务角度，我们愿意花六周时间去尝试解决这个问题，而且我们相信存在可行的路径。那么，我们能想出什么？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:55:23):\nAnd that's the input to the framing session or sorry, the shaping session.",
+      "zh": "Lenny Rachitsky (00:55:23):\n而这正是 framing session——抱歉，是 shaping session——的输入。"
+    },
+    {
+      "en": "Ryan Singer (00:55:27):\nExactly. Having a narrowed down problem from the framing work, and this is a whole other topic of very often the PMs are sometimes just taking something at face value and not negotiating down to really narrow down what is this really, and where is the value in this? But let's suppose that that's happened, that we've narrowed down the problem, so now we've got a narrow problem. So now what we need to do is try out different ideas, and this is the real thing. We have to try to break them. So I want to draw an idea, and then I want the technical person to find, oh, this isn't going to... You know what I mean? This isn't going to work because of this reason. Or the product person is going to be looking in and saying, \"I get that that's really an easy way to do it technically, but I don't think that we're actually delivering the value if I play through the customer scenario here.\" You know what I mean?",
+      "zh": "Ryan Singer (00:55:27):\n没错。从 framing 工作里拿到一个已经被收窄的问题——这本身又是另一个话题了：很多时候 PM 只是照单全收表面上的需求，不去反复推敲、把它真正收窄，搞清楚\"这到底是什么\"以及\"价值究竟在哪儿\"。但我们先假设这一步已经做到了，问题已经收窄，现在我们手上是一个范围明确的小问题。那接下来要做的，就是尝试不同的想法，而这才是真正见功夫的地方：我们得想办法把它们打破。所以我画出一个想法，然后我希望那位技术同学能指出\"哦，这个不行……\"你懂我意思吧？\"这条路走不通，因为这个原因。\"或者产品的人在一旁看着说：\"我明白从技术上讲这么做最省事，但如果我把客户的场景在脑子里走一遍，我不认为我们真的交付了价值。\"你懂我意思吧？"
+    },
+    {
+      "en": "(00:56:24):\nSo there's these different angles where the idea can fail, and one of the things that we also coach people to do in a session is not just to go down one path and then be stuck in one idea and now you're going in circles around little details of one idea for three hours, but to really step back and say, \"Here's an approach. What if we had the scrolling agenda view, okay? And that's idea A. Then what's a very different way of doing this?\" Do you know what I mean? If we didn't want to have the agenda view there, is there a way to do this where it's just a month view? Let's see if we can draw that. So that's the thing that's happening. You asked about the time, and I started with people aren't used to just going all the way in to actually trying ideas.",
+      "zh": "(00:56:24)：\n所以一个想法可能从好几个不同角度失败。我们在 shaping 会议里还会教大家一件事：不要一条道走到黑，陷在某个想法里出不来，然后花三个小时围着这个想法的小细节打转；而是要真正退一步说：\"这是一种做法。假设我们做一个可滚动的日程视图（agenda view），好，这是方案 A。那有没有一种非常不一样的做法？\"你明白我的意思吗？如果我们不想在那儿放日程视图，有没有办法只用月视图就把这件事做成？我们来画画看。这就是会上正在发生的事。你刚才问时间的问题，我一开始说的是，大家不习惯真的深入进去、动手去试各种想法。"
+    },
+    {
+      "en": "(00:57:16):\nSo there is a little bit of learning how to just face that blank page and start trying things together. What we find is that a three-hour session can be very, very productive to help you figure out what do we already have that are possible approaches to this? What are some major missing things? Like, okay, I've got the calendar dot grid, I've got the agenda idea, but what about multi-day events? Do you know what I mean? So there can be these things, these what abouts. So then maybe we break and we think for a little bit, and somebody sketches some ideas on that and does a spike or two on something, and we come back again for another three hours or we come back the next day. And what I would say is if the project that you're trying to do is doable with, let's say, your existing technology, you're not inventing a new algorithm, you're not inventing some new database or... You know what I mean?",
+      "zh": "(00:57:16)：\n所以确实需要一点学习，学会面对那张白纸，然后一起开始尝试。我们发现，一场三小时的会议可以非常非常有产出，能帮你搞清楚：针对这个问题，我们手上已经有哪些可行的做法？还缺哪些重要的东西？比如，好，日历的点阵网格我有了，日程视图的想法也有了，那跨多天的事件怎么办？你懂我意思吧？就会冒出这些\"那……怎么办\"。于是我们可能先散会，各自想一想，有人就这些问题草绘几个想法，做一两个技术验证（spike），然后我们再回来开三个小时，或者第二天再回来。我想说的是，如果你要做的这个项目用现有技术就能实现——你不是在发明新算法，不是在发明某种新数据库，也不是……你明白我的意思吧？"
+    },
+    {
+      "en": "(00:58:25):\nYou're not doing a new AI model. It's more about how do I use the APIs and the frameworks and the tech stack that we have? How do I put that together to build something? Then if the problem is clear and the time is now, you will be able to come to a conclusion about what's possible to build in three sessions, something like that. The key thing is leaning into those sessions and really wrestling with each other. If you have just the product and the designer there and then it's like, well, we'll show this to the technical person later, then it can all blow up. And then you find out it's more complicated than you thought and you have to go back to the drawing board. We need to have all the necessary information in the same room for these sessions to go fast.",
+      "zh": "(00:58:25)：\n你不是在做一个新的 AI 模型，更多是\"我怎么用好现有的 API、框架和技术栈？怎么把它们组合起来做出个东西？\"那么，只要问题清晰、时机就是现在，你大概开三次这样的会就能得出结论：什么是能做出来的。关键在于全身心投入这些会议，真正跟彼此较劲、反复推敲。如果只有产品和设计师在场，然后想着\"这个我们回头再拿给技术的人看\"，那整件事就可能崩掉。你会发现它比你想的复杂得多，只能推倒重来。要让这些会议跑得快，我们必须把所有必要的信息都放在同一个房间里。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:59:17):\nThere's so much genius built into this approach, and it sits on top of human nature. One is just, you need to actually spend... go into the deep edge cases and nuances and not just-",
+      "zh": "Lenny Rachitsky (00:59:17)：\n这套方法里藏着太多巧思，而且它是顺着人性来的。第一点就是，你得真的花时间……深入到那些边缘情况和细微之处，而不是只——"
+    },
+    {
+      "en": "Ryan Singer (00:59:31):\nYes.",
+      "zh": "Ryan Singer (00:59:31)：\n对。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:59:32):\nYeah, that's fine. Let's go with [inaudible 00:59:34].",
+      "zh": "Lenny Rachitsky (00:59:32)：\n嗯，那样就行。我们就按〔听不清 00:59:34〕来。"
+    },
+    {
+      "en": "Ryan Singer (00:59:33):\nMore concreteness.",
+      "zh": "Ryan Singer (00:59:33)：\n更具体一些。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:59:34):\nVery concrete, very in depth, and then the appetites are... There's just so many elements of this that just connect with the way humans work versus the theory of just like, \"Yeah. Well, let's see how long this will take. It'll be a great... and we'll figure it out as we're building. We don't need to really figure this out. Yeah. We don't have time for that.\"",
+      "zh": "Lenny Rachitsky (00:59:34)：\n非常具体、非常深入，然后是 appetite（投入预算）……这里面有太多环节，都契合人真实的做事方式，而不是那种理论式的：\"行吧，我们看看这要花多久。肯定会很棒……边做边摸索呗。没必要真把这个想清楚。是啊，我们没那个时间。\""
+    },
+    {
+      "en": "Ryan Singer (00:59:52):\nAnd we're solving a puzzle together, if it needs to be doable in this amount of time. But it also has to hit these points in terms of the problem we're solving. You know what I mean? It has to do these things, but in this time. One other thing that I would mention is that we can't be drawing Figma files. By the way, I'm being very mean to Figma so far in this conversation. There is a time when it's the right time for the Figma file. What we want to do is have that clarity around the... Let's say, we already know where the sink is going in the kitchen and now we can make final calls about the tile and the exact fixture-",
+      "zh": "Ryan Singer (00:59:52)：\n而且我们是在一起解一道谜题：它必须在这个时间内做得出来，但同时又必须在我们要解决的问题上命中这几个要点。你懂我意思吧？它得做到这些事，但得在这个时间内。还有一点我想提：我们不能画 Figma 文件。顺便说一句，这场对话到现在我对 Figma 挺刻薄的。其实有它该出场的时候。我们想要的是先把那层清晰度确定下来……比如说，我们已经知道厨房的水槽要装在哪，现在才可以对瓷砖和具体的洁具做最终决定——"
+    },
+    {
+      "en": "Lenny Rachitsky (01:00:38):\nGrout color.",
+      "zh": "Lenny Rachitsky (01:00:38)：\n填缝剂的颜色。"
+    },
+    {
+      "en": "Ryan Singer (01:00:38):\n... and stuff like that. Right, grout color. We don't want to have to throw it all away every time something changes. So there's a time and a place where Figma is amazing and feels good and it's like, oh, now it's beautiful. Now, it's amazing. But in a shaping session, you can't collaborate on something so high fidelity. So we need also some ways to collaborate, and this is where you see these techniques in the book, like breadboarding and fat marker sketching. These are tools to help us express an idea very, very clearly in detail. We're going to hit this button and from this button, go to here. This calculation runs, then we get this answer, and then we have this choice to go here or here. That's the thing that we need to be seeing and that's the level of detail where we can move fast together but still see something real as more this breadboarding level.",
+      "zh": "Ryan Singer (01:00:38)：\n……诸如此类。对，填缝剂颜色。我们不希望每次有点变动就得把整套东西全部推翻。所以 Figma 有它大放异彩、用起来很爽的时机和场合，你会觉得\"哦，现在它漂亮了，现在太棒了\"。但在 shaping 会议上，你没法围绕一个这么高保真的东西协作。所以我们还需要一些别的协作方式，这就是书里那些技巧的用武之地，比如 breadboarding（面包板法）和粗马克笔草图（fat marker sketching）。它们是帮我们把一个想法表达得非常非常清楚、清楚到细节的工具：我们点这个按钮，从这个按钮跳到这儿，跑这个计算，得到这个结果，然后我们可以选择去这儿或者去那儿。这才是我们需要看到的东西，也正是能让我们既快速推进、又能看到真实东西的那个细节层级——更接近 breadboarding 这一层。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:01:33):\nFat marker session is very evocative of what this whole session is about, is very high level sketches. That's a great term.",
+      "zh": "Lenny Rachitsky (01:01:33)：\n\"粗马克笔\"这个说法特别传神，一下就说清了这类会议是干什么的：非常高层次的草图。这个词起得真好。"
+    },
+    {
+      "en": "Ryan Singer (01:01:41):\nThe danger there that I often see is that what we don't want is to say, \"Oh, Figma isn't the right thing at this level. So instead, we're going to do fat marker sketches,\" and what you get is the equivalent of a blurry Figma. Do you know what I mean? Just less detailed. What we need from a fat marker sketch for it to be valuable to us as builders is it has to really communicate the idea. When I look at that, I'm like, \"Oh, now I get it?\" And if it's more this general wire frame of dashboard goes here and there's going to be four reports, and it's like I still don't know what to build, right?",
+      "zh": "Ryan Singer (01:01:41)：\n我常看到的一个陷阱是：我们不希望有人说\"哦，Figma 在这个阶段不合适，那我们改用粗马克笔草图吧\"，结果画出来的东西相当于一张模糊版的 Figma。你懂我意思吗？只是细节少了而已。一张粗马克笔草图要对我们这些真正动手做的人有价值，它必须真的把想法传达清楚。我看一眼就能说：\"哦，这下我明白了。\"而如果它只是那种笼统的线框图——仪表盘放这儿，那儿会有四个报表——那我还是不知道要做什么，对吧？"
+    },
+    {
+      "en": "Lenny Rachitsky (01:01:41):\nMm-hmm.",
+      "zh": "Lenny Rachitsky (01:01:41)：\n嗯嗯。"
+    },
+    {
+      "en": "Ryan Singer (01:02:23):\nSo if it's not telling me what to build, so maybe this is a way to come back to your question about what's the output of the shaping session, it's like it's shaped if we can give this to a technical person and they say, \"Yeah, I know what to go build now.\"",
+      "zh": "Ryan Singer (01:02:23)：\n所以如果它没告诉我该做什么……也许这正好可以回到你之前那个问题：shaping 会议的产出是什么？标准就是：如果我们把它交给一个技术人员，他说\"行，我知道现在该去做什么了\"，那它就算 shape 好了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:02:37):\nI'm very happy with our overview of the process. I think we've done a really good job giving people the gist. And obviously, if they want to actually implement it, they can get the book and dive in or work with you, which we'll point people to. Say someone's like, \"This is awesome. I want to do this.\" What would you say is a good first step for a team that's currently... let's say, they're in startup land, and they're just shipping every two weeks, maybe every week? So maybe for that bucket of folks and then also for a larger company, I don't know, Agile Scrum SAFe, and they're just like, \"Oh, let's try something different.\"",
+      "zh": "Lenny Rachitsky (01:02:37)：\n我对我们这番流程概览很满意，我觉得我们已经把要点讲得很清楚了。当然，如果他们真想落地，可以去买书深入读，或者找你合作，这些我们会给听众指路。假设有人说：\"太棒了，我想这么干。\"你觉得对一个团队来说，好的第一步是什么？比如他们身处创业圈，每两周、甚至每周就发一次版。先说这一类人，然后再说说更大的公司，我不知道，用 Agile、Scrum、SAFe 的那种，他们说：\"哦，我们试点不一样的吧。\""
+    },
+    {
+      "en": "Ryan Singer (01:03:07):\nSometimes dev teams, they like the idea of not having the Scrum ritual, so they want to take in the six weeks, but unless the engineering and product come together to figure out how to collaboratively shape, like we talked about before, that time box isn't going to go well. So I-",
+      "zh": "Ryan Singer (01:03:07)：\n有时候开发团队喜欢\"不用搞 Scrum 那套仪式\"这个点子，所以他们想接受六周周期。但除非工程和产品坐到一起，弄清楚怎么像我们前面说的那样协作式地 shape，否则那个时间盒不会顺利。所以我——"
+    },
+    {
+      "en": "Lenny Rachitsky (01:03:28):\nThey think they're going to not have to do standups, but now it's a day of hard thinking.",
+      "zh": "Lenny Rachitsky (01:03:28)：\n他们以为终于不用开每日站会了，结果换来的是一整天的硬核思考。"
+    },
+    {
+      "en": "Ryan Singer (01:03:33):\nWell, it turns into even more meetings, because we don't know what to do.",
+      "zh": "Ryan Singer (01:03:33)：\n呃，结果是会更多了，因为我们不知道该干什么。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:03:39):\nAnd the more meetings is just that shaping session specifically. Right?",
+      "zh": "Lenny Rachitsky (01:03:39)：\n而多出来的会，就是特指那个 shaping 会议，对吧？"
+    },
+    {
+      "en": "Ryan Singer (01:03:44):\nNo, what I mean is that if we didn't-",
+      "zh": "Ryan Singer (01:03:44)：\n不是，我的意思是，如果我们没有——"
+    },
+    {
+      "en": "Lenny Rachitsky (01:03:45):\nOh, right. I [inaudible 01:03:46] right.",
+      "zh": "Lenny Rachitsky (01:03:45)：\n哦，对。我〔听不清 01:03:46〕，对。"
+    },
+    {
+      "en": "Ryan Singer (01:03:46):\nIf we only adopted the six-week cycle and said we're going to figure it out and we didn't adopt the shaping, then we just don't know what to do. And then we reached the end, and we're basically scrambling to shape it as we go. And then we run out of time, and then we feel like this wasn't... It was nice to get a break from the Scrum rituals, but we can't say that we are knocking the champagne bottle on the boat because we're celebrating the launch or whatever, again and again. Right?",
+      "zh": "Ryan Singer (01:03:46)：\n如果我们只采用了六周周期，说\"我们边做边想清楚\"，却没有采用 shaping，那我们就根本不知道该干什么。然后到了周期末尾，基本上就是一边做一边手忙脚乱地临时 shape。接着时间用光了，我们就觉得这事儿……能从 Scrum 那套仪式里喘口气是挺好，但我们没法说自己在一次又一次地拿香槟酒瓶砸船头庆祝下水、庆祝发布之类的。对吧？"
+    },
+    {
+      "en": "Lenny Rachitsky (01:04:13):\nThat's a good, actually, time to maybe talk about there's obviously the spring kickoff in Scrum. What's main difference for people, because they may be thinking, \"Oh, this is just like a spring kickoff.\" That's-",
+      "zh": "Lenny Rachitsky (01:04:13)：\n这其实是个好时机，来聊聊 Scrum 里显然也有 sprint kickoff（冲刺启动会）。对大家来说主要区别在哪儿？因为他们可能会想：\"哦，这不就跟 sprint kickoff 一样嘛。\"那可是——"
+    },
+    {
+      "en": "Ryan Singer (01:04:22):\nOh, that's a good one.",
+      "zh": "Ryan Singer (01:04:22)：\n哦，这个问题问得好。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:04:23):\n... big deal.",
+      "zh": "Lenny Rachitsky (01:04:23)：\n……一件大事。"
+    },
+    {
+      "en": "Ryan Singer (01:04:24):\nThat's a good one. So what you often see in a Scrum team is that there's somebody who creates these tickets of these are the things that are going to happen inside of the sprint. Really, in my opinion, too many cases, it's not the person who's doing the building who's creating those tickets.",
+      "zh": "Ryan Singer (01:04:24)：\n这问题问得好。你在 Scrum 团队里经常看到的是：有个人负责建一堆 ticket，写明这个 sprint 里要做哪些事。而在我看来，太多情况下，建这些 ticket 的人并不是真正动手做东西的人。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:04:45):\nSo your product owner.",
+      "zh": "Lenny Rachitsky (01:04:45)：\n也就是你们的 product owner（产品负责人）。"
+    },
+    {
+      "en": "Ryan Singer (01:04:46):\nSo there's a big, big gap there. We could talk a lot about that, but there's gaps in context. The person who's writing the ticket doesn't actually understand the work that's involved. You know what I mean? So there are so many unknowns and time bombs waiting in those tickets that sound reasonable, but they weren't really created by the person who understands the work that needs to happen. So the key difference is two things. So in Scrum, you have a person who's not the builders making tickets, and this is what in the cruel picture is the paper shredder. In the shape-up world, you have a single idea that was shaped. This is the thing we shaped with the two months in the agenda view and da da. Go make your own tasks, because you're the professionals. Do you know what I mean? So the contractors, if you're building a house, they have to know the plans, but you don't have to tell them, \"Now take the hammer and go over here.\"",
+      "zh": "Ryan Singer (01:04:46):\n所以这中间有一道很大很大的鸿沟。这个话题可以聊很多，但核心是上下文断层：写 ticket 的人其实并不理解这项工作到底涉及什么。你懂我意思吧？所以那些看起来合情合理的 ticket 里，埋着大量未知数和定时炸弹，因为它们并不是由真正理解这项工作该怎么做的人写出来的。关键区别有两点。在 Scrum 里，创建 ticket 的人不是动手实现的人——在那张残酷的示意图里，这就是那台碎纸机。而在 Shape Up 的世界里，你拿到的是一个已经塑形好的想法：就是我们在议程视图上花了两个月塑形出来的那个东西，等等等等。然后你们自己去拆任务吧，因为你们才是专业人士。你懂我意思吧？就像盖房子，承包商必须看懂图纸，但你不需要告诉他们\"现在拿起锤子，走到这边来\"。"
+    },
+    {
+      "en": "(01:05:52):\nThat's their, right? So in a shape-up world, a kickoff is, here's the well-shaped idea, and now this time box starts. At Basecamp, it was really, really loose because they are just stocked with senior people. They have so many very senior engineers and all the designers are coding. They're very technical, really, really skilled people. What I found is helpful when the team is a little bit more mixed, if they're not all super senior, is a simple exercise of at kickoff, take whatever was shaped and just draw a grid with nine boxes, and give me nine boxes of the nine major chunks that you think have to get implemented from an implementation standpoint. So translate this into nine major scopes of implementation that need to somehow happen over the time box. So really, really useful exercise to kick things off, and we have a lot of teams doing that now.",
+      "zh": "(01:05:52):\n那是他们自己的事，对吧？所以在 Shape Up 的世界里，kickoff 就是：这是塑形好的想法，现在时间盒开始计时。在 Basecamp，这一步非常非常松散，因为他们全是资深人员。他们有非常多极其资深的工程师，而且所有设计师都会写代码。他们技术很强，是非常非常有能力的人。我发现，当团队的构成更混杂一些、不全是超级资深的人时，有个简单的练习很有帮助：在 kickoff 时，把塑形出来的东西拿过来，画一个九宫格，给我九个格子，代表从实现角度看你认为必须完成的九大块工作。也就是把它翻译成九个大的实现范围（scope），这些范围要在这个时间盒内以某种方式完成。这是个非常非常有用的启动练习，现在很多团队都在这么做。"
+    },
+    {
+      "en": "(01:06:52):\nIf you take six weeks, that's 30 business days. You divide that by nine, it's four days per box. So you're going to get a lot of clarity from a quick exercise. And again, this is done by the builders. This is a really also good exercise for them to notice like, \"Oh, wait a minute, we think there's too much scope here. Even though it seemed reasonable, when we put it into nine boxes, it's like, I don't think we can do this all.\" Or it's also a good moment where somebody who's more junior might describe their implementation approach, and then someone who's senior can review that and say, \"Actually, we've done that before, and we'll run into this trouble if we don't use this other thing.\" So those really nice coaching moments can happen.",
+      "zh": "(01:06:52):\n如果按六周算，那就是 30 个工作日。除以九，每个格子四天。所以这么一个快速练习就能带来大量清晰度。再强调一次，这是由动手实现的人来做的。这对他们也是个很好的练习，能让他们意识到：\"哦等等，我们觉得这里范围太大了。虽然一开始看着挺合理，但拆成九个格子之后，我觉得我们做不完。\"或者这也是个好时机：某个偏初级的人可以讲讲自己的实现思路，然后资深的人来审一下，说：\"其实我们以前做过这个，如果不用另一种方案，我们会踩到这个坑。\"于是就有了非常好的辅导时刻。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:07:39):\nIf you were to try this approach and have a shaping session, this is a sign you're heading in a good direction, is if the output, the team that's building it can come up with nine... Does it have to be nine? Is six cool, 10 cool?",
+      "zh": "Lenny Rachitsky (01:07:39):\n如果你要试这套方法、开一次 shaping session，判断方向对不对的一个信号，就是产出——负责实现的团队能拆出九个……必须是九个吗？六个行不行，十个行不行？"
+    },
+    {
+      "en": "Ryan Singer (01:07:55):\nWhat I found is if it's more than 10, then you just get into ticket land of, here's a million things I have to do. You know what I mean? If you have 100 things, that doesn't tell me anything. But if it has to be nine or less.",
+      "zh": "Ryan Singer (01:07:55):\n我发现，一旦超过十个，你就又掉回 ticket 的世界了：这儿有一百万件事我得干。你懂我意思吧？如果你列了一百件事，那对我毫无信息量。所以得是九个或更少。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:08:10):\nNine or less. Okay. Okay, cool.",
+      "zh": "Lenny Rachitsky (01:08:10):\n九个或更少。好，明白了，不错。"
+    },
+    {
+      "en": "Ryan Singer (01:08:13):\nI actually think... I'm speculating here, but the UX designers in your audience will know about this rule of seven, plus or minus two. It's this cognitive science principle that was found about how many things someone can hold in their head at once. So this nine is the upper limit of seven plus or minus two, and it basically... It's like, do we actually have a picture of what it means to build this that we can also hold in our heads? Can we see the whole castle?",
+      "zh": "Ryan Singer (01:08:13):\n我其实觉得……这里我是在推测，但你听众里的 UX 设计师应该知道\"七加减二\"这条法则。这是认知科学里关于一个人同时能在脑子里装多少件事的发现。所以九就是\"七加减二\"的上限。它本质上是在问：我们对\"把这个东西做出来意味着什么\"是否真的有一幅能装进脑子的图景？我们能看见整座城堡吗？"
+    },
+    {
+      "en": "Lenny Rachitsky (01:08:41):\nSo what I'm hearing is if you're on a, say, Agile Scrum team today, if you want to start trying this out, it's schedule a shaping session, assume it's six weeks to start, try to come into it with a framing of here's the problem we're trying to solve. Is that a good way of thinking about it, like the problem we're trying to solve?",
+      "zh": "Lenny Rachitsky (01:08:41):\n所以我听到的是，如果你现在在一个敏捷 Scrum 团队里，想开始试试这套做法，那就是：安排一次 shaping session，先假定周期是六周，进去的时候带着一个框架——这是我们要解决的问题。这么理解对吗，就是\"我们要解决的问题\"？"
+    },
+    {
+      "en": "Ryan Singer (01:08:59):\nYeah, for sure. The question is what problem are we trying to solve, because the shaping work is more what are our options for the solution? And if the problem is too fuzzy and big, if the problem is just calendar, then the shaping is going to be this ever-expanding, never-ending thing, and we're not going to be able to get anywhere.",
+      "zh": "Ryan Singer (01:08:59):\n对，当然。问题在于我们要解决的是什么问题，因为塑形的工作更多是在探索解决方案有哪些选项。如果问题太模糊、太大，比如问题就只是\"日历\"，那塑形就会变成一件不断膨胀、永无止境的事，我们哪儿也去不了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:09:16):\nYeah. Okay. So you spend three hours, maybe six hours in the first session. Would you recommend try to keep it to this many hours when you're first trying it up?",
+      "zh": "Lenny Rachitsky (01:09:16):\n嗯，好。所以你第一次会花三小时，也许六小时。刚开始尝试的时候，你会建议把它控制在这个时长以内吗？"
+    },
+    {
+      "en": "Ryan Singer (01:09:26):\nNo, I wouldn't do that. I think the key thing is actually if you get to the point where you're trying to hold a shaping session and you manage to get product and engineering into the same room to do it, you are far along. You're doing great if you're at that point. Oh, so much of the challenge is getting to the point of aligning between product and engineering that we cannot have projects that are dragging and dragging and dragging. We can't keep ending in a place where this is the end of a sprint or the end of a cycle and we still can't see the end of it, or we have to make so many cuts and compromises at the last minute that it's not the quality of... or it's not really matching what it was supposed to be in the first place. When those problems are happening or... Also by the way, this is surfacing at the exact level.",
+      "zh": "Ryan Singer (01:09:26):\n不，我不会那么做。我觉得关键在于：如果你已经走到了要开一次 shaping session、并且成功把产品和工程拉到同一个房间里来做这件事的地步，那你已经走得很远了。到了这一步，你已经做得很棒了。噢，太多挑战其实在于走到产品与工程对齐的那一步——我们不能再让项目一拖再拖再拖。我们不能总是走到这种境地：一个 sprint 结束了、一个 cycle 结束了，我们还是看不到头；或者不得不在最后一刻做大量删减和妥协，结果质量达不到……或者根本不是当初设想的那个东西。当这些问题出现的时候，或者……顺便说一句，这个问题恰恰会在那个层级上暴露出来。"
+    },
+    {
+      "en": "(01:10:22):\nImagine, you're the CPO, you're the CTO, and you are supposed to be answering to, \"How's that work going?\"",
+      "zh": "(01:10:22):\n想象一下，你是 CPO，你是 CTO，你得回答这个问题：\"那项工作进展怎么样了？\""
+    },
+    {
+      "en": "(01:10:30):\nAnd it's like, \"Well, actually, we're working on it. I can just think of a couple of times when I needed to go to Jason, and he expected me to be making progress on something and I had gotten nowhere on it. And that feeling when you are with top leadership in the room and you don't have a good answer for where you are on something is like... Oh, it's brutal, right? And then from the CEO's perspective, it's like, \"Where's the movement? We're running a business here. Really, nothing is shipping still?\"",
+      "zh": "(01:10:30):\n然后你说：\"呃，其实我们正在做。\"我马上就能想起几次我得去找 Jason 的情形，他以为我在某件事上应该有进展了，而我根本没推进。当你和最高层同处一室，却对某件事的进展给不出一个好答案时，那种感觉……噢，太难受了，对吧？而从 CEO 的角度看，就是：\"进展在哪儿？我们这是在经营一家公司啊。真的，还是什么都没上线？\""
+    },
+    {
+      "en": "(01:11:03):\nThis can't just keep happening. So there's some recognition somewhere either at the higher levels or within the team of, we don't want to keep dragging, we don't want to keep being lost in the weeds, and then this can be the activation energy. You gather the power to be like, \"Okay, we actually want to try something different.\"",
+      "zh": "(01:11:03):\n这种事不能一直发生下去。于是在某个地方——要么在更高的层级，要么在团队内部——会出现一种共识：我们不想再拖下去了，我们不想再陷在细节泥潭里。这就可以成为活化能。你积聚起力量，说：\"好吧，我们确实想试点不一样的东西。\""
+    },
+    {
+      "en": "(01:11:26):\nAnd in that case, what I would say is what usually works best is, okay, we're going to try a pilot project, and what we want to do is, as you said, choose a problem that's important enough to all of us that we think it's meaningful, it's going to be worth trying to do well. And it doesn't have to be six weeks. It could be something that is a little bit smaller, maybe you feel comfortable taking on three week thing for the first time. What's important is just matching these things together.",
+      "zh": "(01:11:26):\n这种情况下，我会说通常最有效的做法是：好，我们来做一个试点项目。我们要做的，正如你说的，是挑一个对我们所有人都足够重要的问题，重要到我们觉得它有意义、值得好好做成。而且不一定非得六周。可以是稍微小一点的东西，也许第一次你觉得做个三周的事情比较踏实。重要的是把这几件事匹配起来。"
+    },
+    {
+      "en": "(01:11:55):\nHere's a problem that we actually care about. It's timely, something that we would like to be shipped soon. It's not so small that we're not going to actually learn this new muscle, and it's big enough that it's going to feel like we really achieved something. So maybe that's going to be four weeks, maybe it's going to be six, maybe it's three, I don't know. And then getting to a place where we wrestle a bit with the problem to get the problem narrowed down. We get into our shaping session, and then we do our best. Do you know what I mean? And usually, what happens too is if we have an engineering team that's going to become free to do this work for those X number of weeks, that's the upper limit on how long we can spend to shape, and that's another real life thing, is sometimes we talk about if...",
+      "zh": "(01:11:55):\n这是一个我们真正在意的问题。它有时效性，是我们希望尽快上线的东西。它不能小到让我们练不出这块新肌肉，又要大到让我们觉得确实做成了点什么。所以也许是四周，也许六周，也许三周，我不知道。然后进入这样一个状态：我们先跟这个问题较一会儿劲，把它收窄。接着开 shaping session，尽我们所能去做。你懂我意思吧？而且通常还有一件事：如果有一个工程团队将在接下来的 X 周里腾出手来做这项工作，那这 X 周就是我们能花在塑形上的时间上限。这是另一个很现实的约束，有时候我们会讨论，如果……"
+    },
+    {
+      "en": "(01:12:51):\nOn the one hand there's this universe of never ending documents back and forth to get feedback and comments, and then on the other hand there's like the team is going to be available. We're trying to actually do this, so actually, we've got a week to shape because engineering needs to kick off next week. Do you know what I mean? That's a little bit more the real scenario when you're actually in this aligned world of we want to ship something now.",
+      "zh": "(01:12:51):\n一方面，存在这么一个世界：文档来回传，永远没完没了地征求反馈和评论；另一方面则是：团队就要有空档了，我们是真想把这事儿做出来，所以实际上我们只有一周时间来塑形，因为工程下周就得 kickoff。你懂我意思吧？当你真的处在\"我们现在就想把东西发出去\"这种对齐状态里时，后者才是更接近现实的场景。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:13:16):\nYeah, real life constraints. That's a really helpful way of telling you how much time you have to do this. For people that are just like, \"I don't know, any friends that are using this. It's like weird, this way of working. It's not a thing I hear about all the time.\" What can you say to them to help them be like, \"Okay, I should actually give this a try. Here's how many people are using it. Here's impact that you've seen.\" Anything you can share that would help them get over that hump?",
+      "zh": "Lenny Rachitsky (01:13:16):\n对，现实中的约束。这是个很有用的办法，能告诉你到底有多少时间来做这件事。有些人会说：\"我不知道啊，我身边没有朋友在用这套方法。这种工作方式挺奇怪的，我也不是经常听说。\"你能对他们说点什么，让他们觉得\"好吧，我确实该试试这个。这是有多少人在用，这是我见过的效果\"？有什么可以分享的，能帮他们跨过这道坎？"
+    },
+    {
+      "en": "Ryan Singer (01:13:40):\nI would say wait until it hurts more. If the unfamiliarity is the big problem with it, then maybe the things are fine. Because it's not like this is the only way. It's more like, changing is really hard, and if there's a good reason to do it and it's like, look, we've done it the old way. We've tried different experiments. We've even already churned through a new head of product, or we've got a different CTO in and we're still having the same problems, then there comes a point where it's like, I know that this is uncomfortable, and I don't know somebody who's done it, but I think we need to try something different because we can't continue this way.",
+      "zh": "Ryan Singer (01:13:40):\n我会说，等到痛得更厉害的时候再说。如果最大的问题只是\"不熟悉\"，那可能现状其实还行。因为这并不是唯一的做事方式。更准确地说，改变本身很难，只有当有充分理由时才值得去做——比如你看，老办法我们试过了，各种实验也做过了，甚至已经换过一任产品负责人，或者换了个新的 CTO，结果还是同样的问题。到了某个节点你就会想：我知道这么做不舒服，我也不认识谁真这么干过，但我觉得我们得试点不一样的东西了，因为再这样下去不行。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:14:30):\nThat is a great answer. Following that same thread, just what are signs that it's time to try something? What sort of pain do you often see that's like, okay, you shouldn't look into this seriously?",
+      "zh": "Lenny Rachitsky (01:14:30):\n这个回答很好。顺着这条线再问一句：有哪些迹象说明该尝试点新东西了？你经常看到的是什么样的痛点，让人觉得\"好吧，你真该认真研究一下这个\"？"
+    },
+    {
+      "en": "Ryan Singer (01:14:44):\nThere are pains all along the journey. So I think the place where it's most obvious is at the end of the line when we thought we were going to be done and this thing is just dragging and dragging and dragging. The teams, we're not shipping things. We're running in place. We keep going in circles on this like we don't see the end. Of course, that's the culmination, but there's also a lot of pain points along the way.",
+      "zh": "Ryan Singer (01:14:44):\n整条链路上到处都有痛点。我觉得最明显的地方是在末端：我们本以为该做完了，结果这东西还在拖、拖、拖。团队交付不出东西，原地打转，在同一件事上反复兜圈子，看不到尽头。当然，那是所有问题积累到最后的结果，但沿途也有很多痛点。"
+    },
+    {
+      "en": "(01:15:11):\nSo if we go all the way upstream, if we go to the source of a project, sales talk to a customer... You know what I mean? Or sales talk to a lead, and they have this idea of this thing we need to build, or the CEO had this idea in the shower the other day, or the product team did a whole bunch of research and they have a big case for why this is the thing that's important to build next. Whatever it is, there's a source from the business perspective of this is the thing we should do next.",
+      "zh": "(01:15:11):\n如果我们一路往上游走，走到一个项目的源头：销售跟某个客户聊了聊……你懂我意思吧？或者销售跟一个潜在客户聊了聊，于是有了\"我们需要做这个东西\"的想法；或者 CEO 前几天洗澡时冒出一个点子；或者产品团队做了一大堆调研，拿出充分的论证说明为什么这是接下来最该做的东西。不管来源是什么，从业务视角总有一个源头在说：这是我们下一步该做的事。"
+    },
+    {
+      "en": "(01:15:44):\nIf we just say dashboard and we don't negotiate what that means, if we just say calendar and we don't negotiate what that actually is, then what do we experience? This fuzzy thing where it's really hard to get to a conclusive answer about, yeah, that's what we need to go do. It's like the ever expanding blob. So if you've felt that before, that's already a first pain. And then of course, where does it go from there? So we say calendar, so we don't know what it means, but we say calendar, so now we give it to product and we've either got a whole bunch of Figma files or we have the PRD with a million requirements about what a great calendar is. Of course, I don't want to be cruel to the people who are putting their hearts into that work, because the Figma file is beautiful. It's just coming a little early. And the PRD is full of a lot of true things that are probably really important for decision-making in the project, but the way that it's packaged at that moment isn't something that gets absorbed. You write this document and I'm sorry, who actually reads it? You know what I mean? I know it's painful, but it's like that. And then even when we try to read it, because it wasn't shaped and we didn't get down to it's this, it's that, it's that, and that's how it works, it's hard to walk away from reading that and have anything that's in your head as, this is what we're going to go build. It's like a million puzzle pieces that you're going to have to solve. So what we see is either there's the Figma file and then there's the pushback from engineers. There's the PRD, but then it's like, okay, but we still don't actually know what to build.",
+      "zh": "(01:15:44):\n如果我们只是说\"仪表盘\"，却不去谈清楚它到底指什么；只是说\"日历\"，却不去谈清楚它究竟是什么，那我们会经历什么？就是一团模糊的东西，很难得出一个确定的结论说\"对，这就是我们要去做的\"。它像一团不断膨胀的黏糊糊的东西。如果你以前有过这种感觉，那这就是第一个痛点。然后呢，接下来会走向哪里？我们说了\"日历\"，虽然不知道它意味着什么，但我们说了\"日历\"，于是把它交给产品，接着要么拿到一大堆 Figma 文件，要么拿到一份 PRD，里面写着一百万条需求，描述一个伟大的日历应该是什么样。当然，我不想对那些倾注心血做这些工作的人太苛刻，因为那份 Figma 文件确实很漂亮，只是来得早了一点。而那份 PRD 里也确实有很多真实的内容，对这个项目里的决策 probably 很重要，但它在那个时间点被打包出来的形式，不是能被消化吸收的东西。你写了这份文档，可抱歉，到底谁会真的去读它？你懂我意思吧？我知道这很扎心，但事实就是这样。而且就算我们试着去读，因为它没有被 shape 过，我们没有把它收敛到\"是这个、是那个、是那个，它就是这么运作的\"，读完之后你很难带走一个清晰的念头：\"这就是我们要去做的东西。\"它更像是一百万块拼图，等着你去拼。所以我们看到的要么是：有一份 Figma 文件，然后是工程师的反弹；要么是：有一份 PRD，但结果是\"好吧，我们还是不知道到底要做什么\"。"
+    },
+    {
+      "en": "(01:17:40):\nThere's all those things where, instead of moving forward, there's more and more questions, more and more pushback, more and more going back to the drawing board. So that's another big indicator that something is going wrong. And then when we're in the building and we thought we knew what we agreed to, we thought we all said, \"Yeah, this is what we want to go make,\" and it's just more and more questions coming out. More and more unexpected complexity, things that we didn't anticipate, and it just doesn't feel like we're getting warmer and coming closer. It just feels like it's getting harder and harder. Those are all the signs that whatever process you use, that there's a lack of clear shaping and there's a lack of clear framing because there's a lack of clarity around what it is that we're doing.",
+      "zh": "(01:17:40):\n所有这些情况都是：事情没有往前走，反而问题越来越多、反对越来越多、推倒重来越来越多。这是另一个重要信号，说明有什么地方出问题了。再往后，进入开发阶段，我们本以为已经知道大家 agreed 的是什么，本以为所有人都说过\"对，这就是我们想做的东西\"，结果冒出来的问题越来越多，意料之外的复杂度越来越多，全是我们没预料到的事，而且完全感觉不到\"越来越接近了\"，只觉得越来越难。这些都是信号，说明不管你用的是什么流程，都缺少清晰的 shaping，也缺少清晰的 framing，因为对于\"我们到底在做什么\"这件事本身就缺乏清晰度。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:18:26):\nBefore we started recording, you made this interesting point that there's always talk of feature factories and that rarely are they actually efficient factories. They don't actually work. Talk about that.",
+      "zh": "Lenny Rachitsky (01:18:26):\n开始录制之前，你提到一个很有意思的观点：大家总在说\"功能工厂\"（feature factory），但它们很少真的是高效的工厂，其实根本运转不起来。展开讲讲这个。"
+    },
+    {
+      "en": "Ryan Singer (01:18:38):\nYeah. Well, I understand what the feature factory critique is supposed to be. It's actually to the framing point of we're not negotiating the value and the outcome we're trying to get from something. We're just taking it and building it. And then of course, in the end, according to the feature factory critique, we just built it because somebody said we should build it, and then people didn't use it and didn't value it, and the product is just getting bloated. The thing is that, I would say if you have a feature factory, meaning you're continually cranking out features, you're probably quite healthy. All you need to do is feed a different input to the beginning of the factory.",
+      "zh": "Ryan Singer (01:18:38):\n嗯。我理解\"功能工厂\"这个批评本来想说什么。它其实指向的是 framing 的问题：我们没有去谈清楚一件事的价值和我们想从中得到的结果，只是接过来就做。然后当然，按照\"功能工厂\"这套批评的说法，最后我们做出来只是因为有人说要做，结果没人用、没人觉得有价值，产品越来越臃肿。但我想说的是，如果你真有一个\"功能工厂\"，也就是说你能持续不断地把功能生产出来，那你其实相当健康。你要做的只是在工厂的入口换一种输入。"
+    },
+    {
+      "en": "(01:19:18):\nWhat most teams are struggling with is that they don't have predictable repeatable shipping of things. At least from my experience, the bigger really widespread struggle is, stuff isn't moving, it's dragging. I can't see the end. I'm losing my... I'm feeling burned out. You know what I mean? It's not exciting to work on this anymore, all that a thing.",
+      "zh": "(01:19:18):\n大多数团队真正挣扎的地方在于，他们没有可预测、可重复的交付能力。至少从我的经验看，更普遍、更广泛的困境是：东西推不动，一直在拖，我看不到尽头，我快要……我感觉自己要烧干了。你懂我意思吧？做这件事已经不再让人兴奋了，诸如此类。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:19:41):\nMaybe last question here is what's the sweet spot stage for a company to start using Shape Up? You basically worked in this way from the very beginning when it was just three people. What do you find... Should startups that are just starting out start working in this way, or do you find it's more useful later on?",
+      "zh": "Lenny Rachitsky (01:19:41):\n可能最后一个问题：公司在什么阶段开始用 Shape Up 最合适？你们基本上是从只有三个人的时候就一开始就这么干的。你怎么看——刚起步的创业公司就该用这种方式工作，还是你觉得它在后期更有用？"
+    },
+    {
+      "en": "Ryan Singer (01:19:58):\nWe didn't formalize it until we had to, and there was a long time where there wasn't a fixed length for projects. There was just an understanding of the urgency and a feeling of what too long felt like. And it didn't actually click into, oh, this is a cycle length and this is six weeks, and then we pause, and this is who comes together to make the decision of what's the next project, and here's who is mainly doing the shape. You know what I mean? All that stuff didn't get solved until we had reached a certain size. Usually, the main tipping point if we start from smaller to big is there's a phase when the founders are still involved in everything, and so it doesn't matter what your process is, it's going to be fine.",
+      "zh": "Ryan Singer (01:19:58):\n我们是到了不得不做的时候才把它正式化的。有很长一段时间，项目并没有固定时长，只有对紧迫程度的共识，以及一种\"多久算太久\"的感觉。它并不是一开始就明确成\"哦，这是一个周期的长度，是六周，然后我们暂停一下，这些人聚到一起决定下一个项目做什么，主要由这个人来做 shape\"。你懂我意思吧？所有这些东西，都是等我们长到一定规模之后才解决的。通常，从小到大的主要临界点是：有一个阶段创始人还参与所有事情，那时候你的流程是什么根本不重要，反正都能跑得通。"
+    },
+    {
+      "en": "(01:20:40):\nBut then you start to hire the first other people and then for the first time you try to delegate some of those things and the founders try to be less involved, and that's often where a lot of these problems start to appear. And the founders start to ask themselves like, \"We used to be fast, and now we hired people because we needed to scale, but now we're slow. So how do we be fast again? Because we know what-",
+      "zh": "(01:20:40):\n但接着你开始招进第一批其他人，第一次试着把这些事情交出去，创始人试着少介入一些，很多问题往往就是从这里开始出现的。创始人开始问自己：\"我们以前很快，现在为了扩张招了人，结果反而慢了。那我们怎么才能重新快起来？因为我们知道什么——\""
+    },
+    {
+      "en": "Ryan Singer (01:21:00):\n... well. So like, \"How will we be fast again?\" Because we know what it's like. If we just got back in there as founders and got our hands dirty, like we could make this go. But how do I get the people that we've brought in to make these trade-offs and make these decisions and how do I get the work to flow again? So that's something that we definitely see there. So that's a really good moment. I'm onboarding new people. I don't know what to tell them how to work. I don't want to introduce a bunch of scrum rituals. Just winging it on Kanban isn't working, because they don't have enough clarity around what to go after. So I have to babysit them all the time. You know what I mean? Like these kinds of things.",
+      "zh": "Ryan Singer (01:21:00):\n……才知道什么叫做好。所以就是\"我们怎么才能重新快起来？\"因为我们体验过那种状态。如果我们这些创始人重新下场、亲自动手，我们是能让它跑起来的。但我怎么让新招进来的这些人去做这些取舍、做这些决策？我怎么让工作重新流动起来？这种情况我们确实经常看到。所以那是一个很好的时机：我在给新人做 onboarding，却不知道该告诉他们该怎么工作；我不想引入一堆 Scrum 仪式；纯靠 Kanban 临场发挥也不行，因为他们对\"该往哪儿使劲\"缺乏足够的清晰度，所以我得时时刻刻盯着他们。你懂我意思吧？就是这类事情。"
+    },
+    {
+      "en": "(01:21:40):\nThere is another extreme, which is I... We've already gone past that. We've been scrum or whatever for years. The company has been growing, like revenue is coming in, like sales is doing their job, like things are running. But man, nothing is getting out the door. And we're years in and we have an entrenched development. We have like an entrenched engineering team, which is a wall away from an entrenched product team and everybody's apart. And this thing is like, we're like stuck.",
+      "zh": "(01:21:40)：\n还有另一个极端，就是我……我们已经过了那个阶段。我们搞 Scrum 或者别的什么方法已经好多年了。公司一直在成长，营收在进来，销售也在干他们的活儿，一切都在运转。可是天哪，什么都交付不出去。都干了好几年了，我们有一支根深蒂固的开发团队，一支根深蒂固的工程团队，隔着一堵墙又是一支根深蒂固的产品团队，所有人都各自为政。整个状态就是——我们卡住了。"
+    },
+    {
+      "en": "(01:22:19):\nAnd that is more where there's going to be some tensions that are starting to appear at the executive level. There's going to be some finger pointing. There's going to be some like, \"Why isn't this moving? Why isn't this happening? How can we be spending so much money in all these engineers and we don't have anything to show for it?\" And that's a point where there can be kind of a... Some hard conversations need to start happening about, \"How do we actually start to negotiate around how we spend time?\" And we can't just have endless refactorings and infrastructure projects, but we need to be actually building things that we can sell again.",
+      "zh": "(01:22:19)：\n到了这一步，高管层面就会开始出现一些张力。会有人互相指责，会有人说：\"为什么推不动？为什么没进展？我们在这么多工程师身上花了这么多钱，怎么什么都拿不出来？\"这时候就需要开始一些艰难的对话了：\"我们到底该怎么重新协商时间的分配？\"我们不能没完没了地做重构和基础设施项目，我们得真正做出能再次拿去卖的东西。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:22:54):\nWhat an idea.",
+      "zh": "Lenny Rachitsky (01:22:54)：\n真是个好主意。"
+    },
+    {
+      "en": "Ryan Singer (01:22:56):\nYeah. You know? But it can... There are a lot of engineering orgs that have been standing around for a while and it's all refactoring all day and tech debt and stuff like that. And there's reasons why all those things got there, but there comes a point where we have to figure out how to cut through it and make some hard choices so that we can carve out time to build the stuff that's actually going to be needle moving again and not just sustaining us where we are to run in place.",
+      "zh": "Ryan Singer (01:22:56)：\n是啊，你懂吧？但确实……有很多工程组织已经存在很久了，整天就是重构、技术债之类的。这些东西之所以堆积起来都有各自的原因，但总有一个时刻，我们必须想办法穿透它，做一些艰难的取舍，腾出时间去做那些真正能推动业务的事情，而不只是维持现状、原地打转。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:23:24):\nI imagine this latter bucket is who you mostly work with, the kind of companies that bring you in.",
+      "zh": "Lenny Rachitsky (01:23:24)：\n我猜后面这一类才是你主要合作的对象，是那种会把你请进去的公司。"
+    },
+    {
+      "en": "Ryan Singer (01:23:33):\nIt's been a lot of the folks who still remember what it was like to be fast and they're kind of newly too big and they don't like being slow. I've had a lot of that. I think that your intuition is right. That the market for the last category is the biggest, but it's hard to reach them. It's not easy to talk about these things. These are sensitive topics. Do you know what I mean? Like, \"Our engineering team isn't shipping,\" and it's happening at leadership level. There's a ton of complaints happening deeper in the org, but nobody down in the org can change anything. At the end of the day, it's actually the interface at the executive level of being able to say, \"How are we using our time? We have to change something.\"",
+      "zh": "Ryan Singer (01:23:33)：\n其实很多找我的，是那些还记得当年跑得多快的人，他们刚刚变得太大，不喜欢慢下来。这类情况我遇到很多。我觉得你的直觉是对的，最后那一类的市场是最大的，但很难触达他们。这些事不好开口谈，都是敏感话题。你明白我的意思吗？比如\"我们的工程团队交付不出东西\"，这话是在领导层发生的。组织更深处有大量的抱怨，但下面的人改变不了任何事。归根结底，真正的接口在高管层——得有人能站出来说：\"我们的时间是怎么用的？我们必须改点什么。\""
+    },
+    {
+      "en": "Lenny Rachitsky (01:24:19):\nTo make it even more concrete in that first bucket, what's the size of org that you find is most in need of this? It's like, \"How many engineers?\" Or is it like when they hire the first PM? Like what's kind of the-",
+      "zh": "Lenny Rachitsky (01:24:19)：\n把第一类说得再具体一点：你发现最需要这套方法的组织规模是多大？是\"多少个工程师\"这种量级？还是说招第一个 PM 的时候？大概是什么——"
+    },
+    {
+      "en": "Ryan Singer (01:24:29):\nI sometimes have the like, \"How the heck do I hire the first PM and what do they do?\" conversation. But usually, it's later than that. It's after they hired the first PM, after they hired the second PM, and maybe even the third. And they're getting to the... Product and engineering together are like 30, 50 people and it's like, \"We thought we put everybody in the right roles. We kind of did what we were supposed to do and everything is just grinding. And why are we so slow?",
+      "zh": "Ryan Singer (01:24:29)：\n我偶尔也会碰到\"我到底该怎么招第一个 PM，他到底干什么\"这种对话。但通常比那要晚。是在他们招了第一个 PM、第二个 PM，甚至第三个之后。产品和工程加起来大概三十到五十人，然后就是：\"我们以为已经把每个人都放到了合适的岗位上，该做的我们好像都做了，可一切都在卡顿。我们为什么这么慢？\""
+    },
+    {
+      "en": "Lenny Rachitsky (01:24:57):\nPerfect. So 30 to 50-ish people seems like a good time to... Basically, you're finding that's when things start to really break down.",
+      "zh": "Lenny Rachitsky (01:24:57)：\n很好。所以三十到五十人左右似乎是个合适的时间点……基本上你发现，问题就是在那个时候真正开始崩掉的。"
+    },
+    {
+      "en": "Ryan Singer (01:25:05):\nThat's when they show themselves and I think... I mean, if someone hears this and it all starts to make sense and they're earlier in that wave, then of course the earlier that you can anticipate it, the better, right?",
+      "zh": "Ryan Singer (01:25:05)：\n那是问题显形的时候。我觉得……我是说，如果有人听到这里觉得都说通了，而他还处在这波浪潮更早的阶段，那当然是越早预判到越好，对吧？"
+    },
+    {
+      "en": "Lenny Rachitsky (01:25:16):\nYeah. That's a good point.",
+      "zh": "Lenny Rachitsky (01:25:16)：\n对，这点说得好。"
+    },
+    {
+      "en": "Ryan Singer (01:25:16):\nSo if you're-",
+      "zh": "Ryan Singer (01:25:16)：\n所以如果你——"
+    },
+    {
+      "en": "Lenny Rachitsky (01:25:17):\nWhen it's too late is when they come out so-",
+      "zh": "Lenny Rachitsky (01:25:17)：\n问题冒出来的时候就已经太晚了，所以——"
+    },
+    {
+      "en": "Ryan Singer (01:25:19):\nI mainly hear about it when it's too late. That's why they're reaching out-",
+      "zh": "Ryan Singer (01:25:19)：\n我听说这些的时候基本都已经太晚了。这也正是他们来找我的原因——"
+    },
+    {
+      "en": "Lenny Rachitsky (01:25:22):\nGot it. So maybe closer to 30. Okay.",
+      "zh": "Lenny Rachitsky (01:25:22)：\n明白了。那可能更接近三十人。好。"
+    },
+    {
+      "en": "Ryan Singer (01:25:26):\nHonestly, I think it starts the first project where, for example, the founding engineer is hands off and then the new hire is taking over responsibility. Or the person who was like sort of founder/CEO is first giving it to a PM to kind of thinking they're going to carry it through. And then, it's not exactly meeting their expectations of what they thought was going to happen. I think that's when those disconnects actually start. It's the first step away from the work where the seeds of all of these problems actually start.",
+      "zh": "Ryan Singer (01:25:26)：\n说实话，我觉得起点是第一个这样的项目：比如创始工程师不再亲自上手，新招的人接手了责任；或者原本身兼创始人／CEO 的那个人，第一次把事情交给一个 PM，指望对方能把它做到底。然后结果并不完全符合他们原先的预期。我觉得那些脱节就是从这时开始的。第一次从具体工作里抽身的那一步，就是所有这些问题的种子真正埋下的地方。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:26:00):\nI want to talk about Basecamp and how maybe not every company can operate like Basecamp. Before we get there, is there anything else along the lines of Shape Up that you want to add or share?",
+      "zh": "Lenny Rachitsky (01:26:00)：\n我想聊聊 Basecamp，以及为什么不是每家公司都能像 Basecamp 那样运作。在那之前，关于 Shape Up 你还有什么想补充或分享的吗？"
+    },
+    {
+      "en": "Ryan Singer (01:26:10):\nYeah. There's one key thing, which is the role of the PM. I think what we see today, out of necessity in a lot of teams, is that the PMs spend a lot of time chasing around inside of the build phase, inside the time box, to try and make sure that people aren't stuck and getting lost in the weeds and try and keep things moving. And it can sometimes be too close to project management rather than product management.",
+      "zh": "Ryan Singer (01:26:10)：\n有，有一件关键的事，就是 PM 的角色。我觉得今天在不少团队里，出于现实所迫，PM 花了大量时间在构建阶段、在时间盒内部四处奔走，确保大家不会卡住、不会陷进细枝末节，努力让事情往前走。这有时候太接近项目管理（project management），而不是产品管理（product management）了。"
+    },
+    {
+      "en": "(01:26:43):\nAnd what we see in Shape Up teams when they hit their stride is that the PM moves upstream. So the PM is less busy with, \"How do I get this project to not be in a bad state when it's getting built?\" And they're way more in, \"How do I understand the business context? How do I narrow down the problem? How do I negotiate back and forth with maybe the CPO who brought this to me to understand where the core of it is?\" That really getting the deeper understanding of the business and the problem and the customer domain and like what problem is worth solving and what's even slice of that problem is the valuable slice to argue that we should spend a few weeks on. That's the place where the PMs can really contribute a lot in the Shape Up world. That's kind of what they do, rather than shepherding the process or being a ritual master or something like that.",
+      "zh": "(01:26:43)：\n而在 Shape Up 团队进入状态之后，我们看到的是 PM 往上游走。PM 不再那么忙于\"我怎么才能让这个项目在构建时不至于陷入糟糕的状态\"，而是更多地投入在：\"我怎么理解业务背景？我怎么把问题收窄？我怎么跟把这个需求丢给我的 CPO（如果有的话）来回协商，搞清楚它的核心到底在哪？\"真正深入理解业务、问题、客户所在的领域，以及哪个问题值得解决、这个问题的哪一小块才是有价值的那一块，值得我们去论证应该花上几周去做。这才是 PM 在 Shape Up 的世界里能真正贡献大量价值的地方。这才是他们该做的事，而不是给流程当保姆，或者当什么仪式主持人之类的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:27:42):\nThat sounds pretty wonderful. I've been doing some thinking about what an AI-oriented world does to the role of PM and it feels like very similar to that actually, where the building now is going to happen for you with AI tooling. And that means the bigger question now is like, \"What the hell should I build? And is the thing I've built right and correct and likely to work?\" And it feels like this is similar, it's like the PM spending a lot more time upfront thinking through what to build. And then, the building is a lot more hands off. So hands off it gets done in like five minutes when you're just like, \"Well, build this thing for me.\" \"There it is.\"",
+      "zh": "Lenny Rachitsky (01:27:42)：\n听起来挺美好的。我一直在思考一个以 AI 为导向的世界会怎样改变 PM 这个角色，感觉其实跟你说的非常像：现在构建这件事会由 AI 工具替你完成。这意味着更大的问题变成了：\"我到底该做什么？我做出来的东西对不对、正不正确、有没有可能奏效？\"感觉这两者是相通的——PM 把更多时间花在前期想清楚要做什么，而构建环节则放手得多。放手到什么程度呢？五分钟就搞定了，你只要说一句\"帮我把这个做出来\"，\"喏，做好了。\""
+    },
+    {
+      "en": "Ryan Singer (01:28:19):\nYeah. Let's see. Let's see. Yeah.",
+      "zh": "Ryan Singer (01:28:19)：\n是啊。看看吧，看看吧。嗯。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:28:21):\nLet's see.",
+      "zh": "Lenny Rachitsky (01:28:21)：\n看看吧。"
+    },
+    {
+      "en": "Ryan Singer (01:28:22):\nI'm also very curious. Yeah.",
+      "zh": "Ryan Singer (01:28:22)：\n我也很好奇。是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:28:25):\nOh, man. What a wild time. Okay. Let's talk about Basecamp. I think we talked about this ahead of the podcast that... You want people to know that Basecamp is very unique and not everyone can work the way Basecamp works. Just talk about your insight there and your advice there when people see all this advice coming out of Basecamp.",
+      "zh": "Lenny Rachitsky (01:28:25)：\n天哪，真是个疯狂的时代。好，我们来聊 Basecamp。我记得播客前我们聊过这个……你希望大家知道 Basecamp 非常独特，不是每个人都能按 Basecamp 的方式工作。当人们看到 Basecamp 输出的这些建议时，谈谈你在这一点上的洞察和建议吧。"
+    },
+    {
+      "en": "Ryan Singer (01:28:45):\nI got to tell you, I had no idea how unique we were until I was outside and there are so many things. For example, it's a lot of the things that people ask me about that are not in the book that started to reveal those things to me. That's so many things that I was just taking for granted. I mean, every designer codes.",
+      "zh": "Ryan Singer (01:28:45)：\n我得告诉你，在我走出去之前，我完全不知道我们有多独特，独特的地方太多了。举个例子，很多让我意识到这一点的，恰恰是人们问我、但书里没写的那些东西。有太多事情我当时都视为理所当然。我是说，每个设计师都写代码。"
+    },
+    {
+      "en": "(01:29:05):\nImagine, if every designer codes and I don't just mean HTML. I mean, like running the app locally, going in to the place where that view is rendered to make that thing look the way that they want it to look or whatever, right? I mean, like really codes, every designer. So every designer codes, where's the wall between design and engineering? Where is the moment where you arrive with the Figma file and then the disappointment and all of your hopes get destroyed because the engineer is telling you no, right? Like those moments don't even exist in that world.",
+      "zh": "(01:29:05)：\n想象一下，如果每个设计师都写代码——我说的不只是 HTML。我是说在本地把应用跑起来，进到渲染那个视图的地方，把东西改成他们想要的样子，诸如此类，对吧？我是说真的写代码，每个设计师都写。那么，设计和工程之间的那堵墙在哪儿？那个你拿着 Figma 文件过来、然后遭遇失望、所有期望都被工程师一句\"不行\"击碎的时刻在哪儿，对吧？在那个世界里，这种时刻根本就不存在。"
+    },
+    {
+      "en": "(01:29:42):\nAnd then, also, I think also there was this lack of distance between sort of the business objective, the thing that we're trying to... The reason we want to maybe do this project and the blessing of the founders and the... Like, there wasn't this kind of executives far away with some big targets and then some layer of PM and then some building. I mean, the founders were always there, right there in the problem definition still.",
+      "zh": "(01:29:42):\n还有一点，我觉得当时业务目标和我们想做的事之间几乎没有距离——就是我们为什么要做这个项目、创始人的认可，这些之间没有隔层。不像那种高管在很远的地方定个大目标，中间隔一层 PM，再往下才是干活的人。创始人一直都在，就在定义问题的现场。"
+    },
+    {
+      "en": "(01:30:14):\nI mean, I can't say today, but I mean up until 2021 when I was still there. So it meant that there was so much clarity all the time around what we're solving and why and why we're making time for it. And then, of course, on the engineering side as well. I mean, imagine, you have no sales org, you have no marketing. That all of selling and marketing is happening by the unicorn founders. So it means that there isn't contention for engineering time, that there isn't like all these different sources of requests that you have to wrestle with,",
+      "zh": "(01:30:14):\n我是说今天的情况我不敢讲，但至少到我 2021 年离开之前都是这样。这意味着我们随时都非常清楚：我们在解决什么、为什么解决、为什么要为它腾出时间。工程那边当然也一样。你想想，没有销售组织，没有市场部，所有的销售和营销都由这几位独角兽创始人自己完成。这就意味着没人来抢工程的时间，也没有来自四面八方、需要你反复权衡拉扯的需求。"
+    },
+    {
+      "en": "(01:30:50):\nAnd David did such an extraordinary job of... I mean, the more I see the real world, the more I'm amazed at how every six weeks, there was clear runway in engineering of like, \"We have time for whatever the... Whatever we'd agreed together is the most important thing.\" Just blank check like six weeks at a time. Not a blank check, but you know what I mean? Like a blank six weeks, yeah?",
+      "zh": "(01:30:50):\nDavid 在这件事上做得实在太出色了……我在真实世界里见得越多，就越惊叹于当时每六周工程侧都有一条干净的跑道：\"我们有时间做那个……做我们共同认定的最重要的那件事。\"就像一张空白支票，一次给六周。也不完全是空白支票，但你懂我意思吧？就是空出来的六周。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:31:15):\nYeah.",
+      "zh": "Lenny Rachitsky (01:31:15):\n嗯。"
+    },
+    {
+      "en": "Ryan Singer (01:31:16):\nAgain and again and again, years without end. Keeping that engineering capacity focused on readiness for product and totally leaning into what's exciting to do to build for the product. And not getting lost in all this refactoring and new infrastructure and technical debt and stuff like that. I mean, those are amazing. So those are some really big differences. And it doesn't mean that you have to be Basecamp to do Shape Up. But what it does mean is that when we say, \"Oh, just have a shaping session and if you have the pressure of the time box, then you can make trade-offs together.\" It's like, \"Well, if we are used to having a big wall between, for example, engineering and design, then we're going to have to learn...\" Somebody who wants to start shaping is going to have to learn like, \"Well, oh, I need to figure out who to bring together and how to have that session and how do we interact with each other. So that we are combining all of that knowledge that maybe at Basecamp was all in the same head in a lot of cases.\"",
+      "zh": "Ryan Singer (01:31:16):\n一轮又一轮，年复一年，没有尽头。始终把工程产能对准产品上的就绪状态，全力投入那些真正让人兴奋、值得为产品去做的东西，而不是陷在重构、新基础设施、技术债这类事情里。当然那些事本身也很了不起。所以这是几个非常大的差别。这并不是说你非得是 Basecamp 才能做 Shape Up。但它确实意味着，当我们说\"哦，只要开一场 shaping 会议，有了时间盒的压力，你们就能一起做取舍\"的时候——实际情况是：如果我们习惯了工程和设计之间隔着一堵厚墙，那就得先学会……一个想开始做 shaping 的人得先搞明白：\"我得弄清楚该把谁拉到一起、这个会怎么开、我们彼此怎么互动，才能把那些知识整合起来。\"而在 Basecamp，很多情况下这些知识本来就装在同一个人的脑子里。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:32:18):\nThis is such an important point for people to hear, because there's so many people that come on podcasts like this and share, \"Here's how to do it,\" based on their experience. And there's so many just assumptions about their resources, the people they hire, the way the founders operate. Like no sales team, I think that's like... I don't even think about that.",
+      "zh": "Lenny Rachitsky (01:32:18):\n这一点特别值得大家听进去。因为太多人上这类播客，基于自己的经验分享\"应该这么做\"，而背后藏着大量关于资源、招什么人、创始人怎么做事的默认前提。比如没有销售团队——我压根就没往这上面想过。"
+    },
+    {
+      "en": "Ryan Singer (01:32:36):\nYeah. Imagine, no such thing as a request from sales, yeah? No such thing as pressure of like, \"We need this thing in order to upsell or to close this deal.\" Never.",
+      "zh": "Ryan Singer (01:32:36):\n是啊。你想象一下，根本不存在\"销售提的需求\"这回事，对吧？也从来没有\"我们需要这个功能才能追加销售、才能签下这单\"这种压力。从来没有。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:32:47):\nIt sounds like you're in this Basecamp... By the way, was it called 37signals? Like it's interesting you call it Basecamp not 37signal.",
+      "zh": "Lenny Rachitsky (01:32:47):\n听起来你在 Basecamp 的时候……顺便问一句，那时候不是叫 37signals 吗？挺有意思的，你一直说 Basecamp 而不是 37signals。"
+    },
+    {
+      "en": "Ryan Singer (01:32:54):\nYeah. I mean, so it's just like the timing of when I left. We were originally 37signals and then Basecamp became so big that we renamed ourselves to Basecamp.",
+      "zh": "Ryan Singer (01:32:54):\n对，这跟我离开的时间点有关。我们最早叫 37signals，后来 Basecamp 这个产品做得太大了，公司就改名成了 Basecamp。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:33:03):\nI didn't know that.",
+      "zh": "Lenny Rachitsky (01:33:03):\n这我还真不知道。"
+    },
+    {
+      "en": "Ryan Singer (01:33:04):\nYeah. And then, so for example, on the book, it says Shape Up and there's a Basecamp logo on the bottom, not a 37signals logo. But then, since I went back, so it's 37signals again. So I sometimes struggle with I don't know what to call it but it's both. Whatever people can recognize, it's the same powerhouse.",
+      "zh": "Ryan Singer (01:33:04):\n是啊。比如那本书，封面上写的是 Shape Up，底下印的是 Basecamp 的 logo，不是 37signals 的。但后来我回去的时候，公司又改回 37signals 了。所以我有时候也挺纠结，不知道该叫哪个名字，其实两个都对。大家能认出是哪个就行，反正是同一支强队。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:33:24):\nOkay. Cool. I'm glad I'm not the only one that's confused. But 37signal is the current name. Great.",
+      "zh": "Lenny Rachitsky (01:33:24):\n好，明白了。看来犯迷糊的不止我一个。现在叫 37signals，清楚了。"
+    },
+    {
+      "en": "Ryan Singer (01:33:29):\nYeah. Yeah.",
+      "zh": "Ryan Singer (01:33:29):\n对，对。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:33:30):\nSo you said that it felt like you left and it was like this bubble you got out of. Was there like a moment where you're like, \"You wrote this book. Everyone...\" You're like, \"Hey, this is how you should work,\" and then you're like, \"Oh, wait. This doesn't actually work in real life for a lot of people.\"? Is there a moment there?",
+      "zh": "Lenny Rachitsky (01:33:30):\n你刚才说离开之后像是从一个泡泡里走了出来。有没有某个时刻，你写了这本书，跟所有人说\"嘿，你们就该这么干活\"，然后突然发现\"等等，这套东西在现实里对很多人根本行不通\"？有过这样的时刻吗？"
+    },
+    {
+      "en": "Ryan Singer (01:33:44):\nIt wasn't that this doesn't work, I was just in a foreign country. It was like we tried it and it didn't work. One of the common things I would hear is the projects kept running over. \"We weren't finishing them at the end of the cycle. They kept running over and running over.\" And then, I would be like, \"Huh. So can you show me your shaping work?\" And then, they would show me a PRD and I'd be like, \"That doesn't look like what's in the book.\" And again like, \"Can you show me your shaping work?\" And they'd show me like a bunch of Figma files.",
+      "zh": "Ryan Singer (01:33:44):\n倒不是行不通，我只是到了一个陌生的国度。更像是他们试了，但没成。我最常听到的一种情况是项目不断超期：\"周期结束时做不完，一拖再拖。\"我就会问：\"那能给我看看你们的 shaping 成果吗？\"结果他们给我一份 PRD，我说：\"这跟书里写的不是一个东西啊。\"我再问一遍：\"能看看你们的 shaping 成果吗？\"他们又甩给我一堆 Figma 文件。"
+    },
+    {
+      "en": "(01:34:21):\nAnd then, what I started to understand was like we have some people in a role who were used to making a certain artifact at a certain step and they just kept doing that. And I didn't appreciate... It took me a while to realize like, \"There's no engineer in the picture here.\" And it was when we started to actually do the course, I said... Well, I did actually a couple projects where I helped teams hands-on and I learned that they...",
+      "zh": "(01:34:21):\n后来我慢慢明白了：有些人在某个岗位上，习惯了在某个环节产出某种特定的交付物，于是他们就继续那么干。而我一开始没意识到……过了好一阵子我才反应过来：\"这里头根本没有工程师啊。\"真正开始做课程的时候，我说……其实在那之前我已经亲手带过几个项目、帮过几个团队，我发现他们……"
+    },
+    {
+      "en": "(01:34:50):\nIt was the first actually consulting project that I did where I helped a team who was stuck. And what we did was we chose the engineer who was best suited to come over to product and be there in the shaping. And that was the moment when it was like, \"Ah. Now, I'm in the world I know again,\" when we had all of that mixed in the same room again. And so, that was kind of like... That was really something... I mean, it was a total learning curve for me and there's a lot of things like that. But that was, for example, a really big one. It's like, \"Oh, we have to get engineering in there.\"",
+      "zh": "(01:34:50):\n那其实是我接的第一个咨询项目，帮一个卡住的团队。我们的做法是，挑一位最适合转到产品侧、参与 shaping 的工程师过来。就是那一刻，我感觉：\"啊，我又回到我熟悉的世界了。\"因为所有这些角色重新混在同一间屋子里了。所以那算是……那真的是件大事。对我来说整个过程都是一条陡峭的学习曲线，类似的发现有很多，但这一条是个特别大的。就是：\"哦，我们得把工程拉进来。\""
+    },
+    {
+      "en": "Lenny Rachitsky (01:35:24):\nYou're the type of guest I most love having on this podcast, because you basically work with many, many companies, study what's working, what's not. You're not in the clouds pontificating about something. You're working with teams to make things better. And then, you take all of that learning, put it into a book, and share with us all. And so, the ROI is just incredible for us all because you've spent so much time doing this and you've actually done the work. You're not just in theory about it. So this is amazing. But we're not done yet. One question I wanted to ask is, Jason was tweeting that there's... He's working on a follow-up Shape Up book. What's happening there? Are you involved in that? What's the story?",
+      "zh": "Lenny Rachitsky (01:35:24):\n你是我最喜欢请来做客的那类嘉宾，因为你真的跟很多很多公司一起干活，研究什么有效、什么无效。你不是飘在云上空谈，而是跟团队一起把事情做得更好，然后把这些心得写成一本书分享给我们所有人。对我们来说这个投入产出比高得离谱，因为你花了那么多时间实打实地做过，不是纸上谈兵。太棒了。不过我们还没聊完。有个问题我想问：Jason 发推说他在写 Shape Up 的续作。那边是什么情况？你参与了吗？讲讲来龙去脉。"
+    },
+    {
+      "en": "Ryan Singer (01:36:06):\nSo I also saw the tweet. And I have to admit, I was a little surprised when I saw this tweet, but I had had a conversation with Jason a year earlier. And he reached out and he said, \"Hey, we're thinking about doing a second edition of the book.\" And my first reaction... Imagine, I was actually really in the middle of learning all these things that teams need to learn in order to catch up to what was natural for Basecamp to do. And so, for me, it was like, \"Interesting. I have a lot of new things. I have a lot of new ideas. Maybe collaborating on the second edition could make sense.\"",
+      "zh": "Ryan Singer (01:36:06):\n那条推我也看到了。老实说，看到的时候我有点意外，不过一年前我跟 Jason 聊过一次。他主动找我，说：\"嘿，我们在考虑出这本书的第二版。\"我的第一反应是……你想，我当时正处在密集学习的阶段，搞清楚各个团队要补上哪些课，才能达到 Basecamp 那种自然而然的状态。所以对我来说是：\"有意思，我手上有不少新东西、新想法，也许合作做第二版是个不错的选择。\""
+    },
+    {
+      "en": "(01:36:46):\nBut what I understood was that what he wanted to do was to make an updated version of how they work, because that's always been a big thing of how... I should use the right name, 37signals, of how they market and also how they lead is they like to really show a clear example. Not like, \"This is how you could do it. This is how some people do it,\" but like, \"This is how we do it.\"",
+      "zh": "(01:36:46):\n但我后来理解到，他想做的是把他们的工作方式更新一版。因为这一直是他们的一大特色——我该用准确的名字，37signals——不管是做市场还是带团队，他们都喜欢给出一个清晰明确的样板。不是\"你可以这么做\"或者\"有些人是这么做的\"，而是\"我们就是这么做的\"。"
+    },
+    {
+      "en": "(01:37:09):\nAnd I think it's their strength that they are very, very clear like, \"This is how we do it and take it or leave it.\" What I understood was that if I did another version of the book that was just how Basecamp does it, I think it would leave so much opportunity on the table. Like there's so many people where what they need to learn is more like, \"How can it come closer to where I am? If I have the wall today between product and engineering, how do I bring the right people together into a shaping session? How do we actually do that? How do I overcome all of these little challenges because this is so far from our current way of working?\"",
+      "zh": "(01:37:09):\n我觉得这正是他们的强项：非常非常明确地说\"我们就这么干，接受或者不接受随你\"。而我理解到的是，如果我再出一版只讲 Basecamp 怎么做的书，会白白丢掉太多机会。因为有那么多人，他们真正需要学的是：\"这套方法能不能更靠近我现在的位置？如果我今天产品和工程之间还隔着一堵墙，我怎么把合适的人拉到一场 shaping 会议里？具体怎么操作？这跟我们目前的工作方式差得太远，我要怎么一个个跨过这些小坎？\""
+    },
+    {
+      "en": "(01:37:44):\nSo the work that I'm doing with, for example, with shaping in real life is all about those gaps. And then, I don't know what's going to be in the second edition because they are... I guess someone there is going to be working on that. But what I'm guessing is it's going to be an update on kind of, \"Up on top of the mountain over here, this is what Basecamp is doing.\" So hopefully, it'll be a cool thing to look at as like, \"Here's a model of what they're doing.\" And then the question is, \"What can I take from that and what do I need in order to actually be able to make it work in the real situation I'm in?\" And that's kind of where... Well, that's my focus.",
+      "zh": "(01:37:44)：\n所以我现在做的事情，比如现实场景中的 shaping，关注的正是这些落差。至于第二版会写什么，我也不清楚，因为……我猜那边会有人在推进这件事。但我估计它会是一次更新，大概是\"站在山顶这边看，Basecamp 现在是这么做的\"。希望它能成为一个值得参考的东西：\"这是他们做法的一个范本。\"接下来的问题就是：\"我能从里面拿走什么？要让它在我所处的真实环境里跑起来，我还需要什么？\"而这大概就是……嗯，这就是我的重心所在。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:38:20):\nThis is so interesting. Thank you for sharing. It sounds like a fork. You forked it and these are going potentially in different directions but inspired by each other.",
+      "zh": "Lenny Rachitsky (01:38:20)：\n太有意思了，谢谢你分享。听起来像是一次分叉。你把它 fork 了出去，两边可能走向不同方向，但又彼此启发。"
+    },
+    {
+      "en": "Ryan Singer (01:38:29):\nMm-hmm. Totally.",
+      "zh": "Ryan Singer (01:38:29)：\n嗯，完全正确。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:38:30):\nSo interesting. Ryan, is there anything else that you want to share before we wrap up?",
+      "zh": "Lenny Rachitsky (01:38:30)：\n真有意思。Ryan，在我们收尾之前，还有什么想分享的吗？"
+    },
+    {
+      "en": "Ryan Singer (01:38:37):\nOne thing I could throw out there is sometimes people reach out to me because their projects aren't shipping, there's a lot of struggle, there's a lot of lack of clarity. But the root cause is actually that the input at the very beginning of the process is too unclear or... Like we don't actually know what's important to customers or we're not actually sure where the value is or this kind of a thing. So there is this link, this framing step that we talked about of, \"What is really the problem?\", before we go into shaping.",
+      "zh": "Ryan Singer (01:38:37)：\n有一点我可以提一下：有时候有人来找我，是因为他们的项目迟迟交付不了，过程很挣扎，很多东西都不清晰。但根本原因其实在于，流程最开头的输入就太模糊了，或者说……我们其实并不知道客户真正在意什么，也不确定价值到底在哪儿，诸如此类。所以这里有一个衔接环节，就是我们前面聊过的那个界定步骤——在进入 shaping 之前，先问一句：\"真正的问题到底是什么？\""
+    },
+    {
+      "en": "(01:39:11):\nThis is the link to product strategy also. And this is the place where it can be really useful to reach for a lot of, for example, Bob Moesta stuff with the Jobs-to-be-Done and the demand-side work, trying to get clear about big... So that's the tool that I reach for at that phase. And you can think of kind of this... Before the problem definition, there's this question of like, \"What's the demand? Where are people struggling? Where is really the place, the itch they're trying to scratch?",
+      "zh": "(01:39:11)：\n这也是与产品战略的连接点。在这个环节，去借助一些工具会非常有用，比如 Bob Moesta 关于 Jobs-to-be-Done（用户目标达成理论）和需求侧的那套东西，试着把大的方向搞清楚……这就是我在那个阶段会拿出来用的工具。你可以这样理解：在定义问题之前，还有一个问题是——\"需求在哪里？人们在哪儿卡住了？他们真正想挠的那个痒处，究竟在什么地方？\""
+    },
+    {
+      "en": "(01:39:42):\nAnd then, a lot of the Shape Up stuff is kind of when I have something where I think there's an opportunity or I think there's something meaningful there because of what we learned from customers or the job to be done, research, or whatever it was. Now, how do I turn that into something that we can actually go do and ship in a reasonable amount of time? That's the supply side. That's where the Shape Up part fits in. So maybe it just might be cool for people to see a link there.",
+      "zh": "(01:39:42)：\n然后，Shape Up 的大部分内容，处理的是这样一种情况：基于我们从客户那里了解到的东西、Jobs-to-be-Done 的调研，或者别的什么，我认为这里有机会，或者这里有值得做的东西。那么，我怎么把它变成一件我们真的能动手做、并且能在合理时间内交付的事？这就是供给侧，也是 Shape Up 这部分所在的位置。所以，让大家看到这两者之间的连接，或许挺有价值的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:40:06):\nThat's a great plug for a Bob Moesta episode. We talked in-depth about the Jobs-to-be-Done framework and how to actually apply it. What's the book you'd recommend there? It sounds like basically it's like Shape Up plus this book gives you a lot.",
+      "zh": "Lenny Rachitsky (01:40:06)：\n这真是给 Bob Moesta 那期节目做了个很好的推荐。我们在那期深入聊了 Jobs-to-be-Done 框架，以及具体怎么应用。你会推荐哪本书？听起来基本上就是 Shape Up 加上这本书，能给人很多收获。"
+    },
+    {
+      "en": "Ryan Singer (01:40:19):\nActually, the one that I recommend the most is Demand-Side Sales 101 and it's funny because it's like sales. Especially for a product person, you're like, \"I'm the product person, not the sales person.\" But it's such a good dive into, \"What are people really trying to solve?\" And getting into that mindset of, \"What's the struggle? What's the problem?\" I think that's a really good entry point for that.",
+      "zh": "Ryan Singer (01:40:19)：\n其实我最推荐的是《Demand-Side Sales 101》。有意思的是，它讲的是销售。尤其对产品人来说，你会想：\"我是做产品的，不是做销售的。\"但它对\"人们真正想解决的到底是什么\"这个问题挖得非常深，能把你带进那种 mindset：\"挣扎在哪里？问题是什么？\"我觉得这是一个很好的切入点。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:40:43):\nYeah. I don't love that title. I feel like you could have done better there with that book's title because-",
+      "zh": "Lenny Rachitsky (01:40:43)：\n是啊。我不太喜欢这个书名。我觉得这本书的书名本可以起得更好，因为——"
+    },
+    {
+      "en": "Ryan Singer (01:40:48):\nIt's-",
+      "zh": "Ryan Singer (01:40:48)：\n它——"
+    },
+    {
+      "en": "Lenny Rachitsky (01:40:49):\nYeah.",
+      "zh": "Lenny Rachitsky (01:40:49)：\n嗯。"
+    },
+    {
+      "en": "Ryan Singer (01:40:50):\nWhat's interesting about it is that it's very, very pointy for like if you are trying to make progress on sales, then it's this other kind of sales, this demand side sales. So I think maybe it's more for us who are kind of using it for different purposes. Like we're the product people trying to pull something out of it. That it's a little bit less aligned, but it's still useful.",
+      "zh": "Ryan Singer (01:40:50)：\n有意思的地方在于，它的指向性非常强：如果你想在销售上取得进展，那它讲的就是另一种销售，需求侧的销售。所以我觉得，可能是对我们这些拿它派别的用场的人来说——我们是产品人，想从里面提炼出点东西——契合度稍微差一点，但依然有用。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:41:11):\nYeah. But basically it's like the Jobs-to-be-Done book is what-",
+      "zh": "Lenny Rachitsky (01:41:11)：\n嗯。但基本上它就是一本 Jobs-to-be-Done 的书，是——"
+    },
+    {
+      "en": "Ryan Singer (01:41:15):\nYeah. It's kind of like the Jobs-to-be-Done book that's a bit more tactical. If you're really curious about the general spirit of Jobs-to-be-Done, then Competing Against Luck is a really good intro. That's the one that Clay Christensen wrote with a lot of... I think there's a lot of stuff that Bob worked on that's in there. But for a little bit more tactical like, \"What's it look like to do the interview? And how to think about the struggling moment?\" and stuff like that, this Demand-Side Sales is good for this strategy stuff.",
+      "zh": "Ryan Singer (01:41:15)：\n对。它算是一本更偏实操的 Jobs-to-be-Done 读物。如果你真的想了解 Jobs-to-be-Done 的整体精神，《Competing Against Luck》（与运气竞争）是很好的入门。那是 Clay Christensen 写的那本，里面有很多……我想有不少 Bob 参与的内容都在里头。但如果想要更实操一点的东西，比如\"访谈具体怎么做？该怎么理解那个挣扎时刻？\"之类的，这本《Demand-Side Sales》就很适合用在战略这一块。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:41:44):\nAwesome. And we'll also link to this episode where you could get the gist of it in one hour's time.",
+      "zh": "Lenny Rachitsky (01:41:44)：\n太好了。我们也会放上那期节目的链接，一个小时就能听个大概。"
+    },
+    {
+      "en": "Ryan Singer (01:41:48):\nOh, that's right. You did... That episode was great by the way. That's... Yeah-",
+      "zh": "Ryan Singer (01:41:48)：\n哦对，你做过……顺便说一句，那期节目特别棒。那是……嗯——"
+    },
+    {
+      "en": "Lenny Rachitsky (01:41:52):\nThanks, Ryan. Thanks, Ryan. Okay. We did it. This was amazing. I think this is going to help so many people-",
+      "zh": "Lenny Rachitsky (01:41:52)：\n谢谢，Ryan。谢谢你，Ryan。好了，我们聊完了。这次太精彩了。我觉得这会帮到很多人——"
+    },
+    {
+      "en": "Ryan Singer (01:41:58):\nWe got through it.",
+      "zh": "Ryan Singer (01:41:58)：\n我们总算聊完了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:41:58):\nWe're not done yet. Two final questions for you. Where can folks find the book, find you if they want to work with you? Anything else that you want to share? And how can listeners be useful to you?",
+      "zh": "Lenny Rachitsky (01:41:58)：\n还没结束呢。最后两个问题。大家可以在哪里找到这本书、找到你？如果想跟你合作呢？还有什么想分享的吗？以及，听众能怎么帮到你？"
+    },
+    {
+      "en": "Ryan Singer (01:42:08):\nWell, they can find me at my website. That's ryansinger.co. I'm also on X on RJS. I'm on LinkedIn. So just reach me there. And how can people be useful to me? I love hearing from people who are having these problems. If you're having these problems where it's like, \"Things are dragging,\" or, \"We can't see the end and we're not getting the quality we need,\" and all this stuff like man. I mean, this is how I learned all this stuff is by talking to people who are in it. So even if it's not clear what's the next step yet. If that problem is real, it would be cool to hear about it. I'd love to chat.",
+      "zh": "Ryan Singer (01:42:08)：\n嗯，他们可以在我的网站上找到我，ryansinger.co。我也在 X 上，账号是 RJS。LinkedIn 上也有。就在这些地方联系我吧。至于大家能怎么帮到我？我特别喜欢听那些正在遇到这些问题的人讲讲他们的情况。如果你正碰上这种状况——\"事情一直拖着\"，或者\"看不到头，质量也达不到我们要的水准\"，诸如此类，天哪。我这些东西就是这么学来的：跟身处其中的人聊。所以哪怕下一步还不清楚，只要这个问题是真实存在的，我都很愿意听听。我很乐意聊聊。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:42:46):\nBe careful what you wish for about Moesta. He was just on the podcast and he told me he's got over a hundred LinkedIn DMs with people sharing their struggles with their job search. So here you go.",
+      "zh": "Lenny Rachitsky (01:42:46)：\n许愿要小心啊，看看 Moesta 的例子。他刚上过这个播客，跟我说他 LinkedIn 上有一百多条私信，都是别人来倾诉自己找工作的挣扎。所以，你可要做好准备。"
+    },
+    {
+      "en": "Ryan Singer (01:42:57):\nOh, yeah. Job moves, that's a big one. I think that's a broad appeal. Yeah.",
+      "zh": "Ryan Singer (01:42:57)：\n哦，对。换工作，这可是个大话题。我觉得这个受众面很广。是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:43:01):\nYeah. That's true. I'm going to ask you to explain that when you do consulting work, just like how does that work? Who's that for? Just because I know that's something else you do.",
+      "zh": "Lenny Rachitsky (01:43:01)：\n嗯，确实。我还想请你讲讲你做咨询是怎么回事？具体怎么运作？面向谁？因为我知道这也是你在做的事之一。"
+    },
+    {
+      "en": "Ryan Singer (01:43:10):\nSo it basically starts with uh, either often first CPO or CTO often reaches out first. And when it works well is when we actually get them together and then they understand that they need to change something or we have like a head of product and a head of engineering, that kind of a thing. If those two are both seeing eye to eye that there's a problem, then we can start a conversation around, \"Okay. So who would be the right people for a pilot team? What are the things that are going on business-wise that could be a good pilot project?\"",
+      "zh": "Ryan Singer (01:43:10)：\n基本上是这样开始的：通常最先来找我的，往往是 CPO 或者 CTO。而效果最好的情况，是我们真的把他们拉到一起，然后他们意识到有些东西必须改变；或者是产品负责人和工程负责人这样的组合。如果这两个人都认同确实存在问题，那我们就能开始讨论：\"好，那么谁适合组成一个试点团队？业务上正在发生的哪些事情，适合拿来做试点项目？\""
+    },
+    {
+      "en": "(01:43:41):\nAnd then, I can help to figure out like, \"How do we actually...\" So almost like guiding through, like narrowing down that pilot project framing so that they have the support that it's going to be successful in shaping. And then, coaching the team so that they actually learn those shaping skills so that they can get through a session and come out with much more clarity. Like how do they actually run those sessions.",
+      "zh": "(01:43:41)：\n接着，我可以帮忙理清\"我们到底该怎么……\"，几乎就是一路引导，把那个试点项目的界定范围收窄，让他们获得足够的支持，确保 shaping 能做成。然后再辅导团队，让他们真正掌握那些 shaping 技能，能够走完一次 session，出来时思路清晰得多。也就是，这些 session 到底该怎么开。"
+    },
+    {
+      "en": "(01:44:03):\nSo it's kind of first working with leadership, \"Who do we need to get to do this work? Who are the right people? How do we bring them into a pilot project?\" Narrowing down, doing some framing work on the pilot, so it's going to be clearer in the shaping. And then, giving some guidance on how to get through that shaping with some feedback rounds. This is usually a good approach.",
+      "zh": "(01:44:03)：\n所以大致是：先跟领导层一起确定\"我们需要谁来做这件事？谁是合适的人？怎么把他们放进一个试点项目？\"然后收窄范围，对试点做一些界定工作，让后面的 shaping 更清晰。再往后，就如何走完 shaping 给出一些指导，中间穿插几轮反馈。这通常是个不错的路径。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:44:22):\nAmazing. And they can find this on your website if they want to explore this?",
+      "zh": "Lenny Rachitsky (01:44:22)：\n太棒了。如果他们想了解这些，可以在你的网站上找到相关信息？"
+    },
+    {
+      "en": "Ryan Singer (01:44:24):\nYes.",
+      "zh": "Ryan Singer (01:44:24)：\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:44:26):\nAmazing. Ryan, thank you so much for being here.",
+      "zh": "Lenny Rachitsky (01:44:26)：\n太好了。Ryan，非常感谢你来参加。"
+    },
+    {
+      "en": "Ryan Singer (01:44:29):\nYeah. Thanks a lot. You had amazing questions. It's a subject that can go in so many directions and you kept bringing us onto some kind of a main track, so I'm really pleased. It was really nice. Thanks a lot.",
+      "zh": "Ryan Singer (01:44:29)：\n嗯，也多谢你。你的问题都很棒。这个话题可以往无数个方向发散，而你总能把我们拉回某条主线上，所以我特别满意。聊得很愉快。非常感谢。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:44:39):\nI do my best.",
+      "zh": "Lenny Rachitsky (01:44:39)：\n我尽力而为。"
+    },
+    {
+      "en": "Ryan Singer (01:44:39):\nYeah.",
+      "zh": "Ryan Singer (01:44:39)：\n嗯。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:44:40):\nThanks, Ryan, and bye, everyone.",
+      "zh": "Lenny Rachitsky (01:44:40)：\n谢谢你，Ryan。各位，再见。"
+    },
+    {
+      "en": "(01:44:45):\nThank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com. See you in the next episode.",
+      "zh": "(01:44:45):\n非常感谢你的收听。如果你觉得这期节目有价值，可以在 Apple Podcasts、Spotify 或你常用的播客应用上订阅本节目。也欢迎给我们打分或留下评论，这能帮助更多听众发现这档播客。你可以在 lennyspodcast.com 找到所有往期节目，或了解更多关于本节目的信息。下期节目再见。"
+    }
+  ]
+}

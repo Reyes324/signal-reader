@@ -1,0 +1,822 @@
+{
+  "id": "lenny-stewart-butterfield",
+  "title": "Stewart Butterfield (Slack Founder): Mental models for building iconic products",
+  "author": "Stewart Butterfield × Lenny Rachitsky",
+  "org": "Slack 创始人",
+  "category": "Figma & 产品设计",
+  "type": "podcast",
+  "url": "https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/stewart-butterfield/transcript.md",
+  "wordCount": 16435,
+  "zhCharCount": 33342,
+  "audioFile": "/data/audio/lenny-stewart-butterfield.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:29:19.530Z",
+  "summaryData": {
+    "title_zh": "Slack 创始人 Stewart Butterfield：打造标志性产品的心智模型",
+    "one_liner": "好产品的本质不是减少点击，而是让用户不必思考；长期成功的唯一标尺是你真正为客户创造的价值。",
+    "summary": "这是 Lenny Rachitsky 对 Slack 与 Flickr 创始人 Stewart Butterfield 的一次罕见深访——一位把公司卖给 Salesforce、创下当时科技史最大收购之一后便淡出公众视野的产品传奇。对话围绕他反复使用的几个心智模型展开：用 S 型「效用曲线」判断一个功能究竟处在投入不足的爬坡段，还是已过收益递减的平台期，从而避免把半成品塞进产品徒增复杂度；用贝索斯的「神圣的不满足」解释质量标准会随全行业进步而不断上移，因此注册、找回密码、时区选择这类「不性感」的核心路径必须被反复打磨（他花了很长篇幅吐槽 Google Calendar 的时区选择器）。他还纠正了业界对「减少摩擦」的迷信：真正的挑战是理解，而不是点击数;并抛出「所有者错觉」——餐厅官网只放 Flash 动画却不放电话和营业时间，因为主人忘了访客只是赶时间的普通人。关于两次著名的转型，他强调要冷酷理性地判断可能性是否已耗尽，因为承认失败本身极其羞辱。对产品、设计与技术从业者而言，这是一场关于品味、克制与用户同理心的高密度提醒。",
+    "key_points": [
+      "效用曲线（S 曲线）是资源分配的判断工具：功能不是「有/无」的二元开关，早期投入几乎不产生价值，越过某个阈值才爆发，之后迅速递减。团队必须辨明自己处在曲线哪一段——否则加了个不够好的功能，没人用，却给产品永久增加了复杂度。",
+      "质量标准会自己上移（贝索斯所谓 divine discontent）：所有竞品都在改进搜索、登录、结账体验，你的相对水位在下降。注册、忘记密码、时区选择这些关键路径往往「实现一次就再没人碰」，他直指 Google Calendar iOS 端把全球几百个时区按字母顺序平铺、连搜索都先给你东澳大利亚——数亿人每天在用的产品，糟糕得离谱。",
+      "别把「减少摩擦/减少点击」当目标，真正的目标是「让人不必思考」。软件停下来要求用户做一个他并不理解的决策，就是在让用户觉得自己蠢；恰当的摩擦若能换来理解，反而是好事。",
+      "「所有者错觉」（owner's delusion）：餐厅官网加载缓慢的 Ken Burns 大图、自动播放的音乐、做成图片无法点击的电话号码，却没有地址和营业时间——制作者自己也当过访客，却忘了用户只是在上班间隙、憋着尿、担心孩子在学校出事的普通人，会在零点几秒内跳走。解法是命名它、讨论它、深呼吸假装自己是个普通人再看一遍。",
+      "转型的决定在于「你是否已穷尽所有可能性」，必须刻意制造心理距离做冷酷理性的判断而非情绪判断——因为承认原路走不通「实在太他妈羞辱了」。",
+      "价值优先于表演价值：他曾让全公司数百人在 all-hands 上齐声念诵「长远来看，衡量我们成功的标准是我们为客户创造的价值量」。配套的极端实践是宕机赔付——主动、自动、无需申请，甚至按总体宕机时长赔付未受影响的客户，100 倍返还；上市规模下一次数小时故障折算约 800 万美元信用额度，此后才修改服务条款。"
+    ],
+    "quotes": [
+      "我觉得我们现在做出来的东西就是一大坨屎。它糟透了，我们把这种东西提供给公众，应该感到羞耻。……如果你看不到几乎无穷无尽的改进机会，你就不该去设计这个产品。",
+      "他们不是花钱买票、坐在观众席里等你拉开帷幕的观众。他们是会在零点几秒内就跳走的普通人。",
+      "你可以花力气去证明你创造了价值，但没有什么能替代真正创造出价值。"
+    ],
+    "tags": [
+      "产品设计",
+      "Slack",
+      "用户体验",
+      "创始人访谈",
+      "心智模型",
+      "产品品味"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# Mental models for building products people love ft. Stewart Butterfield",
+      "zh": "# 打造人们热爱的产品的心智模型 ft. Stewart Butterfield"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 逐字稿"
+    },
+    {
+      "en": "Stewart Butterfield (00:00:00):\nThis is 2014. That was the year that Slack actually launched. I was interviewed by MIT Technology Review and asked if we were working to improve Slack. I said, \"I feel like what we have right now is just a giant piece of shit. It's just terrible and we should be humiliated that we offer this to the public.\"",
+      "zh": "Stewart Butterfield (00:00:00):\n那是 2014 年，Slack 正式发布的那一年。我接受《MIT Technology Review》采访，被问到我们是否在努力改进 Slack。我说：\"我觉得我们现在拿出来的东西就是一坨巨大的屎。它糟透了，把这种东西提供给公众，我们应该感到羞耻。\""
+    },
+    {
+      "en": "(00:00:14):\nTo me that was like, \"You should be embarrassed.\" If you can't see almost limitless opportunities to improve, then you shouldn't be designing the product.",
+      "zh": "(00:00:14):\n对我来说，那意思就是\"你应该觉得难为情\"。如果你看不到几乎无穷无尽的改进机会，那你就不该去设计这个产品。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:24):\nSlack was famous for being one of the early, consumerized B2B SaaS products.",
+      "zh": "Lenny Rachitsky (00:00:24):\nSlack 出名的一点是，它是最早一批消费级化的 B2B SaaS 产品之一。"
+    },
+    {
+      "en": "Stewart Butterfield (00:00:29):\nAt more than one company all hands, I made everyone in the company repeat this as a chant. In the long run, the measure of our success will be the amount of value that we create for customers, and you can put effort into demonstrating that you have created this value and stuff like that, but there's no substitute for actually having created it.",
+      "zh": "Stewart Butterfield (00:00:29):\n在不止一家公司的全员大会上，我让公司里所有人跟着我把这句话像口号一样反复念：从长远看，衡量我们成功的标准，是我们为客户创造了多少价值。你可以花力气去证明你创造了这些价值，诸如此类，但没有任何东西能替代真正把它创造出来。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:45):\nSomething else I heard that you often espouse is friction in a product experience is actually often a good thing?",
+      "zh": "Lenny Rachitsky (00:00:45):\n我还听说你经常主张另一个观点：产品体验中的摩擦其实往往是件好事？"
+    },
+    {
+      "en": "Stewart Butterfield (00:00:52):\nIt became an assumption that it should always be trying to remove friction when the challenge is really comprehension. If your software stops me and asks me to make a decision and I don't really understand it, you make me feel stupid. If people could get over the idea of reducing friction as a number of goal or reducing the number of clicks or taps to do something, and instead focus on how can I make this simple? How do I prevent people from having to think in order to use my software?",
+      "zh": "Stewart Butterfield (00:00:52):\n大家想当然地认为，应该始终设法消除摩擦，可真正的挑战其实是理解。如果你的软件把我拦下来，要我做某个决定，而我根本没搞懂，你就会让我觉得自己很蠢。如果人们能放下\"减少摩擦\"这个目标，或者\"减少完成某件事所需的点击或轻触次数\"这个目标，转而去想：我怎么才能把这个做简单？我怎么才能让人们不必动脑子就能用上我的软件？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:01:15):\nYou started two companies, both famously pivoted. I imagine many people come to you for advice on pivoting.",
+      "zh": "Lenny Rachitsky (00:01:15):\n你创办过两家公司，都以转型（pivot）闻名。我想应该有不少人来找你请教转型的事。"
+    },
+    {
+      "en": "Stewart Butterfield (00:01:20):\nThe decision is about have you exhausted the possibilities? Creating the distance so that you can make an intellectual rational decision about it rather than an emotional decision is essential. And the reason I say you have to be coldly rational about it is because it's fucking humiliating.",
+      "zh": "Stewart Butterfield (00:01:20):\n关键在于判断：你是不是已经把所有可能性都试尽了？拉开距离，让自己能做出理智、理性的判断，而不是情绪化的决定，这一点至关重要。我之所以说你必须冷静理性地对待它，是因为这事儿他妈的太丢人了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:01:36):\nToday, my guest is Stewart Butterfield, a founder and product legend who rarely does podcasts. Stewart founded Flickr and then Slack, which he sold to Salesforce in one of the biggest acquisitions in tech history at the time. There is so much product and leadership wisdom locked away in his head. I feel like our conversation just scratched the surface. We chat about utility curves, something he calls the owner's delusion, a hilarious pattern he sees at companies he calls hyperrealistic work-like activities, what he's learned about product and craft and taste and Parkinson's law, why you need to obsess with not making your users think, the backstory on his legendary we don't sell saddles here memo, and so much more. A huge thank you to Noah Weiss, Chris Cordell, Ali Rael, and Johnny Rogers for suggesting topics and questions for this conversation. This is a really special one and I really hope to have Stewart back to delve even deeper.",
+      "zh": "Lenny Rachitsky (00:01:36):\n今天我的嘉宾是 Stewart Butterfield，一位创始人、产品界的传奇人物，他很少上播客。Stewart 先创办了 Flickr，后来创办了 Slack，并把后者卖给了 Salesforce——那是当时科技史上最大的收购案之一。他脑子里封存着大量关于产品和领导力的智慧，我觉得我们这次对话只是触及了皮毛。我们聊到了效用曲线（utility curves）、他所说的\"所有者错觉\"（owner's delusion）、他在各家公司观察到的一种滑稽现象——他称之为\"超逼真的类工作活动\"（hyperrealistic work-like activities），以及他在产品、手艺、品味和帕金森定律上的心得，为什么你必须执着于不让用户动脑子，还有他那篇传奇备忘录《我们这里不卖马鞍》（we don't sell saddles here）背后的故事，等等等等。特别感谢 Noah Weiss、Chris Cordell、Ali Rael 和 Johnny Rogers 为这次对话推荐话题和问题。这一期真的很特别，我真心希望能再请 Stewart 回来，聊得更深一些。"
+    },
+    {
+      "en": "(00:02:27):\nIf you enjoy this podcast, don't forget to subscribe and follow it in your favorite podcasting app or YouTube. It helps tremendously. And if you become an annual subscriber of my newsletter, you get 17 incredible products for free for an entire year, including Devin, Lovable, Replit, Bolt, n8n, Linear, Superhuman, Descript, Wispr Flow, Gamma, Perplexity, Warp, Granola, Magic Patterns, Raycast, ChatPRD, and Mobbin. Head on over to lennysnewsletter.com and click Product Pass. With that, I bring you Stewart Butterfield after a short word from our sponsors.",
+      "zh": "(00:02:27):\n如果你喜欢这档播客，别忘了在你常用的播客应用或 YouTube 上订阅并关注，这对我们帮助极大。另外，如果你成为我 newsletter 的年度订阅者，就能免费获得 17 款出色的产品，整整一年，包括 Devin、Lovable、Replit、Bolt、n8n、Linear、Superhuman、Descript、Wispr Flow、Gamma、Perplexity、Warp、Granola、Magic Patterns、Raycast、ChatPRD 和 Mobbin。前往 lennysnewsletter.com，点击 Product Pass 即可。接下来，先听一段赞助商的简短介绍，然后我们就进入与 Stewart Butterfield 的对谈。"
+    },
+    {
+      "en": "(00:02:57):\nHere's a puzzle for you. What do OpenAI, Cursor, Perplexity, Vercel, Plaid and hundreds of other winning companies have in common? The answer is they're all powered by today's sponsor, WorkOS. If you're building software for enterprises, you've probably felt the pain of integrating single sign-on, SCIM, RBAC, audit logs, and other features required by big customers. WorkOS turns those deal blockers into drop-in APIs with a modern developer platform built specifically for B2B SaaS.",
+      "zh": "(00:02:57):\n给你出个谜题：OpenAI、Cursor、Perplexity、Vercel、Plaid 以及数百家成功公司有什么共同点？答案是，它们背后都有今天的赞助商 WorkOS 在支撑。如果你在为企业客户开发软件，你大概体会过集成单点登录（SSO）、SCIM、RBAC、审计日志等大客户必备功能时的痛苦。WorkOS 把这些阻碍成交的难题变成了即插即用的 API，并提供一个专为 B2B SaaS 打造的现代开发者平台。"
+    },
+    {
+      "en": "(00:03:26):\nWhether you're a seed-stage startup trying to land your first enterprise customer or a unicorn expanding globally, WorkOS is the fastest path to becoming enterprise-ready and unlocking growth. They're essentially Stripe for enterprise features. Visit WorkOS.com to get started or just hit up their Slack support where they have real engineers in there who answer your questions superfast. WorkOS allows you to build like the best with delightful APIs, comprehensive docs, and a smooth developer experience. Go to workos.com to make your app enterprise-ready today.",
+      "zh": "(00:03:26):\n无论你是想拿下第一个企业客户的种子轮创业公司，还是正在全球扩张的独角兽，WorkOS 都是让你具备企业级能力、打开增长空间的最快路径。他们本质上就是企业级功能领域的 Stripe。访问 WorkOS.com 即可上手，或者直接找他们的 Slack 支持——那里有真正的工程师坐镇，回答问题的速度极快。WorkOS 让你能像最顶尖的团队那样开发：好用的 API、完备的文档、顺畅的开发体验。前往 workos.com，让你的应用今天就具备企业级能力。"
+    },
+    {
+      "en": "(00:03:58):\nThis episode is brought to you by Metronome. You just launched your new shiny AI product. The new pricing page looks awesome, but behind it, last-minute glue code, messy spreadsheets, and running ad hoc queries to figure out what to bill. Customers get invoices they can't understand. Engineers are chasing billing bugs. Finance can't close the books. With Metronome, you hand it all off to the real-time billing infrastructure that just works. Reliable, flexible, and built to grow with you. Metronome turns raw usage events into accurate invoices, gives customers bills they actually understand and keeps every team in sync in real-time. Whether you're launching usage-based pricing, managing enterprise contracts, or rolling out new AI services, Metronome does the heavy lifting so that you can focus on your product, not your billing. That's why some of the fastest growing companies in the world like OpenAI and Anthropic run their billing on Metronome. Visit metronome.com to learn more. That's metronome.com.",
+      "zh": "(00:03:58):\n本期节目由 Metronome 赞助播出。你刚刚发布了崭新的 AI 产品，新的定价页面看起来很棒，但页面背后是临时拼凑的胶水代码、乱七八糟的电子表格，以及为了算清该收多少钱而临时跑的各种查询。客户拿到看不懂的账单，工程师忙着追计费 bug，财务没法结账。有了 Metronome，你可以把这一切交给一套开箱即用的实时计费基础设施：可靠、灵活，并且能随你一起成长。Metronome 把原始的用量事件转化为准确的账单，让客户拿到真正看得懂的账单，并让每个团队实时保持同步。无论你是在推出按用量计费的定价、管理企业合同，还是上线新的 AI 服务，Metronome 都会承担这些繁重工作，让你专注于产品，而不是计费。这也是为什么 OpenAI、Anthropic 等全球增长最快的公司都把计费跑在 Metronome 上。访问 metronome.com 了解更多，网址是 metronome.com。"
+    },
+    {
+      "en": "(00:04:59):\nStewart, thank you so much for being here and welcome to the podcast.",
+      "zh": "(00:04:59):\nStewart，非常感谢你能来，欢迎来到这档播客。"
+    },
+    {
+      "en": "Stewart Butterfield (00:05:02):\nThank you for having me. I'm excited.",
+      "zh": "Stewart Butterfield (00:05:02):\n谢谢你邀请我。我很期待。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:05:05):\nI'm even more excited. I'm so honored to have you here. I never told you this, but you've been towards the very top of my wish list of guests I have on this podcast ever since I started this podcast a few years ago, so I'm very excited that we're finally making this happen. I have so many questions for you. My first question is just what the heck are you up to these days? I feel like ever since you left Slack, we haven't heard much from Stewart. I'm curious what you're up to you hopefully or just chilling.",
+      "zh": "Lenny Rachitsky (00:05:05):\n我更期待。你能来我深感荣幸。这话我从没跟你说过：几年前我开始做这档播客时，你就一直在我最想邀请的嘉宾名单的最前列，所以终于促成这次对谈，我非常兴奋。我有太多问题想问你。第一个问题很简单：你最近到底在忙什么？我感觉自从你离开 Slack 之后，就很少听到 Stewart 的消息了。我很好奇你在做什么——但愿是在做点什么，或者只是在放松。"
+    },
+    {
+      "en": "Stewart Butterfield (00:05:28):\nI'm mostly just chilling. I left Salesforce two and a half years ago and I have a two and a half year old, so she was actually born three days after my last day, so a lot of time with family and it's an enormous privilege to be able to spend time with young kids while they're young. No new company to announce or anything like that. I do get a lot of emails and texts. Basically every three to six weeks there's this cycle because Cal Henderson who's the CTO of Slack and who also, we worked together on Flickr, so have worked together now for 23 years, have been talking about what we want to do next if there is something.",
+      "zh": "Stewart Butterfield (00:05:28):\n我基本就是在放松。我两年半前离开了 Salesforce，而我女儿现在两岁半——她其实是在我最后一天上班的三天后出生的，所以我花了大量时间陪家人。能在孩子还小的时候陪着他们，是一种莫大的特权。没有新公司要宣布之类的事。我确实收到很多邮件和短信。基本上每隔三到六周就有这么一轮，因为我和 Cal Henderson 一直在聊接下来想做点什么，如果真有什么可做的话。他是 Slack 的 CTO，我们当年也一起做 Flickr，到现在已经共事 23 年了。"
+    },
+    {
+      "en": "(00:06:10):\nBut honestly, the big challenge has been I think these things are destroying the world and what we're good at is making software. So you find some way to make software that helped people use their phones less often, then that would be a big winner, but haven't come up with anything good. A lot of philanthropic work, nothing to announce there yet, but there's some cool projects that I'm working on, and a lot of just personal creative art projects and supporting other artists and stuff like that.",
+      "zh": "(00:06:10):\n但说实话，最大的纠结在于：我觉得这些东西正在毁掉世界，而我们擅长的偏偏是做软件。所以，如果你能想出某种办法，做出让人少看手机的软件，那会是个大赢家，但我们还没想到什么好点子。我做了不少公益方面的事，目前还没有可以宣布的，不过手上有些挺酷的项目在做，另外就是很多个人的创意艺术项目，以及支持其他艺术家之类的事情。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:06:45):\nTo prep for this chat, I talked to so many people that have worked with you over the years to try to figure out what you taught them about building product, building teams, building companies that most stuck with them, that most helped them build amazing products. The first is a concept called utility curves. This came up a bunch across so many people that have worked with you. Talk about what is a utility curve, how you use that to build better products.",
+      "zh": "Lenny Rachitsky (00:06:45):\n为了准备这次对谈，我找了很多这些年与你共事过的人聊，想弄清楚：在做产品、带团队、办公司这些事上，你教给他们的哪些东西最让他们铭记在心，最帮助他们做出出色的产品。第一个是一个叫\"效用曲线\"（utility curves）的概念。很多和你共事过的人都提到了它。说说什么是效用曲线，以及你怎么用它来做出更好的产品。"
+    },
+    {
+      "en": "Stewart Butterfield (00:07:08):\nThis is pretty easy because it's a very familiar S-curve where you have, it's flat and it starts arcing up and then there's a really steep part and then it levels off again. And on the horizontal axis, you can think of cost or effort and on the vertical axis, it's value or convenience. It depends exactly what you're talking about, but the idea is the first bit of effort you put into something doesn't result in a huge amount of value. And then there's some magic threshold where it produces an enormous amount of value and then continued investment doesn't really pay off. The most basic example I can think of is let's say you're making a hammer, and on that bottom axis, it's now quality, and if the hammer has a handle that breaks with any impact, then is totally useless. And if you make it a little bit stronger, it's still pretty useless and it's like junk, junk, junk, junk, junk. Okay, good, great. Then it doesn't matter anymore.",
+      "zh": "Stewart Butterfield (00:07:08):\n这个很好解释，因为它就是大家很熟悉的那条 S 形曲线：一开始是平的，然后开始向上弯，中间有一段非常陡，之后又趋于平缓。横轴你可以理解为成本或投入的精力，纵轴则是价值或便利性——具体取决于你在讨论什么。但核心意思是：你在一件事上投入的最初那部分努力，并不会带来多少价值；然后到了某个神奇的临界点，它会突然产生巨大的价值；再往后继续投入，就不太划算了。我能想到的最基础的例子是，假设你在做一把锤子，这时横轴就变成了质量。如果这把锤子的手柄一敲就断，那它完全没用。你把它做得稍微结实一点，它还是挺没用，就是垃圾、垃圾、垃圾、垃圾、垃圾。好，行了，很棒。再往后，质量高低就无所谓了。"
+    },
+    {
+      "en": "(00:08:06):\nIf you're making an app, okay, this app's going to have users and so let's make a user's table and a database, and so far you have generated no value. The reason I felt like this was so important is because we would talk about a feature, and usually features are thought of as a binary. You either have this feature or you don't. The argument I guess was have we just not invested enough in this or have we got all the value or convenience or quality or whatever that we could get out of this? And we had pointed diminishing returns and it just doesn't matter.",
+      "zh": "(00:08:06):\n如果你在做一款 App，好吧，这个 App 会有用户，那我们就建一张用户表、建个数据库——到目前为止，你还没有创造任何价值。我之所以觉得这件事这么重要，是因为我们讨论一个功能时，通常会把功能看成二元的：要么有这个功能，要么没有。而我想提出的问题是：我们是不是投入还不够？还是说，我们已经把这个功能能带来的价值、便利性、质量，或者别的什么，全都榨取出来了？我们会遇到明显的收益递减点，到那儿之后，再投入就没意义了。"
+    },
+    {
+      "en": "(00:08:46):\nI think in many cases, people will add a feature, it's not good enough and so people don't use it or appreciate it, but now you've added some complexity to the app and then people give up or take it back or they try something in testing and they don't get the results they want, and so they decide that this a thing is worth doing. We would try to really investigate and decide whether we were on the first shallow part of the curve, the second shallow part of the curve, or we're just coming up to it. So I think it's a lot easier to understand the value of this when you're talking about a specific app and a specific feature, but I think it was ultimately helpful in getting people to understand whether something was worth it or not.",
+      "zh": "(00:08:46):\n我觉得很多情况下，人们加了一个功能，但它做得不够好，于是用户不用它，也不觉得它有价值，可你已经给这款 App 增加了复杂度。然后大家就放弃了，或者把它撤回去；也有人在测试里试了一下，没得到想要的结果，就断定这件事不值得做。我们会认真去研究、去判断：我们究竟是在曲线前面那段平缓的部分，还是后面那段平缓的部分，还是正处在即将爬升的位置。所以我觉得，当你谈论一款具体的 App、一个具体的功能时，这套思路的价值更容易理解；但它最终确实帮助大家搞清楚了，一件事到底值不值得做。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:09:31):\nSo just to mirror back what I'm hearing, there's this, if you visualize this curve at the bottom, it's like I don't even know what this is. And then up the curve is like, okay, I sort of get it. And then at the top is, okay, I can't live without this now that I understand what this is for, it feels like it's a really a different way of thinking about getting to the aha moment for someone where they see, okay, saved items, I get it, I need to use this constantly. It feels like this works both for a specific feature and also just for Slack, getting people to even understand here's what Slack can do for you. And then now I can't live without Slack. And essentially this is a lens you use to figure out where to spend product resources because if you don't get up that curve to I get it and I can't live without it, nothing else matters. Is that the framework?",
+      "zh": "Lenny Rachitsky (00:09:31):\n我把我听到的复述一遍，看看对不对。如果你在脑子里画出这条曲线：底部是\"我根本不知道这是什么\"；沿着曲线往上，是\"好吧，我大概懂了\"；到了顶部，就是\"我现在已经离不开它了\"——因为我明白了它是干什么用的。这感觉像是一种很不一样的思路，去思考怎么让用户抵达那个\"啊哈时刻\"：他们看到\"收藏的内容\"，然后明白过来，我需要一直用这个东西。而且我觉得这套思路既适用于某个具体功能，也适用于 Slack 整体——先让人们理解 Slack 能为你做什么，然后他们就离不开 Slack 了。本质上，这是你用来判断产品资源该投在哪儿的一个视角：因为如果你没能沿着曲线爬到\"我懂了、我离不开它\"那一步，其他一切都不重要。这个框架是这样吗？"
+    },
+    {
+      "en": "Stewart Butterfield (00:10:13):\nYeah, and I think then you layer on another concept like the, Bezos used the term divine discontent. The line actually moves because once people are familiar with a piece of software or the way a feature is implemented or something like that, their standards go up, and so there's this competition. And again, this axis can be, utility is the best general term for it, but it could be quality, convenience, speed, it could be any number of things, but as you improve your search capability or as you improve your login experience or your forget password experience or your checkout experience or whatever everyone else is as well. And so there's this continued investment and when forget about thinking about a new feature, you're looking at how the product works overall and usually things get implemented once, and then if they're lucky, they get improved upon periodically. Most things get improved upon very infrequently and some things get improved upon never.",
+      "zh": "Stewart Butterfield (00:10:13):\n对。而且我觉得在这之上还要再叠加一个概念，贝索斯用过一个词叫\"神圣的不满\"（divine discontent）。那条线其实是会移动的：一旦人们熟悉了某款软件，或者某个功能的实现方式之类的东西，他们的标准就会提高，于是就形成了一种竞争。再说一次，这条轴——\"效用\"是最合适的统称，但它也可以是质量、便利性、速度，可以是任何东西。当你在改进搜索能力，或者改进登录体验、忘记密码的体验、结账体验，随便什么，别人也在同步改进。所以需要持续投入。而且先别想着新功能，你看看产品整体的运作方式：通常一个东西只会被实现一次，运气好的话，之后会被周期性地改进。大多数东西被改进的频率极低，还有一些东西从来就没被改进过。"
+    },
+    {
+      "en": "(00:11:22):\nI want to give an example at the absolute extreme because I actually don't know how long this has been, but I try not to criticize other people's software so much because I'm very familiar with the trade-offs and prioritization and how hard it can be and blah, blah, blah, blah. But okay, so most people have the Gmail Calendar app on their phone. I travel a fair bit. I'm mostly in the Eastern Time Zone, sometimes in Mountain Time, sometimes in Pacific, sometimes in English time, and sometimes in Japan, Central Europe. There's maybe 10 time zones, 12 time zones that I would ever choose. When you hit the option to set the time zone on an event in Google Calendar, on the iOS app, it presents all the time zones in the world in alphabetical order. And I mean, there's probably worse orderings, but there's no value in that.",
+      "zh": "(00:11:22):\n我想举一个极端到顶的例子。我其实不知道这个情况持续了多久，但我一般尽量不去批评别人的软件，因为我太清楚其中的取舍、优先级排序有多难，等等等等。不过好吧，大多数人手机上都装着 Gmail 日历 App。我经常出差，大部分时间在东部时区，有时在山地时区，有时在太平洋时区，有时在英国时间，有时在日本、中欧。我可能会用到的时区大概也就十个、十二个。而在 iOS 版 Google 日历里，当你点开给某个日程设置时区的选项时，它把全世界所有时区按字母顺序列出来。我是说，可能还有更糟的排序方式，但这种排法毫无价值。"
+    },
+    {
+      "en": "(00:12:24):\nAnd even when you start searching, it still presents them in alphabetical order by country with that turn. So if I'm in California and I'm trying to set the appointment for next week when I'm back in New York and I type in E-A-S-T and I get a bunch of garbage, okay, Eastern, and then the first one is Eastern Australia, New South Wales, and then Eastern Australia, Queensland, and then Eastern Australia, Daylight Savings and Eastern Australia standard time. And then you're like, \"Well, fuck, I can't remember which one is Daylight Savings and which one is standard time?\" I could keep going like this for a while. This is an app that's used by at least hundreds of millions of people, presumably every single Google employee. It's bananas how bad it is. There's so many, there's all these clever things you could do. Like you know me, I'm on the West Coast, first option should be the East Coast and vice versa. But it definitely shouldn't be that every time zone is presented with equal value. I don't a couple hundred time zones. I grew up in Canada. Newfoundland has its own time zone, which is offset by half an hour. The population of Newfoundland has about half a million people. Not that many people go to visit Newfoundland, maybe a million people in all of history so like a million and a half out of 8 billion people. And there's Newfoundland, the same with China time, which is like 25% of the world's population in this.",
+      "zh": "(00:12:24):\n甚至你开始搜索之后，它依然按国家的字母顺序排列。所以假如我在加州，想给下周回纽约之后的一个约会设时间，我输入 E-A-S-T，出来一堆垃圾。好吧，Eastern（东部），第一个是\"澳大利亚东部——新南威尔士\"，然后是\"澳大利亚东部——昆士兰\"，接着是\"澳大利亚东部夏令时\"和\"澳大利亚东部标准时\"。然后你就想：\"妈的，我记不住哪个是夏令时、哪个是标准时啊？\"这样的例子我还能接着讲一大堆。这是一款至少有几亿人在用的 App，估计每一个 Google 员工都在用。它烂得简直离谱。有那么多聪明的做法可以用。比如你知道我是谁，我在西海岸，那第一个选项就该是东海岸，反过来也一样。但绝对不该把所有时区都以同等权重摆出来。我不需要几百个时区。我在加拿大长大，纽芬兰有自己的时区，偏移量是半小时。纽芬兰的人口大约五十万，去纽芬兰旅游的人也不多，也许有史以来总共一百万人——所以在八十亿人里，涉及的也就一百五十万人。而纽芬兰就在那儿，跟中国时间平起平坐，可中国占了世界人口的百分之二十五左右。"
+    },
+    {
+      "en": "(00:13:51):\nAnyway, that was a little bit longer than I intended to go on this example, but it's crazy because no one's going to switch to Gmail or to G Suite, Google Calendar from Outlook Exchange because the time zone picker is good, so maybe in some sense it doesn't matter, but at the same time there's a real value in delighting customers and there's an emotional connection that they form or don't form. And in some cases that could be really positive like they would recommend it. And when they switch companies or decide to start their own company, they're going to choose to use this product or advocate for it because of that emotional connection and vice versa.",
+      "zh": "(00:13:51):\n总之，这个例子比我原本打算讲的长了不少。但这事很荒唐，因为没有人会因为时区选择器好用，就从 Outlook Exchange 换到 Gmail、G Suite 或 Google 日历，所以从某种意义上说，这也许无关紧要。但与此同时，让用户感到愉悦是有真实价值的，他们会由此建立、或者不建立一种情感连接。在某些情况下，这种连接可以非常正面，比如他们会主动推荐这个产品；当他们换公司，或者决定自己创业时，会因为这份情感连接而选择使用它、为它站台。反过来也一样。"
+    },
+    {
+      "en": "(00:14:34):\nThey'll also be like, \"I hate this thing that drives me bananas. I really think we should stop using it,\" or advocate for the alternative. And I think people just don't appreciate or come back to those things often enough. And then there's this category of really essential parts of the app again like account creation, sign up, forgot password, things like that, that for most organizations very infrequently get a lot of love and iteration and improvement despite the fact that the quality bar has gone up across the board and continually goes up.",
+      "zh": "(00:14:34):\n他们也会说：\"我讨厌这东西，它让我抓狂，我真觉得我们该停用它了\"，或者转而力挺替代品。我觉得人们对这些事的重视程度不够，也没有足够频繁地回头去看它们。另外还有一类真正属于 App 核心环节的东西，比如创建账号、注册、忘记密码之类，对大多数组织来说，这些环节极少得到充分的打磨、迭代和改进——尽管整个行业的质量门槛已经普遍提高了，而且还在不断提高。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:15:11):\nLet's go down that rabbit hole a little bit more around delight and craft. Slack was famous for being one of the early, let's say consumerized B2B SaaS products. Slack leaned into delight and experience and craft and a great experience. And you just as a product leader, I'd say are known as very taste forward, very craft oriented leader, which is pretty rare and I think continues to be rare. So there's a few things I want to talk about here. One is taste. I heard at a talk, you gave a talk on taste and you have a really unique perspective on just what taste is, what product taste looks like. Can you share that?",
+      "zh": "Lenny Rachitsky (00:15:11):\n那我们顺着\"愉悦感\"和\"匠心\"这条线再往下挖一挖。Slack 很有名的一点是，它是最早那批所谓\"消费级化的 B2B SaaS 产品\"之一。Slack 在愉悦感、体验、匠心和出色的使用感受上投入很重。而作为产品负责人，我觉得你的标签是\"极其看重品味、极其注重工艺\"，这在当时相当少见，我认为到今天依然少见。所以这里有几件事我想聊。第一是品味。我听说你做过一场关于品味的演讲，你对\"品味究竟是什么\"\"产品品味长什么样\"有一套非常独特的看法。能分享一下吗？"
+    },
+    {
+      "en": "Stewart Butterfield (00:15:49):\nThere is a lot of you going back to the utility curves again, people who are obsessed with this one little thing and keep on adding more and more detailed improvements beyond the point where it makes much of a difference. But I guess a couple of things about taste. So one is can you learn to develop it? I think so because the word literally comes from experiencing food and putting stuff in your mouth. And can people become better chefs with training? Yes, absolutely. Undoubtedly, some people have a natural advantage and are born with this ability to make discernments that are difficult for other people to make and stuff like that. But you can definitely practice and you can definitely get better. The second thing I'd say is you can create a real advantage for yourself, for your product, for your company by leaning into it because most people don't have good taste and don't invest. You're probably familiar with, again, Jeff Bezos line, your margin is my opportunity and pretty obvious what he meant by that.",
+      "zh": "Stewart Butterfield (00:15:49):\n再回到效用曲线这个话题，很多人会痴迷于某一个小细节，不断叠加越来越精细的改进，早就超过了还能带来多大差别的临界点。不过关于品味，我想说几点。第一，品味能不能后天培养？我觉得可以，因为这个词本来就来自品尝食物、把东西放进嘴里的体验。人能通过训练成为更好的厨师吗？当然可以。毫无疑问，有些人天生就有优势，生来就具备别人难以企及的辨别力，诸如此类。但你绝对可以通过练习变得更好。第二点我想说的是，你可以在品味上发力，为自己、为你的产品、为公司创造真正的优势，因为大多数人既没有好品味，也不愿在这上面投入。你大概熟悉 Jeff Bezos 那句话——\"你的利润就是我的机会\"，他的意思显而易见。"
+    },
+    {
+      "en": "(00:16:54):\nI would tell the story at Slack over and over again. It actually made it part of the new hire welcome. I'm in Vancouver at our Vancouver office and I'm going for a walk with Brandon Velestuk who's our, at the time creative director for product development, I think that was his title. And we're in the Yaletown neighborhood in Vancouver so there's really narrow sidewalks because it used to be a warehouse district and now it's fancy restaurants and nail salons and boutiques and stuff. And as it does in Vancouver, it starts to rain. We don't have umbrellas. We're walking back to the office and most people have umbrellas and we're on these narrow sidewalks with people coming towards us with umbrellas. We noticed how few people would move their umbrella out of the way. And of course, the other person, their umbrella, the pokey bits are exactly at eye level for people walking towards them. We would get forced off the sidewalk or having to duck down or whatever.",
+      "zh": "(00:16:54):\n在 Slack，我把一个故事讲了一遍又一遍，后来它甚至成了新员工入职欢迎的一部分。当时我在温哥华办公室，和 Brandon Velestuk 一起出去散步，他那时是产品开发的创意总监，我记得是这个头衔。我们走在温哥华的 Yaletown 街区，那里的人行道特别窄，因为过去是仓库区，现在变成了高档餐厅、美甲店、精品店之类的地方。然后就像温哥华常有的那样，下起雨来。我们没带伞，正往办公室走，而大多数人都撑着伞，迎面走来的人也都打着伞。我们注意到，几乎没人会把伞挪开让一让。要知道，对方伞骨的那些尖端，正好就在迎面走来的人的眼睛高度。我们要么被逼下人行道，要么得低头躲开，诸如此类。"
+    },
+    {
+      "en": "(00:17:54):\nIt became a game like we were guessing is this person going to tilt their umbrella out of the way so we can pass or not? And something like one-third of the people would do it. And we had this conversation about it where it's like, okay, I can think of three reasons why people wouldn't do it. One is they have very few avenues in their life to exercise power and this is one of them. And they're just, want to get out there and dominate people and cause suffering. Shouldn't ascribe to malice that which can be ascribed to ignorance so that probably is the explanation for a tiny, tiny, tiny percentage of people.",
+      "zh": "(00:17:54):\n这后来变成了一个游戏：我们猜这个人会不会把伞倾斜一下让我们过去。结果大概只有三分之一的人会这么做。我们就此聊了起来：好吧，我能想到三个理由解释为什么人们不这么做。第一，他们在生活中能行使权力的场合太少，而这算其中一个。他们就是想走出去压制别人、给别人添堵。不过，\"能用无知解释的，就不要归咎于恶意\"，所以这大概只能解释极小极小一部分人。"
+    },
+    {
+      "en": "(00:18:34):\nBut the other two explanations aren't that great either. One is that they see it's happening, they see they're pushing other people off the sidewalk or poking them in the eye or whatever, and they're just like, \"Fuck, that's too bad. I wish there was something I could do about that, but I can't think of anything.\" And the last reason is they just don't notice it all. They're just oblivious to their impact on other people. And they're so in their head, and I can't really think of any other explanations for it besides that.",
+      "zh": "(00:18:34):\n但另外两种解释也好不到哪儿去。一种是，他们看到了正在发生的事，看到自己把别人挤下人行道、或者伞尖戳到别人眼睛，然后心里想：\"唉，真糟糕。要是我能做点什么就好了，可我想不出办法。\"最后一种理由是，他们压根就没注意到。他们完全意识不到自己对别人的影响，整个人都沉浸在自己的世界里。除此之外，我实在想不出别的解释了。"
+    },
+    {
+      "en": "(00:19:03):\nAnd so we would say it's not like tilting your umbrella is our opportunity. That's not a great rephrase of your margin is my opportunity, but your failure to really be consider it exercise this courtesy and really be empathic about other people's experience is an advantage that you can create a critical advantage. I think that there's many reasons why Slack was successful at the moment. It was successful and we think we had a bunch of really wonderful tailwinds and all of that stuff, but it wouldn't have grown the way it did without those little conveniences which caused people to form an emotional connection because a lot of our growth came from startup A uses Slack, and then someone leaves startup A for startup B, and startup B doesn't use Slack yet. And they would be like, \"Oh my God, you guys, you really, this is so good. We got to try it.\" And the spread was driven by that and people really genuinely advocating for it.",
+      "zh": "(00:19:03):\n所以我们常说，倒不是\"把伞倾斜一下就是我们的机会\"——这么改写\"你的利润就是我的机会\"并不高明——而是说，别人没能真正体贴他人、践行这种基本的礼貌、真正对别人的体验感同身受，这就给了你机会，让你能建立起关键性的优势。我认为 Slack 当时之所以成功有很多原因，我们确实赶上了一大堆非常好的顺风因素，等等。但如果没有那些小小的便利之处，它不可能长成后来那个样子——正是这些细节让人产生了情感连接。因为我们很大一部分增长来自这样的路径：创业公司 A 在用 Slack，有人从 A 离职去了创业公司 B，而 B 还没用 Slack。这人就会说：\"天哪，各位，这东西真的太好用了，我们必须试试。\"传播就是这么被推动起来的，是人们真心实意地在为它背书。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:20:07):\nThat is an amazing metaphor. I love that one moment became a value of product craftsmanship at Slack.",
+      "zh": "Lenny Rachitsky (00:20:07):\n这个比喻太妙了。我很喜欢那一刻竟然变成了 Slack 关于产品匠心的一条价值观。"
+    },
+    {
+      "en": "Stewart Butterfield (00:20:14):\nTilt your umbrella was a very common saying on company swag and stuff like that.",
+      "zh": "Stewart Butterfield (00:20:14):\n\"Tilt your umbrella\"（把伞倾斜一下）是公司周边物料上非常常见的一句话，诸如此类。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:20:20):\nIs there an example, I imagine there are many, but from the time of building Slack, especially in the early days where you chose to go big on craftsmanship and experience and delight versus speed where you thought looking back that was a really great idea and worth really core just to success.",
+      "zh": "Lenny Rachitsky (00:20:20):\n有没有什么例子——我想应该有很多——是在做 Slack 的时候，尤其是早期，你们选择在匠心、体验和愉悦感上重投入，而不是求快，事后回头看觉得那真是个非常正确的决定，甚至是成功的核心要素？"
+    },
+    {
+      "en": "Stewart Butterfield (00:20:37):\nHere's a bunch of little examples. Someone else came up with this idea, and I'm trying to remember who it was, but let's see, maybe Andrea Torres, maybe Ben Brown, something like that who was like, \"Why did we ask people for email address and password if their ownership of the email address was the thing that allowed them to create the account in the first place? Why don't we just ask them for their email address and then send them a link?\"",
+      "zh": "Stewart Butterfield (00:20:37):\n有一堆小例子。有个点子是别人提出来的，我正努力回想是谁，让我想想，可能是 Andrea Torres，也可能是 Ben Brown，差不多是这样的人。他说：\"既然用户对邮箱的所有权本来就是他们能创建账号的前提，那我们为什么还要问他们要邮箱和密码？为什么不直接问邮箱，然后给他们发个链接？\""
+    },
+    {
+      "en": "(00:21:07):\nAnd so when Slack's first version of the mobile app came out, we're like, \"Typing your password on your phone if you have any minimal threshold of password hygiene is a terrible experience.\" Capital H, lowercase Q, six, caret, period. So let's just have them enter the email address. We'll send them a link. The link will automatically open the app and authenticate them. And so there's one, a little example.",
+      "zh": "(00:21:07):\n所以当 Slack 第一版移动端 App 出来时，我们就想：\"只要你对密码安全性有哪怕最低限度的要求，在手机上输密码都是极其糟糕的体验。\"大写 H、小写 q、数字 6、脱字符、句号。那就干脆只让他们输入邮箱地址，我们发一个链接过去，链接会自动打开 App 并完成身份验证。这就是一个小例子。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:21:33):\nWow. So you guys invented the magic link experience.",
+      "zh": "Lenny Rachitsky (00:21:33):\n哇，所以是你们发明了 magic link（魔法链接）这套体验。"
+    },
+    {
+      "en": "Stewart Butterfield (00:21:36):\nSomeone else invented. I want to be clear that I had seen that idea somewhere else, someone else, a blog post about it or something like that. But we were the first ones, to my knowledge, that really scaled that and made it a standard. There is another one which we really puzzled about in the very early days where people have a long history of using messaging apps from AOL Instant Messenger to SMS to WhatsApp, where their expectation is they get a notification for every message that's received. And in the case of Slack, that doesn't make as much sense because you're a member of many channels and the messages may not be for you, and so that's why we have the @ tagging people. And we certainly didn't invent that, that was Twitter.",
+      "zh": "Stewart Butterfield (00:21:36):\n是别人发明的。我想说清楚，我在别的地方见过这个想法，别人写的博客文章之类的。但据我所知，我们是第一个真正把它规模化、并让它成为标准做法的。还有一个例子，早期我们为此纠结了很久：人们使用即时通讯工具的历史很长，从 AOL Instant Messenger 到短信再到 WhatsApp，他们的预期是每收到一条消息就有一次通知。但在 Slack 里这就不太合理了，因为你同时是很多频道的成员，那些消息未必是发给你的，这也是为什么我们有 @ 提及功能。当然这不是我们发明的，是 Twitter 先做的。"
+    },
+    {
+      "en": "(00:22:23):\nBut what we realized was people were signing up for Slack, and it's one engineer on this team inside of this larger organization, inside this larger company, and they would pull in the person next to them and they would say, \"Let's try it out.\"",
+      "zh": "(00:22:23):\n但我们意识到，人们注册 Slack 的场景往往是：某个大组织、大公司里的某个团队中的一个工程师，他会拉上旁边的同事说：\"咱们试试看。\""
+    },
+    {
+      "en": "(00:22:35):\nAnd then they would send a message and then one person would be like, \"I didn't get a notification. This is bullshit.\"",
+      "zh": "(00:22:35):\n然后他们发了一条消息，另一个人就会说：\"我没收到通知啊。这什么破玩意儿。\""
+    },
+    {
+      "en": "(00:22:43):\nWe reluctantly decided that we had to send notifications for every single message as the default for new accounts. But once you had, I don't remember what the threshold would happen, I think it's once you had received 10 messages, we would pop up this little thing that says, \"Hey, you have our default settings for notifications. We don't want Slack to be noisy for you. Would you like to switch to our-\"",
+      "zh": "(00:22:43):\n我们很不情愿地决定，新账号的默认设置必须是每条消息都推送通知。但一旦达到某个阈值——具体数字我记不清了，好像是收到 10 条消息之后——我们就会弹出一个小提示：\"嘿，你现在用的是我们的默认通知设置。我们不希望 Slack 对你来说太吵。你想不想切换到我们的——\""
+    },
+    {
+      "en": "Stewart Butterfield (00:23:00):\n... For notifications. We don't want Slack to be noisy for you. Would you like to switch to our recommended settings? And then they would just click a link and it would have what should be the default, which is, you only get a notification if it's a DM or someone tags you. But we realized it was worth that investment to get people over the hump. I'll give one more simple one and then one kind of more complex. One, people would just like the, I can't remember if it's called urgent or important, but the flag in Outlook, set the priority of a message for the recipients always got abused inside of every company. As soon as someone does it, everyone's like, \"Okay, I'm going to do that too for my message.\"",
+      "zh": "Stewart Butterfield (00:23:00):\n……通知设置。我们不希望 Slack 对你来说太吵。你想不想切换到我们推荐的设置？\"然后他们只要点一下链接，就会切换成其实本该是默认的那套设置：只有私信或者有人 @ 你时才收到通知。但我们意识到，为了帮用户跨过这道坎，这点投入是值得的。我再举一个简单的例子，然后是一个稍微复杂点的。第一个：Outlook 里那个标记——我记不清叫\"紧急\"还是\"重要\"了——就是给收件人设定消息优先级的那个旗标，在每家公司内部都必然被滥用。只要有一个人用了，所有人都会想：\"行，那我的消息也这么标。\""
+    },
+    {
+      "en": "(00:23:41):\nAnd so all of your messages have the little flag and it becomes useless. We have @everyone, which causes a notification to be sent to every member of the channel when the message is sent and people would start, someone would find this feature inside of a organization. They would @everyone, everyone would get a notification and then the next person to send a message who was like, \" Well, my thing's more important than Bob's thing. I'm going to also @everyone.\" And it became really obnoxious and people would complain about it, but it was, I don't know, I guess tragedy of the commons. It's not quite exactly the same thing, but it was this real dynamic that happened over and over again.",
+      "zh": "(00:23:41):\n于是你所有的消息都带上了那个小旗子，这个标记也就失去了意义。我们有 @everyone 这个功能，一旦有人用它发消息，频道里的每个成员都会收到通知。结果就是，某个组织里有人发现了这个功能，他 @everyone，所有人都收到通知；接着下一个要发消息的人就想：\"我的事比 Bob 的事更重要，我也要 @everyone。\"这就变得非常烦人，大家纷纷抱怨。我不知道该怎么形容，大概算是公地悲剧吧——虽然不完全是一回事，但这种情形确实一遍又一遍地上演。"
+    },
+    {
+      "en": "(00:24:16):\nSo we came up with what was called the shouty rooster, and internally we said, \"Don't be a cock.\" But we didn't obviously say that publicly when you @everyone, a little rooster would pop up and it would have you sound waves coming out of its mouth and being really obnoxious and say, \"Hey, this is going to cause a notification for 147 people in eight different time zones. Are you sure you want to send this message with the @everyone?\" And of course, that worked amazingly and it dropped off. And again, it was really trying to shape people's behavior so that they used, one is not to be very flexible, but we knew that there was ways to use it that would be annoying and difficult for everyone. And so try to shape the communication culture inside the organization to take best advantage on it.",
+      "zh": "(00:24:16):\n于是我们做了一个叫\"吵闹公鸡\"（shouty rooster）的东西，内部我们说\"别当那只鸡\"（Don't be a cock，一语双关）。当然对外我们不会这么说。当你 @everyone 时，会弹出一只小公鸡，嘴里发出声波，一副很讨人嫌的样子，然后提示你：\"嘿，这条消息会给分布在八个不同时区的 147 个人发送通知。你确定要带着 @everyone 发出去吗？\"效果当然好得惊人，滥用一下子就降下来了。这同样是在塑造用户的行为，让他们用得更恰当——倒不是说这个功能不够灵活，而是我们知道有些用法会让所有人都觉得烦、都觉得难受。所以我们试着去塑造组织内部的沟通文化，让大家把这个功能用在最合适的地方。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:25:02):\nThat feature still exists. I see that rooster all the, no, I don't see it all, well, actually I do @channel, because I run a big Slack, so I see that rooster, that survived.",
+      "zh": "Lenny Rachitsky (00:25:02):\n这个功能现在还在。我时不时就能看到那只公鸡——不，也不是经常看到……好吧，其实我还真会看到，因为我管着一个很大的 Slack，会用 @channel。那只公鸡活下来了。"
+    },
+    {
+      "en": "Stewart Butterfield (00:25:11):\nYeah. Yeah, that survived and good because it was a trivially easy thing to implement and made a really big difference. But it also taught people how the product worked, because people probably didn't know that @everyone or @channel... Didn't think about the cost, at least.",
+      "zh": "Stewart Butterfield (00:25:11):\n对，它活下来了，这是好事，因为实现起来极其简单，却带来了很大的改变。它还顺带教会了用户产品是怎么运作的——大家原本可能并不知道 @everyone 或 @channel 意味着什么，至少没想过它的代价。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:25:31):\nGenius.",
+      "zh": "Lenny Rachitsky (00:25:31):\n天才之举。"
+    },
+    {
+      "en": "Stewart Butterfield (00:25:32):\nYeah. Here's one more. So we decided we were going to Do Not Disturb as a feature. And we had this, not conundrum, but you're trying to take into account all the different uses of Slack because by the time we implemented this, 2017, there was tens of thousands of paying customers, the organizations, hundreds of probably millions of users, maybe hundreds of thousands of organizations. I don't remember how many. And everyone had set up stuff the way that they liked it, including things like ops alerts going into channels for on-call engineers for some of the biggest systems and apps in the world. And so we couldn't just deploy it right away. We realized that some of the decision-makers, the owners of the organizations were going to have really strong opinions about this. We also realized that some of the end users are going to have strong opinions, and we wanted to figure out a way to balance the concerns and give people appropriate means of control.",
+      "zh": "Stewart Butterfield (00:25:32):\n是啊。再讲一个。我们决定做\"免打扰\"（Do Not Disturb）这个功能。当时遇到的不算难题，但你必须把 Slack 的各种使用场景都考虑进去：到我们真正实现它的 2017 年，已经有数万个付费客户组织、大概几百万用户，也许是几十万个组织，具体数字我记不清了。每个人都按自己喜欢的方式配置好了环境，其中包括把运维告警推送到频道里，供世界上一些最大系统和应用的值班工程师使用。所以我们不能直接上线了事。我们意识到，一些决策者、也就是组织的所有者，对这件事会有非常强烈的意见；同时也意识到，一些终端用户也会有强烈意见。我们想找到一个办法，平衡各方的顾虑，给每个人合适的控制权。"
+    },
+    {
+      "en": "(00:26:37):\nSo we came up with this really elaborate system for the rollout, which was, we told everyone, I'm sorry, every Slack administrator that this was coming weeks before it came. And we told them that we were going to set a default for their organization, which I believe was either 7:00 P.M. to 7:00 A.M. in their local time zone, or 8: 00 A.M. to 8:00 P.M., I can't remember which it was, but also that they could override that default, and also that the individual end users could override that system owner default. And finally, that the system owner could, if they changed the default again, would override all of the end user's preferences and then the end users could override them again. And it wasn't to create this dynamic where people were at war, but so that you could change a policy and then people could still customize and stuff like that.",
+      "zh": "(00:26:37):\n于是我们为这次上线设计了一套相当复杂的机制：在功能推出前几周，我们就通知了所有人——抱歉，是所有的 Slack 管理员——告诉他们这个功能要来了。我们告诉他们，我们会为其组织设置一个默认时段，我记得是按当地时区的晚上 7 点到早上 7 点，或者早上 8 点到晚上 8 点，具体哪个我记不清了；同时他们可以覆盖这个默认设置，而每个终端用户又可以覆盖组织所有者设定的默认值。最后，如果组织所有者再次修改默认设置，就会覆盖所有终端用户的偏好，而终端用户还可以再改回来。这么做不是要制造一场互相拉锯的战争，而是让你能调整政策，同时用户仍然可以自行定制，诸如此类。"
+    },
+    {
+      "en": "(00:27:32):\nBut this was a much longer and more convoluted process, but it allowed the millions of people who were using Slack to get the feature without creating a bunch of conflict and without people turning it off automatically. And I think critically, with setting a bunch of defaults, because if we didn't set the default, most people wouldn't turn it on at all. If we didn't default you to Do Not Disturb from 8:00 P.M. to 8:00 A.M. you probably, if you're the average person, wouldn't ever do it yourself. So that's another elaborate example where I think that investment made sense because it was a critical feature for a lot of people. And if we hadn't done it that way, I think it would've caused a lot of complaints and conflict and stuff like that.",
+      "zh": "(00:27:32):\n这个过程要漫长得多，也曲折得多，但它让数百万 Slack 用户拿到了这个功能，既没有引发一堆冲突，也没有让人一上来就把它关掉。我认为关键在于设好一系列默认值：如果不设默认值，大多数人根本不会去开启它。如果我们不默认给你设上晚 8 点到早 8 点的免打扰，作为一个普通用户，你大概永远不会自己去设。所以这是另一个精心设计的例子，我认为这份投入是值得的，因为对很多人来说这是个关键功能。如果不这么做，我想会招来大量抱怨和冲突之类的问题。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:28:22):\nThose are amazing examples. I very much appreciate that Do Not Disturb feature when you guys launched that. I still remember that coming out. I'm sure a lot of people are very thankful for that.",
+      "zh": "Lenny Rachitsky (00:28:22):\n这些例子太棒了。你们推出免打扰功能的时候，我特别感激。我至今还记得它上线的情形。我相信很多人都对此心存感谢。"
+    },
+    {
+      "en": "Stewart Butterfield (00:28:30):\nYeah.",
+      "zh": "Stewart Butterfield (00:28:30):\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:28:31):\nSomething else I heard that you often espouse, which is counterintuitive to a lot of people is about friction, friction in the product experience. That friction is actually often a good thing. It's a feature, not a bug a lot of times if you use it well. Talk about your experience there.",
+      "zh": "Lenny Rachitsky (00:28:31):\n我还听说你经常宣扬另一个观点，对很多人来说是反直觉的，就是关于摩擦——产品体验中的摩擦。摩擦其实往往是件好事，用得好的话，它是特性而不是缺陷。聊聊你这方面的经验吧。"
+    },
+    {
+      "en": "Stewart Butterfield (00:28:46):\nYeah. So yes, and there's also another issue around friction, which is it became like a mantra or just kind of an assumption that you should always be trying to remove friction. And in some cases that's true. We would talk about it in Slack. It was hard to market. It was hard to explain what it was if you had never used it before. You could say a messaging app for businesses or whatever, but a critical disadvantage to Slack doing out-of-home advertising, putting up a billboard versus beer or cars is, no one needs to be explained why they would want a car or beer, but everyone will have to explain one day why they want Slack. And so the problem there is comprehension, and this will come up an enormous amount. So now imagine you want to get tickets to the Taylor Swift concert in San Francisco and you go to the Ticketmaster website.",
+      "zh": "Stewart Butterfield (00:28:46):\n好。是的，关于摩擦还有另一个问题：它几乎变成了一句口号，或者说一种想当然的假设——你应该始终设法消除摩擦。某些情况下确实如此。我们在 Slack 内部也讨论过这个。Slack 很难做营销，如果你从没用过它，很难解释清楚它是什么。你可以说它是\"面向企业的消息应用\"之类的，但 Slack 做户外广告、立广告牌，相比啤酒或汽车有一个关键的劣势：没人需要别人解释为什么想要一辆车或一瓶啤酒，但每个人总有一天需要别人来解释，为什么他会想要 Slack。所以这里的问题是\"理解\"，而这一点会反复大量出现。现在设想一下，你想买 Taylor Swift 在旧金山演唱会的门票，于是你打开了 Ticketmaster 的网站。"
+    },
+    {
+      "en": "(00:29:43):\nIf you think about both your comprehension, it's perfect to this case. And that translates into the specificity of your intent and the degree of your intent is also kind of maxed out. So look, I really want to get these tickets. I know exactly what they are. They're Taylor Swift tickets for this date at this venue. And so in that scenario, it doesn't really matter if Ticketmaster's website is slow, it doesn't really matter if the payments page errors out, you're going to persist and get through it. So obviously they're better to reduce friction, but in some sense there's not a huge amount of value in doing that. For most creators of products, there are a handful of cases where that really is true for you as well. And they include things like user registration, authentication, checkout flows for e-commerce. I am significantly more likely to buy something if there's Apple Pay or Shop Pay or something like that.",
+      "zh": "(00:29:43):\n想想你的理解程度——在这个场景里它是满分的。这也转化为你意图的明确程度，而你意图的强度同样接近拉满。也就是说：我真的很想买到这些票，我非常清楚它们是什么——某月某日、某个场馆的 Taylor Swift 演唱会门票。在这种情况下，Ticketmaster 网站慢一点其实无所谓，支付页面报错也无所谓，你会坚持下去，直到搞定。当然，减少摩擦总是更好，但从某种意义上说，这么做带来的价值并没有那么大。对大多数产品的创造者来说，只有少数几种情况对你也真的成立，比如用户注册、身份验证、电商的结账流程。如果有 Apple Pay 或 Shop Pay 之类的支付方式，我买东西的可能性会显著提高。"
+    },
+    {
+      "en": "(00:30:44):\nI'm significantly less likely to carry through the purchase of something if I have to manually enter all of the fields of my address one at a time rather than having one of those address pickers. It's crazy, but the issue is my intent isn't always 100%, and the specificity of my intent isn't always 100%. So if your thing is direct to consumer T-shirts and you acquire customers through Instagram ads, all of them know what T-shirts are. It's like, \"This looks like a good T-shirt to me.\" But I'm rarely 100% intent. I might have a very specific intent, but my intent's like 70%. So if you're, the amount of friction is above that, I'm not going to do it. But now, okay, people coming to Slack.com, some friend had mentioned Slack and talked their ear off at some point months ago, and then they saw a news article and then they saw someone's tweet and then they saw an ad on about the website they were visiting and they finally said, \"Okay, I'm going to go to this website.\"",
+      "zh": "(00:30:44):\n反过来，如果要我一个字段一个字段地手动填完整地址，而不是用那种地址自动选择器，我完成购买的可能性就会显著下降。这听起来很夸张，但问题在于：我的意图并不总是 100%，意图的明确程度也不总是 100%。所以如果你做的是 DTC（直接面向消费者）的 T 恤生意，通过 Instagram 广告获客，那所有人都知道 T 恤是什么，他们的想法是\"这件 T 恤看着不错\"。但我很少是 100% 想买。我的意图可能非常明确，但强度只有 70% 左右。这时候如果摩擦超过了那个水平，我就不会买了。再看 Slack.com 的情况：某个朋友几个月前跟你提过 Slack，絮絮叨叨说了一大通；后来你看到一篇新闻报道，又看到某人的一条推文，再后来在你浏览的某个网站上看到一条广告，你终于说：\"好吧，我去看看这个网站。\""
+    },
+    {
+      "en": "(00:31:46):\nSo their intent is at the absolute minimum threshold, it was before that last event happened, they were below and now they're above, but they're just above. The specificity of their intent like, \"I need to get Taylor Swift concerts for this date at this venue.\" Is also very low, because they're like, \"It's a work thing. I'm not sure it's a spreadsheet or a calendar or exactly what it is.\" So they were coming in at 0.1% over these critical thresholds. What was the challenge? It wasn't friction, because it's not like they were aiming for something and they knew what they were aiming for and they were just trying to get themselves to that point.",
+      "zh": "(00:31:46)：\n所以他们的意图正好处在最低门槛上——在最后那件事发生之前，他们还在门槛之下，现在刚刚越过，但只是刚刚越过。而他们意图的具体程度也很低，不像\"我要买某个日期、某个场馆的 Taylor Swift 演唱会门票\"那样明确，而是\"这是个跟工作有关的东西，我不确定它到底是表格、日历还是别的什么\"。所以他们进来时，只比这些临界阈值高出 0.1%。这时候的挑战是什么？不是摩擦。因为他们并不是瞄准了某个目标、清楚知道自己要什么，然后努力把自己送到那个点上。"
+    },
+    {
+      "en": "(00:32:34):\nWhat we had to worry about was creating comprehension and in two senses, what is this thing? And what am I supposed to do next? And that creation of comprehension in the sense of explaining stuff, that creation of comprehension in the sense of the design of the UI, of the screen, of the page or whatever, and the visual hierarchy and the affordances that are there and the indication of things to interact with and which thing should be the next thing to do and all that stuff, that becomes really critical.",
+      "zh": "(00:32:34)：\n我们真正要操心的是建立理解，而且是两层意义上的理解：这东西是什么？我接下来该做什么？一层是通过解释说明来建立理解，另一层是通过设计来建立理解——UI、屏幕、页面的设计，视觉层级，界面上提供的可供性（affordance），哪些元素在提示你可以交互，下一步该点哪个，诸如此类。这些变得极其关键。"
+    },
+    {
+      "en": "(00:33:09):\nAnd I think very, very few people recognize that. They're like, \"I want to get people who come to my webpage to the sign up form as quickly as possible.\" But if they don't know what they're signing up for and they don't know what it's going to do after, is it going to spam them? They don't know, \"Am I going to have to pay on the next step or what?\" Then they're just going to back out. And this was a lifelong battle because the remove friction orientation is so deep in people. Again, it really makes a difference in those cases where people do have an intent and they do know what they're trying to do is a poor approach when the challenge is really comprehension, and I think the secret is most, 70%, 80% or whatever of a product design is in that comprehension step because people, if they do ever open the preferences tab and look at all the options, rarely have an idea.",
+      "zh": "(00:33:09)：\n而我觉得，认识到这一点的人非常非常少。他们想的是：\"我要让来到我网页的人尽快走到注册表单那里。\"可如果这些人根本不知道自己在注册什么，不知道注册之后会发生什么——会不会给我发垃圾邮件？下一步是不是就要付钱了？他们一概不知，那就只会退出去。这是一场终身的战斗，因为\"消除摩擦\"这个取向在人们心里扎得太深了。再说一遍，当用户确实有意图、确实知道自己在干什么的时候，减少摩擦真的有用；但当真正的挑战是理解时，这就是个糟糕的做法。我认为秘密在于，产品设计中大部分——70%、80%，或者随便多少——的功夫都在\"理解\"这一步上。因为就算用户真的打开了偏好设置那一栏，看着满屏的选项，他们也很少知道那些是干什么的。"
+    },
+    {
+      "en": "(00:34:09):\nAnd if you can't teach them or make it possible for them to discover what the capabilities are, then they're not going to take advantage of them and they're not going to get as much out of it. And I think that the trick is for most of the unique parts of any application, most of the specific things that your app, your product, your software does are areas where the challenge is going to be comprehension inside of friction. It really could be anything Shopify, the purpose of the service for its end users is generally going to be kind to clear. But most people, most first-time store openers don't know that they can get reports or if they know that they can get reports, they don't know what kinds of reports. And if they know what kinds of reports they can get, they don't know how they can tweak them and what the timing should be and which things that are more important to display.",
+      "zh": "(00:34:09)：\n如果你没法教会他们，或者没法让他们自己发现产品有哪些能力，他们就不会去用，也就得不到那么多价值。我认为诀窍在于：任何应用中大部分独特的部分，你的 app、你的产品、你的软件所做的大部分具体的事情，挑战都在于理解，而不是摩擦。这几乎适用于任何东西。拿 Shopify 来说，这项服务对终端用户的用途大体上是清楚的。但大多数人，大多数第一次开店的人，并不知道可以生成报表；就算知道能生成报表，也不知道有哪些种类的报表；就算知道有哪些种类，也不知道怎么调整它们、时间该怎么设、哪些信息更值得展示出来。"
+    },
+    {
+      "en": "(00:35:03):\nAnd I could go on and on and on and on, and people just don't recognize that. So I want to see if this is still true. I'm just going to open my phone and clock app. And they had the craziest description for alarms. It's a little bit different, but people can look at their own phone. So I have, it says alarms and it says sleep and a vertical bar, wake up and says, no alarm, and a button that says change. And then if you hit it, it says sleep is off. In order to automatically turn on sleep features and edit your schedule, you need to turn sleep on. So obviously sleep was a good name for this thing if you already had a way of getting people to understand it. If you don't, it's ungrammatical and incomprehensible and why would you ever do it? And I got to guess, it's been like this for years, 90 plus percent and maybe 98% of people just do what I do, which is that you just create, \"I want the alarm on and I'm going to set the time for it.\"",
+      "zh": "(00:35:03)：\n这样的例子我可以一直说下去，可人们就是意识不到。我想看看现在是不是还这样，我就直接打开手机上的时钟 app。他们对闹钟的那段描述简直离谱。现在有点不一样了，不过大家可以看看自己的手机。我这儿写着\"闹钟\"，然后写着\"睡眠 | 起床\"，显示\"无闹钟\"，还有一个写着\"更改\"的按钮。你点进去，它说\"睡眠已关闭。要自动开启睡眠功能并编辑你的作息安排，你需要先打开睡眠。\"很显然，如果你已经有办法让用户理解这个东西，那\"睡眠\"是个不错的名字。可如果没有，这句话就既不通顺又不知所云，那你干嘛要这么写？我敢打赌，这么多年一直是这样：90% 以上、也许 98% 的人跟我一样，就是\"我要开个闹钟，我要给它设个时间\"，仅此而已。"
+    },
+    {
+      "en": "(00:36:11):\nAnd I don't know what turning sleep on does, but it's just the lack of comprehension prevents people from getting the value. And I'm sure that there's a bunch of value behind turning sleep on, whatever that means and people spend a lot of time on those features and it integrates with biometrics and your watch or who knows. Again, I still don't know because turning sleep on is like, what does that do? And what is it going to cost me? And what impact it's going to have? Those examples are just to me all over the place. And the reason I don't use most software where there was an actual choice point or the reason I don't use most features where there was a choice point for me is because I didn't understand what they were going to do and I don't give a shit. And if there is one mantra that I would use to replace that it's, Don't Make Me Think, I don't know if you remember that book.",
+      "zh": "(00:36:11)：\n我不知道打开\"睡眠\"会怎么样，但正是这种理解上的缺失，让人们拿不到价值。我确信\"打开睡眠\"背后有一大堆价值——不管那到底是什么意思——人们在这些功能上花了大量时间，它还跟生物指标、跟你的手表打通，谁知道还有什么。可我还是不知道，因为\"打开睡眠\"到底是干什么？我要付出什么代价？会带来什么影响？这类例子在我看来到处都是。我之所以不用大多数软件里那些需要我做选择的功能，或者说，凡是有选择点的地方我大多不去用，原因就是我不明白它们要干什么，而且我也懒得管。如果要找一句箴言来替代这种思路，那就是《Don't Make Me Think》（别让我思考）——不知道你还记不记得那本书。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:37:02):\nAbsolutely.",
+      "zh": "Lenny Rachitsky (00:37:02)：\n当然记得。"
+    },
+    {
+      "en": "Stewart Butterfield (00:37:04):\nYeah. And honestly, it's been many more than 10 years since I read it, so I don't even remember all of the examples in the book, but as a mantra that was up there with utility curves because for two reasons. One is it's just like it's expensive to make a decision. You literally burn glucose. There's a metabolic action. There's ATP created in the mitochondria and your neurons and a bunch of stuff is happening and people do get decision fatigue and there is cognitive cost of all these things. But also there's an emotional aspect, which is, if your software stops me a second and asks me to make a decision and I don't really understand it, you make me feel stupid. I'm like, \"I don't understand this.\"",
+      "zh": "Stewart Butterfield (00:37:04)：\n是啊。老实说，我读那本书已经是十多年前的事了，书里的例子我都记不全了，但作为一句箴言，它和效用曲线在我心里是同一个级别的。原因有两个。第一，做决定本身就是有成本的，你真的会消耗葡萄糖。这是一个代谢过程：线粒体和神经元里生成 ATP，一堆生理活动正在发生。人确实会产生决策疲劳，所有这些事情都有认知成本。第二还有情绪层面：如果你的软件把我拦下来一秒钟，要我做某个决定，而我根本不理解它，那你就让我觉得自己很蠢。我会想：\"我看不懂这个。\""
+    },
+    {
+      "en": "(00:37:50):\nSome people, maybe their orientation is, \"Okay, the software is stupid.\" But I think most people are like, \"Oh, I'm dumb.\" And if you ever talk to people who aren't especially technologically savvy, the canonical example is people who are under 50 talking to their parents about using some piece of software and what they're supposed to do, the parents always feel stupid like they're the ones that are wrong. And so if you're causing people to think, in the best case, it's unnecessary use of their biological resources, and in the worst case you've now made them feel bad, emotionally bad, and they're going to associate that with the product forever. And these are things that are just kind of rolling one into the other.",
+      "zh": "(00:37:50)：\n有些人可能会反过来想：\"行吧，是这软件蠢。\"但我觉得大多数人的反应是：\"唉，是我笨。\"你要是跟不太懂技术的人聊过就知道，最典型的例子就是五十岁以下的人教自己父母用某个软件、告诉他们该怎么操作——父母总觉得自己很蠢，觉得是自己不对。所以，如果你逼着用户去思考，往好了说，是在无谓地消耗他们的生理资源；往坏了说，你已经让他们感觉糟糕了，情绪上的糟糕，而且他们会把这种感觉永远跟你的产品绑在一起。这些事情都是一环扣一环、层层叠加的。"
+    },
+    {
+      "en": "(00:38:35):\nSo I'm going to keep going with one last thing, because they just kind of come together, which is along with reduced friction, it's like reduce the number of clicks or taps it takes for someone to accomplish something which is almost always exactly the wrong thing. It's the easiest way you could make any action in your app, a single click or tap by just exposing every single possibility on one screen that scrolls for thousands and thousands and thousands and thousands of pages. And obviously that's terrible. So why do people think that a little bit of that is good? And here's an example. You open a menu, there's 14 things that people might want to do.",
+      "zh": "(00:38:35)：\n我再讲最后一点，因为它们本来就是连在一起的。跟\"减少摩擦\"配套的，还有\"减少用户完成一件事所需的点击或轻触次数\"——而这几乎总是恰恰错误的方向。想让 app 里的任何操作都变成一次点击或轻触，最简单的办法就是把所有可能性统统摊在一个屏幕上，让它往下滚上成千上万页。这显然糟透了。那为什么人们会觉得，稍微这么干一点就是好的呢？举个例子：你打开一个菜单，里面有 14 件用户可能想做的事。"
+    },
+    {
+      "en": "(00:39:22):\nLevel one is group them into like items and put a vertical, sorry, horizontal divider between them so at least people can kind of chunk and see what there is. Step two is present the two or three most common things or the five most common things, whatever and then have some form of other and then you go to a sub menu that has more items and the decision of how to tune that becomes incredibly important. I'm going to pick on Google again just because it is, I feel like I'm Donald Trump here, but I'm going to interrupt myself again with a story. It's-",
+      "zh": "(00:39:22)：\n第一层做法是把同类的归到一组，中间加一条竖的——抱歉，是横的分隔线，这样至少用户能分块看清都有些什么。第二步是把最常见的两三件事、或者五件事放在前面，随你怎么定，然后留一个\"其他\"之类的入口，点进去是一个包含更多项目的子菜单。而怎么调校这个取舍，就变得极其重要。我又要拿 Google 开刀了，纯粹因为它就是那样——我感觉自己这会儿像 Donald Trump 似的，不过我还是再打断自己一下，讲个故事。那是——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:39:57):\nYeah, let's do it.",
+      "zh": "Lenny Rachitsky (00:39:57)：\n好啊，讲吧。"
+    },
+    {
+      "en": "Stewart Butterfield (00:39:58):\nAt some conference or event, I don't remember what it was, and this is probably eight years ago and we're in the bar after the sessions ended at this thing. John Collison from Stripe is there and Sundar, CEO of Google is there. And John, sorry, Patrick goes up to Sundar and they can talk about anything. Stripe wasn't the behemoth, it was now at that point, but it was still a significant company, was up and coming. And what does Patrick want to talk to the Sundar about? It's in the Gmail app, the dragging of people. When you reply all to a message, you often want to change the two recipient to CC and move someone from CC to two or something like that. And just how physically the degree of dexterity that's required to do that inside of the Gmail app is very high.",
+      "zh": "Stewart Butterfield (00:39:58)：\n在某次大会或活动上，具体是什么我记不清了，大概是八年前。议程结束后我们在这活动的酒吧里，Stripe 的 John Collison 在，Google 的 CEO Sundar 也在。然后 John——抱歉，是 Patrick——走过去找 Sundar，他们可以聊任何话题。那时候 Stripe 还不是今天这样的庞然大物，但已经是一家颇有分量、势头正劲的公司了。那么 Patrick 想跟 Sundar 聊什么呢？是 Gmail app 里拖动收件人的那个操作。当你回复全部的时候，常常想把某个收件人改成抄送，或者把某个人从抄送挪到收件人，诸如此类。而在 Gmail app 里完成这个动作，对手指灵活度的要求实在太高了。"
+    },
+    {
+      "en": "(00:40:56):\nIt still hasn't been fixed, but it really struck me that Patrick could have asked for anything. It could have been any talk, it could have been a partnership. It was so irritating to him that it worked like this, he couldn't quite get over it. So anyway, back to bashing on Google, who in many respects do an incredible job and there's all kinds of amazing stuff they do on blah, blah, blah, but the Gmail actions on an individual email are broken into two very long menu items that are different. And one of them doesn't exist on either menu. There is an unlabeled icon is the only way to do it, and that's to mark something as unread once it's read. I have no idea why some of the actions are in one menu and some of the actions are in another menu. I think it's because some of them have to do with an individual email and some of them have to do with the whole thread, but it doesn't seem very consistent.",
+      "zh": "(00:40:56)：\n这个问题到现在还没修好。但真正让我印象深刻的是，Patrick 本来可以提任何要求——聊什么都行，谈个合作也行。可 Gmail 那个操作方式让他难受得不得了，他就是过不去这个坎。总之，还是回到吐槽 Google 这件事上。他们在很多方面做得非常出色，在这样那样的地方有一堆了不起的东西，等等等等。但 Gmail 里针对单封邮件的操作，被拆进了两个都很长、而且彼此不同的菜单里。其中有一个操作，两个菜单里都没有，只能通过一个没有任何文字标注的图标来完成，那就是把已读的邮件重新标记为未读。我完全不明白为什么有些操作放在这个菜单，有些放在另一个菜单。我猜可能是因为有些是针对单封邮件的，有些是针对整个会话的，但这看起来实在不怎么一致。"
+    },
+    {
+      "en": "(00:41:55):\nEvery possible thing is listed there in one place. And so it becomes incredibly difficult to use because sometimes you have to tap in both menus, read all of the options, and say, \"Okay, I've used the process of elimination and it's not here, so it must be there.\" Uber doesn't work like this anymore, but when I first brought this up to people inside of Slack, there was a moment when the Uber app, when you opened it was just, \"Where would you like to go?\" And other. And other was everything like change your payment method, set your location, anything you could do in Uber. And that was perfect because almost all the time people just wanted to choose where they wanted to go. Sometimes you wanted to change where your pickup was because you weren't there yet or whatever. And that was just like, what could be simpler than, \"I'm going to tell you where I want to go or I'm going to achieve something else.\"?",
+      "zh": "(00:41:55)：\n所有可能的操作全都堆在同一个地方。结果就是极其难用，因为有时候你得把两个菜单都点开，把所有选项通读一遍，然后说：\"好吧，我用排除法确认了，不在这儿，那肯定在那儿。\"Uber 现在已经不是这样了，但我最早在 Slack 内部提起这件事的时候，有一阵子 Uber 的 App 打开后就只有两个选项：\"你想去哪儿？\"和\"其他\"。而\"其他\"里装着一切——改支付方式、设置位置，你在 Uber 里能做的任何事都在里面。这就很完美，因为绝大多数时候，人们只是想选一个目的地。偶尔你想改一下上车点，因为你还没走到那儿，或者别的什么原因。还有什么能比\"我要告诉你我想去哪儿，或者我要做点别的事\"更简单呢？"
+    },
+    {
+      "en": "(00:42:47):\nI really tried to push people to what is the thing that people, or what is the two things or what is maybe three things that people could want to do here and then put everything behind other. And then if it takes them eight clicks or taps to do something, but every single one is trivially easy, that's great. If you reduce that to two clicks or taps, but every part of it is this fraught decision where I'm opening all of the menus and trying to figure out which thing is the right thing, and the more, comparing three things to each other is this difficult four things, it's kind of geometrically more expensive to compare 15 different options all to the other to see if this is the one that you might want. That just becomes impossibly expensive. So to me, those are all really connected. And if people could get over the idea of reducing friction as the [inaudible 00:43:42] or reducing the number of clicks or taps to do something and instead focus on how can I make this simple? How do I prevent people from having to think in order to use my software? How can I make this trivially easy? One last example, because this was really influential for me. So I was going back and forth in Vancouver in San Francisco at the time when we were talking about all this inside of Slack, and I was behind a teenager in line aboard the plane and it was like, we're on the jet way. It took a long time. And I was watching her use Snapchat and it was insane.",
+      "zh": "(00:42:47)：\n我一直努力推动大家去想：用户在这里想做的事，究竟是哪一件？或者是哪两件？最多也许是三件？然后把其余所有东西都塞进\"其他\"里。这样一来，哪怕完成某件事需要八次点击或轻触，只要每一步都简单到不用动脑，那就很好。反过来，如果你把它压缩到两次点击，但每一步都是让人纠结的选择——我得把所有菜单都展开，琢磨哪个才是对的——而且比较三个选项已经够费劲了，四个更难，要在十五个选项之间两两比对、判断哪个可能是自己想要的，成本几乎是几何级数上升的。那就变得贵到无法承受。所以在我看来，这些道理都是相通的。如果大家能放下\"减少摩擦\"这个[听不清 00:43:42]、放下\"减少完成某件事所需的点击次数\"这种执念，转而去想：我怎么才能让它变简单？我怎么才能让用户不必思考就能用上我的软件？我怎么才能让它简单到不值一提？最后再举一个例子，因为它对我影响特别大。当时我们在 Slack 内部讨论这些话题，我在温哥华和旧金山之间来回飞。有一次登机排队，我前面站着一个十几岁的女孩，我们已经站在廊桥上了，等了很久。我就看着她用 Snapchat，那场面简直疯狂。"
+    },
+    {
+      "en": "(00:44:11):\nShe was tapping at least four times a second, sometimes six or seven times a second. It was like dismissing stories and doing stuff. But there was a fluidity to it because everything was like, do I want to see this again? Do I want to see the next story from this person? Do I want to switch to a different person? Instead, a notification came up, she answered someone's thing, she took a selfie of herself and everything was just like... So she was tapping four times a second for six minutes. I mean, probably there was some breaks in there. And that was the highest and best use of Snapchat for a 15 year old girl in 2016 or whenever that was. And imagine if the goal was to try to make her tap less, how much of an impediment it would've been to the experience that both her and Snapchat wanted to create?",
+      "zh": "(00:44:11)：\n她每秒至少点四下，有时候一秒六七下。就是在划掉故事、做各种操作。但整个过程有一种流畅感，因为每一下都对应着一个选择：这个我还想再看一遍吗？要不要看这个人发的下一条故事？要不要换个人看看？中间弹出一条通知，她就回复了别人；然后自拍一张，一切都是那样……她就这样每秒点四下，持续了六分钟。当然，中间大概也有一些停顿。而对一个 2016 年（或者随便哪一年）的十五岁女孩来说，这就是 Snapchat 最高、最好的用法。想象一下，如果当时的目标是让她少点几下，那对她和 Snapchat 双方都想创造的那种体验，会是多大的阻碍？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:45:06):\nIt's so fun to listen to this and the examples you gave of, it gives us a lot of insight into the way your mind works of just constantly unsatisfied with the way other products work with your product. And I think that's core. Patrick is a good example of Stripe. I feel like that's a recurring theme with very successful product leaders is just constantly unsatisfied and unhappy with how things work.",
+      "zh": "Lenny Rachitsky (00:45:06)：\n听你讲这些特别有意思。你举的这些例子，让我们对你脑子里的运作方式有了很多了解——你对别的产品、对自己产品的运作方式，永远都不满意。我觉得这是核心。Patrick 就是 Stripe 的一个好例子。我感觉这是那些非常成功的产品负责人身上反复出现的主题：永远不满足，永远对现状不高兴。"
+    },
+    {
+      "en": "Stewart Butterfield (00:45:27):\nYeah.",
+      "zh": "Stewart Butterfield (00:45:27)：\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:45:28):\nI love just even the way you summarize this, just a really good reframing of, instead of obsessing with reducing friction and reducing steps, instead think, how do I reduce the amount of thinking the user has to do? I've never heard of it described as, you have to think about the ATP and glucose being used to actually think, and your goal is to reduce that versus let's just reduce friction, reduce clicks.",
+      "zh": "Lenny Rachitsky (00:45:28)：\n我特别喜欢你总结这件事的方式，这是一个非常好的重新框定：与其执着于减少摩擦、减少步骤，不如换个思路——我怎么才能减少用户需要付出的思考量？我从没听过有人这样描述：你得考虑真正用来思考所消耗的 ATP 和葡萄糖，你的目标是降低这个消耗，而不是笼统地说\"我们减少摩擦、减少点击吧\"。"
+    },
+    {
+      "en": "Stewart Butterfield (00:45:52):\nYeah. I think in my more cynical examples, I would say to people, \" Stop what you're doing for a second, close-\"",
+      "zh": "Stewart Butterfield (00:45:52)：\n是啊。我想在那些比较刻薄的场合，我会跟人说：\"先把手上的事停一下，闭上——\""
+    },
+    {
+      "en": "Stewart Butterfield (00:46:01):\nStop what you're doing for a second. Close your eyes, take a couple of deep breaths, and then pretend that you're an actual human being. And open their eyes again, and then look at this thing and see, can you figure out what it's supposed to do or say. Or what action you're supposed to take or what the impact will be if you take that action. There's a whole nother related cycle. But before I get into it, I know that I am verbose. I want to wrap up your last example of people being unsatisfied.",
+      "zh": "Stewart Butterfield (00:46:01)：\n先把手上的事停一下。闭上眼睛，深呼吸几次，然后假装自己是一个真正的人。再睁开眼睛，看着这个东西，看看你能不能弄明白它到底该做什么、该说什么，或者你该采取什么行动，以及采取那个行动之后会产生什么后果。这背后还有另一整套相关的循环。不过在讲那个之前——我知道自己话多——我想先把你刚才说的\"人总是不满足\"那个例子收个尾。"
+    },
+    {
+      "en": "(00:46:31):\nSo here's the quote that I was trying to find. This is 2014, so like that was the year that Slack actually launched officially in February. And this is now near the end of the year. I was interviewed by MIT Technology Review and asked if we were working to improve Slack. I said, \"Oh God, yeah. I try to instill this into the rest of the team, but certainly I feel like what we have right now is just a giant piece of shit. It's just terrible and we should be humiliated that we offer this to the public. Not everyone finds that motivational though.\"",
+      "zh": "(00:46:31)：\n这就是我当时想找的那段引文。那是 2014 年，也就是 Slack 在二月正式发布的这一年。当时快到年底了，《MIT 科技评论》采访我，问我们是不是在努力改进 Slack。我说：\"天啊，那当然。我试着把这种想法灌输给团队里的其他人，但至少我自己觉得，我们现在做出来的东西就是一大坨屎。它糟透了，我们把这种东西拿给公众用，应该感到羞耻。不过并不是每个人都觉得这话有激励作用。\""
+    },
+    {
+      "en": "(00:47:06):\nSo I came into the office the next day and people had printed out on like 40 pieces of 8.5 by 11 paper that quote, and pasted it up on the wall. But to me that was like, you should be embarrassed by it. It should be a perpetual desire to improve. You should probably be like, \"Oh, this is great,\" and you could be proud of individual pieces of work. But in the aggregate, if you can't see almost limitless opportunities to improve, then you shouldn't be designing the product, or you shouldn't be in charge of the company, or you shouldn't almost nothing.",
+      "zh": "(00:47:06)：\n结果第二天我到办公室，发现有人把这段话打印在大约四十张 8.5×11 英寸的纸上，贴满了墙。但对我来说，这就是：你应该为它感到难为情。你应该始终有一种想要改进的渴望。你大概也应该会说\"哦，这挺棒的\"，你可以为某个具体的成果感到自豪。但从整体上看，如果你看不到几乎无穷无尽的改进机会，那你就不该做产品设计，不该掌管这家公司，几乎什么都不该干。"
+    },
+    {
+      "en": "(00:47:45):\nAgain, you could reduce it down to a tiny feature is anywhere close to perfect. And if A, that's acknowledged freely inside the organization. And B, people think about continually improving as the goal. And that could be like Six Sigma Toyota, Kaizen, that kind of side of thing. Or it could be that story that... I can't remember his name right now. The guy who started Bridgewater tells about Michael Jordan-",
+      "zh": "(00:47:45)：\n再说一次，哪怕缩小到一个很小的功能，它也远谈不上完美。如果 A，这一点在组织内部能被坦然承认；B，大家把持续改进当成目标——那就成了。这可以是六西格玛、丰田、Kaizen（持续改善）那一类东西。也可以是那个故事……我一时想不起他的名字了。就是创办 Bridgewater 的那个人讲的关于 Michael Jordan 的故事——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:48:11):\nRay Dalio.",
+      "zh": "Lenny Rachitsky (00:48:11)：\nRay Dalio。"
+    },
+    {
+      "en": "Stewart Butterfield (00:48:12):\nYeah, Ray Dalio in his book talks about Michael Jordan learning to ski. Every time he messed up, he wanted the ski instructor to tell him exactly what he was doing wrong. Because to him, every one of those was a gem that he could collect, and he could actually become a good skier. And what he wanted to do was become a good skier. That requires a lot of trust inside the organization.",
+      "zh": "Stewart Butterfield (00:48:12)：\n对，Ray Dalio 在他的书里讲到 Michael Jordan 学滑雪。每次做错动作，他都希望教练明确告诉他到底哪里做错了。因为对他来说，每一条这样的指正都是一颗可以收集起来的宝石，靠着它们他真能成为一名优秀的滑雪者。而他想做的就是成为一名优秀的滑雪者。这需要组织内部有很强的信任。"
+    },
+    {
+      "en": "(00:48:36):\nBut if you can get to the point where like, \"Hey, we are trying to find improvements. We're trying to be critical because you're trying to make this as great as it can possibly be.\" And not always, not with every person, but most of the time with most people, you can get them to the point where that really direct criticism is actually motivational. It is like people are grateful to have the feedback, whether that's coming from their peers inside the company or from end users of the product. Because you realize, oh yeah, that is bad and we should fix it.",
+      "zh": "(00:48:36)：\n但如果你能做到这一步——\"嘿，我们是在努力找出可以改进的地方。我们之所以挑剔，是因为你想把这个东西做到尽可能好。\"——不是每次都行，也不是对每个人都行，但大多数时候、对大多数人，你是可以让他们达到那种状态的：非常直接的批评反而成了动力。人们会感激收到反馈，不管这反馈来自公司内部的同事，还是来自产品的终端用户。因为你会意识到：哦对，那确实很糟，我们应该把它修好。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:49:10):\nThis episode is brought to you by Lovable. Not only are they the fastest growing company in history, I use it regularly and I could not recommend it more highly. If you've ever had an idea for an app but didn't know where to start, Lovable is for you. Lovable lets you build working apps and websites by simply chatting with AI. Then you can customize it at automations and deploy it to live domain. It's perfect for marketers, spinning up tools, product managers prototyping new ideas, and founders launching their next business.",
+      "zh": "Lenny Rachitsky (00:49:10):\n本期节目由 Lovable 赞助播出。他们不仅是历史上增长最快的公司，我自己也在经常用，怎么推荐都不为过。如果你曾经有过一个 App 的想法，却不知道从哪儿下手，Lovable 就是为你准备的。只要跟 AI 聊几句，Lovable 就能帮你做出能跑的 App 和网站。之后你还可以自定义、加上自动化流程，部署到正式域名上。它非常适合营销人员快速搭工具、产品经理做新想法的原型，以及创业者启动下一门生意。"
+    },
+    {
+      "en": "(00:49:39):\nUnlike NoCo Tools, Lovable isn't about static pages. It builds full apps with real functionality, and it's fast. What used to take weeks, months, or years, you can now do over a weekend. So if you've been sitting on an idea, now is the time to bring it to life. Get started for free at Lovable.dev. That's lovable.dev. This makes me think about, let's call it a rant that you have about how it takes a lot of work to make anything work at all. That just the default state is not working. Can you just share what you share there.",
+      "zh": "(00:49:39):\n和那些 NoCode（无代码）工具不一样，Lovable 做的不是静态页面，而是有真实功能的完整应用，而且速度很快。过去要花几周、几个月甚至几年的事，现在一个周末就能搞定。所以如果你手上一直压着某个想法，现在正是把它变成现实的时候。去 Lovable.dev 免费开始吧，就是 lovable.dev。这让我想起你有一段——姑且称之为\"吐槽\"吧——讲的是：要让任何东西真正跑起来，都得付出大量工作，因为默认状态就是跑不起来。你能把当时那套说法再讲一遍吗？"
+    },
+    {
+      "en": "Stewart Butterfield (00:50:13):\nYeah. I mean, so this is a lot to do with, and maybe this is more recently, it shows up in politics a lot for me. But by the way, if anyone listening to this can help me find this tweet store from somewhere between 2016 and 2020, I don't have a precise idea. And it was this guy's thread about how hard it was to get a stop sign set up. And I believe it was in response to someone claiming that Bitcoin is going to replace US dollars, something about crypto. And his point was like, here's what happened when we tried to get a stop sign put up on a residential street in my neighborhood. And the literal years it took, and the number of agencies that were involved.",
+      "zh": "Stewart Butterfield (00:50:13):\n好。这件事很大程度上跟……也许最近对我来说，它更多体现在政治上。顺便说一句，如果听众里有人能帮我找到那条推文串就好了，大概是 2016 到 2020 年之间的，我记不太准了。是某个人写的一串推文，讲要立一块停车让行标志有多难。我记得他是在回应有人说比特币会取代美元之类关于加密货币的说法。他的意思是：来看看我们想在我家小区的一条住宅街道上立一块停车让行标志时发生了什么——实打实花了好几年，牵扯了多少个机构。"
+    },
+    {
+      "en": "(00:50:58):\nLike the engineering department, traffic planners, the HOA, and... I don't remember all of the organizations because, and I did that I could search better and find this again. Because it was truly a masterpiece of how difficult it is to get a stop sign put up in most places. The message that I hear from most politicians, and unfortunately this works really well, is things should be good. But they're not because someone is doing something bad, which is preventing the goodness.",
+      "zh": "(00:50:58):\n比如工程部门、交通规划部门、业主协会（HOA），还有……我记不全所有机构了，我当时要是搜得更仔细一点，现在还能把它找回来。因为那真是一篇杰作，把在大多数地方立一块停车让行标志有多难写得淋漓尽致。我从大多数政客那里听到的信息是：事情本该是好的，之所以不好，是因为有人在干坏事，挡住了这份\"好\"。不幸的是，这套说法特别管用。"
+    },
+    {
+      "en": "(00:51:29):\nSo billionaires are making things unaffordable. Or immigrants are taking your jobs. Or lazy freeloaders are sucking off a government tea, and causing us all have to pay more taxes, or something like that. The reality is almost nothing works. It's actually another call. I said in this case, John has a great encapsulation of this and I'm sure you're familiar with it, like that. It ends with the world as a museum of passion projects. Because for anything to get done at all requires not just the resources and effort required to instantiate that thing in the real world, but all of the politicking and the sociology and the convincing.",
+      "zh": "(00:51:29):\n所以是亿万富翁让东西变得买不起，或者是移民抢走了你的工作，或者是懒汉白吃政府福利、害得我们都得多交税，诸如此类。而现实是，几乎没有什么东西是能正常运转的。这其实又让我想起另一句话——我记得是 John（John Collison）对此有个很精彩的概括，我相信你也熟悉——结尾是\"世界是一座由个人热情项目组成的博物馆\"。因为任何事情要真正做成，需要的不只是把它在现实世界里落地所需的资源和努力，还有所有的政治博弈、人情世故和说服工作。"
+    },
+    {
+      "en": "(00:52:15):\nAnd there's a book called Why Nothing Works Recently, which is like, it's not an... I'm sorry to the author, if they... I doubt they're listening, but just it's not like an amazingly written book. I found it a little bit repetitive, but the content was really incredible, just explaining why it's so hard. And how there's this progressive increase in the number of vetoes that are available for any kind of course of action and how difficult it is... And this shows up in permitting for new construction and stuff like that. But also shows up obviously inside of organizations.",
+      "zh": "(00:52:15):\n最近有本书叫《Why Nothing Works》（为什么什么都不管用）。这么说吧，它不算……抱歉了作者，虽然我怀疑他并不会听这期节目，但它确实不是一本写得特别出色的书，我觉得有点重复。不过内容真的非常精彩，就是在解释为什么这么难：任何一种行动方案，可供行使的否决权数量都在不断增加，事情因此变得多么困难。这体现在新建工程的审批许可这类事情上，但显然也体现在组织内部。"
+    },
+    {
+      "en": "(00:52:55):\nAnd the challenge is that people, A, I think this is evolutionary biological. It's hard for us to understand the world, except by anthropomorphizing it. And so if it didn't rain this year, it's because a God is mad, and probably because we didn't sacrifice enough goats or something last year. It's hard for people to understand just that, wow, weather is incredibly complex and chaotic, and ecosystems and climatology, and all that.",
+      "zh": "(00:52:55):\n难点在于，人——首先，我认为这是进化生物学层面的——我们很难不用拟人化的方式去理解世界。所以如果今年没下雨，那是因为某位神发怒了，大概是因为我们去年献祭的山羊不够多之类的。人们很难理解：哇，天气是极其复杂、混沌的，还有生态系统、气候学等等这一整套东西。"
+    },
+    {
+      "en": "(00:53:27):\nSame thing with the world. Like if I am struggling to pay all of my bills and be able to afford a little bit of luxury in the sense of location or a present for my kids or whatever, it's got to be somebody's fault. There has to be a decision that's made somewhere. And the reality is everything is so complicated. Everything is so multivariate, it's not satisfying. It's a terrible political message.",
+      "zh": "(00:53:27):\n世界也是一样。如果我拼命挣扎才付得起所有账单，还想稍微享受一点奢侈——比如去度个假，或者给孩子买个礼物——那这一定是某个人的错，一定是某个地方有人做了某个决定。而现实是，一切都太复杂了，一切都是多变量的。这个答案让人不满意，是个糟糕透顶的政治口号。"
+    },
+    {
+      "en": "(00:53:56):\nIt's much easier to say that there is like, oh, we understand why things are bad in the way that you're concerned about. And it's turns out that it's some someone's decision, and because of them it's bad. And so if we got rid of them or were able to overcome their decision, overturn it, and institute our own thing, then things would be good for you. And this really to me shows up inside of those organizations as well. I'll pause there.",
+      "zh": "(00:53:56):\n相比之下，另一种说法容易多了：哦，我们明白你担心的那些问题为什么会变糟，原来是某个人做了某个决定，就是因为他们才变糟的。所以只要我们把他们干掉，或者推翻他们的决定、换上我们自己的方案，你的日子就会好起来。在我看来，这一套在组织内部同样上演。我先说到这儿。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:54:25):\nI know kind of along those lines, you're a big believer in something called Parkinson's Law.",
+      "zh": "Lenny Rachitsky (00:54:25):\n顺着这个思路，我知道你非常信奉一条叫\"帕金森定律\"的东西。"
+    },
+    {
+      "en": "Stewart Butterfield (00:54:31):\nYeah. So the original of that is, I think it's 1956. It's an article in The Economist by Parkinson. And the Maxim is work expands to fill the time available for its completion. And the way that it shows up, this is a little bit subtle. So like one of the things I found, since I don't have a job is there's much less time pressure. And that maxim, like if you want something done, give it to a busy person. The inverse is also true that like, if you're not that busy, wow, basic things take a really long time.",
+      "zh": "Stewart Butterfield (00:54:31):\n对。它的原始出处，我记得是 1956 年《经济学人》上帕金森写的一篇文章。那句格言是：工作会自动膨胀，占满所有可用的完成时间。它具体怎么体现呢，这里有点微妙。比如我发现，自从我没有工作以后，时间压力小了很多。而那句老话——想把事办成，就交给忙人——反过来也成立：如果你不那么忙，哇，最基本的事情都要拖很久。"
+    },
+    {
+      "en": "(00:55:09):\nAnd so Parkinson actually starts out with his example of writing and posting a letter. And I don't remember who he used with the first example, but someone who's incredibly busy and has all these things they have to respond to. And then another case like a retired robot who has all the time in the world. It takes her a long time to write the letter. It takes her a long time to put it in the envelope, and then you go to the post office and post it.",
+      "zh": "(00:55:09):\n帕金森开篇举的例子就是写信、寄信。我不记得他第一个例子里用的是谁了，反正是一个忙得不可开交、有一堆事情要回复的人；另一个例子则是一位退休的老太太，时间多得用不完。她写这封信要花很长时间，把信装进信封也要花很长时间，然后还得去邮局把它寄出去。"
+    },
+    {
+      "en": "(00:55:28):\nBut the real meat of it is, for me later when he talks about the size of the organization, and he uses a bunch of examples. This is again 1950s, and he's British, so he's looking at the Royal Navy. And specifically he's looking at a chart that shows the relationship between the number of capital ships in the Navy, the number of sailors, and the number of administrators. And very familiar graph for people looking at any part of government. Any part of the relationship between the number of administrators at a university and the number of students and faculty, teaching faculty. Where it's like, okay, the number of ships goes like this and the number of sailors is looking right along with it. And the number of administrators goes like this.",
+      "zh": "(00:55:28):\n但对我来说，真正的精华在后面，他谈到组织规模的那部分，用了一堆例子。这还是 1950 年代，他是英国人，所以他看的是皇家海军。具体来说，他看的是一张图表，展示海军主力舰数量、水兵数量和行政人员数量之间的关系。任何研究过政府某个部门的人，对这种图都不会陌生；大学里行政人员数量与学生、教学科研人员数量之间的关系也是一样。图上大概是这样：舰船数量这么走，水兵数量基本跟着它一起走，而行政人员数量却这么走。"
+    },
+    {
+      "en": "(00:56:14):\nAnd the reason this ties into the work expands to fill the time available for its completion is people hire, and they train. And here's the sad truth for anyone running a company is there are exceptions. There's certain types of engineers that are an exception to this. But the overwhelming majority of people you hire want to hire more people who report to them. And it's not because they're evil, and it's not because they're stupid. In fact, they're smart because everyone knows that the number of people who report to you correlates with your career trajectory, the amount of money that you're paid. The amount of authority you have inside the organization and on and on and on.",
+      "zh": "(00:56:14):\n这之所以和\"工作会自动膨胀，占满所有可用的完成时间\"挂上钩，是因为人们会招人，还会培养人。对任何一个经营公司的人来说，残酷的真相是——当然也有例外，某些类型的工程师就是例外——但你招进来的绝大多数人，都想再招些人向自己汇报。这不是因为他们坏，也不是因为他们蠢。恰恰相反，他们很聪明，因为谁都知道，向你汇报的人数和你的职业发展轨迹、薪酬水平、你在组织内部拥有的权力等等，都是正相关的。"
+    },
+    {
+      "en": "(00:56:57):\nSo we would hire 27 Royal product managers in Slack who immediately want to hire someone. It's like, what the hell? What would that person do? And they articulate it this way, but essentially it's like, \"Well, that person would do the product management and then I would do strategy.\"",
+      "zh": "(00:56:57):\n所以我们在 Slack 招进来一位产品经理，他立刻就想再招个人。我就想：搞什么鬼？那个人来干嘛？他们是这么表述的，但本质上就是：\"嗯，那个人来做产品管理，我来做战略。\""
+    },
+    {
+      "en": "Lenny Rachitsky (00:57:11):\nClassic.",
+      "zh": "Lenny Rachitsky (00:57:11):\n经典。"
+    },
+    {
+      "en": "Stewart Butterfield (00:57:12):\nIt's really, I think the essential thing to understand about this is it's not because people are evil, and it's not because they're stupid. And it's to me, very related to everything is complex. And if maybe this is my butterfly's law, I haven't thought about this way before. But I tweeted this a very, very long time ago like if you... Everything is simple if you have no idea what you're talking about. So the other side of that is like if something seems simple, probably you don't understand it. And there's obvious exceptions to that.",
+      "zh": "Stewart Butterfield (00:57:12):\n我觉得关于这件事，最本质的一点是要明白：这不是因为人坏，也不是因为人蠢。对我来说，这跟\"一切都很复杂\"高度相关。也许这可以算是我的\"巴特菲尔德定律\"吧，我以前没这么想过。但我很久很久以前发过一条推文，大意是：如果你压根不知道自己在说什么，那一切都是简单的。反过来说就是：如果某件事看起来很简单，那多半是你还没搞懂它。当然，这也有明显的例外。"
+    },
+    {
+      "en": "(00:57:53):\nBut for anything that involves a large organization or a lot of human beings, if the problem seems simple, you don't get it. So every budget process, no head of engineering know, head of sales, no CFO, no GC, who's ever going to come back and say, \"Oh, I've actually think next year we can just hire fewer people. Or we're going to keep it flat or we're going to shrink through attrition because we don't need any more people to do what we're doing.\" Not because they're evil, not because they're stupid, but it's almost overpowering impulse inside the organization that often leads to disastrous results. And so there's an...",
+      "zh": "(00:57:53):\n但凡涉及一个大型组织或者一大群人，如果问题看起来很简单，那就是你还没搞懂。所以每一次预算流程，没有哪个工程负责人、销售负责人、CFO 或总法律顾问（GC）会回来说：\"哦，我认真想了想，明年我们其实可以少招点人。或者保持人数不变，或者靠自然减员把团队缩小，因为做现在这些事根本不需要更多人。\"不是因为他们坏，也不是因为他们蠢，而是组织内部有一股几乎无法抗拒的冲动，往往导致灾难性的结果。所以这里有一个……"
+    },
+    {
+      "en": "(00:58:30):\nI'll give one example from Slack's history, and I have tried in the past to disguise this example so that no one feels bad about it but I... Unfortunately, the specifics are so important to the example that it's not disguised and so I'll just reiterate that the people involved aren't stupid or evil. And one example that's from the outside. So the example inside of Slack was we introduced threads, which was the ability to reply to a message inside of a channel. And let's say you, Lenny, post a message. I, Stewart reply to it. You will automatically get a notification. And now Sarah later on replies to the same message. Both you and I, as people who have push in that thread will receive a notification that there's been more activity, and so on. So like every single time anyone replies to it.",
+      "zh": "(00:58:30):\n我举一个 Slack 历史上的例子。过去我一直试图把这个例子做些模糊处理，免得有人心里不舒服，但……很遗憾，细节对这个例子太关键了，没法隐去，所以我再强调一遍：涉及的人既不蠢也不坏。另外还有一个来自外部的例子。Slack 内部的这个例子是：我们上线了 threads（消息线程），也就是在频道里回复某条消息的功能。假设你，Lenny，发了一条消息，我，Stewart，回复了它，你会自动收到一条通知。之后 Sarah 又回复了同一条消息，你和我作为在这个 thread 里发过言的人，都会收到有新动态的通知，以此类推。也就是说，任何人每回复一次都是这样。"
+    },
+    {
+      "en": "(00:59:23):\nSo when the feature first was released or like when we did the final product review before it was released, the input box was pre-populated with at the person before you in the thread. And I was using the feature and I would put the insertion point there, select all delete, and then start writing my message. And even if I wanted to add someone specifically, I almost never wanted to start my sentence with at that, because it just made it hard to reference what they were saying before. So I said, \"Get rid of this because, A, I think most people won't use it. Or if they did want to add someone, they're not going to want to do it at the beginning of the sentence.",
+      "zh": "(00:59:23):\n这个功能刚发布的时候——或者说发布前我们做最后一次产品评审的时候——输入框里会预先填上 @ 你在 thread 里的上一位发言者。我自己在用这个功能时，总是把光标放到那儿，全选、删掉，然后才开始写我的消息。就算我确实想专门 @ 某个人，我也几乎从不想让句子以 @ 开头，因为那样很难接着引用对方之前说的话。所以我说：\"把这个去掉。第一，我觉得大多数人不会用它；第二，就算他们真想 @ 谁，也不会想在句子开头这么做。"
+    },
+    {
+      "en": "(01:00:07):\nAnd by the way, you're teaching them to use the product wrong. Because it's important that everyone understand that every previous poster in this thread will automatically receive a notification unless they've figured it.\"",
+      "zh": "(01:00:07):\n顺便说一句，你们这是在教用户错误地使用产品。因为很重要的一点是，每个人都得明白：这个 thread 里之前所有发过言的人都会自动收到通知，除非他们自己改了设置。\""
+    },
+    {
+      "en": "(01:00:20):\nSo okay, we release it. Six months goes by and suddenly the at thing comes back. And so I messaged someone around the team and I said, \"Hey, there's been a regression. This is super weird. I don't know what happened. But the at thing came back.\" And they said, \"Oh no, this is on purpose. We did a bunch of research.\" And so I was like, \"What?\" And I went through this and it was, if I recall correctly, it wasn't even P-95 certainty on this analysis. But it was something like when we do this, threads are 2.17 messages long, versus 2.14 messages long on average for when we don't do it.",
+      "zh": "(01:00:20):\n好，那我们发布了。六个月过去，@ 那个东西突然又回来了。我在团队里找人发消息问：\"嘿，这儿出现了功能回退，太奇怪了，我不知道发生了什么，但 @ 那个东西又回来了。\"他们说：\"哦不，这是故意的，我们做了一堆研究。\"我当时就：\"什么？\"于是我去看了一遍。如果我没记错，那个分析连 P-95 的置信度都没达到。结论大概是：这么做的时候，thread 平均长度是 2.17 条消息；不这么做的时候，平均是 2.14 条。"
+    },
+    {
+      "en": "(01:00:59):\nAnd so first of all, why is a longer thread better? Like maybe a shorter thread is better? It can be fewer messages that people have to go back and forth. Also, that's such a tiny difference. Also, again, I don't remember the actual statistical analysis, so I'm not going to claim that it was incorrect. But I'm pretty sure this was outside the bounds of certainty that they can have. But the real thing was, oh my God, so you guys put flags into the product, you A-B tested it. You did the instrumentation. You created tables in the database or whatever we're using to record all of that.",
+      "zh": "(01:00:59):\n首先，凭什么更长的 thread 就更好？说不定更短才更好呢？消息更少，人们来回折腾的次数也更少。其次，这个差异也太小了。再说一遍，我不记得具体的统计分析了，所以我不会断言它算错了。但我相当确定，这已经超出了他们能达到的置信区间。不过真正让我震惊的是：天哪，你们居然在产品里加了 feature flag，做了 A/B 测试，埋了点，还在数据库或者我们当时用来记录这些数据的什么东西里建了表。"
+    },
+    {
+      "en": "(01:01:39):\nYou wrote queries to pull that. You created charts based on that data. You had meetings to discuss it. And just kind unpacking all of the things that would've had to happen for this to come back. And it's like thousands of person hours at a minimum, because any feature change at that scale of organization, it's involving like a dozen people. Engineering, QA, analytics teams, project managers, user research and stuff like that. The problem with that, so I think it was a bad idea, right? But the problem with that was the difference that you could possibly achieve between having this feature and not having this feature is like this much whatever units you want. The cost of doing the analysis was this much. So it's guaranteed to be a loser.",
+      "zh": "(01:01:39):\n你们写了查询把数据拉出来，基于这些数据做了图表，还开会讨论。把这些为了让它回来而必然发生过的事情一件件拆开来看，至少也是几千个人工时。因为在那种规模的组织里，任何一次功能改动都要牵扯十来号人：工程、QA、数据分析团队、项目经理、用户研究等等。问题在于——我是觉得这个主意本身就不好，对吧？但真正的问题是：有这个功能和没这个功能，你可能取得的效果差异就这么一点点，随你用什么单位来衡量；而做这套分析的成本却有这么大。所以它注定是亏的。"
+    },
+    {
+      "en": "(01:02:29):\nLike there's just, there's no world in which anyone could imagine putting the at previous respondent in the thread at the beginning of the message could possibly make that much of a difference to the quality of Slack, and how much utility it provides for people and all of that. But you know that to put the feature flags in, to ship new versions of the product, to put the instrumentation in. To have it all the API calls to record every action that people take to do all the analytics, to create the dashboard. To put paste a screenshot of that into a Google Slides presentation. To send the invitations to the meeting, to reschedule the meeting because someone couldn't make it. To have everyone sit down and look at the thing. Like guaranteed loser.",
+      "zh": "(01:02:29):\n就是说，没有任何一种可能，让人想象得出：把 thread 里上一位回复者 @ 在消息开头，能对 Slack 的质量、能给用户带来多少价值等等，产生那么大的影响。可你知道，加 feature flag、发布新版本的产品、埋点、发起所有那些 API 调用来记录用户的每一个动作、做完所有分析、做出 dashboard、把截图粘进一份 Google Slides、发出会议邀请、因为有人来不了又改期、让所有人坐下来一起看这个东西——注定是亏的。"
+    },
+    {
+      "en": "(01:03:14):\nAnd I know that Fareed told you to ask me about this hyper realistic work-like activities. And so here's my grand theory. Hyper realistic work-like activities goes along with this other concept called known valuable work to do. And when I say known, I mean both you know what it is and you know that it's valuable. And the problem with almost every organization at the very beginning, you have an enormous amount of work that you know what to do, and you know that it's going to be valuable. So like starting a business, open a bank account. Because there's almost infinite general value of opening a bank account. You have to do it. It's very simple to do.",
+      "zh": "(01:03:14):\n我知道 Fareed 让你问我关于\"超逼真的类工作活动\"（hyper realistic work-like activities）的事。这就是我的宏大理论了。超逼真的类工作活动，和另一个概念是配套的，叫\"已知有价值的工作\"（known valuable work to do）。我说的\"已知\"，是指你既知道它是什么，也知道它有价值。几乎每个组织在最开始的时候都有大量这样的工作：你知道该做什么，也知道它一定有价值。比如创业，先去开个银行账户。因为开银行账户的价值几乎是无限通用的——你必须做，而且做起来非常简单。"
+    },
+    {
+      "en": "(01:04:01):\nAnd so at the very beginning of any startup, they're like, \"I'm creating a user's table, and I'm doing sorting passwords,\" and you're doing all the things that are kind of absolutely necessary. And everyone knows exactly what they are. And so everyone's going to work in the morning and they're like right on. And I have 10 things to do, and every single one of them is something I know how to do. And it's definitely going to be valuable. Time goes on. And the relationship between the supply of work to do and the demand for doing work just starts to change.",
+      "zh": "(01:04:01):\n所以在任何一家创业公司最开始的时候，大家都是：\"我要建一张 users 表，我要给密码做加盐处理\"，做的全是那些绝对必要的事情，而且每个人都清楚它们是什么。于是大家早上来上班都干劲十足：太好了，我有十件事要做，每一件我都知道怎么做，而且肯定有价值。时间推移，\"待做工作的供给\"和\"对做工作的需求\"之间的关系就开始变化了。"
+    },
+    {
+      "en": "(01:04:32):\nMore and more people get hired. Every product manager wants to hire a junior product manager. Every new person, the first person you bring in on the risk and compliance team is like, \"Oh my God, there's so many risks and things we have to be compliant with. We better hire more people on my team to do more risk and compliance work.\" Which probably to some degree is right. But we're going to have more and more of those people and they're going to call meetings with each other.",
+      "zh": "(01:04:32):\n招进来的人越来越多。每个产品经理都想再招一个初级产品经理。风险与合规团队招进来的第一个人会说：\"天哪，有这么多风险、这么多合规要求要满足，我们得在我团队里多招些人来做更多风险与合规工作。\"这在某种程度上大概是对的。但这样的人会越来越多，而他们会互相召集开会。"
+    },
+    {
+      "en": "(01:04:54):\nAnd now suddenly you have all these people with work to do and you've done all the easy obvious stuff. And now your questions are like, \"God, should we do FedRAMP high and make a Slack version? Which is going to require us to have wholly separate physical infrastructure for the hardware that runs the software? And also a whole different operations team, which has only US citizens on it? What is the possible number of dollars that we could make from doing this? And how much complexity is going to be when we want to do updates to the software because we update two totally separate independent systems and rec.\"",
+      "zh": "(01:04:54):\n于是突然之间，你有这么一大堆人需要活儿干，而简单明显的活儿都已经做完了。这时候你要面对的问题变成了：\"天哪，我们要不要做 FedRAMP High，做一个专门的 Slack 版本？那就意味着运行软件的硬件必须用完全独立的物理基础设施，还得配一支完全不同的运维团队，而且成员必须全是美国公民。做这件事最多可能给我们带来多少美元收入？以后更新软件时会增加多少复杂度——毕竟我们要更新两套完全独立、互不相干的系统，还有 rec……\""
+    },
+    {
+      "en": "(01:05:27):\nIt just gets out of whack, and so people end up... Like if you hire 17 product marketers, you're going to have 17 product marketers worth of demand for work to do. And if you don't have sufficient supply of product marketing work to do, they're just going to do other stuff. Again, very important, not because they're stupid, not because they're evil. But because they're like, I'm a product marketer and I want to be recognized for my work. And my spouse has criticized me because they take, I should have already got promoted in the last cycle, and they really got to demonstrate some wins here and whatever it is.",
+      "zh": "(01:05:27):\n供需就这么失衡了，于是人们最后……比如说你招了 17 个产品营销（product marketer），你就会产生 17 个产品营销份量的\"找活干\"的需求。如果你没有足够多的产品营销工作可供分配，他们就会去做别的事。再强调一遍，非常重要：不是因为他们蠢，也不是因为他们坏，而是因为他们会想：我是个产品营销，我希望自己的工作被认可；我配偶还数落我，说上一个考核周期我就该升职了，我这回真得拿出点成绩来，诸如此类。"
+    },
+    {
+      "en": "(01:06:02):\nAnd so people are like calling meetings with their colleagues to preview the deck that they're going to show in the big meeting to get feedback on whether they should improve some of the slides. And that hyper-realistic work-like activity is superficially identical to work. Like we are sitting in a conference room and there's something being projected up there, and we're all talking about it. And that's exactly what work is. Hopefully not all of work for everyone inside of your company. But that's exactly what we do when we're working.",
+      "zh": "(01:06:02):\n于是大家开始召集同事开会，提前预览一下自己待会儿要在大会议上展示的幻灯片，听听反馈，看看哪几页还需要改。这种\"超逼真的类工作活动\"，表面上和工作一模一样。我们坐在会议室里，前面投影着什么东西，所有人都在讨论它。这不就是工作嘛。但愿公司里不是每个人所有的工作都长这样。但我们工作的时候，干的确实就是这个。"
+    },
+    {
+      "en": "(01:06:34):\nBut this is actually a fake bit of work, and it's so subtle that I'll do it. Our board members will do it. Every executive will do it. And the further you are from having all of the context and all of the information and the decision-making authority and stuff like that, the easier it is to get trapped in this stuff. And people will just perform enormous amounts of hyper-realistic work-like activities, and have no idea that that's what they're doing. And the result of that, I guess, is that if you are a leader, if you're manager, director, an executive, you're the CEO, it's on you to ensure that there is sufficient supply of known valuable work to do. And there almost always is, but it's creating the clarity around that. Creating the alignment. Making sure everyone understands it, but that's what they're supposed to be doing, and then obviously doing it.",
+      "zh": "(01:06:34):\n可这其实是一段假工作，而且微妙到连我自己都会这么干。我们的董事会成员会这么干，每一位高管都会这么干。你离完整的背景、完整的信息、决策权这些东西越远，就越容易掉进这个坑里。人们会做出大量超逼真的类工作活动，却完全意识不到自己在干什么。我想，由此得出的结论是：如果你是领导者，是经理、总监、高管，是 CEO，那么确保有足够多的、已知有价值的工作可做，就是你的责任。这样的工作几乎总是存在的，关键在于把它讲清楚，形成共识，确保每个人都明白那就是自己该做的事，然后真正去做。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:07:26):\nAmazing. I could listen to Stewart's rants all day. Hyper- realistic work-life activities. We need to coin this-",
+      "zh": "Lenny Rachitsky (01:07:26):\n太精彩了。Stewart 的这些吐槽我能听一整天。\"超逼真的类工作活动\"——我们得把这个词造出来——"
+    },
+    {
+      "en": "Stewart Butterfield (01:07:34):\nUnfortunately, it doesn't make a good acronym. It's pretty ugly.",
+      "zh": "Stewart Butterfield (01:07:34):\n可惜它凑不出一个好记的缩写，挺难看的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:07:34):\nOkay.",
+      "zh": "Lenny Rachitsky (01:07:34):\n好吧。"
+    },
+    {
+      "en": "Stewart Butterfield (01:07:37):\n[inaudible 01:07:37].",
+      "zh": "Stewart Butterfield (01:07:37):\n[听不清 01:07:37]。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:07:36):\nOkay. [inaudible 01:07:37] it a try. And just to close the loop on that, the solution is the leader recognizing this is happening and stopping it. Telling people why are we spending time on this thing that is not going to get us anywhere?",
+      "zh": "Lenny Rachitsky (01:07:36):\n好吧。[听不清 01:07:37] 试试看。把这个话题收个尾：解决办法就是领导者意识到这件事正在发生，然后叫停它。告诉大家，我们为什么要在一件不会带来任何进展的事情上花时间？"
+    },
+    {
+      "en": "Stewart Butterfield (01:07:48):\nYeah. And what you just said probably isn't the best way because that sounds like you're chiding them, and they're dumb. When it's actually your responsibility to make sure that there's sufficient clarity around what the priorities are, and explicitly saying no to things upfront and stuff like that. Rather than merging and say like, \"Hey, you guys are a bunch of idiots wasting your time on this thing that doesn't matter.\" Whose fault is it? It's the manager's fault. It's the VP of whatever's fault. It's the CX, whatever, it's the C... Ultimately, it's the leader of the organization that has the responsibility to make sure that there is sufficient known-valuable work to do. And that's actually harder than it might appear.",
+      "zh": "Stewart Butterfield (01:07:48):\n对。不过你刚才那个说法可能不是最好的方式，因为听起来像是在训斥他们，好像他们很蠢。实际上，确保 priorities（优先级）足够清晰、事先明确对某些事情说\"不\"，这些本来就是你的责任。而不是冲进会议室说：\"嘿，你们这帮蠢货，把时间浪费在这种无关紧要的事情上。\"这是谁的错？是经理的错，是某个 VP 的错，是 CXO、C 什么什么的错。归根结底，组织的领导者有责任确保有足够多的、已知有价值的工作可做。而这件事其实比看上去要难。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:08:32):\nOkay. Before we run out of time, I want to touch on two other topics. One is, when people think of Stewart Butterfield, I think a lot of people think of, We Don't Sell Saddles Here. Your legendary Medium post that is just, I don't know, it's become a historic piece of literature in the annals of product building and in startups. I haven't heard people ask you much about this recently. So let me just ask a couple of questions. What was the reason you put that out? What was the backstory on writing that memo? Why was it necessary?",
+      "zh": "Lenny Rachitsky (01:08:32):\n好。趁时间还没用完，我想再聊两个话题。第一个是，提到 Stewart Butterfield，我想很多人会想到《We Don't Sell Saddles Here》（我们这里不卖马鞍）。你那篇传奇的 Medium 文章，怎么说呢，它已经成了产品打造和创业史上的一篇经典文献。最近好像没怎么听到有人问你这篇文章的事，所以我就问几个问题吧。你当初为什么要把它发出来？写那份备忘录的背景是什么？为什么有必要写它？"
+    },
+    {
+      "en": "Stewart Butterfield (01:09:01):\nWell, it really was an internal memo.",
+      "zh": "Stewart Butterfield (01:09:01):\n嗯，它其实真的是一份内部备忘录。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:09:00):\n... Memo. Why was it necessary?",
+      "zh": "Lenny Rachitsky (01:09:00):\n……备忘录。为什么有必要写它？"
+    },
+    {
+      "en": "Stewart Butterfield (01:09:01):\nWell, it really was an internal memo and there's a bit of a digression. One of the crappy things about Slack is if all your corporate communication is on email, depending on exactly how it works and what system you use, you probably walk away with an archive of everything you said at Company X. If it's Slack, once you're turned off, you lose access to all that history. And so it's kind of like, \"Oh, man. If I had only exported all of my messages before I left, I would have all this stuff,\" but that was absolutely verbatim. I did not change a word of what I said inside the company. Well, I think we were still eight people. Maybe at most 10, but I think it was eight people.",
+      "zh": "Stewart Butterfield (01:09:01):\n嗯，它确实是一份内部备忘录，这里可以稍微岔开说一句。Slack 有个不太好的地方：如果你所有的公司沟通都在邮件里，那么取决于具体怎么用、用的是什么系统，你离开时大概能带走一份自己在 X 公司说过的所有话的存档。但如果用的是 Slack，一旦账号被停用，你就失去了对所有这些历史记录的访问权。所以会有那种感觉：\"唉，早知道离职前把所有消息导出来就好了，那样这些东西我都还留着。\"不过那篇文章是完完全全的原文，我在公司内部说的一个字都没改。当时我想我们还是八个人，最多也就十个，但我记得是八个。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:09:45):\nIt was before Slack launched even.",
+      "zh": "Lenny Rachitsky (01:09:45):\n那时候 Slack 甚至还没发布。"
+    },
+    {
+      "en": "Stewart Butterfield (01:09:47):\nYeah, it was before Slack launched. It was when we're doing private beta. And the point of it was to start to instill those ideas as early as possible and really create this alignment inside of that small team so that it could persist to survive as we grew and scaled. Yeah, that was the idea.",
+      "zh": "Stewart Butterfield (01:09:47):\n对，是在 Slack 发布之前，我们还在做内测的时候。写它的目的，是尽早把这些理念灌输进去，在那个小团队内部真正形成共识，让它能在我们成长、扩张的过程中延续下来、存活下去。对，就是这个想法。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:10:11):\nAnd the gist, just for people that aren't super familiar with it, but we'll link to it, is just it's not enough just to build a great product. You just as much have to put effort into communicating what this does for them, the problem this is solving for them, the outcome this is going to achieve for them. Is that a good way to think about it?",
+      "zh": "Lenny Rachitsky (01:10:11):\n它的主旨——给不太熟悉的人简单说一下，我们也会附上链接——就是：只做出一款好产品是不够的。你同样需要花力气去传达：这东西能为他们做什么，替他们解决什么问题，会给他们带来什么结果。这样理解对吗？"
+    },
+    {
+      "en": "Stewart Butterfield (01:10:28):\nYeah. And again, comparing it to beer or cars, beer goes back to pre-civilization. Cars were obviously [inaudible 01:10:38], but at some point you had to convince people why they would want a car instead of a horse. For your new AI-based recruiting tool or your calendar app or whatever, there's some reason why you think that people should use yours instead of the thing that they're using now, which might be a wholesale one-for- one replacement, or more often is a change in the way that you're working that has a bunch of other adjacencies and you want to expand into these other categories. You're not just responsible for creating the product, but also, to a certain degree, creating the market.",
+      "zh": "Stewart Butterfield (01:10:28):\n对。还是拿啤酒和汽车来比较：啤酒可以追溯到文明诞生之前，汽车显然是 [听不清 01:10:38]，但在某个时间点上，你必须说服人们，为什么他们该要一辆汽车而不是一匹马。对于你新做的基于 AI 的招聘工具、日历应用或者别的什么，你总有某种理由认为人们应该用你的，而不是他们现在在用的东西。这可能是一次彻底的一对一替换，但更常见的情况是工作方式的改变，它会牵连出一堆相邻的场景，而你想扩展到那些品类里去。你不只是负责创造产品，某种程度上，你还负责创造市场。"
+    },
+    {
+      "en": "(01:11:15):\nThere's this book, Positioning, which is an absolute classic. It's very short. I would recommend everyone read it, where the point of it is, from my perspective, it's almost impossible to create a new idea in someone's head. It's much easier to take a couple of existing ideas and put them together. So it's much easier to say it's like Jaws meets Star Wars, or it's Uber for Pets or something like that, than to come up with an actual new idea. But you have to do that because if your thing is different in any significant way from the alternatives, you're not just creating the product. You're creating the market. They're really kind of one and the same.",
+      "zh": "(01:11:15):\n有本书叫《定位》（Positioning），绝对的经典，篇幅很短，我建议每个人都读一读。在我看来，它的核心观点是：想在别人脑子里凭空造出一个全新的概念，几乎是不可能的；把几个已有的概念组合起来，要容易得多。所以说\"这就是《大白鲨》遇上《星球大战》\"，或者\"宠物界的 Uber\"之类的，比真的想出一个全新概念容易多了。但你必须这么做，因为只要你的东西在任何重要方面不同于现有替代品，你就不只是在创造产品，你是在创造市场。这两件事其实是一回事。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:11:56):\nThe reason I wanted to touch on it is I think still people continue to not listen to this advice and continue to over-invest in more features, more products, things like that. Just the specific example of, \"We don't sell saddles here,\" just to quickly communicate this to folks, and correct me if I'm missing anything, is just instead of, \"Hey, look at this amazing saddle we've bought,\" which you want to communicate as, \"Here, go horseback riding. Look at this incredible experience you can have.\" And then they decide, \"Oh, shit. I need to go buy a saddle to do that.\"",
+      "zh": "Lenny Rachitsky (01:11:56):\n我之所以想聊这个，是因为我觉得人们至今还是不听这条建议，仍然在更多功能、更多产品这类事情上过度投入。就用\"我们这里不卖马鞍\"这个具体例子快速给大家解释一下，如果我说漏了什么请纠正我：与其说\"嘿，看看我们进的这副超棒的马鞍\"，你要传达的应该是\"来，去骑马吧，看看你能拥有多么美妙的体验\"。然后他们自己就会想：\"靠，我得去买副马鞍才能这么玩。\""
+    },
+    {
+      "en": "Stewart Butterfield (01:12:23):\nYeah. And 100%, that aspect of it is not original because I think that's something that marketers have done for a long time, certainly in the marcom and advertising. If you want to sell Harley-Davidson's, there are people who are going to geek out on the engines and stuff like that and the quality of the leather and stuff like that. But when you're selling the motorcycle, you're selling the open road and freedom and the wind in your hair. And if you're Lululemon, you are obviously selling yoga pants, but you're also selling health and aspiration and being the best version of yourself and a bunch of other stuff. Oh my God, I forgot the classic version of it.",
+      "zh": "Stewart Butterfield (01:12:23):\n对。而且百分之百地说，这一层并不新鲜，因为营销人早就在这么干了，尤其是在营销传播和广告领域。如果你想卖哈雷戴维森，确实有人会痴迷于发动机之类的参数、皮革的品质之类的细节。但你卖摩托车的时候，卖的是开阔的公路、自由，以及风吹过头发的感觉。如果你是 Lululemon，你卖的显然是瑜伽裤，但你同时也在卖健康、卖憧憬、卖\"成为最好的自己\"，还有一大堆别的东西。天哪，我把最经典的那个版本给忘了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:13:00):\nThere's the ship ...",
+      "zh": "Lenny Rachitsky (01:13:00):\n还有那个造船的……"
+    },
+    {
+      "en": "Stewart Butterfield (01:13:00):\nYou're selling the screwdriver.",
+      "zh": "Stewart Butterfield (01:13:00):\n你卖的是螺丝刀。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:13:04):\nOh, yeah. The nail.",
+      "zh": "Lenny Rachitsky (01:13:04):\n哦对，钉子。"
+    },
+    {
+      "en": "Stewart Butterfield (01:13:05):\nYeah, the nail. Anyway.",
+      "zh": "Stewart Butterfield (01:13:05):\n对，钉子。总之。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:13:07):\nYeah, we missed that one. Well, there's the one I think about is instead of trying to convince men to build a ship, instill a yearning for the sea.",
+      "zh": "Lenny Rachitsky (01:13:07):\n是啊，我们把那句给漏了。我想到的是那句：与其说服人们去造一艘船，不如让他们心生对大海的向往。"
+    },
+    {
+      "en": "Stewart Butterfield (01:13:16):\nYes. Exactly. That's something that goes back in history.",
+      "zh": "Stewart Butterfield (01:13:16):\n对，正是如此。这个道理由来已久。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:13:21):\nOkay. Let me ask you about pivoting. You are potentially the king of pivots. You started two companies both famously pivoted, both from video games, which is why I asked you about that at the beginning, into very successful companies. I imagine many people come to you for advice on pivoting. Let me just ask when folks come to you asking, \"Should I stick with my idea? Should I pivot?\" what sort of advice do you find most helps them?",
+      "zh": "Lenny Rachitsky (01:13:21):\n好，我想问问转型（pivot）的事。你可能是转型之王了。你创办的两家公司都以转型闻名，而且都是从电子游戏转出来的——这也是我一开始问你游戏的原因——最后都变成了非常成功的公司。我猜很多人会来找你请教转型的事。我就直接问：当有人来问你\"我该坚持原来的想法，还是该转型？\"时，你觉得什么样的建议对他们最有帮助？"
+    },
+    {
+      "en": "Stewart Butterfield (01:13:43):\nYeah, I mean, I think it's partly an intuition because obviously the decision is about, \"Have you exhausted the possibilities?\" and in the case where we were working on Glitch, this game where we used IRC for internal communication and we added a bunch of IRC which became the Proto Slack. I think Slack had an enormous advantage in the fact that we are working on this for several years without actually explicitly working on it and only doing the minimum number of features that were absolutely guaranteed to be successful in the sense that it was so irritating that we couldn't stand it anymore or such an obvious improvement that we couldn't help but take advantage of it. We still had $ 9 million left and everyone still liked the game and we were all happy working on it, but I think by that point I had exhausted every non-verdiculous long shot idea to make it commercially successful, and so I decided to abandon it.",
+      "zh": "Stewart Butterfield (01:13:43):\n嗯，我觉得这部分靠直觉，因为这个决定本质上是在问：\"所有可能性都试完了吗？\"就说我们做 Glitch 的时候吧，那款游戏里我们用 IRC 做内部沟通，后来加了一堆 IRC 的功能，就成了 Slack 的雏形。我觉得 Slack 有一个巨大的优势：我们其实已经在这上面做了好几年，只是没有明确地把它当成一个产品在做，而且只做那些绝对保证会成功的最少功能——所谓\"保证成功\"，是指要么原来的方式烦到我们再也受不了，要么改进明显到我们不可能不去用。当时我们账上还剩 900 万美元，大家也都还喜欢那款游戏，做这件事我们都很开心。但我觉得到那个时候，我已经把所有不那么靠谱、成功率极低的长尾点子都试遍了，想让它商业上成功，实在没招了，所以我决定放弃它。"
+    },
+    {
+      "en": "(01:14:52):\nBut the default advice for anyone in anything is persevere. It's like a kitten hanging off the branch and a poster says, \"Hang in there.\" There's so many stories of, \"So-and-so started out going door-to-door and was rejected by everyone and then suddenly there was Nike,\" or something like that and just, \"If you stick with it long enough, you'll eventually be successful.\" I think you have to really be coldly rational. Some of this shows up in the book Thinking in Bets. Some of it's in Annie Duke's second book, the title of which I'm forgetting right now, but someone will know it.",
+      "zh": "(01:14:52):\n但对任何人、任何事，默认的建议都是坚持。就像那张海报：一只小猫挂在树枝上，配文\"撑住\"。这类故事太多了——\"某某某一开始挨家挨户推销，被所有人拒绝，然后突然就有了耐克\"，诸如此类，还有\"只要坚持得够久，你终究会成功\"。我觉得你必须真正冷静、理性地看待这件事。《Thinking in Bets》（《对赌》）这本书里讲了一些，Annie Duke 的第二本书里也有一部分，书名我这会儿想不起来了，不过肯定有人知道。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:15:35):\nYeah, Thinking in Bets, and then what was the second? I forget.",
+      "zh": "Lenny Rachitsky (01:15:35):\n对，《Thinking in Bets》，第二本叫什么来着？我也忘了。"
+    },
+    {
+      "en": "Stewart Butterfield (01:15:39):\nShe actually uses Glitch and Slack as an example of a smart fold basically. My expected value here has diminished to the point where this alternative looks more attractive. And the reason I say you have to be coldly rational about it is because it's fucking humiliating. I convinced so many and you have to convince so many people to get a company off the ground. You have to go to investors. You have to go to early employees and say, \"You should leave your other job and come work for this because here's the incredible feature we're imagining.\" You have to go to the press and you have to make all these promises and you have users and you've committed things to the users and you've convinced them to give up their time for this thing. And so I think for a lot of people, it feels better to just keep doing it until it dies of suffocation due to lack of capital or something like that. Then just to admit, \"Okay, I was wrong. This didn't work,\" and it's humiliating. It's painful. It's wrenching. It has a bad impact.",
+      "zh": "Stewart Butterfield (01:15:39):\n她其实就是拿 Glitch 和 Slack 当作\"聪明地弃牌\"的例子。我这边的期望值已经降到某个程度，相比之下另一条路看起来更有吸引力。我之所以说你必须冷静理性，是因为这事儿他妈的太丢人了。我说服过那么多人——而要把一家公司做起来，你就必须说服那么多人。你得去找投资人；你得去找早期员工，跟他们说\"你应该辞掉现在的工作过来，因为我们设想的这个功能特别了不起\"；你得去找媒体，做出各种承诺；你还有用户，你对用户做过承诺，说服了他们把时间花在这件事上。所以我觉得对很多人来说，一直做下去、直到公司因为缺钱之类的原因窒息而死，反而比承认\"好吧，我错了，这条路走不通\"更好受。承认失败很丢人，很痛苦，很撕心裂肺，影响也很糟糕。"
+    },
+    {
+      "en": "(01:16:46):\nWhen we shut down Glitch, there was a lot of people who loved it and would spend all of their free time and couldn't wait to get home from work to go play it more. And that was their community and the community just disappeared, all these people and all these identities that have been created. And obviously, people lost their jobs and people who had moved their families to a different city in order to take this job now weren't going to have a job anymore. So pivots aren't something I take lightly. I think it's very different to be like, \"There's three of us and we started making this app and then we pivoted to a different app.\" That doesn't even really count. If you're six months into something, you're still messing around. You're trying to figure out what it is that you're building. It's not really a pivot. Obviously in this case, it worked out great and there's survivorship bias and that doesn't mean that everyone should pivot all the time. But I think creating the distance so that you can make an intellectual, rational decision about it rather than an emotional decision is essential.",
+      "zh": "(01:16:46):\n我们关掉 Glitch 的时候，有很多人真心喜欢它，把所有空闲时间都花在上面，下班就迫不及待想回家接着玩。那就是他们的社区，而这个社区一下子消失了——所有这些人，所有他们在里面建立的身份，都没了。当然，还有人丢了工作；有人为了这份工作把家搬到了另一座城市，结果现在没工作了。所以转型这件事我不会轻率对待。我觉得\"我们三个人开始做一个 App，后来转去做另一个 App\"完全是另一回事，那根本算不上转型。如果你才做了六个月，那你还在瞎折腾阶段，还在搞清楚自己到底要做什么，那不叫真正的转型。当然，我们这个例子结果很好，但这里有幸存者偏差，并不意味着所有人都应该动不动就转型。但我觉得，拉开距离、让自己能做出理智理性的判断而不是情绪化的判断，这一点至关重要。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:17:50):\nI love, also, your piece of advice of just exhaust. Once you've exhausted all the ideas, that's a really good time to see what else is out there.",
+      "zh": "Lenny Rachitsky (01:17:50):\n我也很喜欢你那条建议：先穷尽。等你把所有想法都试完了，那时候再看看外面还有什么机会，是个很好的时机。"
+    },
+    {
+      "en": "Stewart Butterfield (01:17:56):\nYeah, just all the good ideas.",
+      "zh": "Stewart Butterfield (01:17:56):\n对，是所有好想法都试完。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:17:59):\nAll the good ideas,",
+      "zh": "Lenny Rachitsky (01:17:59):\n所有好想法，"
+    },
+    {
+      "en": "Stewart Butterfield (01:18:00):\nAll the realistic. Yeah.",
+      "zh": "Stewart Butterfield (01:18:00):\n所有现实可行的。对。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:18:03):\nYeah. The point you made about just kind of persevering, I just had Melanie Perkins, CEO of Canva, in the podcast. 100 investors rejected her before somebody finally decided to invest and she just kept pushing.",
+      "zh": "Lenny Rachitsky (01:18:03):\n嗯。你刚才说到坚持这一点，我刚在播客里采访了 Canva 的 CEO Melanie Perkins。在她终于找到愿意投的人之前，有 100 位投资人拒绝了她，她就是一直往前推。"
+    },
+    {
+      "en": "Stewart Butterfield (01:18:19):\nYeah. I think that's a slightly different example, right? She eventually believed in the concept of the product and in the vision. It was just trying to figure out the right articulation to get investors who ended up being obviously very, very happy.",
+      "zh": "Stewart Butterfield (01:18:19):\n对。我觉得那是个稍微不同的例子，对吧？她始终相信这个产品的概念和愿景，只是在琢磨怎么把它讲清楚，才能打动投资人——而那些投资人后来显然非常非常满意。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:18:31):\nExtremely happy. Oh, geez. Okay. Maybe a final topic depending on how time goes. I want to talk about generosity. I talked to a bunch of people, as I said, that have worked with you and the number one theme that came up again and again and again when I asked them about you and what has stuck most with them is just generosity. So I'm going to read a few examples that I heard from folks that are examples of your generosity over the years.",
+      "zh": "Lenny Rachitsky (01:18:31):\n满意极了。天哪。好，看时间情况，也许聊最后一个话题。我想聊聊\"慷慨\"。就像我说的，我跟一群和你共事过的人聊过，当我问起你、问他们印象最深的是什么时，反复出现的第一主题就是慷慨。所以我打算念几个从他们那儿听来的例子，都是这些年你为人慷慨的具体事例。"
+    },
+    {
+      "en": "(01:18:57):\nSo one person shared that he needed a little money before Christmas and he said, \"Stewart literally walked me out of the building, went to the cash machine, handed me $500, told me to go home to my family.\" Other folks shared that, when you talked about Glitch just recently when you had to lay people off, you cried real tears when you were laying people off and then you spent an incredible amount of time helping them find new jobs and extending their severance pay and just taking it extremely, extremely seriously, much more than I think most people feel like CEOs do. Someone else shared that you paid 100% of employees health insurance to give them just fewer things to think about.",
+      "zh": "(01:18:57):\n有个人说，圣诞节前他手头缺点钱，他说：\"Stewart 真的把我送出办公楼，走到取款机前，取给我 500 美元，让我回家陪家人。\"还有人说，就是你刚才提到的 Glitch 那次不得不裁员的时候，你在裁人的现场真的哭了，之后又花了大量时间帮他们找新工作、延长离职补偿，把这件事看得极其极其重——远超大多数人印象中 CEO 会做到的程度。另一个人说，你替员工承担了 100% 的医疗保险费用，就为了让他们少操一份心。"
+    },
+    {
+      "en": "(01:19:35):\nWhen you went public, you basically created the best possible situation for employees, no lockup, direct listing. Also, with the structure of the Slack deal, people said that acquisition was very employee friendly. That's employees. There's also just the way you thought about customers. A few examples: You gave free credits to businesses who were struggling to pay the bills during COVID. You released this fair billing, which I think was very innovative at the time, where you stopped charging people for seats they weren't using, even though they signed a deal to charge for those seats. A lot of times, you slipped release schedules because you just wanted to make features better and better for people. And I'll end with this quote: \"Stewart is a leader who takes the responsibility he feels for his employees personally, and to which he extends the most generous circumstances he could muster. That feels worth celebrating.\"",
+      "zh": "(01:19:35):\n你们上市的时候，基本上为员工创造了最好的局面：没有锁定期，直接上市（direct listing）。还有 Slack 那笔交易的结构，大家也说那次收购对员工非常友好。这是对员工。还有你对待客户的方式，举几个例子：疫情期间，你给那些付账单有困难的企业免费额度；你推出了\"公平计费\"（fair billing），我觉得在当时非常创新——用户没在用的席位就不再收费，哪怕他们签的合同里是要为这些席位付费的。很多时候你会推迟发布计划，就因为你想把功能给用户做得越来越好。最后我念一段引述：\"Stewart 是那种把自己对员工的责任当成个人之事来承担的领导者，并竭尽所能给予他们最宽厚的待遇。这值得被称道。\""
+    },
+    {
+      "en": "(01:20:25):\nSo first of all, I just want to celebrate you. I think it's really rare and inspiring to meet a leader like that. Clearly, you've had a lot of impact on a lot of people. I don't know exactly the question I want to ask, but I guess in what part is this intentional, just like, \"This is how we win. I'm going to be very generous and help people because I know this will help long-term\"? How much of this is just a [inaudible 01:20:48] and it's just the way you are as a person?",
+      "zh": "(01:20:25):\n所以首先，我就是想称赞你一下。我觉得能遇到这样的领导者非常难得，也很鼓舞人。显然你对很多人产生了很大的影响。我不太确定自己想问的具体问题是什么，但大概是：这里面有多少是有意的策略——比如\"这就是我们取胜的方式，我要非常慷慨地帮助别人，因为我知道长期来看这有好处\"？又有多少只是〔听不清 01:20:48〕，纯粹是你这个人本来就是这样？"
+    },
+    {
+      "en": "Stewart Butterfield (01:20:49):\nI think a lot of it is just the way I am as a person and I had wonderful parents who raised me right, but I think there is a little bit of a lesson there and I'm just going to assume people's familiarity with the prisoner's dilemma. The acts of generosity to me are, \"Oh, I am demonstrating that I am going to cooperate as we iterate in this game.\" And if you do that, then people will also cooperate and you both benefit. Whereas if you never really know if the other person is going to defect at the first opportunity, then your best bet is to defect. And so there's a game theoretic aspect, usually in games that are much, much, much more complicated than the prisoner's dilemma.",
+      "zh": "Stewart Butterfield (01:20:49):\n我觉得很大一部分就是我这个人本来如此，我有很好的父母，把我教得很好。但我觉得这里也确实有一点道理可讲，我就假定大家都知道\"囚徒困境\"了。对我来说，慷慨的举动意味着：\"瞧，我在表明，在这场反复进行的博弈里我会选择合作。\"如果你这么做，对方也会合作，双方都受益。反过来，如果你永远不确定对方会不会一有机会就背叛，那你最优的选择就是先背叛。所以这里有一个博弈论的层面，只不过现实中的博弈通常比囚徒困境复杂得多得多得多。"
+    },
+    {
+      "en": "(01:21:36):\nI think one thing I didn't touch on before, but to me was important enough, is that at more than one company all hands, I made everyone in the company repeat this as a chant. It was, \"In the long run, the measure of our success will be the amount of value that we create for customers.\" And I wanted to be super clear and explicit about that because it should be if anything you're doing feels like a little bit shady, a little bit cheating, a little bit maximizing at the wrong moment or taking advantage of a customer or anything like that, definitely shouldn't do it. Because to me, I mean I think it's literally true, but it's also an ethical way to run a business. And it's not just that the ethics are good. It's like there's advantages for you. You're able to attract a better class of employees. If all your employees are ethical, then it's going to be a better place for everyone to work and you're going to be happier and you're going to have fewer internal problems and all that stuff.",
+      "zh": "(01:21:36)：\n有件事我前面没提到，但对我来说足够重要：在不止一家公司的全员大会上，我让全公司的人把这句话当成口号一起念——\"从长远看，衡量我们成功的标准，是我们为客户创造了多少价值。\"我想把这一点说得极其清楚、极其明确，因为如果你做的某件事让你觉得有点不地道、有点像在耍花招、像是在错误的时机上榨取利益，或者在占客户的便宜，诸如此类，那就绝对不该做。因为在我看来——我觉得这就是事实，同时它也是一种做生意的伦理。而且不只是伦理上正确，它对你还有实际好处：你能吸引到素质更高的员工；如果你的员工都讲道德，那这里对每个人来说都会是更好的工作场所，你会更开心，内部问题也会更少，等等。"
+    },
+    {
+      "en": "(01:22:48):\nBut I think it really is true that especially in the long run, you can't destroy value for your customers and expect to be successful. You have to actually make their lives better. And you could put effort into pointing it out to them and demonstrating that you have created this value and stuff like that, but there's no substitute for actually having created it. And I think that is incredibly important and that implies a real generosity, whether that's in negotiating terms with an enterprise deal or that's policy decisions. One time that it blew up in our face was our SLA was like, \"For any downtime, you get 100 times your money back.\" Because from my perspective, it's like if we're down for two minutes, it's like pennies. It doesn't really make any difference. If we're down for 10 hours or something like that, then we have bigger problems than paying back people.",
+      "zh": "(01:22:48)：\n但我认为这确实是真的，尤其从长远看：你不可能一边损害客户的价值，一边指望自己成功。你必须真正让他们的生活变得更好。你可以花力气去向他们指出这一点、去证明你创造了这些价值，但没有任何东西能替代\"你真的创造了价值\"这件事。我觉得这一点极其重要，而它意味着一种真正的慷慨——无论是在谈企业级合同的条款时，还是在做政策决策时。有一次这套做法反过来砸了我们自己的脚：我们的 SLA（服务等级协议）写的是\"只要出现宕机，就按 100 倍返还你的费用\"。因为在我看来，如果我们宕机两分钟，那也就几分钱的事，根本没什么影响；要是宕机十个小时之类的，那我们要操心的问题就比赔钱大多了。"
+    },
+    {
+      "en": "(01:23:51):\nFast-forward, we now have hundreds of millions of dollars in revenue and we've gone public. And shortly after we go public, we have one of the biggest outages we ever had. I don't remember how long it was, but it was many hours. But by the time we got that scale, 100 times the money back for the third of a day that we were down was $8 million or something like that. It didn't cost us any money because we just gave it to people in the form of credits, but it meant that a bunch of revenue that we had already anticipated for the next quarter wasn't going to show up because people's credits were going to offset what they would've otherwise paid us. And so we definitely changed the terms of service after that because being a public company is a little bit different. But in every other respect, I think they were all really important decisions that were helpful in us becoming successful.",
+      "zh": "(01:23:51)：\n时间快进，我们那时已经有数亿美元的营收，而且已经上市了。上市后不久，我们就碰上了有史以来最严重的宕机之一。我不记得具体多久了，但有好几个小时。可到了那个规模，宕机三分之一天要按 100 倍退费，算下来就是 800 万美元左右。这笔钱其实没有真的花出去，因为我们是以账户抵扣额度的形式给客户的，但这意味着我们原本已经计入下个季度预期的一大批收入不会到账了，因为客户的额度会抵掉他们本来该付给我们的钱。所以那次之后我们确实改了服务条款，因为做一家上市公司还是有点不一样。但除此之外，我认为那些都是非常重要的决定，对我们走向成功很有帮助。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:24:47):\nWas that policy ... It was automatic? You didn't even have to claim it. It was just automatically you get this credit?",
+      "zh": "Lenny Rachitsky (01:24:47)：\n那个政策……是自动生效的？客户甚至不用申请，就自动拿到这笔抵扣额度？"
+    },
+    {
+      "en": "Stewart Butterfield (01:24:52):\nAnd the default is you don't have to pay if you let us know. This was, \"We will automatically, proactively, preemptively without any input from you ...\"",
+      "zh": "Stewart Butterfield (01:24:52)：\n通常的做法是，你告诉我们，就可以不用付这笔钱。而我们这个是：\"我们会自动、主动、提前，不需要你提供任何信息……\""
+    },
+    {
+      "en": "Lenny Rachitsky (01:25:00):\nToo generous.",
+      "zh": "Lenny Rachitsky (01:25:00)：\n太慷慨了。"
+    },
+    {
+      "en": "Stewart Butterfield (01:25:01):\n\"Apply this credit to your account, and just send you a message that it happened. And by the way, we will do it on the aggregate for downtime, even if the issue didn't affect you as a customer.\"",
+      "zh": "Stewart Butterfield (01:25:01)：\n\"……把这笔额度记到你的账户上，然后给你发条消息告诉你已经处理了。而且顺便说一句，我们是按总的宕机时长来算的，哪怕这次故障并没有影响到你这个客户。\""
+    },
+    {
+      "en": "Lenny Rachitsky (01:25:13):\nWow. Too generous. You found the edge of where you want to be.",
+      "zh": "Lenny Rachitsky (01:25:13)：\n哇。太慷慨了。你算是摸到了自己想守的那条边界在哪儿。"
+    },
+    {
+      "en": "Stewart Butterfield (01:25:13):\nYeah.",
+      "zh": "Stewart Butterfield (01:25:13)：\n是啊。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:25:18):\nWhat was that mantra again that you had the company chant? I think this is a really nice way to end it.",
+      "zh": "Lenny Rachitsky (01:25:18)：\n你让全公司念的那句口号，原话是什么来着？我觉得用它来收尾特别合适。"
+    },
+    {
+      "en": "Stewart Butterfield (01:25:22):\nIt was, \"In the long run, the measure of our success will be the amount of value we create for customers.\"",
+      "zh": "Stewart Butterfield (01:25:22)：\n是这句：\"从长远看，衡量我们成功的标准，是我们为客户创造的价值有多少。\""
+    },
+    {
+      "en": "Lenny Rachitsky (01:25:28):\nIncredible. I'm just trying to picture the entire team at Slack reciting this mantra.",
+      "zh": "Lenny Rachitsky (01:25:28)：\n太棒了。我脑子里正在想象 Slack 整个团队齐声念这句口号的画面。"
+    },
+    {
+      "en": "Stewart Butterfield (01:25:33):\nIt was hundreds of people. It felt very like, Kim Jong-Un or Stalin or something like that.",
+      "zh": "Stewart Butterfield (01:25:33)：\n那可是好几百人。感觉特别像金正恩或者斯大林那种场面。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:25:38):\nWell, on that note, most people don't know this about you, but your actual name when you were born was not Stewart. It was Dharma.",
+      "zh": "Lenny Rachitsky (01:25:38)：\n说到这个，有件事大多数人都不知道：你出生时的名字其实不是 Stewart，而是 Dharma。"
+    },
+    {
+      "en": "Stewart Butterfield (01:25:46):\nYeah.",
+      "zh": "Stewart Butterfield (01:25:46)：\n对。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:25:46):\nAnd this all makes sense as you learn that.",
+      "zh": "Lenny Rachitsky (01:25:46)：\n知道这一点之后，前面这些就都说得通了。"
+    },
+    {
+      "en": "Stewart Butterfield (01:25:49):\nYeah. My name is Dharma Jeremy Butterfield, so my parents named me. And when I was 12, I changed it because I just really wanted to be normal and for some reason I thought Stewart was a normal name. And by the way, you'll notice this now that I said it. Any character except for Stuart Little the mouse, anytime you see a character in a movie, a novel, TV show or whatever, there's only the loser Stewart and the asshole Stewart. It's obviously, in the collective consciousness, a terrible name and I shouldn't have chosen it and I regret it. But by the time I realized that, Dharma and Greg had already come out and it would've seemed like I was bandwagon jumping. And people thought it was a girl's name, even though in India it's obviously only a boy's name.",
+      "zh": "Stewart Butterfield (01:25:49)：\n是啊。我的名字是 Dharma Jeremy Butterfield，是我父母给我起的。12 岁那年我把它改了，因为我实在太想做个普通人，而且不知为什么我觉得 Stewart 是个很普通的名字。顺便说，我这么一提你就会注意到：除了那只叫 Stuart Little 的老鼠，你在电影、小说、电视剧里看到的任何一个叫 Stewart 的角色，只有两种——废物 Stewart 和混蛋 Stewart。显然在集体意识里这是个糟糕的名字，我当初就不该选它，我很后悔。但等我意识到这点的时候，《Dharma and Greg》这部情景喜剧已经播出了，再改回去就显得像在跟风。而且大家觉得那是女孩的名字，尽管在印度它显然只用作男孩名。"
+    },
+    {
+      "en": "(01:26:32):\nI'm going to add just one last little tidbit because I forgot about this earlier on and I think it helps tie things together, and it's called the owner's delusion. And this is based on something I posted on Twitter. The person who came up with the name later deleted their account and so I have no idea who it was and who to credit for this. But what I had posted was, and this was a long time ago when restaurant websites have gotten better and it doesn't really matter because Google Local was taking over everything, but this is, let's say, 10 years ago.",
+      "zh": "(01:26:32)：\n我再补最后一个小段子，前面忘了讲，我觉得它能把这些东西串起来，叫做\"店主的错觉\"（the owner's delusion）。这来自我在 Twitter 上发的一条帖子。想出这个名字的人后来把账号删了，所以我完全不知道那是谁，也不知道该把这个说法归功于谁。我当时发的是——那是很久以前了，现在餐厅网站已经做得好一些了，而且也不太重要了，因为 Google Local 把这一切都接管了——就说这是十年前吧。"
+    },
+    {
+      "en": "(01:27:00):\nThere's five things you could possibly want when you go to a restaurant's website and it's their street address, their phone number, the menu, the hours of operation ... Oh my God, I'm forgetting the fifth thing. Oh, and making a reservation, how to make a reservation. And again, this problem has to some extent taken care of it's itself or at least improved, but what you would get was this super slow loading photo, the Ken Burns effect as it [inaudible 01:27:30] ...",
+      "zh": "(01:27:00)：\n你打开一家餐厅的网站，可能想要的东西只有五样：街道地址、电话号码、菜单、营业时间……天哪，我把第五样忘了。哦，还有订位，怎么订位。再说一次，这个问题某种程度上已经自己解决了，至少改善了。但当时你看到的是：一张加载极慢的照片，配上 Ken Burns 效果，镜头就那么 [听不清 01:27:30]……"
+    },
+    {
+      "en": "Lenny Rachitsky (01:27:29):\nThe flashed.",
+      "zh": "Lenny Rachitsky (01:27:29)：\nFlash 做的。"
+    },
+    {
+      "en": "Stewart Butterfield (01:27:30):\nAnd then fading in and then some music starts playing. And then if they show you the phone number, it's not clickable.",
+      "zh": "Stewart Butterfield (01:27:30)：\n然后慢慢淡入，接着开始放音乐。而且就算他们把电话号码显示出来了，也点不了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:27:38):\nImage.",
+      "zh": "Lenny Rachitsky (01:27:38)：\n是张图片。"
+    },
+    {
+      "en": "Stewart Butterfield (01:27:39):\nIt's not even text that you can copy because yes, it's an image. And they don't have the hours. They don't put the address or whatever and it's just like, \"What?\" For sure, whoever made this website for the restaurant owner and the restaurant owner themselves have definitely been in the position where they went to somebody else's restaurant website because they wanted to get the address or the opening hours or the phone number or whatever. So why does it end up like this and what should we call this?",
+      "zh": "Stewart Butterfield (01:27:39)：\n连能复制的文字都不是，因为没错，它就是张图片。营业时间也没有，地址也不放，诸如此类。你就只能想：\"搞什么？\"可以肯定，替这位餐厅老板做网站的人，以及老板本人，绝对都遇到过这种情况：为了查地址、营业时间或者电话号码，跑去打开别人家餐厅的网站。那为什么最后做出来的东西是这样？我们该管这个叫什么？"
+    },
+    {
+      "en": "(01:28:01):\nAnd whoever replied to the tweet, she said, \"We should call it the owner's delusion,\" and I was like, \"Oh my God. That's perfect.\" And I think that is incredibly powerful and what ends up with the result, like Apple naming whatever that feature is called Sleep, which it's too hard to understand what that can possibly mean. And that's why people anticipate, despite the fact that when they get to your website for the first time, their intent is absolutely the minimum number of micro points above the threshold required from them to actually take that action.",
+      "zh": "(01:28:01)：\n回复那条推文的那个人，她说：\"我们应该叫它'店主的错觉'。\"我当时就想：\"天哪，太贴切了。\"我觉得这个概念极其有力，而它导致的结果，就像苹果把某个功能命名为 Sleep——你根本很难理解这到底可能是什么意思。这也是为什么人们会预判：尽管用户第一次打开你的网站时，他们的意愿强度只比\"真正完成那个动作所需的门槛\"高出最小的一点点。"
+    },
+    {
+      "en": "(01:28:41):\nYou're like, \"All right. Welcome to my website,\" and there's a bunch of BS and there's a bunch of stuff that doesn't make any sense and the buttons are inscrutable. And it's unclear what to do next because I think that my thing is so important and I don't recognize that you are at work and you were late this morning and you have to go to the bathroom and you're just a regular human being who has stuff going on, that you're concerned that your kid is a fuck-up and they're getting in trouble at school and stuff like that. They're not subjects who paid money to go to your play and are sitting in the audience and waiting for that curtain to go out. They're people who are going to bounce in a fraction of a second. And so everyone should always be conscious of the owner's solution.",
+      "zh": "(01:28:41)：\n而你这边是：\"好，欢迎来到我的网站。\"然后一堆废话，一堆莫名其妙的东西，按钮让人看不懂，接下来该干什么也不清楚——因为我觉得我这东西太重要了，我没有意识到：你正在上班，你今天早上还迟到了，你还得上厕所，你就是个有一堆琐事的普通人；你可能正担心自家孩子不成器、在学校惹麻烦之类的事。他们不是花钱买了票来看你这出戏、坐在观众席里等着幕布拉开的观众。他们是一眨眼就会跳走的人。所以每个人都应该时刻记着\"店主的错觉\"。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:29:27):\nI love that. What's the solution? Is it have other people look at it and give you feedback?",
+      "zh": "Lenny Rachitsky (01:29:27)：\n我很喜欢这个说法。那解决办法是什么？是找别人来看看、给你反馈吗？"
+    },
+    {
+      "en": "Stewart Butterfield (01:29:31):\nYeah, and recognize it. And unfortunately, it's one of those things like Murphy's Law.",
+      "zh": "Stewart Butterfield (01:29:31):\n对，而且要意识到这一点。可惜的是，这就像墨菲定律一样。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:29:35):\nYeah.",
+      "zh": "Lenny Rachitsky (01:29:35):\n是的。"
+    },
+    {
+      "en": "Stewart Butterfield (01:29:37):\nEven you can go wrong even when you take into account Murphy's Law.",
+      "zh": "Stewart Butterfield (01:29:37):\n哪怕你已经把墨菲定律考虑进去了，还是可能出错。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:29:39):\nThat's right.",
+      "zh": "Lenny Rachitsky (01:29:39):\n没错。"
+    },
+    {
+      "en": "Stewart Butterfield (01:29:41):\nBut if you don't name it and recognize it and discuss it and train yourself to think that way, take a breath, pretend you're a regular person, and then look at this again and see if it makes sense, then you're screwed.",
+      "zh": "Stewart Butterfield (01:29:41):\n但如果你不给它起个名字、不去正视它、不把它拿出来讨论，也不训练自己养成这种思维方式——先深吸一口气，假装自己是个普通人，再回头看一遍这东西，看看它到底讲不讲得通——那你就完蛋了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:29:55):\nI love that. I love that you threw this in here. I have a billion other questions I'm going to ask you in part two when we do this someday. Stewart, thank you so much for doing this. Thank you so much for being here.",
+      "zh": "Lenny Rachitsky (01:29:55):\n我很喜欢这个说法，也很高兴你把这一点加了进来。我还有一大堆问题，等哪天我们做第二期的时候再问你。Stewart，非常感谢你来做这期节目，谢谢你能来。"
+    },
+    {
+      "en": "Stewart Butterfield (01:30:04):\nYeah. Thank you for having me, Lenny. I really enjoyed it.",
+      "zh": "Stewart Butterfield (01:30:04):\n好。谢谢你邀请我，Lenny。我聊得很开心。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:30:07):\nSame here. Bye, everyone. Thank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com. See you in the next episode.",
+      "zh": "Lenny Rachitsky (01:30:07):\n我也是。各位再见，非常感谢收听。如果你觉得这期内容有价值，可以在 Apple Podcasts、Spotify 或你常用的播客应用上订阅本节目。也请考虑给我们打个分或留条评论，这对其他听众找到这档播客真的很有帮助。你可以在 lennyspodcast.com 上找到往期所有节目，或了解更多关于本节目的信息。下期再见。"
+    }
+  ]
+}

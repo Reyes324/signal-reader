@@ -1,0 +1,763 @@
+{
+  "id": "lenny-tomer-cohen",
+  "title": "Tomer Cohen (LinkedIn CPO): Full-stack builder model in the AI era",
+  "author": "Tomer Cohen × Lenny Rachitsky",
+  "org": "LinkedIn CPO",
+  "category": "AI 工具与编程",
+  "type": "podcast",
+  "url": "https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/tomer-cohen/transcript.md",
+  "wordCount": 13492,
+  "zhCharCount": 28192,
+  "audioFile": "/data/audio/lenny-tomer-cohen.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:37:53.099Z",
+  "summaryData": {
+    "title_zh": "LinkedIn CPO Tomer Cohen：AI 时代的全栈构建者，与「我们可以错，但不能乱」的产品哲学",
+    "one_liner": "AI 优先不是给旧产品加功能，而是放下已建之物、回到目标重做一遍；团队可以判断错，但绝不能方向混乱。",
+    "summary": "这是 Lenny Rachitsky 对 LinkedIn 首席产品官 Tomer Cohen 的深度访谈。Tomer 统管产品、设计、内容与用户运营，主导了 LinkedIn 信息流的翻身仗——从「给其他产品导流的跳板」变成「重要的人在谈我关心的专业话题」，而第一步就是 AI 优先。他反复强调：AI 优先不是「有了新技术能做什么」，而是「放下你已经做出来的东西，回到原本要解决的目标，用这项技术把它做得更好」。访谈的另一条主线是他被同事称为「Tomerism」的管理信条：We might be wrong, but we are not confused——思考的清晰与执行的清晰同等重要，最好的原则必须「带牙齿」，即敢于明确取舍；宣称的第一优先级必须真实体现在人力与顶尖人才的分配上。他还谈到设定登月式目标并超额交付、用情绪而非仅指标衡量产品价值（求职教练让孤独求职者感到「被支持」），以及 AI 与人之间将变得神圣而亲密的关系。对产品、技术与设计从业者而言，这是一份关于如何在 AI 时代重建目标感、组织清晰度与野心的实战样本。",
+    "key_points": [
+      "AI 优先的正确姿势是「归零重来」：不是拿着新技术找场景，而是放下已有产品，回到最初的用户目标，再问用 AI 如何把这个目标解得更好——LinkedIn 信息流重塑的第一步正是如此。",
+      "信息流重新定位带来质变：明确它不是其他产品的跳板、不是流量启动器、不是向上销售的 feed，而是「重要的人谈论我关心的专业话题」，配合 AI 优先与视频投入，让 Lenny 这样的用户每天主动打开十次。",
+      "「我们可以错，但不能乱」拆成两半：思考清晰（不执着于对错、用第一性原理和敢取舍的「带牙齿的原则」、区分「不同意」与「没听懂」）与执行清晰（宣称的头号优先级必须匹配工程师与顶尖人才的实际投入，否则真正的优先级是那场迁移）。",
+      "用情绪衡量产品 impact：LinkedIn 每分钟约有 7 人通过平台被录用，求职却是孤独的旅程；基于个性化 LLM 的求职 Coach 让求职者说出「我感到被支持」，Tomer 认为未来 AI 与人的关系将是「神圣的」，甚至会出现离开 AI 就焦虑的「AI-nophobia」。"
+    ],
+    "quotes": [
+      "不是「我们有了这项很酷的技术，能拿它做点什么」，而是「放下你已经建好的东西，回到你原本想解决的目标——现在有了这项技术，你怎样才能把这个目标完成得更好？」",
+      "说「我们要做一个简单的产品」对我毫无意义，谁不想做简单的产品？但如果你说「我愿意为此牺牲、放弃这些东西」，那才是让我兴奋的观点——最好的原则是有牙齿的。"
+    ],
+    "tags": [
+      "AI优先",
+      "产品管理",
+      "LinkedIn",
+      "产品领导力",
+      "组织清晰度",
+      "AI产品设计"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# Why AI is disrupting traditional product management | Tomer Cohen (LinkedIn CPO)",
+      "zh": "# AI 为何正在颠覆传统产品管理 | Tomer Cohen（LinkedIn 首席产品官）"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 访谈逐字稿"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:00):\nI think it's so underappreciated, the turnaround that has happened within LinkedIn. I check it at least 10 times a day. What was the strategy behind it?",
+      "zh": "Lenny Rachitsky (00:00:00)：\n我觉得 LinkedIn 内部发生的这场转变，被严重低估了。我现在一天至少刷十次。背后的策略是什么？"
+    },
+    {
+      "en": "Tomer Cohen (00:00:06):\nI start backwards. It's like what is the potential here? If you start from the premise that LinkedIn ultimately is a platform for economic opportunity that sits on top of a very strong social graph. Almost every aspect of economic transaction is possible.",
+      "zh": "Tomer Cohen (00:00:06)：\n我是倒着想的。先问：这里的潜力到底是什么？如果你从这样一个前提出发——LinkedIn 本质上是一个建立在极强社交图谱之上的经济机会平台，那么几乎每一种经济交易都有可能在这里发生。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:20):\nIs there anything tactically that would just like, wow, that really made a big dent in people wanting to come here and post, share interesting content?",
+      "zh": "Lenny Rachitsky (00:00:20)：\n在具体打法上，有没有哪件事让你觉得\"哇，这一下真的起了大作用\"，让人们愿意来这里发帖、分享有意思的内容？"
+    },
+    {
+      "en": "Tomer Cohen (00:00:25):\nTo really set the new purpose for it, which was this is not a springboard for other products. This is not a traffic jumpstart, it's not an upsell feed. It's really about people that matter, talking about things that I care about professionally. The first thing we did was really making AI first.",
+      "zh": "Tomer Cohen (00:00:25)：\n关键是重新定义它的定位：它不是其他产品的跳板，不是给别处导流的启动器，也不是一个追加销售的信息流。它真正要做的是——让重要的人，谈论我在职业上真正关心的事。我们做的第一件事，就是彻底做到 AI 优先。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:39):\nHow do you actually on the ground help people shift their perspective and think AI first?",
+      "zh": "Lenny Rachitsky (00:00:39)：\n在实际落地层面，你是怎么帮大家转变视角、真正做到 AI 优先思考的？"
+    },
+    {
+      "en": "Tomer Cohen (00:00:43):\nSo it wasn't like, \"Oh, we have this cool technology, what can we do with it?\" It was like, \"Let go of what you've built. Go back to the objectives you were trying to solve and now with this technology, how can you do that objective better?\"",
+      "zh": "Tomer Cohen (00:00:43)：\n所以它不是\"哦，我们有了这项很酷的技术，能拿它做点什么？\"而是\"放下你已经做出来的东西。回到你原本想解决的目标，然后想想：有了这项技术，你能怎样把这个目标完成得更好？\""
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:52):\nThere's so much I want to dig into here. Is there anything else that you think would be interesting or useful for folks?",
+      "zh": "Lenny Rachitsky (00:00:52)：\n这里面有太多我想深挖的了。还有什么是你觉得大家会觉得有意思、或者用得上的？"
+    },
+    {
+      "en": "Tomer Cohen (00:00:57):\nAI is the ultimate matchmaker. It's underutilized, it's misunderstood, it's really about...",
+      "zh": "Tomer Cohen (00:00:57)：\nAI 是终极的撮合者。它被低估了，也被误解了，它真正关乎的是……"
+    },
+    {
+      "en": "Lenny Rachitsky (00:01:07):\nToday my guest is Tomer Cohen. Tomer is chief product officer at LinkedIn overseeing all teams responsible for building and creating LinkedIn products and experiences, including product development, design, business development, content creation, and customer operations. During his tenure at LinkedIn, Tomer was head of the mobile team, led the effort to revamp the LinkedIn feed and to many people surprised, made it extremely interesting in a place I check regularly. And he was also at the center of shifting LinkedIn to an AI first mindset, which started way before AI became cool. In our conversation, Tomer goes inside the strategy behind the transformation of LinkedIn's feed and how they approached making it a place that people wanted to check and make it much more social.",
+      "zh": "Lenny Rachitsky (00:01:07)：\n今天我的嘉宾是 Tomer Cohen。Tomer 是 LinkedIn 的首席产品官，负责所有打造 LinkedIn 产品与体验的团队，涵盖产品开发、设计、商务拓展、内容创作和客户运营。在 LinkedIn 任职期间，Tomer 曾担任移动端团队负责人，主导了 LinkedIn 信息流的改版——让很多人意外的是，他把它变成了一个极其有趣、我会经常去刷的地方。他也是推动 LinkedIn 转向 AI 优先思维的核心人物，而这件事远在 AI 变酷之前就开始了。在这次对话中，Tomer 会深入讲讲 LinkedIn 信息流转型背后的策略，以及他们是如何把它变成一个人们主动想看、并且社交属性强得多的地方的。"
+    },
+    {
+      "en": "(00:01:49):\nWe also get into the one mindset that Tomer credits for helping him rise so quickly within LinkedIn. Also, why Tomer's most repeated mantra is, \"We might be wrong, but we are not confused.\" And so much more. This episode is for anyone wanting to see what great product leadership looks like and wants to be inspired to think bigger. A big thank you to Shira Gasarch, Dan Roth, Josh Redfern, and Sparsh Argawal for question suggestions that made this episode so interesting. With that, I bring you Tomer Cohen.",
+      "zh": "(00:01:49)：\n我们还会聊到一种心态，Tomer 认为正是它帮助自己在 LinkedIn 内部快速晋升。此外，还有为什么 Tomer 最常挂在嘴边的一句话是：\"我们可能是错的，但我们不糊涂。\"以及更多内容。这一期适合所有想看看优秀的产品领导力长什么样的人，也适合想被激发、把格局想得更大的人。特别感谢 Shira Gasarch、Dan Roth、Josh Redfern 和 Sparsh Argawal 提供的提问建议，让这期节目如此精彩。接下来，有请 Tomer Cohen。"
+    },
+    {
+      "en": "(00:02:24):\nTomer, thank you so much for being here and welcome to the podcast.",
+      "zh": "(00:02:24)：\nTomer，非常感谢你来参加，欢迎来到播客。"
+    },
+    {
+      "en": "Tomer Cohen (00:02:27):\nThank you for having me.",
+      "zh": "Tomer Cohen (00:02:27)：\n谢谢你邀请我。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:02:28):\nAbsolutely, my pleasure. So as I was preparing for this podcast, I reached out to a bunch of people that have worked with you and asked them what I should ask you on this podcast, and interestingly, every single one of them said this one thing that I need to ask you, which is about this phrase that apparently you use all the time. So first of all, can you guess what this phrase might be?",
+      "zh": "Lenny Rachitsky (00:02:28)：\n当然，这是我的荣幸。为了准备这期播客，我联系了一堆和你共事过的人，问他们我该在节目里问你什么。有意思的是，他们每一个人都提到了同一件我必须问你的事，就是你 apparently 经常挂在嘴边的那句话。首先，你能猜猜是哪句吗？"
+    },
+    {
+      "en": "Tomer Cohen (00:02:47):\nI have a few. Sometimes people call them Tomerisms.",
+      "zh": "Tomer Cohen (00:02:47)：\n我有好几句。有时候大家管它们叫\"Tomer 语录\"（Tomerisms）。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:02:49):\nTomerisms.",
+      "zh": "Lenny Rachitsky (00:02:49)：\nTomer 语录。"
+    },
+    {
+      "en": "Tomer Cohen (00:02:50):\nBut probably I might be wrong but not confused.",
+      "zh": "Tomer Cohen (00:02:50)：\n不过大概率是那句——我可能是错的，但我不糊涂。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:02:54):\nThat's the one. Amazing. Okay, so let's talk about this phrase.",
+      "zh": "Lenny Rachitsky (00:02:54)：\n就是这句。太棒了。好，那我们就聊聊这句话。"
+    },
+    {
+      "en": "Tomer Cohen (00:02:58):\nI don't say it so much anymore. I think it's ingrained into the cultures.",
+      "zh": "Tomer Cohen (00:02:58)：\n我现在已经不怎么说了。我觉得它已经融进文化里了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:03:02):\nI was going to say that.",
+      "zh": "Lenny Rachitsky (00:03:02)：\n我正想说这个。"
+    },
+    {
+      "en": "Tomer Cohen (00:03:03):\nWhen they think of me, they think of this sentence already.",
+      "zh": "Tomer Cohen (00:03:03)：\n他们一想到我，就已经想到这句话了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:03:04):\nThose are the ultimate things where you don't need to say them as much anymore. Okay, so the phrase again is, \"We might be wrong but we're not confused.\"",
+      "zh": "Lenny Rachitsky (00:03:04)：\n这就是最高境界——你已经不需要再反复说它了。好，那句话再说一遍：\"我们可能是错的，但我们不糊涂。\""
+    },
+    {
+      "en": "Tomer Cohen (00:03:10):\nExactly.",
+      "zh": "Tomer Cohen (00:03:10)：\n没错。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:03:11):\nLet's talk about this. So what does this phrase mean and why do you find it so powerful and important to say often?",
+      "zh": "Lenny Rachitsky (00:03:11)：\n我们来展开讲讲。这句话到底是什么意思？为什么你觉得它这么有力量，值得经常说？"
+    },
+    {
+      "en": "Tomer Cohen (00:03:17):\nYeah, by the way, it's a simple phrase, but it has in my opinion, so much depth into that and ultimately something I really believe in. It's rooted in clarity and principles that ultimately lead to leadership. And the first time I got the inspiration from it was from a startup founder I met many, many years ago. Their company was on the brink of failure. They had their last attempt and they decided on a path forward and after they decided on a path forward, he was still seeing people hedging in different directions and it led into this confusion in the system where we decided people are still hedging, they're still trying out things they thought could work, and he realized that unless they basically all pull through in the same direction, there is no chance they'll be able to be successful.",
+      "zh": "Tomer Cohen (00:03:17)：\n嗯，顺便说一句，这是句很简单的话，但在我看来内涵非常深，也是我真正信奉的东西。它扎根于清晰和原则，而这两者最终通向领导力。我第一次受到启发，来自很多年前认识的一位创业者。当时他的公司濒临倒闭，那是他们最后一次尝试。他们选定了一条前进的路，可定下来之后，他仍然看到有人在往不同方向下注、留后手，结果整个组织陷入混乱——明明方向已经定了，大家还在对冲，还在试那些自己觉得可能行得通的东西。他意识到，除非所有人朝同一个方向一起使劲，否则他们根本没有成功的可能。"
+    },
+    {
+      "en": "(00:04:04):\nNow, pulling through in the same direction doesn't mean you're going to be successful, but this gives you a chance of success and that confusion, the system only luck and save you. So that was when he shared that, that was very impactful for me. I think it's a good one for life as well. And for me it comes down to two main parts. One is clarity of thought and clarity of execution, and they're both equally important.",
+      "zh": "(00:04:04)：\n当然，朝同一个方向使劲并不意味着你一定会成功，但这至少给了你成功的机会；而在那种混乱的组织里，只有运气能救你。所以他分享这件事的时候，对我触动非常大。我觉得这句话用在人生上也同样成立。对我来说，它归结为两个主要部分：一是思考的清晰，二是执行的清晰，两者同等重要。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:04:29):\nThis episode is brought to you by Gamma, an entirely new way to present your ideas powered by AI. If you hate designing slides and dread that feeling of staring at a blank slide, Gamma is here to help. Just upload your PRD and turn it into a beautiful ready-to-present presentation in seconds. Gamma works with all types of formats from Google Docs, PDFs to PowerPoint. You can even drop in a link to your favorite Lenny's newsletter post and turn it into a presentation for your team. Gamma has become one of the fastest growing AI web products in the world, adding 20 million new users just this past year and is setting its sights on becoming the modern alternative to PowerPoint. Whether you have design skills or not, Gamma can save you hours of time synthesizing your ideas and shaping your content. Visit Gamma.app and use promo code Lenny to get a free month of Gamma Pro. That's G-A-M-M-A dot app.",
+      "zh": "Lenny Rachitsky (00:04:29)：\n本期节目由 Gamma 赞助——这是一种由 AI 驱动的全新的想法呈现方式。如果你讨厌做幻灯片，害怕盯着空白页发呆的那种感觉，Gamma 可以帮到你。只要上传你的 PRD，几秒钟就能变成一份精美、可直接开讲的演示文稿。Gamma 支持各种格式，从 Google Docs、PDF 到 PowerPoint 都行。你甚至可以丢进一个你最喜欢的 Lenny's Newsletter 文章链接，把它变成给团队用的演示文稿。Gamma 已经成为全球增长最快的 AI 网页产品之一，仅过去一年就新增了 2000 万用户，目标是成为 PowerPoint 的现代替代品。不管你有没有设计功底，Gamma 都能帮你省下数小时梳理思路、组织内容的时间。访问 Gamma.app，使用优惠码 Lenny，即可免费获得一个月的 Gamma Pro。网址是 G-A-M-M-A 点 app。"
+    },
+    {
+      "en": "(00:05:28):\nThis episode is brought to you by WorkOS. If you're building a SaaS app, at some point your customers will start asking for enterprise features like SAML authentication and SCIM provisioning. That's where WorkOS comes in, making it fast and painless to add enterprise features to your app. Their APIs are easy to understand so that you can ship quickly and get back to building other features. Today, hundreds of companies are already powered by WorkOS, including ones you probably know like Vercell, Webflow and Loom. WorkOS also recently acquired Warrant, the fine-grained authorization service. Warrant's product is based on a groundbreaking authorization system called Zanzibar, which was originally designed for Google to power Google Docs and YouTube. This enables fast authorization checks at enormous scale while maintaining a flexible model that can be adapted to even the most complex use cases. If you're currently looking to build role-based access control or other enterprise features like single sign-on SCIM or user management, you should consider WorkOS, it's a drop-in replacement for Auth0 and supports up to one million monthly active users for free. Check it out at WorkOS.com to learn more, that's WorkOS.com.",
+      "zh": "(00:05:28)：\n本期节目由 WorkOS 赞助。如果你在做 SaaS 应用，迟早会有客户开始要求企业级功能，比如 SAML 认证和 SCIM 用户开通。这正是 WorkOS 的用武之地——它能让你快速、无痛地为应用加上企业级功能。他们的 API 很好理解，你可以迅速上线，然后回去继续做别的功能。如今已有数百家公司在使用 WorkOS，其中不乏你可能听过的名字，比如 Vercel、Webflow 和 Loom。WorkOS 最近还收购了细粒度授权服务 Warrant。Warrant 的产品基于一套开创性的授权系统 Zanzibar，它最初是为 Google 设计的，用来支撑 Google Docs 和 YouTube。这套系统能在超大规模下完成快速鉴权，同时保持灵活的模型，连最复杂的场景也能适配。如果你正打算做基于角色的访问控制，或者单点登录、SCIM、用户管理这类企业级功能，不妨考虑 WorkOS——它可以无缝替换 Auth0，并且对月活一百万以内的用户免费。想了解更多，请访问 WorkOS.com，也就是 WorkOS.com。"
+    },
+    {
+      "en": "Tomer Cohen (00:06:46):\nOn the clarity of thought. What I find people to be attached to, especially when you build an environment with a lot of alpha types is that they get attached to being right or wrong and that really creates a lot of lingering in the system, a lot of confusion and they're still stuck to their ideas. And for me, I get attached to clarity and focus. I think that's much more important. That's why I think when I say I don't mind being wrong, it really comes from a humble place. I would rather go forward with everybody in the same direction than necessarily try to hedge all the time, which will give me no chance of success. The way we start, we do this in our product gens right now, is we actually spend some significant time on what is the problem we're trying to solve for, but not high level, not like, hey, we want to launch this product, we want to launch a video product.",
+      "zh": "Tomer Cohen (00:06:46):\n先说\"思路清晰\"这件事。我发现人们容易执着于一样东西，尤其是当你身处一个满是 alpha 型人格的环境里——他们会执着于自己是对还是错。这会在系统里留下大量拖泥带水的东西，制造很多混乱，而且他们始终死抱着自己的想法不放。对我来说，我执着的是清晰和聚焦。我觉得那重要得多。所以当我说\"我不介意犯错\"时，这其实是出于一种谦逊的心态。我宁愿让所有人朝同一个方向往前走，也不愿意时时刻刻对冲、留后路——那样根本没有成功的机会。我们现在的做法，在产品评审（product gens）里就是这么做的：我们会花相当多的时间去搞清楚，我们到底要解决什么问题。但不是那种高层面的说法，不是\"嘿，我们要上线这个产品，我们要做一个视频产品\"。"
+    },
+    {
+      "en": "(00:07:35):\nIt's exactly what type of video you're trying to launch for which audience, what is your unique criteria, what are you trying, what is very nuanced about what you're trying to solve for? Ideally, once the time you see the problem, you know exactly the problem you're trying, you actually can imagine that mountain. It's not just a mountain, you can see exactly the road, you can see exactly the end of the base camp. But then when you move to solution, I love solutions that are based on first principles. That they have, there's a principle thinking about it, there's opinions about it. If you talk to folks who work with me, they'll tell you, I push a lot for what is actually your opinion, what is your potentially controversial opinion and the best principles have teeth.",
+      "zh": "(00:07:35):\n而是：你到底要为哪类受众推出哪种类型的视频？你独特的判断标准是什么？你要解决的问题里，那些非常微妙的细节是什么？理想情况下，等你把问题看清楚的那一刻，你就确切知道自己要解决的是什么问题，你甚至能在脑子里看见那座山。不只是一座山，你能看清那条路，能看清大本营的终点在哪里。但接下来进入解决方案阶段时，我喜欢基于第一性原理的方案——它背后有一套原则性的思考，有明确的观点。你去问跟我共事的人，他们会告诉你，我总是追问：你真正的观点是什么？你有什么可能有争议的观点？而最好的原则是\"带牙齿\"的。"
+    },
+    {
+      "en": "(00:08:18):\nSo saying that we should build a simple product for me is useless. Who doesn't want to build a simple product? But saying that I'm willing to sacrifice or trade off this, that's where I get excited. I'm like, okay, that's a very strong opinion. Let's go into that. Why were you willing to trade off those type of vectors to make it happen? And one thing that I saw also in clarity of thought was this, is I came to the US in 2008, I came from Israel. Our hobby in Israel is to argue. So we argue a lot, it's our love language in many ways. And I come to the US and I notice people say a lot like I don't exactly understand or I'm not exactly clear on this, and it took me a long time to realize they're actually disagreeing.",
+      "zh": "(00:08:18):\n所以，说\"我们应该做一个简单的产品\"，对我而言毫无意义。谁不想做简单的产品？但如果你说\"我愿意为此牺牲或取舍掉某些东西\"，那我就来劲了。我会想：好，这是个很有分量的观点，我们展开聊聊。你为什么愿意为了做成这件事，牺牲掉那几个维度？关于思路清晰，我还观察到一件事：我 2008 年从以色列来到美国。在以色列，我们的爱好就是争论。所以我们吵得很多，这在某种意义上是我们表达爱的方式。到了美国，我注意到人们经常说\"我不太理解\"或者\"我对这点不太清楚\"，我花了很长时间才意识到，他们其实是在表示不同意。"
+    },
+    {
+      "en": "(00:09:03):\nThey're just masking it with a layer of misunderstanding and a good mentor of mine said, \"Hey, just push back. Are you disagreeing or misunderstanding? If you're misunderstanding, let's spend the night. Let's get to a point where you can articulate my point of view in your words and I can do the same, but if we're disagreeing, let's stop. Why are we spending? Why wasting time just arguing it through?\" So those became really powerful. That's on the clarity of thought, clarity of execution is even more important because many organizations actually reach a decision, they don't act on it, which it's one of those shocking things. They decide this is a top priority, but it doesn't make its way into the organization. And I'll give you an example. Somebody will say, \"Hey, my top priority for my business is this initiative.\" And then I'll say, \"But most of your engineers are working on this migration.\" And they'll say, \"Yeah, we have to finish that.\" I'm like, \"So why don't you say the migration is my number one priority?\" It's like, \"Yeah.\"",
+      "zh": "(00:09:03):\n他们只是用一层\"没听懂\"把它包装起来了。我的一位很好的导师跟我说：\"嘿，你就直接顶回去。问他：你是不同意，还是没听懂？如果是没听懂，那我们就耗一晚上，直到你能用自己的话把我的观点讲清楚，我也能用我的话把你的观点讲清楚。但如果我们是意见不合，那就打住。我们为什么还要浪费时间反复争这个？\"这几句话变得非常有力量。这是思路清晰这一面。执行的清晰甚至更重要，因为很多组织其实做出了决定，却不付诸行动——这是那种让人震惊的事情之一。他们认定这是最高优先级，但它并没有真正传导到组织里去。举个例子。有人会说：\"嘿，我这块业务的头号优先级是这个项目。\"然后我说：\"可你的工程师大部分都在做那个迁移啊。\"他们说：\"是啊，那个我们得做完。\"我就说：\"那你为什么不干脆说迁移才是你的第一优先级？\"对方：\"呃……是啊。\""
+    },
+    {
+      "en": "(00:10:09):\nIt's like, but that's exactly what you're doing. You have to make sure that what you're sharing as a priority is actually manifested in your resourcing. Then I'm like, \"Hey, this is your top talent. Why is your top talent working on some moonshots that are not in your number one priority?\" And they're like, \"Yeah.\" This is where you start finding that really it doesn't really translate into execution as well and you can solve so much by just making that sure that focus is there.",
+      "zh": "(00:10:09):\n但这恰恰就是你正在做的事。你必须确保，你对外宣称的优先级，真的体现在资源分配上。然后我又会问：\"嘿，这是你最顶尖的人才。为什么你最顶尖的人才在做一些登月式的探索项目，而不是在你的头号优先级上？\"他们又是：\"呃……是啊。\"就是在这里，你开始发现它其实并没有转化为执行。而只要确保聚焦到位，你就能解决非常多的问题。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:10:36):\nSo the big lesson here is to push for clarity and push out anything that is unclear, confusion either in thought and also in execution. One of the folks that I talked to that worked with you about this phrase, Josh Redfern, he said that this phrase became really liberating for him, which is really interesting to hear because it forces you to make a call and to be aligned and make sure everyone is on the same page. I guess thoughts on just why this concept is so liberating.",
+      "zh": "Lenny Rachitsky (00:10:36):\n所以这里最大的一课是：追求清晰，把任何不清楚、混乱的东西清理出去——无论是在思路上还是在执行上。我采访过一位跟你共事的人，聊到这个说法，他叫 Josh Redfern。他说这句话对他来说变得特别解放，这听起来很有意思，因为它逼着你做出决断、达成一致，确保所有人在同一页上。我想听听你怎么看：为什么这个理念会让人如此解放？"
+    },
+    {
+      "en": "Tomer Cohen (00:11:04):\nIt goes back to little alpha types or type A folks who are just so attached to not getting it wrong. When you need to move forward and it's not about being right or wrong, it's really about not being confused and making sure everybody's pulling in the same direction. That is actually really liberating. And when you know that the whole idea is to have a Socratic conversation about what you're trying to do, then coming to the table with some kind of half-baked ideas or actually not an opinion, I think actually brings into a conversation of feedback.",
+      "zh": "Tomer Cohen (00:11:04):\n这又回到那些 alpha 型、A 型人格的人身上——他们太执着于\"不能出错\"。当你需要往前推进时，重点不在于对错，而在于不要混乱，确保所有人朝同一个方向使劲。这其实真的是一种解放。而且当你知道整件事的目的，是围绕你要做的事进行一场苏格拉底式的对话时，那么带着某种半生不熟的想法、或者干脆没有观点就上桌，我觉得反而会把讨论引向一场反馈式的交流。"
+    },
+    {
+      "en": "(00:11:39):\nBut you have to manifest it through, if you just play this through but then you potentially playing the right or wrong game, that's really poor. I also think it's the best way to learn. If you don't know exactly what you're doing, how can you learn back from why you made that decision? So if you had a clear understanding, ultimately it's a growing organization. This is not a one-off project. We're going to build many projects in the future. So if you're not sure about what we're trying to accomplish, how can you know what you learned from it?",
+      "zh": "(00:11:39):\n但你必须把它落实出来。如果你只是走个过场，那你可能又滑回了\"对错之争\"的游戏，那就很糟糕了。我还认为这是最好的学习方式。如果你都不确切知道自己在做什么，你怎么回过头去复盘当初为什么做那个决定？所以如果你一开始就有清晰的理解——说到底这是一个不断成长的组织，这不是一次性的项目，我们未来还要做很多项目。那么如果你连我们要达成什么都不确定，你怎么知道自己从中学到了什么？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:12:09):\nI love that. So the idea here is make it very okay to be wrong, but make it not okay to be confused and not clear about here's what we're doing, here's why we're doing it. Everyone's aligned exactly on the same idea.",
+      "zh": "Lenny Rachitsky (00:12:09):\n我很喜欢这一点。所以这里的核心是：让\"犯错\"变得完全可以接受，但让\"混乱\"、让说不清\"我们在做什么、为什么这么做\"变得不可接受。所有人要在同一个想法上精确对齐。"
+    },
+    {
+      "en": "Tomer Cohen (00:12:19):\nHow can I have a product conversation if I'm not sure what you stand for? It's really hard to have a Socratic conversation, really hard to have. If you ask folks how many time you left a meeting in corporate, it could be a startup or larger companies and you are not sure exactly what was the problem discussed or what are next steps. More often than not, they'll raise their hand. That for me is a waste of building time. So actually that agitates me in another great way, but when I come in and I'm proven wrong or there's a strong challenge or argument, again that's a little bit my love language, I actually enjoy those. I think we leave the conversation much better.",
+      "zh": "Tomer Cohen (00:12:19):\n如果我都不确定你的立场是什么，我怎么跟你进行一场产品讨论？苏格拉底式的对话就很难展开，真的很难。你去问问大家：在公司里开完会——不管是创业公司还是大公司——有多少次你走出会议室时，并不确切知道刚才讨论的问题是什么、下一步是什么？绝大多数人都会举手。对我来说，这就是在白白消耗构建产品的时间。所以这件事会以另一种方式激怒我。但反过来，当我进场之后被证明是错的，或者遇到强有力的质疑和反驳——这又有点像我表达爱的方式了——我其实很享受这些。我觉得这样的对话结束时，我们都变得更好了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:13:09):\nYou said there's some other Tomerisms, what are some others just that you can share?",
+      "zh": "Lenny Rachitsky (00:13:09):\n你说还有一些别的\"Tomer 语录\"，还有哪些可以分享的？"
+    },
+    {
+      "en": "Tomer Cohen (00:13:14):\nThis is, again, this is classic to building large organizations, but I actually believe in, especially when it comes to products, to really set ambitious goals but then try to over-deliver on them, really set what are you trying to, there's almost like the opposite where people are underplaying it and over delivering, I don't understand what you're trying to do. For me it's like we are here to make an impact. We're here to really set our goals to something really massive. And when I'm trying to visualize this, I see a mountain, you see the peak and the peak exactly how it looks like, you see base camp, you know how to start and maybe the middle of the mountain is kind of blurry, but you'll figure this out. But at least you know the peak you're trying to share, share the peak, share where you're headed to and I think it's just a much more exciting way to build product. It's a much more inspirational way for folks to be part of the product process kind of thing.",
+      "zh": "Tomer Cohen (00:13:14):\n这一条同样是打造大型组织的经典做法，但我确实相信——尤其在产品上——要设定雄心勃勃的目标，然后努力超额交付。真正把\"你要达成什么\"定下来。还有一种几乎相反的做法：人们把目标说得很保守，然后超额完成，我不明白你到底想干什么。对我来说，我们在这儿就是要产生影响。我们在这儿就是要把目标定得非常宏大。当我试着把这件事形象化时，我看见一座山：你看得见山峰，看得见峰顶确切的样子；你看得见大本营，知道该怎么起步；也许山的中间那段还有点模糊，但你会想办法搞定。至少你知道自己要奔的那个峰顶。把峰顶分享出去，把你要去的方向分享出去。我觉得这是一种更令人兴奋的做产品的方式，也是一种更能激励大家参与产品过程的方式。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:14:07):\nI was just chatting with Vlad who worked at Airbnb for many years. He was actually my former manager at Airbnb and he reported to Brian for a long time and we talked about this trait that Brian also is really good at, is just setting crazy high goals. 10 X the goal that you thought you had and what would it take and it worked really well for Airbnb. So I love that you're doubling down on the same idea. Is there an example that comes to mind of one that you, some ambitious goal you set internally at LinkedIn that people are like, \"No way,\" and then it ended up being effective?",
+      "zh": "Lenny Rachitsky (00:14:07):\n我刚跟 Vlad 聊过，他在 Airbnb 干了很多年，其实他是我在 Airbnb 的前主管，长期直接向 Brian 汇报。我们聊到 Brian 也特别擅长的一种特质，就是设定高得离谱的目标：把你原本以为的目标乘以 10 倍，然后问\"要做到需要什么\"。这套在 Airbnb 效果非常好。所以我很高兴看到你在同一个理念上加码。有没有什么例子浮现在你脑海里——你在 LinkedIn 内部定过的某个雄心勃勃的目标，当时大家都说\"不可能\"，结果最后真的奏效了？"
+    },
+    {
+      "en": "Tomer Cohen (00:14:35):\nActually there's a lot, when I think about our LinkedIn feed and thinking about when you started off, it was hard to imagine what that product could be because it was more of a promotional in nature product and I was like, no, is going to be a place where millions of people and not just tens of millions will come daily. And that's insane. That makes no sense based on the numbers today, but I don't start building from the numbers today. I start from [inaudible 00:15:04] I start backwards. I'm like, what this could be, what is the potential here? So how many professionals exist in their role? How many of them would love to find a place to share and engage with content? And this is my starting point. I start from there. So I don't start from the existence to set my ambition. I start from what this could be like based on really inspiration and excitement.",
+      "zh": "Tomer Cohen (00:14:35):\n其实有很多。就拿 LinkedIn 的信息流来说，回想它刚起步的时候，很难想象这个产品能变成什么样，因为它本质上更像一个自我推广的地方。而我当时说，不，它会成为一个每天有数百万人、而不只是数千万人来访问的地方。这听起来很疯狂，按今天的数字看根本说不通。但我不是从今天的数字出发去做产品的。我从[听不清 00:15:04]出发，我倒着推。我会想：这东西可能变成什么？它的潜力在哪里？世界上有多少职场人？其中有多少人希望找到一个可以分享、可以围绕内容互动的地方？这才是我的起点。我从那里出发。所以我不会拿现状来设定自己的野心，而是基于真正的灵感和兴奋感，去想它可能成为的样子。"
+    },
+    {
+      "en": "(00:15:30):\nAgain, it's not detached from reality completely, but it's also not hooked to it. But then Basecamp could be a good start. You're not asking you to make it the next day, but if you don't have that ambition, there's no way you're going to hit that. There's just no way. And there's so many products across LinkedIn. LinkedIn is a 20 plus year old company that many folks did not give it a chance in almost every phase of it. And I think if anything, it's one of those that just keeps getting better and better every year. And part of it is you keep the landmark on. This really has the potential to do so much for so many people. It's really an economic platform. So if you play from that, one billion members, that's actually pretty small where we can actually go,",
+      "zh": "(00:15:30):\n再说一次，这不是完全脱离现实，但也不被现实拴住。有了一个基准点，就可以是个不错的开始。没人要求你第二天就做到，但如果你连这份野心都没有，那你绝无可能抵达。绝无可能。LinkedIn 内部有太多这样的产品。LinkedIn 是一家二十多年的公司，几乎在每个阶段都有很多人不看好它。而我觉得，它恰恰是那种一年比一年更好的产品。部分原因就在于你始终把那个地标立在那里：它真的有可能为这么多人做这么多事。它本质上是一个经济平台。所以如果你从这个角度去看，十亿会员相对于我们真正能去到的地方，其实还很小。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:16:17):\nI'm so happy you went to this example. This is exactly where I wanted to take the conversation. I was very much in the camp you described of LinkedIn, how could LinkedIn possibly become a place that I want to go and browse a feed and post content? As you probably know, for the longest time it was felt like this cringey place as you said, where everyone comes and promotes themselves, \"Hey, I got a promotion or here's my company's new launch.\" And I think it's so underappreciated the turnaround that has happened within LinkedIn. I use it, I'm a multi-day, multi-Dow user. I check it at least 10 times a day. Most of my traffic to my newsletter comes from LinkedIn, not Twitter where people think, it's absurdly underappreciated and it's I think underappreciated what it took to make this happen.",
+      "zh": "Lenny Rachitsky (00:16:17):\n我特别高兴你举了这个例子，这正是我想把话题引向的地方。我曾经完全属于你说的那一派：LinkedIn 怎么可能变成一个我愿意主动去刷信息流、去发内容的地方？你大概也知道，很长一段时间里，它给人的感觉就是那种让人尴尬的地方——正如你说的，所有人都跑来推销自己：\"嘿，我升职了\"，或者\"这是我们公司的新产品发布\"。我觉得 LinkedIn 内部发生的这场逆转，被严重低估了。我自己就在用，我是一个每周多天使用的用户，每天至少刷十次。我的 newsletter 大部分流量来自 LinkedIn，而不是大家以为的 Twitter。这件事被低估得离谱，而为了做成这件事所付出的努力，我觉得同样被低估了。"
+    },
+    {
+      "en": "(00:17:02):\nAnd when I saw you guys starting to try to make it a place people post content, I was like, no way, this is not going to work. Why would people want to share stuff on LinkedIn? And it's working, it's amazing. So I want to spend some time here and just try to go inside the strategy that you guys put together to here's how we're going to make this happen. Come, we've shared, you have this peak of here's what we could become. How did you actually turn this around? What was the strategy behind it?",
+      "zh": "(00:17:02):\n当我看到你们开始尝试把它变成一个人们愿意发内容的地方时，我心想：不可能，这行不通。人们凭什么要在 LinkedIn 上分享东西？结果它真的成了，太惊人了。所以我想在这里多花点时间，深入聊聊你们制定的那套策略——我们要怎么把这件事做成。你刚才分享了那个\"我们可能成为什么\"的山峰愿景。你们究竟是怎么把这个局面扭转过来的？背后的策略是什么？"
+    },
+    {
+      "en": "Tomer Cohen (00:17:26):\nYeah, by the way, I'm glad you're finding great audience and traffic on LinkedIn. I think your content, actually, your content is exactly what we're trying to build for, it's expertise, it's advice, it's people you can learn from and it's also the views that really matter, not just the volume that matters. I think if we take a step back, there's so much conversation about zero to one products or scaling products, but you don't have much conversations about minus one to one products, like turnaround products. And I think there's obviously the perception of the market you have to deal with, but people I think in minus to one products, at least from my experience and we had a few at LinkedIn, pages is another one, helping businesses build their presence on LinkedIn. What you find is it's actually, most of the time it's internally harder to do because there's so much entrenched flows and processes and metrics that people are using on that specific area.",
+      "zh": "Tomer Cohen (00:17:26):\n是的，顺便说一句，我很高兴你在 LinkedIn 上找到了很好的受众和流量。我觉得你的内容恰恰就是我们想要为之打造产品的内容：专业见解、建议、你能从中学习的人，而且是真正有价值的观点，而不只是数量。退一步看，关于从零到一的产品、关于规模化产品的讨论非常多，但关于\"从负一到一\"的产品——也就是扭转局面的产品——的讨论却很少。市场的既有认知当然是你必须应对的，但我觉得在这类\"负一到一\"的产品里，至少从我的经验来看（我们在 LinkedIn 做过好几个，Pages 是另一个，帮助企业建立在 LinkedIn 上的存在感），你会发现大多数时候内部的阻力反而更大，因为在那个具体领域里，已经沉淀了太多根深蒂固的流程、机制和指标。"
+    },
+    {
+      "en": "(00:18:21):\nSo you almost have to change the inner workings of the system to make it work. Going back to the analogy of the mountain, if you start from the premise that I deeply believe in is that LinkedIn ultimately is a platform for economic opportunity that sits on top of a very strong social graph. Then really almost every aspect of economic transaction is possible and knowledge transaction is one of the most powerful economic transactions you can have. It's the biggest accelerant for an experience and we were always very strong at helping people get a job. We have seven hires per minute, but as we were building more and more knowledge and part of it was we bought LinkedIn, we bought Lynda to make it LinkedIn Learning a while back. Today we had 140 hours of learning every minute on LinkedIn happening across the feed and LinkedIn Learning, it's pretty powerful.",
+      "zh": "(00:18:21):\n所以你几乎必须改变整个系统的内部运作方式，才能让事情跑起来。回到那座山的比喻，如果你从我深信不疑的前提出发——LinkedIn 归根结底是一个建立在极强社交图谱之上的经济机会平台——那么几乎每一种经济交易都是可能的，而知识交易是其中最有力的一种。它是经验积累最大的加速器。我们在帮人找到工作这件事上一直很强，每分钟有七个人通过我们被录用。但随着我们不断积累更多知识——其中一部分是我们收购了 Lynda，把它变成了 LinkedIn Learning——今天 LinkedIn 上每分钟发生 140 小时的学习，横跨信息流和 LinkedIn Learning，这相当有力量。"
+    },
+    {
+      "en": "(00:19:13):\nAnd the transformation to the LinkedIn feed was exactly like you said. We actually were the first company to have a social feed, but I think we started wrong. So we started with basically activity feed. So it was like who changed what, who changed the job, who connected to who. It was more of like a tracking your network feed and it became more promotional in nature. So in a way just letting that be just naturally just moved into more of a promotional type of feed. And what we've done is we've shifted dramatically into building, actually this was one of the things I was excited about. So after I was leading the mobile team, there was no feed team, there was no unified feed team, there was no feed PM to an extent, I asked to do this role, nobody cared about it. I really believed in it.",
+      "zh": "(00:19:13):\n而 LinkedIn 信息流的转型，正如你所说。我们其实是第一家做社交信息流的公司，但我觉得我们一开始就做错了。我们最初做的本质上是动态流：谁改了什么，谁换了工作，谁和谁建立了联系。它更像是一个追踪你人脉动向的信息流，于是慢慢变得越来越偏自我推广。某种程度上，放任它自然发展，它就滑向了那种推广型的信息流。而我们做的，是彻底转向重新构建——这其实是当时让我很兴奋的事情之一。在我带移动端团队之后，当时没有信息流团队，没有统一的信息流团队，某种意义上甚至没有信息流的 PM。我主动要求做这个角色，当时没人在乎它。但我真的相信它。"
+    },
+    {
+      "en": "(00:20:07):\nI have strong conviction about what I could do there. And I asked to do this role and we assembled the team around it and one of the main things we've done was to really set the new purpose for it, which was this is not a springboard for other products, this is not a traffic jumpstart for, it's not an app self feed, it's really about people that matter talking about things that I care about professionally. It's about knowledge exchange. It's about how can I get the right views to the right experts in a way that actually helps them build a reputation and build their business. And then we started from there backwards. So it was basically setting that ground for that mountain peak that was nowhere to be imagined at the beginning and making our way backwards.",
+      "zh": "(00:20:07):\n我对能在那里做出什么有强烈的信念。我主动要求接手这个角色，我们围绕它组建了团队。我们做的主要事情之一，就是为它重新确立目的：这不是其他产品的跳板，不是给别的产品导流的启动器，不是一个 App 的自我宣传流；它真正要做的是让重要的人谈论我在职业上关心的事。它关乎知识交换，关乎如何把合适的观点送到合适的专家面前，同时真正帮他们建立声誉、建立自己的事业。然后我们从那里倒着往回推。所以本质上，就是先立下那座在一开始根本无法想象的山峰，再一路倒推着走过去。"
+    },
+    {
+      "en": "(00:20:55):\nThe first thing we did was really making AI first. So the AI team back then was completely centralized. It was not part of any product team and we brought it together with one unified AI first team. And the belief I had was ultimately the engine of the car was AI and that was almost like de-prioritized or delegated to a team that was not unified in objectives. So bring that in. And then I spent most of my time on objectives and algorithm features and data training, which led me into my passion about training product people to be a first product people. And that was a big transformation there, really shifting and we had incredible AI team, but they were completely, actually, it was a confused operation. They were building something for a whole different purpose and we were trying to aim to that mountain peak and they were putting in a different direction. No bad intent, that's what they were told to do.",
+      "zh": "(00:20:55):\n我们做的第一件事，是真正做到 AI 优先。当时的 AI 团队是完全中心化的，不属于任何产品团队，我们把它整合进来，组成一个统一的、AI 优先的团队。我的信念是：这辆车的引擎归根结底就是 AI，而它当时几乎被降级处理，或者说被交给了一个目标并不统一的团队。所以要把它收进来。之后我把大部分时间花在目标设定、算法特征和数据训练上，这也引出了我一直热衷的事：把产品人培养成 AI 优先的产品人。那是那里的一次重大转变。我们有一支非常出色的 AI 团队，但他们完全——说实话，那是一个混乱的运作状态。他们在为一个完全不同的目的做东西，而我们试图瞄准那座山峰，他们却在朝另一个方向使劲。没有恶意，那就是别人告诉他们要做的事。"
+    },
+    {
+      "en": "(00:21:56):\nSo bringing it together into this SWAT team was the first thing that actually was extremely powerful, but then became the hard work. You have a product that works in a certain way and you almost want to change its DNA altogether. And it was very hard because whenever we were trying to run experiments that were mass in scale, I told you everybody was relying on the feed for their traffic. It just scared the whole system because numbers were shifting up and down and teams were freaking out about meeting their goals. And then I realized that was just spending my time in escalations instead of actually building a great product. So what I did was I carved out two million members and I said, \"Those are my members. I'm going to focus on building that mountain peak. I'm going to build for them.\"",
+      "zh": "(00:21:56):\n所以把它整合成这支 SWAT 小队，是第一件极其有效的事，但接下来才是硬仗。你有一个以某种方式运转的产品，而你几乎想彻底改写它的 DNA。这非常难，因为每当我们试图跑大规模实验时——我说过，所有人都靠信息流获取流量——整个系统都会被吓到，因为数字上下波动，各个团队都在为自己能否达成目标而抓狂。后来我意识到，我的时间全花在了处理各种升级投诉上，而不是真正打造一个好产品。于是我划出了两百万会员，我说：\"这些是我的会员。我要专注于建造那座山峰，我要为他们而做。\""
+    },
+    {
+      "en": "(00:22:45):\nFull liberty and doing whatever, it doesn't hurt numbers, giving the scale and really focus on building a great experience for them. And it wasn't overnight and it wasn't over a week, but over the course of months we've seen dramatic behavior change for those members, almost like secluded, like a country of people that were seeing a different experience of LinkedIn. And once we saw that you actually had strong evidence that wow, if I bring this in, we don't need to spend time talking about how this pie gets slotted between different teams. We can actually grow the pie. The experience just manifests itself in a whole different way and that was a big change internally. It wasn't overnight, but it was really powerful in getting everybody around to see, wow, we have this cohort that is doing extremely well, which was a randomized cohort and then how we can bring it out.",
+      "zh": "(00:22:45)：\n完全放手，想怎么做就怎么做，反正不会伤到整体数字——考虑到那个体量——真正专注于为这群人打造出色的体验。这不是一夜之间的事，也不是一周就能见效的，但几个月下来，我们看到这批用户的行为发生了剧烈变化，几乎像是被隔离出来的一群人，像一个自成一体的小国家，看到的是另一个版本的 LinkedIn。一旦看到这一点，你就有了强有力的证据：哇，如果我把这套东西推出去，我们根本不需要花时间讨论这块蛋糕怎么在不同团队之间切分，我们可以把蛋糕做大。体验会以一种完全不同的方式呈现出来，这在内部是个很大的转变。不是一夜之间发生的，但它确实非常有力地让所有人看到：哇，我们有这么一组用户表现极好——而且这是随机抽取的一组——接下来就是怎么把它推广出去。"
+    },
+    {
+      "en": "(00:23:39):\nI've also done some crazy things. We've done some negative tests to prove some stuff out, test for the sake of learning. When you run something that you can show that if it's just a promotional feed and you played it out organically over time, engage with the tier rates. We ran some really important ad tests as well, but we're really shown separate, almost like we carved out the different product and we showed that this could work and then we brought it out to the main experience for everybody else. And then that was, I would say the inner workings of minus one to one. Then the scanning part really became when we started to focus on professional opportunities. So when people actually share, how do they get the right views into the experience?",
+      "zh": "(00:23:39)：\n我还做过一些疯狂的尝试。我们做过一些负向测试来验证一些判断，纯粹为了学习而做的测试。当你跑一个实验，能证明如果信息流里只剩推广内容，随着时间自然演化下去，互动率会怎么走。我们也跑过一些非常重要的广告测试，但这些真的是分开做的，几乎像是我们单独切出了一个不同的产品，先证明这条路走得通，然后再把它推到主体验里，给所有其他人用。我会说，这就是从 -1 到 1 的内部运作过程。后面规模化的部分，真正开始于我们把重心放到职业机会上的时候。也就是说，当人们真的去分享内容时，他们怎样才能获得对这个体验的正确洞察？"
+    },
+    {
+      "en": "(00:24:19):\nWe don't compete for volume, we're not in the same category of Meta in terms of the skill there, but we will compete all day long for the right people seeing your content. In fact, I think in many ways that's the most powerful part of LinkedIn. How do we make sure that it's professionally productive and safe conversations? How do we trade off bad engagement all day long? In fact, when we started shifting the AI objective from click through into more downstream conversations, spammers actually took notice as well. So they were jumping over the LinkedIn bandwagon, so we had to spend a lot of time removing bad activity from LinkedIn, but that's been the evolution of this process.",
+      "zh": "(00:24:19)：\n我们不拼量级，在那个规模上我们和 Meta 不在同一个赛道，但在\"让对的人看到你的内容\"这件事上，我们可以奉陪到底。事实上，我觉得这在很多方面正是 LinkedIn 最强大的地方。我们怎么确保这些对话在职业层面是有产出的、是安全的？我们每天都在做的就是主动舍弃低质量的互动。事实上，当我们把 AI 的优化目标从点击率转向更下游的对话时，垃圾信息发布者也注意到了。他们纷纷涌上 LinkedIn 这趟车，所以我们不得不花大量时间清理平台上的不良行为——但这就是整个过程的演进。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:25:02):\nThat is amazing. There's so much I want to dig into here. Okay, so this two million user carve out that you did, basically everyone was just like, what the hell are you doing to our metrics and goals? You're causing all this trouble for the business. Why is this team hurting our metrics? So that was basically a group that those two million users are the only ones that saw this new updated feed and were they removed from everyone else's metrics so they weren't fluctuated as much or was it just?",
+      "zh": "Lenny Rachitsky (00:25:02)：\n太精彩了。这里面有好多我想深挖的点。好，先说你切出来的这两百万用户，基本上所有人都在喊：你到底在对我们的指标和目标干什么？你给业务惹了这么多麻烦，这个团队为什么要拖累我们的指标？所以那基本上就是一个隔离组，只有这两百万用户看到了这个新版信息流。他们是被从其他人的指标里剔除了，这样波动就没那么大，还是说……？"
+    },
+    {
+      "en": "Tomer Cohen (00:25:26):\nThey could be kept in the overall because it wasn't as important.",
+      "zh": "Tomer Cohen (00:25:26)：\n他们可以留在整体口径里，因为影响没那么大。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:25:29):\nIt was a small percent?",
+      "zh": "Lenny Rachitsky (00:25:29)：\n因为占比很小？"
+    },
+    {
+      "en": "Tomer Cohen (00:25:30):\nExactly.",
+      "zh": "Tomer Cohen (00:25:30)：\n没错。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:25:30):\nOkay. Got it.",
+      "zh": "Lenny Rachitsky (00:25:30)：\n好，明白了。"
+    },
+    {
+      "en": "Tomer Cohen (00:25:30):\nBut for us, they were like the world we were basically able to prove with them.",
+      "zh": "Tomer Cohen (00:25:30)：\n但对我们来说，他们就像是一个完整的世界，我们基本上是靠他们把这件事证明出来的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:25:34):\nGot it. Okay. That's so smart. Okay, so basically you just decided we're only going to move your metrics a little bit, worst case if we stick to it.",
+      "zh": "Lenny Rachitsky (00:25:34)：\n懂了。好，这招真聪明。所以基本上你就是决定：只要我们坚持下去，最坏情况下也只会让你的指标动一点点。"
+    },
+    {
+      "en": "Tomer Cohen (00:25:41):\nI felt that I tried for a few months to play on the overall experience with everybody, but it was really hard, almost like impossible because you have an organization that is so tied into how things work that I was just hitting walls after walls after escalations and it was just unproductive.",
+      "zh": "Tomer Cohen (00:25:41)：\n我当时试过几个月，想在面向所有人的整体体验上做这件事，但真的太难了，几乎不可能。因为整个组织都和现有的运作方式深度绑定，我就是一堵墙接一堵墙地撞，一次次升级上报，完全没有产出。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:26:00):\nAnd this is before you were a chief product officer where you could have just said, \"We will take this bet. We know this might hurt metrics short-term\"?",
+      "zh": "Lenny Rachitsky (00:26:00)：\n而这还是在你当上首席产品官之前？如果是现在，你完全可以直接说：\"这个赌注我们下。我们知道短期内可能会伤指标。\""
+    },
+    {
+      "en": "Tomer Cohen (00:26:06):\nYes.",
+      "zh": "Tomer Cohen (00:26:06)：\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:26:07):\nOkay, got it. That makes sense. Okay, the other piece, so just like lessons I'm taking away from trying something like this that's an ambitious bet within a company, is put a PM and a team on it with a goal that feels like a core part of the success of just like somebody's ass is on the line to doing this thing.",
+      "zh": "Lenny Rachitsky (00:26:07)：\n好，明白了，这就说得通了。那另一块，我从\"在公司内部做这种雄心勃勃的赌注\"里总结的经验是：配一个 PM 和一个团队上去，给他们一个目标，让这个目标感觉像是成功的关键一环——就像有人得为这件事拿自己的身家性命担保一样。"
+    },
+    {
+      "en": "Tomer Cohen (00:26:23):\nAlways.",
+      "zh": "Tomer Cohen (00:26:23)：\n永远如此。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:26:24):\nAlways, with focus on this one problem. And then there's the way you described there's this goal for this feed, but how did you actually try to turn that into a goal or metric or a KPI, what was that in the end, was there something there?",
+      "zh": "Lenny Rachitsky (00:26:24)：\n永远如此，而且只聚焦这一个问题。然后是你描述的那种方式——信息流有一个目标，但你具体是怎么把它变成一个目标、一个指标或者一个 KPI 的？最后落到了什么上？有没有这么一个东西？"
+    },
+    {
+      "en": "Tomer Cohen (00:26:35):\nYeah, this is an interesting one, one thing we've done actually because the feed is the first thing you land on. I can't just count how many folks engage with the feed because then I'm counting bypassers kind of thing and bystanders that are actually coming into the experience. So we actually started to look at the more, we go a lot into active, engaged and high value engagement. So we go downstream, we kind of put the onus on looking at more downstream engagement there and we build that as the feed engagement. So really trying to show that we're not just counting some overall whatever it is [inaudible 00:27:09] or sessions at the top level. That's not really helpful because any shifts can help there, but really setting targets for that. There's obviously it's a marketplace, so there's the creation side, there's the consumption side's, there's making sure that's healthy and engaging.",
+      "zh": "Tomer Cohen (00:26:35)：\n嗯，这个问题挺有意思。我们做的一件事是——因为信息流是你打开后落地的第一个页面，我不能简单统计有多少人\"接触\"了信息流，那样就把路过的、旁观的人也算进去了，他们只是进到这个界面而已。所以我们开始更多地看活跃互动、有效互动和高价值互动。我们往下游走，把重点放在更下游的互动上，并以此构建信息流的互动指标。就是想说明，我们不是在统计某种笼统的、随便什么 [听不清 00:27:09] 或者顶层的会话数。那个没什么用，因为任何变动都能让那个数字好看，我们真正要做的是为下游互动设定目标。当然，这是个双边市场，有创作侧，也有消费侧，要确保两边都健康、都有参与感。"
+    },
+    {
+      "en": "(00:27:23):\nThere was so much we went into that, but I think the best thing was it's almost like you carve out. I think when you do minus one to one, it's really hard unless the CEO says I don't care about how the company performs for the next two years, we're going to go for it. If you want to keep the site keep growing and the experience keep growing, carving out and almost like sending very specific unique metrics but then could easily be extended out once you show it was in retrospect the right way to do it.",
+      "zh": "(00:27:23)：\n这里面我们深挖了很多，但我觉得最关键的一点还是\"切一块出来\"。我认为做 -1 到 1 的事情真的很难，除非 CEO 说：未来两年公司业绩怎么样我不在乎，我们就要干这个。如果你想让站点继续增长、体验继续提升，那就切出一块，给它设定非常具体、独特的指标，等你事后证明这条路走对了，再很容易地推广出去。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:27:52):\nAnd then to give people a glimpse into the way your brain works to identify this is a big opportunity. So you talk about just like I see there's a lever that we're not investing enough in and I see this big opportunity to grow of LinkedIn. How did you decide I need to go and bet on this thing and lead this team and I think feed is a huge opportunity?",
+      "zh": "Lenny Rachitsky (00:27:52)：\n再让大家窥探一下你的思维方式，看看你是怎么识别出\"这是个大机会\"的。你说的好像是：我看到有一个杠杆我们投入不够，我看到 LinkedIn 有一个巨大的增长机会。你是怎么决定\"我要押注这件事、我要带这个团队、我认为信息流是个巨大的机会\"的？"
+    },
+    {
+      "en": "Tomer Cohen (00:28:10):\nI start from beliefs a lot. So I start from what do I believe this could be or where I actually came to LinkedIn this way. In fact my biggest change in my career was when I moved here and I shifted to more like what do I care about? What am I excited about? What do I have conviction on? I think it's really hard to be a strong product leader without having strong conviction about something. So I start there and in fact coming to LinkedIn as an example, when I came into lead mobile, LinkedIn was a desktop first company, then mobile team was an offshoot of entrepreneurs. I came from a startup that I ran and it wasn't a big, it wasn't, it was like, okay, I want to do mobile, I guess fine. It's like noise at this point. Same with feed. And same when I shifted into ads, I felt really strong about the ability to flip that into a great way for companies to grow.",
+      "zh": "Tomer Cohen (00:28:10)：\n我很多时候是从信念出发的。我从\"我相信这件事能变成什么样\"开始，其实我当初就是这样来到 LinkedIn 的。事实上，我职业生涯最大的一次转变就是搬到这里之后，我转向了更关注：我在乎什么？什么让我兴奋？我对什么有坚定的判断？我认为，如果对某件事没有强烈的信念，很难成为一个优秀的产品领导者。所以我从那里出发。就拿来 LinkedIn 这件事举例：我来负责移动端的时候，LinkedIn 还是一家桌面优先的公司，移动团队只是一小撮创业者式的分支。我之前在自己经营的一家创业公司，那时候移动端不是什么大事，公司的态度基本是\"好吧，你想做移动端，那就做吧\"，在当时就是个噪音。信息流也是一样。后来我转去做广告时也一样，我非常确信可以把它翻转成企业增长的绝佳途径。"
+    },
+    {
+      "en": "(00:29:04):\nSo for me it starts with a conviction of where things could go, what do I believe in? I believe LinkedIn can be an incredible superpower and daily use case for every professional in the world. I believe knowledge sharing and knowledge exchange is the most amazing way to grow your career and to grow your business. So that needs to be a strong pillar of the experience, what didn't exist before and what is better than the feed experience, the home [inaudible 00:29:32] to actually build it. So I don't get attached to what did not work in the past. That's not, I don't know, maybe it's a mistake sometimes, but that doesn't stop me from thinking about the future.",
+      "zh": "(00:29:04)：\n所以对我来说，起点是对\"事情能走向哪里\"的信念——我信什么？我相信 LinkedIn 可以成为全世界每一位职场人不可思议的超能力和日常使用场景。我相信知识分享和知识交流，是发展职业生涯、发展业务的最好方式。所以这必须成为整个体验的一根强支柱——这是以前不存在的，也是比现有信息流体验更好的东西，首页 [听不清 00:29:32] 才真正把它建起来。所以我不会执着于过去哪些做法没成功。那不是……我不知道，也许有时候这是个错误，但这不妨碍我去思考未来。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:29:44):\nHow do you actually make time to think like this? A lot of people are listening. They're just like, \"Okay, I want to think about what could this become?\" Is this just the way brain works? You're always thinking what could this be? Do you set time aside to think quarterly or yearly, what could this be if we really made this amazing?",
+      "zh": "Lenny Rachitsky (00:29:44)：\n你到底是怎么挤出时间来做这种思考的？很多人在听，他们心里想的是：\"好，我也想思考这东西能变成什么样。\"这是你大脑天生的运作方式吗？你是不是一直在想\"这能变成什么\"？还是你会专门留出时间，按季度或按年度去想：如果我们真把它做到极致，它会是什么样？"
+    },
+    {
+      "en": "Tomer Cohen (00:30:02):\nIt's a good question. I haven't thought about it. It's like a process I do. I don't sit time aside for this, but I'm very reflective. I try to focus, love the conversations on the dream, what ultimately are we trying to achieve? I think LinkedIn has a great process called vision to values that started from our former CEO, Jeff Winner, which is like if you said this is for company or for a product, which is if you're successful, what change would happen in the world? Which I love. It's just a great phrase. It's just a great empowering phrase. So I actually tend to spend a lot of my time there. I'm also very optimistic in nature. Again, sometimes it's probably, I'm not best for any role perspective. You want somebody a bit more pessimistic about the future, but I tend to lead with beliefs versus evidence. I try to prove my beliefs with evidence, but I don't lead with evidence.",
+      "zh": "Tomer Cohen (00:30:02):\n好问题。我还真没想过这件事，它更像是我自然而然的一种习惯。我不会专门留出时间来做这件事，但我很爱反思。我喜欢把注意力放在那些关于愿景的对话上——我们最终到底想实现什么？我觉得 LinkedIn 有一套很棒的流程，叫\"从愿景到价值观\"（vision to values），是我们前 CEO Jeff Winner 开创的：无论对一家公司还是一个产品，如果你成功了，世界会发生什么变化？我特别喜欢这个说法，这句话本身就很有力量，很能激发人。所以我确实会花很多时间在这上面。另外，我天性非常乐观。当然，有时候从某些岗位的角度看，这未必是最合适的特质——你可能需要一个对未来更悲观一点的人。但我倾向于先有信念，再找证据；我会努力用证据去验证自己的信念，而不是从证据出发。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:30:59):\nAwesome. Okay. And then maybe just one more tactical question about this shift that I wish I could spend hours on because it's so interesting, the success you had making the feed so engaging. Is there anything tactically that would just like wow that would really made a big dent in people wanting to come here and post and share interesting content, like a feature or a part of the strategy that really made the feed social?",
+      "zh": "Lenny Rachitsky (00:30:59):\n太棒了。好，那关于这次转变，我再问最后一个偏实操的问题——其实我真希望能聊上好几个小时，因为太有意思了。你们把信息流做得这么有吸引力，取得了很大的成功。有没有什么具体的做法，是那种让人眼前一亮、真正大幅提升了大家来这里发帖、分享有趣内容意愿的？比如某个功能，或者策略中的某一环，真正让信息流变得\"社交\"起来？"
+    },
+    {
+      "en": "Tomer Cohen (00:31:21):\nI think the lesson would be, for me that was the biggest learning going into AI first that gave me the why is AI so core and why I got to make it a priority all the way to my role today to make sure the rest of the organization thinks AI first. The understanding is is that in a marketplace, if I'm able to satisfy your need on the other side, then it's magic. So ultimately it came down to AI is the ultimate matchmaker. It's underutilized, it's misunderstood, it's run separate from the team. And in a marketplace it's all about value exchange. And if I'm able to do value exchange really well, then people will come back and they do and they engage and actually they come back even more and they spend more time. So for me it was that depth into AI first as the engine that moves the whole organization forward.",
+      "zh": "Tomer Cohen (00:31:21):\n我觉得最大的收获——也是我后来走向 AI first 的最大启发，让我明白为什么 AI 如此核心、为什么我必须把它列为最高优先级，一直到今天我这个角色都要确保整个组织都以 AI 为先——是这样一点认知：在一个双边市场里，如果我能在另一端满足你的需求，那就是魔法。所以归根结底，AI 就是终极的\"红娘\"。而当时它被严重低估、被误解，而且是独立于团队之外运作的。双边市场的核心就是价值交换。如果我能把价值交换做得非常好，人们就会回来——事实也确实如此，他们会参与互动，甚至回来得更频繁、停留时间更长。所以对我来说，正是那次深入 AI first 的经历，让我意识到它是推动整个组织前进的引擎。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:32:12):\nGot it. So essentially making sure the content you are seeing is the most engaging you could see based on using AI to make the algorithm really smart?",
+      "zh": "Lenny Rachitsky (00:32:12):\n明白了。所以本质上就是用 AI 把算法做得足够聪明，确保你看到的内容是你可能看到的最有吸引力的内容？"
+    },
+    {
+      "en": "Tomer Cohen (00:32:21):\nOn both sides. If you are the creator, if you're the person sharing, remember this was a while back, I think it was about the former Olympics and person shared an article on LinkedIn about how they should not call it Olympics, they should call it the commercial Olympics because it's all about commercials and less Olympics. And then they sent me this amazing screenshot about how NBC execs who were covering the Olympics were rearing the post, this first to them was gold. It was like, \"Oh my god, my content is influencing, people are seeing it, people that matter.\" So that was really key. Making sure that when you share something, you share your expertise. The right people on the other side are relevant to your content and they see it. That could make your day or your week or actually it could make your living in many ways. And then on the receiving side, when I come in, it's the things I'm excited about seeing.",
+      "zh": "Tomer Cohen (00:32:21):\n两端都是。先说创作者这一端，也就是分享内容的人。记得这是挺早以前的事了，大概是上一届奥运会前后，有人在 LinkedIn 上发了一篇文章，说不该叫\"奥运会\"，应该叫\"广告运会\"，因为满屏都是广告，奥运本身反倒没多少。然后他给我发了一张特别精彩的截图：负责转播奥运会的 NBC 高管们正在转发这条帖子。对他来说，这就是金牌时刻——\"天哪，我的内容在产生影响，有人在看，而且是有分量的人在看。\"这一点真的至关重要：当你分享东西、分享你的专业见解时，另一端那些与你内容相关的人能看到它。这可能让你开心一整天、一整周，甚至在很多意义上成就你的生计。而在接收端，当我打开产品时，看到的都是让我兴奋的内容。"
+    },
+    {
+      "en": "(00:33:17):\nIt's the things that are relevant, the reason your content resonates so much with other people, I can actually take your podcasts and I can apply them at work. What could be a better way to learn? I'll give you another example, which was very, very recent. I met with a known professor in this field and he shared with me how over the last year and a half he started using LinkedIn because somebody told him, \"You have a great content, why don't you just post it?\" I was like, \"I don't want to post on social media.\" I'm like, \"Oh, LinkedIn is different, share on LinkedIn.\" And he was like, \"I post daily. I have so much content over the years, I post daily.\"",
+      "zh": "(00:33:17):\n都是与我相关的内容。你的内容之所以能引起别人那么强的共鸣，是因为我真的可以把你的播客用到工作里去。还有比这更好的学习方式吗？再给你举一个非常近期的例子。我见了一位这个领域颇有名气的教授，他跟我说，过去一年半他开始用 LinkedIn，起因是有人对他说：\"你的内容这么好，为什么不发出来呢？\"他说：\"我不想在社交媒体上发帖。\"对方说：\"LinkedIn 不一样，在 LinkedIn 上分享吧。\"于是他告诉我：\"我现在每天都发。这么多年积累了太多内容，我每天都发。\""
+    },
+    {
+      "en": "(00:33:51):\nAnd he was like, he basically told me this is unbelievable in terms of economic opportunity I'm getting. He's like, \"I'm getting speaking engagements that are roughly half the salary I make in a year here at the university. Just by people seeing this content and getting to the right people. I was invited to advise prime ministers on their investment strategy for the country and I've been teaching for 20 years, but this platform just completely elevated my ability to reach and influence people.\" That's the magic and that's the value exchange and that's the kind of matchmaking at scale.",
+      "zh": "(00:33:51):\n他基本上是在跟我说，这带来的经济机会简直不可思议。他说：\"我接到的演讲邀约，报酬差不多相当于我在大学一年薪水的一半。仅仅是因为人们看到了这些内容，而且内容触达了对的人。我还被邀请去为一国总理的投资战略提供咨询。我教了二十年书，但这个平台彻底放大了我触达和影响他人的能力。\"这就是魔法，这就是价值交换，这就是规模化的精准匹配。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:34:29):\nAmazing. That's an awesome story. This episode is brought to you by Merge, product leaders. Yes, like you, cringe when they hear the word integration, they're not fun for you to scope, build, launch or maintain, and integrations probably aren't what led you to product work in the first place. Lucky for you, the folks at Merge are obsessed with integrations. Their single API helps SaaS companies launch over 200 product integrations in weeks, not quarters. Think of Merge like Plaid, but for everything B2B SaaS, organizations like Ramp, Dorada and Electric use Merge to access their customer's accounting data to reconcile bill payments, file storage data to create searchable databases in their product or HRIS data to auto-provision and deprovision access for their customer's employees. And yes, if you need AI ready data for your SaaS product, then Merge is the fastest way to get it. So want to solve your organization's integration dilemma once and for all? Book and attend a meeting at merge.dev/lenny and receive a $50 Amazon gift card. That's merge.dev/lenny.",
+      "zh": "Lenny Rachitsky (00:34:29):\n太精彩了，这个故事真棒。本期节目由 Merge 赞助播出。各位产品负责人，没错，说的就是你——一听到\"集成\"这个词就头皮发麻的那种。无论是界定范围、开发、上线还是维护，集成都不好玩，而且当初让你走上产品之路的，多半也不是集成。好在 Merge 的团队对集成这件事痴迷得很。他们的单一 API 能帮 SaaS 公司在几周而非几个季度内上线 200 多个产品集成。你可以把 Merge 理解成 Plaid，只不过覆盖的是所有 B2B SaaS 场景。Ramp、Dorada 和 Electric 这样的公司用 Merge 获取客户的会计数据来对账付款，获取文件存储数据在产品内构建可搜索的数据库，或者获取 HRIS 数据来自动为客户的员工开通和回收权限。没错，如果你的 SaaS 产品需要 AI-ready 的数据，Merge 是最快的获取途径。想一劳永逸地解决你们组织的集成难题？访问 merge.dev/lenny 预约并出席一次会议，即可获得 50 美元的亚马逊礼品卡。网址是 merge.dev/lenny。"
+    },
+    {
+      "en": "(00:35:38):\nI want to shift a little bit in talking about this AI first mindset that you've touched on a lot. So you talked about how at the beginning of this investment, you've already been focused on AI before it was as hot as it is today, and I've heard from many people that you're really big on getting people to shift to this mindset of being very AI first. Clearly it's worked really well at LinkedIn. I'm curious just what that actually looks like. I know you could be like, \"Hey guys, we got to be AI first, AI, AI, AI.\" But it's different to actually make people really think differently. How do you actually on the ground help people shift their perspective and think AI first?",
+      "zh": "(00:35:38):\n我想稍微转个话题，聊聊你反复提到的这种 AI first 心态。你说在这轮投入之初，早在 AI 像今天这么火之前，你就已经在关注 AI 了。我从很多人那里听说，你特别强调让大家转变思维，真正做到 AI 优先。显然这在 LinkedIn 效果很好。我很好奇，这在实际操作中到底是什么样的。我知道你可以喊一句\"各位，我们必须 AI first，AI、AI、AI\"，但要真正让人换一种思考方式，那是另一回事。你在一线究竟是怎么帮助大家转变视角、以 AI 为先来思考的？"
+    },
+    {
+      "en": "Tomer Cohen (00:36:14):\nI can spend days on this. This is so important. It's actually so important for me, it's a key focus for me. Actually to your point, long before it became cool to talk about AI in the last two years, and in fact I think I've learned this on myself. So when it comes to the feed, I took the role of the AI product leader, it didn't exist in the company. There was no person that was ever from a product perspective thinking about AI. I think it start with the belief, like we talked about before, I think every technological revolution has dramatically changed the way we build. And AI arguably is the biggest one in our lifetimes. And when I say AI first, it's not about a tech, it's a mindset. It's a start with strategy. It is rare. Maybe now you'll see it, but it was rare two years ago to see anybody in their strategy talk about the role of AI and how they build with AI.",
+      "zh": "Tomer Cohen (00:36:14):\n这个话题我能聊上好几天。它太重要了，对我来说确实是重中之重。就像你说的，早在过去两年 AI 成为热门话题之前，我就在做这件事了——事实上，我觉得这也是我自己摸索出来的。回到信息流这块，我当时接下了 AI 产品负责人这个角色，而这个岗位在公司里原本并不存在。此前从来没有一个人是从产品的角度去思考 AI 的。我认为一切始于信念，就像我们前面聊过的：每一次技术革命都彻底改变了我们构建产品的方式，而 AI 可以说是我们这辈子遇到的最大一次。我说的 AI first，不是指某项技术，而是一种思维方式，它要从战略开始。这种情况很少见——也许现在你能看到了，但两年前，几乎看不到有谁在自己的战略里谈论 AI 的角色、以及如何用 AI 来构建产品。"
+    },
+    {
+      "en": "(00:37:02):\nThen it goes to the product and then the talent itself you hire, do they actually think this way? The analogy I would give to people is imagine a river rafting boat and you have everybody on the sides holding the pedals and adding accuracy, adding speed, but there's the guide on the back and they're holding those two pedals. Those two pedals navigate pretty much the boat and those pedals are AI and the guide better be you. And in most cases in companies the guide was somebody else, it wasn't the product leader. So then the question is, if AI actually is directing your product or success and it's the biggest factor and you as the product leader is not the one holding those two pedals, what are you doing? And then I realized that it was a bit of a lack of education in that, there was actually most product users used to think of AI as this black box, magic spells that they don't know how it's working so they're delegating.",
+      "zh": "(00:37:02):\n接着往下是产品，再往下是你招的人本身——他们真的是这样思考的吗？我常给人打这样一个比方：想象一艘漂流筏，所有人分坐两侧划桨，提供精准度、提供速度；但船尾有一位向导，手里握着两支桨。这两支桨基本决定了船的航向，它们就是 AI，而那位向导最好是你自己。可在大多数公司里，向导是别人，不是产品负责人。那么问题就来了：如果 AI 实际上在决定你的产品方向和成败，它是最大的变量，而你身为产品负责人却没有握着那两支桨，那你在干什么？后来我意识到，这里存在一定的认知缺口：大多数产品人习惯把 AI 当成一个黑箱，一套不知道原理的魔法咒语，于是干脆把它外包出去、交给别人。"
+    },
+    {
+      "en": "(00:38:01):\nAnd obviously that's as far from the truth as possible, but there's so many ways to unpack it. When it came to the feed where I push for example, more specifically for the teams, he doesn't stay as an AI first, there's the objective. I would ask him, \"What is the objective of the algorithm?\" I would challenge you to ask folks more in the folks who are leading products specifically with algorithms inherited built into them, what is the objective of the algorithm and can you write it down for me on a board? They should be able to do so, ultimately it's a mathematical formula and then it's like what features have you added to the algorithm? And this is not user features, this is specifically what parameters to learn on and then what investment do you have in data collections and fine-tuning?",
+      "zh": "(00:38:01):\n显然，这种看法离事实再远不过了，但拆解它的方式有很多。就拿我推动的信息流（feed）来说，更具体地讲，对各个团队而言，不能只停留在\"AI 优先\"这个口号上，关键在于目标函数。我会问他们：\"这个算法的目标是什么？\"我也想向各位提个要求：去问问那些负责产品的人，尤其是产品里本身就内嵌了算法的人——这个算法的目标是什么？你能在白板上给我写出来吗？他们应该写得出来，因为归根结底那就是一个数学公式。接着再问：你往算法里加了哪些特征？这里说的不是面向用户的功能，而是模型要学习的具体参数。然后再问：你在数据采集和微调上投入了多少？"
+    },
+    {
+      "en": "(00:38:49):\nNow everybody talks a big game about fine-tuning but again, two years ago, fine-tuning was something that the product folks thought the engineering team was supposed to do. No, it's the whole organization. In fact, you can build a whole strategy just on data collection and fine-tuning and your product will see tremendous success or you can delegate it and it will never happen. So in many ways that was bringing into the fold, in our phase one, which really started around 2016 for me and every team I went to, the AI component was the area I spent most of my time on. I hired people for that. Product leaders, I spent most of my, back to how do I spend my resources, most of my resources there. And it was my top priority all the way from strategy to talent. And ultimately with the last couple of years we've seen this metamorphosis of AI and this incredible new wave and we've done a pretty big change there as well over the last two years.",
+      "zh": "(00:38:49):\n现在人人都把微调挂在嘴边，说得头头是道。但两年前，产品的人还觉得微调是工程团队该干的事。不对，这是整个组织的事。事实上，你完全可以只围绕数据采集和微调构建一整套战略，你的产品就能取得巨大成功；你也可以把它甩给别人，那它就永远不会发生。所以在很多意义上，这就是把 AI 纳入核心。我们的第一阶段，对我来说大约始于 2016 年，我每接手一个团队，AI 部分都是我花时间最多的地方。我为此招人。作为产品负责人，回到\"我怎么分配资源\"这个问题——我把大部分资源都投在了那里。从战略到人才，它都是我的头号优先级。而在最近这几年，我们见证了 AI 的这场蜕变和这股不可思议的新浪潮，过去两年我们也在这方面做了相当大的调整。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:39:49):\nI love this. So I took some notes on what you're talking about. So the big message that I'm taking away so far is as a product leader, you need to think about things that you thought the engineering leader had to think about or the ML engineer was thinking about things like what is the objective of our algorithm? What are the features that we're building into it? What is the data collection strategy? How are we fine-tuning it? As a PM, you should be asking these questions.",
+      "zh": "Lenny Rachitsky (00:39:49):\n我很喜欢这段。我就你说的内容记了些笔记。到目前为止我接收到的核心信息是：作为产品负责人，你需要去思考那些你原以为该由工程负责人、或者机器学习工程师去想的问题——比如我们算法的目标是什么？我们往里构建了哪些特征？数据采集策略是什么？我们怎么做微调？作为 PM，这些问题你应该主动去问。"
+    },
+    {
+      "en": "Tomer Cohen (00:40:13):\nIn fact, you should go all the way to infrastructure. You can have massive lifts in your product outcomes and goals if you probably enhance your infrastructure. How many product people talk about the infrastructure they have? Not many. Influencers, those are things ultimately your goal is to win with your products and build a much more experience to your members and customers. Literally just changing the infrastructure on top of what you build. That could be the biggest lever than you building another button or experience for your members on the top of it.",
+      "zh": "Tomer Cohen (00:40:13):\n其实你还应该一路深入到基础设施。如果改善基础设施，你的产品成果和目标可能会有巨大的提升。有多少产品人会谈论自己用的基础设施？不多。影响因素在于，你的终极目标是让产品取胜，为会员和客户打造好得多的体验。仅仅是更换你构建产品所依托的基础设施，就可能比在上面再给会员加一个按钮、加一段体验，成为更大的杠杆。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:40:45):\nSo say the PMs at LinkedIn, are you encouraging them all to, how is AI integrating into what you're doing? How do you just set this up so that teams do this well within LinkedIn?",
+      "zh": "Lenny Rachitsky (00:40:45):\n那说说 LinkedIn 的 PM 吧。你是在鼓励他们都去思考\"AI 怎么融入我们正在做的事\"吗？你是怎么搭建这套机制，让 LinkedIn 内部的团队都能把这件事做好的？"
+    },
+    {
+      "en": "Tomer Cohen (00:40:57):\nYeah. So coming into this role in early 2020, we basically established an AI academy. Every PM had to go through training just like we did mobile in 2014, we moved the whole organization to be mobile first, so everybody had to go through this process. I spent a lot of time in my reviews on the AI strategy, the objectives. We make sure there's actually AI practitioners on the product side who are strong, who can teach. So we in waves started to build more of expertise and distinguished leaders across that can actually bring this learning across the board. And then in fall 2022, when we all know what happened, at least a few months after, but we started early, we completely changed our entire almost product operations and portfolio so we can focus on this new wave of AI with LLMs in the front.",
+      "zh": "Tomer Cohen (00:40:57):\n是这样。2020 年初我接手这个岗位时，我们基本上办了一所 AI 学院。每个 PM 都必须接受培训，就像我们 2014 年做移动端那样——当时我们把整个组织转向移动优先，所有人都得走一遍这个流程。我在评审中花大量时间讨论 AI 战略、目标函数。我们确保产品侧有真正过硬、能教别人的 AI 实践者。于是我们一波一波地培养出更多专家和杰出的带头人，让他们把这些认知带到全公司。然后到了 2022 年秋天——我们都知道后来发生了什么，至少几个月之后大家都知道了，但我们起步很早——我们几乎彻底重构了整个产品运作方式和产品组合，以便聚焦这波以 LLM 为先的 AI 新浪潮。"
+    },
+    {
+      "en": "(00:41:47):\nSo LinkedIn has been working with AI very closely since the early days, but mostly as a matchmaker. So it was the matchmaker for our marketplaces. Somebody looks to hire this dream candidate and then you have a candidate looking for the dream job and AI would be the one doing the matchmaking. We talked about the knowledge sharing on the feed. It happens in our commerce platform as well. But AI, I was in the background so I never saw it, it was making those matches. And then with the new level of AI, we actually brought AI from the back of our marketplaces really as the matchmaker to the front. And one of the things we've done there was really asking the teams to completely revisit their entire roadmap.",
+      "zh": "(00:41:47):\nLinkedIn 从很早就开始与 AI 紧密合作，但主要是把它当作\"红娘\"。它是我们各个市场（marketplace）的撮合者：有人想招到心目中的理想候选人，同时有候选人在找理想工作，AI 就是那个牵线搭桥的角色。我们前面聊过信息流上的知识分享，这在我们的商业平台上也一样发生。但 AI 一直待在幕后，你看不到它，它在悄悄完成这些匹配。而随着 AI 进入新的水平，我们实际上把 AI 从市场的后台撮合者，搬到了前台。我们做的事情之一，就是要求各团队彻底重新审视自己的整份路线图。"
+    },
+    {
+      "en": "(00:42:35):\nThis is fall of 2022, the world will learn about ChatGPT for several in March 2023. So we had a nice beginning there in terms of getting started. And the goal there was let go of what you've built, let go of your roadmap, go back to the drawing board with what are you trying to solve for, back to that idea of clarity on your problem statement and now tell me what's the solution. That's very much AI first.",
+      "zh": "(00:42:35):\n那是 2022 年秋天，而外界要到 2023 年 3 月前后才普遍认识 ChatGPT。所以我们在起跑上占了个不错的先机。当时的要求是：放下你已经做出来的东西，放下你的路线图，回到画板前，重新想清楚你到底要解决什么问题——回到\"把问题陈述说清楚\"这个理念上，然后再告诉我解决方案是什么。这才是真正的 AI 优先。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:43:03):\nIt reminds me, so one of the folks I pinged about you, Shira Gasarch, she used this quote about you, \"Maybe you were made for such a time as this.\" And it connects to a lot what you're talking about where you've been thinking a lot about. And back then it was called machine learning. It wasn't called AI for a long time and now it's AI. The fact that you've been on this so long is just a perfect synergy for now. It's working its way into everything.",
+      "zh": "Lenny Rachitsky (00:43:03):\n这让我想起一件事。我为这期访谈问过几个人对你的看法，其中一位是 Shira Gasarch，她这样评价你：\"也许你正是为这样的时刻而生。\"这跟你讲的很多东西都对得上——你在这件事上思考了很久。那时候它叫机器学习，有很长一段时间都不叫 AI，现在才叫 AI。你在这上面深耕这么久，跟当下简直是完美的契合。它正在渗透进一切。"
+    },
+    {
+      "en": "Tomer Cohen (00:43:27):\nHere's an example that I think sometimes to bring it to people in a more visceral way if you've been building products, product leaders are used to very much dictate the experience they're building. I want this experience to be exactly like this. I want the member to come from here and this is the options they have and I want them to be able to select this and this will be my default and I want the onboarding to progress this way. And I think this is one of the biggest shifts with this when you become an AI first leader, is that there's a realization that you don't control the experience anymore, you control the ingredients. It's almost like being a chef at the restaurant and you're used to deciding every part of the dish. You're deciding everything from the ambiance to the temperature of the broccoli and then this new technology comes in and say, just give me the ingredients, give me the guidelines of how you cook and now I'll take care of it. I'll take care of it for you.",
+      "zh": "Tomer Cohen (00:43:27):\n举个例子，我觉得有时候这样能让人更有体感。如果你一直在做产品，产品负责人习惯于牢牢规定自己要打造的体验：我要这个体验就是这个样子；我要会员从这里进来，他们能选的选项就这些；我要他们能选这一项，这是我的默认设置；我要新手引导按这个顺序推进。而我认为，当你成为一个 AI 优先的领导者，最大的转变之一就是意识到：你不再控制体验，你控制的是原料。这就好比你是餐厅主厨，过去菜品的每一个环节都由你定，从餐厅氛围到西兰花的温度，全都你说了算。然后这项新技术来了，对你说：把食材给我，把你的烹饪准则给我，剩下的我来搞定，我替你做。"
+    },
+    {
+      "en": "(00:44:24):\nFor many folks, this is a very scary feeling, they're not used to letting go of the control. Obviously you build safety guards and responsible AI around it and that's super critical. But at the essence of it, AI is not deterministic. So giving it the rope to learn and do that experience for you ultimately would become much, much better. You have to have that belief going into it.",
+      "zh": "(00:44:24):\n对很多人来说，这种感觉非常可怕，他们不习惯放手交出控制权。当然，你要在周围建好安全护栏和负责任的 AI 机制，这一点极其关键。但从本质上说，AI 不是确定性的。所以给它足够的空间去学习、去替你生成那段体验，最终效果会好得多得多。你必须带着这个信念去做。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:44:50):\nAlong those lines, I'm curious if there's anything you do to avoid, everyone's like, cool AI into everything and then all these stupid things ship, then no one wants. I saw this hilarious meme of like, oh wait, we built a kind of dumb artificial person. Let's integrate it into everything. Now it's everywhere. Is there anything you've learned about just how not to ship stuff that isn't great?",
+      "zh": "Lenny Rachitsky (00:44:50):\n顺着这个话题，我很好奇你有没有什么办法避免这种情况：所有人都说\"太酷了，把 AI 塞进一切\"，然后一堆蠢东西上线，没人想要。我看到一个特别好笑的梗图，大意是：\"等等，我们造出了一个有点笨的人工智障，那就把它集成到所有东西里吧。\"于是它无处不在了。关于怎么不上线糟糕的东西，你有什么心得吗？"
+    },
+    {
+      "en": "Tomer Cohen (00:45:11):\nI can tell you what we've done here and we've failed a lot, but we learned so much along the way. When we started it in fall 2022, literally started with me calling the leaders coming to the room and we talked about, okay, let go of your roadmaps, like what we've done, great, but I want to let go of the roadmaps and I want to instead go back to what you're trying to solve for and let's meet in a couple of weeks and tell me how you're thinking differently about what you're trying to solve for knowing we have this technology in a role for us. So that was a starting point around just setting out some ground and principles around it. But we didn't start with new objectives to solve. So it wasn't like, \"Oh, we have this cool technology, what can we do with it?\" It was like go back to the objectives you were trying to solve and now with this technology, how can you do that objective better?",
+      "zh": "Tomer Cohen (00:45:11):\n我可以讲讲我们在这儿的做法。我们失败过很多次，但一路上学到了太多。2022 年秋天启动时， literally 就是我把各位负责人叫到一个房间里，然后我们讨论：好，放下你们的路线图，已经做的东西很好，但我要你们放下路线图，回到\"你到底要解决什么问题\"上。我们两周后再碰，届时告诉我，在知道手里有这项技术可用的前提下，你对自己要解决的问题有了什么不一样的想法。这就是起点，先立一些基本立场和原则。但我们并不是从\"要解决什么新目标\"出发的。不是那种\"哦，我们有了这项酷炫技术，能拿它干点什么呢？\"而是回到你原本要解决的目标，然后问：有了这项技术，你怎么把这个目标完成得更好？"
+    },
+    {
+      "en": "(00:46:00):\nThe second part is we actually allowed teams to run to really inspire creativity. I didn't want to contain them. I wanted to get them really excited about the potential here. And even some things we're building duplicates for a while of similar ideas but done differently because part of it was I was learning. I was very excited to see what people would come up with and see how they can do it. And there was no playbook for building this really, really well. And in many ways we were writing the playbook. Prompt engineering became a playbook internally for us, which every day was amazing. How do you cognitively reverse engineer the brain a little bit? That was incredible. In fact, a lot of things we've learned so much ahead of the market and even shared with OpenAI and shared with Microsoft. But then after that period of just everybody getting excited and building, we basically brought it down and we did top-down got it.",
+      "zh": "(00:46:00):\n第二部分是我们真的放手让团队去跑，以此激发创造力。我不想框住他们，我想让他们对这里的可能性真正兴奋起来。有一段时间，我们甚至在做一些重复的东西——想法相似，但做法不同，因为其中一部分原因是我自己也在学习。我特别想看看大家能想出什么、能怎么做出来。而且当时根本没有一套把这件事做到极致的方法论，很多时候我们是在自己写这套方法论。Prompt engineering（提示工程）成了我们内部的一套打法，每天都在刷新认知：怎么在认知层面稍微逆向工程一下大脑？这太不可思议了。事实上，我们学到的很多东西都远远走在市场前面，甚至还分享给了 OpenAI 和微软。但在那段所有人都兴奋地投入构建的时期之后，我们基本上收拢了回来，改成自上而下地推进。"
+    },
+    {
+      "en": "(00:46:53):\nSo we basically picked back to the objectives we had out of everything that we've seen, those for us look like the best four biggest best we want to want to aim for and we want to converge resourcing across it. So no more everybody's building whatever they want. We also, capacity is also constraint. Cost is a constraint. We want to start bringing them together. So we really much allowed people to, I would say in many words, diverge. But then I would say several weeks after converge, but we had a lot more excitement and understanding about how this thing works and what we can actually do with it.",
+      "zh": "(00:46:53):\n所以我们从看到的所有东西里，回过头对照最初的目标，挑出了对我们来说最值得押注的四个方向，然后把资源集中过去。不再是每个人想做什么就做什么。而且产能是约束，成本也是约束，我们得开始把这些力量整合起来。所以可以说，我先让大家充分地\"发散\"，几周之后再\"收敛\"。但经过这一轮，大家对这套东西怎么运作、我们究竟能用它做什么，有了高得多的热情和更深的理解。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:47:30):\nLove that advice. Basically give people a bunch of time and space to explore and experiment R and D and then as a top-down strategy, pick through this.",
+      "zh": "Lenny Rachitsky (00:47:30):\n我很喜欢这个建议。基本上就是先给大家足够的时间和空间去探索、去做研发式的试验，然后再用自上而下的策略从中筛选。"
+    },
+    {
+      "en": "Tomer Cohen (00:47:40):\nThe top-down, we were like, there was literally, usually I do product jams for every multiple topics we have throughout the quarter. I just did every week. I just reviewed the five bets we had on a reputed basis, nothing else. Because it was so important for them to understand that this is what I care about and we had to be focused about it.",
+      "zh": "Tomer Cohen (00:47:40):\n所谓自上而下，是真的做到了那个程度。通常我一个季度会针对多个主题做几次 product jam（产品评审共创），那段时间我改成每周都做。我只反复评审我们押注的那五件事，别的一概不看。因为让他们明白\"这就是我在意的东西\"太重要了，我们必须聚焦在这上面。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:48:00):\nIt feels like that space to explore and go crazy is important because otherwise people at the company are going to be like, \"Oh, I wish, there's so many, this thing I want to try with AI, we should try it.\" And they'll just be pissed because they don't have time to work on it.",
+      "zh": "Lenny Rachitsky (00:48:00):\n我觉得那种可以放开探索、随便折腾的空间很重要。否则公司里的人会一直念叨：\"唉，我有好多想用 AI 试试的想法，我们应该试一下。\"然后因为没有时间去做而憋一肚子火。"
+    },
+    {
+      "en": "Tomer Cohen (00:48:11):\nIt's a great point. It wasn't my intention, but I love that you're saying it. It's a great point because I think it gives them that. I was actually, for me sometimes almost in a, maybe too much, but I try to focus on learning. I was trying. I knew just going like this, we weren't going to learn a lot, but having people come back and trying different things and slightly going crazy and pushing the boundaries, we would learn so much. So for me it was learning, but I love the motivation around, also allowing them to have the energy.",
+      "zh": "Tomer Cohen (00:48:11):\n说得很好。这本来不是我的初衷，但我特别喜欢你这么讲。这一点很到位，因为它确实给了大家那个空间。对我来说，有时候我甚至可能有点过头了，但我努力聚焦在学习上。我知道照原来那样按部就班地走，我们学不到太多东西；但让大家回来尝试不同的做法、稍微放开一点、去推边界，我们能学到的就多得多。所以对我而言核心是学习，不过你提到的另一层动机——让他们保有那股劲头——我也很喜欢。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:48:39):\nIt relates to another point that a recent podcast episode I had with Brian Chesky where he introduces chaos sometimes when things are feeling too comfortable, when roadmaps, everything's calm, everything's on schedule. He's just like, \"How do we do this in one day versus in two weeks? Let's just see what happens.\"",
+      "zh": "Lenny Rachitsky (00:48:39):\n这让我想起最近一期播客里 Brian Chesky 讲的另一件事：当一切显得太舒服的时候——路线图井井有条、一切都风平浪静、全都按计划推进——他会主动制造一点混乱。他会说：\"这件事能不能一天做完，而不是两周？我们就看看会发生什么。\""
+    },
+    {
+      "en": "Tomer Cohen (00:48:56):\nYeah, because I think people get, there is just inertia, people get into their, it's human behavior, people get into their lanes, they start to feel really comfortable within the lanes, and then they don't know that there's a different way to do things and you have to almost externally invoke that or trigger that.",
+      "zh": "Tomer Cohen (00:48:56):\n是的，因为人是有惯性的。这是人的行为特点：大家会进入自己的车道，在车道里待得越来越舒服，然后就意识不到还有别的做事方式。你几乎必须从外部去唤起、去触发这种意识。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:49:13):\nIf we think about just your career arc, I'm zooming out a little bit. You helped create the mobile experience on LinkedIn. You built the feed initially and now you're in front of AI. I could see why you're so successful at LinkedIn. I was talking to folks about your career arc at LinkedIn and you basically went from senior PM to senior PM number two, to group PM to director, to senior director to VP, to CPO in not that many years, it's a pretty meteoric rise. I wanted to spend a little time here and I want to maybe start with the question of just if you could give one specific piece of advice for someone looking to advance in their career based on what you found to be really effective, what would that be?",
+      "zh": "Lenny Rachitsky (00:49:13):\n我们把镜头拉远一点，看看你的职业轨迹。你参与打造了 LinkedIn 的移动端体验，最早的信息流也是你做的，现在你又站在 AI 的最前沿。我完全能理解你为什么在 LinkedIn 这么成功。我跟一些人聊过你在 LinkedIn 的晋升路径：从 senior PM 到更高一级的 senior PM，再到 group PM、director、senior director、VP，最后到 CPO，用的年头并不多，升得相当快。我想在这里多花点时间。也许先从这个问题开始：根据你自己的经验，如果要给一个想在职业上更进一步的人一条具体的建议，你会给什么？"
+    },
+    {
+      "en": "Tomer Cohen (00:49:53):\nI realized everybody's in every stage in their career and they have different ways to think about the role then what they need. Maybe I'll just share about my journey, what worked for me instead of giving more of a general advice. First of all, I feel super fortunate I'm building. That's what I love doing. I love building, I love working with builders. Sometimes I'm like, I get paid for this, this is insane. But I love my craft and I love getting deep into it. So in many ways I think the things I'm excited about is the things I'm doing. When people are starting off, I usually really focus on learning from great people. People you talk to or have amazing mentors and managers. Some of them don't even know there were every mentors. It's not like a mentor officially. I try to pick up things from people all the time, and that's been just a remarkable experience working with great people.",
+      "zh": "Tomer Cohen (00:49:53):\n我意识到每个人处在职业生涯的不同阶段，对这个角色的理解、以及各自需要的东西都不一样。所以我就不给泛泛的建议了，还是讲讲我自己的经历、什么对我有用吧。首先，我觉得自己极其幸运，我一直在做产品。这是我热爱的事，我喜欢构建，喜欢和 builder 一起工作。有时候我会想：干这个居然还有人给我发钱，太离谱了。但我真的热爱这门手艺，也喜欢钻研得很深。所以很大程度上，让我兴奋的事就是我正在做的事。刚起步的时候，我通常会把重心放在向优秀的人学习上——那些你能与之交流的人，或者出色的导师和上级。有些人甚至不知道自己算我的导师，并不是正式的师徒关系。我一直在从别人身上汲取东西，和优秀的人共事是一段非常难得的经历。"
+    },
+    {
+      "en": "(00:50:50):\nAnd in many ways, a lot of those great people actually allowed me or empowered me to take on some bigger challenges. So I can see forks in the road where if it wasn't for that person saying something very specific, probably would've done something differently. And it just made me think a lot. So I really tried to absorb learning from great people. But by far, for me personally, again, this is very personal versus generic advice, it was when I moved here, I was an engineer for many years before I moved here for graduate school in 2008. And I always loved building, that was there from a young age but when I moved here, I realized my career path was very much dictated by one thing. It was like, what's most in demand? What's most challenging? And how do I do that? It was very childish in many ways.",
+      "zh": "(00:50:50):\n而且很多时候，正是这些优秀的人给了我机会、给了我底气去承担更大的挑战。我能清楚地看到人生路上的几个岔口：如果不是那个人当时说了某句很具体的话，我大概会走上另一条路。那些话让我想了很久。所以我真的很努力地从优秀的人身上吸收养分。但对我个人而言，最关键的一次转变——再强调一次，这是很个人化的体会，不是通用建议——发生在我搬来美国的时候。2008 年我来这边读研究生之前，已经做了很多年工程师。我一直喜欢做东西，这从小就有；但来了之后我发现，我的职业路径在很大程度上是被一件事牵着走的：什么最抢手？什么最有挑战？我怎么才能做到？现在回头看，这在很多方面都挺幼稚的。"
+    },
+    {
+      "en": "(00:51:42):\nIt was not dictated by me, it was in a way dictated by society. So what's the toughest engineering role? What's the best company to go into? What's the best army unit to serve in? And I fell a lot along the way, but I always kept going. And then when I came here, there was a really big challenging for me personally around what do I care about? What matters most to me? And that was, again, it's very personal in many ways. It was very much for me, an impact on learning and actually how do I create impact more broadly? And I shifted 180 in how my thought process used to go. It was less about what was out there and exciting and in demand and challenging and it was more about where did I have strong conviction on, what was I passionate about and where did I feel I could make a dent and learn?",
+      "zh": "(00:51:42):\n那不是由我自己决定的，某种意义上是由社会决定的。最难的工程岗位是什么？最好的公司是哪家？服役的话最精锐的部队是哪个？一路上我摔了不少跟头，但一直在往前走。而来到这里之后，我个人面临一个很大的挑战：我到底在乎什么？什么对我最重要？这同样是非常个人化的问题。对我来说，答案是影响力、学习，以及我怎样才能创造更广泛的影响。我的思考方式来了个 180 度转弯：不再盯着外面有什么令人兴奋、抢手、有挑战的机会，而是问自己在哪些事情上有强烈的信念、对什么充满热情、在哪里我觉得自己能留下印记并且学到东西。"
+    },
+    {
+      "en": "(00:52:35):\nAnd that was my path forward. So after school with a student visa and massive school debt, I decided to start a company which was not a very intelligent decision based on my economic circumstances, but I didn't care. I was like, this is my new path. And then I got into LinkedIn. I didn't apply for a job. I met with who was in my role today, Deep Nishar, at that time and we talked and I said, \"This is how I think this is how LinkedIn mobile should be built.\" And he was like, \"Okay, how about you come and build it?\" I was like, \"Amazing.\" So I didn't apply to LinkedIn and then at LinkedIn I was always like, this is what I want to do, this is what's exciting for me and this is the dent I think I can make and this is my plan for it.",
+      "zh": "(00:52:35):\n那就成了我后来的路。所以毕业之后，拿着学生签证、背着一大笔助学贷款，我决定去创业——以我当时的经济状况看，这不是个明智的决定，但我不在乎。我心想，这就是我的新路径。后来我进了 LinkedIn。我没有投简历。我见到了当时坐在我今天这个位置上的人，Deep Nishar，我们聊了起来，我说：\"我认为 LinkedIn 的移动端应该这么做。\"他说：\"好啊，那你来做怎么样？\"我说：\"太好了。\"所以我并不是应聘进 LinkedIn 的。而在 LinkedIn 的这些年，我一直都是这个状态：这是我想做的事，这是让我兴奋的地方，这是我认为自己能留下的印记，这是我的计划。"
+    },
+    {
+      "en": "(00:53:21):\nI don't know if this is a recommendation for everybody, but for me it's worked really, really well. It was really pursuing the conviction I had and my excitement and bring that to the fold with people. I do think that in products, in building product, if you're not genuinely excited about what you want to build, you don't have conviction about it, it's going to be very hard for you to make a big impact.",
+      "zh": "(00:53:21):\n我不知道这是不是适合所有人的建议，但对我确实非常非常管用。核心就是追随自己的信念和热情，并把它们带到团队里去。我确实认为，在做产品这件事上，如果你对自己想做的东西没有真正的兴奋感、没有信念，那你很难做出大的影响。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:53:45):\nThat's also a similar theme from my most recent podcast with Vlad of just, if you don't actually buy into the mission of the place you're working on, you're not going to have a good time.",
+      "zh": "Lenny Rachitsky (00:53:45):\n这也和我最近一期与 Vlad 的播客里的主题很像：如果你并不真正认同你所在公司的使命，你不会过得开心。"
+    },
+    {
+      "en": "Tomer Cohen (00:53:54):\nYeah. Say for product people, it's a very fortunate position. I always tell people, if you're in one of the most fortunate positions you can have, because if you just measure thing, for you, just measure based on your career and so on, people are going to evaluate you based on your actual work. It's a very special place. Nobody cares about your title, who cares? It's not. Maybe the company name for some people matters, but for the most part, it's about the impact you created with the products you've built. If I think about somebody's resume, I think if it was a product resume, it would be the products you built and the impact you had with it. I don't care about the companies you worked at, I don't care about the logos, I don't care about the titles. Slightly, again, not to overextend, but somebody, it's almost like an artist, right? It's like whatever, a musician, it's the albums you took out and how well they did. And I think for product people, it's a very fortunate place to be that you get measured based on the impact you had.",
+      "zh": "Tomer Cohen (00:53:54):\n是的。就拿做产品的人来说，这其实是个非常幸运的位置。我常跟人讲，你处在一个再幸运不过的位置上——因为如果你只用一个标准来衡量，就单看你的职业生涯之类的，人们评价你，靠的是你真正做出来的东西。这是个很特别的地方。没人在乎你的头衔，谁在乎呢？真的不在乎。也许对某些人来说公司名字有点分量，但绝大多数时候，大家看的是你用做出来的产品创造了什么影响。如果我去看一个人的简历，把它当成一份\"产品简历\"来看，那就是你做过哪些产品、这些产品带来了什么影响。我不在乎你在哪些公司待过，不在乎那些公司的 logo，也不在乎头衔。稍微延伸一下——当然也别扯太远——做产品的人几乎就像艺术家，对吧？就像音乐家，看你出了哪些专辑、卖得怎么样。我觉得对做产品的人来说，能凭影响力被衡量，是件很幸运的事。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:54:53):\nIt sounds like a LinkedIn feature idea right there. I feel like if there's any company that could make that happen, it'd be you guys. So some of the takeaways here essentially is try to index towards what are you actually excited about and motivated to work on and driven by versus where it's the most amazing company to work at are the most challenging problem.",
+      "zh": "Lenny Rachitsky (00:54:53):\n这听起来就是一个 LinkedIn 的功能点子啊。我觉得如果有哪家公司能把这件事做成，那一定是你们。所以这里的几条要点，本质上就是：尽量往你真正兴奋、真正有动力去做、真正被驱动的事情上靠，而不是只看哪儿是最了不起的公司、哪儿的问题最有挑战性。"
+    },
+    {
+      "en": "Tomer Cohen (00:55:17):\nYeah, I think sometimes great companies have great opportunities for you to have dent at scale, but you need to be the one doing it. If you are thinking about, I don't know, a title or that did not, once I did the change into my excitement around impact, that's been at least my yardstick. When I look at people that I talk to or interview internally, the first thing to my mind to me is like, \"What did you build and what did you learn and how well did they do?\" That's what I care about.",
+      "zh": "Tomer Cohen (00:55:17):\n对，我觉得有时候好公司确实能给你在大规模上留下印记的机会，但真正去做的那个人得是你。如果你想的是头衔之类的……自从我把重心转到\"对影响力的兴奋感\"上之后，这至少成了我的衡量标尺。当我跟公司内部的人聊天或者面试时，我脑子里冒出来的第一个问题就是：\"你做了什么？你学到了什么？做得怎么样？\"这才是我在乎的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:55:50):\nI imagine there's also people on the other side where all they do is work on things that really exciting to them and they could use a little pushing towards the other direction of what's actually important in the world.",
+      "zh": "Lenny Rachitsky (00:55:50):\n我想也有另一类人，他们只做让自己特别兴奋的事，可能需要有人往另一个方向推一把——去看看这个世界上真正重要的是什么。"
+    },
+    {
+      "en": "Tomer Cohen (00:55:59):\n100%. If you tell me, again, everybody has their different, if you tell me, \"Hey, you can work on something super exciting, but it's on the fringes of the company or you can work on something which is a bit more grindy, but it's on the core of the company.\" The latter, no doubt, for me, impact first.",
+      "zh": "Tomer Cohen (00:55:59):\n百分之百同意。再说一次，每个人情况不同，但如果你跟我说：\"嘿，你可以做一件超级令人兴奋的事，但它在公司的边缘地带；或者你可以做一件更枯燥、更需要磨的事，但它在公司的核心。\"对我来说毫无疑问选后者，影响力优先。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:56:19):\nAnd just listening to the story you've told of the things you decided to focus on as a clear example that you saw, hey, there's this huge opportunity in the feed, I'm going to go tackle that or mobile. So I think there's a lot of, it's kind of this Venn diagram is what I'm taking away of just what's important, what am I excited about?",
+      "zh": "Lenny Rachitsky (00:56:19):\n而且光听你讲的这些故事——你决定聚焦在哪些事情上——就是个很清楚的例子：你看到 feed 里有个巨大的机会，就去啃它；或者移动端。所以我从中拿到的，有点像一张维恩图：什么是重要的，什么是我兴奋的。"
+    },
+    {
+      "en": "Tomer Cohen (00:56:36):\nYeah, this for me. Yeah.",
+      "zh": "Tomer Cohen (00:56:36):\n对，对我来说就是这样。是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:56:38):\nAwesome. Okay, so I note you got to run relatively soon, so we're going to get to our very exciting lightning round. But before we do that, is there anything else that you think would be interesting or useful for folks to know or leave them with? I know we covered a bunch of things already.",
+      "zh": "Lenny Rachitsky (00:56:38):\n太棒了。好，我知道你很快就得走了，所以我们马上进入非常精彩的快问快答环节。不过在那之前，还有没有什么你觉得大家知道了会有意思、有用，或者想留给他们的东西？我知道我们已经聊了不少了。"
+    },
+    {
+      "en": "Tomer Cohen (00:56:52):\nYeah. One thing that actually I've now built it into a podcast, but something I'm really excited about is I don't think there's one way of building. Remember when the Steve Jobs biography came out, everybody read it. Oh, that's the way to build and that was unique to him. And one of the things I love a lot is when I look at great builders, they're all very distinct, they're all different. And I used to do this thing internally, I used to invite product builders of different disciplines and have a fireside chat with them. And I saw people across the company join not just PMs or designers, but folks across and I build that into a podcast.",
+      "zh": "Tomer Cohen (00:56:52):\n有。有一件事我现在已经把它做成了一档播客，我特别兴奋的一点是：我不认为做事只有一种方式。还记得《史蒂夫·乔布斯传》出版的时候吗，人人都读，然后觉得\"哦，原来就该这么做\"——可那是他独有的方式。我特别喜欢的一点是，你看那些厉害的创造者，他们个个都很不一样，各有各的路子。我以前在公司内部常做一件事：邀请不同领域的产品创造者来做炉边对谈。我发现来参加的不只是 PM 或设计师，公司各个岗位的人都来了。后来我就把这个做成了一档播客。"
+    },
+    {
+      "en": "(00:57:34):\nI love your podcast. Mine is very different. It's more around what is their edge a little bit. This is from the co-founder of Pixar, Ed Catmull, to the CPO of Canva or Spotify, Roblox, but all the way to a chef, Dan Barber, who's the number one chef in the US for many years. And it's just everybody has their craft and they do it differently. It's called BuildingOne, I'm excited about it. It's a little bit of a plug right now, Lenny.",
+      "zh": "(00:57:34):\n我很喜欢你的播客。我的这档很不一样，更多是在挖他们的\"独门优势\"是什么。嘉宾从皮克斯联合创始人 Ed Catmull，到 Canva、Spotify、Roblox 的 CPO，一直到厨师 Dan Barber——他多年被评为美国排名第一的厨师。每个人都有自己的手艺，而且做法各不相同。节目叫 BuildingOne，我对它挺兴奋的。Lenny，这就当是打个广告吧。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:58:03):\nPlease. Yeah. Where do people find it? Let's blow it up. It's called BuildingOne?",
+      "zh": "Lenny Rachitsky (00:58:03):\n尽管打。大家在哪儿能找到？我们把它推火。叫 BuildingOne？"
+    },
+    {
+      "en": "Tomer Cohen (00:58:07):\nBuildingOne on Apple or Spotify.",
+      "zh": "Tomer Cohen (00:58:07):\nBuildingOne，Apple 播客或 Spotify 上都有。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:58:08):\nPerfect.",
+      "zh": "Lenny Rachitsky (00:58:08):\n完美。"
+    },
+    {
+      "en": "Tomer Cohen (00:58:11):\nIt's short and it's really about showing you different disciplines from a chef to an animation director. And really the main learning there is everybody builds differently and you can be very successful, but it's very authentic to how they are personally, and it's how they push their craft to the limit. It's how well they've done their craft.",
+      "zh": "Tomer Cohen (00:58:11):\n每集很短，核心就是给你展示不同的行当，从厨师到动画导演。最主要的收获是：每个人做事的方式都不一样，都可以非常成功，但那套方式非常忠于他们本人，是他们把自己的手艺推到极限的方式，是他们把手艺做到什么程度的体现。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:58:29):\nI love that. And something I super believe is just the power of focusing on your strengths and the things that make you a little different versus trying to become good at everything.",
+      "zh": "Lenny Rachitsky (00:58:29):\n我很喜欢这个。我也特别相信一点：专注于自己的长处、那些让你与众不同的地方，比试图样样都变得擅长要有力量得多。"
+    },
+    {
+      "en": "Tomer Cohen (00:58:37):\n100%.",
+      "zh": "Tomer Cohen (00:58:37):\n百分之百同意。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:58:38):\nThat's so cool. Okay, BuildOne. We'll link to it in the show notes.",
+      "zh": "Lenny Rachitsky (00:58:38):\n太酷了。好，BuildOne，我们会在节目笔记里放上链接。"
+    },
+    {
+      "en": "Tomer Cohen (00:58:42):\nBuildingOne, yes.",
+      "zh": "Tomer Cohen (00:58:42):\n是 BuildingOne，对。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:58:43):\nBuildingOne. BuildingOne. Okay. Amazing. And it's on all the podcasting platforms. Okay, great. With that, we've reached a very exciting lightning round. Are you ready?",
+      "zh": "Lenny Rachitsky (00:58:43):\nBuildingOne。BuildingOne。好，太好了。各大播客平台上都有。好，那我们进入非常精彩的快问快答环节。准备好了吗？"
+    },
+    {
+      "en": "Tomer Cohen (00:58:50):\nYes.",
+      "zh": "Tomer Cohen (00:58:50):\n准备好了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:58:51):\nAll right. First question is, what are two or three books that you recommended most to other people?",
+      "zh": "Lenny Rachitsky (00:58:51):\n好。第一个问题：你最常推荐给别人的两三本书是什么？"
+    },
+    {
+      "en": "Tomer Cohen (00:58:57):\nSo I have this [inaudible 00:58:58] continuously, actually it's these three.",
+      "zh": "Tomer Cohen (00:58:57):\n我这儿有个 [听不清 00:58:58]，一直在换，其实就是这三本。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:58:57):\nI love that you have them right there.",
+      "zh": "Lenny Rachitsky (00:58:57):\n我喜欢你就把它们放在手边。"
+    },
+    {
+      "en": "Tomer Cohen (00:59:02):\nI can just tell you about them but-",
+      "zh": "Tomer Cohen (00:59:02):\n我可以直接跟你讲讲，不过——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:59:03):\nThey look very [inaudible 00:59:04] back there. Don't [inaudible 00:59:05]",
+      "zh": "Lenny Rachitsky (00:59:03):\n它们在你后面看着挺 [听不清 00:59:04] 的。别 [听不清 00:59:05]"
+    },
+    {
+      "en": "Tomer Cohen (00:59:05):\nI'm not going to destroy my study. So I love fundamentals. I love studying from fundamentals. So if you're somebody who starts in your career, my fundamental books is One Mindset. It's about growth mindset. It's about basically the ability to continuously grow over time in one sentence is the whole idea is our skills, our abilities are malleable, we can completely develop them, we can build expertise and craft and mastery and it's really a mindset change. And Carol Dweck wrote the book, was also my wife's manager, and that's how we got into that.",
+      "zh": "Tomer Cohen (00:59:05):\n我可不想把我的书房搞乱。我特别喜欢 fundamentals，喜欢从根本原理学起。所以如果你是刚起步的人，我推荐的基础书是《Mindset》（终身成长），讲的是成长型思维。一句话概括它的核心思想就是：我们的技能、能力是可塑的，完全可以培养出来，可以练出专业度、手艺和精通——这本质上是一次思维方式的转变。作者是 Carol Dweck，她也曾是我妻子的上司，我们就是这么接触到这本书的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:59:05):\nThat's awesome.",
+      "zh": "Lenny Rachitsky (00:59:05):\n太棒了。"
+    },
+    {
+      "en": "Tomer Cohen (00:59:38):\nSo that's like our second religion at home. Second book is Thinking, Fast and Slow by Daniel Kahneman. I love behavioral economics. When I think about products, I think I always start from people, what is the member expectation? What are they trying to do? And this is the Bible for behavior. So if you're building front end products or even you're thinking about how you rally organization, it's an incredible book. Every page is like a stopper. You have to stop and think. And then lastly, and on the fundamental side is High Output Management by Andy Grove. It's like there's so much basics to doing good manager. It's like I think after you read this book, your managerial skills should start from a B. and then you can over time become an A. But beginning to a B is just a level of putting the effort in and knowing the best practices. So I think those are all fundamentally great books that I really like to give to people.",
+      "zh": "Tomer Cohen (00:59:38):\n所以它算是我们家的\"第二宗教\"。第二本是 Daniel Kahneman 的《思考，快与慢》。我很喜欢行为经济学。我做产品时总是从人出发：用户的预期是什么？他们想做什么？而这本书就是行为学的圣经。不管你是做面向用户的前端产品，还是在琢磨怎么把组织调动起来，它都是本极好的书。每一页都像个\"减速带\"，你得停下来想一想。最后一本，同样属于基础类的，是 Andy Grove 的《高产出管理》。做好管理有太多基本功了。我觉得读完这本书，你的管理水平应该能从 B 起步，然后随着时间慢慢变成 A。而能到 B，靠的就是肯下功夫、掌握最佳实践。所以我觉得这几本都是 fundamentally 很好的书，我特别愿意推荐给别人。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:00:41):\nThat's awesome. I love that they're right there behind you. Is there a favorite recent movie or TV show you've really enjoyed?",
+      "zh": "Lenny Rachitsky (01:00:41):\n太棒了。我喜欢它们就摆在你身后。最近有没有特别喜欢的电影或电视剧？"
+    },
+    {
+      "en": "Tomer Cohen (01:00:47):\nYesterday I saw Bluey, you know Bluey?",
+      "zh": "Tomer Cohen (01:00:47):\n昨天我看了《Bluey》，你知道 Bluey 吗？"
+    },
+    {
+      "en": "Lenny Rachitsky (01:00:49):\nI've heard of Bluey. My kid is not old enough for it yet.",
+      "zh": "Lenny Rachitsky (01:00:49):\n听说过 Bluey。我家孩子还没到看它的年纪。"
+    },
+    {
+      "en": "Tomer Cohen (01:00:52):\nOh, you're in for a treat.",
+      "zh": "Tomer Cohen (01:00:52):\n哦，那你有福了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:00:53):\nOkay.",
+      "zh": "Lenny Rachitsky (01:00:53):\n好的。"
+    },
+    {
+      "en": "Tomer Cohen (01:00:54):\nI love Bluey. So Bluey is this animation series from Australia and what's beautiful about it's, I can watch it with my six-year-old, nine-year-old and 12-year-old, and we're all going to enjoy it. We're all going to laugh at the same point but at the nuance of the jokes. It's like when I think about a product, the way Bluey is built, it's built for the whole family, but it's built as layers. There's layers of dialogue and points that they're trying to get across, and it's all packaged together into one experience. So for me, it's amazing that I could sit next to my six-year-old daughter, we would both laugh at this, it's a sweet animation kind of thing, it's like a family of dogs. And she would laugh at the nuance of the point, at a different nuance. For me it's like that's a genius creation of how you build a product.",
+      "zh": "Tomer Cohen (01:00:54):\n我特别喜欢《Bluey》。这是一部澳大利亚的动画片，它妙的地方在于，我可以和我六岁、九岁、十二岁的孩子一起看，而且我们都会看得很开心。我们会在同一个地方笑出来，只是各自笑的是笑话里不同层次的意味。这让我想到做产品：《Bluey》的做法是为全家人打造，但它是分层构建的。台词和想传达的点有好几层，全都打包进同一种体验里。所以对我来说，能坐在六岁女儿旁边，我们俩都被逗笑——她看到的是甜甜的动画，讲的是一家狗狗的故事；她笑的是其中某个层面的意思，而我笑的是另一个层面。在我看来，这就是做产品的天才之作。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:01:50):\nSpeaking of Ed Catmull, the Pixar does that really well as well.",
+      "zh": "Lenny Rachitsky (01:01:50):\n说到 Ed Catmull，皮克斯在这一点上也做得非常好。"
+    },
+    {
+      "en": "Tomer Cohen (01:01:50):\nTotally.",
+      "zh": "Tomer Cohen (01:01:50):\n完全同意。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:01:56):\nAnd I feel like the story of Bluey is really incredible too. It's just like a random little independent group and they just are making tons of money with it.",
+      "zh": "Lenny Rachitsky (01:01:56):\n而且我觉得《Bluey》背后的故事也很了不起。就是一个不起眼的小独立团队，靠这部片子赚得盆满钵满。"
+    },
+    {
+      "en": "Tomer Cohen (01:02:02):\nIt's just amazing. The dialogue there is one, it's slightly edgy but not too edgy. It's exactly right. It's just exactly right.",
+      "zh": "Tomer Cohen (01:02:02):\n真的很厉害。它的台词有点小锋利，但又不至于过头。分寸拿捏得刚刚好，就是刚刚好。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:02:10):\nOkay. Makes me want to watch it. Okay. Do you have a favorite product that you've recently discovered that you really love, whether it's physical or in digital?",
+      "zh": "Lenny Rachitsky (01:02:10):\n好，说得我都想去看了。那么，最近有没有发现什么特别喜欢的产品？实体的或数字的都算。"
+    },
+    {
+      "en": "Tomer Cohen (01:02:17):\nSo I like playing guitar. It's amateur, I'm not that good, but I love playing it. And there is a combination I've done recently I really like, there's a Spark Amp I have, which allows me to play with effects easily, but that's not what I use it for. I can tune my guitar based on the specific song I like. See, if I want to do Pink Floyd or Metallica or Nirvana or David Bowie, I can get that tune easily. I don't have to be an expert. I can just download the tune to my guitar, which is so great.",
+      "zh": "Tomer Cohen (01:02:17):\n我喜欢弹吉他。业余水平，弹得不怎么样，但我很享受。最近我摸索出一个组合，特别喜欢：我有一台 Spark Amp，它能让我很方便地加各种效果器，但这不是我用它的主要原因。我可以根据自己喜欢的具体歌曲来调吉他的音色。比如我想弹 Pink Floyd、Metallica、Nirvana 或者 David Bowie，都能轻松拿到对应的音色。我不需要是专家，直接把那首歌的音色下载到我的吉他上就行，太棒了。"
+    },
+    {
+      "en": "(01:02:49):\nAnd then I couple that with the, it's called the Ultimate Guitar app, and basically it doesn't give me the chords and the tabs, it gives me the other instruments, so I can get the drums going. I can get the, it's a violin going, whatever that is that's going in the band. As somebody who does not play so well and plays for itself and nobody's supposed to listen to how I'm playing because it's really just a way for me to enjoy my time. It's just an amazing, I would never get into any band, so this is the closest I can get to get to a band. So I love that combination.",
+      "zh": "(01:02:49):\n然后我再配上一个叫 Ultimate Guitar 的 App。它给我的不是和弦和谱子，而是其他乐器的声部，所以我可以让鼓点跑起来，可以让小提琴响起来，乐队里有什么它就能给我什么。像我这种弹得不太好、纯粹自娱自乐的人——没人该听我弹，因为这真的只是我打发时间、让自己开心的一种方式——这套东西简直太棒了。我永远进不了任何乐队，而这已经是我离\"身处一支乐队\"最近的体验了。所以我特别爱这个组合。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:03:22):\nI wish we could close this podcast episode with you playing your guitar, but [inaudible 01:03:26].",
+      "zh": "Lenny Rachitsky (01:03:22):\n真希望这期播客能以你弹一段吉他收尾，不过 [听不清 01:03:26]。"
+    },
+    {
+      "en": "Tomer Cohen (01:03:26):\nI don't know if that will help the ratings of the show.",
+      "zh": "Tomer Cohen (01:03:26):\n我不知道这对节目的评分有没有帮助。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:03:29):\nNo, man, that's amazing. Okay, two more questions. Do you have a favorite life motto that you often repeat yourself, find really useful in work or in life, share with folks?",
+      "zh": "Lenny Rachitsky (01:03:29):\n不不，那肯定很棒。好，还有两个问题。你有没有一句常挂在嘴边的人生格言，在工作或生活里觉得特别受用、愿意分享给大家的？"
+    },
+    {
+      "en": "Tomer Cohen (01:03:38):\nFrom growth mindset there's a motto that I really like. It's called becoming is better than being. It's like the moment you think you achieved something is the moment you start to deteriorate down. It's like we're really trying to grow as human beings. We're trying to learn, we're trying to evolve. Product is a good example. I think the moment you think you actually mastered it is the moment that you become obsolete. So I love the idea that becoming is a better goal than continuously trying to reach some kind of level.",
+      "zh": "Tomer Cohen (01:03:38):\n成长型思维里有一句话我很喜欢，叫\"成为比已是更好\"（becoming is better than being）。你觉得自己已经做成了某件事的那一刻，就是你开始走下坡路的那一刻。我们作为人，真正要做的是不断成长、不断学习、不断进化。产品是个很好的例子：我觉得你认为自己已经精通它的那一刻，就是你被淘汰的那一刻。所以我特别喜欢这个理念——把\"成为\"当作目标，比一味追求达到某个水平更好。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:04:06):\nLove that. Final question, just to come back to LinkedIn. Is there a fun feature of LinkedIn people don't know about or should check out? Is there anything new that's like, oh, that's something you should try or that's something that might surprise you about LinkedIn these days?",
+      "zh": "Lenny Rachitsky (01:04:06):\n很喜欢这句话。最后一个问题，回到 LinkedIn。有没有什么大家不知道、但值得去试试的有趣功能？有没有什么新东西是那种\"哦，这个你应该试试\"，或者如今 LinkedIn 上会让人意外的地方？"
+    },
+    {
+      "en": "Tomer Cohen (01:04:19):\nMaybe I'll give a couple so I don't have to pick the best right off the bat. But one right now, we're heavily invested in video and it's doing so well for those creators. We talked about it like immersive video we can actually come in. We talked about for us, video is obviously a best practice right now in the industry, but on LinkedIn, the right views really matter. So highly encourage creators to think about their video play at LinkedIn. And then I think what we call our coach experience in some cases is so powerful. For job seekers out there, we have people hired on LinkedIn, there's like seven folks hired every minute. Job seeking is a lonely journey.",
+      "zh": "Tomer Cohen (01:04:19):\n我说几个吧，这样就不用一上来非得挑出最好的那个。首先，我们现在在视频上投入很大，创作者们的表现也非常好。我们聊过沉浸式视频，用户可以直接进来。对我们来说，视频显然是当下行业的最佳实践，但在 LinkedIn 上，真正有价值的观看才是关键。所以我非常鼓励创作者认真考虑自己在 LinkedIn 上的视频打法。另外，我觉得我们在某些场景里称之为 coach（教练）的体验非常强大。对求职者来说——LinkedIn 上每分钟大约有七个人被录用——找工作是一段孤独的旅程。"
+    },
+    {
+      "en": "(01:05:02):\nI was actually in a session recently meeting with job seekers and I was talking to them and one started crying midway into the session because they said, \"I cannot share my journey with anybody because I feel like I'm alone in this. People don't get how hard it is. I feel very accomplished, but I can't get the job. And I wish there was a buddy, I wish there was something that I could talk to brainstorm with who wouldn't judge me, who would just be trying to help me without paying hundreds of dollars to a coach of some sort. I don't have that money.\"",
+      "zh": "(01:05:02):\n前段时间我参加了一场和求职者的座谈，跟他们聊天时，有个人聊到一半就哭了。他说：\"我没法跟任何人分享我的这段经历，因为我觉得自己是孤身一人。别人不理解这有多难。我觉得自己很有能力、履历也不错，可就是找不到工作。我真希望有个伙伴，有个能聊聊、能一起头脑风暴的对象，他不会评判我，只是想帮我，而不用花几百美元去找什么职业教练。我没那个钱。\""
+    },
+    {
+      "en": "(01:05:38):\nAnd in many ways, when we walked him through the job seeking experience, the coach experience, we build this coach aspect where you can go to any job and you can riff on the job with this really new realities LLM that is tailored to you, personalized to you, private to you, everything from your fit to how to best apply, to consulting about different opportunities, to comparing this to others, to feeling supported. So when we talk to people around, we always, I love to measure the impact of our work by emotion, when we talk to job seekers after that, it was basically the sense of I felt supported. In many ways, getting to that ability to remove the loneliness is amazing. It's a little bit like people need to, we're making it more and more visible and more and more ramped to everybody to a certain point. But that's a really powerful way to just humanize the job seeking experience for everybody.",
+      "zh": "(01:05:38):\n从很多方面说，当我们带他走了一遍求职流程、体验了 coach 之后——我们做的这个教练功能，你可以打开任何一个职位，然后围绕它和一个基于最新 LLM 打造的助手来回讨论，它是为你量身定制的、个性化的、私密的：从你和岗位的匹配度，到怎么申请最合适，到帮你分析不同机会，到把这个岗位和其他岗位做比较，再到给你情感上的支持。所以我们跟人交流时——我一直喜欢用情绪来衡量我们工作的影响——之后再和这些求职者聊，他们基本上的感受就是\"我觉得自己被支持了\"。能消除那种孤独感，这件事在很多层面上都很了不起。有点像人们需要的东西，我们正在让它越来越可见、越来越普及，逐步覆盖到每个人。但这确实是一种非常有力的方式，让每个人的求职体验都更有人情味。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:06:37):\nAwesome. And to find that it's just, is it called LinkedIn Coach or?",
+      "zh": "Lenny Rachitsky (01:06:37):\n太好了。那要怎么找到它？它就叫 LinkedIn Coach 吗，还是？"
+    },
+    {
+      "en": "Tomer Cohen (01:06:40):\nIt's in the job. So if you go to the job tab on LinkedIn, actually just a few weeks ago, we just put it on the top. So you don't have to go to the specific job and find it, you can just start there and engage with it.",
+      "zh": "Tomer Cohen (01:06:40):\n它在职位里面。你打开 LinkedIn 的 Jobs（职位）标签页就能看到——其实就在几周前，我们把它放到了最上面。所以你不用先进到某个具体职位再去找它，直接从那儿就能开始用。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:06:50):\nAwesome. Just to give a quick plug to a future podcast that's coming out, there's this book called Never Search Alone, that we're going to have the author on the podcast soon. And it's all about the same idea of having a buddy that helps you search for a job.",
+      "zh": "Lenny Rachitsky (01:06:50):\n太棒了。顺便给即将播出的一期播客做个预告：有本书叫《Never Search Alone》，我们很快会请作者上节目。它讲的就是同一个理念——找个伙伴陪你一起找工作。"
+    },
+    {
+      "en": "Tomer Cohen (01:07:01):\nYeah. When I think about the future of AI in the sense of belief, that relationship is going to be sacred, the relationship between AI and the human is going to be [inaudible 01:07:10]. Do you know what Nomophobia means?",
+      "zh": "Tomer Cohen (01:07:01):\n是啊。当我从信念的角度去想 AI 的未来时，我觉得那种关系会变得神圣，AI 与人之间的关系将会 [听不清 01:07:10]。你知道 Nomophobia 是什么意思吗？"
+    },
+    {
+      "en": "Lenny Rachitsky (01:07:11):\nNomaphobia? No.",
+      "zh": "Lenny Rachitsky (01:07:11):\nNomaphobia？不知道。"
+    },
+    {
+      "en": "Tomer Cohen (01:07:14):\nNomophobia.",
+      "zh": "Tomer Cohen (01:07:14):\nNomophobia。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:07:15):\nNomophobia. No. Being afraid of something.",
+      "zh": "Lenny Rachitsky (01:07:15):\nNomophobia。不知道。是害怕某种东西吧。"
+    },
+    {
+      "en": "Tomer Cohen (01:07:18):\nIt's the anxiety of being away from your phone.",
+      "zh": "Tomer Cohen (01:07:18):\n是离开手机时的焦虑感（无手机恐惧症）。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:07:18):\nI have that.",
+      "zh": "Lenny Rachitsky (01:07:18):\n我有这个毛病。"
+    },
+    {
+      "en": "Tomer Cohen (01:07:25):\nI think we all. I think we're in for AI-nophobia at that point, where you're going to get to a point where AI is going to feel so intimate, so personal that it would actually feel concerning to you to be away from it.",
+      "zh": "Tomer Cohen (01:07:25):\n我觉得我们都有。我认为接下来我们会迎来\"AI-nophobia\"（无 AI 恐惧症）——到某个阶段，AI 会让你觉得如此亲密、如此贴身，以至于一旦离开它，你反而会感到不安。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:07:37):\nOh man, there reminds me of Friend.com, which just launched in a really fun, I don't know if you saw Friend.com, their launch video.",
+      "zh": "Lenny Rachitsky (01:07:37):\n天哪，这让我想起 Friend.com，它刚上线，特别有意思。不知道你看过 Friend.com 的发布视频没有。"
+    },
+    {
+      "en": "Tomer Cohen (01:07:44):\nNo, I did not.",
+      "zh": "Tomer Cohen (01:07:44):\n没看过。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:07:45):\nOh, man. Check out Friend.com. It's like a digital friend that just is with you all the time and you're talking to him and it's an AI.",
+      "zh": "Lenny Rachitsky (01:07:45):\n老兄，去看看 Friend.com。它就像一个数字朋友，时时刻刻陪着你，你跟它说话，而它是个 AI。"
+    },
+    {
+      "en": "Tomer Cohen (01:07:50):\nOh, we're just getting started. There's going to be, we're in for incredible revolution there.",
+      "zh": "Tomer Cohen (01:07:50):\n噢，我们才刚刚开始。这方面会有一场惊人的革命。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:07:55):\nI'm excited and scared at the same time. Tomer, thank you so much for being here. This was amazing. You're awesome. Two final questions. Where can folks check out stuff that you're working on? You have a course also, you have a podcast, so just give people a sense of where to find that.",
+      "zh": "Lenny Rachitsky (01:07:55):\n我既兴奋又害怕。Tomer，非常感谢你来上节目，这次聊得太棒了，你真的很厉害。最后两个问题：大家可以在哪里看到你正在做的东西？你还有一门课程，也有播客，给大家指个路吧。"
+    },
+    {
+      "en": "Tomer Cohen (01:08:07):\nAwesome. So obviously I'm on LinkedIn, reach out anytime. I read everything people send to me. I don't always reply to everything, but I read everything sent to me. And then if you want to go deep on AI first, I have two courses, they're free. I think it's a phenomenal way for you to build or starting to build your expertise, especially if you're in product. It's a great way to go deeper and not just stay on the high level parts of things.",
+      "zh": "Tomer Cohen (01:08:07):\n太好了。首先，我当然在 LinkedIn 上，随时欢迎联系我。大家发给我的消息我都会看。我不一定每条都回，但每条都会读。另外，如果你想深入研究 AI first（AI 优先），我有两门课程，都是免费的。我觉得这是建立、或者开始建立你专业能力的一个极好的途径，尤其是做产品的人。它能帮你往深处走，而不是只停留在表层的概念上。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:08:36):\nAmazing. We'll link to all those things in the show notes. Tomer, thank you so much for being here.",
+      "zh": "Lenny Rachitsky (01:08:36):\n太棒了。我们会把这些资源的链接都放在节目笔记里。Tomer，非常感谢你来参加节目。"
+    },
+    {
+      "en": "Tomer Cohen (01:08:40):\nLenny. Thank you. It's our pleasure.",
+      "zh": "Tomer Cohen (01:08:40):\nLenny，谢谢你。这是我的荣幸。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:08:42):\nBye everyone. Thank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at Lennyspodcasts.com. See you in the next episode.",
+      "zh": "Lenny Rachitsky (01:08:42):\n各位再见。非常感谢你的收听。如果你觉得这期内容有价值，可以在 Apple Podcasts、Spotify 或你常用的播客应用上订阅本节目。也请考虑给我们打个分或留个评论，这真的能帮助更多听众找到这个播客。你可以在 Lennyspodcasts.com 上找到所有往期节目，或者了解更多关于本节目的信息。下期节目见。"
+    }
+  ]
+}

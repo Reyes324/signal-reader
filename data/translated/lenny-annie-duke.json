@@ -1,0 +1,655 @@
+{
+  "id": "lenny-annie-duke",
+  "title": "Annie Duke: Thinking in bets, quitting well & better decision making",
+  "author": "Annie Duke × Lenny Rachitsky",
+  "org": "《对赌》作者 / 决策专家",
+  "category": "产品战略与思维",
+  "type": "podcast",
+  "url": "https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/annie-duke/transcript.md",
+  "wordCount": 14601,
+  "zhCharCount": 27381,
+  "audioFile": "/data/audio/lenny-annie-duke.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:37:12.595Z",
+  "summaryData": {
+    "title_zh": "Annie Duke：像下注一样思考，学会及时退出——顶级决策专家的实战心法",
+    "one_liner": "好决策不等于好结果：把直觉显性化、提前设好止损信号，你才敢在该退出时果断转身。",
+    "summary": "从赢得逾400万美元奖金的职业扑克冠军，到First Round Capital的决策顾问，Annie Duke把牌桌上的不确定性思维带进了产品与创投会议室。这期Lenny's Podcast以刚离世的挚友Daniel Kahneman为起点：真正的智识谦逊，是主动追问「我哪里错了」，甚至与反对者合作做「对抗性协作」研究。由此她展开一套可落地的决策方法论——把隐含直觉写成显性假设，才有机会发现它何时出错；会议只该用于讨论，发现与决断应放在会前会后；事前验尸必须配上「终止条件」，预先承诺看到哪些信号就采取什么行动；所谓「长反馈周期」并不存在，关键是找到与最终结果相关的先行指标来缩短回路。最后她用Stewart Butterfield关掉Glitch、两天后转向Slack的故事说明：当你开始考虑放弃，往往已经太晚。对产品、技术与设计从业者的启发是——别用结果给决策打分，用可验证的信号和预设的退出线管理沉没成本与机会成本。",
+    "key_points": [
+      "把隐性直觉显性化是提升决策质量的第一步：直觉并非一无是处，但只有写成明确假设，你才能知道它什么时候错了。Kahneman的示范是主动承认「启动效应没能复现，我真希望书里没写它」，并与持相反结论的Killingsworth联手做对抗性协作研究。",
+      "会议的唯一职能是「讨论」：人们习惯把discover（发现）、discuss（讨论）、decide（决定）塞进同一场会，Duke认为信息收集与最终拍板都应在会外完成，会议只留给真正的观点交锋。",
+      "事前验尸（pre-mortem）只有配上kill criteria才有效：先设想项目失败的场景，再把它翻译成可观测的终止信号，并提前承诺「一旦看到这些信号就执行某个动作」，否则复盘只是情绪安慰。",
+      "不存在真正的「长反馈周期」：与其等三年后的结果，不如找出与最终目标高度相关的先行指标，把反馈回路人为缩短，让长期决策也能被快速校准。",
+      "退出的最大敌人是沉没成本、禀赋效应与身份认同：浪费是面向未来的问题而非回顾性的——如果今天不会重新开始这件事，继续投入才是真正的浪费；而当你开始想「要不要放弃」时，通常已过了最佳退出点。",
+      "Glitch→Slack的经典案例：手握600万美元融资、5000名每周玩20小时以上的死忠用户、付费投放带来周增6~7%，Butterfield仍算出需31周才能盈亏平衡且获客成本必然上升，判定其非风险级生意而关停；两天后他把团队内部沟通工具变成Slack——不退出Glitch，就看不见Slack。"
+    ],
+    "quotes": [
+      "把隐含的东西显性化，对提升决策质量极其必要。不是说直觉一无是处，你的直觉有时是对的；但如果不把它说清楚，你就永远没机会发现它什么时候是错的。",
+      "浪费是一个面向未来的问题，而不是回望过去的问题。如果你今天不会重新开始这件事，那么此后投入的每一分才是真正被浪费掉的。",
+      "聪明如Stewart Butterfield，也是在关掉Glitch之后才看见Slack。这就是继续硬撑所要付出的真实代价。",
+      "没有什么事，像你正在想它的时候显得那么重要。（Kahneman）"
+    ],
+    "tags": [
+      "决策科学",
+      "认知偏差",
+      "产品管理",
+      "退出策略",
+      "Thinking in Bets",
+      "Kahneman"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# This will make you a better decision maker | Annie Duke (Thinking In Bets, former pro poker player)",
+      "zh": "# 这会让你成为更好的决策者 | Annie Duke（《Thinking in Bets》作者，前职业扑克选手）"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 逐字稿"
+    },
+    {
+      "en": "Annie Duke (00:00:00):\nIt's so incredibly necessary in improving decision quality to take what's implicit and make it explicit. It's not that intuition is crap, your intuition is sometimes right. If you don't make it explicit, then you don't get to find out when it's wrong.",
+      "zh": "Annie Duke (00:00:00):\n要提升决策质量，把隐含的东西显性化，实在是太有必要了。不是说直觉一无是处，你的直觉有时候是对的。但如果你不把它显性化，你就永远没机会发现它什么时候是错的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:12):\nWhen you look at companies that have read your book, what do you find are the brainwashing tactics that really stick?",
+      "zh": "Lenny Rachitsky (00:00:12):\n你看那些读过你这本书的公司，你觉得哪些\"洗脑\"手段真正留了下来？"
+    },
+    {
+      "en": "Annie Duke (00:00:16):\nPeople generally think the purpose of a meeting is for three things, discover, discuss, decide. The only thing that's ever supposed to happen in a meeting is the discussion part.",
+      "zh": "Annie Duke (00:00:16):\n人们通常认为开会有三个目的：发现、讨论、决定。但会议里唯一该发生的，只有讨论这一环。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:25):\nSomething that comes up in product a lot is this idea of pre-mortems.",
+      "zh": "Lenny Rachitsky (00:00:25):\n产品领域经常提到一个概念，叫\"事前验尸\"（pre-mortem）。"
+    },
+    {
+      "en": "Annie Duke (00:00:28):\nSo a pre-mortem, it's great only if you set up kill criteria. Commit to actions that you're going to take if you see those signals.",
+      "zh": "Annie Duke (00:00:28):\n事前验尸这东西，只有在你设定了终止标准时才有用。也就是提前承诺：一旦看到那些信号，我就采取相应行动。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:35):\nYou have a very interesting framework for how to think about decision quality when the outcome is very long-term.",
+      "zh": "Lenny Rachitsky (00:00:35):\n对于结果要很久才显现的情况，你有一套很有意思的框架来判断决策质量。"
+    },
+    {
+      "en": "Annie Duke (00:00:40):\nThere is no such thing as a long feedback loop. And the way you choose to shorten the feedback loop is to say, what are the things that are correlated with the outcome that I eventually desire?",
+      "zh": "Annie Duke (00:00:40):\n根本不存在什么\"长反馈回路\"。而缩短反馈回路的办法，就是问自己：有哪些事情，与我最终想要的那个结果是相关的？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:53):\nToday, my guest is Annie Duke. Annie is the author of the bestselling book Thinking in Bets, and also her more recent book Quit: The Power of Knowing When to Walk Away. She's also a special partner at First Round Capital, which we spent some time on and is incredibly fascinating. Prior to this part of her career, she was a professional poker player. She's won over $4 million in tournaments, including winning a World Series of Poker Bracelet, and she's the only woman who's won the World Series of Poker Tournament of Champions and the National Poker Heads-Up Championship. Currently, she spends her time helping companies make better decisions. In our conversation, we cover the many lessons that she's learned from her friend Daniel Kahneman, who recently passed away. What simple change she's found has the most impact in a company's ability to make better decisions, how to make better quick decisions when the feedback loop is very long, and also why she doesn't actually believe in long feedback loops, how she changed the way that the partners at First Round Capital make decisions, which is incredibly interesting.",
+      "zh": "Lenny Rachitsky (00:00:53):\n今天我的嘉宾是 Annie Duke。Annie 是畅销书《Thinking in Bets》的作者，也写了更近的一本《Quit: The Power of Knowing When to Walk Away》。她还是 First Round Capital 的特别合伙人（special partner），这部分我们聊了不少，非常有意思。在职业生涯的这一阶段之前，她是职业扑克选手，在各类锦标赛中赢过超过 400 万美元，包括拿下一条世界扑克系列赛（WSOP）金手链；她也是唯一一位同时赢得 WSOP 冠军邀请赛（Tournament of Champions）和全美单挑扑克锦标赛（National Poker Heads-Up Championship）的女性。现在她把时间花在帮助企业做出更好的决策上。这次对话里，我们聊到了她从好友 Daniel Kahneman 身上学到的诸多经验——他不久前刚去世；聊到她发现哪个简单的改变，对一家公司提升决策能力的影响最大；聊到当反馈回路很长时，如何更好地做快速决策，以及她为什么其实并不相信存在长反馈回路；还聊到她如何改变了 First Round Capital 合伙人们的决策方式，这部分特别有意思。"
+    },
+    {
+      "en": "(00:01:51):\nPlus, why when you're thinking about quitting, that probably means you've already waited too long and you should have quit a while ago. I learned a ton from this conversation and this is definitely going to change the way I think about a lot of things. With that, I bring you Annie Duke after a short word from our sponsors. And if you enjoy this podcast, don't forget to subscribe and follow it in your favorite podcasting app or YouTube. It's the best way to avoid missing future episodes and it helps the podcast tremendously. This episode is brought to you by Vanta. When it comes to ensuring your company has top-notch security practices, things get complicated fast.",
+      "zh": "(00:01:51):\n另外还聊到，当你开始考虑要不要放弃时，那多半意味着你已经等得太久，早就该退出了。这次对话让我收获巨大，肯定会改变我看待很多事情的方式。接下来，先听一段赞助商的简短介绍，然后就把 Annie Duke 带给大家。如果你喜欢这档播客，别忘了在你常用的播客 App 或 YouTube 上订阅关注，这是不错过后续节目最好的方式，也对播客帮助极大。本期节目由 Vanta 赞助。要确保公司具备一流的安全实践，事情很快就会变得复杂。"
+    },
+    {
+      "en": "(00:02:27):\nNow you can assess risk, secure the trust of your customers, and automate compliance for SOC 2, ISO 27001, HIPAA and more with a single platform, Vanta. Vanta's market-leading trust management platform helps you continuously monitor compliance alongside reporting and tracking risk. Plus, you can save hours by completing security questionnaires with Vanta AI. Join thousands of global companies that use Vanta to automate evidence collection, unify risk management, and streamline security reviews. Get $1,000 off Vanta when you go to vanta.com/lenny. That's vanta.com/lenny.",
+      "zh": "(00:02:27):\n现在，你可以用一个平台——Vanta——来评估风险、赢得客户信任，并自动化完成 SOC 2、ISO 27001、HIPAA 等合规工作。Vanta 领先的信任管理平台，帮你持续监控合规状态，同时报告和追踪风险。此外，用 Vanta AI 填写安全问卷，还能省下好几个小时。全球已有数千家公司使用 Vanta 来自动收集证据、统一风险管理、简化安全审查。访问 vanta.com/lenny，可减免 1,000 美元。网址是 vanta.com/lenny。"
+    },
+    {
+      "en": "(00:03:11):\nThis episode is brought to you by UserTesting. Get fast feedback from real people throughout the development process so that you can build the right thing the first time. Companies are being asked to do more with less. They need to move more quickly while building experiences that meet changing customer expectations, all while minimizing risk and costly rework. With UserTesting, you have a trusted partner who provides user research teams with the skills, tools, and data to be able to articulate the value of user research to the business so that you can make an impact and build the best experiences with confidence. Get started today at usertesting.com/lenny. Annie, thank you so much for being here and welcome to the podcast.",
+      "zh": "(00:03:11):\n本期节目由 UserTesting 赞助。在整个开发过程中快速获得真实用户的反馈，让你第一次就把对的东西做出来。如今企业被要求用更少的资源做更多的事：既要跑得更快，又要打造符合客户不断变化的期待的体验，同时还得把风险和昂贵的返工降到最低。有了 UserTesting，你就有了一个可靠的伙伴，为用户研究团队提供技能、工具和数据，让他们能向业务方讲清楚用户研究的价值，从而产生影响，有底气地做出最好的体验。现在就到 usertesting.com/lenny 开始吧。Annie，非常感谢你来，欢迎做客这档播客。"
+    },
+    {
+      "en": "Annie Duke (00:03:58):\nThank you so much for having me.",
+      "zh": "Annie Duke (00:03:58):\n非常感谢你邀请我。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:03:59):\nIt's my pleasure. I was telling a bunch of people that you were coming on this podcast and every single one of them was so excited that we were doing this, so I'm quite excited that this is happening. I want to start with a question about Daniel Kahneman. I know you two were very close. You did a podcast together. I know you grew to be good friends over the past few years. Sadly, he passed away about a week ago at this point.",
+      "zh": "Lenny Rachitsky (00:03:59):\n这是我的荣幸。我跟一堆人说了你要来上这档播客，每一个人都特别兴奋我们要做这期节目，所以我自己也很期待。我想先从 Daniel Kahneman 问起。我知道你们俩关系很近，一起做过一期播客，也知道过去这几年你们成了好朋友。很遗憾，到现在为止，他大约一周前去世了。"
+    },
+    {
+      "en": "Annie Duke (00:04:21):\nYeah.",
+      "zh": "Annie Duke (00:04:21):\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:04:21):\nI'm curious, what are some lasting lessons that you took away from your time with him? Maybe one or two things that stick with you and you think will stick with you?",
+      "zh": "Lenny Rachitsky (00:04:21):\n我很好奇，和他相处的那段时间，有哪些经验会一直留在你心里？也许是一两件让你印象深刻、你觉得会一直记着的事？"
+    },
+    {
+      "en": "Annie Duke (00:04:31):\nIt's hard for me to describe properly how humble this man was, and it seems so impossible because his influence was so huge and his intellect was so huge and his insight was so change-making in the areas that he worked. But he was so humble, he really wanted to hear what you thought. He said, \"I don't know a lot\", he would change his mind. It's funny, I got asked in a class that I was teaching about thinking fast and slow and someone was talking about how there's a lot of studies in there that didn't end up replicating.",
+      "zh": "Annie Duke (00:04:31):\n我很难准确地描述这个人有多谦逊。这听起来几乎不可能，因为他的影响力那么大，智识那么强，他的洞见在他所研究的领域里带来了那么大的改变。但他真的非常谦逊，他是真心想听你怎么想。他会说\"我知道的不多\"，他会改变自己的看法。有意思的是，我在一堂讲《思考，快与慢》的课上被问到过这个问题，有人提到书里有不少研究后来没能被重复验证。"
+    },
+    {
+      "en": "(00:05:19):\nAnd what I've seen from a lot of other people in the field who really where their work is defined by some line of work that didn't replicate, where they're really arguing against the fact that it doesn't replicate. Just trying to justify or say, \"But no\", or this and that. This real lack of open-mindedness to the idea that you know what? Maybe it turns out not to be true and that should be okay. But the thing about Danny was when you talked about it, he was the first one to tell you, \"I wish priming wasn't in the book. It doesn't replicate.\" He was just so open-minded to the idea that he knows what he knows now, but he knows that he doesn't know everything.",
+      "zh": "(00:05:19):\n而我在这个领域看到的很多其他人，他们的学术成就恰恰建立在某条没能被重复验证的研究线上，他们会拼命反驳\"没能复现\"这件事，想方设法辩解，或者说\"不是这样的\"，或者这样那样。他们完全不愿开放地接受一种可能：你知道吗，也许它最后被证明不成立，而这本该没什么大不了。但 Danny 不一样，你跟他提起这事，他会第一个告诉你：\"我真希望启动效应（priming）那部分没写进书里，它没法复现。\"他就是这么开放：他知道自己现在知道什么，但也清楚自己并非无所不知。"
+    },
+    {
+      "en": "(00:06:06):\nAnother thing that people don't know about him outside of academics I think are that he was one of the pioneers in something called an adversarial collaboration. So one of his favorite things, and he in some ways invented it, was find someone who really disagrees with you and then write a paper with them and try to figure out with them what's the study that would resolve the issue. So an example of that was Danny did work on happiness as it relates to wealth. Kahneman and a collaborator, Angus Deaton, they published a result that got a lot of press about the relationship between money and happiness, and the idea was money doesn't buy happiness beyond $75,000. So that got published in 2010. I'm sure if you ran that exact same study, it would be more than $75,000 now because it would adjust for inflation. But it was like the idea being once your basic needs are met and you're not that worried about paying rent and so on and so forth, it's not going to have that big of an effect.",
+      "zh": "(00:06:06):\n还有一件学术圈外的人大概不知道的事：他是所谓\"对抗性合作\"（adversarial collaboration）的先驱之一。他最喜欢的做法之一——某种意义上是他发明的——就是找一个真正跟你意见相左的人，然后和他一起写论文，一起想办法找出：什么样的研究能解决这个分歧。举个例子，Danny 做过关于幸福感与财富关系的研究。Kahneman 和合作者 Angus Deaton 发表过一个关于金钱与幸福关系的结论，当时媒体大量报道，核心观点是：收入超过 75,000 美元之后，钱就买不来更多幸福了。那是 2010 年发表的。我敢说，如果今天原样再做一遍这个研究，那个数字肯定不止 75,000 美元，因为要按通胀调整。但它的意思是：一旦基本需求得到满足，你不再那么担心付房租之类的事，钱的影响就没那么大了。"
+    },
+    {
+      "en": "(00:07:09):\nBut then a decade later, Matthew Killingsworth said, \"That's not true that actually money and happiness are correlated through all the income levels. The more money you have, the more happy you tend to be.\" Okay, so this is a classic example where people will tear each other down sometimes and that guy's wrong and whatever. And instead, it was Kahneman's like, \"All right, let's do it together.\" And they joined forces along with Barb Mellers to basically try to resolve that issue. He was just always seeking out, it was just like everything was like, why am I wrong? And he was eager and he was excited and he wanted to...",
+      "zh": "(00:07:09):\n但十年后，Matthew Killingsworth 说：\"不对，其实在所有收入水平上，金钱和幸福感都是相关的。钱越多，人往往越幸福。\"好，这就是个典型场景：换成别人，可能会互相拆台，说那家伙错了、如何如何。但 Kahneman 的反应是：\"行，那我们一起来做。\"于是他和对方联手，还加上了 Barb Mellers，一起去解决这个问题。他永远都在主动寻找——对他来说，凡事都像是在问：我哪里错了？而且他很热切、很兴奋，他想要……"
+    },
+    {
+      "en": "(00:07:56):\nI remember having a lunch with him where I realized after the lunch that the whole lunch was him asking me questions about my work. Why is he asking me questions about my work? Right? He's Danny Kahneman. But he was just so curious about other people and he just made time for everybody. He just loved the people around him so much. And I think that in the end, it's hard to believe, but I just think that that dwarfs his body of work, which is spectacular. But he as a human being was just so spectacular. And I do think you hear all the time about people who are so incredibly brilliant. It's the brilliant but asshole thing, and it was just so the opposite with him. He was so kind.",
+      "zh": "(00:07:56):\n我记得有一次和他吃午饭，吃完之后我才意识到，整顿饭都是他在问我的工作。他为什么要问我的工作呢？对吧？他可是丹尼·卡尼曼啊。但他就是对别人充满好奇，而且愿意为每个人腾出时间。他太爱身边这些人了。我觉得说到底——虽然有点难以置信——这一点甚至盖过了他那批了不起的学术成果。他这个人本身，就足够了不起。你经常听到有人说某些人聪明得不得了，就是那种\"才华横溢但混蛋\"的类型，而他完全是反面。他太善良了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:08:51):\nThat's amazing. And it feels like there's probably a strong correlation between people that are curious, always looking for how they're wrong, and finding time to spend it with people to debate and discuss and ask. Feels like there's going to be a strong correlation with that and finding really interesting insights uncovering new things.",
+      "zh": "Lenny Rachitsky (00:08:51):\n真了不起。而且我感觉，一个人如果好奇心强、总在找自己哪里错了、还愿意花时间跟人辩论、讨论、提问，那这跟发现真正有意思的洞见、挖出新东西之间，大概有很强的相关性。"
+    },
+    {
+      "en": "Annie Duke (00:09:10):\nYeah, yeah, yeah. [inaudible 00:09:12].",
+      "zh": "Annie Duke (00:09:10):\n对，对，对。[听不清 00:09:12]。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:09:11):\nWell, thank you. Thank you for sharing all that. I wish I had known him. Let's talk about decision-making. So there's two areas I want to spend time on. As one would not be surprised, decision-making and quitting. And I know that you've been on a lot of podcasts. I imagine many listeners have read your book or have heard a lot about the stuff that you teach. I'm going to try to come at this from a bunch of different directions and do it a little differently. First of all, I know you're a parent. As last I heard, you have four kids. I just had a kid, he's almost 10 months now.",
+      "zh": "Lenny Rachitsky (00:09:11):\n好，谢谢你，谢谢你分享这些。真希望我认识他。我们来聊聊决策吧。有两个领域我想多花点时间，大家应该也不意外：决策和放弃。我知道你上过很多播客，估计不少听众读过你的书，或者听过很多你讲的东西。我想试着从几个不同的角度切入，聊得稍微不一样一点。首先，我知道你是家长。按我上次听到的说法，你有四个孩子。我刚有了一个孩子，现在快十个月了。"
+    },
+    {
+      "en": "Annie Duke (00:09:43):\nOh, congratulations.",
+      "zh": "Annie Duke (00:09:43):\n哦，恭喜。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:09:44):\nThank you. I'm curious, what your frameworks you find most helpful in parenting and in raising your kids that have stuck with you there?",
+      "zh": "Lenny Rachitsky (00:09:44):\n谢谢。我很好奇，在养育孩子这件事上，你觉得哪些框架最有用、一直留在你心里？"
+    },
+    {
+      "en": "Annie Duke (00:09:53):\nWell, let me just first off say I get a lot of people who are pregnant who come and ask me for my advice about parenting. And I'll tell you the two pieces of advice I give people. The first is this, there's all sorts of parenting books, there's all sorts of styles. A book needs to sell, so they need to sell you something new or different or whatever, okay. But the only thing that matters really is that your kids know you love them, really know deep in their bones, know you love them.",
+      "zh": "Annie Duke (00:09:53):\n先说一句，有很多怀孕的人会来问我育儿的建议。我告诉你我给人的两条建议。第一条是这样：市面上有各种各样的育儿书，各种各样的流派。一本书要卖得出去，就得卖点新的、不一样的东西给你，对吧。但真正重要的只有一件事——让孩子知道你爱他们，是那种刻进骨子里的、确确实实的知道。"
+    },
+    {
+      "en": "(00:10:32):\nAnd we can argue breastfeeding versus not breastfeeding or co-sleeping versus not co-sleeping or attachment parenting or sleep training, we can talk about all that stuff, right? Do you homeschool? Do you send them to private school? Do you send them [inaudible 00:10:49]? We can have lots of [inaudible 00:10:51], but it all dwarfs in comparison to your children know that you would lay down in the street in the front of a bus if it meant that they would be alive and happy. That's the number one thing I say. Number two is at some point, you will drop your baby on its head. So I bet this has happened to you already.",
+      "zh": "(00:10:32):\n母乳喂养还是不母乳喂养、同床睡还是不同床睡、依恋式育儿还是睡眠训练，这些我们都可以争，对吧？在家上学还是送私立学校？还是送他们去[听不清 00:10:49]？我们可以吵很多[听不清 00:10:51]，但跟另一件事比起来，这些都不值一提：你的孩子知道，只要能让他们活着、快乐，你愿意躺在马路上挡在一辆公交车前面。这是我说的第一条。第二条是，总有一天，你会让宝宝头朝下摔一次。我打赌这事你已经碰上了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:11:18):\nWell, yeah. Sort of. Okay.",
+      "zh": "Lenny Rachitsky (00:11:18):\n嗯，是啊。算是吧。好吧。"
+    },
+    {
+      "en": "Annie Duke (00:11:18):\nSort of, right.",
+      "zh": "Annie Duke (00:11:18):\n算是吧，对。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:11:18):\nKeep coming.",
+      "zh": "Lenny Rachitsky (00:11:18):\n继续说。"
+    },
+    {
+      "en": "Annie Duke (00:11:20):\nSo here's the thing about babies, is babies can't move. And so you get very used to as a mom or a dad or you're sitting on the couch and you're folding laundry and your baby is right here next to you and your baby can't move. And then one day without warning, your baby can roll over. And you think it's fine because you put a pillow there or something, but you turn your back for a second because you're like whatever and then your baby falls on its head. It happened with every single one of my children. And they don't fall that far and whatever, but they're totally fine and you're not a bad parent. And it's just this, there are things you don't know and stuff's going to happen and it's not going to be perfect. And every little thing isn't going to have some lasting impression on your child because at some point, you will drop your baby on its head and you will not mean to, you didn't intend to.",
+      "zh": "Annie Duke (00:11:20):\n宝宝是这样的：他们不会动。所以当妈的、当爸的会很习惯这种状态——你坐在沙发上叠衣服，宝宝就在你旁边，他不会动。然后某一天，毫无预警，你的宝宝会翻身了。你以为没事，因为你在那儿放了个枕头之类的，但你转了一下身，想着无所谓嘛，结果宝宝就头朝下摔下去了。我四个孩子每一个都发生过。他们摔得也不高，反正完全没事，你也不是个糟糕的家长。就是这么回事：有些东西你不知道，事情就是会发生，不可能完美。也不是每件小事都会在孩子身上留下什么长远影响，因为总有一天，你会让宝宝头朝下摔一次，而你不是故意的，你根本没想那样。"
+    },
+    {
+      "en": "(00:12:21):\nBut in my case, it was always like, oh my gosh, my baby can roll over. I did not think that was going to happen today. And gosh, by the time I got to the fourth one, it's like I'm chasing after one baby to try to get the diaper on and this and that, so then the other baby hits its head. So I think there's just a lesson in that which is like it's a small thing, don't sweat it and don't get mad at yourself because you made a mistake. It's like the mistake would be, oh, I realize my baby could roll over now. So now you should make sure that you're taking extra precautions about your baby rolling over off the couch. But it's really just a funny way for me to say your baby's going to hit its head or walk into a coffee table or get cut or whatever. It's like they're very resilient and you didn't do anything wrong as a parent, so don't beat yourself up about that. And then I do actually have one other thing I say.",
+      "zh": "(00:12:21):\n在我这儿，每次都是\"天哪，我的宝宝会翻身了，我没想到今天就会\"。而且到了第四个的时候，我一边追着一个宝宝想给他换尿布、忙这忙那，另一个就磕到头了。所以我觉得这里有个道理：这是件小事，别纠结，也别因为犯了个错就生自己的气。这个\"错误\"其实是——哦，我意识到宝宝现在会翻身了。那接下来你就该多留个心，别让他从沙发上翻下去。但这其实就是我用一种好笑的方式说：你的孩子会磕到头，会撞上茶几，会划破皮，等等。他们韧性很强，你作为家长没做错什么，所以别为此自责。然后我确实还有一条要说。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:13:20):\nYeah, go for it.",
+      "zh": "Lenny Rachitsky (00:13:20):\n好，说吧。"
+    },
+    {
+      "en": "Annie Duke (00:13:21):\nBe having four, you have very little, you have no influence whatsoever basically on what your child's personality is. What you can do as a parent is make sure they say please and thank you. So what I find with parents of one is particularly if that one is very well-behaved, they think they're a great parent and they may be. That would be resulting. They may be, but once you have four, what you realize is like, oh, my parenting really didn't have anything to do with it. But my children do say please and thank you.",
+      "zh": "Annie Duke (00:13:21):\n生了四个之后你会发现，你对孩子的性格基本上没有任何影响力，一点都没有。作为家长你能做到的，是确保他们会说\"请\"和\"谢谢\"。我发现只有一个孩子的家长，尤其是那孩子特别乖的，会觉得自己是了不起的家长——也许他们确实是。那就是典型的\"以结果论决策\"（resulting）。也许他们确实是好家长，但等你有了四个，你就会明白：哦，这跟我的教养方式其实没什么关系。不过我的孩子确实都会说\"请\"和\"谢谢\"。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:14:01):\nThis is really valuable, good advice. I need to hear this. My wife is going to need to hear this, too. She's always worried about the soft spot on our kid's head and getting hit into some things.",
+      "zh": "Lenny Rachitsky (00:14:01):\n这真是很有价值的好建议。我需要听到这些。我太太也需要听听。她老是担心孩子头上的软囟门，怕磕到什么东西。"
+    },
+    {
+      "en": "Annie Duke (00:14:09):\nNo, it'll be fine.",
+      "zh": "Annie Duke (00:14:09):\n不会的，没事。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:14:10):\nOkay, great.",
+      "zh": "Lenny Rachitsky (00:14:10):\n好，太好了。"
+    },
+    {
+      "en": "Annie Duke (00:14:11):\nIt's actually it's part of why it's there. Really, your baby will be fine. I mean, that's the thing. We used to cart babies around in the wilderness, we were living in case. We're fine, we're built for it. We're built for a much rougher world than the world that babies actually grow up in now. I will say my oldest child when she was in high school, just for whatever reason, she had no interest whatsoever in alcohol or drugs or anything like that. And I remember just feeling so smug about how well I had raised this child and how great she was, and oh, these other parents who clearly weren't doing a good job. I mean, I didn't really but because it's hard not to. And then my next child went through high school and I was like, [inaudible 00:15:02]. That's just a temperament thing.",
+      "zh": "Annie Duke (00:14:11):\n其实那个软囟门存在，本身就有一部分原因在这儿。真的，你的宝宝会没事的。我是说，就是这么回事。我们以前带着婴儿在荒野里四处迁徙，住在临时搭的窝棚里。我们挺过来了，我们天生就适应那种环境。我们这套构造，是为一个比现在的孩子实际成长的世界粗粝得多的世界准备的。我说个例子：我最大的孩子上高中的时候，不知怎么的，对酒精、毒品之类的东西完全没兴趣。我记得当时特别自得，觉得自己把孩子教得多好、她多优秀，而其他那些家长显然没做好。我是说，我也不是真那么想，但这很难避免。然后我第二个孩子上了高中，我就[听不清 00:15:02]。那纯粹是天性的事。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:14:11):\nIt's a good example of resulting in action.",
+      "zh": "Lenny Rachitsky (00:14:11):\n这是\"以结果论决策\"活生生的例子。"
+    },
+    {
+      "en": "Annie Duke (00:15:08):\nIt is a good example of resulting, but all my kids have turned out fine and they're all very different, but yeah. But as far as decision-making is concerned, which is a totally different thing, I'll actually quote Danny Kahneman on this one. Nothing is as important as it seems when you're thinking about it, that's a really important one. One of the things that I used to try to do with my kids all the time was mental time travel, which is actually a very good decision tool. So they would be really upset about something and it could be something that happened at school or it could be like they were grounded for something or whatever.",
+      "zh": "Annie Duke (00:15:08):\n确实是个好例子。不过我的孩子们都长得挺好，只是彼此差别很大。至于决策——那是完全不同的话题——这里我要引用丹尼·卡尼曼的一句话：任何事在你正想着它的时候，都没有它看起来那么重要。这句话非常重要。我以前常跟孩子做的一件事叫\"心理时间旅行\"，这其实是个很好的决策工具。比如他们为什么事特别难受，可能是在学校发生了什么，也可能是因为什么事被禁足，诸如此类。"
+    },
+    {
+      "en": "(00:15:46):\nAnd the thing is when you're in the moment, it just feels like so big. And the thing that I used to say and they say all the time now is this is going to be so great for you when you're 40 at Thanksgiving. You're going to be able to tell these stories to your children and it's going to be the best, like you should be thanking me so that you can talk about your crazy mother at the Thanksgiving table. And it allowed them to get some time and space from it to realize this is going to be funny at some point.",
+      "zh": "(00:15:46):\n问题在于，身处当下的时候，那件事感觉大得不得了。我以前常说、现在他们也常挂在嘴边的一句话是：等你四十岁过感恩节的时候，这事儿对你可太有价值了。你能把这些故事讲给自己的孩子听，那会是最棒的——你该感谢我，让你能在感恩节的餐桌上讲讲你那个疯癫的妈。这让他们能拉开一点时间和距离，意识到这事总有一天会变得很好笑。"
+    },
+    {
+      "en": "(00:16:19):\nAt some point, it's going to be a hilarious story that you tell people. No matter how horrible it seems now, it's going to be a hilarious story at some point when you're older. And it sounds like a fun thing I was doing with them, but it's actually a really good decision-making tool for us in general, right? Look, there are absolutely things that 20 years from now are going to matter, for sure. But most things, no. If you think about most things that ever happen to you, like you're 21 and your girlfriend breaks up with you or whatever and you just think it's the end of the world and you're never going to recover and all these things, but if you could get yourself like, well, how do I really think I'm going to think about this in 10 years? Am I still going to be heartbroken in 10 years?",
+      "zh": "(00:16:19):\n总有一天，这会变成一个你讲给别人听的爆笑故事。不管现在看起来多糟糕，等你长大一些，它总会变成一个特别好笑的故事。听起来像是我在跟孩子玩什么有趣的游戏，但它其实对我们所有人来说都是一个非常好的决策工具，对吧？当然，确实有些事情二十年后依然重要，这毫无疑问。但大多数事情，不会。你想想发生在你身上的大多数事：比如你21岁，女朋友跟你分手了，你觉得天塌了，觉得自己再也缓不过来了，诸如此类。但如果你能让自己想一想：十年后我到底会怎么看这件事？十年后我还会为它心碎吗？"
+    },
+    {
+      "en": "(00:17:03):\nProbably not. And I think that we need to get that perspective of time so that we can get out of the moment because in the moment it just feels so important and the feelings are so big. And it's like the focusing effect on this second and the feelings you're feeling right now are so huge that we forget the scope of time. And I think that that's absolutely one of the best things you can do with your kids, and you can do it in small ways too, right? You can choose to play this video game or you can choose to study for your task. A week from now when you get that test back, how do you think you're going to feel about those two choices? Right?",
+      "zh": "(00:17:03):\n大概不会。我觉得我们需要获得这种时间上的视角，才能从当下抽离出来，因为身处其中时，一切都显得无比重要，情绪也被放得很大。这就像聚焦效应作用于此时此刻——你当下的感受太强烈了，以至于忘了时间的尺度。我认为这是你能和孩子一起做的最好的事情之一，而且小事上也能用，对吧？你可以选择打这个游戏，也可以选择为考试复习。一周后卷子发下来，你觉得自己会怎么看这两个选择？对吧？"
+    },
+    {
+      "en": "(00:17:43):\nSo that was a tool that I used a ton and it's just generally an amazing decision-making tool, just generally for people. It's one that I happen to use with my kids all the time. And then I would say that the other one was using the word nevertheless, which is this is a great leadership skill, the word nevertheless. So let's say my child got caught doing something wrong. I don't know, I found a bag of red solo cups in my backyard that they forgot to throw out after a weekend that I was away. That's hypothetical. So I'm grounding them and it's a lot of argument back, right? So they think this is a debate and they're giving me all of their input and their opinions on why it's unfair and all the other kids do it and the other parents don't get mad and whatever, whatever the argument is. You have to have the balance between them feeling heard, which I think is incredibly important that your children feel heard, and following through on what you know or believe is right.",
+      "zh": "(00:17:43):\n所以这是我用得非常多的一个工具，它对所有人来说都是一个了不起的决策工具，只不过我恰好总拿它来对付我的孩子。另一个我要说的是使用\"尽管如此\"（nevertheless）这个词——\"尽管如此\"是一项很棒的领导力技能。比如说，我的孩子做错事被我抓到了。假设我在自家后院发现了一袋红色塑料杯，是我外出那个周末之后他们忘了扔掉的。这只是假设啊。于是我不许他们出门，接下来就是一大堆反驳，对吧？他们把这当成一场辩论，把所有意见都倒给我：这不公平、别的孩子都这么干、别的家长都不生气，等等等等，各种理由。你必须把握好一种平衡：一方面让他们觉得自己被听见了——我认为让孩子感到被听见极其重要——另一方面，坚持执行你知道或相信是对的事情。"
+    },
+    {
+      "en": "(00:18:56):\nSo it's I hear you. Nevertheless, you're grounded for two weeks. I hear what you're saying and I understand. Nevertheless, this is what's going to happen. And obviously, the words that you can use for that might be different. You have so much more authority obviously over your children than you do in other places. But in the workplace, this is very good because employees gripe all the time at decisions that you make in leadership because they think they're right and they want their way. And to have the ability to say, I heard you and your input, trust me, was incorporated into the decision, nevertheless, this is the path we're going to take. Right or wrong, that's what we're going to do. So I think there's a lot of things that basically you can say. These are good things to do with kids, but they're actually just generally really good decision strategies.",
+      "zh": "(00:18:56):\n所以就是：我听到你说的了。尽管如此，你还是两周不许出门。我明白你在说什么，我理解。尽管如此，事情还是要这么办。当然，具体用什么措辞可以不一样。你对孩子的权威显然比在其他场合大得多。但在职场上，这一招非常好用，因为员工总在抱怨领导层做的决定，他们觉得自己是对的，想按自己的来。你要能说出这样的话：我听到了你的意见，相信我，你的输入已经被纳入决策考量了；尽管如此，我们还是要走这条路。不管对错，这就是我们要做的。所以我觉得有很多这样的事情，你可以说它们是带孩子的好方法，但它们其实就是普遍适用的好决策策略。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:19:47):\nI'm taking notes on all these things. These are going to be extremely useful.",
+      "zh": "Lenny Rachitsky (00:19:47):\n这些我全都在记笔记。太有用了。"
+    },
+    {
+      "en": "Annie Duke (00:19:51):\nNevertheless is a really good one with children.",
+      "zh": "Annie Duke (00:19:51):\n\"尽管如此\"用在孩子身上真的特别管用。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:19:53):\nIt connects to something Dr. Becky teaches, if you know her, of telling someone, \"I believe you.\" When your kid says something and they're upset about something, start with I believe you.",
+      "zh": "Lenny Rachitsky (00:19:53):\n这让我想到 Becky 博士（Dr. Becky）教的一个方法，不知道你了不了解她——就是告诉对方\"我相信你\"。当孩子说了什么、为什么事情难过的时候，先说一句\"我相信你\"。"
+    },
+    {
+      "en": "Annie Duke (00:20:03):\nNevertheless.",
+      "zh": "Annie Duke (00:20:03):\n尽管如此。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:20:03):\nAnd here's nevertheless, exactly. Fair enough. I think we're going to start having to pivot this podcast to a parenting podcast because there's so much stuff here, but I'm going to try to resist. So we've been talking about decision-making and frameworks and things like that. Something I wanted to ask you is how much better can someone get at making better decisions? So for example, say someone listens to all of your podcasts, reads your book, studies it intensely. What's the delta you find in somebody being able to make a better decision? And where [inaudible 00:20:35] comes from is Daniel Kahneman of all people. People ask him, \"Do you just live such a optimal life now that you know all of these biases we have and all these mental errors we make?\" And he's like, \"No, I can't...\" I think he said famously, \"I don't, actually. I can't use these in practice. This is just stuff that I have learned, but it doesn't actually impact my day to day.\" So I'm curious just how much better can someone get? What kind of delta have you found in terms of making decisions?",
+      "zh": "Lenny Rachitsky (00:20:03):\n然后接上\"尽管如此\"，没错。有道理。我觉得我们这档播客快得转型成育儿播客了，这里面的干货太多了，不过我会尽量忍住。我们一直在聊决策、框架之类的东西。我想问你的是：一个人在做更好的决策这件事上，究竟能进步多少？比如说，有人听遍了你所有的播客，读了你的书，还认真钻研。你观察到人们在做决策的能力上能有多大的提升（delta）？这个问题[听不清 00:20:35]的来源，恰恰是 Daniel Kahneman 本人。有人问他：\"你现在知道了我们所有的这些偏见、所有会犯的思维错误，是不是活得特别最优了？\"他说：\"不，我做不到……\"我记得他有句很有名的话：\"其实我不行。我在实践中用不上这些。这只是我学到的知识，但它并不真正影响我的日常。\"所以我很好奇，一个人到底能变好多少？在决策上你观察到的提升幅度有多大？"
+    },
+    {
+      "en": "Annie Duke (00:20:59):\nOkay, so it depends on whether you actually do the things. I mean, I think that that's what the issue is. I think Kahneman did some work way back that started him on this journey. That was basically work on hiring and it was taking it from completely unstructured Lenny, saying, \"I just know a great product manager when I see one\", whatever that means, to me going to Lenny and saying, \"Okay, I understand that you think that you see a great product manager you know one when you see one\", but can you explain to me what that means? In the abstract, what are the things that you're looking for in someone that you want to fill that role? And we can then excavate that, right? And make what is implicit because you're applying some implicit model to how you're thinking about the person that you're interviewing and how they map onto the role that they're going to be, but let's make that explicit.",
+      "zh": "Annie Duke (00:20:59):\n好，这取决于你是不是真的去做。我觉得问题就出在这儿。我想 Kahneman 早年做过一项研究，正是那项工作让他走上了这条路。那基本上是关于招聘的研究：把招聘从完全无结构的状态——Lenny，就是你说\"我一眼就能看出谁是个优秀的产品经理\"，不管这话到底什么意思——变成我去找 Lenny 说：\"好，我理解你觉得自己一眼就能认出优秀的产品经理，但你能给我解释一下这是什么意思吗？抽象地说，你希望填补这个岗位的人身上，你在找哪些特质？\"然后我们可以把这些挖掘出来，对吧？把隐含的东西显性化——因为你在评估面试者、判断他们与岗位的匹配度时，其实在套用某个隐含模型，那就让我们把它明确出来。"
+    },
+    {
+      "en": "(00:22:04):\nSo we can make that explicit, we can turn it into a decision rubric, we can create a structured interview process out of that. And then what he found was after you've gone through that process, if you then use your intuition after having done that, not before, that then you actually can really drastically improve your hit rate on hiring. And in that case, it was from about a 50% hit rate to 65. So that's pretty huge, so that's a really big difference. The problem is nobody does it. So I can tell you that most of the conversations that I had with Danny that were about my work in particular were just him saying, \"How do you get anybody to do it?\" Now that's not to say that I would be better at that than him, it's that he didn't do my job, right? So he was an academic doing research and so on and so forth, I'm living in companies embedding for years.",
+      "zh": "(00:22:04):\n我们可以把它显性化，做成一套决策评分标准（rubric），据此构建一个结构化的面试流程。他发现的是：走完这套流程之后，如果你再去运用直觉——是在做完之后，不是之前——你的招聘命中率就能大幅提升。在那个研究里，命中率从大约50%提高到了65%。这相当可观，是非常大的差别。问题是没人这么做。我可以告诉你，我和 Danny 之间大多数关于我具体工作的对话，都是他在问：\"你怎么才能让人真的去做？\"这并不是说我在这方面比他强，而是他不做我这份工作，对吧？他是学者，做研究等等，而我是常年驻扎在企业里面。"
+    },
+    {
+      "en": "(00:23:02):\nI've been with one client for five years, one client for four years, one client for four years also, almost four years, three and a half years. And then I just took on a new client who I've been with for six months, and that's my whole client roster because I stay with them so long. So if you do it, the answer is quite a bit. Like at least in terms of Danny's work in relation to something pretty noisy like hiring, you went from 50% hit rate to 65% hit rate, which is huge. It's enormous. The problem is that the way that you can make decisions in order to be better at them is not supernatural to the way that humans make decisions.",
+      "zh": "(00:23:02):\n我跟一个客户合作了五年，一个四年，还有一个也差不多四年、三年半。然后我刚接了一个新客户，合作了六个月——这就是我全部的客户名单了，因为我在每家都待很久。所以如果你真的去做，答案是：能提升不少。至少就 Danny 的研究而言，在招聘这种噪声很大的事情上，命中率从50%提到了65%，这是巨大的提升，非常巨大。问题在于，那些能让你决策变得更好的方法，并不是人类天然做决策的方式。"
+    },
+    {
+      "en": "(00:23:47):\nI think we think a lot more highly of our intuition than we really ought to. We think very highly of our ability to notice things in the moment and act rationally toward them in a way that really we ought not to. We tend to think that we have insight that other people don't have when actually the other people probably have more insight into our situation than we do. So I think the answer is a lot with a big if, with an if you can get people to do it. And I think that's where the issue comes in. Now, the good news is that you can then reverse that and say if I'm willing to do it, think about what an edge I'm going to have over people who aren't willing to do it, right?",
+      "zh": "(00:23:47):\n我觉得我们对自己直觉的评价，远高于它应得的水平。我们非常看重自己在当下察觉事物、并理性应对的能力，而实际上不该这么看重。我们往往觉得自己拥有别人没有的洞察，可事实上，别人对我们处境的了解，很可能比我们自己更深。所以我认为答案是：能提升很多，但有一个大大的\"如果\"——如果你能让人们真的去做。问题就出在这里。不过好消息是，你可以反过来想：如果我愿意去做，想想看，相比那些不愿意做的人，我将拥有多大的优势，对吧？"
+    },
+    {
+      "en": "(00:24:36):\nSo we can think there's people who don't know about it, there's people who do know about it but don't do it, and then there's people who do know about it, but do do it. And it's that last group that's so tiny. So the answer is I think a lot, but nobody does it.",
+      "zh": "(00:24:36):\n所以我们可以这样分：有些人根本不知道这些方法；有些人知道，但不去做；还有些人知道，而且真的去做。最后这群人少得可怜。所以我的答案是：能提升很多，但没人去做。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:24:54):\nSo maybe following that thread, when you look at companies that you've worked with or companies that have read your book and really dove in and started to implement some of your piece of advice to make better decisions, if you could look back at the ones that had an impact, what do you find are the mental models or frameworks or tactics that really stick that most often have an impact and the biggest impact?",
+      "zh": "Lenny Rachitsky (00:24:54):\n顺着这条线往下问：你合作过的那些公司，或者读过你的书、真正深入实践并开始落地你那些决策建议的公司，回头看那些确实产生了效果的案例，你觉得哪些思维模型、框架或具体做法最容易坚持下来，也最常带来影响、带来最大的影响？"
+    },
+    {
+      "en": "Annie Duke (00:25:18):\nI think the one that's easiest to implement is this. And it's so easy, and I just wish more people would do it. The best way to get somebody's opinion is independently of other people's opinions, independently asynchronously. So the way that I put is I want people to stop talking to each other so much. When we think about what did people generally think the purpose of a meeting is, they think it's for three things. Discovery, which is I want to discover what your opinions are, what your judgments are of something, right? So I want to find out what you think about something. So for example, if we're in product development and we're trying to figure out a timeline, we're trying to develop a product roadmap and we're trying to figure out how long it's going to take to release certain features or something like that, we all come into a room and we start yelling it out together.",
+      "zh": "Annie Duke (00:25:18):\n我觉得最容易落地的就是这一条。它太简单了，我真希望更多人去做。获取别人意见的最佳方式，是让它独立于其他人的意见——各自独立、异步地给出。我的说法是：我希望大家别再那么频繁地互相讨论了。想想看，人们通常认为开会的目的是什么？他们觉得是三件事。第一是\"发现\"（discovery），也就是我想弄清楚你的观点是什么、你对某件事的判断是什么，对吧？我想知道你怎么看这件事。举个例子，假设我们在做产品开发，想定一个时间表，想制定产品路线图，想搞清楚某些功能大概多久能发布之类的，于是我们全都走进一间会议室，然后一起七嘴八舌地喊出来。"
+    },
+    {
+      "en": "(00:26:29):\nIt's so bad for decision-making, I can't even tell you. There's cross influence, the loudest person in the room tends to then have an outsized influence on the decision, the most confident person in the room tends to have an outsized influence on the decision. And that's great if the most confident person is also right, but the problem is that's not always so. And so that's the discovery piece, right? And we tend to do that in a group. And then there's discussion, which is I've now discovered the way that Lenny is modeling this problem or what his judgments are about certain things or his forecasts are, his estimates are. And now, we're going to discuss those ideas and we're going to discuss your ideas in comparison to my ideas, and that's going to happen in the group setting. And then there's also now, we're going to decide in the group setting. So we're going to make some set of decisions about say what the roadmap is going to look like.",
+      "zh": "(00:26:29):\n这对决策的破坏有多大，我简直没法形容。会出现交叉影响：房间里嗓门最大的那个人，往往对决策产生不成比例的影响；最自信的那个人，也往往对决策产生不成比例的影响。如果最自信的人恰好也是对的，那当然好，但问题是并非总是如此。这就是\"发现\"这一环，对吧？而我们习惯在群体中完成它。接下来是\"讨论\"（discussion）：我现在已经知道 Lenny 是怎么给这个问题建模的，他对某些事情的判断、预测、估计是什么。现在我们要讨论这些想法，把你的想法和我的想法放在一起比较着讨论，而这也发生在群体场合里。然后还有第三步：我们要在群体场合里做决定。也就是说，我们要就比如路线图长什么样，做出一系列决策。"
+    },
+    {
+      "en": "(00:27:26):\nHere's the thing that I think is the easiest to change, is to realize the only thing that's ever supposed to happen in a meeting is the discussion part. So we should absolutely be coming together as human beings to discuss everybody's judgments and opinions and the way they're modeling the problem and their forecasts. In particular, it's really good to come in and discuss the places where people are different. So you've been in many meetings, I'm sure about 80% of the time is double clicking. Oh, I agree. And I want to now we've literally just used different words to say the exact same thing because I'm in agreement.",
+      "zh": "(00:27:26):\n我认为最容易改变的一点是：意识到会议里唯一应该发生的，只有\"讨论\"这一环。我们当然应该作为人聚到一起，讨论每个人的判断和观点、他们给问题建模的方式、他们的预测。尤其是，把大家意见不一致的地方拿出来讨论，特别有价值。你参加过很多会议，我相信其中大约 80% 的时间都花在反复确认上：\"哦，我同意。\"然后我们其实只是换了几个词，把完全相同的意思又说了一遍，只因为我们意见一致。"
+    },
+    {
+      "en": "(00:28:07):\nIf we can focus the discussion on places that people disagree, we're much better off. But so now we can take this, discover, discuss, decide. So I'm saying discuss is only supposed to happen in the meeting, that's the only thing that's supposed to happen in the meeting. So what's happening with the other stuff, the discover and the decide? Well, and this is the thing that I think I actually have been able to get people to do is discover what people think before you get in a room independently of each other. So how would you do that? Well, let's imagine that you're going to have a meeting about the product roadmap.",
+      "zh": "(00:28:07):\n如果我们能把讨论集中在人们有分歧的地方，效果会好得多。所以现在我们有这三步：发现、讨论、决策。我说的是，只有\"讨论\"应该在会议里发生，那是会议里唯一该做的事。那另外两件事——发现和决策——怎么办？而这恰恰是我觉得自己真正说服人们去做了的一件事：在走进同一间屋子之前，先各自独立地摸清每个人怎么想。具体怎么做？假设你们要开一个关于产品路线图的会。"
+    },
+    {
+      "en": "(00:28:43):\nSo you would say to yourself in this meeting, what are the opinions that I need to get from the people in the room? It could be a brainstorm. What are all the different features that we could develop? So it could be a brainstorm. Fine. Write to them independently and say, \"Hey, free for off. Just come up with all the different features that you think would be reasonable for us to consider developing and then give me a forced rank from best to worst of your own ideas with some three to five sentence rationale as to why you have these things in this order.\" And so I could do that, but maybe we already have a list. I can send that out for a forced rank to everybody. Okay, so here's the final list of things we're really considering. Prioritize those for me, just force rank them. And then again, give me a rationale.",
+      "zh": "(00:28:43):\n那你就先问自己：这个会上，我需要从在场的人那里拿到哪些意见？可能是一次头脑风暴——我们可以开发的功能有哪些？那就头脑风暴，没问题。分别单独写信给他们，说：\"嘿，自由发挥一下。把你觉得值得我们考虑开发的所有功能都列出来，然后对你自己的想法做一个强制排序，从最好到最差，再附上三到五句话的理由，说明你为什么这么排。\"这是一种做法。但也许我们已经有一份清单了，那我就可以把清单发给所有人做强制排序：\"好，这是我们真正在考虑的最终清单。帮我排个优先级，就做强制排序。同样，给我一段理由。\""
+    },
+    {
+      "en": "(00:29:32):\nGive me a little bit of free writing as to why you think this should be, that you have these things in this order. Maybe we've decided now on what our top five priorities are. Great. I could, before the meeting, send the top five priorities out. \"Hey, we've decided on this stuff.\" For each thing, I'd like to understand what you think a reasonable timeline is, how many sprints it's going to take, so on, so forth, right? So we can ask for that type of information so that we can start making estimates because that's going to affect budget and what we're going back to the board with and so on so forth. But regardless, just figure out what is the thing that we're going to be discussing in this meeting? And I'm going to send it out to everybody independently and I'm going to say, \"Don't reply all, just send it back to me independently.\"",
+      "zh": "(00:29:32):\n写一小段自由文字，说明你为什么把这些事项排成这个顺序。也许我们现在已经定下了最重要的五个优先事项。很好。我可以在开会前把这五项发出去：\"嘿，这些我们已经定了。针对每一项，我想了解你认为合理的时间表是什么，需要多少个 sprint，等等等等。\"我们可以征集这类信息，好开始做估算，因为这会影响预算、影响我们向董事会汇报的内容，诸如此类。但不管具体是什么，你只要想清楚：这次会议我们要讨论的到底是什么？然后我会把它单独发给每个人，并且说：\"别点'回复全部'，单独回给我就行。\""
+    },
+    {
+      "en": "(00:30:14):\nIf it's a repeated decision, you can actually create a rubric that lives on Airtable or Coda or Google Sheets or whatever, I don't really care. And people can input their decisions there where they can't see anybody else's decision. So with Google, you can use Google Forms in order to do it, and then it dumps into a spreadsheet that only you can see. That's a great way to do it. So anyway, so you do that and now you can now see everybody's opinions that you then now send out to the group and say, \"Everybody, look this over before we come in and discuss.\" So notice you're still working as a group, but you're working as a group where you're not in the same room together and talking at the same time. And there's a word for that, which is nominal group. So it's a group that at that moment is working independently and asynchronously of each other.",
+      "zh": "(00:30:14):\n如果这是一个反复出现的决策，你其实可以建一张评分表（rubric），放在 Airtable、Coda 或者 Google Sheets 上，随便哪个都行，我不在乎。大家把自己的判断填进去，而且看不到别人的答案。用 Google 的话，你可以用 Google Forms 来收集，结果汇总进一张只有你能看到的表格。这是个很好的办法。总之，你这么做完之后，就能看到所有人的意见，然后再把它发给整个团队，说：\"各位，进来讨论之前先看一遍。\"注意，你仍然是在以团队的方式协作，只不过这个团队不在同一个房间里、不在同一时间开口说话。这有个专门的词，叫名义小组（nominal group）——也就是在那一刻，成员彼此独立、异步工作的小组。"
+    },
+    {
+      "en": "(00:31:03):\nSo if you can get people to do that, and I do have companies where I don't consult with them, but I've just come in and talked to them briefly or whatever that do actually implement that piece of it. That is a huge piece of it, that's ginormous. And then you do the same thing for deciding. So the decision should not be made in a room, it's made either. I love the one decision maker model, but not everybody's down with that. But you can have a vote forum where people go vote in private about the way they're leaning.",
+      "zh": "(00:31:03):\n如果你能让人们做到这一点——我确实遇到过一些公司，我并不给它们做咨询，只是进去简短讲了一次之类的，但它们真的把这一条落地了。这是极其重要的一环，效果巨大。然后，\"决策\"这一步你也照同样的方式处理。决策不该在一间屋子里当场做出。我很喜欢\"单一决策者\"模式，但不是每个人都接受。不过你可以设一个投票渠道，让大家私下投票，表明自己倾向于哪一边。"
+    },
+    {
+      "en": "(00:31:39):\nYou can do a variety of things with that, but just don't do it. Don't do it in the meeting. And then just the last thing that I'll add, which is a muscle that you really have to exercise, is I think it's really important to understand that the word alignment in terms of we're all aligned as a group, right? The word alignment is stupid and it shouldn't be used. And I know I'm saying that very harshly, but it's true. It's dumb because it doesn't exist. You have 10 people in a room and they're all really different people with different opinions, and they're never going to come out of the room agreeing with each other. And it's really bad if the expectation is that they're supposed to, and it's really bad for a few reasons. One is it isn't reality, and that I don't like coming out of things without reality actually kicking.",
+      "zh": "(00:31:39):\n围绕这个你可以有很多玩法，但就是别在会上做。别在会议里做。最后我再补一点，这是一块你必须真正锻炼的肌肉：我觉得很重要的是要明白\"对齐\"（alignment）这个词——就是我们作为一个团队\"都对齐了\"那个意思——\"对齐\"这个词很蠢，根本不该用。我知道我这话说得很重，但这是事实。它蠢，是因为它压根不存在。房间里有十个人，他们是十个非常不同、观点各异的人，他们走出这间屋子时绝不可能彼此意见一致。如果你的预期是他们应该一致，那就很糟糕，原因有几个。第一，这不符合现实，而我不喜欢脱离现实去做事。"
+    },
+    {
+      "en": "(00:32:38):\nSo it's not reality. People don't actually agree, they're not actually aligned on the decision. That's just the thing that makes you feel better, right? So I think that that's problem number one. But problem number two is that if the goal is alignment, if the goal is agreement, then the meeting becomes coercive and you never want that. So the way that I'm supposed to talk about my ideas is to convey why I believe what I do, not to convince anybody that I'm right because if I'm working to convince people that I'm right, it becomes coercive and that's horrible. So you have to get comfortable with walking out of the room. This is the nevertheless. Walking out of the room understanding that once you have that discussion, it's not that Lenny, your opinion might change. It could, right? I could say my thing and it could be just so damn brilliant that you change your mind somewhat, right?",
+      "zh": "(00:32:38):\n所以这不是现实。人们其实并没有达成一致，他们对这个决策并没有真正对齐。那只是让你自我感觉良好的东西，对吧？这是第一个问题。第二个问题是：如果目标是对齐、是一致，那会议就变成了胁迫，而你绝不希望这样。所以我表达自己想法的方式，应该是传达我为什么相信我所相信的，而不是说服任何人相信我是对的——因为一旦我在努力说服别人我是对的，这就变成了胁迫，那太可怕了。所以你必须习惯于这样一种状态走出会议室——这就是那句\"尽管如此\"（nevertheless）：走出会议室时你要明白，经过那场讨论，并不是说 Lenny 你的观点一定会变。它可能会变，对吧？我说了我的看法，也许它精彩得不得了，让你的想法有所松动，对吧？"
+    },
+    {
+      "en": "(00:33:37):\nSo you come maybe you're like, \"Oh, I'm thinking about this differently and actually\", but maybe you don't and you still believe a thing that's very different than me. And leadership has to say, \"That's fine. I've heard both of you and I know that this isn't going Annie's way. Nevertheless, trying to think about what all of our goals are, this is what the decision is going to be and it's totally fine that you ended up not agreeing with each other because it's reality. And what it allows me to do is get a better sense of what the space of decisions is.\" So those things I have been able to get people to do and they're actually quite impactful.",
+      "zh": "(00:33:37)：\n所以你可能会有这样的反应：\"哦，我换个角度想了想，确实……\"但也可能没有，你依然坚持一个和我截然不同的看法。这时候领导者必须说：\"没关系。你们两位的意见我都听到了，我知道这件事不会按 Annie 的想法走。尽管如此（nevertheless），考虑到我们所有人的共同目标，最终的决定就是这样。你们最后没能达成一致，完全没问题，因为这就是现实。而这个过程让我更清楚地看到了决策空间的全貌。\"这些做法我已经能让人真正做到了，而且效果相当显著。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:34:17):\nImagine a place where you can find all your potential customers and get your message in front of them in a cost-efficient way. If you're a B2B business, that place exists, and it's called LinkedIn. LinkedIn Ads allows you to build the right relationships, drive results, and reach your customers in a respectful environment. Two of my portfolio companies, Webflow and Census, are LinkedIn success stories. Census had a 10X increase in pipeline with the LinkedIn startup team. For Webflow, after ramping up on LinkedIn in Q4, they had the highest marketing source revenue quarter to date. With LinkedIn Ads, you'll have direct access to and can build relationships with decision-makers, including 950 million members, 180 million senior execs and over 10 million C-level executives. You'll be able to drive results with targeting and measurement tools built specifically for B2B. In tech, LinkedIn generated two to five X higher return on ad spend than any other social media platforms.",
+      "zh": "Lenny Rachitsky (00:34:17)：\n想象有这样一个地方，你能找到所有潜在客户，并以高性价比的方式把信息推到他们面前。如果你做的是 B2B 生意，这个地方确实存在，它叫 LinkedIn。LinkedIn Ads 让你建立对的关系、拿到实际结果，并在一个彼此尊重的环境里触达客户。我投资组合里的两家公司 Webflow 和 Census，都是 LinkedIn 上的成功案例。Census 与 LinkedIn 的初创团队合作后，销售管道（pipeline）增长了 10 倍。Webflow 在第四季度加大 LinkedIn 投放后，创下了迄今为止营销渠道带来营收最高的一个季度。用 LinkedIn Ads，你可以直接触达并与决策者建立关系，平台上有 9.5 亿会员、1.8 亿高层管理者，以及超过 1000 万 C 级高管。专为 B2B 打造的定向和衡量工具，能帮你拿到实际结果。在科技行业，LinkedIn 的广告支出回报率比其他任何社交媒体平台高出 2 到 5 倍。"
+    },
+    {
+      "en": "(00:35:14):\nAudiences on LinkedIn have two times the buying power of the average web audience, and you'll work with a partner who respects the B2B world you operate in. Make B2B marketing everything it can be and get $100 credit on your next campaign. Just go to linkedin.com/podlenny to claim your credit. That's linkedin.com/podlenny. Terms and conditions apply. There's an implication here you touched on a bit that there's a DRI essentially, there's one decision maker. Sometimes people start to feel like, \"Oh, my voice isn't heard. I don't have a lot of say, I can't be part of this decision.\" And you talked a bunch about just how to make people feel included, you get feedback along the way. But any advice there if you try to move to this model of making people feel like, \"Okay, I actually have impact on where this goes\"?",
+      "zh": "(00:35:14)：\nLinkedIn 上的受众购买力是普通网络受众的两倍，而且你的合作伙伴尊重你所处的 B2B 世界。让 B2B 营销发挥出全部潜力，下一次投放还能获得 100 美元抵扣额度。只要访问 linkedin.com/podlenny 就能领取。网址是 linkedin.com/podlenny。适用相关条款与条件。这里有个你刚才稍微提到的隐含前提：本质上有一个 DRI（直接责任人），也就是唯一的决策者。有时候人们会开始觉得：\"我的声音没被听见，我没什么话语权，我参与不了这个决定。\"你讲了很多怎么让人有参与感、怎么在过程中收集反馈。但如果要转向这种模式，让大家觉得\"好吧，我确实能影响这件事的走向\"，你有什么建议？"
+    },
+    {
+      "en": "Annie Duke (00:35:58):\nYeah. So here's the really wonderful thing about moving from a coercive model to really, I guess you could say a model of curiosity, right? You want to be curious, not coercive, which means that the way that people in the meeting are talking about what their opinions are is in the mode of conveying information, not trying to convince anybody. So once we move away from that coercive model, and when I say coercive, I'm not saying anybody is purposely trying to set up a culture of coercion. Sometimes that's true, but for the most part, everybody's trying to do a good job and nobody's trying to set up a culture of coercion. But as soon as you say, \"Are we all in agreement? Are we all in alignment?\" And as soon as you're allowing people, and I'm sure you've been in these meetings, right? If you allow people to interrupt, if you allow people to say this, \"I think you're wrong\", \"I disagree\", \"Here's why\", those are all very coercive things to have happen.",
+      "zh": "Annie Duke (00:35:58)：\n有的。从强制说服的模式转向——我想可以称之为好奇的模式——真正美妙的地方就在这里。你要的是好奇，而不是强迫说服。这意味着会上大家表达自己观点的方式，是在传递信息，而不是试图说服任何人。一旦我们摆脱那种强制模式……我说\"强制\"，并不是说有人故意要营造一种胁迫的文化。有时候确实是，但大多数情况下，每个人都只是想把工作做好，没人想搞出一套胁迫文化。可只要你一问\"我们都同意吗？我们意见一致吗？\"，只要你允许人们……我相信你也参加过这种会——允许别人打断，允许别人说\"我觉得你错了\"\"我不同意\"\"理由是这些\"，这些都是非常带有压迫感的场面。"
+    },
+    {
+      "en": "(00:37:12):\nInterrupting someone is silencing them. Saying, \"You're wrong\", well now, you become tribal and people aren't going to be open-minded and they're going to stake their ground and it's all really bad. So let's move away from that. Number one, that's already going to help. But when we think about the way that meetings normally happen, again, there's all this crosstalk and some people aren't speaking and some people are and so on, so forth. And then of course, not everybody feels equally heard. But when you work as a nominal group, let's talk about something as simple as we're going to make a forecast of how long it's going to take to launch this product feature. Okay. So I'm going to send out to everybody, what's your point estimate? What's your lower bound? What's your upper bound in terms of timeline?",
+      "zh": "(00:37:12)：\n打断别人，就是让对方闭嘴。说\"你错了\"，接下来就变成了阵营之争，人们不再开放，而是死守自己的立场，一切都很糟。所以我们别这么干。第一点，光是做到这个就已经有帮助了。但再想想会议通常是怎么开的：还是那样七嘴八舌，有些人不说话，有些人一直在说，如此等等。结果当然不是每个人都觉得自己被同等地听见了。但如果你以名义小组（nominal group）的方式运作呢？举个最简单的例子：我们要预测这个产品功能上线需要多久。好，我会发给每个人一个问题：你的点估计是多少？时间线的下限是多少？上限是多少？"
+    },
+    {
+      "en": "(00:38:02):\nAnd you could do it in some way, like how many sprints do you think is going to take whatever language you want to use? Now, everybody independently now gives their forecast with a rationale for why they believe that. And then you come into the room and you run a discussion where everybody's getting to say what their estimate was and why they believe that, and people are getting to ask questions. \"I have a question\" always is a clarification, it's just I don't understand. And as the leadership, the way that you would do it is, let me give you an example from a real one because that'll be easy. I did one of these discussions for a question about remote work, like what did the company want in terms of remote versus hybrid and that kind of thing. And so there was a lot of disagreement about whether whatever the policy was, it should be consistent across functions. Lots of disagreement.",
+      "zh": "(00:38:02)：\n你也可以换个说法，比如你觉得需要几个 sprint，用什么表述都行。现在每个人独立给出自己的预测，并附上理由。然后大家进到会议室，你来主持一场讨论：每个人都有机会说出自己的估计值和背后的理由，其他人可以提问。\"我有个问题\"永远只是澄清，就是我没听懂。作为领导者，具体怎么做呢？我给你举一个真实的例子，这样更好理解。我曾就远程办公的问题主持过这样一场讨论——公司在远程和混合办公之间到底想要什么，诸如此类。当时分歧很大的一点是：不管政策是什么，是否应该在各个职能之间保持一致。分歧非常大。"
+    },
+    {
+      "en": "(00:39:01):\nSo let's take somebody who was on the, no, it shouldn't be consistent across functions. So they now say why they believe it shouldn't be consistent across functions and they say things like, \"Well, different functions have different requirements, right?\" So there's some functions that have to be in the office, like if you're IT as an example, but there's other functions which are more collaborative and creative and whatnot where it makes sense for people to be in the office, whereas engineers doesn't really matter, right? So there's different needs of different functions in terms of how much they need to be in the same space. So I'm not agreeing or disagreeing with this, I'm just saying what somebody said. So now as a facilitator, I never say, \"Oh, I agree.\" What I say is I just want to make sure I understood what you said and I reflect it back.",
+      "zh": "(00:39:01)：\n就拿一位持\"不该在各职能间保持一致\"立场的人来说。他现在要说明为什么认为不该一致，他会说：\"不同职能的要求不一样嘛。\"有些职能必须到办公室，比如 IT；另一些职能协作性和创造性更强之类的，人到办公室是有意义的；而工程师就没那么要紧，对吧？所以不同职能对\"是否需要待在同一个空间\"的需求程度是不同的。注意，我不是在赞同或反对，我只是在转述某个人说的话。所以作为主持人，我从来不说\"哦，我同意\"。我说的是：我想确认一下我有没有听懂你的意思，然后把它复述回去。"
+    },
+    {
+      "en": "(00:39:57):\nSo I say, \"So what I heard you say is that not all functions are created equal in terms of how well they work remotely or how well they work in person or what the flexibility might be. So what you're saying is there're functions that have to be in person. Period. And then other functions where that collaborative element being in the same office would be more important versus some functions where being remote is totally fine. Is that what you meant?\" And then they have the ability to say, \"Yes, that is what I meant\" or, \"Actually, I meant something slightly different. Let me say what that is\", and then I reflect that back. Okay, so literally you're just going around, you're calling on people to do that, and then you're reflecting back what they say without offering your own opinion. I don't know, Lenny. Tell me how someone doesn't feel heard in that situation.",
+      "zh": "(00:39:57)：\n我会说：\"我听到你说的是，就远程办公的效果、线下办公的效果，或者灵活度而言，各个职能并不是一视同仁的。所以你的意思是，有些职能必须线下，就这样；另一些职能里，同处一间办公室带来的协作要素更重要；还有一些职能远程完全没问题。你是这个意思吗？\"然后对方可以说\"对，我就是这个意思\"，或者\"其实我的意思略有不同，我再说说\"，然后我再把新的表述复述回去。就这么简单，你挨个点名，让人这么说，然后把他们的话复述回去，不加自己的意见。Lenny，我不知道你怎么看，你告诉我，在这种情况下，一个人怎么会觉得自己没被听见？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:40:48):\nYeah. Absolutely. I would feel so good if somebody just clarified and made it clear they know exactly what I'm saying, even if the decision doesn't end up the way I want.",
+      "zh": "Lenny Rachitsky (00:40:48)：\n是的，完全同意。如果有人只是澄清一下，明确让我知道他准确理解了我的意思，哪怕最后的决定不是我想要的样子，我也会感觉非常好。"
+    },
+    {
+      "en": "Annie Duke (00:40:57):\nRight, so that's the thing. And then what actually ends up happening is that the people in the room feel more, the psychological term would be endowed, more endowed to the decision. In other words, they feel like they have ownership over the decision. And whatever the decision is, they generally will see their selves reflected in it because they were heard. And they also will generally understand that nobody, no one really ends up with exactly every single thing that they wanted to see in the decision because they also get to see the true spread of opinions on the team. And what you see in that situation is that there's lots and lots and lots and lots of disagreement, which you don't see if you talk in a group. It narrows the space, right?",
+      "zh": "Annie Duke (00:40:57)：\n对，关键就在这儿。而实际发生的结果是，房间里的人对这个决定更有——心理学的说法是\"被赋予感\"（endowed）——更强的被赋予感。换句话说，他们觉得自己对这个决定有所有权。不管最终决定是什么，他们通常都能在其中看到自己的影子，因为他们被听见了。而且他们通常也会明白，没有人真的能在决定里拿到自己想要的每一项东西，因为他们同时看到了团队里意见的真实分布。你会在这种情形下看到大量大量的分歧——而这些分歧，在一群人一起讨论时是看不到的。群体讨论会把空间收窄，对吧？"
+    },
+    {
+      "en": "(00:41:48):\nSo for example, particularly if you're senior, if you say, \"I think this is going to take three months to launch\" and I was thinking four weeks, you're never going to hear four weeks from me, ever. But if we get those opinions independently, you will actually hear that I think it's going to take four weeks. You may tend to be more right there being more senior, but I may have something interesting to say. You should hear what I have to say. And this also allows me to learn from you, too. But because I haven't heard your opinion first, then I'm not going to conform my opinion to yours. So it actually spreads the surface area of disagreement that you see on the team, which then makes people feel much better about the decision not being exactly what they want because they recognize like, \"Oh, this is actually a hard problem. People really disagree on this stuff.\"",
+      "zh": "(00:41:48)：\n举个例子，尤其当你资历更深的时候，如果你说\"我觉得这个要三个月才能上线\"，而我心里想的是四周，那你永远、永远不会从我嘴里听到\"四周\"这个答案。但如果我们各自独立地给出判断，你就真的会听到我认为只需要四周。你资历更深，可能确实更容易判断对，但我也许有些有意思的看法值得听一听。你应该听听我要说什么。而且这也让我有机会向你学习。因为我没有先听到你的意见，我就不会把自己的看法往你的方向靠。所以这么做实际上是拓宽了你在团队里能看到的分歧面，而这反过来会让人们对\"最终决策不完全符合自己心意\"这件事更释然，因为他们意识到：\"哦，这原来是个真难题，大家在这些问题上确实分歧很大。\""
+    },
+    {
+      "en": "Lenny Rachitsky (00:42:41):\nAmazing. I think this is going to be really helpful to a lot of people. Just to close the thread on this little summary maybe is core advice here is brainstorm separately. So I guess first, there's discover, discuss, decide. To discover ideas completely independently, basically brainstorms. You're a big advocate of brainstorming independently, sitting on your own, thinking through ideas. And then bringing people together to discuss all the things they've come up with and especially where they disagree. And then ideally having one person that makes a decision once she or he has taken all the input.",
+      "zh": "Lenny Rachitsky (00:42:41)：\n太棒了。我觉得这对很多人都会非常有帮助。给这一小段做个收尾总结的话，核心建议就是：分开头脑风暴。我理解首先是 discover、discuss、decide——发现、讨论、决策。发现想法这一步要完全独立地进行，基本上就是头脑风暴。你非常提倡独立头脑风暴：自己一个人坐着，把想法想透。然后再把大家聚到一起，讨论各自想出来的东西，尤其是彼此有分歧的地方。最后，最好由一个人在吸收了所有输入之后做出决定。"
+    },
+    {
+      "en": "Annie Duke (00:43:12):\nYeah, you can have one person. I mean, I work with people where it's like a partnership and there's six people who are going to vote, but they still do it independently. They go to a forum. So I don't know what your vote is. And all six people don't have to agree. I mean, I just think it's really important that once you get above an end of one, you shouldn't necessarily expect the people to agree, which I think is just really important. And this is good for more than just brainstorming. It's for forecasting, any kind of project planning, budgeting. Yeah, I mean, we do this, for example, at First Round, we have a structured forum for evaluating a company in terms of whether you should invest in it because there are facts and then there are the way that you model those facts in. So it's a lot, what are the investor's opinion of the founder and the product and that kind of thing.",
+      "zh": "Annie Duke (00:43:12)：\n对，可以是一个人。我的意思是，我也和一些合伙制的团队合作，那里有六个人要投票，但他们仍然是独立进行的。他们去一个论坛上提交，所以我不知道你投的是什么。而且六个人也不必意见一致。我只是觉得，一旦参与人数超过一个人，你就不该指望大家意见一致——这一点我认为非常重要。而且这套方法不只适用于头脑风暴，还适用于预测、各种项目规划、预算编制。是的，比如我们在 First Round 就这么做：我们有一个结构化的论坛，用来评估一家公司值不值得投资，因为一方面有事实，另一方面还有你把这些事实纳入模型的方式。所以很大一部分是投资人对创始人、对产品这类东西的主观判断。"
+    },
+    {
+      "en": "(00:44:06):\nAnd we just have structure around how we're eliciting those opinions, which is really helpful. The other thing that I'll just add to what you said is that you can actually be in the same room together and still discover information independently. So this will happen on the fly all the time where people are talking and they start talking. Something comes up, like someone suggests some new feature or something like that, and then people start saying, \"Yeah, but that's going to take...\" And you go, \"Stop. Okay, everybody take out a piece of paper.\" So you can still get that same independence on the fly as well as doing it in advance. But yes, that was a very nice summary.",
+      "zh": "(00:44:06)：\n我们对如何征集这些意见有一套结构化的流程，这非常有帮助。另外我想在你说的基础上补充一点：其实大家可以坐在同一个房间里，仍然独立地发现信息。这种情况随时都在临场发生——大家在聊，聊着聊着冒出一件事，比如有人提议加个新功能，然后其他人开始说\"是啊，但那得花……\"这时候你就喊：\"停。好，每个人拿一张纸出来。\"所以你完全可以临场获得同样的独立性，不一定非要提前安排。不过没错，你刚才那个总结非常好。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:44:49):\nIf this is just the one thing people take away from this conversation already, I think that could have a big impact. Speaking of First Round, one, we actually just had Todd Jackson on the podcast talking about-",
+      "zh": "Lenny Rachitsky (00:44:49)：\n如果大家从这次对话里只带走一件事，就带走这个，我觉得都能产生很大的影响。说到 First Round，第一，我们刚请 Todd Jackson 上过播客，聊的是——"
+    },
+    {
+      "en": "Annie Duke (00:44:59):\nLove Todd.",
+      "zh": "Annie Duke (00:44:59)：\n我超爱 Todd。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:44:59):\n... love Todd, talking about product market fit. That episode will have come out before this episode. Also, so I asked Brett Berson, your colleague at First Round, what to ask you.",
+      "zh": "Lenny Rachitsky (00:44:59)：\n……超爱 Todd，聊的是 product market fit（产品市场契合）。那一期会在这一期之前发布。另外，我还问了你在 First Round 的同事 Brett Berson，该问你些什么。"
+    },
+    {
+      "en": "Annie Duke (00:45:00):\nOh, okay.",
+      "zh": "Annie Duke (00:45:00)：\n哦，好啊。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:45:08):\nYeah, yeah. By the way, your title of First Round is amazing, special partner. I've never seen that before.",
+      "zh": "Lenny Rachitsky (00:45:08)：\n嗯嗯。顺便说一句，你在 First Round 的头衔太妙了——special partner（特别合伙人）。我从没见过这种头衔。"
+    },
+    {
+      "en": "Annie Duke (00:45:15):\nI am. It's a title just for me.",
+      "zh": "Annie Duke (00:45:15)：\n我就是。这是专门为我设的头衔。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:45:17):\nOh, my God.",
+      "zh": "Lenny Rachitsky (00:45:17)：\n我的天。"
+    },
+    {
+      "en": "Annie Duke (00:45:17):\nI adore Brett Berson.",
+      "zh": "Annie Duke (00:45:17)：\n我特别喜欢 Brett Berson。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:45:19):\nMe, too.",
+      "zh": "Lenny Rachitsky (00:45:19)：\n我也是。"
+    },
+    {
+      "en": "Annie Duke (00:45:19):\nSo I'm interested, I'm interested in what he said you should ask me.",
+      "zh": "Annie Duke (00:45:19)：\n所以我很好奇，我很想知道他说我该被问什么。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:45:23):\nNothing too spicy, it's along the lines of what you talked about. So you said that you have a very interesting framework for how to think about decision quality in the short term when the outcome is very long term. For example, investing. Also, many decisions we make in business, things you need to decide now that you only find out years from now. Can you talk about your advice there and your insights here?",
+      "zh": "Lenny Rachitsky (00:45:23)：\n没什么太劲爆的，跟你前面讲的内容是一条线上的。你说你有一套很有意思的框架，用来在结果要很久之后才显现的情况下，判断短期内的决策质量。比如投资。商业里很多决策也是这样：现在就得拍板，但要过好几年才知道结果。你能讲讲你在这方面的建议和洞察吗？"
+    },
+    {
+      "en": "Annie Duke (00:45:43):\nOh my gosh, I'm so happy that that's the question that he asked.",
+      "zh": "Annie Duke (00:45:43)：\n天哪，我太高兴他问的是这个问题了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:45:45):\nYep, I see.",
+      "zh": "Lenny Rachitsky (00:45:45)：\n是啊，我明白了。"
+    },
+    {
+      "en": "Annie Duke (00:45:47):\nOkay, so can I give a tiny bit of background to this?",
+      "zh": "Annie Duke (00:45:47)：\n好，那我能先交代一点背景吗？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:45:49):\nAbsolutely.",
+      "zh": "Lenny Rachitsky (00:45:49)：\n当然。"
+    },
+    {
+      "en": "Annie Duke (00:45:50):\nSo prior to talking to First Round, I have another client too who, they're amazing, Renegade Partners at Roseanne Wincek and Renata Quintini. They're incredible. Before finally hooking up with them, and they work at different stages, First Round is C, obviously. Renegade is more like A B, tiny bit of dabble in C. But before running into them, I talked to quite a few venture firms who are interested in talking to me post-Thinking in Bets having come out, so this would be 2018. And there was a theme, there was a theme across them all. The first one was, well, the kind of decision-making you're talking about we don't need to do because we just know a good founder when we see one. So that is a sentence that came out of many people's mouths. And as I just said to you, okay, I have no doubt, but don't you want [inaudible 00:46:52] make that explicit?",
+      "zh": "Annie Duke (00:45:50)：\n在和 First Round 接触之前，我还有另一家客户，他们也非常棒——Renegade Partners 的 Roseanne Wincek 和 Renata Quintini。他们了不起。在最终和他们合作之前——他们做的阶段不一样，First Round 显然是 C 轮，Renegade 更偏 A、B 轮，也稍微沾一点 C 轮——但在遇到他们之前，我和相当多家风投机构聊过，他们在《Thinking in Bets》出版之后有兴趣找我聊，那大概是 2018 年。这些对话里有一个共同的主题，家家如此。第一条是：\"你说的那种决策方式我们不需要，因为我们一眼就能看出谁是好创始人。\"这句话从很多人嘴里说出来过。而我当时的回应就是刚才跟你说的那样：好吧，我毫不怀疑，但你难道不想[听不清 00:46:52]把它显性化吗？"
+    },
+    {
+      "en": "(00:46:53):\nThere's all sorts of great things that come from making it explicit, not just in terms of the increase in decision quality in the moment, but it actually allows you to close feedback loops much better. So that was one thing that I found quite surprising. But the one that I really found very interesting was being told, \"Well, what you're talking about doesn't apply because our feedback loops are a decade.\" And in poker, you got an answer right away. You won or lost the hand right away. So the way that you're thinking about decision-making doesn't really apply, until I met First Round and then Renegade where they actually heard what I had to say because I gave the same answer to everybody. So we'll just put aside that wouldn't you want to make that explicit. The first thing that I would say is, oh, poker is much noisier than you think because when I win a hand, I have no idea why.",
+      "zh": "(00:46:53)：\n把它显性化会带来各种各样的好处，不只是当下决策质量的提升，它还让你能把反馈闭环收得好得多。这是让我相当意外的一点。但真正让我觉得特别有意思的，是有人对我说：\"你说的这些不适用，因为我们的反馈周期是十年。而打扑克你马上就有答案，一手牌立刻见输赢。所以你思考决策的那套方式并不适用。\"直到我遇到 First Round，然后是 Renegade，他们才真的听进去了我要说的话——因为我对所有人给的都是同一个回答。先撇开\"你难道不想把它显性化吗\"这一条不谈，我首先会说：哦，扑克比你以为的要嘈杂得多，因为我赢下一手牌时，根本不知道为什么赢。"
+    },
+    {
+      "en": "(00:47:50):\nSo I do actually have to wait a long time because I have to play many, many, many hands before I actually know, do I actually have an edge? Because I actually don't know very much. On one hand, for one thing, I almost never see my opponent's card, so I'm left in a dust of uncertainty. But separately from that, the main thing that I said was, how could you possibly think that the feedback loop is 10 years? And this is what I think really caught First Round's eye because when I was talking to Josh Kopelman about it, he said, \"Well, what do you mean? We don't get an exit for 10 years.\" And I said, \"Oh, I'm sorry, do you invest? And then you go to sleep like Rip Van Winkle? And then you wake up 10 years later and you go, 'Hey, how'd that go?' Or are there all sorts of things that happen in between?\" The simplest thing, the simplest thing is does it fund at Series A?",
+      "zh": "(00:47:50)：\n所以我其实也得等很久，因为我必须打上很多很多很多手牌，才能真正知道自己到底有没有优势。因为我知道的其实非常少。就拿一手牌来说，我几乎从来看不到对手的底牌，所以我被留在一片不确定性的迷雾里。但除此之外，我最主要说的是：你怎么会觉得反馈周期是十年呢？我想正是这一点真正吸引了 First Round 的注意。我跟 Josh Kopelman 聊这个的时候，他说：\"什么意思？我们要十年才有退出啊。\"我说：\"哦，抱歉，你们是投完钱就像瑞普·凡·温克尔（Rip Van Winkle）那样睡过去，十年后醒来问一句'嘿，后来怎么样了？'还是说这中间会发生各种各样的事情？\"最简单的一件事，最简单的就是：它能不能拿到 A 轮融资？"
+    },
+    {
+      "en": "(00:48:46):\nAnd the little pushback that I would get there is, but we're not investing for Series A. And I say, \"Well, I know that\", but have you ever had a company that exited for more than a billion dollars that did not fund at Series A? And the answer is no. And I'm like, okay. So it sounds like that's necessary. Might not be sufficient, but it's necessary. And it's certainly a signal that is actually more highly correlated with exiting out well than the investment at C. And then, oh, right, you have series B. And that's separate from all the other things that you can look at, like what you talked to Todd Jackson about. Is it achieving product market fit? We know that eventually for it to be successful, it's going to have to achieve product market fit, right? So you can look at what's happening with that, just general things about traction, what's happening with net new ARR, ability to retain top talent churn.",
+      "zh": "(00:48:46)：\n这里我会遇到一点小小的反驳：\"可我们投资不是为了 A 轮啊。\"我说：\"这我知道，但你有没有见过哪家公司，没拿到 A 轮融资，最后却以超过十亿美元的价格退出？\"答案是没有。于是我说，好吧，听起来这是个必要条件。可能不充分，但它是必要的。而且它显然是一个信号，与\"成功退出\"的相关性比\"C 轮时的投资决策\"更高。然后，哦对，还有 B 轮。这些都还没算上其他你可以观察的东西，比如你跟 Todd Jackson 聊过的：它有没有做到 product market fit？我们知道，一家公司最终要成功，就必须实现产品市场契合，对吧？所以你可以观察这方面的进展，还有一些关于增长势头的常规指标：净新增 ARR 的情况、留住顶尖人才的能力、流失率。"
+    },
+    {
+      "en": "(00:49:55):\nI mean, there's so many different things that you can look at, all of which are things that you know must happen in order for the big thing to happen. Okay, so what that means is that this is the big, I'm going to make a bold statement here. There is no such thing as a long feedback loop. You can make a decision about how long the feedback loop is. That is your choice to live in a long feedback loop, and you can choose to shorten the feedback loop. And the way you choose to shorten the feedback loop is to say, what are the things that are necessary but not sufficient? That's one thing, for getting a good exit, or what are the things that are correlated with the outcome that I eventually desire? And what that means is that when you're at the decision point, right? Like in First Round's case, I'm going to invest in a company.",
+      "zh": "(00:49:55)：\n我是说，你能看的东西太多了，而这些全都是你知道\"必须先发生、大结果才可能发生\"的事。好，这意味着——我要在这儿放一句大胆的话：**根本不存在什么长反馈回路。** 反馈回路有多长，是你自己决定的。选择活在一条长反馈回路里，是你的选择；你同样可以选择把它缩短。而缩短的办法就是问自己：哪些是必要但不充分的条件？这是一类——为了拿到一个好的退出，哪些条件是必要的？或者换个问法：哪些事情与我最终想要的结果相关？这意味着，当你站在决策点上的时候——比如 First Round 的情形，我要投一家公司。"
+    },
+    {
+      "en": "(00:50:51):\nWhat you have to understand is that you are making a prediction about how the world is going to unfold, how the future is going to unfold. And those things that you're predicting. You can track, and you can track them back to the decision and you can do it pretty darn fast, mind you. I mean, think about being in 2021. There were companies that were raising in A six months after seed. Today, it's a little more 16 months-ish. But even so, let's just say that that was the only thing that you decided to do. I'm going to forecast the probability that this company's going to fund at Series A. And then obviously, those companies start to fund or not fund at Series A and you're finding that out in 16 months. Here's my question for you, Lenny. Is 16 months shorter than 10 years?",
+      "zh": "(00:50:51)：\n你必须明白，你其实是在对世界将如何展开、未来将如何展开做一个预测。而你预测的那些事情，是可以追踪的，可以一路追溯回当初那个决策，而且速度快得惊人。想想 2021 年，有些公司在种子轮之后六个月就融 A 轮了。今天大概是十六个月左右。但即便如此，假设你就只决定做这一件事：我要预测这家公司能融到 A 轮的概率。那么显然，这些公司后来要么融到了 A 轮，要么没融到，而你在十六个月后就知道结果了。Lenny，我问你一个问题：十六个月，比十年短吗？"
+    },
+    {
+      "en": "(00:51:38):\nSo it's probably why he said to ask me that question because I just really do. I mean, I have a very strong opinion about this. The feedback loop is as long as you choose it to be. And if I take that back to some of the things that I heard early on when I was talking to people, what I would say is that I think that there is a certain amount of psychological safety in allowing the feedback loop to stay long because really of two main factors. One is that, look, if I was early into Uber and now I'm a celebrity investor or something, I don't really want to know if I'm good or not. Do I? Right? I don't really want the world to know that. I mean, if I'm good, that's great. But it feels like they already believe that I'm good because I happen to be early into Uber.",
+      "zh": "(00:51:38)：\n所以他大概就是因为这个才让我来问你这个问题吧，因为我确实——我对这件事的看法非常强烈。反馈回路有多长，取决于你选择让它有多长。如果把这一点带回我早期跟人聊时听到的一些说法，我会说：让反馈回路一直保持很长，其实能带来某种心理安全感，主要来自两个因素。第一，你看，如果我很早就投了 Uber，现在成了什么明星投资人，我其实并不想知道自己到底行不行。我想吗？对吧？我并不想让全世界知道这件事。我是说，如果我确实厉害，那当然好。但感觉上，大家已经认定我厉害了，就因为我碰巧很早投了 Uber。"
+    },
+    {
+      "en": "(00:52:47):\nSo since people already think I'm good, I'm just losing to that decision, psychologically speaking. Not investment quality speaking, but psychologically speaking. Okay, so here's the problem though. Why was I early into Uber? Did I have an insight into a real pain point in a developing market, blah, blah, blah? Or did my buddy start Uber and I was like, \"Sure, I'll give you some money?\" Right? I mean, obviously, I'm talking about the extremes here, but we don't actually know what the decision quality was, right? All we know is that you had a good result and given that you had a good result and people think very highly of you, what are you going to gain? Right? So it's so nice to just let that feedback loop sit there and allow people to have the opinion of you. That is really nice, feels good, right? And not actually find out the answer because why would I want to?",
+      "zh": "(00:52:47)：\n既然大家已经觉得我厉害，那么去查清楚这件事，从心理上说我就是净亏——不是从投资质量的角度说，是从心理的角度说。好，可问题在这儿：我为什么很早就投了 Uber？是因为我洞察到了一个新兴市场里真实的痛点，等等等等？还是因为我哥们儿创办了 Uber，我就说\"行啊，我给你点钱\"？对吧？我说的当然是极端情况，但我们其实并不知道当时的决策质量如何，对吧？我们只知道你拿到了一个好结果。而既然你结果不错、大家又对你评价这么高，你还能得到什么呢？对吧？所以就让那条反馈回路一直挂在那儿，让别人保持对你的那种看法，多舒服啊。真的很舒服，感觉很好，对吧？根本不去把答案弄清楚——我干嘛要弄清楚呢？"
+    },
+    {
+      "en": "(00:53:51):\nUnless you're really super focused on decision quality, then you would want to do that. So that's part of the psychological safety. And what that goes to is, the real core of it is that it's very, very difficult for human beings to deal with feeling wrong in the moment, even if it helps them in the long run. It's just hard. And the tighter the feedback loop, the more that you risk finding out you are wrong in the short run. Now that helps you to learn and improve your decision-making if you're focused on it and you're good at it, right? That's going to help you. And then in the long run, you're actually going to do better. But human beings are notoriously good at trading off the long run just to feel good in the short run. That's why we're all eating chocolate and cupcakes and stuff that we know is bad for us because it feels good.",
+      "zh": "(00:53:51)：\n除非你真的极度在意决策质量，那你才会想去弄清楚。这是心理安全感的一部分。而它的核心在于：对人类来说，在当下承受\"我错了\"的感觉，是非常非常难的，哪怕这对长远有好处。就是很难。反馈回路越紧，你在短期内发现自己错了的风险就越大。当然，如果你专注于此、也擅长于此，这会帮你学习、改进决策，对吧？这对你有好处。然后从长远看，你实际上会做得更好。但人类有个出了名的本事：为了短期感觉良好，宁可牺牲长期。这就是为什么我们都在吃巧克力、纸杯蛋糕这类明知对自己不好的东西——因为吃着爽。"
+    },
+    {
+      "en": "(00:54:45):\nAnd so much of our decision-making is trying to advance this positive self-narrative and the idea that yeah, we're going to have a more positive narrative ourselves in five years if we do some stuff. Most of us are like, \"No, I don't really want to make that trade. I'd rather just feel good now\", and I can use the fact that we are living in power law, under the influence of power law. I can use that to just confirm a lot of things that I wish to believe that are true of me. And if you take that away from me and you take the uncertainty away from me, it's going to be really hard. And I will tell you that's what I love about both Renegade and First Round is that they're just like, I want to know. It would be such a horror for me to think that I was making good decisions when I actually wasn't. And that's what really matters to me and I think that it's just so special.",
+      "zh": "(00:54:45)：\n我们的决策，很大一部分都是在推进一套关于自己的正面叙事。至于\"是的，如果我现在做某些事，五年后我对自己的叙事会更正面\"这种想法，我们大多数人的反应是：\"算了，我不想做这笔交易，我宁愿现在就感觉良好。\"而且我可以利用我们身处幂律（power law）之下、受幂律支配这个事实，用它来印证一大堆我希望是真的、关于我自己的判断。如果你把这个从我手里拿走，把不确定性从我手里拿走，那会非常难受。我要说的是，这正是我喜欢 Renegade 和 First Round 的地方：他们的态度就是\"我想知道\"。对我来说，最可怕的事莫过于自以为在做好的决策，实际上却不是。这才是我真正在意的，我觉得这特别难得。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:55:47):\nHearing all this makes me want to be an LP in First Round. Not that they would let me in there, but just knowing that you're in there futzing with everything and the way they're thinking is really inspiring. I'm curious if you could share an example of anything that they tweaked as a result of this analysis that you did and how they evaluate.",
+      "zh": "Lenny Rachitsky (00:55:47)：\n听完这些，我都想去 First Round 当 LP 了。倒不是说他们会让我进去，但光是知道你在里面把各种东西捣鼓来捣鼓去、知道他们思考问题的方式，就很让人受启发。我很好奇，你能不能举个例子，说说他们基于你做的这套分析，具体调整了什么，以及他们现在是怎么评估的。"
+    },
+    {
+      "en": "Annie Duke (00:56:05):\nWell, first of all, let me just say they didn't really record a lot about their decisions when I first came in. They voted and they had a record of the vote so they knew who said yes and who said no, but they didn't have a lot of other information. So the first thing that happened was just that. Okay, what do we really think is the way that you would model whether you should invest or not invest in? Very broadly, you would say you're reading the market, the team, the founder, the product broadly. We're going to make sure that those opinions aren't just like it's good or it's bad, but it's on a scale of one to seven so that we can actually get some precision and some spread among the partners in terms of, say, strength of market. We're going to make sure that we have shared definitions of those things, which you'd be surprised people don't.",
+      "zh": "Annie Duke (00:56:05)：\n首先我得说，我刚进去的时候，他们其实并没有记录太多关于决策的信息。他们会投票，也有投票记录，所以知道谁投了赞成、谁投了反对，但除此之外信息很少。所以第一件发生的事就是这个：好，我们到底认为该用什么方式来建模，判断该不该投一家公司？很宽泛地说，你会看市场、团队、创始人、产品。我们要确保这些意见不只是\"好\"或\"不好\"，而是打在一到七分的量表上，这样我们才能真正获得一些精度，也能看出合伙人之间的分歧度，比如在\"市场强度\"这一项上。我们还要确保大家对这些概念有共享的定义——你会惊讶地发现，人们通常并没有。"
+    },
+    {
+      "en": "(00:57:00):\nSo when I am thinking about market and market quality, I might be thinking about something very different than you. So we want to make sure that we have a shared definition of that, and that's reflected in something that we would call mediating judgments, which are judgments that you make related to market prior to actually judging what you think of the market in general. So you could think of something like competitive landscape, so you would judge that. So that turns into what these mediating judgments are, which is basically an implied definition.",
+      "zh": "(00:57:00)：\n所以当我在思考市场和市场质量时，我想的可能跟你想的完全是两回事。我们要确保对此有一个共享定义，而这体现在我们称之为\"中介判断\"（mediating judgments）的东西上——也就是在你真正对\"市场整体怎么样\"下判断之前，先就市场做出的那些相关判断。比如竞争格局，你可以先给它打分。这就构成了这些中介判断，它们本质上是一套隐含的定义。"
+    },
+    {
+      "en": "(00:57:30):\nSo you create that, and then you also think about what are the forecasts that are important. One thing that you already know is you're going to forecast the probability the company funds at Series A. So that was a huge change, just a very different way of making decisions. What we've been able to do with that now because I've been there for five years is we now can actually look, say the partnership as a whole, and look at these ratings that they're making of the component pieces of parts of how they're modeling, like what makes a good investment, these forecasts that they're making.",
+      "zh": "(00:57:30)：\n你把这套东西建起来，然后还要想：哪些预测是重要的？有一件你已经知道的事：你要预测这家公司融到 A 轮的概率。这本身就是个巨大的改变，一种截然不同的决策方式。而我在那儿已经待了五年，所以我们现在能做的事是：可以回过头去看整个合伙人团队，看他们对建模各个组成部分给出的评分——比如\"什么才算一笔好投资\"这套模型里的各个部件——以及他们做出的那些预测。"
+    },
+    {
+      "en": "(00:58:03):\nAnd we actually know how these companies have now unfolded. So in the simplest sense, we know whether hundreds of companies have funded at Series A or not. And now, we can actually look and say, how good are the partners at actually forecasting this thing? Right? Are they random? Are they better than random? And we actually know that and we can feed that back to them so that they can understand their own accuracy around these pieces of the decision because the fact is that whatever a seed investor says to you, whether that company is going to fund at Series A is part of their decision. It's included in the decision. So they're making that forecast whether they make the forecast explicitly or not. So what we're saying over at First Round is let's make it explicit because you're doing it implicitly anyway, and then we can actually start to look at your accuracy.",
+      "zh": "(00:58:03)：\n而我们现在也确实知道这些公司后来发展成了什么样。最简单的例子：我们知道几百家公司里，哪些融到了 A 轮，哪些没有。于是我们就能真正去看：这些合伙人在预测这件事上到底有多准？对吧？他们是瞎猜的水平？还是比瞎猜强？我们是真的知道答案的，而且可以把结果反馈给他们，让他们了解自己在决策的这些环节上准确率如何。因为事实是，不管一个种子轮投资人怎么跟你说，\"这家公司能不能融到 A 轮\"都是他决策的一部分，它本来就包含在这个决策里。所以无论他有没有明确做出这个预测，他都在做这个预测。我们在 First Round 的主张就是：那就把它显性化吧，反正你隐性地也在做，这样一来，我们就能真正开始考察你的准确率了。"
+    },
+    {
+      "en": "(00:58:58):\nWe can now feed that back to you and let you know how accurate you are, which will then help you to become more accurate, right? We can also look, because we know in any given vintage what are the best companies or what are the worst companies. Remember, we're having people do these ratings on a scale of one to seven of say the quality of the market, and we can look across the partnership and say, \"Look, Lenny, when you think the market is great, how does that map onto how well the company is doing in the future? When you say the market is terrible, how well does that map onto how that company is doing, how that company ends up doing in the future?\" And I can come to you and I can say, \"Oh, Lenny, by the way, your judgments about market are amazing.\"",
+      "zh": "(00:58:58)：\n这样我们就能把结果反馈给你，让你知道自己的判断有多准，而这反过来又会帮你变得更准，对吧？我们还可以做另一件事：我们知道每一批投资（vintage）里哪些公司表现最好、哪些最差。别忘了，我们让合伙人用一到七分给各项打分，比如市场质量。然后我们可以横向比较整个合伙人团队，说：\"Lenny，你看，当你认为市场很好的时候，这和公司后来的实际表现对得上吗？当你说市场很糟的时候，这又和公司最终的表现对得上吗？\"然后我可以来找你说：\"哦对了 Lenny，你对市场的判断真是准得惊人。\""
+    },
+    {
+      "en": "(00:59:47):\nYou know a good market when you see one and it's really mapping on in a great way onto how that company unfolds, but you're not so great with founder, or maybe you're great across the board, or maybe you're not. So we can now start to give people, we can give the partners insight into their own decision-making, not only to allow them to improve the decision-making, but also to allow them to understand not to over index on certain things that maybe aren't as predictive as an example for them. We also can change the rubric based on the evidence now.",
+      "zh": "(00:59:47)：\n你一眼就能认出好市场，而且这个判断和公司后来的发展高度吻合；但你在看创始人这件事上就没那么厉害了——也可能你样样都强，也可能并非如此。所以我们现在可以开始给合伙人提供关于他们自身决策的洞察，不只是帮他们改进决策，也让他们明白：别在某些对自己而言其实没那么有预测力的因素上过度加码。我们还可以根据这些证据来修改评分标准。"
+    },
+    {
+      "en": "(01:00:22):\nSo the first version of the rubric is always taking the intuitions of the partners and making those explicit, but then we can start to loop those back together and understand, well, maybe this thing that the partners thought was important actually isn't predictive across any partner. For example, we can start to develop the rubric based on the data. These were all things that weren't possible because prior to that, if I had come in and said, \"Well, let's look at decision quality\", how would I do that? I mean, I have no idea why people were... I just know whether they said yes or no. And so it's very difficult to them to start to do some really serious refining of the decisions if I don't have that information.",
+      "zh": "(01:00:22)：\n所以第一版评分标准，永远是把合伙人的直觉提取出来、写成明文；但接下来我们就能把这些信息串起来看，发现\"嗯，也许合伙人觉得重要的这一项，其实在所有合伙人身上都没有预测力\"。举个例子，我们可以开始基于数据来打磨这套标准。这些在以前都是做不到的。因为在此之前，如果我进来说\"我们来看看决策质量吧\"，我该怎么做？我根本不知道大家为什么……我只知道他们说了投还是不投。没有这些信息，就很难帮他们对决策做真正严肃的打磨。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:01:08):\nI desperately want to know which partner it makes the best decisions. I know you're not going to share them.",
+      "zh": "Lenny Rachitsky (01:01:08)：\n我特别想知道到底是哪位合伙人的决策做得最好。我知道你不会告诉我。"
+    },
+    {
+      "en": "Annie Duke (01:01:13):\nNo, I'm not going to. The partnership as a whole is excellent as we know. And this is what I will tell you is that all partners have strengths and all partners have weaknesses, and they're not perfectly overlapping, which is wonderful, right? I mean, that's one of the things. It's like what's really wonderful, and I think it shows the power of why would you have more than one person having input into a decision, is some people are very strong on rating a particular aspect of market, or some people are very strong on rating a particular aspect of the founder. There's overlap and then there's things where Todd is uniquely great at something, or Josh is uniquely great at something, or Bill is uniquely great at something. So that's a wonderful thing about it is that everybody has strengths and everybody has weaknesses and they're not perfectly overlapping. So this is where you can see getting that spread of opinions and really understanding, breaking that decision down into its component parts really shows you the value of diverse opinions as input into a decision.",
+      "zh": "Annie Duke (01:01:13)：\n对，我不会说。我们已经知道，整个合伙人团队非常出色。我能告诉你的是：每位合伙人都有强项，也都有弱项，而且这些强弱项并不完全重叠——这恰恰是好事，对吧？我是说，这正是最妙的地方之一。我觉得它说明了为什么一个决策应该让不止一个人参与进来：有人在评估市场的某个特定维度上特别强，有人在评估创始人的某个特定维度上特别强。有重叠的部分，也有一些是 Todd 独擅其长的，或者 Josh 独擅其长的，或者 Bill 独擅其长的。所以美妙之处就在于：每个人都有强项，每个人都有弱项，而它们并不完全重叠。也正是在这里你能看到，汇集不同意见、把一个决策拆解成各个组成部分，真正体现出了多元视角作为决策输入的价值。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:02:21):\nI could talk about this thread forever. Maybe let me just ask one more question just because I'm super curious. Is there anything surprising that stands out, that came out of this analysis so far? Just like, oh wow, maybe market isn't as important as we thought or this person is amazing at-",
+      "zh": "Lenny Rachitsky (01:02:21)：\n这个话题我能聊上一整天。不过让我再问最后一个问题，因为我实在太好奇了：到目前为止，这项分析有没有跑出什么让人意外的结论？比如\"哇，也许市场没我们想的那么重要\"，或者\"某个人在某方面简直神了\"——"
+    },
+    {
+      "en": "Annie Duke (01:02:34):\nYes. So I think just generally speaking, when you're creating the initial decision rubric, there are things that people are really pounding the table about that they think is especially important in making a decision. And one of the things that we found is that sometimes their intuition was absolutely right. The thing that they were pounding the table about is incredibly predictive, not just for them but other partners. But sometimes it's not at all predictive, and these are equal table-pounding situations. So let's say you're pounding the table about something, sometimes the thing you're pounding at the table about is predictive for you and for all the other partners that it's actually quite predictive about how the company does. But sometimes when you're really pounding the table about something, it's not just that it's not predictive for the other partners, it's not predictive for you.",
+      "zh": "Annie Duke (01:02:34)：\n有。我觉得总体来说是这样：在制定最初那版决策评分标准时，总有一些因素是大家拍着桌子强调、认为在做决策时格外重要的。我们发现的一件事是：有时候他们的直觉完全正确，他们拍桌子坚持的那一项确实极具预测力——不只对他们自己，对其他合伙人也一样。但有时候它完全没有预测力，而这两种情况下，大家拍桌子的力度是一样的。也就是说，你为某件事拍桌子，有时这件事对你、对所有其他合伙人都有预测力，确实很能说明公司后来会怎么样。但有时候你为某件事使劲拍桌子，结果不只是它对别的合伙人没有预测力——它对你自己也没有预测力。"
+    },
+    {
+      "en": "(01:03:33):\nAnd I think that what's really important to understand about this, and this is why it's so incredibly necessary in improving decision quality to take what's implicit and make it explicit, is that our intuition is sometimes right and sometimes wrong. It's not that intuition is crap and your intuition is just completely wrong, I mean obviously, that can't be true. We would die, right? So your intuition is sometimes right, but it's also sometimes wrong. And if you don't make it explicit, then you don't get to find out when it's wrong.",
+      "zh": "(01:03:33)：\n我觉得这里真正需要理解的一点——也正是为什么\"把隐性的东西显性化\"对提升决策质量如此不可或缺——在于：我们的直觉有时对，有时错。并不是说直觉一无是处、你的直觉完全错误，显然不可能那样，否则我们早就没命了，对吧？所以你的直觉有时是对的，但有时也是错的。而如果你不把它写下来、变成明文，你就永远发现不了它什么时候错了。"
+    },
+    {
+      "en": "(01:04:07):\nYou don't get to find out when it's off base, and that's a disaster. So that's the thing that I think is really interesting is that you have equal vehement and confidence that this particular factor is really important. And sometimes it is and sometimes it isn't. And it's so surprising because we're talking about people who are true experts who are great, and I think that we all just have intuition about intuition, right? You just intuit that if they're so amazing, clearly their intuition about what's important would have to be good, but not necessarily. That's the thing, not necessarily. Yeah, I think that was probably the most exciting thing.",
+      "zh": "(01:04:07)：\n你发现不了它什么时候跑偏了，这才是灾难。所以我觉得最有意思的地方在于：你对某个因素特别重要这件事，抱着同样强烈的态度和同样的自信，可有时它确实重要，有时并不。这很让人意外，因为我们讨论的这些人都是真正的专家，都很厉害。我想我们对\"直觉\"本身也有一种直觉，对吧？你会本能地觉得：既然他们这么厉害，那他们关于\"什么重要\"的直觉肯定也很准——但未必。关键就在这儿：未必。是的，我觉得这大概是最令人兴奋的一点。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:04:56):\nKeeping it mysterious, but I still appreciate you sharing.",
+      "zh": "Lenny Rachitsky (01:04:56)：\n保持神秘感，不过还是谢谢你愿意分享。"
+    },
+    {
+      "en": "Annie Duke (01:04:59):\nWell, I have to keep it mysterious.",
+      "zh": "Annie Duke (01:04:59)：\n唉，我必须保持神秘。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:05:02):\nYes, I understand.",
+      "zh": "Lenny Rachitsky (01:05:02)：\n是的，我理解。"
+    },
+    {
+      "en": "Annie Duke (01:05:03):\nI can't give away the trade secrets.",
+      "zh": "Annie Duke (01:05:03)：\n商业机密不能外泄。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:05:06):\nI wanted to touch on a different framework that I've heard a lot of companies actually using, and something that comes up in product a lot is this idea of pre-mortems, which is essentially think ahead of time what might go wrong. Can you talk about this? Because I think that it's something that's easy to implement, really powerful, and a lot of people are actually doing this.",
+      "zh": "Lenny Rachitsky (01:05:06)：\n我想聊另一个框架，我听说很多公司真的在用，在产品领域也经常被提到，就是\"事前验尸\"（pre-mortem）——本质上就是提前想想哪些地方可能出问题。你能讲讲这个吗？因为我觉得它容易落地、威力很大，而且确实有不少人在实践。"
+    },
+    {
+      "en": "Annie Duke (01:05:25):\nYes, okay. So a pre-mortem is great, but only if you attach a pre-commitment with it. So I just want to be super clear about that. What you find with pre-mortems, this actually work. I actually did this work with Maurice Schweitzer and Linnea Gandhi, who are both at Penn. Then when you have people do pre-mortems, it generally doesn't actually change their plan very much or it changed their behavior. So I think that we have the feeling that if you do a pre-mortem and you think what are the ways that things might go wrong, that that's going to change your plan, but probably not unless you're specifically using it for that purpose and you say, \"Okay, we're going to do this, but let's think about how we might change our plan in light of this information.\" But I think what's actually more important than that is what a pre-mortem allows you to do is to set up kill criteria.",
+      "zh": "Annie Duke (01:05:25)：\n好，可以。事前验尸是个好方法，但前提是你得给它配上一个\"预先承诺\"（pre-commitment）。这一点我想说得非常清楚。关于事前验尸，你会发现——它确实有效。我和 Maurice Schweitzer、Linnea Gandhi 一起做过这项研究，他们两位都在宾大。当人们做事前验尸时，通常并不会真的改变多少计划，也不太会改变行为。所以我们会有种感觉：只要做了事前验尸，想清楚了事情可能出哪些问题，计划就会随之调整——但多半不会，除非你明确就是为此而做，并且说：\"好，我们要做这件事，但让我们根据这些信息想想计划该怎么改。\"不过我觉得比这更重要的一点是：事前验尸真正让你能做的，是设定\"终止条件\"（kill criteria）。"
+    },
+    {
+      "en": "(01:06:18):\nSo kill criteria are just a set of signals that you might see that would tell you that it's time to pivot or stop because once we actually launch something, we're very, very slow to decide to quit. I'm sure that everybody has felt that way before. Things go on way too long, even like they're over budget and you've blown the timeline. And when you finally shut it down, you realize you should have done it a lot earlier. And this is true across the board because of a variety of biases. The most well-known, and probably the biggest influence is something called sunk cost, which is that feeling, but then I'll have wasted all the time and effort that I've put into this already. So it's taking into account what you've put in in the past and deciding whether to continue on in the future. So what we want to do is actually just get better at that thing. So understanding that when you've gotten to the pre-mortem process, you probably are going to launch it, like it's probably going to be the case.",
+      "zh": "(01:06:18)：\n所谓终止条件，就是一组你可能会观察到的信号，它们会告诉你：该转向了，或者该停了。因为一旦真的把某件事推上线，我们在决定放弃这件事上就会非常非常迟钝。我相信每个人都有过这种感受：事情拖得太久，明明已经超预算、时间线也早就崩了。等你终于把它砍掉，才意识到早该动手。这在各种场景下都成立，原因是一系列认知偏差。其中最广为人知、影响大概也最大的，叫\"沉没成本\"（sunk cost），就是那种感觉：\"可这样一来，我之前投入的所有时间和精力不就白费了吗？\"也就是把过去的投入算进来，据此决定未来要不要继续。所以我们想做的，就是把这件事做得更好。要明白：当你走到事前验尸这一步时，你多半还是会把它推上线——大概率就是如此。"
+    },
+    {
+      "en": "(01:07:22):\nUse the pre-mortem to set up kill criteria. So I'll give you an example from a sales team that I worked with. Basically, I sent them out a prompt, all the IC is a prompt that was, imagine that you got a lead through an RFP or RFI and you worked on it for six months. And now, it's six months later and the deal is dead. Looking back, you realized they were early signals that that was going to be the case, what were they. So this is a pre-mortem. What are the things that you saw that would tell you that this was going to go south? And they came up with all sorts of ideas. Notice this doesn't mean they're not going to start off pursuing the lead, right? But they saw, they came up with all sorts of signals. So I'll just give you three of them.",
+      "zh": "(01:07:22):\n用事前验尸来设定终止标准。我举一个我合作过的销售团队的例子。基本上，我给他们发了一道题——所有的 IC（独立贡献者）都收到了同一道题：假设你通过 RFP 或 RFI（招标书／信息征询书）拿到一条线索，跟进了六个月。现在六个月过去了，这单死了。回头看，你意识到其实早就有一些信号预示了这个结果，那些信号是什么？这就是事前验尸。有哪些迹象会让你看出这事要黄？他们想出了各种各样的点子。注意，这并不意味着他们一开始就不去追这条线索，对吧？但他们确实列出了一大堆信号。我就挑三个说说。"
+    },
+    {
+      "en": "(01:08:12):\nThe RFP RFI was clearly written with a competitor in mind, so they felt that was a very bad signal that was probably going to go badly. Another one was the customer didn't want to demo, they only wanted to talk about price. Obviously, that's quite bad. And another one was after the first few meetings, they couldn't get a decision maker in the room, right? So it was a much longer list than this, but those are three. So for each of those, that now becomes a kill criteria if I see this thing and now you attach an action with it. So in the case of price, they actually just said, \"We should kill it.\" If they literally don't want to demo and they're only asking about price, they're just trying to beat up somebody else on price like we're a box-checking exercise. So there, they just said, \"We're going to kill it. We're not going to pursue the deal anymore.\"",
+      "zh": "(01:08:12):\n第一，那份 RFP／RFI 明显是照着某个竞争对手写的，他们觉得这是个很糟糕的信号，说明这单大概率不会顺利。第二，客户不想看演示，只想谈价格。显然，这也相当糟。第三，头几次会议之后，他们始终没法把决策者请进会议室。实际清单比这长得多，这只是其中三个。于是每一条都变成了一个终止标准：一旦我看到这个情况——然后你再给它配上一个动作。就拿只谈价格那条来说，他们直接说：\"我们应该终止。\"如果对方压根不想看演示、只问价格，那他们只是想拿我们去压别人的价，我们不过是走个流程、凑个数而已。所以在这条上，他们就说：\"我们要终止，不再追这单了。\""
+    },
+    {
+      "en": "(01:08:59):\nSo this is great because salespeople will pursue deals forever and leadership is like, \"Well, why did you stop pursuing that deal?\" And they get in trouble for it. So this is going to help with that problem, right? In the case of the RFP RFI was written with a competitor in mind, they have an action associated with that as well, which is ask them directly if they're working with a competitor and how far down the road they are, depending on the answer you would kill or pursue. In the case of we couldn't get a decision maker in the room, offer up executive alignment at the next meeting. And if they say sure, great. And if they say no, kill.",
+      "zh": "(01:08:59):\n这一点特别好，因为销售人员会没完没了地追一单，而管理层会问：\"你怎么不追那单了？\"他们还因此挨批。所以这套做法能解决这个问题，对吧？至于 RFP／RFI 是照着竞争对手写的那条，他们也配了一个动作：直接问对方是不是在跟某个竞争对手合作、进展到哪一步了，然后根据回答决定终止还是继续。至于请不到决策者那条，就在下次会议上提议安排双方高管对齐。对方说好，那很好；对方说不，那就终止。"
+    },
+    {
+      "en": "(01:09:35):\nSo that's actually what I feel is the best use of a pre-mortem is to say, I'm going to try to figure out what those signals are along the way that things are going badly. And now instead of just hoping that when I see those signals, I actually act rationally, which is a hope that it will not come true. That's why there's many people who climb Everest in the middle of a blizzard, even though they shouldn't be doing that. Use the pre-mortem to now create structure around those signals that you've spotted and commit to actions that you're going to take if you see those signals. And I think that's the best use of a pre-mortem.",
+      "zh": "(01:09:35):\n所以我觉得，事前验尸最好的用法就是：我要提前弄清楚，一路上哪些信号意味着事情正在变糟。然后，与其只是指望自己看到这些信号时能理性行动——这种指望基本不会成真，这也正是为什么会有那么多人明知不该上，却还在暴风雪里攀登珠峰——不如用事前验尸，围绕你识别出的这些信号建立起结构，并事先承诺：一旦看到这些信号，我就采取某个行动。我认为这才是事前验尸最好的用法。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:10:15):\nThat's really helpful. And it's interesting how many of your examples come back to just of a framework that you often talk about, which is make it explicit what is implicit. There's another example that the First Round example is a great example of that where it's just, here's all our assumptions, they just make them actually explicit and just shows how much [inaudible 01:10:32].",
+      "zh": "Lenny Rachitsky (01:10:15):\n这真的很有帮助。有意思的是，你的很多例子最后都回到你常讲的那个框架：把隐含的东西显性化。还有一个例子，First Round 那个例子就特别典型——就是把\"这是我们所有的假设\"真正明确地摆出来，就能看出有多大 [听不清 01:10:32]。"
+    },
+    {
+      "en": "Annie Duke (01:10:32):\nRight, then you can examine them. You can examine them, people can discuss them, you can figure out if they're wrong or right or whatever. It's like, I want to be very clear, I'm not anti your gut or your intuition. I think it's probably sometimes pretty good. I just want you to make it explicit, that's all.",
+      "zh": "Annie Duke (01:10:32):\n对，然后你才能审视它们。你可以审视，大家可以讨论，可以判断它们是对是错，等等。我想说清楚一点：我并不反对你的直觉或本能。我觉得它有时候可能还挺准的。我只是希望你把它显性化，仅此而已。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:10:55):\nOkay. So we didn't have time to get into quitting, which is your more recent book. Maybe we'll do a follow-up episode specifically thinking about quitting, but let me just ask-",
+      "zh": "Lenny Rachitsky (01:10:55):\n好。我们没时间聊\"放弃\"了，那是你比较新的一本书。也许我们可以再做一期专门谈放弃的节目，不过我先问一下——"
+    },
+    {
+      "en": "Annie Duke (01:11:03):\nIt's my fault because my answers are long.",
+      "zh": "Annie Duke (01:11:03):\n是我的错，我回答太长了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:11:05):\nIt's my fault.",
+      "zh": "Lenny Rachitsky (01:11:05):\n是我的错。"
+    },
+    {
+      "en": "Annie Duke (01:11:06):\nI apologize to everybody.",
+      "zh": "Annie Duke (01:11:06):\n我向大家道歉。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:11:06):\nNo apology is necessary. We'll have plenty of time in the future, hopefully. Well, let me just ask one question. I found this one quote from you where you said you should assume that if you're thinking about quitting, it's already probably past the time that you should have quit. Do you still believe that? Is that generally a good rule of thumb? And just any takeaway, tip, lesson on quitting as our one question on quitting?",
+      "zh": "Lenny Rachitsky (01:11:06):\n不用道歉。以后 hopefully 我们还有大把时间。那我就问一个问题。我看到你有一句话，说如果你开始考虑放弃，那多半已经过了你本该放弃的时点。你现在还这么认为吗？这大体上是个好用的经验法则吗？另外，作为关于放弃的唯一一个问题，有没有什么要点、建议或教训可以分享？"
+    },
+    {
+      "en": "Annie Duke (01:11:29):\nSo the data is pretty strong that by the time you quit, it's probably long after the [inaudible 01:11:37]. And it's really just because, look, when we start things, we're starting things under difficult circumstances, which come from the uncertainty of the decision to start something. So when we start something, luck is going to have an influence on the outcome, which obviously, we have no control over because luck isn't in our control. And then there's also hidden information. So what happens is that after the fact, we know that we're going to learn new information and it can make it very hard to start things because we want to be more sure than we actually need to be. It's why Bezos has the 70% role to try to roll people back and be willing to accept that uncertainty in the starting decision. Now the good news is that when you learn that new stuff and the new stuff that you learn is, \"Ooh, if I had known this, I wouldn't have started it\", you have the option to quit generally.",
+      "zh": "Annie Duke (01:11:29):\n数据相当有力地表明，等你真的放弃时，往往已经远远晚于 [听不清 01:11:37]。原因其实很简单：我们启动一件事的时候，是在困难的条件下做决定的，而这些困难来自\"要不要开始\"这个决策本身的不确定性。开始一件事之后，运气会影响结果，而这显然不在我们的掌控之中，因为运气本来就不由我们控制。此外还有隐藏信息。所以问题在于，事后我们知道，自己一定会学到新信息，而这会让\"开始\"变得很难，因为我们想要的确定程度，超过了实际需要的程度。这也是贝索斯定下 70% 那条规则的原因——把大家往回拉一拉，让他们愿意接受启动决策中的不确定性。好消息是，当你学到新东西，而这个新东西是\"唉，早知道这样我就不会开始了\"，通常你还有放弃这个选项。"
+    },
+    {
+      "en": "(01:12:28):\nSo that's the good news. The bad news is that the same difficulties that apply to the decision to start apply to the decision to stop. In other words, we're making that decision under uncertainty as well. So we're not going to know for sure whether it would've turned out well or poorly unless we continue to do the thing that we already started. And we don't like to walk away from things unless we know for sure. So as Richard Thaler put it, most people won't quit until it actually isn't a decision. In other words, the whole thing is blown up, the startup has no money, or you're up on Everest and the blizzard is literally upon you and you're stuck in it. Or I think as he said, until you've fallen in the crevasse already, then you'll make the decision to quit because then you know how it was really bad. So people generally, for example, don't quit their jobs until they feel they have no other choice or relationships or projects or products that they're developing, it all applies because we want to know for sure.",
+      "zh": "(01:12:28):\n这是好消息。坏消息是，\"开始\"这个决策面临的困难，同样适用于\"停止\"这个决策。换句话说，我们做停止的决定时，同样处在不确定之中。除非继续做下去，否则我们无法确切知道这件事最终会是好是坏。而我们不喜欢在没把握的情况下抽身。所以正如理查德·塞勒所说，大多数人不会放弃，直到那已经不再是一个决定。也就是说，整件事已经崩了，创业公司没钱了；或者你已经上了珠峰，暴风雪真的扑面而来，你被困在里面。我记得他还说过，直到你已经掉进冰裂缝，你才会决定放弃，因为那时你才确知情况有多糟。所以一般来说，人们不会辞职，除非觉得自己别无选择；感情、项目、正在开发的产品，全都一样，因为我们想要确定。"
+    },
+    {
+      "en": "(01:13:35):\nAnd then on top of that is the fact that there is this issue of sunk cost, which is when we walk away, we feel like we'll have wasted everything that we've already put into what we're doing. But of course, waste is a prospective problem, not a retrospective one, even if we treat it like a retrospective one because it's the prospective one. Well, if you wouldn't start this today, then that means that everything that you're putting into this going forward is the actual waste, right? But we do that all the time. We go forward with things that we ought not to be going forward with because we're trying to protect the resources that we've already sunk into it in the past. Then there's other issues that have to do with, for example, endowment, the ownership over the things that we've built. This is particularly bad in product because we're building things.",
+      "zh": "(01:13:35):\n在此之上，还有沉没成本的问题：一旦抽身，我们就觉得自己此前投入的一切都白费了。但浪费当然是一个面向未来的问题，而不是面向过去的问题——尽管我们总把它当成后者，可它本质上属于前者。如果今天让你重新开始你不会做，那就意味着，你从现在起继续往里投的一切，才是真正的浪费，对吧？但我们一直这么干：明明不该继续的事，我们还在继续，只因为我们想保护过去已经投进去的资源。此外还有别的问题，比如禀赋效应，也就是我们对自己亲手做出来的东西的所有权感。这一点在产品上尤其严重，因为我们就是在造东西。"
+    },
+    {
+      "en": "(01:14:18):\nAnd once we build things, we own them. And once we own them, we don't want to give them up and we actually value them more highly than identical things that we don't own. And then there's issues of internal and external validity, which is really just a fancy way to say your identity. How do other people view you? How do you view yourself? Do you feel like you failed? And what that means is that by the time, there's so many biases against stopping that by the time you're actually even thinking about quitting, it's probably already past the time that you ought to have quit. But we'll still continue on until we know for sure we didn't have any choice because here's the thing. When you walk away from something and someone's like, \"Hey, why'd you stop that?\" And you're like, \"Oh, I had no choice\" and you tell them everything that went wrong and, nobody's going to question you.",
+      "zh": "(01:14:18):\n东西一旦造出来，就归我们所有；一旦归我们所有，我们就不愿放手，而且我们对它的估值，会高于同样的、但不属于我们的东西。再就是内部与外部效度的问题——说白了就是你的身份认同。别人怎么看你？你怎么看自己？你会不会觉得自己失败了？这意味着，反对停下来的偏见实在太多，以至于等你真的开始考虑放弃时，多半已经过了你本该放弃的时点。可我们还是会继续下去，直到确信自己别无选择。因为事情是这样的：当你从某件事上抽身，有人问\"嘿，你怎么不做了？\"你说\"唉，我没得选\"，然后把所有出问题的地方一一讲给他听——没有人会质疑你。"
+    },
+    {
+      "en": "(01:15:04):\nThey're going to be like, \"Oh, well, it sounds like you put in your best effort.\" But if you walk away early, people are like, \"What?\" So just quickly, I'll tell you I think just one of the best stories of this that I've got in my pocket here. Let me pull it out before the end. So Stewart Butterfield creating a product called Glitch, and Glitch is a massive multiplayer online world-building cooperative game. Releases it, this is in the aughts, and it's like a huge hit with the critics. It's Monty Python meets Dr. Seuss, it's an incredible whatever. They're getting tons and tons of great word of mouth and PR not doing any paid marketing. They have incredible investors in Andreessen Horowitz and Accel, they have $6 million in the bank and they 5,000 have diehard users, meaning users who use the game who play over 20 hours a week.",
+      "zh": "(01:15:04):\n他们会说：\"哦，听起来你已经尽力了。\"但如果你提前退出，别人就会问：\"什么？\"我快速讲一个我手边最好的例子，趁结束前把它拿出来。Stewart Butterfield 当时做了一款叫 Glitch 的产品，那是一个大型多人在线协作建造世界的游戏。他在 2000 年代发布了它，评论界反响极好。有人说它是 Monty Python 遇上 Dr. Seuss，总之非常了不起。他们获得了大量口碑和媒体报道，完全没做付费营销。投资人阵容也很强，有 Andreessen Horowitz 和 Accel，账上还有 600 万美元，并且有 5,000 名死忠用户——也就是每周玩游戏超过 20 小时的用户。"
+    },
+    {
+      "en": "(01:16:04):\nThe issue is that customer acquisition was a beast that for every one person who was playing over 20 hours a week, there were between 95 and 99 people who came for five minutes and left. So obviously, this is a customer acquisition problem, which everybody knows. So they make an agreement in 2012 that they're going to do paid marketing, which they do for six weeks. And during that six weeks, their acquisition of new users, it's growing like six to 7% week over week, which is amazing. And at the end of that six weeks, this is November of 2012, at the end of that six weeks, that Monday morning, Stewart Butterfield writes a note to his investors and co-founders and says, \"I woke up this morning with the dead certainty that Glitch was over.\"",
+      "zh": "(01:16:04):\n问题在于，获客是个大麻烦：每有一个每周玩超过 20 小时的用户，就有 95 到 99 个人只待了五分钟就离开。所以很明显，这是获客问题，大家也都看得出来。于是他们在 2012 年决定做付费营销，做了六周。那六周里，新用户获取量每周环比增长 6% 到 7%，非常惊人。六周结束时，也就是 2012 年 11 月，那个周一早上，Stewart Butterfield 给投资人和联合创始人写了一封信，说：\"我今天早上醒来时，无比确定 Glitch 已经结束了。\""
+    },
+    {
+      "en": "(01:16:58):\nNow notice nobody would do this in this case, right? But this is what happened is that the issue is that you really have to see is this worthwhile or not? Would I start this today? That's a forecast of the future, right? And what he did was some back-of-the-envelope math, and he said, \"Look, if we continue to acquire customers at the weight that we've been acquiring them at the cost that we've been acquiring them, it's going to be 31 weeks until we break even.\" But that's an absurd assumption because customer acquisition costs, it's going to go up. Cap has to rise because we're going to saturate the core gaming market, so it's got to rise. So what he realized at that point was that this was not a venture scale business, and he was in this for a venture scale business. So even though nobody else saw that he was supposed to shut it down, he saw he was supposed to shut it down.",
+      "zh": "(01:16:58):\n注意，在这种情况下，没人会这么做，对吧？但真正的问题是：你必须看清这件事到底值不值得继续。如果今天重新开始，我还会做吗？这其实是在预测未来，对吧？他做了一些粗略估算，然后说：\"如果我们继续按现在的速度和成本获客，还要 31 周才能盈亏平衡。\"但这个假设很荒谬，因为获客成本会上升。CAC 必然上升，因为核心游戏玩家市场会被我们打透，所以成本一定会涨。于是他意识到，这不是一门能做到风险投资规模的公司，而他做这件事，本来就是冲着风险投资规模去的。所以，尽管别人都没看出他该关掉它，他自己看出来该关了。"
+    },
+    {
+      "en": "(01:17:45):\nAnd not only that, he saw that he was supposed to shut it down for his employees who were working for equity, and he had now realized that the equity wasn't worth their time and that it wasn't fair to them to keep going with it. So he shuts it down. Obviously, that feels... Who does that? Right? And he will actually tell you that he knows he should have shut it down before the marketing push, but he needed the marketing push to prove it to himself that he was seeing the future clearly. Now, the code to this story just quickly is two days later, he's like, \"Well, I'm a startup guy. I want to start something\", and he's got this internal communication tool that his team is using in order to develop this product that everybody loves. And he says, \"Actually, they really like that. Maybe that should be the next product.\"",
+      "zh": "(01:17:45):\n不仅如此，他还意识到，为了那些拿股权工作的员工，他也应该关掉它。他已经明白，这些股权不值得他们投入时间，继续做下去对他们不公平。所以他关掉了项目。显然，这感觉……谁会这么做？对吧？他后来也会告诉你，他知道自己本该在那轮营销推广之前就关掉它，但他需要那轮推广来向自己证明：他对未来的判断是清楚的。这个故事的结尾很快：两天后，他想：\"好吧，我是个创业者，我还想做点东西。\"他的团队在开发这款大家都喜欢的产品时，一直在用一个内部沟通工具。他说：\"其实他们真的很喜欢那个工具。也许那才应该是下一个产品。\""
+    },
+    {
+      "en": "(01:18:29):\nSo he goes and talks to the investors, they roll their money over into that. And that thing, which had no name at the time, now gets a name which is searchable log of all company knowledge, which is Slack. And so I think this is the important thing to realize is that we get so focused on, \"But what about everything that I've put into it?\" When what we forget is that when you're doing something, there's not just the cost of doing something that's not worthwhile that's direct, but there's also the cost of not being able to devote your attention to other opportunities that might be available to you. And as smart as Stewart Butterfield is, he couldn't see Slack until he quit Glitch. And that is a true cost that he would've born of continuing with Glitch. If he had continued with Glitch, Slack would not be something that we're all using today.",
+      "zh": "(01:18:29):\n于是他去找投资人谈，投资人把钱转投到这个新项目上。那个当时还没有名字的东西，后来有了一个名字：searchable log of all company knowledge，也就是 Slack。所以我觉得，这里最重要的一点是：我们太容易盯着\"可是我已经投入了那么多怎么办？\"却忘了，当你做一件事时，成本不只是继续做一件不值得做的事所付出的直接成本，还有你无法把注意力投向其他可能机会的成本。即便 Stewart Butterfield 这么聪明，他也是退出 Glitch 之后，才看见 Slack。这就是继续做 Glitch 会承担的真实代价。如果他继续做 Glitch，Slack 就不会成为我们今天都在用的东西。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:19:21):\nThat is an incredibly beautiful way to end our conversation. I feel like I have at least a billion more questions to ask you and on the other hand, I feel like we've also helped a lot of people make much better decisions through this chat so I'm really thankful that you made time for this. Two last questions. Where can folks find you online if they want to learn about the stuff you're up to in case they want to work with you? And how can listeners be useful to you?",
+      "zh": "Lenny Rachitsky (01:19:21):\n用这个故事来结束我们的对话，真是太漂亮了。我感觉自己至少还有十亿个问题想问你；但另一方面，我也觉得这次聊天已经帮助很多人做出更好的决策了，所以非常感谢你抽出时间。最后两个问题：如果大家想了解你最近在做什么，或者想和你合作，可以在网上哪里找到你？听众又能怎样帮到你？"
+    },
+    {
+      "en": "Annie Duke (01:19:43):\nYou can find me at annieduke.com if you're interested in working with me. I have a Substack, Thinking in Bets. Please go check that out. I teach a class on maven.com twice a year on effective decision-making. So if you're interested in that, you can go to Maven and check it out. My next cohort at the moment is in September, although I might do one in May. I'm not sure. But in terms of people can help me, I co-founded an organization called The Alliance for Decision Education. We're trying to bring the kinds of knowledge that we have about improving human decision-making in adults to K through 12 education to make the world a better place. So I would love it if people could go look at that. If you're interested in it, get the word out.",
+      "zh": "Annie Duke (01:19:43):\n如果你有兴趣和我合作，可以在 annieduke.com 找到我。我有一个 Substack，叫 Thinking in Bets，欢迎去看看。我每年在 maven.com 上开两次关于高效决策的课。如果你感兴趣，可以去 Maven 看看。目前我的下一期在九月，不过也可能五月开一期，我还不确定。至于大家能怎么帮我，我联合创立了一个组织，叫 The Alliance for Decision Education。我们想把关于改善成年人决策的知识带进 K-12 教育，让世界变得更好。所以我希望大家能去看看。如果你感兴趣，也帮忙传播一下。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:20:26):\nAmazing. So we'll link to all those things in the show notes. Annie, again, thank you so much for being here.",
+      "zh": "Lenny Rachitsky (01:20:26):\n太棒了。我们会把这些链接都放在节目笔记里。Annie，再次非常感谢你来做客。"
+    },
+    {
+      "en": "Annie Duke (01:20:32):\nThank you. Thank you so much, this was so fun.",
+      "zh": "Annie Duke (01:20:32):\n谢谢你。非常感谢，这次太开心了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:20:35):\nSame. Bye, everyone. Thank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com. See you in the next episode.",
+      "zh": "Lenny Rachitsky (01:20:35):\n我也是。大家再见。非常感谢收听。如果你觉得这期内容有价值，可以在 Apple Podcasts、Spotify 或你常用的播客 App 上订阅本节目。也请考虑给我们评分或留下评论，这真的能帮助更多听众发现这个播客。你可以在 lennyspodcast.com 找到所有往期节目，或了解更多关于本节目的信息。下期见。"
+    }
+  ]
+}

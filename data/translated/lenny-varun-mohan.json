@@ -1,0 +1,969 @@
+{
+  "id": "lenny-varun-mohan",
+  "title": "Varun Mohan (Windsurf CEO): Building agentic IDEs & competing in AI",
+  "author": "Varun Mohan × Lenny Rachitsky",
+  "org": "Windsurf / Lenny Podcast",
+  "category": "AI 工具与编程",
+  "type": "podcast",
+  "url": "https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/varun-mohan/transcript.md",
+  "wordCount": 16093,
+  "zhCharCount": 31828,
+  "audioFile": "/data/audio/lenny-varun-mohan.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:28:45.715Z",
+  "summaryData": {
+    "title_zh": "Windsurf CEO Varun Mohan：四个月百万开发者背后，两次押注转型与「自我颠覆」的 AI 产品哲学",
+    "one_liner": "从 GPU 基础设施到 agentic IDE，Windsurf 靠敢于推翻自己的假设，四个月拿下百万开发者。",
+    "summary": "Windsurf 上线四个月用户破百万，被视作 Cursor 最直接的对手，但这场「一夜成名」其实走了近四年。Varun Mohan 在 Lenny 的播客里复盘了两次关键转身：公司最初做 GPU 虚拟化与编译器，八个人、管理上万张 GPU、已有数百万美元收入且现金流为正；但当模型架构迅速收敛到 Transformer，他们判断基础设施不再是差异化所在，于是隔夜放弃赚钱的业务，把自研推理能力垂直整合进应用层，先做免费的 Codeium 补全插件，再服务 Dell、JPMorgan Chase 这类大客户；直到发现 VSCode 成了 AI 能力的天花板，才 fork 出自己的 IDE。他的论证主线是「假设会被证伪」：创业者必须既非理性地乐观、又不妥协地现实，一旦底层假设变了就立刻杀掉旧信念，因为专注比沉没成本重要。落到产品上，他主张每六到十二个月主动蚕食现有形态，让今天的自己显得可笑，而不是靠用户提的下拉菜单取胜。对从业者最实用的启发是 agency：AI 抬高了造技术的 ROI，PM 也能直接改代码、提 PR，角色边界正在失效。",
+    "key_points": [
+      "两次转型都由「底层假设失效」触发：2023 年中模型架构几乎全部收敛为 Transformer，GPU 虚拟化的价值随之蒸发，团队在已融资 2800 万美元、有数百万收入的情况下隔夜全面转向应用层——理由是若仍守着不看好的业务，新方向必败。",
+      "价值不在基础设施而在应用层：Mohan 认为生成式 AI 会像「下一个互联网」，真正该做的是 Google、Amazon 式的应用；开发者体验与工作流的改进「几乎没有上限」，这才是可长期差异化的深水区。",
+      "产品要主动自我颠覆：他要求每 6~12 个月就让现有产品形态显得愚蠢，把资源押在数月之外的长线赌注上；用户要的按钮和下拉菜单只是 table stakes，赢的原因来自用户还没提出的需求（对应 Lenny 提到的「秘密路线图」）。",
+      "组织与个人都靠 agency 取胜：公司保持「脱水」状态，只有再次脱水才补人；AI 让工程产出 ROI 上升，反而应该多招人。他举例 JPMorgan Chase 有五万多名开发者，而一个 PM 完全可以用 Windsurf 改动注册流程、直接提 PR，成为组织未曾预料的战力倍增器。"
+    ],
+    "quotes": [
+      "我们公司内部很多赌注押的不是三四周之后的事。每六到十二个月，我们都应该蚕食自己产品的现有形态——让它显得可笑，甚至让它的形态看起来很蠢。",
+      "我希望公司几乎是一个「脱水」的有机体。每一次招聘都像加一点水，只有当我们重新回到脱水状态时，才回去招人。"
+    ],
+    "tags": [
+      "Windsurf",
+      "AI 编程工具",
+      "agentic IDE",
+      "创业转型",
+      "产品策略",
+      "Cursor",
+      "Codeium",
+      "工程师 agency"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# Building a magical AI code editor used by over 1m developers in 4 months: Inside Windsurf",
+      "zh": "# 四个月吸引超百万开发者：打造一款神奇的 AI 代码编辑器——Windsurf 内幕"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 访谈实录"
+    },
+    {
+      "en": "Varun Mohan (00:00:00):\nA lot of the bets we're making inside the company are for things that are not three, four weeks away. We should be cannibalizing the existing state of our product every six to 12 months. Every six to 12 months, it should make our existing product look silly. It should almost make the form factor of existing product look dumb.",
+      "zh": "Varun Mohan (00:00:00):\n我们在公司内部下的很多赌注，瞄准的都不是三四周之后就能看到的东西。我们应该每六到十二个月就自我颠覆一次现有产品。每六到十二个月，新产品都应该让老产品显得很傻，甚至让老产品的形态本身看起来很蠢。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:13):\nHow do you know when it's time to hire someone?",
+      "zh": "Lenny Rachitsky (00:00:13):\n你怎么判断什么时候该招人了？"
+    },
+    {
+      "en": "Varun Mohan (00:00:16):\nI want the company to almost be like this dehydrated entity. Every hire is like a little bit of water, and we only go back and hire someone when we're back to being dehydrated.",
+      "zh": "Varun Mohan (00:00:16):\n我希望公司几乎像一个脱水的机体。每招一个人就像补一点水，只有当我们重新回到脱水状态时，才会再去招人。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:24):\nAny other there skills you think people should be investing more in with the rise of AI building more and more of our products?",
+      "zh": "Lenny Rachitsky (00:00:24):\n随着 AI 越来越多地参与构建我们的产品，你觉得还有哪些技能是人们应该加大投入的？"
+    },
+    {
+      "en": "Varun Mohan (00:00:29):\nThe engineers are now able to produce more technology. The ROI of building technology has actually gone up. This actually means you hire more. The best thing to do is just get your hands dirty with all of these products. You could be a force multiplier to your organization in ways in which they never even anticipated.",
+      "zh": "Varun Mohan (00:00:29):\n工程师现在能产出更多技术成果，构建技术的投资回报率其实是上升了。这反而意味着你要招更多人。最好的做法就是亲自上手把这些产品都用一遍。你可能成为组织里的力量倍增器，发挥出他们从未预料到的作用。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:47):\nToday my guest is Varun Mohan. Varun is the co-founder and CEO of Windsurf, which has quickly become one of people's favorite AI coding tools, and is basically the main competitor to Cursor with over 1 million users four months in. In our conversation, Varun shares what makes Windsurf unique, why they decided to invest heavily in enterprise sales very early in their history, why agency is going to be the most important skill for engineers and product builders to build, also the story of how they started out as a GPU infrastructure company and realized there was a much bigger opportunity up the stack and the two pivots that got them to where they're today.",
+      "zh": "Lenny Rachitsky (00:00:47):\n今天我的嘉宾是 Varun Mohan。Varun 是 Windsurf 的联合创始人兼 CEO。Windsurf 迅速成为人们最喜爱的 AI 编程工具之一，上线四个月用户就超过 100 万，基本上是 Cursor 的主要竞争对手。在这次对话中，Varun 分享了 Windsurf 的独特之处、他们为什么在公司早期就决定重投企业销售、为什么 agency（主动能动性）会成为工程师和产品构建者最需要培养的能力，还讲了他们最初作为一家 GPU 基础设施公司起步、后来意识到技术栈上层有大得多的机会的故事，以及让他们走到今天的两次转型。"
+    },
+    {
+      "en": "(00:01:20):\nHe also gives a live demo, advice for being successful at Windsurf, and so much more. There's so much to learn about where things are heading for engineers and product builders in general in this conversation. And I'm really excited to bring it to you.",
+      "zh": "(00:01:20):\n他还做了现场演示，给出了在 Windsurf 取得成功的建议，等等。这次对话里有太多值得学习的内容，关于工程师乃至所有产品构建者未来的走向。我非常期待把它带给你。"
+    },
+    {
+      "en": "(00:01:32):\nThank you to everyone on LinkedIn and Twitter and my newsletter community for suggesting great questions to dig into with Varun. If you enjoy this podcast, don't forget to subscribe and follow it in your favorite podcasting app or YouTube. Also, if you become a yearly subscriber of my newsletter, you get a year free of Perplexity Pro, Notion Plus, Linear, Granola, and Superhuman. Check it out at lennysnewsletter.com. With that, I bring you Varun Mohan.",
+      "zh": "(00:01:32):\n感谢 LinkedIn、Twitter 以及我的 newsletter 社区里的每一位朋友，为这次与 Varun 的深聊提供了很棒的问题。如果你喜欢这档播客，别忘了在你常用的播客应用或 YouTube 上订阅关注。另外，如果你成为我 newsletter 的年度订阅者，可以免费获得一年的 Perplexity Pro、Notion Plus、Linear、Granola 和 Superhuman。详情请见 lennysnewsletter.com。接下来，有请 Varun Mohan。"
+    },
+    {
+      "en": "(00:01:59):\nThis episode is brought to you by Brex, the financial stack used by one in every three US venture-backed startups. Brex knows that nearly 40% of startups fail because they run out of cash. So they built a banking experience that focuses on helping founders get more from every dollar. It's a stark difference from traditional banking options that leave a startup's cash sitting idle while chipping away at it with fees. To help founders protect cash and extend runway, Brex combined the best things about checking, treasury, and FDIC insurance in one powerhouse account. You can send and receive money worldwide at lightning speed. You can get 20X the standard FDIC protection through program banks. And you can earn industry-leading yield from your first dollar while still being able to access your funds anytime. To learn more, check out Brex at brex.com/banking-solutions. That's B-R-E-X, .com/banking-solutions.",
+      "zh": "(00:01:59):\n本期节目由 Brex 赞助播出。每三家美国风投支持的初创公司中就有一家在使用 Brex 的金融工具栈。Brex 知道，近 40% 的初创公司失败是因为现金耗尽，所以他们打造了一套银行服务体验，专注于帮创始人把每一美元用出更大价值。这与传统银行形成鲜明对比——传统银行让初创公司的现金闲置在那里，还用各种费用一点点蚕食它。为了帮创始人守住现金、延长资金跑道，Brex 把支票账户、资金管理和 FDIC 存款保险的优势整合进一个强大的账户。你可以以极快的速度在全球收付款；通过合作银行获得标准 FDIC 保额 20 倍的保障；从第一美元起就能赚取业内领先的收益，同时随时可以动用资金。了解更多请访问 brex.com/banking-solutions，也就是 B-R-E-X，.com/banking-solutions。"
+    },
+    {
+      "en": "(00:02:57):\nThis episode is brought to you by Productboard, the leading product management platform for the enterprise. For over 10 years, Productboard has helped customer-centric organizations like Zoom, Salesforce, and Autodesk build the right products faster. And as an end-end platform, Productboard seamlessly supports all stages of the product development lifecycle, from gathering customer insights to planning a roadmap, to aligning stakeholders, to earning customer buy-in, all with a single source of truth. And now, product leaders can get even more visibility into customer needs with Productboard Pulse, a new voice of customer solution. Built-in intelligence helps you analyze trends across all of your feedback and then dive deeper by asking AI your follow-up questions. See how Productboard can help your team deliver higher-impact products that solve real customer needs and advance your business goals. For special offer and free 15-day trial visit productboard.com/lenny. That's Productboard.com/L-E-N-N-Y.",
+      "zh": "(00:02:57):\n本期节目由 Productboard 赞助播出，它是面向企业的领先产品管理平台。十多年来，Productboard 帮助 Zoom、Salesforce、Autodesk 这样以客户为中心的组织更快地构建正确的产品。作为端到端平台，Productboard 无缝支持产品开发生命周期的所有阶段——从收集客户洞察、规划路线图，到对齐各方利益相关者、赢得客户认可——全部基于单一可信数据源。现在，产品负责人还能通过 Productboard Pulse（一款全新的客户之声解决方案）更深入地洞察客户需求。内置的智能能力帮你分析所有反馈中的趋势，再通过向 AI 追问来深入挖掘。看看 Productboard 如何帮你的团队交付更有影响力的产品，解决真实的客户需求，推进业务目标。获取专属优惠和 15 天免费试用，请访问 productboard.com/lenny，也就是 Productboard.com/L-E-N-N-Y。"
+    },
+    {
+      "en": "(00:04:00):\nVarun, thank you so much for being here and welcome to the podcast.",
+      "zh": "(00:04:00):\nVarun，非常感谢你来做客，欢迎来到这档播客。"
+    },
+    {
+      "en": "Varun Mohan (00:04:03):\nBuddy, thanks for having me. A long time listener.",
+      "zh": "Varun Mohan (00:04:03):\n老兄，谢谢你邀请我。我可是老听众了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:04:05):\nOh, I really appreciate that. I'm so excited to have you here. I feel like just you guys have become this overnight success, which is definitely not an overnight success, but I feel like I've been hearing about Windsurf more and more as people's favorite AI tool. And I just don't think people know the story behind Windsurf, behind Codeium, the company that you built. So I thought it'd be good to maybe just start there and have you just briefly share the history of Codeium and how Windsurf emerged out of Codeium.",
+      "zh": "Lenny Rachitsky (00:04:05):\n哦，真的很感谢。我特别高兴你能来。我感觉你们像是一夜成名——当然这背后绝不是一夜之间的成功——但我确实越来越多地听到人们把 Windsurf 当作自己最爱的 AI 工具。而我觉得大家并不了解 Windsurf 背后的故事，不了解你创办的这家公司 Codeium 的故事。所以我想不如就从这里开始，请你简单讲讲 Codeium 的历史，以及 Windsurf 是怎么从 Codeium 里长出来的。"
+    },
+    {
+      "en": "Varun Mohan (00:04:31):\nYeah. So the company was actually started close to four years ago. As you know, AI coding was not a thing four years ago. ChatGPT was not out four years ago. At the time, we actually started out building GPU virtualization and compiler software. Before this, I worked in autonomous vehicles. My co-founder, who I had known since middle school, worked on AR/VR at Meta. And for us, we believe deep learning would touch many, many industries. It wouldn't just touch autonomous vehicles. It would touch financial services, defense, healthcare. And we believe these applications were hard to build, these deep learning applications. So we made it possible for you to effectively run these complex applications on computers without GPUs, and we would handle all the complexity of being able to actually run the workload on the GPUs for you. And we were able to optimize these workloads a ton.",
+      "zh": "Varun Mohan (00:04:31):\n好。公司其实是差不多四年前创立的。你也知道，四年前 AI 编程还不存在，ChatGPT 那时还没发布。当时我们其实是从 GPU 虚拟化和编译器软件做起的。在那之前，我在自动驾驶领域工作；我的联合创始人从初中就认识，他当时在 Meta 做 AR/VR。对我们来说，我们相信深度学习会触及非常非常多的行业，不只是自动驾驶，还会触及金融服务、国防、医疗。而我们认为这些深度学习应用很难构建。所以我们让你可以在没有 GPU 的计算机上运行这些复杂应用，把真正在 GPU 上跑起工作负载的全部复杂性都替你处理掉。而且我们能对这些工作负载做大量优化。"
+    },
+    {
+      "en": "(00:05:20):\nAnd in the middle of 2022 rolled around and we had a couple million in revenue and we were managing upwards of 10,000 sort of GPUs. We had eight people. At the time, we were free cash flow positive. But I think what we felt was once these generative models started to get very good, we sort of felt a lot of what we built was not as valuable. And this was a very, very hard moment for us at the company. We were only eight people at the time, but we felt, \"Hey, would people be training these very bespoke sentiment classifier models anymore that were very, very custom models? Or would they just ask GPT-N, is this a positive or a negative sentiment?\" Probably it's going to be the latter, right? And in a world in which everyone was going to run generative AI models, why would an infrastructure company be a differentiator? Because everyone is going to run the same kind of infrastructure down the line.",
+      "zh": "(00:05:20):\n到了 2022 年年中，我们有了几百万美元的收入，管理着上万块 GPU，团队只有八个人，当时自由现金流已经为正。但我们的感受是，一旦这些生成式模型变得非常好，我们做的很多东西就不那么有价值了。这对公司来说是一个非常非常艰难的时刻。当时我们只有八个人，但我们在想：“人们还会去训练那些高度定制的情感分类模型吗？还是直接问 GPT-N‘这是正面还是负面情绪’就行了？”大概率会是后者，对吧？而在一个人人都要跑生成式 AI 模型的世界里，一家基础设施公司凭什么成为差异化优势？因为往后大家跑的都会是同一种基础设施。"
+    },
+    {
+      "en": "(00:06:06):\nSo instead what we decided to do was we believe generative AI was almost going to be like the next internet. And in that case, what we should go out and do is build the next great apps like Google, like Amazon. And we vertically integrated and actually took our infrastructure, our inference infrastructure to go out and build Codeium at the time. And at that time, we were early adopters of GitHub Copilot and we thought the coding space was going to get tremendously disrupted in the next coming years. So we actually took our infrastructure, we ran our own models in massive scale. We even trained our own models.",
+      "zh": "(00:06:06):\n所以我们换了个思路：我们相信生成式 AI 几乎会成为下一个互联网。既然如此，我们该做的就是去构建下一批伟大的应用，像 Google、像 Amazon 那样。于是我们做了垂直整合，把自己的推理基础设施拿出来，在当时构建了 Codeium。那时我们是 GitHub Copilot 的早期用户，我们认为编程领域在未来几年会被极大地颠覆。所以我们用自己的基础设施大规模运行自己的模型，甚至还自己训练模型。"
+    },
+    {
+      "en": "(00:06:35):\nIn the very beginning it was very, very simple. It was purely an autocomplete model, which basically means that as the user was typing, we'd complete the next one or two or three or four lines of code. But we provided the product entirely for free in all the IDEs that developers coded. That meant to VSCode, JetBrains, Eclipse, Visual Studio, Vim, Emacs. And the reason why we were able to build it for free was because of our infrastructure background. We were able to optimize these workloads a ton.",
+      "zh": "(00:06:35):\n最开始的产品非常非常简单，纯粹是一个自动补全模型——用户打字的时候，我们帮他补全接下来的一行、两行、三行或四行代码。但我们在开发者写代码用的所有 IDE 里完全免费提供这个产品，包括 VSCode、JetBrains、Eclipse、Visual Studio、Vim、Emacs。而我们之所以能免费做这件事，靠的就是我们的基础设施背景——我们能对这些工作负载做大量优化。"
+    },
+    {
+      "en": "(00:07:04):\nI guess very quickly after that, some large businesses also wanted to work with us. And we built out this enterprise motion to work with these large companies like Dell, JPMorgan Chase. And for them the bigger thing wasn't just, \"Hey, could we autocomplete code or could we chat with the code base?\" It was, \"Could you offer us a secure offering that was also personalized to all the private data inside the company?\" So we took our infrastructure and made it so that we invested a ton in making sure that we deeply understood these large companies code bases. And that's what we were working on until six months ago.",
+      "zh": "(00:07:04)：\n我想，在那之后不久，一些大企业也想跟我们合作。于是我们搭建了一套面向企业的销售打法，去服务戴尔、摩根大通这样的大公司。对他们来说，重点不只是\"能不能帮我们自动补全代码，或者让我们跟代码库对话？\"而是\"你们能不能提供一个安全的方案，同时还能针对公司内部所有私有数据做个性化适配？\"所以我们把自己的基础设施能力用上，投入大量精力，确保我们能深度理解这些大公司的代码库。这就是我们一直在做的事，直到六个月前。"
+    },
+    {
+      "en": "(00:07:33):\nIt's not that we've stopped working on that, but basically what we realized six months ago was we were getting limited by the IDEs that we were already working in. So VSCode, which is a very popular IDE, had a ceiling for the AI capabilities, we could showcase our users. And because of that, we decided to go out and fork VSCode and build our own IDE with some of these new agentic capabilities. And over time in the last couple of years, the model capabilities have also been growing exponentially year over year. And that's sort of where we are right now. I skipped a lot of pieces there, but that's what we're landed.",
+      "zh": "(00:07:33)：\n倒不是说我们不做了，而是六个月前我们意识到，我们被自己所在的 IDE 限制住了。VSCode 是一款非常流行的 IDE，但它给我们能向用户展示的 AI 能力设了一个天花板。正因如此，我们决定 fork VSCode，做一个自己的 IDE，把这些新的 agentic 能力放进去。而在过去这几年里，模型能力也在逐年指数级增长。这大致就是我们现在的处境。中间我跳过了很多细节，但结果就是这样。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:08:05):\nThere's so many interesting threads there. One is just, there's always this question of just where value will accrue in AI. And it's so interesting, you guys started almost at the bottom layer of infrastructure GPUs and then you went to what people call a GPT wrapper, not actually. So I guess any just lessons there, just thoughts on just where you think value will end up in this world of AI and the stack of AI tools?",
+      "zh": "Lenny Rachitsky (00:08:05)：\n这里面有好多有意思的线索。一个是那个老问题：AI 的价值最终会沉淀在哪里。特别有意思的是，你们几乎是从最底层的基础设施 GPU 起步，然后转向了大家所说的\"GPT 套壳\"——其实并不是。所以，关于这一点你有什么经验或想法？你觉得在 AI 这个世界、在这套 AI 工具栈里，价值最终会落在哪一层？"
+    },
+    {
+      "en": "Varun Mohan (00:08:28):\nMaybe I can start by just saying one thing about startups that I think are really true, it's very unlikely the first thing that you believe you should go work on is going to be the right thing, which is a very hard thing to kind of wrangle with being a startup founder, right? You need to kind of be irrationally optimistic that what you're going to do is going to be differentially important. Because otherwise, why would you go out and do what you're doing? And if it's obvious, then a bigger company would've already done it, right?",
+      "zh": "Varun Mohan (00:08:28)：\n也许我可以先讲一个我认为非常真实的创业规律：你最初认定该去做的那件事，大概率不是正确的那件事。作为创业者，这是很难消化的一点，对吧？你必须有一种非理性的乐观，相信你要做的事会带来差异化的重要价值。否则，你为什么要出来做这件事？而如果这件事显而易见，那早就有大公司去做了，对吧？"
+    },
+    {
+      "en": "(00:08:56):\nBut then you also need to be really, really realistic because most ideas that are, I guess, non-conventional are usually bad ideas, right? So it's this weird tightrope you need to kind of balance on top of where you're pushing for a future that you believe is true, but all the while you're getting new information. You need to kill the beliefs that you had. And if I were to start with the infrastructure piece, we first went in with the assumption that model architectures were going to be really, really heterogeneous.",
+      "zh": "(00:08:56)：\n但同时你又必须非常非常现实，因为那些不走寻常路的想法，通常都是糟糕的想法，对吧？所以你就像在一根很奇怪的钢丝上保持平衡：一边推动你坚信会成真的未来，一边不断接收新信息，还得把自己原有的信念杀掉。回到基础设施那一段，我们最初进去时的假设是，模型架构会非常非常多样化。"
+    },
+    {
+      "en": "(00:09:27):\nWorking from an autonomous vehicle background, there were many different types of model architectures out there. There were convolutional neural networks, graph neural networks, recurrent neural networks, LSTMs, sort of lighter neural nets with frustrum point networks. And there were maybe tens of architectures we were dealing with. And at that point we were like, the complexity of this is so high that it's very clear if someone offloaded the complexity, there would be a lot of value.",
+      "zh": "(00:09:27)：\n我们出身自动驾驶背景，那时候市面上有各种各样的模型架构：卷积神经网络、图神经网络、循环神经网络、LSTM，还有更轻量的、配合视锥点云网络（frustum point networks）的神经网络。我们要打交道的大概有几十种架构。当时我们就想，这里的复杂度太高了，很显然，如果有人能把这份复杂度接管过去，就会创造很大价值。"
+    },
+    {
+      "en": "(00:09:50):\nFast-forward to the middle of 2023, everything looks like it's going to be a transformer. So now our hypotheses are just wrong. So at this point then, most of the value is probably not going to accrue at purely the, at least this is our belief, at the infrastructure layer. It's going to accrue somewhere else. Where is the layer that you can actually differentiate on? And we believe the application layer is a very, very deep layer to go out and differentiate on, right? What are the number of ways we can build better user experiences and better workflows for developers? We think there's effectively no ceiling on that, on how much better we can make the lives of developers basically.",
+      "zh": "(00:09:50)：\n快进到 2023 年年中，一切看起来都会变成 transformer。所以我们的假设就是错的。那么在这个节点上，大部分价值大概不会沉淀在纯粹的基础设施层——至少我们是这么认为的——它会沉淀到别的地方。那么，你真正能做出差异化的那一层在哪里？我们认为应用层是一个非常非常深的、可以做出差异化的层次，对吧？我们能为开发者打造更好的用户体验、更好的工作流，方式有多少种？我们认为这基本上没有天花板，我们能让开发者的生活变好到什么程度，是没有上限的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:10:22):\nYou touched on the second thread that I thought was really interesting here, is just how you guys pivoted from ideas that were working. You were making money, people loved it. You said you had millions of dollars of ARR revenue. And then you're just like, \"No, we're going to completely change the business.\"",
+      "zh": "Lenny Rachitsky (00:10:22)：\n你提到了我觉得这里第二条特别有意思的线索：你们是怎么从那些明明跑得通的生意上转型的。你们在赚钱，用户很喜欢，你说你们有几百万美元的 ARR 收入。然后你们却说：\"不，我们要把整个业务彻底换掉。\""
+    },
+    {
+      "en": "(00:10:36):\nSo the question there is, just like, what have you learned about knowing what to follow? And one thing I heard there that was really interesting is just once your assumptions change about that you built your idea on, it's time to think this idea and maybe try something else.",
+      "zh": "(00:10:36)：\n所以我的问题是：关于\"该追随什么\"，你学到了什么？我从里面听到一点特别有意思：一旦支撑你那个想法的底层假设变了，就该重新审视这个想法，也许去试试别的。"
+    },
+    {
+      "en": "Varun Mohan (00:10:48):\nI think the way we sort of think about this is even when we're working right now, we just accept that we're going to get a lot of things wrong. We're just going to get a lot of things wrong. Obviously that's a very big moment because that was a bet the company moment in the sense that we basically said, told our investors, \"Hey, we're making money on this.\" We had already raised 28 million of capital and we were just like, \"Hey, we're just going to pivot entirely from this.\" And we did that overnight. This wasn't this thing where we just said, \"Hey, maybe a quarter, one or two quarters.\" Because one of the things we knew that's very important for startups is focus.",
+      "zh": "Varun Mohan (00:10:48)：\n我想我们的思考方式是：哪怕就在此刻做事的时候，我们也接受自己会把很多事情搞错。我们就是会搞错很多事。显然那是一个非常重大的时刻，因为那是一次押上整个公司的决定——我们基本上是在告诉投资人：\"嘿，我们靠这个在赚钱。\"我们当时已经融了 2800 万美元，然后我们说：\"嘿，我们要从这里彻底转型。\"而且我们是一夜之间完成的。这不是那种\"要不再花一个季度、一两个季度看看\"的做法。因为我们知道，对创业公司来说非常重要的一件事就是专注。"
+    },
+    {
+      "en": "(00:11:20):\nIf you're trying to do another thing that you think is big and you're focused on something that you don't believe is valuable, you're guaranteed going to fail at the thing you think is going to be big. So that's a very obvious thing there. But I think once you go in with the assumption that a lot of your hypotheses are going to be wrong, but you will do the most concentrated work possible to go out and validate these hypotheses and you won't be in love with your ideas.",
+      "zh": "(00:11:20)：\n如果你想去做另一件你认为很大的事，同时又把精力放在一件你自己都不相信有价值的事上，那你在那件\"大事\"上必定失败。这一点很明显。但我觉得，只要你一开始就假定自己的很多假设会是错的，同时用尽可能集中的投入去验证这些假设，并且不对自己的想法产生眷恋——"
+    },
+    {
+      "en": "(00:11:41):\nI think ideas, it's awesome when you have a great idea, but you should never be too in love with your ideas. And you have an organization that is very truth-seeking. I think a lot of people at the company have had their ideas tested over and over again. Even just building Windsurf. That is not a complete company pivot, but that's a big decision that we made at the company. You kind of need to make some bets. And sometimes you're wrong and sometimes you're right. But if you have an organization that comes out and you feel like morale is not going to be low if you made the wrong decision, that's the best, right? That means you have optionality for the rest of time.",
+      "zh": "(00:11:41)：\n我觉得，有一个好想法当然很棒，但你永远不该太爱自己的想法。而且你要有一个非常追求真相的组织。我想公司里很多人的想法都被反复检验过。就说做 Windsurf 这件事，它不算彻底的公司转型，但也是公司做过的一个重大决定。你总得下一些注。有时候你错了，有时候你对了。但如果你有这样的组织：即便你做了错误的决定，士气也不会低落——那是最好的状态，对吧？那意味着你在往后的所有时间里都保有选择权。"
+    },
+    {
+      "en": "(00:12:14):\nAnd Lenny, one thing that I try to tell the company about this is, this year the total amount of engineering output we'll have is much larger than the engineering output we've had since the beginning of the company's creation 'till now. So that almost means every year is a new lease on life for us, right? It's almost a new way for us to test out an entirely new set of hypotheses. And maybe we were wrong about our original hypotheses in the first place. What makes us more smart than everyone else to be right more times than that?",
+      "zh": "(00:12:14)：\nLenny，关于这一点我常跟公司讲一件事：今年我们的工程产出总量，会比公司创立至今累计的工程产出还要多。这几乎意味着，每一年对我们来说都是一次重生，对吧？几乎是我们检验一整套全新假设的新机会。也许我们最初的假设本来就是错的。我们凭什么比别人更聪明、更能多次判断正确呢？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:12:46):\nThat's so empowering. It makes me think about... Uri Levine was on the podcast, co-founder of Waze, and he has this phrase that he wears on his shirt. His book is called this Fall in Love with the Problem, Not the Solution. And that feels like that's exactly what you're describing.",
+      "zh": "Lenny Rachitsky (00:12:46)：\n这话太给人力量了。它让我想起……Uri Levine 上过这个播客，他是 Waze 的联合创始人，他有句话印在自己的衣服上。他的书就叫《爱上问题，而不是解决方案》（Fall in Love with the Problem, Not the Solution）。感觉你说的正是这个意思。"
+    },
+    {
+      "en": "(00:12:59):\nOkay, so let's talk about Windsurf. What's the simplest way for people to understand what is Windsurf?",
+      "zh": "(00:12:59)：\n好，那我们聊聊 Windsurf。要让大家理解 Windsurf 是什么，最简单的说法是什么？"
+    },
+    {
+      "en": "Varun Mohan (00:13:04):\nYeah. So Windsurf is an IDE, right? It's an application to go out and build software and build applications. The crazy thing is a lot of people who use the product don't even probably know what an IDE is, which is crazy. And we'll get into that in a second.",
+      "zh": "Varun Mohan (00:13:04)：\n嗯。Windsurf 是一个 IDE，对吧？它是一个用来开发软件、构建应用的应用程序。有意思的是，很多用我们产品的人可能根本不知道 IDE 是什么，这挺疯狂的。这一点我们稍后再展开。"
+    },
+    {
+      "en": "(00:13:22):\nBut why did we go out and build Windsurf and what is Windsurf maybe? Why couldn't we have just done this on top of conventional IDEs like Visual Studio Code? So maybe just to get into this a little bit, as we saw that AI was getting more and more powerful, the way people go out and build technology, we thought the interface for that was going to change remarkably. It was not going to be a conventional pure text editor where the user is writing a handful of lines of code or most of the code and the IDE provides maybe some basic feedback on what the user is doing right or wrong. And the basic feedback could be, \"Hey, there's a bug in your software or compiler error in your software.\" It could do much more, right? It could actually go out and modify large chunks of code.",
+      "zh": "(00:13:22):\n但我们为什么要去做 Windsurf？Windsurf 到底是什么？为什么不能直接在 Visual Studio Code 这类传统 IDE 上做这件事？稍微展开说一下：随着我们看到 AI 越来越强大，我们认为人们构建技术的方式、以及与之配套的交互界面，都会发生显著变化。它不会再是一个传统的纯文本编辑器——用户写下几行代码、或者大部分代码，IDE 只是对用户做得对不对给出一些基础反馈。所谓基础反馈，可能就是\"嘿，你的软件里有个 bug\"或者\"你的软件有编译错误\"。它能做的远不止这些，对吧？它其实可以真正去修改大段大段的代码。"
+    },
+    {
+      "en": "(00:14:04):\nOne of the key pieces that we recognized was, with this new paradigm with AI, AI was probably going to write well over 90% of the software, in which case the role of a developer and what they're doing in the IDE is maybe reviewing code. Maybe it's actually a little bit different than what it is in the past. And we'll see this very soon with Windsurf. Maybe when you're using the product, actually a good chunk of the user's time is that you're reviewing what the AI is outputting. So we needed to build custom-review flows into the IDE to actually make it so that it was easier to actually go out and do that, right? Because the developer is not spending all their time writing code.",
+      "zh": "(00:14:04):\n我们意识到的一个关键点是：在 AI 带来的新范式下，AI 很可能会写出远超 90% 的软件代码。这样一来，开发者的角色、他们在 IDE 里做的事情，可能就变成了审查代码，跟过去不太一样了。这一点在 Windsurf 上很快就能看到：当你使用这个产品时，用户相当一部分时间其实是在审查 AI 输出的内容。所以我们需要在 IDE 里内置定制的审查流程，让这件事做起来更容易，对吧？因为开发者已经不再把全部时间花在写代码上了。"
+    },
+    {
+      "en": "(00:14:38):\nAnd this is the fundamental premise on why we built the product. We thought we were going to get limited a ton if we had very, very basic UI out there. And I'll give you even a simple example here. We have this auto-complete product that completes a handful of lines of code. Now we've actually launched this offering called Windsurf Tab that basically shows you refactors as well. And these refactors are almost inline refactors. And we were able to build a custom UI for that in Windsurf.",
+      "zh": "(00:14:38):\n这就是我们做这个产品的根本前提。我们认为，如果只有一个非常非常基础的 UI，我们会受到极大的限制。举个简单的例子：我们有一个自动补全功能，能补全几行代码。现在我们还推出了一个叫 Windsurf Tab 的功能，它基本上还能给你展示重构建议，而且这些重构几乎是内联（inline）呈现的。在 Windsurf 里，我们能为此做一套定制的 UI。"
+    },
+    {
+      "en": "(00:15:03):\nBut in VSCode, because of the access to the APIs, we needed to dynamically generate images right alongside the user's cursor because we just didn't have access to the capabilities to showcase and edit properly. And what we realized is immediately by porting over to Windsurf, our acceptance rate tripled. Same ML models, it just tripled. So what that, I guess, gave us confidence in is yeah, you could argue technology is very important. And I think technology is very important. But if our users are getting very little value from the technology we're sort of building, you need to really clarify, \"Maybe we do need to build a new surface and interface.\" And that's what Windsurf is.",
+      "zh": "(00:15:03):\n但在 VSCode 里，受限于 API 的开放程度，我们只能在用户光标旁边动态生成图片，因为我们根本拿不到合适展示和编辑所需的能力。而我们发现，仅仅是把这个功能搬到 Windsurf 上，采纳率就翻了三倍。同样的 ML 模型，就是翻了三倍。这件事让我们确信：是的，你可以说技术非常重要，我也认为技术非常重要。但如果用户从我们做的技术里获得的价值很少，你就得认真想清楚——\"也许我们真的需要做一个全新的载体和界面。\"这就是 Windsurf。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:15:39):\nSo the big bet you took there just to make this super clear, is you were initially working within existing IDEs that everyone was familiar with. And then it was like, \"This isn't going to get us where we need to go. We're going to try to convince people to switch to something completely new because it's going to be so much better. It's our own IDE.\"",
+      "zh": "Lenny Rachitsky (00:15:39):\n把这一点说得再清楚些：你们下的这个大注是，一开始你们是在大家都熟悉的现有 IDE 里做东西，后来发现\"这条路走不到我们想去的地方。我们要试着说服大家换到一个全新的东西上，因为它会好得多。这是我们自己的 IDE。\""
+    },
+    {
+      "en": "(00:15:56):\nI think maybe people may not recognize just how risky that is, convincing engineers to use something completely new. That's a huge deal.",
+      "zh": "(00:15:56):\n我觉得很多人可能没意识到这有多冒险——说服工程师去用一个全新的东西，这是件大事。"
+    },
+    {
+      "en": "Varun Mohan (00:16:02):\nYeah, no, of course. And one of the key pieces, maybe Lenny, that would be important to share is a lot of our developers do use Visual Studio Code. But there are lots of people that write in languages like Java, sort of C++ and so on and so forth, and they might use the JetBrains family of IDEs that like IntelliJ. And for us, we are actually still committed to building on those platforms, right? We just felt though that one of the dominant IDEs, which was Visual Studio Code, was limiting the sort of user interface that we could give to our actual customers.",
+      "zh": "Varun Mohan (00:16:02):\n是的，当然。Lenny，有一点值得说明：我们的很多开发者确实在用 Visual Studio Code。但也有很多人写 Java、C++ 之类的语言，他们可能用的是 JetBrains 系列的 IDE，比如 IntelliJ。对我们来说，我们依然坚持在这些平台上做开发，对吧？我们只是觉得，其中一个主流 IDE，也就是 Visual Studio Code，限制了我们能给到真实客户的用户界面。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:16:35):\nWhat is the current state of traction for Windsurf? You hear all these crazy numbers about all the competitors in your space. What can you share there for folks just to know?",
+      "zh": "Lenny Rachitsky (00:16:35):\nWindsurf 目前的增长情况怎么样？关于你这个赛道里的竞争对手，外面流传着各种夸张的数字。你能分享些什么，让大家有个概念？"
+    },
+    {
+      "en": "Varun Mohan (00:16:43):\nYeah, so maybe a handful. We launched the product a bit over four months ago. And in that period of time, over a million developers have tried the product. And obviously we have many hundreds of thousands of monthly active users right now.",
+      "zh": "Varun Mohan (00:16:43):\n好，说几个吧。我们的产品发布到现在四个多月。在这段时间里，超过一百万开发者试用过这个产品。显然，我们现在有几十万的月活跃用户。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:16:54):\nI love how these days like, \"oh, a million. Oh, no big deal.\" It's just the numbers are absurd these days. We're just getting used to just 100 million ARR here, million users in four months there. It's just like, \"Oh, of course. How could you not have that?\" But that's absurd. It's just like an insane time right now.",
+      "zh": "Lenny Rachitsky (00:16:54):\n我特别喜欢现在这种氛围：\"哦，一百万啊，没什么大不了。\"如今这些数字简直离谱。我们都习惯了——这边一亿美元 ARR，那边四个月一百万用户。就好像\"哦，那当然，你怎么可能没有呢？\"但这太夸张了。现在真是一个疯狂的时代。"
+    },
+    {
+      "en": "(00:17:12):\nYou touched on something that I wanted to get to later, but I may as well bring it up now, the question of just how engineering will change in the future. You throw out the stat that 90% of code is going to be written by AI in the future. Dario from Anthropic recently said the same thing. You guys have a really interesting glimpse into just how things will look in the future.",
+      "zh": "(00:17:12):\n你刚才提到了一件我本来打算后面再聊的事，不过现在就拿出来说也行：未来的工程开发会变成什么样。你抛出了一个数据——未来 90% 的代码将由 AI 来写。Anthropic 的 Dario 最近也说了同样的话。你们对未来会是什么样子，有着非常有意思的一手观察。"
+    },
+    {
+      "en": "(00:17:31):\nSo I guess the question is just, how do you think coding specifically will look in the next few years, how different will it be from today?",
+      "zh": "(00:17:31):\n所以我想问的是：你觉得接下来几年，写代码这件事具体会变成什么样？跟今天会有多大不同？"
+    },
+    {
+      "en": "Varun Mohan (00:17:39):\nI think when we think about what is an engineer actually doing, it probably falls into three buckets, right? What should I solve for? How should I solve it? And then solving it. I guess everyone who's working in this space is probably increasingly convinced that solving it, which is just the pure, \"I know how I'm going to do it\" and just going and doing it. AI is going to handle vast majority, if not all of it. In fact, it probably actually, with some of the work that we've done in terms of deeply understanding code bases, how should I solve it is also going to get closer and closer to getting done. If you deeply understand the environment inside an organization, if you deeply understand the code base, how you should solve it, given best practices when the company also gets solved.",
+      "zh": "Varun Mohan (00:17:39):\n我觉得，如果想清楚一个工程师到底在做什么，大概可以分成三类，对吧？我该解决什么问题？我该怎么解决它？然后就是去解决它。我想在这个领域里做事的人，恐怕都越来越确信：第三件事，也就是纯粹的\"我知道该怎么做，然后动手去做\"，AI 会承担绝大部分，甚至全部。事实上，凭借我们在深度理解代码库方面做的一些工作，\"我该怎么解决它\"这一步，恐怕也会越来越接近被搞定。如果你深入理解一个组织内部的环境，深入理解它的代码库，那么在公司最佳实践的前提下该怎么解决问题，这件事也会被解决掉。"
+    },
+    {
+      "en": "(00:18:19):\nSo I think what engineering kind of goes to is actually what you wanted engineers to do in the first place, which is, what are the most important business problems that we do need to solve? What are the most important capabilities that we need our application, our product to have? And actually going and prioritizing those and actually going and making the right technical decisions to go out and doing it. And I think that's where engineering is probably heading towards.",
+      "zh": "(00:18:19):\n所以我认为，工程最终会回归到你一开始就希望工程师去做的事情：我们最需要解决的业务问题是什么？我们的应用、我们的产品最需要具备哪些能力？然后真正去排优先级，做出正确的技术决策，把它落地。我觉得这就是工程正在走向的方向。"
+    },
+    {
+      "en": "(00:18:40):\nNow, does that mean that no one needs a CS degree? I think that's maybe a little bit overplayed a little bit just because maybe here's my argument for that. A lot of developers nowadays that build full stack applications, at least until a handful of years ago, they probably went to college and took an operating system course. And in theory, they're not really playing around with the operating system, like the kernel scheduler very frequently. But do those principles help them in understanding why their applications are slow? Do they help them in understanding why some design decisions are better than the other? Yeah, that makes them a much better engineer than another engineer. And I think that idea and the understanding of what's going on at the bottom will make a good engineer even better. But also at the same time, it empowers a bunch of people that never understood all of those things, how to actually build as well, which is another remarkable sort of thing that fell out through this whole process.",
+      "zh": "(00:18:40):\n那么，这是不是意味着没人需要计算机学位了？我觉得这个说法有点被过度渲染了，我说说我的理由。今天很多做全栈应用的开发者，至少在几年前，他们上大学时大概都修过操作系统课。理论上讲，他们并不经常真的去折腾操作系统，比如内核调度器。但那些原理有没有帮他们理解自己的应用为什么慢？有没有帮他们理解为什么某些设计决策比另一些更好？有的，这让他们的工程水平明显高于另一个工程师。我认为这种理念、这种对底层发生了什么的认知，会让一个好工程师变得更好。但与此同时，它也赋能了一大批从来不懂这些东西的人，让他们也能真正动手构建——这是整个过程中涌现出来的另一件了不起的事。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:19:33):\nI don't know if you have kids, but just say you had kids or you had niece or nephew going into college, let's say, would you suggest they do do computer science or would you suggest you're not going to have a good time if that's the career you choose right now?",
+      "zh": "Lenny Rachitsky (00:19:33):\n我不知道你有没有孩子，但假设你有孩子，或者有个即将上大学的侄子侄女，你会建议他们学计算机吗？还是说你会告诉他们，如果现在选这条路当职业，日子不会太好过？"
+    },
+    {
+      "en": "Varun Mohan (00:19:47):\nYeah. Maybe I think back a little bit. So I went to MIT. A lot of us at the company went to MIT together on the engineering team. I think when I think about what we learned the most for engineering or computer science, it was not exactly like how do you write code. That is almost a given that you can write code after going to college. It's more like the principles of how you think about a problem and how you break it down and how you solve it in an interesting way.",
+      "zh": "Varun Mohan (00:19:47):\n嗯，我稍微回想一下。我上的是 MIT，公司工程团队里很多人都是 MIT 的同学。回想我们在工程或计算机科学上收获最大的东西，其实并不是怎么写代码。上完大学之后会写代码，这几乎是理所当然的。更重要的是那些原理：你怎么思考一个问题，怎么把它拆解开来，怎么用有意思的方式把它解决掉。"
+    },
+    {
+      "en": "(00:20:15):\nSo an example of a class that I really enjoyed was our distributed systems class. And there, you're kind of reading through literature and understanding how some design decisions were kind of made. And I think it's more like a problem solving kind of course and a major. It's a major of how you solve problems given some constraints of how computers today function, right? Like, here's the speed at which memory sort of operates. Here's the speed at which... Here's how much computation you can do in one cycle or one second. And based on that, you can make some trade-offs and solve a problem.",
+      "zh": "(00:20:15):\n举个例子，我特别喜欢的一门课是分布式系统。在那门课上，你要读大量文献，理解某些设计决策当初是怎么做出来的。我觉得它更像是一门关于解决问题的课，我们这个专业也是——在当今计算机运作方式的种种约束下，你该怎么解决问题，对吧？比如，内存的运行速度是这样的，一个时钟周期或一秒钟里你能做多少计算，等等。基于这些，你就可以做一些取舍，把问题解决掉。"
+    },
+    {
+      "en": "(00:20:45):\nSo I don't know if I would say that you shouldn't go get a computer science degree. I think computer science is almost synonymous with problem solving. In that case, I think it's pretty valuable. Is everything you learn in your computer science degree useful? I'd say a lot of things that I learned in my computer science degree are not useful. I'll give you an example. I took a parallel computing class in Julia. I don't think Julia is a very popular programming language anymore. Am I very sad that I took the class? No. The principles of parallel computing are still very useful, I would say, today.",
+      "zh": "(00:20:45):\n所以我不会说你不该去读个计算机科学学位。在我看来，计算机科学几乎就等同于解决问题。从这个角度说，它相当有价值。那你学的每样东西都有用吗？我得说，我在计算机科学学位里学到的很多东西都没什么用。举个例子，我上过一门用 Julia 讲并行计算的课。我不觉得 Julia 现在还算流行的编程语言了。那我很后悔上这门课吗？不。并行计算的原理，我认为到今天依然非常有用。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:21:12):\nSo what I'm hearing is, skills that you still want to build, whether it's computer science or maybe some version of computer science, is kind of building the mental model of how computers and systems work.",
+      "zh": "Lenny Rachitsky (00:21:12):\n所以我听到的是，你仍然想去培养的那些能力——不管是计算机科学，还是某种版本的计算机科学——核心是建立起一套心智模型，理解计算机和系统是怎么运作的。"
+    },
+    {
+      "en": "Varun Mohan (00:21:12):\nThat's right.",
+      "zh": "Varun Mohan (00:21:12):\n没错。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:21:23):\nParallel processing, memory, hard drives, internet, things like that. And then there's just problem solving skills, being able to solve interesting problems. Is there any other skills you think people should be investing more in with the rise of AI building more and more of our products?",
+      "zh": "Lenny Rachitsky (00:21:23):\n并行处理、内存、硬盘、互联网，诸如此类。然后就是解决问题的能力，能解决有意思的问题。随着 AI 越来越多地承担我们产品的构建工作，你觉得还有哪些能力是人们应该加大投入的？"
+    },
+    {
+      "en": "Varun Mohan (00:21:37):\nI think one of the things that's maybe a little bit undervalued is this kind of agency piece. And I think about this a lot, which is, you have a lot of people that could go through college and go through school and they're basically told exactly what to do on a P-set. They're given these very, very, I would say, well-defined paths that they need to take. I think maybe in society and just school, we don't prioritize how do you make sure you get people with real agency that want to build something, right? Their goal is not just to maybe graduate from college and then get a job at a big tech company where they're told exactly what to do or where to put the pixel for this one website. I think that's maybe a skill set that is undervalued just right now, probably in the last maybe 10 years or so. And I think that's going to be really, really important.",
+      "zh": "Varun Mohan (00:21:37):\n我觉得有一样东西可能被低估了，就是主动性（agency）。这件事我想了很多：很多人一路读完中学、读完大学，在习题集（P-set）上别人告诉他们做什么，他们就做什么。他们拿到的是一条条极其明确、界定得清清楚楚的路径。我觉得无论在社会还是在学校，我们都没有把\"如何培养出真正有主动性、真心想造点东西的人\"放在优先位置，对吧？他们的目标不该只是大学毕业，然后进一家大厂，在那里被人明确告知该做什么、这个网站上的这个像素该放在哪儿。我认为这套能力在当下是被低估的，大概过去这十年左右都是如此。而它会变得非常非常重要。"
+    },
+    {
+      "en": "(00:22:27):\nFor a startup, obviously these are skills that we just look for. We look for people that are really high agency because we just recognize that by default, if we don't innovate and do crazy things, we're going to die. The company is just going to die. So we just look for this, right? But I would say for most software engineering jobs, that's probably not the case. Just think about big company X and what they're hiring for on the average software engineering interview. It probably doesn't look like that.",
+      "zh": "(00:22:27):\n对创业公司来说，这显然就是我们看重的能力。我们要找主动性极强的人，因为我们很清楚：默认情况下，如果我们不创新、不做点疯狂的事，我们就会死。公司就是会死。所以我们就是照着这个去找人，对吧？但我要说，对大多数软件工程岗位而言，情况恐怕不是这样。你想想某家大公司 X，看看他们普通的软件工程面试在考什么，大概就不是这个样子。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:22:52):\nI love how you phrased that. If we don't do crazy things and innovate, we're going to die. That would be a great title for this podcast episode. And I think, I know, it's 100% true. There's just a lot of crazy things happening and a lot of innovation happening. And if you can't keep up, you'll die.",
+      "zh": "Lenny Rachitsky (00:22:52):\n我太喜欢你这句话了：如果我们不做疯狂的事、不创新，我们就会死。这拿来当这期播客的标题太合适了。而且我知道，这百分之百是真的。现在有太多疯狂的事情在发生，太多创新在发生。你要是跟不上，你就会死。"
+    },
+    {
+      "en": "(00:23:07):\nSo let's talk about hiring. You have a really interesting approach to hiring. There's a few questions I have here. One is just how do you... I know you try to stay really lean. That's a common theme across all the AI startups these days. How do you know when it's time to hire someone?",
+      "zh": "(00:23:07):\n那我们聊聊招聘吧。你在招聘上有一套很有意思的做法。我这儿有几个问题。第一个是，你怎么……我知道你们尽量保持精简，这也是如今所有 AI 创业公司的共同主题。你怎么判断什么时候该招人了？"
+    },
+    {
+      "en": "Varun Mohan (00:23:22):\nI love the idea of being a lean company, but I don't idolize it in the way that, \"Hey, it is a dream to be a 10% or 20% company that's making 50, 100, 200 million in revenue.\" That's not, I think, what we idolize inside the company.",
+      "zh": "Varun Mohan (00:23:22):\n我很喜欢精简公司这个理念，但我并不把它神化成：\"嘿，梦想就是做一家只有十个人、二十个人的公司，却能做到五千万、一亿、两亿美元的营收。\"我觉得这不是我们公司内部推崇的东西。"
+    },
+    {
+      "en": "(00:23:36):\nI think what we idolize is, be the smallest company we can be to satisfy our ambitions. That's what the goal is. And maybe, Lenny, the way I would sort of put that out there is, if I told you, \"Hey, I'm going to build an autonomous vehicle,\" and I said our team is 10 people, you should rightfully say, \"Hey Varun, you're not serious. And you'd be right. I'm not serious at that point. So I think the answer is, what is the minimum number of people to go out and build the crazy ambition project that you have?",
+      "zh": "(00:23:36):\n我们推崇的是：在能撑起我们野心的前提下，做尽可能小的公司。这才是目标。Lenny，我可能会这么解释：如果我告诉你\"嘿，我要造一辆自动驾驶汽车\"，然后我说我们团队只有十个人，你完全有理由说：\"Varun，你不是认真的。\"而且你说得对，那种情况下我确实不是认真的。所以我觉得答案是：要去做你那个野心勃勃的疯狂项目，最少需要多少人？"
+    },
+    {
+      "en": "(00:24:04):\nAnd I think the project we are trying to go out and do, which is completely transform the way software gets built, we've mentioned this [inaudible 00:24:11] the company, our goal is to reduce the time it takes to build apps and technology by 99%, right? It is a tremendously sort of ambitious goal. And it's not possible for us to be a 10, 20, 30, 40 person engineering team in the long term and actually satisfy that goal. We think there's a very, very high ceiling. So that's maybe the first key piece there. It's like, if we can crack actually being a fairly sizable company but still operate as if we're a startup, that's the dream. That's the dream.",
+      "zh": "(00:24:04):\n而我们想做的这个项目，是彻底改变软件的构建方式。我们提过这个[听不清 00:24:11]，公司的目标是把构建应用和技术所需的时间缩短 99%，对吧？这是个极其宏大的目标。长期来看，我们不可能靠一支十人、二十人、三十人、四十人的工程团队去真正实现它。我们认为天花板非常非常高。所以这大概是第一个关键点：如果我们能破解这道难题——成为一家规模相当大的公司，却依然像创业公司那样运转——那就是梦想。那就是梦想。"
+    },
+    {
+      "en": "(00:24:40):\nIn terms of hiring philosophy, the way we sort of think about things is, we only hire for a role if we're actually underwater for that function. So let's say we're going out and building inference technology. Unless we're underwater there, we will not go out and hire someone to go out and work for that. And the reason for that is, I actually think this is a feature. When you hire for a role and you already have enough people there, you get a lot of weird politics that ultimately ends up happening. And it's not because people are bad people. I think most people are really well-intentioned. But what happens when you have people that join a company and in reality you didn't really need them? They will go out and manufacture some other thing that they should go work on. They will go out and figure out something else to work on. And realistically, it's not that important, but they will go out and try to convince the rest of the organization that it is important.",
+      "zh": "(00:24:40):\n至于招聘理念，我们的思路是：只有当某个职能确实已经忙不过来、扛不住了，我们才会为这个岗位招人。比如说我们要去做推理（inference）技术，除非那块真的扛不住了，否则我们不会专门招个人来做这件事。原因在于，我其实认为这是个优点。当你在人手已经足够的地方再招一个人，最后就会冒出各种奇怪的政治斗争。这不是因为人是坏人，我觉得大多数人都是出于好意。但当有人加入公司，而实际上你并不需要他时，会发生什么？他会去制造出另一件他\"应该\"去做的事，他会给自己找出别的活儿来干。而现实是，那件事并没那么重要，但他会去说服组织里的其他人相信它很重要。"
+    },
+    {
+      "en": "(00:25:30):\nI just think as a startup, we don't have the bandwidth to go out and deal with that, right? For me, I would like to see everyone just almost be raising their hands up being like, \"I'm dying. We need one more person.\" And that's when we go out and hire someone. And one of the analogies I like to give is, I want the company to almost be this dehydrated entity and every hire is like a little bit of water. And we only go back and hire someone when we're back to being dehydrated.",
+      "zh": "(00:25:30):\n我只是觉得，作为创业公司，我们没有精力去应付这些，对吧？对我来说，我希望看到的是每个人都举着手喊：\"我快撑不住了，我们需要再加一个人。\"这时候我们才去招人。我喜欢用的一个比喻是：我希望公司几乎是一个处于脱水状态的机体，每一次招聘就像补一点水。只有当我们重新回到脱水状态时，才会再去招人。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:25:57):\nI love this metaphor so much. And it sounds painful. It sounds painful that you need to be underwater and raising your hand, \"I'm about to die and dehydrated.\" But I also know that it's a really exciting way to work. It sounds hard, but if you're in it, it's just like... I guess talk about just that side of it because I think it could sound like, \"This is terrible. I don't want to work this way.\"",
+      "zh": "Lenny Rachitsky (00:25:57):\n我太喜欢这个比喻了。不过听起来挺痛苦的。你得忙到扛不住、举手喊\"我快死了、我脱水了\"，这听着很痛苦。但我也知道，这其实是一种很令人兴奋的工作方式。听起来很难，可如果你身在其中，那就……我想请你讲讲这一面，因为光听前面那些，可能会让人觉得：\"这也太糟了，我可不想这么工作。\""
+    },
+    {
+      "en": "Varun Mohan (00:26:19):\nYou know what I actually think, Lenny? It's really good for a handful of reasons, which is that a lot of the... We respect and trust the people that work at the company. So this forces ruthless prioritization. You have a team that's going out and doing something. They will never ask to work on something that's not important. In fact, if there are two things that they're working on, they're just going to just tell me, \"Hey, there are two things on my plate. I just don't have the ability to do two. I can only do one.\" And they will pick the one that's most important.",
+      "zh": "Varun Mohan (00:26:19):\nLenny，你知道我真实的想法吗？我觉得这样其实很好，原因有好几个。我们尊重并信任在公司工作的每一个人。而这种状态会逼出毫不留情的优先级排序。一个团队在做某件事，他们绝不会主动要求去做一件不重要的事。事实上，如果手头有两件事，他们会直接跟我说：\"嘿，我盘子里有两件事，我没能力两件都做，只能做一件。\"然后他们会挑最重要的那一件。"
+    },
+    {
+      "en": "(00:26:45):\nAnd this actually goes back to one thing that I think is true about startups and just companies in general. You don't win by doing 10 things well. You win by doing one thing really well and maybe you fail nine things. This is the thing that I've told the company, \"This is very different than school,\" right? In school you optimize for your total GPA. But for companies, I just need to get an A+ on the one class that matters. And then I can get an F in all the other classes. And an F in all the other classes doesn't mean just doing illegal things. That basically means you just deprioritize things that don't matter. That actually forces this organizational prioritization that is just really, really good.",
+      "zh": "(00:26:45):\n这其实又回到我认为关于创业公司、乃至所有公司的一个真相：你不是靠把十件事都做好而赢的，你是靠把一件事做到极好而赢的，哪怕另外九件事都失败了。我跟公司说过：\"这跟上学完全不一样。\"在学校，你优化的是总 GPA；但在公司，我只需要在那门真正重要的课上拿 A+，其他所有课我都可以拿 F。而其他课拿 F，并不意味着去干违法的事，而是说你干脆把那些不重要的事往后排。这恰恰逼出了一种组织层面的优先级排序，而这真的非常非常好。"
+    },
+    {
+      "en": "(00:27:22):\nAnd Douglas and I, Douglas being my co-founder, we can tell the company, \"These are the two things that are the most important.\" But if we go out and tell these are the two things that are the most important to the company and then we put the company has 20% more people than necessary, what's going to ultimately happen? It's almost a forcing function for ruthless prioritization to have fewer people or people that are just underwater internally at the company.",
+      "zh": "(00:27:22):\n我和 Douglas——他是我的联合创始人——可以告诉全公司：\"这两件事是最重要的。\"但如果我们对外宣布这两件事最重要，同时公司的人数又比实际需要的多出 20%，最后会发生什么？所以，人少一点，或者说让公司内部的人手一直处于忙不过来的状态，几乎就是一种倒逼机制，逼着你做残酷的优先级取舍。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:27:46):\nEveryone listening that works at a big company knows exactly what you mean when you described when there's just too many people, they will all find work to do and they will all be pitching ideas. They all want to show impact, they want to do well in their performance reviews. That's just the nature of too many people at a company. And so I think this all really resonates.",
+      "zh": "Lenny Rachitsky (00:27:46):\n所有在大公司待过的听众都完全明白你在说什么：人一旦太多，每个人都会给自己找活干，每个人都会提各种想法。他们都想体现自己的影响力，都想在绩效考核里拿个好成绩。这就是公司人太多的必然结果。所以我觉得你说的这些特别能引起共鸣。"
+    },
+    {
+      "en": "(00:28:04):\nTo even getting even deeper on just what it looks like when someone's underwater to tell you it's time to hire, is it just someone coming to you, \"Varun, I need someone on this team. This is just not possible\"? What does that look like even more practically?",
+      "zh": "(00:28:04):\n再往深一层说，一个人\"忙不过来\"、到了该招人的时候，具体是什么样子？是有人直接来找你说\"Varun，这个团队得加人了，这样下去根本做不完\"吗？更具体一点是什么样的？"
+    },
+    {
+      "en": "Varun Mohan (00:28:16):\nYeah, I think it's basically along those lines. It's that, \"Hey, there's some pressure to get something done in a short period of time.\" By the way, one of the things that we do believe though for software, if you want to do great things, it's not possible to just say, \"Hey, I want to get it done in one month\" if it is like... Because you have to think about it from this perspective. If a software project could get built in two to three weeks, what does that really mean about the true complexity and differentiation of what you built? It's probably not very high, unless you believe you are way smarter than everyone else. But I think that's hubris, right? I think we actually have a very exceptional engineering team. But also at the same time, I don't think our engineering team is so exceptional that we can do things in three weeks that the rest of the world can't do in six to nine months. That's kind of stupid to believe that.",
+      "zh": "Varun Mohan (00:28:16):\n对，基本就是这样。就是有人说：\"嘿，要在这么短的时间里把某件事做完，压力很大。\"顺便说一句，在软件这件事上我们有一个信念：如果你想做出真正了不起的东西，就不可能随口说\"我希望一个月内搞定\"。因为你得从这个角度想：如果一个软件项目两三周就能做出来，那说明你做的东西真正的复杂度和差异化有多高？大概率不高——除非你觉得自己比其他所有人都聪明得多。但我觉得那是自负，对吧？我确实认为我们有一支非常出色的工程团队。但同时我也不觉得我们的工程团队出色到能用三周做完别人六到九个月都做不出来的事。相信这种事挺蠢的。"
+    },
+    {
+      "en": "(00:28:57):\nSo I think basically it comes down to that person coming out and being like, \"Hey, look, I don't have enough time to do X.\" Us having a conversation to be like, \"Okay, what can you do then?\" And if the answer is, \"I can only do less than that,\" then maybe we make a decision actually, \"Oh wow, that's great. Maybe we actually should deprioritize Y.\" Because this is actually also another thing that's very hard even for people like me and my co-founder. It's that we also want to do a lot of things. There's an urge to do a lot of things. But if we are forced to make a decision constantly on like, \"We cannot do X,\" it's very clarifying. It's very clarifying because our engineering interview process is also extremely low acceptance rate. So it's not very easy for us to very quickly spin up people and have them join the company really, really quickly either.",
+      "zh": "(00:28:57):\n所以基本上就是那个人站出来说：\"你看，我没有足够的时间做 X。\"然后我们坐下来聊：\"好吧，那你能做什么？\"如果答案是\"我只能做比这更少的事\"，那我们可能就会做一个决定：\"哦，那太好了，也许我们真的应该把 Y 往后放。\"因为这也是另一件很难的事，哪怕对我和我的联合创始人来说也一样——我们也想做很多事，总有想做很多事的冲动。但如果我们被迫不断做\"我们做不了 X\"这样的决定，思路反而会变得非常清晰。之所以清晰，还因为我们工程岗面试的通过率极低，所以我们也没法很快把人招进来、让他们迅速上手。"
+    },
+    {
+      "en": "(00:29:43):\nSo I think it's clarifying for everyone. It's clarifying for the person that wants more people. We can just tell them, \"Hey look, we don't believe you should be doing this other thing.\" And it's also clarifying for us because we can also get on the same page with them. And sometimes we just kind of agree, \"Hey...\" Our teams are very flexible that, \"Hey, actually we do need to get something done.\" And one of the things that we've kind of tried to make sure is true on our engineering team is, people's value to the company does not have anything to do with the size of their team. There are projects inside the company, there are directly responsible individuals for these projects inside the company. And if we feel like one project is very important, then people can move from one project to the next.",
+      "zh": "(00:29:43):\n所以我觉得这对所有人都是种澄清。对那个想要更多人手的人来说是澄清——我们可以直接告诉他：\"我们认为你不该做另外那件事。\"对我们自己也是澄清，因为我们可以和他在同一件事上达成共识。有时候我们也会认同：\"好吧……\"我们的团队非常灵活，\"确实，这件事我们必须做成\"。我们在工程团队里一直努力确保的一点是：一个人对公司的价值，跟他团队的大小没有任何关系。公司里有各种项目，每个项目都有直接责任人（DRI）。如果我们觉得某个项目非常重要，人就可以从一个项目调到另一个项目。"
+    },
+    {
+      "en": "(00:30:21):\nThere's no notion of someone owning people at the company. That is a very bad and gnarly idea. In fact, the person that is the most valuable at the company is the person that can do the most crazy sort of project out there with as few people as possible. And that's what you should be rewarding internally.",
+      "zh": "(00:30:21):\n公司里不存在谁\"拥有\"某些人这种概念。那是个非常糟糕、非常麻烦的想法。事实上，公司里最有价值的人，是能用尽可能少的人做出最疯狂项目的那个人。这才是你在内部应该奖励的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:30:35):\nHow many people do you have at coding at this point?",
+      "zh": "Lenny Rachitsky (00:30:35):\n你们现在有多少人？"
+    },
+    {
+      "en": "Varun Mohan (00:30:37):\nSo we have close to 160 people and the engineering team is over 50 people right now.",
+      "zh": "Varun Mohan (00:30:37):\n我们接近 160 人，工程团队现在超过 50 人。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:30:42):\nAwesome. Oh, what's the other bigger functions? So [inaudible 00:30:46]-",
+      "zh": "Lenny Rachitsky (00:30:42):\n厉害。哦，其他比较大的职能有哪些？所以 [听不清 00:30:46]——"
+    },
+    {
+      "en": "Varun Mohan (00:30:46):\nWe have go-to-market. We have a... Yeah.",
+      "zh": "Varun Mohan (00:30:46):\n我们有 go-to-market（市场与销售）。我们还有……嗯。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:30:48):\nOh, right. Okay. I want to talk about that, the sales learning that you guys had. Okay. But let's close out this hiring conversation. So we talked about what you look for... To tell you it's the time to hire, what do you look for in the people that you interview and hire?",
+      "zh": "Lenny Rachitsky (00:30:48):\n哦对，好的。我想聊聊那个，你们在销售上学到的东西。好，不过我们先把招聘这个话题收个尾。刚才我们聊了什么信号会让你觉得该招人了……那你在面试和招人时，看重的是什么？"
+    },
+    {
+      "en": "Varun Mohan (00:31:01):\nOne of the key pieces that we look for, we have a very high technical bar. So assuming that they actually meet the technical bar, I think we sort of look for people that are really, really passionate about the mission of what we're actually trying to solve and people that are willing to work very hard. I think one of the things that we don't try to do is convince people, \"Hey look, we are a very chill company and it's great to work here.\" I think, no, this is a very exciting space. It's very competitive. You should expect us to lose if the people at the company are not kind of... They're not working very hard. And I think one of the biggest dog whistles I hear is, when I ask people how hard are you willing to work, some people actually ultimately say, \"Hey, I work very smart.\" And I basically ask them a question, \"If we have many smart people at our company that also work hard, what's the differentiator going to be? Are you just going to pull them down?\"",
+      "zh": "Varun Mohan (00:31:01):\n我们看重的一个关键点是技术门槛非常高。假设候选人确实过了技术这道关，那我们想找的是真正对我们试图解决的使命充满热情、并且愿意拼命干的人。有一点我们不会去做，就是去说服别人：\"你看，我们是家很轻松的公司，在这儿工作特别舒服。\"不，这是个非常激动人心的领域，竞争极其激烈。如果公司里的人不够拼，你就该预期我们会输。我听到的最大的危险信号之一是：当我问一个人愿意多努力工作时，有些人最后会说\"我工作很聪明（work smart）\"。我就会反问一句：\"如果我们公司有很多既聪明又努力的人，你的差异化在哪？你是打算把他们往下拉吗？\""
+    },
+    {
+      "en": "(00:31:48):\nBecause I think one of the things that's true about companies is it's like this massive group project. And I think the thing about a person that is not pulling their weight that's bad. It's not the productivity, right? At some point when the company becomes many hundreds of engineers, I'm not going to be thinking about the one engineer that's not pulling their weight. It's the team of people they work with that are almost basically saying, \"Is this the bar internally at the company? Is this the expectation?\" And I guess, Lenny, if I told you you have a team of five people and the four other people you're working with just don't care, how much are you going to feel like you should care?",
+      "zh": "(00:31:48):\n因为我觉得公司有个特点：它就像一个巨大的小组作业。一个人不出力，糟糕的地方在哪？不是产出本身，对吧？等公司发展到几百个工程师的时候，我不会去盯着某一个不出力的工程师。问题在于和他共事的那群人，他们几乎是在问：\"这就是公司内部的标准吗？这就是我们对彼此的期待吗？\"Lenny，假如我告诉你，你所在的团队有五个人，另外四个人都无所谓、不上心，你还会有多想把这件事当回事？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:32:21):\nNot too much.",
+      "zh": "Lenny Rachitsky (00:32:21):\n不会太当回事。"
+    },
+    {
+      "en": "Varun Mohan (00:32:22):\nExactly. So for us, I think that's what we more care about. We have a culture where it's very collaborative. It's not an individual sport, but people feel like they can rely on other people to get complex sort of tasks done.",
+      "zh": "Varun Mohan (00:32:22):\n正是如此。所以对我们来说，这才是我们更在意的。我们的文化非常强调协作，这不是个人项目，但每个人都觉得自己可以依靠其他人一起把复杂的任务完成。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:32:35):\nSo the question you asked there just basically is, how hard are you willing to work? How hard do you want to work? And I know some people, there's this whole group of folks that are just like work-life balance, \"How dare you ask me to work crazy hours?\" And I love just the filter upfront of, \"If you work here, you will work really hard. You'll work a lot of hours. It's a crazy space to be in. And we will win by working smart and also really hard.\"",
+      "zh": "Lenny Rachitsky (00:32:35):\n所以你问的那个问题其实就是：你愿意多努力工作？你想多拼？我知道有一整拨人特别看重 work-life balance，会说\"你凭什么让我加班加到疯？\"我很喜欢你这种一开始就把话挑明的筛选方式：\"来这儿工作，你就会非常拼，会工作很长时间。这是个疯狂的领域。我们要靠既聪明又拼命地干来赢。\""
+    },
+    {
+      "en": "Varun Mohan (00:33:02):\nYeah.",
+      "zh": "Varun Mohan (00:33:02):\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:33:03):\nYou said at some point earlier that your engineering pass rate, as you said, it was like 0.6% of candidates, something like that.",
+      "zh": "Lenny Rachitsky (00:33:03):\n你前面提到过，你们工程岗的通过率大概是候选人的 0.6%，差不多是这个数。"
+    },
+    {
+      "en": "Varun Mohan (00:33:10):\nYeah, it's probably post or take home. It's probably that actually. So the take home itself filters probably another 10, 15X on top of that.",
+      "zh": "Varun Mohan (00:33:10):\n对，那大概是现场面试之后、或者带回家的作业之后的数字。应该就是那样。带回家的那道题本身，大概还会在此基础上再筛掉 10 到 15 倍的人。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:33:19):\nHere's a question that I've been hearing more and more, is just, how do you do interviews these days with tools like Windsurf out there that solve all your problems?",
+      "zh": "Lenny Rachitsky (00:33:19):\n有个问题我最近听到得越来越多：现在有 Windsurf 这类工具能帮你把所有题都解了，你们还怎么做面试？"
+    },
+    {
+      "en": "Varun Mohan (00:33:25):\nWe are okay with people using the tools because I think one of the worst things is like, if someone comes here and doesn't like using these tools, we believe there are massive productivity improvements. We do bring people into the company on site so we can actually see how they think through problems on a whiteboard and all these other pieces. So we do want to see how they think on their feet and hopefully they're not just taking what we're saying, putting it in a voice translator and sticking it into ChatGPT and getting the answer out.",
+      "zh": "Varun Mohan (00:33:25):\n我们不介意候选人用这些工具，因为我觉得最糟的情况之一是：有人来了却不喜欢用这些工具——我们相信它们能带来巨大的生产力提升。我们确实会让候选人到公司现场来，这样我们能真正看到他们在白板上是怎么思考问题的，以及其他种种环节。所以我们想看到的是他们临场思考的能力，希望他们不是把我们说的话丢进语音转文字，再塞进 ChatGPT，然后把答案念出来。"
+    },
+    {
+      "en": "(00:33:51):\nSo there is a way to do this. My viewpoint on this is the tools are really, really important, but I do think we still look for some problem solving ability. If the only way you can solve a hard problem is put it into ChatGPT, I think that's a concern to us.",
+      "zh": "(00:33:51)：\n所以还是有办法识别的。我的看法是，工具确实非常非常重要，但我们仍然会考察一定的解决问题的能力。如果你解决一道难题的唯一办法就是把它丢进 ChatGPT，那对我们来说是个隐忧。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:34:07):\nToday's episode is brought to you by Coda. I personally use Coda every single day to manage my podcast and also to manage my community. It's where I put the questions that I plan to ask every guest that's coming on the podcast. It's where I put my community resources, it's how I manage my workflows.",
+      "zh": "Lenny Rachitsky (00:34:07)：\n本期节目由 Coda 赞助。我自己每天都在用 Coda 管理我的播客，也用它管理我的社区。我打算问每位上节目嘉宾的问题，都放在里面；我的社区资源放在里面；我的工作流也是靠它来管理的。"
+    },
+    {
+      "en": "(00:34:22):\nHere's how Coda can help you. Imagine starting a project at work and your vision is clear, you know exactly who's doing what and where to find the data that you need to do your part. In fact, you don't have to waste time searching for anything because everything your team needs from project trackers and OKRs to documents and spreadsheets lives in one tab all in Coda. With Coda's collaborative all in one workspace, you get the flexibility of docs, the structure of spreadsheets, the power of applications, and the intelligence of AI all in one easy to organize tab.",
+      "zh": "(00:34:22)：\nCoda 能怎么帮到你？想象一下，你在公司启动一个项目，目标很清晰，你清楚谁负责什么，也知道去哪儿找完成自己那部分工作所需的数据。事实上，你根本不用浪费时间到处找东西，因为团队需要的一切——从项目进度表、OKR 到文档和表格——都在 Coda 的同一个标签页里。有了 Coda 这个协作式的一体化工作空间，你可以在一个便于整理的标签页里，同时获得文档的灵活、表格的结构化、应用的能力，以及 AI 的智能。"
+    },
+    {
+      "en": "(00:34:54):\nLike I mentioned earlier, I use Coda every single day. And more than 50,000 teams trust Coda to keep them more aligned and focused. If you're a startup team looking to increase alignment and agility, Coda can help you move from planning to execution in record time. To try it for yourself, go to coda.io/lenny today and get six months free of the team plan for startups. That's C-O-D-A, .io/lenny to get started for free and get six months of the team plan. coda.io/lenny.",
+      "zh": "(00:34:54)：\n就像我前面说的，我每天都在用 Coda。已经有超过 5 万个团队信赖 Coda，让他们更对齐、更专注。如果你是一个希望提升协同与敏捷度的创业团队，Coda 能帮你以创纪录的速度从规划走向执行。想亲自试试，今天就访问 coda.io/lenny，可以免费获得六个月面向创业团队的 Team 套餐。也就是 C-O-D-A，点 io/lenny，免费开始使用，并获得六个月的 Team 套餐。coda.io/lenny。"
+    },
+    {
+      "en": "(00:35:24):\nOkay. Let's talk about this go-to-market sales experience that you guys had. So you started obviously like most people, started building without sales team. And then you realized, from what I hear, that that was a huge miss and a big opportunity to talk about there because that's really unique, I think, that you guys have a large sales team and go-to-market team.",
+      "zh": "(00:35:24)：\n好，我们来聊聊你们在市场推广（go-to-market）和销售上的经历。显然，你们跟大多数人一样，一开始是没有销售团队就开始做产品的。后来据我所知，你们意识到这是个巨大的疏漏，也是个很大的机会，值得好好讲讲——因为我觉得你们有一支规模不小的销售和市场推广团队，这一点相当独特。"
+    },
+    {
+      "en": "Varun Mohan (00:35:40):\nYeah, we actually made this decision pretty early in the company's history, I would say. We hired our VP of sales over a year ago actually. And the go-to-market team is now over 80 people inside the company. So it's a pretty sizable function inside the company.",
+      "zh": "Varun Mohan (00:35:40)：\n是的，其实我们在公司很早的阶段就做了这个决定。我们一年多前就招了销售 VP。现在公司里的市场推广团队已经超过 80 人，在公司内部算是相当大的一块职能了。"
+    },
+    {
+      "en": "(00:35:55):\nYeah. Maybe a little bit of a backstory here. So when we started the company, actually we had a handful of angels that actually were operators, go-to-market operators. So an example of one was Carlos Delatorre who used to be the CRO of MongoDB. And I think for us, we never viewed enterprise sales and sales as a very negative thing. I think this is a interesting thing that technical founders sometimes don't really like. They think sales is a very negative part of the process. Everything should be product-led growth. I think it's not that black and white. I think enterprise sales is really valuable. But maybe when we were a GPU virtualization company and we were an infrastructure company, the reason why we never hired a salesperson is, I didn't know how to scale the function. I was the one who was selling the product.",
+      "zh": "(00:35:55)：\n嗯，这里可以讲点背景。我们创办公司的时候，其实有几位天使投资人本身就是做业务运营、做市场推广出身的。比如其中一位是 Carlos Delatorre，他曾是 MongoDB 的 CRO（首席营收官）。对我们来说，我们从来不觉得企业级销售、销售这件事有多负面。有意思的是，技术背景的创始人有时不太喜欢这块，他们觉得销售是整个过程中很负面的一环，一切都应该靠产品驱动增长（PLG）。我觉得事情没那么非黑即白，企业级销售是很有价值的。不过，也许是因为当时我们还是一家 GPU 虚拟化公司、一家基础设施公司，我们之所以一直没招销售，是因为我不知道该怎么把这个职能规模化。当时是我自己在卖产品。"
+    },
+    {
+      "en": "(00:36:37):\nSo ultimately speaking, if it was hard for me to sell the product incrementally, I didn't know how we could make that into a process that we could then go and scale. I didn't know how we could take the revenue of the business from a couple million to hundreds of millions and let alone even tenths. So if I didn't know how to do that, how could I go out and hire someone and make them scale it out?",
+      "zh": "(00:36:37)：\n所以说到底，如果连我自己都很难把产品多卖出一点，我就不知道该怎么把它变成一套可复制、可放大的流程。我不知道怎么把公司收入从几百万做到几亿，更别说几千万了。既然我自己都不知道该怎么做，又怎么能出去招个人，让他去把这件事做大呢？"
+    },
+    {
+      "en": "(00:36:58):\nOn the other hand, for Codeium, very quickly, a lot of large enterprises reached out to us. And from that alone in the middle of 2023, we started, I guess, me and a handful of other folks at the company started selling the product and we were doing tens of pilots concurrently with large enterprises and we were very quickly able to understand that there was a large enterprise motion that needed to be built in this space. So by the end of 2023, we actually hired our VP of sales. And very quickly after that, scaled our sales team. Yeah, I mean look, if you want to sell to the Fortune 500, it is very hard to do that purely by swiping a credit card.",
+      "zh": "(00:36:58)：\n但 Codeium 就不一样了，很快就有大量大型企业主动找上门。就凭这一点，2023 年年中，我和公司里另外几个人开始卖产品，同时跟几十家大型企业在做试点（pilot）。我们很快就意识到，在这个领域必须建立起一套面向大企业的销售打法。所以到 2023 年底，我们就招了销售 VP，之后很快把销售团队扩了起来。是啊，你想把东西卖给财富 500 强，光靠让人刷张信用卡是很难做到的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:37:35):\nLet's talk about Cursor. I don't want to spend too much time with competitors, but that's what everyone's always thinking about when they think of you guys. You guys are kind of the leading players, I think, in the space also. There's Copilot, but that's different.",
+      "zh": "Lenny Rachitsky (00:37:35)：\n我们聊聊 Cursor 吧。我不想在竞品上花太多时间，但大家一想到你们，脑子里冒出来的就是它。我觉得你们也算是这个领域的头部玩家。还有 Copilot，不过那是另一回事。"
+    },
+    {
+      "en": "(00:37:46):\nSo what's the simplest way to understand how you guys are different from Cursor and also just how you think you win in the space long-term?",
+      "zh": "(00:37:46)：\n那么，用最简单的话说，你们和 Cursor 的区别在哪儿？以及你觉得自己长期靠什么在这个领域胜出？"
+    },
+    {
+      "en": "Varun Mohan (00:37:53):\nSo I think maybe a handful of things that I could share. So on the product side, I think we've invested a lot in making sure code-based understanding for very large code bases is really high quality. And that's just because of where we started. We worked with some of the worlds are just companies like Dell, JPMorgan Chase. Companies like Dell have singular code bases that are over 100 million lines of code. So being able to understand that really, really quickly to make large scale changes is something that we've spent a lot of time doing. And that requires us actually building our own models that can consume large chunks of their code base in parallel across thousands of GPUs and almost rank them to be able to find out what the most important snippets of code are for any question that are asked about the code base. So we've gone out and built large distributed systems based on our infrastructure background to go ahead and do that. That's maybe one.",
+      "zh": "Varun Mohan (00:37:53)：\n我想可以分享几点。先说产品层面，我们投入了大量精力，确保对超大型代码库的理解质量足够高。这跟我们的起点有关。我们服务的是戴尔、摩根大通这样的世界级公司。像戴尔这样的公司，单个代码库就超过一亿行代码。所以要能极快地理解这些代码、进而做出大规模改动，是我们花了大量时间去做的事。这就要求我们自己训练模型，能在数千块 GPU 上并行消化他们代码库的大段内容，并近乎排序地判断出：针对关于这个代码库提出的任何问题，哪些代码片段最重要。基于我们在基础设施方面的积累，我们专门搭建了大型分布式系统来做这件事。这算是第一点。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:38:38):\nLet me actually follow that thread because I think people may underestimate just how big of a deal that is. So when we talk about, we had the founders of Bolt and Lovable on the podcast, so those products, they build something from scratch, they built, they write the code for you. So that versus just loading, say, Windsurf on your million line code base, say, at Airbnb or Uber. Like, understanding what the hell you have and how it works and where to go change things without breaking it is insanely hard. And so what I'm hearing is that's kind of a big differentiator as you guys started there actually. And then Windsurf is now building up that advantage.",
+      "zh": "Lenny Rachitsky (00:38:38)：\n我想顺着这条线再追问一下，因为我觉得大家可能低估了这件事的分量。我们请过 Bolt 和 Lovable 的创始人上节目，那类产品是从零开始做东西，帮你把代码写出来。而这跟在 Airbnb 或 Uber 那种上百万行的代码库上跑 Windsurf，完全是两回事——要搞清楚你手里到底有什么、它是怎么运作的、该去哪儿改而不把东西改坏，这难得离谱。所以我听下来，这算是你们很大的一个差异化优势，因为你们本来就是从这儿起步的，而现在 Windsurf 正在把这个优势继续放大。"
+    },
+    {
+      "en": "Varun Mohan (00:39:15):\nThat's right. Yeah. So that's a big thing that we spent a lot of time on, which is just understanding what the code base is doing. And actually one of the other things is, what are all the user interactions with respect to the code base? And happy to show that also in a bit here.",
+      "zh": "Varun Mohan (00:39:15)：\n没错。这是我们花了大量时间去做的一件大事，就是理解代码库在做什么。另外还有一点，就是用户围绕这个代码库的所有交互行为是怎样的。这个我也很乐意稍后展示一下。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:39:31):\nAwesome.",
+      "zh": "Lenny Rachitsky (00:39:31)：\n太好了。"
+    },
+    {
+      "en": "Varun Mohan (00:39:31):\nThe second key piece probably is we're not only tied to Windsurf actually. This is probably a weird statement given even we are talking about Windsurf, which is that actually we're pretty focused on supporting IDEs like JetBrains. JetBrains or IntelliJ has over 70 to 80% of all Java developers coding in JetBrains based IDEs, right? The reason why we don't feel as big a need to almost build a competing product to JetBrains is JetBrains is actually a very sort of extensible product in a way that VSCode is not. VSCode is not very extensible.",
+      "zh": "Varun Mohan (00:39:31)：\n第二个关键点大概是：我们并不只绑定在 Windsurf 上。在我们大谈 Windsurf 的时候说这话可能有点奇怪，但事实上我们相当重视支持 JetBrains 这类 IDE。JetBrains，或者说 IntelliJ，占据了所有 Java 开发者的 70% 到 80%，他们都在基于 JetBrains 的 IDE 里写代码，对吧？我们之所以没那么强烈的冲动去做一个跟 JetBrains 竞争的产品，是因为 JetBrains 本身的可扩展性很强，而 VSCode 不是这样——VSCode 的可扩展性并不好。"
+    },
+    {
+      "en": "(00:40:05):\nSo I think for us, our goal here is not only just to satisfy a subset of users that can actually switch onto our IDE, but we want to give this agentic sort of experience to every sort of developer out there. And if that means there are Java developers that write in JetBrains, that's fine. We work with a lot of large enterprises that have 10 plus thousand developers where over 50% of the developers are on JetBrains. It's a very large product. And by the way, that company itself is a privately held company that makes many hundreds of millions of dollars a year. So it's a very, very large company. So for us, that's another key piece. We actually want to meet developers sort of where they are. And if they use a different platform, we'll work on that too.",
+      "zh": "(00:40:05)：\n所以对我们来说，目标不只是满足那一小部分愿意切换到我们 IDE 的用户，而是想把这种 agentic 的体验带给每一位开发者。如果有些 Java 开发者就是在 JetBrains 里写代码，那也没问题。我们合作的很多大型企业有一万多名开发者，其中超过 50% 都在用 JetBrains。这是一款体量非常大的产品。顺带一提，JetBrains 这家公司本身是一家私营公司，一年营收好几亿美元，是一家非常非常大的公司。所以对我们而言，这是另一个关键点：我们希望在开发者原本所在的地方去服务他们。如果他们用的是别的平台，我们也会在上面做适配。"
+    },
+    {
+      "en": "(00:40:42):\nThe third key piece, and this probably sounds another key piece for enterprises, is we work in a lot of very secure environments. We have FedRAMP compliance, which means we can sell to very large government entities. We have a hybrid mode of actually using the product, which means that all the code that lives that is indexed, it actually lives on the tenant of the user, right? Code is one of the most important pieces of IP for the company. So I think just if you were to look at it from a big company perspective, there are many reasons why over the years of just building an enterprise product, we've handled a lot of complexities that large companies want to see. But that's part of it is because of the history of how we got here in the first place.",
+      "zh": "(00:40:42):\n第三个关键点——这听起来大概又是一个面向企业的关键点——是我们能在很多安全要求极高的环境里运行。我们有 FedRAMP 合规认证，这意味着我们可以卖给非常大的政府机构。我们还有一种混合部署模式：所有被索引的代码，实际上都留在用户自己的租户里，对吧？代码是一家公司最重要的知识产权之一。所以我觉得，如果从大公司的视角来看，这些年做企业级产品的过程中，我们处理了大量大公司希望看到的复杂问题，原因有很多。但其中一部分原因，就在于我们最初是怎么走到今天这一步的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:41:21):\nOkay, Varun, enough teasing. Let's do a live demo of Windsurf so folks can see what it's like. And then I'm just going to ask you a bunch of questions as we're going through it. So I'll let you pull up a little shared screen where you have Windsurf pulled up.",
+      "zh": "Lenny Rachitsky (00:41:21):\n好了 Varun，铺垫够多了。我们来做个 Windsurf 的现场演示吧，让大家看看它到底是什么样。然后我会在演示过程中问你一堆问题。你把共享屏幕打开，把 Windsurf 调出来吧。"
+    },
+    {
+      "en": "Varun Mohan (00:41:33):\nGreat. So some context, this is a very basic React project. There's nothing in it right now. So if you were to open any sort of file, it's the default React app project. I have this basic image here. You can pass Windsurf images of what you'd like the project to look like, of what I would like an Airbnb for dog's website to kind of look like.",
+      "zh": "Varun Mohan (00:41:33):\n好。先交代一下背景：这是一个非常基础的 React 项目，现在里面什么都没有。你随便打开哪个文件，都是默认的 React app 项目模板。我这里有一张简单的图。你可以把你希望项目长成什么样的图片传给 Windsurf——比如我希望这个\"狗狗版 Airbnb\"网站大概长什么样。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:41:55):\nBeautiful. Beautiful mock-up by the way. I love that this is like all you need.",
+      "zh": "Lenny Rachitsky (00:41:55):\n漂亮。顺便说一句，这个原型图画得真漂亮。我很喜欢这一点：你要的就只有这些。"
+    },
+    {
+      "en": "Varun Mohan (00:41:59):\nThis is all you need. This is all you need. So basically what we're going to do is we're going to say, \"Hey...\" One of the cool parts about Windsurf is it can actually work in an existing project already. So I can basically say, \"Hey, change this React app to show an Airbnb for dog's website based on this image and preview it.\"",
+      "zh": "Varun Mohan (00:41:59):\n就这些，就这些。基本上我们要做的就是输入：\"嘿……\"Windsurf 有个很酷的地方是，它可以直接在已有项目里干活。所以我可以直接说：\"嘿，根据这张图，把这个 React app 改成一个狗狗版 Airbnb 网站，并预览出来。\""
+    },
+    {
+      "en": "(00:42:25):\nSo now it'll just go out and start executing code, reading through the repository. Obviously, it doesn't know what the current code base actually looks like. And it'll go out and analyze the code base to actually find out the set of changes necessary. So we'll go out and wait and see what it's going to do. But while we're doing that, let's continue the conversation.",
+      "zh": "(00:42:25):\n现在它就会开始执行代码、通读整个仓库。显然，它并不知道当前代码库长什么样，所以它会去分析代码库，找出需要做哪些改动。我们就等着看它会怎么做。不过在等的这段时间，我们继续聊。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:42:45):\nAwesome. Okay, so first of all, so you open up Windsurf. You had a boilerplate React project ready to go. And Windsurf had never really seen this code before. You ask it to do stuff on your code base, which is just like, \"Change this to Airbnb for dogs using this design.\" Amazing.",
+      "zh": "Lenny Rachitsky (00:42:45):\n太棒了。好，首先，你打开 Windsurf，手上是一个现成的 React 脚手架项目，Windsurf 之前完全没见过这份代码。然后你让它在这个代码库上干活，指令就是\"按这个设计把它改成狗狗版 Airbnb\"。太神了。"
+    },
+    {
+      "en": "Varun Mohan (00:43:03):\nThat's right. That's exactly right.",
+      "zh": "Varun Mohan (00:43:03):\n没错，就是这样。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:43:04):\nYeah. Okay, cool. So we'll let it run and we'll talk. Let me ask you this question that I've been asking everyone that comes on that is building a product that helps engineers build products and product managers build products and designers.",
+      "zh": "Lenny Rachitsky (00:43:04):\n嗯，好，很酷。那就让它跑着，我们边聊。我问你一个我问过所有来做客的人的问题——凡是做产品帮工程师、产品经理和设计师做产品的人，我都问过。"
+    },
+    {
+      "en": "(00:43:15):\nSay you could sit next to every single new user that opens up Windsurf and whisper a couple tips in their ear to help them be successful with the product. What would be a couple tips you'd share?",
+      "zh": "(00:43:15):\n假设你能坐在每一个刚打开 Windsurf 的新用户旁边，在他们耳边悄悄说几条小建议，帮他们把这个产品用好。你会分享哪几条？"
+    },
+    {
+      "en": "Varun Mohan (00:43:25):\nTip number one is just be a little bit patient and both patient and explicit. When you ask the application to go out and make some changes, it could actually go out and make many irrelevant changes. One of the things that I think prevents this the most is just be really, really explicit or as explicit as possible. And one of the things I ask people to do is in the beginning, start by making smaller changes. If there's a very large directory, don't go out and make it refactor the entire directory because then if it's wrong, it's going to basically it destroy 20 files.",
+      "zh": "Varun Mohan (00:43:25):\n第一条是：稍微有点耐心，既要有耐心，也要说得明确。当你让这个应用去做一些修改时，它有可能顺手改了一堆不相关的东西。我觉得最能避免这种情况的办法，就是把话说得非常非常明确，或者说尽可能明确。我还建议大家一开始先从小的改动做起。如果有一个很大的目录，别一上来就让它重构整个目录，因为一旦改错，它基本上会毁掉 20 个文件。"
+    },
+    {
+      "en": "(00:44:00):\nAnd I think from there, one of the key pieces I think that comes from the users that use the product is they sort of learn what the hills and valleys of the product are. The analogy I like to give are kind of similar to autocomplete. When you use a product like autocomplete, you would think a product that is suggesting things but only getting accepted 30% of the time would be really, really annoying. But the reason why it's not very annoying is actually because you've actually learned that, hey, 70% of the time, I don't need to accept this. And the times that I do, I know to get value from it. And you also know beforehand if a sort of command that you write is very complex, you just expect, \"Hey, the autocomplete is not going to work for it.\" So I think it's almost like a, understand what the hills and valleys of the product are.",
+      "zh": "(00:44:00):\n再往下说，我觉得用过这个产品的人身上会出现一个关键变化：他们慢慢摸清了这个产品的\"高地和低谷\"在哪儿。我喜欢拿自动补全来类比。你用自动补全这类产品时会觉得，一个给你提建议、但只有 30% 的时候被采纳的产品，应该会很烦人。但它其实并不烦人，原因是你已经学会了：嘿，70% 的情况我不用接受它；而该接受的那些时候，我知道能从中拿到价值。而且你事先就知道，如果你写的某条命令特别复杂，你会预期\"嘿，自动补全在这儿肯定不管用\"。所以我觉得，这几乎就是要理解这个产品的高地和低谷分别在哪儿。"
+    },
+    {
+      "en": "(00:44:45):\nThe crazy thing is, every three months that kind of gets changed and reevaluated. It almost becomes the case that it becomes materially better than it was in the past. So I think maybe patience and being explicit are maybe the two important key pieces I would tell users.",
+      "zh": "(00:44:45):\n有意思的是，每过三个月，这套判断就得重新校准一遍。它几乎总会比过去明显更好用。所以我想，耐心和把话说明确，大概就是我会告诉用户的两个最重要的关键点。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:45:00):\nAnd I think something that was kind of between the lines there is get a gut feeling of what the model is capable of, like how specific to be versus how abstract it can be. And there's kind of this gut feeling you start to build over time.",
+      "zh": "Lenny Rachitsky (00:45:00):\n我觉得你话里还藏着一层意思：要对模型的能力边界形成一种直觉——什么时候要说得多具体，什么时候可以抽象一点。这种直觉是随着时间慢慢建立起来的。"
+    },
+    {
+      "en": "Varun Mohan (00:45:12):\nThat's right. Yeah. And with that, it feels like we have an actual preview. Guess what? We have a nice-",
+      "zh": "Varun Mohan (00:45:12):\n没错，是的。说到这儿，好像预览已经出来了。你猜怎么着？我们有了一个不错的——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:45:20):\nCute dogs.",
+      "zh": "Lenny Rachitsky (00:45:20):\n可爱的狗狗。"
+    },
+    {
+      "en": "Varun Mohan (00:45:21):\nA nice dog app. And one of the cool parts is that we've also done beyond just modifying code is actually being able to point to different pieces. And I guess I could just kind of say... I could point to different elements and say, \"Hey, make the background...\" This is not great design, but I could basically say, if I took this element, \"Make this background red and just take a particular element and just change it and make it red.\" And it should go out and be able to go out and do this.",
+      "zh": "Varun Mohan (00:45:21):\n一个不错的狗狗 app。还有一个很酷的地方是，我们做的不只是改代码，还能直接指向具体的元素。我大概可以这么说……我可以指着不同的元素说：\"嘿，把背景改成……\"这算不上什么好设计，但我可以选中这个元素，说\"把这个背景改成红色\"，就单独挑一个元素改掉、变成红色。它应该就能去把这件事做掉。"
+    },
+    {
+      "en": "(00:45:52):\nThe preview aspect of the product of being able to showcase the app while it's getting built helps in that, now actually you can live entirely in app world. You don't even maybe even need to look at the code. Granted this looks hideous, but in some ways if I wanted to, I could go out and do that, right?",
+      "zh": "(00:45:52):\n产品的预览功能，能在 app 构建的同时把它展示出来，这一点很有帮助：现在你真的可以完全活在 app 的世界里，甚至可能都不需要去看代码。当然，这个界面丑得要命，但从某种意义上说，如果我愿意，我确实可以这么干，对吧？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:46:09):\nThis is what happens when there's no more designers. Like, [inaudible 00:46:11].",
+      "zh": "Lenny Rachitsky (00:46:09):\n这就是没有设计师之后的样子。就像，[听不清 00:46:11]。"
+    },
+    {
+      "en": "Varun Mohan (00:46:11):\nYeah. When there's no more designers. Sure. Maybe the answer is like, when you ask me what should people be doing, they should study great taste. Having great taste. Because I think taste is also a very, very hard, right?",
+      "zh": "Varun Mohan (00:46:11):\n是啊，没有设计师之后。当然。也许答案是——你问我人们该做什么，他们应该去修炼好品味，拥有好品味。因为我觉得品味也是一件非常非常难的事，对吧？"
+    },
+    {
+      "en": "(00:46:22):\nBut maybe the other key piece, Lenny, that I wanted to showcase here is obviously you could keep going here. I could take different components and kind of change them. We have a lot of plans here that are beyond just point and click changing components. But one of the cool pieces is the AI. There's an AI review flow as well, which is kind of like what I was saying. The goal of AI has now changed a lot in that it is now modifying large chunks of code for you. And the job of a developer now is to actually review a lot of the code that the AI has generated. And granted right now during this podcast, I'm not going to review all the code that's getting generated.",
+      "zh": "(00:46:22):\n不过 Lenny，我在这里想展示的另一个关键点，显然是你可以一直这么改下去。我可以挑不同的组件去调整。我们还有很多规划，远不止\"点点鼠标改组件\"这一层。但其中一个很酷的部分是 AI——我们还有一条 AI review 流程，跟我前面说的有点像。AI 的目标现在已经变了很多：它现在是替你修改大块大块的代码。而开发者现在的工作，是去 review AI 生成的大量代码。当然，在这期播客录制期间，我不会把生成的所有代码都 review 一遍。"
+    },
+    {
+      "en": "(00:46:57):\nBut let's say I want to go out and modify some of this code. And this is where if you're an actual developer that actually wants to go modify, maybe I don't like my variable name being called title. I want it to be called Title String instead, like this. And if I wanted to go out and make that change and change to go out and say Title String and that's what I'm going to do, I'm just going to tell the AI to continue.",
+      "zh": "(00:46:57):\n但假设我想去改一改其中一些代码。这时候，如果你是个真正想动手改代码的开发者——比如我不喜欢我的变量名叫 title，我想把它改成 Title String，像这样。如果我想做这个改动，改成 Title String，我就这么改了，然后我只需要告诉 AI 继续。"
+    },
+    {
+      "en": "(00:47:18):\nThe cool part about this is Windsurf not only knows about what the agent has done. It also knows everything that the user has done. Our goal here is to have this almost flow-like state where everything the user has done, the AI also knows. And it is able to predict the intent. And as you can see, it said, \"I noticed that the interface property title was changed to Title String.\" And then it now has gone out and modified all the locations within the app from title to Title String. And now it no longer says that.",
+      "zh": "(00:47:18):\n这里很酷的一点是，Windsurf 不仅知道 agent 做了什么，也知道用户做的每一件事。我们的目标是营造一种近乎心流的状态：用户做过的一切，AI 也都知道，并且能预测你的意图。你看，它说：\"我注意到 interface 里的属性 title 被改成了 Title String。\"然后它就把 app 里所有用到 title 的地方都改成了 Title String。现在那条提示也不再出现了。"
+    },
+    {
+      "en": "(00:47:45):\nSo this is where even if I'm writing software and I want to go and make point changes, the AI can go out and quickly make these changes on the user's path. Imagine doing a refactor or a migration and you just change one part of the code. You can just tell the AI to continue the rest. And because it deeply understands the code base, it should go out and find all the corresponding places to go out and make the change. And obviously now when I reload my app, there's no bug in the app. It still loads properly. I could obviously tell it to do even cooler things like make the app retro. I don't know what that means, but I guess I could do that. And it should go out and make the change correspondingly for me.",
+      "zh": "(00:47:45)：\n所以这就是说，即便我在写代码、只想做几处点状修改，AI 也能顺着用户的思路迅速把这些改动做完。想象一下你在做重构或者迁移，只改了代码的某一部分，剩下的直接让 AI 接着做就行。因为它对代码库有深入理解，它应该能找出所有对应的位置并完成修改。显然，现在我重新加载应用，里面没有 bug，还是能正常跑起来。我当然也可以让它做更酷的事，比如把应用改成复古风。我也不知道那是什么意思，但我想我可以这么干。它应该会相应地帮我改好。"
+    },
+    {
+      "en": "(00:48:23):\nBut yeah, that's maybe the high level parts there where the AI is not only able to operate entirely in app space but also on the code space of the users going out and modifying code and to bridge the gap between the two. So it should add leverage not only non-developers that are just purely building apps, but also developers that are just hands-on keyboard too.",
+      "zh": "(00:48:23)：\n不过，这大概就是高层面的部分了：AI 不仅能完全在应用层面操作，也能在用户的代码层面操作，去修改代码，并把两者之间的鸿沟打通。所以它带来的杠杆效应，不只面向那些纯粹在搭应用的非开发者，也面向那些亲自敲键盘的开发者。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:48:44):\nAmazing. By the way, if you're not on YouTube, you can't see, but you can just select any element of the page and then reference that in your ask of, \"Here's what I want changed.\" I didn't know that was a feature. And that is extremely cool.",
+      "zh": "Lenny Rachitsky (00:48:44)：\n太棒了。顺便说一句，如果你不是在 YouTube 上看，你是看不到的——你可以直接选中页面上的任意元素，然后在你的需求里引用它，说\"我想改这里\"。我之前不知道还有这个功能。这实在太酷了。"
+    },
+    {
+      "en": "(00:48:57):\nSo interestingly, so having just looked at Lovable and Bolt and Replit and apps like that, it's basically doing all the things those apps do. Oh, wow. There's the retro version. That's good. I like that it built on your red and made it really nice actually.",
+      "zh": "(00:48:57)：\n有意思的是，我刚看过 Lovable、Bolt、Replit 这类产品，它基本上把那些产品能做的事都做了。哦，哇，复古版出来了。不错。我喜欢它在你那个红色的基础上继续发挥，做得其实挺好看的。"
+    },
+    {
+      "en": "Varun Mohan (00:49:11):\nActually the red looks way better now.",
+      "zh": "Varun Mohan (00:49:11)：\n确实，现在这个红色好看多了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:49:12):\nYeah, a little green button. This is great. Okay.",
+      "zh": "Lenny Rachitsky (00:49:12)：\n是啊，还有个绿色小按钮。很棒。好。"
+    },
+    {
+      "en": "Varun Mohan (00:49:14):\nCool.",
+      "zh": "Varun Mohan (00:49:14)：\n酷。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:49:16):\nSo I don't think people realize this, but apps like Windsurf, that it could actually do a lot of agentic work for you where you just tell it, \"Here. I want you to do this\" versus it's auto completing code for you.",
+      "zh": "Lenny Rachitsky (00:49:16)：\n我觉得很多人没意识到，像 Windsurf 这样的工具，其实能替你完成大量 agentic 的工作——你只要告诉它\"喏，我要你做这个\"，而不只是让它帮你自动补全代码。"
+    },
+    {
+      "en": "(00:49:25):\nThe big difference is you need to start it with some code base so you have this kind of boilerplate React project. Is there a reason you guys aren't taking that step and just doing that automatically for you? Is it because you're targeting engineers and they don't need that or is there other reasons?",
+      "zh": "(00:49:25)：\n最大的区别在于，你得先有一个代码库才能开始，比如这种 React 项目的脚手架。你们有没有考虑过把这一步也自动化掉？是因为你们的目标用户是工程师、他们不需要这个，还是有别的原因？"
+    },
+    {
+      "en": "Varun Mohan (00:49:39):\nLenny, the interesting thing is the base app that you saw for this was also generated by Windsurf. The reason why we sort of didn't generate it is installing all the dependencies takes like three or four minutes. And for the demo, I didn't want to wait. But totally, actually most of the users of the product, probably zero-to-one build these apps.",
+      "zh": "Varun Mohan (00:49:39)：\nLenny，有意思的是，你刚才看到的那个基础应用，本身也是 Windsurf 生成的。我们之所以没现场生成，是因为装完所有依赖大概要三四分钟，而做 demo 我不想等。但完全可以——实际上我们产品的大多数用户，可能都是从零到一搭这些应用的。"
+    },
+    {
+      "en": "(00:49:57):\nAnd if I can say one interesting thing is, when we launched Windsurf, actually we tasked everyone at our company to go out and build an app with Windsurf. That included our go-to market team and our sales team. There was a crazy stat that I think people would find surprising, but we've saved over half a million dollars of SaaS products we were going to buy because our go-to-market team has now built apps instead of buying them. Our head of partnerships, instead of buying a partner portal product, has actually built its own partner portal. He had never built software in the past. We've actually come up with ways inside the company to deploy these apps easily in a secure way. And we're actually now building very, very custom software for our company to operate more efficiently, which is, I would not have expected this probably six months ago.",
+      "zh": "(00:49:57)：\n再说一件有意思的事：Windsurf 发布的时候，我们让公司每个人都用 Windsurf 做一个应用，包括我们的 go-to-market 团队和销售团队。有个数据夸张到我觉得大家会很惊讶：我们省下了超过五十万美元原本打算采购的 SaaS 产品费用，因为我们的 go-to-market 团队现在自己做应用，而不是去买。我们的合作伙伴负责人没有去买现成的 partner portal 产品，而是自己搭了一个合作伙伴门户。他以前从没写过软件。我们在公司内部也摸索出了办法，能安全、便捷地部署这些应用。现在我们正在为公司打造非常非常定制化的软件，让公司运转得更高效——这在六个月前我大概是完全想不到的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:50:44):\nThat is incredibly interesting. You don't need to name company names, but I guess what's a space you're least bullish on that you think is going to have the most problem here with people building their own version of these sorts of products?",
+      "zh": "Lenny Rachitsky (00:50:44)：\n这太有意思了。你不用点名具体公司，但我想问：你最不看好的是哪个领域？也就是你觉得哪类产品最容易受到冲击，因为人们会自己做出属于他们自己的版本？"
+    },
+    {
+      "en": "Varun Mohan (00:50:56):\nI think maybe my viewpoint are these very, very verticalized niche products I think are going to get... They're going to get competed down a ton. And I think sales products are an example of one of these things. And maybe this is a... I don't want to be very negative, but it's very hard inside a company like ours to task our best engineers to build a best in class sales product. There's not enough interest to do that. Or to build a best in class legal software product or finance software product. It's very, very hard for us to. And actually that's a very big moat for these companies that built these products that they were able to come out, have an opinionated stance on how to do this, hire good enough engineers to go out and build the software. Our company is unwilling to do that. So previously, we would go out and buy the technology because there would be no alternative.",
+      "zh": "Varun Mohan (00:50:56)：\n我的看法可能是，那些非常垂直、非常细分的产品会被……它们的竞争压力会大得多。销售类产品就是一个例子。也许这么说……我不想太负面，但在我们这样的公司里，很难抽调最好的工程师去做一个业界一流的销售产品。大家没那么大兴趣去做这件事。或者去做一个一流的法律软件、财务软件，对我们来说都非常非常难。而这恰恰是那些做出这些产品的公司的一条很宽的护城河：他们能站出来，对\"这件事该怎么做\"有一套明确的主张，招到足够优秀的工程师把软件做出来。我们公司不愿意这么干。所以在过去，我们会去买这些技术，因为别无选择。"
+    },
+    {
+      "en": "(00:51:48):\nBut now one of the crazy things is that the domain specialists now have access to build the tools that they ultimately wanted, which is actually crazy. If you think about why were these software companies able to exist these vertical software companies, the reason is because they had many features. The kitchen sink of features worked for a lot of companies, but each individual company only wanted 10% of the features. But the problem is, each individual company was not capable of maintaining a piece of software or building the custom piece of software for 10% of the features, but that has now changed entirely. Now they can.",
+      "zh": "(00:51:48)：\n但现在疯狂的地方在于，领域专家终于有能力自己去构建他们真正想要的工具了，这真的很疯狂。你想一想，这些垂直软件公司当初为什么能存在？原因是它们功能很多。那种\"什么都往里塞\"的功能大全对很多公司都管用，但每一家公司其实只想要其中 10% 的功能。问题在于，单个公司没有能力维护一套软件，也没能力为那 10% 的功能定制开发一套软件。而现在这一点彻底变了。现在他们可以了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:52:22):\nYeah. There's always been a story of like, \"Why would I spend any time building my own software if I could just...\" But now it's like five minutes of time.",
+      "zh": "Lenny Rachitsky (00:52:22)：\n是啊。以前一直有这么个说法：\"如果我能直接买，为什么要花时间自己做软件？\"但现在，那也就五分钟的事。"
+    },
+    {
+      "en": "Varun Mohan (00:52:29):\nFive minutes and maybe even more custom to your system. How many times have you bought a software and you're almost like, \"Why is there no integration to X? And I actually use X.\" How annoying is that? That actually makes the software less useful to you.",
+      "zh": "Varun Mohan (00:52:29)：\n五分钟，而且可能还更贴合你自己的系统。你有多少次买了个软件，然后忍不住想：\"为什么不支持跟 X 集成？我用的就是 X 啊。\"多烦人。这实际上让这个软件对你没那么有用了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:52:43):\nSo I think what's cool is when you go back, if someone zooms back to the beginning of when you started the demo, it's basically a PM talking to an engineer, \"Hey, build me a Airbnb for dogs. Here's a stupid mock that I made with some boxes.\" That's almost like a bad PM talking to an engineer and it just actually works. That's what's insane about this. And so that's why this example you're sharing of go-to-market folks, building their own things, it's like they don't need to know anything about product building. It's just describe it in some ridiculous way and draw a couple boxes of what you want it to look like and it makes something for you.",
+      "zh": "Lenny Rachitsky (00:52:43)：\n所以我觉得 coolest 的一点是，如果有人把进度条拖回你刚开始演示的地方，那本质上就是一个产品经理在跟工程师说话：\"嘿，给我做个狗狗版 Airbnb。这是我随手画的几个方框，很糙。\"这几乎就是一个不靠谱的产品经理在跟工程师提需求，结果它真的做出来了。这才是最疯狂的地方。所以你举的那个 go-to-market 团队自己做东西的例子也是同理：他们根本不需要懂任何产品开发的知识，只要用某种离谱的方式描述一下，再画几个方框表示你想要的样子，它就给你做出来了。"
+    },
+    {
+      "en": "Varun Mohan (00:53:20):\nWhich shows that agency is what matters. If you have a product manager that has an idea, there's no reason for why that idea cannot be more well fleshed out. How many times do you have a product manager that just continualize ideas, but it just feels like they are extremely unsure on how to execute on it? They just want to say things for sake of saying things? But for the people that have ideas and a lot of, I guess, agency, they can go out and prove out what they want without any sort of external resources.",
+      "zh": "Varun Mohan (00:53:20)：\n这说明真正重要的是主动性（agency）。如果一个产品经理有想法，那就没有理由不能把这个想法打磨得更完整。你见过多少次这样的情况：产品经理不停地冒想法，但感觉他们完全不知道该怎么落地？他们只是为了说而说。但对于那些既有想法、又有很强的主动性的人来说，他们可以不依赖任何外部资源，就把自己想要的东西验证出来。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:53:47):\nI think even more acutely for product folks listening to this, it's the salesperson coming to you being like, \"Hey, I want this thing. It's going to help me with my sales team.\" And you're like, \"I don't have a million things to build. I don't have time for this.\" And so that problem goes away, which I think will make a lot of product leaders really happy.",
+      "zh": "Lenny Rachitsky (00:53:47)：\n对在听这期节目的产品人来说，感受可能更强烈：销售跑来找你说\"嘿，我想要这个东西，它能帮到我的销售团队\"，而你心里想的是\"我要做的东西已经一大堆了，我没时间搞这个\"。现在这个问题消失了，我觉得这会让很多产品负责人非常开心。"
+    },
+    {
+      "en": "(00:54:04):\nThe model that this is sitting on, is it Sonnet?",
+      "zh": "(00:54:04)：\n它背后跑的模型是 Sonnet 吗？"
+    },
+    {
+      "en": "Varun Mohan (00:54:08):\nYeah. So just to break down how it ultimately works, we have a model that does planning. And I would say right now Sonnet is a really, really good planning model. I think OpenAI's GPT-4o is also good. But the crazy thing is what we try to do is we try to make the Anthropic based model or Sonnet model try to do as much of the high level planning as possible. And then what we try to do internally is run all the models necessary to do high quality retrieval for the agent. As you could see, the agent needed to understand what the rest of the code base ultimately did. We actually make sure we run models to actually chunk up the entire code base and understand the code base so that obviously it would not be a good idea if we had a 100 million line code base to send that entire code base to Anthropic.",
+      "zh": "Varun Mohan (00:54:08)：\n是的。我来拆解一下它最终是怎么运作的：我们有一个负责规划的模型。我会说目前 Sonnet 是一个非常非常好的规划模型，OpenAI 的 GPT-4o 也不错。但关键在于，我们的做法是尽量让基于 Anthropic 的模型、也就是 Sonnet，承担尽可能多的高层规划工作。然后在内部，我们会运行所有必要的模型，为 agent 做高质量的检索。就像你看到的，agent 需要理解代码库其余部分到底做了什么。我们会确保运行模型来对整个代码库做切分和理解——毕竟如果我们面对的是一个一亿行代码的代码库，把整个代码库都发给 Anthropic 显然不是个好主意。"
+    },
+    {
+      "en": "(00:54:49):\nFirst of all, you couldn't do that. That's over 1.5 billion tokens of code. So obviously that would be three or four orders of my actually larger than the largest context lens right now.",
+      "zh": "(00:54:49):\n首先，你根本做不到。那是超过 15 亿 token 的代码量，显然比目前最大的上下文窗口还要大上三四个数量级。"
+    },
+    {
+      "en": "(00:54:58):\nBut you also wouldn't want to do that from a cost and latency standpoint too. So that's one. And the second piece that you saw was the model is able to very quickly make edits to the software as well. We have custom models that we built that are post trained on top of popular open source models that can make these edits really, really quickly to the code base. And the reason why you would want to do that is it's A, faster, and B, also that model can actually have more of the code base in context too. So it can be better at applying changes than even Anthropics model too.",
+      "zh": "(00:54:58):\n而且从成本和延迟的角度看，你也不会想这么干。这是第一点。第二点你也看到了，模型能够非常快地对软件做出修改。我们自己构建了一些定制模型，是在流行的开源模型基础上做后训练得到的，它们能极快地对代码库做出这些修改。为什么要这么做？一是更快，二是这类模型还能把更多的代码库内容放进上下文里。所以在应用改动这件事上，它甚至可以比 Anthropic 的模型做得更好。"
+    },
+    {
+      "en": "(00:55:28):\nSo I think the way we like to think about it is, our only goal is how do we build the best product possible? How do we build the best product possible and how do we make the ceiling as high as possible? And we will go out and build models and train models wherever necessary. But if we're not going to be good at a task and we think the open source is better or Anthropic's better, we'll go and just use the open source or Anthropic.",
+      "zh": "(00:55:28):\n所以我们看待这件事的方式是：我们唯一的目标就是怎么做出尽可能好的产品？怎么做出最好的产品，怎么把天花板抬得尽可能高？只要有必要，我们就会去自己构建模型、训练模型。但如果某项任务我们做不好，而我们判断开源模型更好、或者 Anthropic 更好，那我们就直接用开源模型或 Anthropic。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:55:47):\nAnd so the models you guys are building, those are built on open source models that people are releasing?",
+      "zh": "Lenny Rachitsky (00:55:47):\n那你们自己做的这些模型，是基于别人发布的开源模型来构建的吗？"
+    },
+    {
+      "en": "Varun Mohan (00:55:51):\nYeah. Interestingly, the one that does retrieval is actually completely pre-trained in-house that actually does that. But yeah, for a lot of different pieces, it's based on open source. Interestingly for the one that does the edits and auto-complete, that is also in-house. As you're typing, we actually do some auto-complete related stuff. I'm happy to show that, but I think a lot of users are familiar with that capability. So I think the way we like to look at it is like, what could we be best at and we will go out and trade. But if we're not going to be best at it, we should not just, for the sake of ego, go out and trade something.",
+      "zh": "Varun Mohan (00:55:51):\n是的。有意思的是，负责检索的那个模型其实完全是我们自己从头预训练的。但没错，很多其他部分都是基于开源模型的。同样有意思的是，负责编辑和自动补全的那个模型也是自研的。你在打字的时候，我们会做一些自动补全相关的事情。我很乐意演示一下，不过我想很多用户已经熟悉这个能力了。所以我们的思路是：哪些事情我们能做到最好，我们就去自己训练；如果我们做不到最好，就不该为了面子硬要自己去训一个。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:56:23):\nThis may be getting too technical, but just, is there anything interesting around what you train on?",
+      "zh": "Lenny Rachitsky (00:56:23):\n这个问题可能有点太技术了，不过——你们用什么数据来训练，这里面有什么有意思的地方吗？"
+    },
+    {
+      "en": "Varun Mohan (00:56:27):\nYeah, so one of the interesting things that we have from our users, and this is where we try to think like, \"Why would we be any better?\" is that, actually every hour, we get probably tens of millions of pieces of feedback from our users. We get a lot of feedback on what they like and what they don't like. For something like autocomplete, we get a lot of preference data, a lot of preference data. And the preference data is weird. It doesn't look like data that you find on the internet. It's like data as the user is typing. Imagine you're typing some code in a code base, the code's going to be incomplete as you're typing it, right? It's not going to be in a full-fledged form. It's not like it is on GitHub. But we have a lot of data that looks like this.",
+      "zh": "Varun Mohan (00:56:27):\n有。我们从用户那里拿到的一样东西很有意思，这也是我们思考\"凭什么我们能做得更好\"的切入点：实际上每个小时，我们大概能从用户那里收到数千万条反馈。关于他们喜欢什么、不喜欢什么，我们能拿到大量反馈。像自动补全这样的功能，我们会得到非常多的偏好数据，非常多的偏好数据。而这种偏好数据很特别，它跟你在互联网上能找到的数据不一样，它是用户正在敲代码时的数据。想象一下你在代码库里写代码，敲的过程中代码是不完整的，对吧？它不会是完整成型的状态，不像 GitHub 上的代码那样。但我们手里有大量这样的数据。"
+    },
+    {
+      "en": "(00:57:06):\nSo we are uniquely well-positioned to actually build a good model that can complete code even when it's in an incomplete state when the models that are out there, the frontier models have consumed very little code that looks like this. So for that case we're like, \"Hey, we can go out and do a much better job potentially.\" And we'll go out and train models on all the preference data we have.",
+      "zh": "(00:57:06):\n所以我们在一个独特的位置上：即便代码处于不完整的状态，我们也能训练出一个把它补全得很好的模型。而市面上那些前沿模型，几乎没吃过多少长这样的代码。所以对这种情况我们会说：\"嘿，这件事我们有可能做得好得多。\"于是我们就用手上所有的偏好数据去训练模型。"
+    },
+    {
+      "en": "(00:57:25):\nThe same is kind of true on retrieval, right? There's a way to find out, are we retrieving the right data? Did the user accept the code change after that? Was the retrieval actually a good retrieval a signal that we can get? So basically the way we like to look at it is, if something is just purely code planning, there's not a great reason why we would be the best at that. I can't come up with a coherent argument for that. But for something that looks more along the lines of, \"Hey, here's an intermediate code base that is very gnarly and here are some changes that need to get made\" and we know the evolution of the code or we've seen the evolution of code across millions of users, we feel like we can do a great job of that.",
+      "zh": "(00:57:25):\n检索也差不多是这个道理，对吧？我们有办法判断：我们检索到的数据对不对？在那之后用户有没有接受这次代码改动？这次检索到底好不好——这些都是我们能拿到的信号。所以基本上我们的看法是：如果一件事纯粹是代码规划，那我们没什么理由能做到最好，我想不出一个站得住脚的论证。但如果是这样一类事情——\"这里有一个中间状态的代码库，乱得一塌糊涂，现在需要做这些改动\"——而我们了解代码的演化过程，或者说我们已经在数百万用户身上见过代码是怎么演化的，那我们觉得自己能把这件事做得很好。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:58:03):\nI think what's interesting about this is another differentiator/moat for companies that end up winning in this space, is you just have more and more of that data than other companies if you're ahead.",
+      "zh": "Lenny Rachitsky (00:58:03):\n我觉得这里面有意思的一点是，对于最终在这个领域胜出的公司来说，这又是另一重差异化优势／护城河：只要你领先，你手里的这类数据就会比其他公司越来越多。"
+    },
+    {
+      "en": "Varun Mohan (00:58:14):\nYeah. This is sort of why maybe at a high level we like the zero-to-one app building product space. I think it's really... It's a good product space. But ultimately I think it needs to boil down to you understanding the code, because otherwise, you're living at too high a plane where it's not clear why you would be able to be the best at that compared to everyone else. It's not really clear.",
+      "zh": "Varun Mohan (00:58:14):\n是的。这大概也是为什么从更高层面看，我们对\"从零到一做应用\"这个产品方向持保留态度。我觉得它确实……是个不错的产品方向。但归根结底，我认为它必须落到你对代码的理解上，否则你就停留在一个太高的层面上，说不清楚凭什么你能比其他人做得更好。这一点并不清晰。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:58:35):\nAs a company, you mean?",
+      "zh": "Lenny Rachitsky (00:58:35):\n你是说站在公司的角度？"
+    },
+    {
+      "en": "Varun Mohan (00:58:36):\nAs a company.",
+      "zh": "Varun Mohan (00:58:36):\n站在公司的角度。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:58:36):\nVersus as a user.",
+      "zh": "Lenny Rachitsky (00:58:36):\n而不是用户的角度。"
+    },
+    {
+      "en": "Varun Mohan (00:58:37):\nIt feels like it might get competitive in a way that it's not clear where you would continue to differentiate over and over with time.",
+      "zh": "Varun Mohan (00:58:37):\n感觉这个领域的竞争会变成一种局面：你很难说清楚，随着时间推移，你要靠什么持续不断地做出差异化。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:58:45):\nI see. Because if they're just sitting on top of Sonnet and just doing what every other Sonnet wrapper is doing, there's not a lot of differentiation or moat.",
+      "zh": "Lenny Rachitsky (00:58:45):\n明白了。因为如果他们只是套在 Sonnet 上面，做的事情跟其他每一个 Sonnet 套壳产品都一样，那就没什么差异化，也没什么护城河。"
+    },
+    {
+      "en": "Varun Mohan (00:58:54):\nIt depends on how you do it. But maybe if I was to say this, if the inputs you're consuming are just web elements, extremely high level web elements, then the interface might be high level enough that it's hard to maybe get better than maybe what the frontier models are doing just across the board. You are just better off just plugging in Sonnet for everything.",
+      "zh": "Varun Mohan (00:58:54):\n这取决于你怎么做。或许可以这么说：如果你消费的输入只是网页元素，而且是极其高层的网页元素，那这个接口层面可能就太高了，高到你很难比前沿模型在各个方面的通用表现做得更好。那样的话，你还不如所有事情都直接接 Sonnet。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:59:14):\nGot it. Awesome. One thing I wanted to come back to that I wrote down that I think is really important for people to understand, you talked about how with Windsurf it's not necessarily... There's a boilerplate code base that you want to start with because it's actually... Because it's not an abstracted zero-to-one app builder. It's an actual IDE you're coding in. And you talked about how has to install dependencies, which is kind this painful thing. And the reason it has to do that is because running locally on your machine versus in the cloud, like, say, Lovable and Replit and all these guys, although I think Bolt runs in your browser in this really cool way.",
+      "zh": "Lenny Rachitsky (00:59:14):\n懂了，很棒。有一点我记下来了，想再回头聊聊，因为我觉得让大家理解这件事很重要。你提到用 Windsurf 时并不一定是……你会想从一个样板代码库开始，因为它实际上……因为它不是一个抽象化的\"从零到一\"应用生成器，而是一个你真正在里面写代码的 IDE。你还提到它必须安装依赖，这挺痛苦的。而之所以必须这么做，是因为它跑在你自己的机器上，而不是云端——像 Lovable、Replit 这些产品都是在云端，不过我记得 Bolt 是用一种很酷的方式跑在你的浏览器里。"
+    },
+    {
+      "en": "(00:59:47):\nSo that's an important distinction. This is like you're running this locally in your machine and has all the libraries you need to actually run it.",
+      "zh": "(00:59:47):\n所以这是个重要的区别。你是在本地机器上跑这些东西，机器上得有真正运行它所需要的全部库。"
+    },
+    {
+      "en": "Varun Mohan (00:59:54):\nNo, I think that's important. I think we believe a lot of people sort of build software in what are called code spaces and things in a remote machine. I just think it's that a lot of developers like building locally for what you said. Like if you're doing things that are more than just full stack applications, you might have dependencies on your machine that are just system dependencies that are just gnarly to install. Let's imagine you're building a GPU-based application and the Nvidia drivers, they're necessary. You just want to give people the flexibility to build where they can build. And I think the IDE and building locally has been a thing that people have done for decades, so probably it's not going to go away in the next couple of years.",
+      "zh": "Varun Mohan (00:59:54):\n对，我觉得这点很重要。我们认为很多人是在所谓的 code spaces 之类的环境里、在远程机器上开发软件的。我只是觉得，正如你所说，很多开发者喜欢在本地开发。如果你做的不只是全栈应用，你的机器上可能有一些系统级依赖，装起来非常麻烦。假设你在做一个基于 GPU 的应用，那 Nvidia 驱动就是必需的。你只是想给人们灵活性，让他们能在自己可以开发的地方开发。而且用 IDE、在本地开发，这件事人们已经做了几十年，所以未来几年它大概不会消失。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:00:29):\nI love that your sales folks now are running local host servers.",
+      "zh": "Lenny Rachitsky (01:00:29):\n我很喜欢这一点：你们现在的销售同事都在跑 localhost 服务器了。"
+    },
+    {
+      "en": "Varun Mohan (01:00:34):\nWell, with the browser previews, it's easier, right? You kind of just open it up on the side.",
+      "zh": "Varun Mohan (01:00:34):\n嗯，有了浏览器预览就简单多了，对吧？在旁边打开就行。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:00:37):\nYeah. Yeah. Oh my god. Okay. I have a few more questions just about how you think and operate at Codeium. So you guys are kind of at the forefront of how product teams are going to operate. You're seeing the future every day. And so I'm curious if there's ways you guys have structured your teams, engineers, product design that might be different from how other companies are doing it or have tried stuff that has worked really well or tried stuff that's a huge disaster?",
+      "zh": "Lenny Rachitsky (01:00:37):\n是啊，是啊。天哪。好，我还有几个问题，是关于你们在 Codeium 内部怎么思考、怎么运作的。你们算是站在\"产品团队未来如何运作\"的最前沿，每天都在见证未来。所以我很好奇，你们在团队组织方式上——工程、产品、设计——有没有跟其他公司不一样的做法？有没有试过什么效果特别好的东西，或者试过什么彻底翻车的东西？"
+    },
+    {
+      "en": "Varun Mohan (01:01:02):\nOne interesting decision that we kind of have for core engineering is that we don't have pure product managers for the core engineering side of the company. And by the way, that's purely because we build for developers and our product is built by developers. So I think the intuition from our own developers is hopefully valuable. If not, we might be hiring the wrong type of people. So I think our developers are, in some sense, flexing to be more product conventional product managers.",
+      "zh": "Varun Mohan (01:01:02):\n在核心工程这块，我们有一个挺有意思的决定：公司核心工程这一侧没有纯粹的产品经理。顺便说一句，这纯粹是因为我们为开发者做产品，而我们的产品本身就是开发者做出来的。所以我们希望自己开发者的直觉是有价值的。如果不是，那可能是我们招错了人。所以在某种意义上，我们的开发者是在延展自己，去承担更多传统产品经理的角色。"
+    },
+    {
+      "en": "(01:01:32):\nNow on the other hand, if we were building something that looked more like Uber or the persona was very different and we didn't ourselves understand it, I think the organization wouldn't look the way it looks.",
+      "zh": "(01:01:32):\n但反过来说，如果我们做的是像 Uber 那样的产品，或者目标用户画像跟我们差别很大、我们自己并不了解他们，那我觉得公司的组织形态就不会是现在这个样子。"
+    },
+    {
+      "en": "(01:01:42):\nFor the enterprise side of the company, because we do work with a lot of large enterprises where the requirements are not something that our engineers would automatically understand, I don't think our engineers wake up and they're like, \"We need FedRAMP.\" This is probably something that a lot of customers come to us with and tell us. We have people that flex in this product strategy role that understand what the customer wants and understands the technical capabilities that we have to best build a product that would help them at scale.",
+      "zh": "(01:01:42):\n至于面向企业客户的这块业务，我们确实和很多大型企业合作，他们的需求不是我们的工程师天然就能理解的。我不觉得我们的工程师一觉醒来会说：\"我们需要 FedRAMP（美国联邦风险与授权管理计划）认证。\"这类要求通常是客户找上门来告诉我们的。所以我们会让人去兼任产品策略这个角色，他们既懂客户想要什么，也清楚我们手上有哪些技术能力，从而做出最能帮客户规模化落地的产品。"
+    },
+    {
+      "en": "(01:02:12):\nSo I think we have an interesting organization in this regard, but mostly I would say because we are a developer-based product, I would say that's true.",
+      "zh": "(01:02:12):\n所以在这一点上，我们的组织挺有意思的。但总的来说，正因为我们做的是一款面向开发者的产品，前面那个说法才成立。"
+    },
+    {
+      "en": "(01:02:21):\nAnd then also kind of like what you said for the engineering team itself, the team structure is, it's fairly flat. We try to go with two pizza teams, teams that are fairly small just because I think the problem is when a team gets too big, the person leading the team is no longer able to get in the weeds of the technology itself. And I think in a space that's moving this quickly, I think it's dangerous to have leaders that don't understand the technology deeply and are not building. It's very, very dangerous because there's too much armchair quarterbacking. And so I think that's maybe one other decision we made.",
+      "zh": "(01:02:21):\n另外就像你提到的工程团队本身，团队结构相当扁平。我们尽量采用\"两个披萨团队\"，也就是规模比较小的团队。因为我觉得问题在于，团队一旦太大，带队的人就没法再深入技术细节了。在一个变化这么快的领域，让不懂技术、也不亲自动手写代码的人来带队，是很危险的。非常非常危险，因为那样就会出现太多纸上谈兵式的指挥。这大概是我们做的另一个决定。"
+    },
+    {
+      "en": "(01:02:56):\nAnd then teams are very, very flexible. So if we decide something is a new priority, we're very quick to change the way a team looks. And it's very centrally planned in this regard.",
+      "zh": "(01:02:56):\n而且团队的调整非常灵活。一旦我们判定某件事成了新的优先级，就会很快改变团队的构成。在这方面，是由中心统一规划的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:03:08):\nThe two pizza team concept, I saw a tweet long ago where someone from India, was like, there's always talk about two pizza teams, but pizzas in India are much smaller. And so the teams end up being smaller and they're like, \"Why can't we build as much of these teams in the US?\"",
+      "zh": "Lenny Rachitsky (01:03:08):\n说到\"两个披萨团队\"这个概念，我很久以前看到一条推文，一个印度人说，大家老在讲两个披萨团队，可印度的披萨小得多，所以团队规模也就更小。然后他就问：\"为什么我们在美国不能把团队做得这么小？\""
+    },
+    {
+      "en": "Varun Mohan (01:03:22):\nOh man.",
+      "zh": "Varun Mohan (01:03:22):\n天哪。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:03:23):\nOkay. So how many PMs do you have? So you said you have 150 employees, something like that?",
+      "zh": "Lenny Rachitsky (01:03:23):\n好吧。那你们有多少产品经理？你说公司大概有 150 人？"
+    },
+    {
+      "en": "Varun Mohan (01:03:28):\nYeah. So in terms of the product strategy function, we have three people in that role right now.",
+      "zh": "Varun Mohan (01:03:28):\n对。就产品策略这个职能来说，目前有三个人在做。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:03:34):\nI see. So it's like product... They're in their titles is product strategy, not necessarily product management?",
+      "zh": "Lenny Rachitsky (01:03:34):\n明白了。所以是产品……他们的头衔是产品策略，而不一定是产品管理？"
+    },
+    {
+      "en": "Varun Mohan (01:03:41):\nThat's right.",
+      "zh": "Varun Mohan (01:03:41):\n没错。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:03:41):\nInteresting. And then 50 engineers, you said 80-ish sales folks?",
+      "zh": "Lenny Rachitsky (01:03:41):\n有意思。然后是 50 名工程师，你说销售大概 80 人？"
+    },
+    {
+      "en": "Varun Mohan (01:03:45):\nYes, that's right. And then obviously we have functions like recruiting parts of G&A, like finance. We have marketing at the company. So some other functions internally as well.",
+      "zh": "Varun Mohan (01:03:45):\n是的，没错。此外显然还有招聘这类职能，属于 G&A（行政与管理）的一部分，比如财务。公司也有市场团队。所以内部还有一些其他职能。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:03:56):\nIt's interesting. And this is something that you hear all the time with companies like Dario for example, from Anthropic talking about how 90% of code is going to be written by AI. But all at the same time, all you guys are hiring engineers like crazy.",
+      "zh": "Lenny Rachitsky (01:03:56):\n挺有意思的。这种话你随时都能听到，比如 Anthropic 的 Dario 就说，未来 90% 的代码将由 AI 来写。但与此同时，你们所有人又都在疯狂招工程师。"
+    },
+    {
+      "en": "Varun Mohan (01:04:08):\nYeah. Is that contradictory?",
+      "zh": "Varun Mohan (01:04:08):\n是啊。这矛盾吗？"
+    },
+    {
+      "en": "Lenny Rachitsky (01:04:10):\nIt's that contradictory, will there be an inflection point of like, \"All right. Now we don't need them anymore.\"",
+      "zh": "Lenny Rachitsky (01:04:10):\n这矛盾吗？会不会出现某个拐点，到了那一刻大家说：\"好了，现在我们不需要他们了。\""
+    },
+    {
+      "en": "Varun Mohan (01:04:15):\nI think it really comes down to, do you get incremental value by adding more engineers internally? I'm going to take... First of all, maybe just to set the record straight, if AI is writing over 90% of the code, that doesn't mean engineers are 10X as productive. Engineers spend more time than just writing code. The review code, test code, debug code, design code, deploy code, right? Navigate code. There's probably a lot of different things that engineers do. There's this one famous law in parallel computing, it's called Amdahl's Law. I don't know if you've heard about it. But it basically says if you have a graph of tasks and you have this critical path and you take any one task and parallelize it a ton, which is make it almost take zero amount of time, there's still a limit of the amount of how much faster it made the whole process go.",
+      "zh": "Varun Mohan (01:04:15):\n我觉得归根结底在于：在公司内部多招工程师，还能不能带来增量价值？我先……首先，也许得先把一件事说清楚：即便 AI 写了超过 90% 的代码，也不意味着工程师的效率提高了 10 倍。工程师的时间不只花在写代码上。他们还要审查代码、测试代码、调试代码、设计代码、部署代码，对吧？还要在代码里找路。工程师做的事情大概有很多种。并行计算领域有一条著名的定律，叫阿姆达尔定律（Amdahl's Law），不知道你听说过没有。它 basically 说的是：如果你有一张任务依赖图，其中存在一条关键路径，你把其中任意一个任务大幅并行化，让它几乎不耗时间，整个流程能提速的幅度仍然是有上限的。"
+    },
+    {
+      "en": "(01:04:56):\nSo maybe put simply, let's say you have 100 units of time and only 30 units of time is being spent writing software and I took the 30 and made it three, I only took the 100 and made it 73. It's only a 27% improvement in the grand scheme of things.",
+      "zh": "(01:04:56):\n说得简单点，假设总共有 100 个单位的时间，其中只有 30 个单位花在写软件上，我把这 30 压缩到 3，那也只是把 100 变成了 73。从整体来看，只提升了 27%。"
+    },
+    {
+      "en": "(01:05:09):\nSo I think look, we are definitely seeing over 30, maybe close to 40% productivity improvements. But I think for the vision that we're solving for, even if I were to say the company in the long tail had 200 engineers, it'd probably be too low still at that point. So the question is, how much more productivity do you get per person? Actually, maybe just to even say one of those thing for some of these large companies, let's say you took the CIO of a company like JPMorgan Chase, right? Her budget on software every year is $17 billion and there's over 50,000 engineers inside the company and you told her, \"Hey, each of these engineers are now able to produce more technology.\" That's effectively what you've done, right? The right calculus that JPMorgan Chase or any of these companies will make is the ROI of building technology has actually gone up. So the opportunity cost of not investing more into technology has gone up, which means that you should just invest even more. And maybe in the short term you have even more engineers, right?",
+      "zh": "(01:05:09):\n所以我觉得，我们确实看到了 30% 以上、可能接近 40% 的效率提升。但就我们要实现的那个愿景而言，哪怕我说公司最终有 200 名工程师，到那时候恐怕还是不够。所以问题是，每个人能多产出多少？其实换个角度，拿这些大公司来说吧，比如摩根大通（JPMorgan Chase）的 CIO，对吧？她每年的软件预算是 170 亿美元，公司内部有五万多名工程师。如果你告诉她：\"嘿，现在每个工程师都能产出更多技术成果。\"这实际上就是你做到的事，对吧？摩根大通或者任何这类公司会做的正确推算是：构建技术的投资回报率其实变高了。也就是说，不加大技术投入的机会成本变高了，这意味着你就应该投入更多。短期内，你甚至可能会招更多工程师，对吧？"
+    },
+    {
+      "en": "(01:06:08):\nNow, that's not true across the board. There are some companies that are happy with the amount of technology they're building and there's a ceiling on the amount of technology they want to build. But for companies that actually have a very high technology ceiling, this doesn't mean you stop. This actually means you hire more.",
+      "zh": "(01:06:08):\n当然，这不是放之四海而皆准。有些公司对自己构建的技术量已经很满意，他们想做的技术是有天花板的。但对于那些技术天花板非常高的公司来说，这不意味着停下来，反而意味着要招更多人。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:06:22):\nThis is a great bull case for engineers. I feel like the canary in the coal mine for the engineering profession is when companies like yours slow down on hiring engineers.",
+      "zh": "Lenny Rachitsky (01:06:22):\n这对工程师来说是个很有力的看多理由。我觉得工程师这个职业的风向标，就是看你们这样的公司什么时候放缓工程师招聘。"
+    },
+    {
+      "en": "Varun Mohan (01:06:30):\nYep.",
+      "zh": "Varun Mohan (01:06:30):\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:06:31):\nThat's not happening.",
+      "zh": "Lenny Rachitsky (01:06:31):\n而这并没有发生。"
+    },
+    {
+      "en": "Varun Mohan (01:06:32):\n[inaudible 01:06:32]. It seems like Anthropic is also hiring a lot to get it done.",
+      "zh": "Varun Mohan (01:06:32):\n[听不清 01:06:32]。看起来 Anthropic 也在大量招人来做这件事。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:06:35):\nYeah. Everyone is. So I think that's really promising. I think if you're in college still, makes sense to get into engineering at this point.",
+      "zh": "Lenny Rachitsky (01:06:35):\n是啊，所有人都在招。所以我觉得这挺让人乐观的。如果你还在上大学，现阶段选择进入工程领域是合理的。"
+    },
+    {
+      "en": "(01:06:40):\nOkay. Let me ask you this question as kind of a final question maybe. What's maybe the most counterintuitive thing you've learned about building AI products, building Windsurf and just being in a space?",
+      "zh": "(01:06:40):\n好。那我把这个问题作为最后一个问题吧：在做 AI 产品、做 Windsurf、身处这个领域的过程中，你学到的最反直觉的一件事是什么？"
+    },
+    {
+      "en": "Varun Mohan (01:06:54):\nI think one of the weird things is online, everyone is very excited about the short-term wins that we are making, right? Like what we're putting out maybe weekly. We do these waves every couple of weeks. But actually a lot of the bets we're making inside the company are for things that are not three, four weeks, maybe three, six months, nine months away. That's what we're working on internally. Because I think this is kind of, Lenny, what I was mentioning to you before. One of the goals that I tell everyone at our company is we should be cannibalizing the existing state of our product every six to 12 months. Every six to 12 months, it should make our existing product look silly. It should almost make the form factor of our existing product look dumb.",
+      "zh": "Varun Mohan (01:06:54):\n我觉得有件挺奇怪的事：网上所有人都对我们取得的短期成果特别兴奋，对吧？比如我们每周发布的东西。我们每隔几周就会有一波更新。但实际上，公司内部下的很多注，押的不是三四周之后的事，而是三个月、六个月、九个月之后的事。那才是我们内部在做的东西。因为这其实就是我之前跟你提到的那点，Lenny。我跟公司所有人讲的一个目标是：我们应该每六到十二个月就自我颠覆一次现有的产品形态。每六到十二个月，新产品都应该让现有产品显得很可笑，几乎应该让现有产品的形态显得很蠢。"
+    },
+    {
+      "en": "(01:07:31):\nSo there's this weird tension where you want to have a product in market and you want to incrementally iterate and listen to users and keep making it better and better. But I would say we were the first identical IDE product out there. That's what we landed with. And I think the value of that is going to depreciate very quickly unless we continue to re-prove ourselves. And we will need to re-prove ourselves in ways in which our users are not even asking. So there's this tension here, where incremental feels very safe, right? Add this one more button. Users say, \"Hey, I would like to be able to have this drop down to do X.\" But that is not the reason why we're going to win. That's almost table sticks. Yeah, we'll decide to do some of these. We might not decide to do a lot of these things. But it's these longer term efforts inside the company that almost disrupt the existing product that are ultimately the reason why we're going to succeed.",
+      "zh": "(01:07:31):\n所以这里有一种奇怪的张力：你希望产品在市场上跑着，希望持续小步迭代、倾听用户、把它做得越来越好。但我要说，我们是市面上第一款 agentic IDE 产品，这是我们最初落地时的样子。而我认为，除非我们不断重新证明自己，否则这份价值会很快贬值。而且我们必须在用户根本没提出来的方向上重新证明自己。所以这里的张力在于，渐进式改进让人感觉非常安全，对吧？再加一个按钮。用户说：\"嘿，我希望能有个下拉菜单来做 X。\"但那不是我们取胜的原因，那几乎只是入场的基本门槛。是的，其中一些我们会做，也有很多我们可能不会做。真正决定我们最终能否成功的，是公司内部那些几乎要颠覆现有产品的长期投入。"
+    },
+    {
+      "en": "(01:08:21):\nIt's this weird tension that you need to have in your head of, you can't also not listen to your users at all because they're the reason you exist.",
+      "zh": "(01:08:21):\n这是一种你必须放在脑子里的奇怪张力：你也不能完全不听用户的，因为他们正是你存在的理由。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:08:29):\nThis reminds me of a recent podcast guest. We had Gara from captions on the podcast and he told us that he has two roadmaps. They have two roadmaps at the company. They have the real roadmap, like the typical roadmap based on feature requests and user feedback and data and things like that. And then they have the secret roadmap, which is completely not informed by users or data/ it's just them making bets on where they think the world is going.",
+      "zh": "Lenny Rachitsky (01:08:29):\n这让我想起最近的一位播客嘉宾。我们请过 Captions 的 Gara，他告诉我们公司有两份路线图。一份是真正的路线图，就是那种典型的、基于功能需求、用户反馈和数据等等做出来的路线图。另一份是秘密路线图，完全不受用户或数据影响——纯粹是他们自己下注，赌他们认为世界会往哪个方向走。"
+    },
+    {
+      "en": "Varun Mohan (01:08:52):\nThat's right.",
+      "zh": "Varun Mohan (01:08:52):\n没错。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:08:52):\nAnd I love that he calls it the secret roadmap just to make it very mysterious and-",
+      "zh": "Lenny Rachitsky (01:08:52):\n我特别喜欢他把它叫做\"秘密路线图\"，搞得特别神秘，而且——"
+    },
+    {
+      "en": "Varun Mohan (01:08:56):\nThat's smarts. That's very smart.",
+      "zh": "Varun Mohan (01:08:56):\n这很聪明。非常聪明。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:08:57):\nOkay. I have one more question. I apologize. What's one thing that you wish he had known before starting Codeium?",
+      "zh": "Lenny Rachitsky (01:08:57):\n好，我还有最后一个问题，抱歉。有什么事是你希望在创办 Codeium 之前就知道的？"
+    },
+    {
+      "en": "Varun Mohan (01:09:04):\nHonestly, I wish I had... Maybe humility is the wrong term, but this idea of just being okay with being wrong faster. I always think about things on when we make decisions. Me and my co-founder, we always talk about it. We're almost like, \"Hey, I wish we had made the decision to do this a couple months earlier.\" We always talk about this. And the weird thing is outside looking and everyone's like, \"Wow, actually the decision was made at the right time.\" But in my head I'm always banging my head being like, \"What if we had made it a couple months earlier?\" I think part of that is I waxed poetically about like, \"Oh, you need to be irrationally optimistic and uncompromisingly realistic.\" But it's very hard to do this in practice because you drink your own Kool-Aid too. Because if you're not drinking your own, you won't get up out of bed. The answer is already solved. It's not actually any of these startups. The answer is Microsoft is going to be the winner in any software category. Isn't that the answer? Just because of distribution, resources and capital, they're going to commoditize every space.",
+      "zh": "Varun Mohan (01:09:04):\n说实话，我希望我当时……也许\"谦逊\"这个词不太准确，但就是那种能更快地接受自己错了的心态。我做决策时总会想这件事。我和联合创始人经常聊，几乎每次都是：\"唉，要是我们早几个月就决定做这件事就好了。\"我们总是这么说。奇怪的是，从外面看，所有人都觉得：\"哇，这个决策的时机其实刚刚好。\"但在我脑子里，我一直在捶自己的头：\"要是早几个月做了呢？\"我想部分原因在于，我之前还很有诗意地说过：\"你既要有非理性的乐观，又要有毫不妥协的现实主义。\"但这在实践中非常难做到，因为你自己也会喝下自己那碗迷魂汤。因为如果你不喝，你根本起不了床。答案其实早就摆在那儿了，跟这些创业公司都没关系。答案是：微软会在任何软件品类里成为赢家。这不就是答案吗？光凭分发渠道、资源和资本，他们就会把每一个领域都变成大宗商品。"
+    },
+    {
+      "en": "(01:10:06):\nSo I think in some ways this amount of just understanding that, hey, re-evaluate your hypotheses and get into an uncomfortable space way more frequently is something I need to remind myself even to this day. And probably something that I didn't know coming in and starting the company. We started the company at peak zero time. At that time, probably everything seemed like it was going to moon. And there was probably a lot of irrational confidence, I would say, that we shouldn't have had.",
+      "zh": "(01:10:06):\n所以我觉得，从某种意义上说，要明白这一点：嘿，重新审视你的假设，更频繁地把自己扔进不舒服的地带——这件事直到今天我都还需要提醒自己。而这大概也是我当初创办公司时并不懂的东西。我们是在零利率的顶峰时期创业的。那时候，好像一切都要一飞冲天。我得说，当时 probably 有很多我们本不该有的非理性自信。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:10:36):\nVarun, we covered so much ground. What an incredible conversation. I learned so much just sitting here listening and asking you questions. Is there anything else that you wanted to share I leave listeners with, any last piece of nuggets or wisdom before I let you go?",
+      "zh": "Lenny Rachitsky (01:10:36):\nVarun，我们聊了这么多内容。真是一场了不起的对话。光是坐在这儿听你讲、向你提问，我就学到了很多。在我放你走之前，还有什么想分享给听众的吗？最后有什么金句或智慧想留给大家？"
+    },
+    {
+      "en": "Varun Mohan (01:10:51):\nTo be honest, I could give predictions about the space. Probably most of them are going to be wrong. I think the best thing to do is just get your hands dirty with all of these products. And I think one of the most obvious things that's going to happen is, in the next year, there will be a tremendous amount of alpha for anyone that is able to take maximum advantage of these tools. Just imagine how many of your coworkers just don't even know the existence of these tools, don't know what they can do and how much less productive they will be. And I would just say get your hands as dirty as possible, as quickly as possible.",
+      "zh": "Varun Mohan (01:10:51):\n老实说，我可以对这个领域做一些预测，但大概多数都会是错的。我觉得最好的做法就是亲自上手，把这些产品都用一遍。我认为接下来一年最显而易见的一件事是：任何能把这些工具用到极致的人，都会获得巨大的超额收益（alpha）。想想你有多少同事甚至根本不知道这些工具的存在，不知道它们能做什么，他们的生产力会低多少。我只想说，尽可能快地、尽可能深地把手弄脏。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:11:24):\nAnd when you say get your hands dirty, basically it's like download Windsurf, start coding. Ask it to build things for you.",
+      "zh": "Lenny Rachitsky (01:11:24):\n你说的\"把手弄脏\"，基本上就是下载 Windsurf，开始写代码，让它帮你构建东西。"
+    },
+    {
+      "en": "Varun Mohan (01:11:29):\nYeah, build apps. Build apps. Start using it for maybe even making mocks, modifying your existing code base. There's probably ways in which you could be a force multiplier to your organization and ways in which they never even anticipated, right? Imagine if you were a product manager that could actually very quickly make edits to the code base and just start pushing changes yourself. You probably get a tremendous amount of respect from your own engineering peers. You could probably get way more done because of that. I feel like there's no sort of ceiling at that point.",
+      "zh": "Varun Mohan (01:11:29):\n对，做应用。做应用。甚至可以开始用它做原型稿、改你现有的代码库。你很可能有办法成为组织里的战力倍增器，而且是以他们从未预料到的方式，对吧？想象一下，如果你是个产品经理，却能非常快速地修改代码库，自己直接推变更。你大概会赢得工程同事们极大的尊重。你也可能因此完成多得多的事情。我觉得到那个时候，就没有天花板了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:12:00):\nI think this is such an underestimated point you're making here. There's apps that can build things from scratch and then there's apps like this that can edit your existing code base if you're a PM at... What's the largest company you work with, people-wise?",
+      "zh": "Lenny Rachitsky (01:12:00):\n我觉得你这个点被严重低估了。有些应用能从零开始构建东西，而像这样的应用能编辑你现有的代码库——如果你是某家公司的 PM……你们合作过的最大的公司是哪家，按人数算？"
+    },
+    {
+      "en": "Varun Mohan (01:12:15):\nPublicly, let's just say JPMorgan Chase.",
+      "zh": "Varun Mohan (01:12:15):\n可以公开说的话，就说摩根大通吧。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:12:16):\nOkay.",
+      "zh": "Lenny Rachitsky (01:12:16):\n好。"
+    },
+    {
+      "en": "Varun Mohan (01:12:19):\nThey have over 50,000 developers.",
+      "zh": "Varun Mohan (01:12:19):\n他们有超过 5 万名开发者。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:12:20):\nOkay. So you could be a PM at JPMorgan Chase and be like, \"I have a problem I need to solve. I want to move this metric. I want to change the step in the signup flow.\" You just open up Windsurf and tell it to do the thing you want. And then can you push straight to GitHub and do a-",
+      "zh": "Lenny Rachitsky (01:12:20):\n好。所以你完全可以是摩根大通的一名 PM，然后说：\"我有个问题要解决。我想把这个指标拉上去。我想改注册流程里的某一步。\"你只要打开 Windsurf，告诉它你想做的事。然后你能直接推到 GitHub，做一个——"
+    },
+    {
+      "en": "Varun Mohan (01:12:37):\nYeah. Actually, you could do that too.",
+      "zh": "Varun Mohan (01:12:37):\n对，其实这个也能做。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:12:39):\n... merge [inaudible 01:12:39]-",
+      "zh": "Lenny Rachitsky (01:12:39):\n……合并 [听不清 01:12:39]——"
+    },
+    {
+      "en": "Varun Mohan (01:12:39):\nYeah.",
+      "zh": "Varun Mohan (01:12:39):\n对。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:12:39):\nOkay. PR?",
+      "zh": "Lenny Rachitsky (01:12:39):\n好，PR？"
+    },
+    {
+      "en": "Varun Mohan (01:12:40):\nYeah, it could make a PR for you.",
+      "zh": "Varun Mohan (01:12:40):\n对，它可以帮你提一个 PR。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:12:41):\nOh, my God. This is insane. Folks, future is out of control. Okay. Man, that was such an important point at the end there because I think people may not realize this. They see all these other apps, they're like, \"Oh, [inaudible 01:12:51], prototypes,\" but this is legitimately something a PM can actually do work with.",
+      "zh": "Lenny Rachitsky (01:12:41):\n我的天。这太疯狂了。各位，未来已经失控了。好吧，老兄，最后这个点太重要了，因为我觉得大家可能没意识到。他们看到那些别的应用，会想：\"哦，[听不清 01:12:51]，做做原型嘛。\"但这个是真的能让 PM 拿来干活的工具。"
+    },
+    {
+      "en": "Varun Mohan (01:12:55):\nYeah. When you think about the people, at least that, I don't know, Lenny, who you respect the most, they're the people that somehow, despite their title, their level of agency and just output just all the way down to the weeds to the highest level strategy is just perfection, right? They know when to go all the way down. And I think sometimes you see people that talk about roles and they irrationally feel like, \"Oh, because I'm this role, I'm not allowed to touch this.\" Well now everything's open season, right? And I think this is an opportunity to almost go all the way down to the weeds and all the way up to the top and just be effective on every level.",
+      "zh": "Varun Mohan (01:12:55):\n是的。你想想那些人——至少我不知道，Lenny，你最敬佩的那些人——他们不管头衔是什么，主动性和产出都强得离谱，从最细枝末节的地方一直到最高层的战略，全都做得无可挑剔，对吧？他们知道什么时候该一路钻到底。而我觉得有时候你会看到一些人谈论角色分工，非理性地认为：\"哦，因为我是这个角色，所以我不能碰那个。\"但现在，一切都是开放的了，对吧？我认为这是个机会，让你既能一路钻到最细节处，又能一路上到最顶层，在每一个层级上都真正有效。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:13:29):\nUnbelievable. All right. Well with that, we'll leave folks. Varun, thank you so much for being here.",
+      "zh": "Lenny Rachitsky (01:13:29):\n难以置信。好吧，那就到这里，跟大家告个别。Varun，非常感谢你来参加。"
+    },
+    {
+      "en": "Varun Mohan (01:13:35):\nAwesome. Thanks a lot, Lenny.",
+      "zh": "Varun Mohan (01:13:35):\n太好了。非常感谢，Lenny。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:13:36):\nWhat an incredible conversation. Thanks, Varun. Bye everyone.",
+      "zh": "Lenny Rachitsky (01:13:36):\n真是一场精彩的对话。谢谢你，Varun。大家再见。"
+    },
+    {
+      "en": "(01:13:42):\nThank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com. See you in the next episode.",
+      "zh": "(01:13:42):\n非常感谢你的收听。如果你觉得这期内容有价值，可以在 Apple Podcasts、Spotify 或你常用的播客应用上订阅本节目。也请考虑给我们打分或留下评论，这真的能帮助更多听众找到这个播客。你可以在 lennyspodcast.com 上找到所有往期节目，或了解更多关于本节目的信息。下期见。"
+    }
+  ]
+}

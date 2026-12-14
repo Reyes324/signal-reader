@@ -1,0 +1,1723 @@
+{
+  "id": "dwarkesh-ilya-sutskever",
+  "title": "Ilya Sutskever (OpenAI Chief Scientist) - Building AGI, Alignment, & Future Models",
+  "author": "Ilya Sutskever × Dwarkesh Patel",
+  "org": "SSI / OpenAI 联创",
+  "category": "OpenAI / GPT",
+  "type": "podcast",
+  "url": "https://www.dwarkesh.com/p/ilya-sutskever",
+  "wordCount": 8572,
+  "zhCharCount": 17173,
+  "audioFile": "/data/audio/dwarkesh-ilya-sutskever.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:20:21.899Z",
+  "summaryData": {
+    "title_zh": "Ilya Sutskever 深谈：为什么「预测下一个 token」可能超越人类智能",
+    "one_liner": "预测下一个 token 不是模仿统计，而是理解世界——可靠性才是 AGI 的真正瓶颈。",
+    "summary": "这是 Dwarkesh Patel 于 2023 年 3 月在 OpenAI 旧金山办公室对联合创始人兼首席科学家 Ilya Sutskever 的访谈（GPT-4 发布后不久）。面对「AGI 还有多远」「生成式模型之后是什么」「超人 AI 如何对齐」等追问，Ilya 给出的核心判断是：不要低估当前范式。他反驳了「next-token prediction 只能模仿、无法超越人类」的直觉——把下一个 token 预测到极致，意味着必须理解生成这些 token 背后的现实、人的思想与动机；因此模型可以外推出「一个具备非凡洞察力的人会怎么做」，即使这样的人并不存在。他用自动驾驶类比提醒乐观者：看起来什么都能做，与真正可靠之间仍有长路；如果 2030 年 AI 的经济影响令人失望，唯一解释就是可靠性不足——你还得逐条复核答案。他还谈到 RLHF 中数据其实已由 AI 生成、人机协作应是「人做 1%、AI 做 99%」、数据终将耗尽、机器人当年因缺数据而放弃、以及突破往往在事后显得「理所当然」。对产品与技术从业者的启发很直接：能力演示不等于可交付，可靠性工程与评估体系才是价值兑现的关键；同时，对齐研究是学术界仍能做出实质贡献的稀缺方向。",
+    "key_points": [
+      "Next-token prediction 的上限被严重低估：预测得足够好，就必须理解产生这些统计的现实世界与人的思维动机，从而能外推「一个不存在的高智慧者会如何行动」——这是超越人类而非仅模仿人类的路径。",
+      "可靠性是 AGI 与经济价值的真正瓶颈：Ilya 用特斯拉自动驾驶类比——表面看无所不能，但可靠性仍差很远；若未来 AI 影响令人失望，原因只会是「你还必须逐条检查它的答案」。他拒给 AGI 时间表，因为「误差棒是对数尺度的」。",
+      "RLHF 的数据其实早已主要来自 AI：人类反馈只用于训练奖励函数，之后奖励函数与模型交互产生的训练数据全部由 AI 生成；理想形态是人机协作教学——人类做 1%、AI 做 99%，而不是 100% 无人参与。",
+      "多步推理并非天生短板：模型在「不被允许出声思考」时才显得糟糕，允许 think out loud 后表现相当好，配合更强基座与专门训练会显著改善；文本数据尚未耗尽但终会用完，多模态是富有成效的方向。",
+      "对齐的难度随能力非线性上升：当前能力水平已有不错的对齐思路，但对「比我们更聪明、且有能力伪装自身意图」的模型不可低估——这也是学术研究者最能做出实质贡献的领域；能力实现则主要发生在公司内部。"
+    ],
+    "quotes": [
+      "把下一个 token 预测好，意味着你理解了导致这个 token 被创造出来的底层现实。它是统计，但什么是统计？为了理解并压缩这些统计，你必须理解：世界的什么性质产生了这组统计。",
+      "我不认为比特世界与原子世界之间有清晰的分界。假设神经网络告诉你——重新布置一下你的公寓，你的生活会变好。于是你去 rearrange 了房间。神经网络就影响了原子世界。"
+    ],
+    "tags": [
+      "AGI",
+      "OpenAI",
+      "对齐",
+      "大语言模型",
+      "Ilya Sutskever"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "Dwarkesh Podcast",
+      "zh": "Dwarkesh 播客"
+    },
+    {
+      "en": "Ilya Sutskever (OpenAI Chief Scientist) — Why next-token prediction could surpass human intelligence",
+      "zh": "Ilya Sutskever（OpenAI 首席科学家）——为什么 next-token prediction（下一个 token 预测）可能超越人类智能"
+    },
+    {
+      "en": "0:00",
+      "zh": "0:00"
+    },
+    {
+      "en": "Current time : 0:00 / Total time : -47:41",
+      "zh": "当前时间：0:00 / 总时长：-47:41"
+    },
+    {
+      "en": "-47:41",
+      "zh": "-47:41"
+    },
+    {
+      "en": "Audio playback is not supported on your browser. Please upgrade.",
+      "zh": "你的浏览器不支持音频播放，请升级。"
+    },
+    {
+      "en": "## Ilya Sutskever (OpenAI Chief Scientist) — Why next-token prediction could surpass human intelligence",
+      "zh": "## Ilya Sutskever（OpenAI 首席科学家）——为什么 next-token prediction 可能超越人类智能"
+    },
+    {
+      "en": "time to AGIs, leaks and spies, what's after generative models, post AGI futures, working with MSFT and competing with Google, difficulty of aligning superhuman AI",
+      "zh": "AGI 还有多久、泄密与间谍、生成式模型之后是什么、AGI 之后的未来、与微软合作及与 Google 竞争、对齐超人类 AI 的难度"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Mar 27, 2023",
+      "zh": "2023 年 3 月 27 日"
+    },
+    {
+      "en": "I went over to the OpenAI offices in San Fransisco to ask the Chief Scientist and cofounder of OpenAI, Ilya Sutskever, about:",
+      "zh": "我去了 OpenAI 位于旧金山的办公室，向 OpenAI 的首席科学家兼联合创始人 Ilya Sutskever 请教了以下问题："
+    },
+    {
+      "en": "- time to AGI",
+      "zh": "- AGI 还有多久"
+    },
+    {
+      "en": "- leaks and spies",
+      "zh": "- 泄密与间谍"
+    },
+    {
+      "en": "- what's after generative models",
+      "zh": "- 生成式模型之后是什么"
+    },
+    {
+      "en": "- post AGI futures",
+      "zh": "- AGI 之后的未来"
+    },
+    {
+      "en": "- working with Microsoft and competing with Google",
+      "zh": "- 与微软合作、与 Google 竞争"
+    },
+    {
+      "en": "- difficulty of aligning superhuman AI",
+      "zh": "- 对齐超人类 AI 的难度"
+    },
+    {
+      "en": "Watch on YouTube. Listen on Apple Podcasts, Spotify, or any other podcast platform. Read the full transcript here. Follow me on Twitter for updates on future episodes.",
+      "zh": "在 YouTube 上观看。在 Apple Podcasts、Spotify 或任何其他播客平台收听。在此阅读完整文字稿。在 Twitter 上关注我，获取后续节目的更新。"
+    },
+    {
+      "en": "As always, the most helpful thing you can do is just to share the podcast - send it to friends, group chats, Twitter, Reddit, forums, and wherever else men and women of fine taste congregate.",
+      "zh": "一如既往，你能做的最有帮助的事就是分享这档播客——发给朋友、群聊、Twitter、Reddit、论坛，以及所有品味不俗的男男女女聚集的地方。"
+    },
+    {
+      "en": "If you have the means and have enjoyed my podcast, I would appreciate your support via a paid subscriptions on Substack.",
+      "zh": "如果你有余力，也喜欢我的播客，欢迎在 Substack 上付费订阅支持我，我会非常感激。"
+    },
+    {
+      "en": "## Timestamps",
+      "zh": "## 时间戳"
+    },
+    {
+      "en": "(00:00) - Time to AGI",
+      "zh": "(00:00) - AGI 还有多久"
+    },
+    {
+      "en": "(05:57) - What’s after generative models?",
+      "zh": "(05:57) - 生成式模型之后是什么？"
+    },
+    {
+      "en": "(10:57) - Data, models, and research",
+      "zh": "(10:57) - 数据、模型与研究"
+    },
+    {
+      "en": "(15:27) - Alignment",
+      "zh": "(15:27) - 对齐"
+    },
+    {
+      "en": "(20:53) - Post AGI Future",
+      "zh": "(20:53) - AGI 之后的未来"
+    },
+    {
+      "en": "(26:56) - New ideas are overrated",
+      "zh": "(26:56) - 新想法被高估了"
+    },
+    {
+      "en": "(36:22) - Is progress inevitable?",
+      "zh": "(36:22) - 进步是必然的吗？"
+    },
+    {
+      "en": "(41:27) - Future Breakthroughs",
+      "zh": "(41:27) - 未来的突破"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 文字稿"
+    },
+    {
+      "en": "### Time to AGI",
+      "zh": "### AGI 还有多久"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Today I have the pleasure of interviewing Ilya Sutskever, who is the Co-founder and Chief Scientist of OpenAI. Ilya, welcome to The Lunar Society.",
+      "zh": "今天我很荣幸采访到 Ilya Sutskever，他是 OpenAI 的联合创始人兼首席科学家。Ilya，欢迎来到 The Lunar Society。"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "Thank you, happy to be here.",
+      "zh": "谢谢，很高兴来到这里。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "First question and no humility allowed. There are not that many scientists who will make a big breakthrough in their field, there are far fewer scientists who will make multiple independent breakthroughs that define their field throughout their career, what is the difference? What distinguishes you from other researchers? Why have you been able to make multiple breakthroughs in your field?",
+      "zh": "第一个问题，不许谦虚。能在自己领域做出重大突破的科学家本就不多，而能在整个职业生涯中做出多个各自独立、且定义了这个领域的突破的科学家更是少之又少。差别在哪里？你和其他研究者的区别是什么？为什么你能在自己的领域做出多次突破？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "Thank you for the kind words. It's hard to answer that question. I try really hard, I give it everything I've got and that has worked so far. I think that's all there is to it.",
+      "zh": "谢谢你的美言。这个问题很难回答。我非常努力，把自己的一切都投入进去，到目前为止这套办法是奏效的。我想除此之外没有别的了。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Got it. What's the explanation for why there aren't more illicit uses of GPT? Why aren't more foreign governments using it to spread propaganda or scam grandmothers?",
+      "zh": "明白了。那为什么 GPT 没有被更多地用于非法用途？为什么没有更多外国政府拿它来散布宣传，或者去骗老太太？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "Maybe they haven't really gotten to do it a lot. But it also wouldn't surprise me if some of it was going on right now. I can certainly imagine they would be taking some of the open source models and trying to use them for that purpose. For sure I would expect this to be something they'd be interested in the future.",
+      "zh": "也许他们还没真正大规模地去做。但如果现在就已经有一些这类事情在发生，我也不会意外。我完全可以想象，他们会拿一些开源模型，试着用在这类目的上。可以肯定，我认为这是他们未来会感兴趣的事情。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "It's technically possible they just haven't thought about it enough?",
+      "zh": "技术上完全可行，只是他们还没想够这件事？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "Or haven't done it at scale using their technology. Or maybe it is happening, which is annoying.",
+      "zh": "或者还没用他们的技术大规模地做。又或者其实已经在发生了，那就挺烦人的。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Would you be able to track it if it was happening?",
+      "zh": "如果真在发生，你们能追踪到吗？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "I think large-scale tracking is possible, yes. It requires special operations but it's possible.",
+      "zh": "我认为大规模追踪是可行的，是的。这需要一些专门的操作，但做得到。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Now there's some window in which AI is very economically valuable, let’s say on the scale of airplanes, but we haven't reached AGI yet. How big is that window?",
+      "zh": "现在存在这样一个窗口期：AI 已经有很高的经济价值，比如说达到飞机那个量级，但我们还没到 AGI。这个窗口有多大？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "It's hard to give a precise answer and it’s definitely going to be a good multi-year window. It's also a question of definition. Because AI, before it becomes AGI, is going to be increasingly more valuable year after year in an exponential way.",
+      "zh": "很难给出精确答案，但可以肯定，这会是一个好几年的窗口。这也是个定义问题。因为在成为 AGI 之前，AI 的价值会一年比一年高，而且是指数式增长。"
+    },
+    {
+      "en": "In hindsight, it may feel like there was only one year or two years because those two years were larger than the previous years. But I would say that already, last year, there has been a fair amount of economic value produced by AI. Next year is going to be larger and larger after that. So I think it's going to be a good multi-year chunk of time where that’s going to be true, from now till AGI pretty much.",
+      "zh": "事后回看，可能会觉得只有一两年，因为那一两年的体量超过了此前所有年份。但我要说，就在去年，AI 已经创造了相当可观的经济价值。明年会更大，再往后还会更大。所以我认为，从现在到 AGI 之间，基本上会有好几年的时间都符合这个描述。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Okay. Because I'm curious if there's a startup that's using your model, at some point if you have AGI there's only one business in the world, it's OpenAI. How much window does any business have where they're actually producing something that AGI can’t produce?",
+      "zh": "好。我好奇的是，如果有创业公司在用你们的模型，那么一旦你们做出 AGI，世界上就只剩一家公司了，就是 OpenAI。任何一家企业还有多长的窗口期，能真正生产出 AGI 生产不出来的东西？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "It's the same question as asking how long until AGI. It's a hard question to answer. I hesitate to give you a number. Also because there is this effect where optimistic people who are working on the technology tend to underestimate the time it takes to get there. But the way I ground myself is by thinking about the self-driving car. In particular, there is an analogy where if you look at the size of a Tesla, and if you look at its self-driving behavior, it looks like it does everything. But it's also clear that there is still a long way to go in terms of reliability. And we might be in a similar place with respect to our models where it also looks like we can do everything, and at the same time, we will need to do some more work until we really iron out all the issues and make it really good and really reliable and robust and well behaved.",
+      "zh": "这跟\"AGI 还要多久\"是同一个问题，很难回答。我不太愿意给你一个数字。还有一个原因是，做这项技术的乐观主义者往往会低估到达目标所需的时间。我让自己保持清醒的办法是想自动驾驶汽车。具体来说有这么一个类比：你看特斯拉的规模，再看它的自动驾驶表现，感觉它什么都能做。但也很清楚，在可靠性上还有很长的路要走。我们的模型可能也处在类似的位置——看起来什么都能做，但同时我们还需要再做不少工作，才能真正把所有问题都磨平，让它足够好、足够可靠、稳健、行为得体。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "By 2030, what percent of GDP is AI?",
+      "zh": "到 2030 年，AI 会占 GDP 的百分之多少？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "Oh gosh, very hard to answer that question.",
+      "zh": "天哪，这个问题太难回答了。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Give me an over-under.",
+      "zh": "给我个上下限吧。"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "The problem is that my error bars are in log scale. I could imagine a huge percentage, I could imagine a really disappointing small percentage at the same time.",
+      "zh": "问题在于我的误差范围是对数尺度的。我能想象一个极高的比例，同时也能想象一个令人失望的极低比例。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Okay, so let's take the counterfactual where it is a small percentage. Let's say it's 2030 and not that much economic value has been created by these LLMs. As unlikely as you think this might be, what would be your best explanation right now of why something like this might happen?",
+      "zh": "好，那我们假设相反的情况：比例很小。假设到了 2030 年，这些 LLM 并没有创造出多少经济价值。尽管你觉得这不太可能，但你现在能给出的最好解释是什么——为什么会发生这种情况？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "I really don't think that's a likely possibility, that's the preface to the comment. But if I were to take the premise of your question, why were things disappointing in terms of real-world impact? My answer would be reliability. If it somehow ends up being the case that you really want them to be reliable and they ended up not being reliable, or if reliability turned out to be harder than we expect.",
+      "zh": "我真的不认为这是个可能的结果，这是我回答的前提。但如果接受你问题的设定——为什么在现实世界的影响上令人失望？我的答案会是可靠性。如果最终的情况是，你非常需要它们可靠，而它们偏偏不可靠；或者可靠性比我们预期的更难搞定。"
+    },
+    {
+      "en": "I really don't think that will be the case. But if I had to pick one and you were telling me — hey, why didn't things work out? It would be reliability. That you still have to look over the answers and double-check everything. That just really puts a damper on the economic value that can be produced by those systems.",
+      "zh": "我真的不认为会是这样。但如果非要挑一个原因，而你问我\"嘿，为什么没成？\"，那就是可靠性。你还是得盯着答案，把每件事都复核一遍。这会大大削弱这些系统所能创造的经济价值。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Got it. They will be technologically mature, it’s just the question of whether they'll be reliable enough.",
+      "zh": "明白了。技术上它们会成熟，问题只在于是否足够可靠。"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "Well, in some sense, not reliable means not technologically mature.",
+      "zh": "嗯，某种意义上说，不可靠就意味着技术上还不成熟。"
+    },
+    {
+      "en": "### What’s after generative models?",
+      "zh": "### 生成式模型之后是什么？"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Yeah, fair enough. What's after generative models? Before, you were working on reinforcement learning. Is this basically it? Is this the paradigm that gets us to AGI? Or is there something after this?",
+      "zh": "有道理。生成式模型之后是什么？你之前做过强化学习。基本上就是这条路了吗？这就是通向 AGI 的范式？还是说后面还有别的东西？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "I think this paradigm is gonna go really, really far and I would not underestimate it. It's quite likely that this exact paradigm is not quite going to be the AGI form factor. I hesitate to say precisely what the next paradigm will be but it will probably involve integration of all the different ideas that came in the past.",
+      "zh": "我认为这个范式能走得非常非常远，我不会低估它。很有可能，正是这个范式本身不会完全成为 AGI 的最终形态。我不太愿意明确说下一个范式会是什么，但它大概会把过去出现的各种不同想法整合起来。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Is there some specific one you're referring to?",
+      "zh": "你指的是某个具体的想法吗？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "It's hard to be specific.",
+      "zh": "很难说得具体。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "So you could argue that next-token prediction can only help us match human performance and maybe not surpass it? What would it take to surpass human performance?",
+      "zh": "那么有人会说，next-token prediction 只能帮我们达到人类水平，也许无法超越？要超越人类水平需要什么？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "I challenge the claim that next-token prediction cannot surpass human performance. On the surface, it looks like it cannot. It looks like if you just learn to imitate, to predict what people do, it means that you can only copy people. But here is a counter argument for why it might not be quite so. If your base neural net is smart enough, you just ask it — What would a person with great insight, wisdom, and capability do? Maybe such a person doesn't exist, but there's a pretty good chance that the neural net will be able to extrapolate how such a person would behave. Do you see what I mean?",
+      "zh": "我不认同\"next-token prediction 无法超越人类水平\"这个说法。表面上看确实好像不行。看起来，如果你只是学着模仿、预测人会怎么做，那就意味着你只能复制人。但这里有个反驳，说明情况可能并非如此。如果你的基础神经网络足够聪明，你只要问它——一个拥有卓越洞察力、智慧和能力的人会怎么做？也许这样的人并不存在，但神经网络很有可能有能力外推出这样一个人的行为方式。你明白我的意思吗？"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Yes, although where would it get that sort of insight about what that person would do? If not from…",
+      "zh": "明白，不过它从哪里获得关于那个人会怎么做的洞察呢？如果不是来自……"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "From the data of regular people. Because if you think about it, what does it mean to predict the next token well enough? It's actually a much deeper question than it seems. Predicting the next token well means that you understand the underlying reality that led to the creation of that token. It's not statistics. Like it is statistics but what is statistics? In order to understand those statistics to compress them, you need to understand what is it about the world that creates this set of statistics? And so then you say — Well, I have all those people. What is it about people that creates their behaviors? Well they have thoughts and their feelings, and they have ideas, and they do things in certain ways. All of those could be deduced from next-token prediction. And I'd argue that this should make it possible, not indefinitely but to a pretty decent degree to say — Well, can you guess what you'd do if you took a person with this characteristic and that characteristic? Like such a person doesn't exist but because you're so good at predicting the next token, you should still be able to guess what that person who would do. This hypothetical, imaginary person with far greater mental ability than the rest of us.",
+      "zh": "来自普通人的数据。因为你想想看，把下一个 token 预测得足够好，究竟意味着什么？这其实是个比表面看上去深得多的问题。把下一个 token 预测好，意味着你理解了导致这个 token 被创造出来的底层现实。这不是统计学。或者说，它确实是统计学，但统计学又是什么？为了理解这些统计规律、压缩它们，你得先搞清楚：这个世界里的什么东西，产生了这一组统计规律？于是你会说——好吧，我有这么多人的数据。那么，是人的什么特质造就了他们的行为？他们有想法、有感受，有各种念头，会以特定的方式做事。所有这些，都可以从下一个 token 的预测中推导出来。而且我认为，这应该能让我们做到——不是无限地做到，但在相当不错的程度上做到——这样一件事：假如给你一个具有这种特征、那种特征的人，你能猜出他会怎么做吗？这样的人现实中并不存在，但既然你把下一个 token 预测得这么好，你就应该仍然能猜出那个人会做什么。这个假想的、虚构出来的人，心智能力远远超过我们所有人。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "When we're doing reinforcement learning on these models, how long before most of the data for the reinforcement learning is coming from AI and not humans?",
+      "zh": "我们对这些模型做强化学习时，还要多久，强化学习的大部分数据就会来自 AI 而不是人类？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "Already most of the default enforcement learning is coming from AIs. The humans are being used to train the reward function. But then the reward function and its interaction with the model is automatic and all the data that's generated during the process of reinforcement learning is created by AI. If you look at the current technique/paradigm, which is getting some significant attention because of chatGPT, Reinforcement Learning from Human Feedback (RLHF). The human feedback has been used to train the reward function and then the reward function is being used to create the data which trains the model.",
+      "zh": "现在默认的强化学习，大部分已经来自 AI 了。人类的作用是用来训练奖励函数。而之后奖励函数与模型之间的交互是自动进行的，强化学习过程中产生的所有数据都由 AI 生成。你看当下这套技术范式——因为 ChatGPT 而受到大量关注的那套，也就是基于人类反馈的强化学习（RLHF）：人类反馈被用来训练奖励函数，然后奖励函数被用来生成数据，再用这些数据去训练模型。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Got it. And is there any hope of just removing a human from the loop and have it improve itself in some sort of AlphaGo way?",
+      "zh": "明白了。那有没有可能干脆把人从回路里去掉，让它以某种 AlphaGo 式的方式自我提升？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "Yeah, definitely. The thing you really want is for the human teachers that teach the AI to collaborate with an AI. You might want to think of it as being in a world where the human teachers do 1% of the work and the AI does 99% of the work. You don't want it to be 100% AI. But you do want it to be a human-machine collaboration, which teaches the next machine.",
+      "zh": "当然可以。但你真正想要的，是让教 AI 的人类老师与 AI 协作。你可以设想这样一个世界：人类老师做 1% 的工作，AI 做 99% 的工作。你不希望它是 100% 由 AI 完成。但你确实希望它是一种人机协作，由这种协作来教出下一代机器。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "I've had a chance to play around these models and they seem bad at multi-step reasoning. While they have been getting better, what does it take to really surpass that barrier?",
+      "zh": "我试玩过这些模型，它们在多步推理上似乎不太行。虽然一直在变好，但要真正突破这道门槛，需要什么？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "I think dedicated training will get us there. More and more improvements to the base models will get us there. But fundamentally I also don't feel like they're that bad at multi-step reasoning. I actually think that they are bad at mental multistep reasoning when they are not allowed to think out loud. But when they are allowed to think out loud, they're quite good. And I expect this to improve significantly, both with better models and with special training.",
+      "zh": "我觉得专门的训练能把我们带到那里。基础模型的不断改进也能把我们带到那里。但从根本上说，我也不觉得它们在多步推理上有多差。我其实认为，它们是在不被允许\"出声思考\"的时候，才不擅长心里的多步推理。可一旦允许它们把思考过程说出来，它们就相当不错。我预计这方面会有显著提升，既靠更好的模型，也靠专门的训练。"
+    },
+    {
+      "en": "### Data, models, and research",
+      "zh": "### 数据、模型与研究"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Are you running out of reasoning tokens on the internet? Are there enough of them?",
+      "zh": "互联网上的推理 token 快用完了吗？还够用吗？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "So for context on this question, there are claims that at some point we will run out of tokens, in general, to train those models. And yeah, I think this will happen one day and by the time that happens, we need to have other ways of training models, other ways of productively improving their capabilities and sharpening their behavior, making sure they're doing exactly, precisely what you want, without more data.",
+      "zh": "先给这个问题一点背景：有人说，总有一天我们会把用来训练这些模型的 token 全部用完。是的，我认为这一天终会到来。而到那时，我们必须已经有别的训练模型的方法，别的方式来有效提升模型能力、打磨它的行为，确保它做的正是你想要的、精确无误的事情——而且不需要更多数据。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "You haven't run out of data yet? There's more?",
+      "zh": "你们还没把数据用完？还有？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "Yeah, I would say the data situation is still quite good. There's still lots to go. But at some point the data will run out.",
+      "zh": "是的，我会说数据状况仍然相当不错，还有很多可用。但到某个时候，数据是会用完的。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "What is the most valuable source of data? Is it Reddit, Twitter, books? Where would you train many other tokens of other varieties for?",
+      "zh": "最有价值的数据来源是什么？Reddit、Twitter，还是书？你会去哪里训练更多其他种类的 token？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "Generally speaking, you'd like tokens which are speaking about smarter things, tokens which are more interesting. All the sources which you mentioned are valuable.",
+      "zh": "一般来说，你会想要那些谈论更聪明内容的 token，更有意思的 token。你提到的这些来源都有价值。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "So maybe not Twitter. But do we need to go multimodal to get more tokens? Or do we still have enough text tokens left?",
+      "zh": "那也许 Twitter 不算。不过，我们需要转向多模态才能拿到更多 token 吗？还是说纯文本 token 仍然够用？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "I think that you can still go very far in text only but going multimodal seems like a very fruitful direction.",
+      "zh": "我认为纯文本还能走很远，但走向多模态看起来是个非常有成果的方向。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "If you're comfortable talking about this, where is the place where we haven't scraped the tokens yet?",
+      "zh": "如果你方便谈的话，还有哪些地方的 token 是我们尚未抓取过的？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "Obviously I can't answer that question for us but I'm sure that for everyone there is a different answer to that question.",
+      "zh": "显然我不能替我们回答这个问题，但我相信对每家机构来说，这个问题的答案都不一样。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "How many orders of magnitude improvement can we get, not from scale or not from data, but just from algorithmic improvements?",
+      "zh": "不靠规模、不靠数据，仅靠算法改进，我们能拿到多少个数量级的提升？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "Hard to answer but I'm sure there is some.",
+      "zh": "很难回答，但我确信会有一些。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Is some a lot or some a little?",
+      "zh": "\"一些\"是很多，还是一点点？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "There’s only one way to find out.",
+      "zh": "只有一个办法能知道。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Okay. Let me get your quickfire opinions about these different research directions. Retrieval transformers. So it’s just somehow storing the data outside of the model itself and retrieving it somehow.",
+      "zh": "好。那我来快速问问你对几个研究方向的看法。检索式 Transformer（retrieval transformers），就是把数据以某种方式存在模型之外，再以某种方式检索回来。"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "Seems promising.",
+      "zh": "看起来有前景。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "But do you see that as a path forward?",
+      "zh": "但你觉得这是一条往前走的路吗？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "It seems promising.",
+      "zh": "看起来有前景。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Robotics. Was it the right step for Open AI to leave that behind?",
+      "zh": "机器人。OpenAI 当年放弃这块，是正确的决定吗？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "Yeah, it was. Back then it really wasn't possible to continue working in robotics because there was so little data. Back then if you wanted to work on robotics, you needed to become a robotics company. You needed to have a really giant group of people working on building robots and maintaining them. And even then, if you’re gonna have 100 robots, it's a giant operation already, but you're not going to get that much data. So in a world where most of the progress comes from the combination of compute and data, there was no path to data on robotics. So back in the day, when we made a decision to stop working in robotics, there was no path forward.",
+      "zh": "是的，是正确的。当时确实没法继续做机器人，因为数据太少了。那时候你要想做机器人，就得变成一家机器人公司。你得有一支非常庞大的团队去造机器人、维护机器人。而且即便如此，就算你有 100 台机器人，那已经是个巨大的运营工程了，可你还是拿不到多少数据。所以在一个大部分进展都来自算力与数据结合的世界里，机器人领域没有通往数据的路。因此当年我们决定停止做机器人时，前面确实没有路可走。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Is there one now?",
+      "zh": "现在有了吗？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "I'd say that now it is possible to create a path forward. But one needs to really commit to the task of robotics. You really need to say — I'm going to build many thousands, tens of thousands, hundreds of thousands of robots, and somehow collect data from them and find a gradual path where the robots are doing something slightly more useful. And then the data that is obtained and used to train the models, and they do something that's slightly more useful. You could imagine it's this gradual path of improvement, where you build more robots, they do more things, you collect more data, and so on. But you really need to be committed to this path. If you say, I want to make robotics happen, that's what you need to do. I believe that there are companies who are doing exactly that. But you need to really love robots and need to be really willing to solve all the physical and logistical problems of dealing with them. It's not the same as software at all. I think one could make progress in robotics today, with enough motivation.",
+      "zh": "我会说，现在是有可能开辟出一条路的。但你必须真正投入到机器人这件事上。你得真的下决心说——我要造几千台、几万台、几十万台机器人，想办法从它们身上收集数据，并找到一条渐进的路径，让机器人做的事稍微更有用一点。然后拿到的数据用来训练模型，模型再让机器人做的事稍微更有用一点。你可以想象这是条渐进改进的路：你造更多机器人，它们做更多事，你收集更多数据，如此循环。但你必须真正认定这条路。如果你说\"我要让机器人这件事成真\"，那你就得这么干。我相信有些公司正在做的正是这件事。但你得真的热爱机器人，得真的愿意去解决跟它们打交道的所有物理和后勤问题。这跟软件完全不是一回事。我认为只要有足够的动力，今天在机器人上是能做出进展的。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "What ideas are you excited to try but you can't because they don't work well on current hardware?",
+      "zh": "有哪些想法你很想试，却因为在当前硬件上跑不好而试不了？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "I don't think current hardware is a limitation. It's just not the case.",
+      "zh": "我不认为当前硬件是个限制。事实并非如此。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Got it. But anything you want to try you can just spin it up?",
+      "zh": "明白。所以任何你想试的东西，直接就能跑起来？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "Of course. You might wish that current hardware was cheaper or maybe it would be better if it had higher memory processing bandwidth let’s say. But by and large hardware is just not an issue.",
+      "zh": "当然。你可能会希望当前硬件更便宜些，或者比方说，要是内存处理带宽更高就更好了。但总体而言，硬件根本不是问题。"
+    },
+    {
+      "en": "### Alignment",
+      "zh": "### 对齐"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Let's talk about alignment. Do you think we'll ever have a mathematical definition of alignment?",
+      "zh": "我们来聊聊对齐。你觉得我们有一天会给出对齐的数学定义吗？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "A mathematical definition is unlikely. Rather than achieving one mathematical definition, I think we will achieve multiple definitions that look at alignment from different aspects. And that this is how we will get the assurance that we want. By which I mean you can look at the behavior in various tests, congruence, in various adversarial stress situations, you can look at how the neural net operates from the inside. You have to look at several of these factors at the same time.",
+      "zh": "数学定义不太可能。与其得到一个数学定义，我认为我们会得到多个定义，从不同侧面来看待对齐。而我们想要的确定性，正是这样获得的。我的意思是：你可以看它在各种测试中的行为、一致性，在各种对抗性压力情境下的表现，也可以从内部去看神经网络是怎么运作的。你必须同时考察这几个因素。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "And how sure do you have to be before you release a model in the wild? 100%? 95%?",
+      "zh": "那么在把一个模型放到真实世界里之前，你得有多大把握？100%？95%？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "Depends on how capable the model is. The more capable the model, the more confident we need to be.",
+      "zh": "这取决于模型有多强。模型越强，我们就需要越有把握。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Alright, so let's say it's something that's almost AGI. Where is AGI?",
+      "zh": "好，那假设是一个接近 AGI 的东西。AGI 到底在哪儿？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "Depends on what your AGI can do. Keep in mind that AGI is an ambiguous term. Your average college undergrad is an AGI, right? There's significant ambiguity in terms of what is meant by AGI. Depending on where you put this mark you need to be more or less confident.",
+      "zh": "这取决于你的 AGI 能做什么。要知道，AGI 是个含义模糊的词。一个普通的大学本科生就是 AGI，对吧？\"AGI\"到底指什么，存在很大的歧义。你把这条线划在哪里，决定了你需要多大的把握。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "You mentioned a few of the paths toward alignment earlier, what is the one you think is most promising at this point?",
+      "zh": "你前面提到了几条通往对齐的路径，你觉得目前哪一条最有希望？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "I think that it will be a combination. I really think that you will not want to have just one approach. People want to have a combination of approaches. Where you spend a lot of compute adversarially to find any mismatch between the behavior you want it to teach and the behavior that it exhibits.We look into the neural net using another neural net to understand how it operates on the inside. All of them will be necessary. Every approach like this reduces the probability of misalignment. And you also want to be in a world where your degree of alignment keeps increasing faster than the capability of the models.",
+      "zh": "我觉得会是几种方法的组合。我真心认为你不会只想用一种方法，大家会想要多种方法结合。比如投入大量算力做对抗性测试，去找出你希望它表现出的行为和它实际表现出的行为之间的任何偏差；再比如用一个神经网络去探查另一个神经网络，理解它内部是怎么运作的。这些方法全都需要。每一种这样的方法都能降低失准的概率。而且你还希望处在这样一个世界里：对齐程度的提升速度，始终快于模型能力的提升速度。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Do you think that the approaches we’ve taken to understand the model today will be applicable to the actual super-powerful models? Or how applicable will they be? Is it the same kind of thing that will work on them as well or?",
+      "zh": "你觉得我们今天用来理解模型的这些方法，对真正超级强大的模型还适用吗？或者说适用到什么程度？是同一类东西在它们身上也管用，还是……？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "It's not guaranteed. I would say that right now, our understanding of our models is still quite rudimentary. We’ve made some progress but much more progress is possible. And so I would expect that ultimately, the thing that will really succeed is when we will have a small neural net that is well understood that’s been given the task to study the behavior of a large neural net that is not understood, to verify.",
+      "zh": "这没法保证。我会说，目前我们对自己模型的理解还相当初级。我们取得了一些进展，但还有大得多的进展空间。所以我预期，最终真正能奏效的方式是：我们有一个被充分理解的小型神经网络，交给它的任务是研究一个尚未被理解的大型神经网络的行为，去做验证。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "By what point is most of the AI research being done by AI?",
+      "zh": "到什么时候，大部分 AI 研究会由 AI 自己来做？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "Today when you use Copilot, how do you divide it up? So I expect at some point you ask your descendant of ChatGPT, you say — Hey, I'm thinking about this and this. Can you suggest fruitful ideas I should try? And you would actually get fruitful ideas. I don't think that's gonna make it possible for you to solve problems you couldn't solve before.",
+      "zh": "今天你用 Copilot 的时候，这个工作是怎么划分的？所以我预期到某个时候，你会去问 ChatGPT 的某个后代，你说——嘿，我在琢磨这个和这个，你能给我一些值得试的思路吗？然后你真的会得到有价值的思路。但我不认为这会让你解决那些你原本解决不了的问题。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Got it. But it's somehow just telling the humans giving them ideas faster or something. It's not itself interacting with the research?",
+      "zh": "明白了。但它只是更快地给人类提供想法之类的，本身并不参与研究？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "That was one example. You could slice it in a variety of ways. But the bottleneck there is good ideas, good insights and that's something that the neural nets could help us with.",
+      "zh": "那只是一个例子。你可以从很多角度来切分这件事。但瓶颈在于好想法、好洞见，而这正是神经网络能帮上我们的地方。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "If you're designing a billion-dollar prize for some sort of alignment research result or product, what is the concrete criterion you would set for that billion-dollar prize? Is there something that makes sense for such a prize?",
+      "zh": "如果你要为某项对齐研究的成果或产品设立一个十亿美元的大奖，你会给这个奖设定什么具体标准？有没有什么标准适合这样的奖项？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "It's funny that you asked, I was actually thinking about this exact question. I haven't come up with the exact criterion yet. Maybe a prize where we could say that two years later, or three years or five years later, we look back and say like that was the main result. So rather than say that there is a prize committee that decides right away, you wait for five years and then award it retroactively.",
+      "zh": "你问得挺巧，我其实正好在想这个问题。我还没想出确切的标准。也许可以设这样一个奖：两年后、三年后或者五年后，我们回过头来说，那就是最重要的成果。也就是说，不是让一个评奖委员会当场决定，而是等五年，再追溯性地颁奖。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "But there's no concrete thing we can identify as you solve this particular problem and you’ve made a lot of progress?",
+      "zh": "但就没有一个具体的东西，能让我们判定\"你解决了这个特定问题，取得了很大进展\"？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "A lot of progress, yes. I wouldn't say that this would be the full thing.",
+      "zh": "很大进展，是的。但我不会说这就等于把问题彻底解决了。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Do you think end-to-end training is the right architecture for bigger and bigger models? Or do we need better ways of just connecting things together?",
+      "zh": "你觉得端到端训练是模型越做越大的正确架构吗？还是说我们需要更好的方式，把各个部件连接起来？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "End-to-end training is very promising. Connecting things together is very promising.",
+      "zh": "端到端训练很有前景。把东西连接起来也很有前景。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Everything is promising.",
+      "zh": "什么都很有前景。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "So Open AI is projecting revenues of a billion dollars in 2024. That might very well be correct but I'm just curious, when you're talking about a new general-purpose technology, how do you estimate how big a windfall it'll be? Why that particular number?",
+      "zh": "OpenAI 预计 2024 年营收会达到十亿美元。这个数字很可能没错，但我只是好奇：当你谈论一项新的通用技术时，你怎么估算它能带来多大的收益？为什么偏偏是这个数字？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "We've had a product for quite a while now, back from the GPT-3 days, from two years ago through the API and we've seen how it grew. We've seen how the response to DALL-E has grown as well and you see how the response to ChatGPT is, and all of this gives us information that allows us to make relatively sensible extrapolations of anything. Maybe that would be one answer. You need to have data, you can’t come up with those things out of thin air because otherwise, your error bars are going to be like 100x in each direction.",
+      "zh": "我们的产品已经推出有一阵子了，从两年前 GPT-3 的时代起就通过 API 提供，我们看到了它的增长。我们也看到 DALL-E 的反响是怎么增长的，还看到 ChatGPT 的反响如何，所有这些都给了我们信息，让我们能对任何事情做出相对合理的外推。这算是一个回答吧。你得有数据，不能凭空捏出这些数字，否则你的误差范围会在上下两个方向都达到 100 倍。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "But most exponentials don't stay exponential especially when they get into bigger and bigger quantities, right? So how do you determine in this case?",
+      "zh": "但大多数指数增长都不会一直保持指数形态，尤其是当数量级越来越大的时候，对吧？那这种情况下你怎么判断？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "Would you bet against AI?",
+      "zh": "你会赌 AI 不行吗？"
+    },
+    {
+      "en": "### Post AGI future",
+      "zh": "### 后 AGI 时代的未来"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Not after talking with you. Let's talk about what a post-AGI future looks like. I'm guessing you're working 80-hour weeks towards this grand goal that you're really obsessed with. Are you going to be satisfied in a world where you're basically living in an AI retirement home? What are you personally doing after AGI comes?",
+      "zh": "跟你聊完之后我可不敢了。我们来聊聊后 AGI 时代的未来是什么样子。我猜你现在为了这个让你着迷的宏大目标，每周工作 80 小时。如果将来你基本上就是住在一个 AI 养老院里，你会满足吗？AGI 到来之后，你个人打算做什么？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "The question of what I'll be doing or what people will be doing after AGI comes is a very tricky question. Where will people find meaning? But I think that that's something that AI could help us with. One thing I imagine is that we will be able to become more enlightened because we interact with an AGI which will help us see the world more correctly, and become better on the inside as a result of interacting. Imagine talking to the best meditation teacher in history, that will be a helpful thing. But I also think that because the world will change a lot, it will be very hard for people to understand what is happening precisely and how to really contribute. One thing that I think some people will choose to do is to become part AI. In order to really expand their minds and understanding and to really be able to solve the hardest problems that society will face then.",
+      "zh": "AGI 到来之后我会做什么、人们会做什么，这是个非常棘手的问题。人们从哪里找到意义？但我觉得这也是 AI 能帮上忙的事情。我设想的一点是，我们会变得更开悟，因为我们与 AGI 互动，它会帮我们更准确地看待世界，并在这种互动中让内心变得更好。想象一下跟有史以来最好的冥想老师对话，那会是件很有帮助的事。但我也认为，由于世界会发生巨大变化，人们会很难精确理解正在发生什么，以及该如何真正做出贡献。我想有些人会选择的一条路，是让自己部分变成 AI，以此真正扩展自己的心智和理解力，真正有能力去解决那时社会面临的最难的问题。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Are you going to become part AI?",
+      "zh": "你会让自己部分变成 AI 吗？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "It is very tempting.",
+      "zh": "这非常诱人。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Do you think there'll be physically embodied humans in the year 3000?",
+      "zh": "你觉得公元 3000 年还会有拥有肉身的人类吗？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "3000? How do I know what’s gonna happen in 3000?",
+      "zh": "3000 年？我怎么知道 3000 年会发生什么？"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Like what does it look like? Are there still humans walking around on Earth? Or have you guys thought concretely about what you actually want this world to look like?",
+      "zh": "比如说那会是什么样子？地球上还有人类走来走去吗？或者说，你们有没有具体想过，你们究竟希望这个世界变成什么样？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "Let me describe to you what I think is not quite right about the question. It implies we get to decide how we want the world to look like. I don't think that picture is correct. Change is the only constant. And so of course, even after AGI is built, it doesn't mean that the world will be static. The world will continue to change, the world will continue to evolve. And it will go through all kinds of transformations. I don't think anyone has any idea of how the world will look like in 3000. But I do hope that there will be a lot of descendants of human beings who will live happy, fulfilled lives where they're free to do as they see fit. Or they are the ones who are solving their own problems. One world which I would find very unexciting is one where we build this powerful tool, and then the government said — Okay, so the AGI said that society should be run in such a way and now we should run society in such a way. I'd much rather have a world where people are still free to make their own mistakes and suffer their consequences and gradually evolve morally and progress forward on their own, with the AGI providing more like a base safety net.",
+      "zh": "让我说说我觉得这个问题哪里不太对。它隐含着一种前提：我们可以决定世界该是什么样子。我不认为这幅图景是对的。变化才是唯一不变的。所以当然，即便 AGI 造出来了，也不意味着世界就此静止。世界会继续变化，继续演化，经历各种各样的转型。我不认为有任何人知道 3000 年的世界会是什么样。但我确实希望，那时会有很多人类的 descendants（后代），过着幸福、充实的生活，自由地做他们认为合适的事，或者由他们自己来解决自己的问题。有一种世界我会觉得非常无趣：我们造出了这个强大的工具，然后政府说——好吧，AGI 说社会应该这样运行，那我们就这样运行社会。我更希望的是这样一个世界：人们仍然可以自由地犯自己的错误、承受相应的后果，在道德上逐步演进，靠自己向前走，而 AGI 更像是在底下提供一张安全网。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "How much time do you spend thinking about these kinds of things versus just doing the research?",
+      "zh": "你花多少时间思考这类问题，相比单纯做研究？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "I do think about those things a fair bit. They are very interesting questions.",
+      "zh": "我确实花不少时间想这些。它们是非常有意思的问题。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "The capabilities we have today, in what ways have they surpassed where we expected them to be in 2015? And in what ways are they still not where you'd expected them to be by this point?",
+      "zh": "我们今天具备的能力，在哪些方面超出了 2015 年时的预期？又在哪些方面还没到你当时以为此刻该有的水平？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "In fairness, it's sort of what I expected in 2015. In 2015, my thinking was a lot more — I just don't want to bet against deep learning. I want to make the biggest possible bet on deep learning. I don't know how, but it will figure it out.",
+      "zh": "公平地说，这大致就是我在 2015 年预期的样子。2015 年我的想法更多是——我就是不想赌深度学习不行。我要在深度学习上下最大的注。我不知道具体怎么做，但它总会想出办法。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "But is there any specific way in which it's been more than you expected or less than you expected? Like some concrete prediction out of 2015 that's been bounced?",
+      "zh": "但有没有哪个具体方面，是超出或不及你预期的？比如 2015 年做出的某个具体预测，后来被证伪了？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "Unfortunately, I don't remember concrete predictions I made in 2015. But I definitely think that overall, in 2015, I just wanted to move to make the biggest bet possible on deep learning, but I didn't know exactly. I didn't have a specific idea of how far things will go in seven years.",
+      "zh": "可惜我不记得自己在 2015 年做过哪些具体的预测。但我确实觉得，总的来说，2015 年的我只是想尽可能在深度学习上下最大的注，可具体怎么下我并不清楚。我没有一个明确的概念，说七年后事情会走到哪一步。"
+    },
+    {
+      "en": "Well, no in 2015, I did have all these best with people in 2016, maybe 2017, that things will go really far. But specifics. So it's like, it's both, it's both the case that it surprised me and I was making these aggressive predictions. But maybe I believed them only 50% on the inside.",
+      "zh": "不过话说回来，2015 年我确实没有这些判断，但到了 2016 年、也许 2017 年，我和很多人打赌说事情会走得非常远。至于具体的……所以两种情况都成立：它既让我感到意外，而我当时又在做这些激进的预测。只不过内心深处，我可能只信了 50%。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "What do you believe now that even most people at OpenAI would find far fetched?",
+      "zh": "有什么是你现在相信、但连 OpenAI 内部大多数人都会觉得离谱的？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "Because we communicate a lot at OpenAI people have a pretty good sense of what I think and we've really reached the point at OpenAI where we see eye to eye on all these questions.",
+      "zh": "因为我们在 OpenAI 内部沟通很多，大家对我怎么想都相当清楚。我们确实已经到了这样一个阶段：在这些问题上，OpenAI 内部的看法是一致的。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Google has its custom TPU hardware, it has all this data from all its users, Gmail, and so on. Does it give them an advantage in terms of training bigger models and better models than you?",
+      "zh": "Google 有自己定制的 TPU 硬件，还有来自所有用户的数据，Gmail 等等。这些是否让它在训练比你更大、更好的模型上占据优势？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "At first, when the TPU came out I was really impressed and I thought — wow, this is amazing. But that's because I didn't quite understand hardware back then. What really turned out to be the case is that TPUs and GPUs are almost the same thing.",
+      "zh": "TPU 刚出来的时候，我印象非常深刻，心想——哇，这太厉害了。但那是因为我当时还不太懂硬件。后来事实表明，TPU 和 GPU 几乎是同一种东西。"
+    },
+    {
+      "en": "They are very, very similar. The GPU chip is a little bit bigger, the TPU chip is a little bit smaller, maybe a little bit cheaper. But then they make more GPUs and TPUs so the GPUs might be cheaper after all.",
+      "zh": "它们非常非常相似。GPU 芯片稍微大一点，TPU 芯片稍微小一点，也许便宜一点。但 GPU 的产量更大，所以算下来 GPU 反而可能更便宜。"
+    },
+    {
+      "en": "But fundamentally, you have a big processor, and you have a lot of memory and there is a bottleneck between those two. And the problem that both the TPU and the GPU are trying to solve is that the amount of time it takes you to move one floating point from the memory to the processor, you can do several hundred floating point operations on the processor, which means that you have to do some kind of batch processing. And in this sense, both of these architectures are the same. So I really feel like in some sense, the only thing that matters about hardware is cost per flop and overall systems cost.",
+      "zh": "但从根本上说，你有一个大的处理器，有一大堆内存，两者之间存在一个瓶颈。TPU 和 GPU 都在试图解决同一个问题：把一个浮点数从内存搬到处理器所花的时间里，处理器已经能做几百次浮点运算了，这意味着你必须做某种批处理。从这个意义上讲，这两种架构是一样的。所以我真的觉得，在某种意义上，硬件唯一重要的就是每次浮点运算的成本，以及整体系统成本。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "There isn't that much difference?",
+      "zh": "差别没那么大？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "Actually, I don't know. I don't know what the TPU costs are but I would suspect that if anything, TPUs are probably more expensive because there are less of them.",
+      "zh": "其实我也不确定。我不知道 TPU 的成本是多少，但我猜真要说的话，TPU 可能更贵，因为它的数量更少。"
+    },
+    {
+      "en": "### New ideas are overrated",
+      "zh": "### 新想法被高估了"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "When you are doing your work, how much of the time is spent configuring the right initializations? Making sure the training run goes well and getting the right hyperparameters, and how much is it just coming up with whole new ideas?",
+      "zh": "你做研究的时候，有多少时间花在调对初始化、确保训练跑得顺利、找到合适的超参数上？又有多少时间是在想出全新的点子？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "I would say it's a combination. Coming up with whole new ideas is a modest part of the work. Certainly coming up with new ideas is important but even more important is to understand the results, to understand the existing ideas, to understand what's going on.",
+      "zh": "我会说两者都有。想全新的点子只占工作的一小部分。想新点子当然重要，但更重要的是理解结果、理解已有的想法、理解到底发生了什么。"
+    },
+    {
+      "en": "A neural net is a very complicated system, right? And you ran it, and you get some behavior, which is hard to understand. What's going on? Understanding the results, figuring out what next experiment to run, a lot of the time is spent on that. Understanding what could be wrong, what could have caused the neural net to produce a result which was not expected.",
+      "zh": "神经网络是个非常复杂的系统，对吧？你把它跑起来，得到某种行为，而这行为很难理解。到底怎么回事？理解结果、想清楚下一个实验该做什么，大量时间都花在这上面。理解哪里可能出了问题，是什么导致神经网络给出了一个意料之外的结果。"
+    },
+    {
+      "en": "I'd say a lot of time is spent coming up with new ideas as well. I don't like this framing as much. It's not that it's false but the main activity is actually understanding.",
+      "zh": "我也得说，想新点子同样花掉不少时间。只是我不太喜欢这种划分方式。倒不是说它错，而是最主要的活动其实是理解。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "What do you see as the difference between the two?",
+      "zh": "你觉得这两者的区别在哪？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "At least in my mind, when you say come up with new ideas, I'm like — Oh, what happens if it did such and such? Whereas understanding it's more like — What is this whole thing? What are the real underlying phenomena that are going on? What are the underlying effects? Why are we doing things this way and not another way? And of course, this is very adjacent to what can be described as coming up with ideas. But the understanding part is where the real action takes place.",
+      "zh": "至少在我脑子里，当你说\"想新点子\"，我的感觉是——哦，如果让它这样那样会怎么样？而理解更像是——这整个东西到底是什么？真正在发生的底层现象是什么？底层的效应是什么？我们为什么用这种方式而不是另一种方式做事？当然，这和所谓的\"想点子\"非常接近。但真正的重头戏在理解这一部分。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Does that describe your entire career? If you think back on something like ImageNet, was that more new idea or was that more understanding?",
+      "zh": "这能概括你的整个职业生涯吗？回想 ImageNet 那样的工作，它更多是新想法，还是更多是理解？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "Well, that was definitely understanding. It was a new understanding of very old things.",
+      "zh": "那绝对是理解。是对一些非常古老的东西的新理解。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "What has the experience of training on Azure been like?",
+      "zh": "在 Azure 上训练的体验怎么样？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "Fantastic. Microsoft has been a very, very good partner for us. They've really helped take Azure and bring it to a point where it's really good for ML and we’re super happy with it.",
+      "zh": "非常好。微软一直是我们非常非常好的合作伙伴。他们确实帮我们把 Azure 打磨到了非常适合机器学习的程度，我们对此非常满意。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "How vulnerable is the whole AI ecosystem to something that might happen in Taiwan? So let's say there's a tsunami in Taiwan or something, what happens to AI in general?",
+      "zh": "整个 AI 生态对台海可能发生的事情有多脆弱？假设发生海啸之类的灾难，整个 AI 行业会怎么样？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "It's definitely going to be a significant setback. No one will be able to get more compute for a few years. But I expect compute will spring up. For example, I believe that Intel has fabs just like a few generations ago. So that means that if Intel wanted to they could produce something GPU-like from four years ago. But yeah, it's not the best,",
+      "zh": "那肯定是一次重大挫折。几年之内谁都拿不到更多算力。但我预计算力还是会冒出来。比如我相信 Intel 就保留着几代之前的晶圆厂。这意味着如果 Intel 愿意，它可以造出四年前那种水平的类 GPU 产品。当然，那不是最好的，"
+    },
+    {
+      "en": "I'm actually not sure if my statement about Intel is correct, but I do know that there are fabs outside of Taiwan, they're just not as good. But you can still use them and still go very far with them. It's just cost, it’s just a setback.",
+      "zh": "其实我不确定我关于 Intel 的说法是否正确，但我知道境外确实有晶圆厂，只是没那么先进。不过你仍然可以用它们，仍然能走得很远。无非是成本问题，无非是一次挫折。"
+    },
+    {
+      "en": "### Cost of models",
+      "zh": "### 模型的成本"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Would inference get cost prohibitive as these models get bigger and bigger?",
+      "zh": "随着模型越来越大，推理成本会不会高到让人用不起？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "I have a different way of looking at this question. It's not that inference will become cost prohibitive. Inference of better models will indeed become more expensive. But is it prohibitive? That depends on how useful it is. If it is more useful than it is expensive then it is not prohibitive.",
+      "zh": "我看这个问题的角度不一样。不是推理会变得贵到用不起。更好的模型，推理确实会更贵。但贵到用不起吗？那取决于它有多大用处。如果它带来的用处超过它的价格，那就不算用不起。"
+    },
+    {
+      "en": "To give you an analogy, suppose you want to talk to a lawyer. You have some case or need some advice or something, you're perfectly happy to spend $400 an hour. Right? So if your neural net could give you really reliable legal advice, you'd say — I'm happy to spend $400 for that advice. And suddenly inference becomes very much non-prohibitive. The question is, can a neural net produce an answer good enough at this cost?",
+      "zh": "打个比方，假设你想找律师咨询。你有个案子，或者需要点建议，你会很乐意每小时付 400 美元，对吧？所以如果你的神经网络能给出真正可靠的法律建议，你会说——这建议我愿意付 400 美元。这样一来，推理成本一下子就不再是障碍了。问题在于，神经网络能不能在这个成本下给出足够好的答案？"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Yes. And you will just have price discrimination in different models?",
+      "zh": "是的。那不同模型之间就会形成价格分层？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "It's already the case today. On our product, the API serves multiple neural nets of different sizes and different customers use different neural nets of different sizes depending on their use case.",
+      "zh": "今天已经是这样了。在我们的产品里，API 背后提供多个不同规模的神经网络，不同客户根据自己的使用场景选用不同规模的模型。"
+    },
+    {
+      "en": "If someone can take a small model and fine-tune it and get something that's satisfactory for them, they'll use that. But if someone wants to do something more complicated and more interesting, they’ll use the biggest model.",
+      "zh": "如果有人拿一个小模型微调一下就能得到令自己满意的效果，他就会用那个。但如果有人想做更复杂、更有意思的事情，他就会用最大的模型。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "How do you prevent these models from just becoming commodities where these different companies just bid each other's prices down until it's basically the cost of the GPU run?",
+      "zh": "你怎么防止这些模型沦为大宗商品——各家公司互相压价，一直压到基本只剩 GPU 运行的成本？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "Yeah, there's without question a force that's trying to create that. And the answer is you got to keep on making progress. You got to keep improving the models, you gotta keep on coming up with new ideas and making our models better and more reliable, more trustworthy, so you can trust their answers. All those things.",
+      "zh": "是的，毫无疑问有一股力量在往那个方向推。答案就是你必须不断取得进展。你得持续改进模型，持续想出新点子，让我们的模型更好、更可靠、更值得信任，让你能相信它给出的答案。所有这些。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Yeah. But let's say it's 2025 and somebody is offering the model from 2024 at cost. And it's still pretty good. Why would people use a new one from 2025 if the one from just a year older is even better?",
+      "zh": "嗯。但假设到了 2025 年，有人按成本价提供 2024 年的模型，而那个模型依然相当不错。如果只旧一年的模型甚至更好，人们为什么还要用 2025 年的新模型？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "There are several answers there. For some use cases that may be true. There will be a new model for 2025, which will be driving the more interesting use cases. There is also going to be a question of inference cost. If you can do research to serve the same model at less cost. The same model will cost different amounts to serve for different companies. I can also imagine some degree of specialization where some companies may try to specialize in some area and be stronger compared to other companies. And to me that may be a response to commoditization to some degree.",
+      "zh": "这个问题有几个答案。对某些使用场景来说，可能确实如此。但 2025 年会有新模型，去驱动那些更有意思的场景。另外还有推理成本的问题。如果你能通过研究，以更低的成本提供同一个模型的服务呢？同一个模型，不同公司提供的服务成本是不一样的。我也能想象会出现某种程度的专业化：有些公司可能会专注于某个领域，在这方面比其他公司更强。在我看来，这在一定程度上可以算是对商品化的一种回应。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Over time do the research directions of these different companies converge or diverge? Are they doing similar and similar things over time? Or are they branching off into different areas?",
+      "zh": "随着时间推移，这些公司的研究方向会趋同还是分化？它们做的事情会越来越像，还是会分岔到不同的领域？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "I’d say in the near term, it looks like there is convergence. I expect there's going to be a convergence-divergence-convergence behavior, where there is a lot of convergence on the near term work, there's going to be some divergence on the longer term work. But then once the longer term work starts to fruit, there will be convergence again,",
+      "zh": "我觉得短期内看起来是在收敛。我预计会出现\"收敛—发散—再收敛\"的过程：近期的工作会大量收敛，长期的工作则会有所发散；但一旦长期方向开始结出果实，就又会重新收敛。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Got it. When one of them finds the most promising area, everybody just…",
+      "zh": "明白了。也就是说，只要其中一家找到了最有希望的方向，所有人就都……"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "That's right. There is obviously less publishing now so it will take longer before this promising direction gets rediscovered. But that's how I would imagine the thing is going to be. Convergence, divergence, convergence.",
+      "zh": "没错。现在发表的论文显然少了，所以这个有希望的方向要过更久才会被别人重新发现。但我想象中的图景就是这样：收敛、发散、再收敛。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Yeah. We talked about this a little bit at the beginning. But as foreign governments learn about how capable these models are, are you worried about spies or some sort of attack to get your weights or somehow abuse these models and learn about them?",
+      "zh": "嗯。我们开头稍微聊过这个。但随着外国政府了解到这些模型有多强，你会不会担心有人派间谍，或者用某种攻击手段来窃取你们的权重，或者以某种方式滥用、窥探这些模型？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "Yeah, you absolutely can't discount that. Something that we try to guard against to the best of our ability, but it's going to be a problem for everyone who's building this.",
+      "zh": "会，这绝对不能掉以轻心。我们会尽最大努力去防范，但对所有做这件事的人来说，这都是个问题。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "How do you prevent your weights from leaking?",
+      "zh": "你们怎么防止权重泄露？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "You have really good security people.",
+      "zh": "你得有非常厉害的安全团队。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "How many people have the ability to SSH into the machine with the weights?",
+      "zh": "有多少人能 SSH 登录到存放权重的那台机器上？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "The security people have done a really good job so I'm really not worried about the weights being leaked.",
+      "zh": "安全团队做得非常好，所以我真的不担心权重会泄露。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "What kinds of emergent properties are you expecting from these models at this scale? Is there something that just comes about de novo?",
+      "zh": "在这个规模上，你预期这些模型会涌现出什么样的性质？会不会有什么东西是凭空冒出来的（de novo）？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "I'm sure really new surprising properties will come up, I would not be surprised. The thing which I'm really excited about, the things which I’d like to see is — reliability and controllability. I think that this will be a very, very important class of emergent properties. If you have reliability and controllability that helps you solve a lot of problems. Reliability means you can trust the model's output, controllability means you can control it. And we'll see but it will be very cool if those emergent properties did exist.",
+      "zh": "我相信一定会出现全新的、令人惊讶的性质，这我不会意外。真正让我兴奋、我最想看到的，是可靠性和可控性。我认为这会是非常非常重要的一类涌现性质。有了可靠性和可控性，你就能解决很多问题。可靠性意味着你可以信任模型的输出，可控性意味着你能控制它。到时候再看吧，但如果这些性质真的涌现出来，那会非常酷。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Is there some way you can predict that in advance? What will happen in this parameter count, what will happen in that parameter count?",
+      "zh": "有没有办法提前预测？比如参数量到这个数会发生什么，到那个数又会发生什么？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "I think it's possible to make some predictions about specific capabilities though it's definitely not simple and you can’t do it in a super fine-grained way, at least today. But getting better at that is really important. And anyone who is interested and who has research ideas on how to do that, that can be a valuable contribution.",
+      "zh": "我觉得对某些具体能力是可以做一些预测的，但这绝对不简单，而且至少在今天还做不到非常细粒度的预测。不过把这件事做得更好非常重要。任何对此感兴趣、并且有研究思路的人，都能做出有价值的贡献。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "How seriously do you take these scaling laws? There's a paper that says — You need this many orders of magnitude more to get all the reasoning out? Do you take that seriously or do you think it breaks down at some point?",
+      "zh": "你有多认真地看待这些 Scaling Law？有篇论文说——你需要再多几个数量级，才能把推理能力全都释放出来。你是认真采信，还是觉得它在某个点上会失效？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "The thing is that the scaling law tells you what happens to your log of your next word prediction accuracy, right? There is a whole separate challenge of linking next-word prediction accuracy to reasoning capability. I do believe that there is a link but this link is complicated. And we may find that there are other things that can give us more reasoning per unit effort. You mentioned reasoning tokens, I think they can be helpful. There can probably be some things that help.",
+      "zh": "问题在于，Scaling Law 告诉你的是下一个词预测准确率的对数会怎么变化，对吧？而把下一个词的预测准确率和推理能力联系起来，是完全独立的另一个难题。我确实相信两者之间存在联系，但这个联系很复杂。我们也可能会发现，还有别的办法能用同样的投入换来更多推理能力。你提到了 reasoning token（推理 token），我觉得它们可能会有帮助。大概还有一些别的东西也能帮上忙。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Are you considering just hiring humans to generate tokens for you? Or is it all going to come from stuff that already exists out there?",
+      "zh": "你们有没有考虑干脆雇人来给你们生成 token？还是说一切都只能来自外面已经存在的数据？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "I think that relying on people to teach our models to do things, especially to make sure that they are well-behaved and they don't produce false things is an extremely sensible thing to do.",
+      "zh": "我认为，依靠人来教模型做事——尤其是确保它们行为端正、不产出虚假内容——是极其合理的做法。"
+    },
+    {
+      "en": "### Is progress inevitable?",
+      "zh": "### 进步是必然的吗？"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Isn't it odd that we have the data we needed exactly at the same time as we have the transformer at the exact same time that we have these GPUs? Like is it odd to you that all these things happened at the same time or do you not see it that way?",
+      "zh": "我们恰好在我们需要的数据出现的同时，有了 Transformer，又恰好同时有了这些 GPU，这不奇怪吗？所有这些事都发生在同一个时间点，你觉得奇怪吗，还是你不这么看？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "It is definitely an interesting situation that is the case. I will say that it is odd and it is less odd on some level. Here's why it's less odd — what is the driving force behind the fact that the data exists, that the GPUs exist, and that the transformers exist? The data exists because computers became better and cheaper, we've got smaller and smaller transistors. And suddenly, at some point, it became economical for every person to have a personal computer. Once everyone has a personal computer, you really want to connect them to the network, you get the internet. Once you have the internet, you suddenly have data appearing in great quantities. The GPUs were improving concurrently because you have smaller and smaller transistors and you're looking for things to do with them.",
+      "zh": "这确实是个有意思的局面。我会说，它既奇怪，又在某种意义上不那么奇怪。不那么奇怪的原因在于：数据存在、GPU 存在、Transformer 存在，背后的驱动力是什么？数据之所以存在，是因为计算机变得更好、更便宜，晶体管越做越小。到了某个时刻，让每个人都拥有一台个人电脑在经济上变得可行了。一旦人人都有了个人电脑，你就很自然地想把它们连成网络，于是有了互联网。有了互联网，海量数据就突然出现了。GPU 也在同步进步，同样是因为晶体管越做越小，而你总得给它们找点用途。"
+    },
+    {
+      "en": "Gaming turned out to be a thing that you could do. And then at some point, Nvidia said — the gaming GPU, I might turn it into a general purpose GPU computer, maybe someone will find it useful. It turns out it's good for neural nets. It could have been the case that maybe the GPU would have arrived five years later, ten years later. Let's suppose gaming wasn't the thing. It's kind of hard to imagine, what does it mean if gaming isn't a thing? But maybe there was a counterfactual world where GPUs arrived five years after the data or five years before the data, in which case maybe things wouldn’t have been as ready to go as they are now. But that's the picture which I imagine. All this progress in all these dimensions is very intertwined. It's not a coincidence. You don't get to pick and choose in which dimensions things improve.",
+      "zh": "游戏被证明是一个可行的用途。然后在某个时刻，英伟达（Nvidia）说——这块游戏 GPU，我也许可以把它变成通用 GPU 计算设备，说不定有人用得上。结果发现它对神经网络很好用。本来也完全可能是另一种情况：GPU 晚五年、晚十年才出现。假设游戏没成为一个产业——这其实挺难想象的，\"游戏不是一个产业\"到底意味着什么？但也许存在某个反事实的世界，GPU 比数据晚五年出现，或者早五年出现，那样的话，一切可能就不会像现在这样水到渠成。这就是我想象中的图景。所有这些维度上的进步都是高度交织在一起的，不是巧合。你没法挑挑拣拣，决定哪些维度进步、哪些不进步。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "How inevitable is this kind of progress? Let's say you and Geoffrey Hinton and a few other pioneers were never born. Does the deep learning revolution happen around the same time? How much is it delayed?",
+      "zh": "这种进步有多大程度是必然的？假设你、Geoffrey Hinton 和其他几位先驱从未出生，深度学习革命还会在差不多的时间发生吗？会推迟多久？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "Maybe there would have been some delay. Maybe like a year delayed?",
+      "zh": "也许会有一些延迟。可能就晚一年？"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Really? That’s it?",
+      "zh": "真的？就这么点？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "It's really hard to tell. I hesitate to give a longer answer because — GPUs will keep on improving. I cannot see how someone would not have discovered it. Because here's the other thing. Let's suppose no one has done it, computers keep getting faster and better. It becomes easier and easier to train these neural nets because you have bigger GPUs, so it takes less engineering effort to train one. You don't need to optimize your code as much. When the ImageNet data set came out, it was huge and it was very, very difficult to use. Now imagine you wait for a few years, and it becomes very easy to download and people can just tinker. A modest number of years maximum would be my guess. I hesitate to give a lot longer answer though. You can’t re-run the world you don’t know.",
+      "zh": "这真的很难说。我不太敢给出更长的时间，因为——GPU 会持续变好。我看不出怎么可能没人发现这条路。还有一点：假设没人做过这件事，计算机还是会越来越快、越来越好。训练这些神经网络会变得越来越容易，因为你有更大的 GPU，训练一个网络所需的工程量就更小，你不必把代码优化到极致。ImageNet 数据集刚出来的时候体量巨大，非常非常难用。现在想象你再等几年，它就变得很容易下载，人人都能上手折腾。我猜最多也就晚个几年。但我不敢给出长得多的答案。世界没法重跑一遍，你无从知道。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Let's go back to alignment for a second. As somebody who deeply understands these models, what is your intuition of how hard alignment will be?",
+      "zh": "我们回到对齐（alignment）聊一下。作为一个深刻理解这些模型的人，你的直觉是：对齐会有多难？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "At the current level of capabilities, we have a pretty good set of ideas for how to align them. But I would not underestimate the difficulty of alignment of models that are actually smarter than us, of models that are capable of misrepresenting their intentions. It's something to think about a lot and do research. Oftentimes academic researchers ask me what’s the best place where they can contribute. And alignment research is one place where academic researchers can make very meaningful contributions.",
+      "zh": "在当前这个能力水平上，我们对如何对齐已经有了一套相当不错的思路。但我不会低估对齐那些真正比我们更聪明、有能力掩饰自己意图的模型的难度。这是需要大量思考、大量研究的事情。经常有学术界的研究者问我，他们能在哪里做出最大的贡献。对齐研究就是学术界研究者能做出非常有意义的贡献的方向之一。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Other than that, do you think academia will come up with important insights about actual capabilities or is that going to be just the companies at this point?",
+      "zh": "除此之外，你觉得学术界还能在真正的能力层面提出重要洞见吗？还是说到这一步就只能靠公司了？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "The companies will realize the capabilities. It's very possible for academic research to come up with those insights. It doesn't seem to happen that much for some reason but I don't think there's anything fundamental about academia. It's not like academia can't. Maybe they're just not thinking about the right problems or something because maybe it's just easier to see what needs to be done inside these companies.",
+      "zh": "能力的实现会由公司来完成。但学术研究完全有可能提出那些洞见。不知为什么，这种情况似乎不太常见，但我不认为学术界有什么根本性的障碍。不是说学术界做不到。也许只是他们没在想正确的问题，或者因为在这些公司内部更容易看清什么该做。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "I see. But there's a possibility that somebody could just realize…",
+      "zh": "明白。但还是有可能某个人突然就意识到……"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "I totally think so. Why would I possibly rule this out?",
+      "zh": "我完全这么认为。我凭什么排除这种可能？"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "What are the concrete steps by which these language models start actually impacting the world of atoms and not just the world of bits?",
+      "zh": "这些语言模型要真正影响原子世界、而不只是比特世界，具体会经过哪些步骤？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "I don't think that there is a clean distinction between the world of bits and the world of atoms. Suppose the neural net tells you — hey here's something that you should do, and it's going to improve your life. But you need to rearrange your apartment in a certain way. And then you go and rearrange your apartment as a result. The neural net impacted the world of atoms.",
+      "zh": "我不认为比特世界和原子世界之间有一条清晰的分界线。假设神经网络告诉你——嘿，有件事你应该去做，它能改善你的生活，但你得把公寓按某种方式重新布置一下。于是你就去重新布置了公寓。这样一来，神经网络就影响了原子世界。"
+    },
+    {
+      "en": "### Future breakthroughs",
+      "zh": "### 未来的突破"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Fair enough. Do you think it'll take a couple of additional breakthroughs as important as the Transformer to get to superhuman AI? Or do you think we basically got the insights in the books somewhere, and we just need to implement them and connect them?",
+      "zh": "有道理。你觉得要达到超越人类的 AI，还需要几个像 Transformer 那样重要的突破吗？还是说，关键的洞察其实已经写在某本书里了，我们只需要把它们实现出来、串联起来？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "I don't really see such a big distinction between those two cases and let me explain why. One of the ways in which progress is taking place in the past is that we've understood that something had a desirable property all along but we didn't realize. Is that a breakthrough? You can say yes, it is. Is that an implementation of something in the books? Also, yes.",
+      "zh": "我其实不觉得这两种情况有多大区别，让我解释一下为什么。过去取得进展的一种方式，是我们意识到某个东西一直具备某种理想的性质，只是我们此前没发现。这算突破吗？你可以说是。这算把书里已有的东西实现出来吗？也算。"
+    },
+    {
+      "en": "My feeling is that a few of those are quite likely to happen. But in hindsight, it will not feel like a breakthrough. Everybody's gonna say — Oh, well, of course. It's totally obvious that such and such a thing can work.",
+      "zh": "我的感觉是，这类事情很可能会发生几次。但事后回头看，它不会让人觉得是突破。所有人都会说——哦，那当然了，某某方法能work，这不是明摆着的嘛。"
+    },
+    {
+      "en": "The reason the Transformer has been brought up as a specific advance is because it's the kind of thing that was not obvious for almost anyone. So people can say it's not something which they knew about. Let's consider the most fundamental advance of deep learning, that a big neural network trained in backpropagation can do a lot of things. Where's the novelty? Not in the neural network. It's not in the backpropagation. But it was most definitely a giant conceptual breakthrough because for the longest time, people just didn't see that. But then now that everyone sees, everyone’s gonna say — Well, of course, it's totally obvious. Big neural network. Everyone knows that they can do it.",
+      "zh": "之所以把 Transformer 单独拎出来当作一项具体的进展，是因为它对几乎所有人来说都不显而易见。所以人们可以说，这不是他们事先就知道的东西。我们再看深度学习最根本的那项进展：一个用反向传播训练的大型神经网络能做很多事情。新意在哪儿？不在神经网络，也不在反向传播。但它确确实实是一次巨大的概念突破，因为在很长一段时间里，人们就是看不到这一点。而现在大家都看到了，所有人都会说——那当然，太显然了，大神经网络嘛，谁都知道它能行。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "What is your opinion of your former advisor’s new forward forward algorithm?",
+      "zh": "你怎么看你从前导师提出的那个新的 forward-forward 算法？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "I think that it's an attempt to train a neural network without backpropagation. And that this is especially interesting if you are motivated to try to understand how the brain might be learning its connections. The reason for that is that, as far as I know, neuroscientists are really convinced that the brain cannot implement backpropagation because the signals in the synapses only move in one direction.",
+      "zh": "我觉得它是在尝试不用反向传播来训练神经网络。如果你的动机是想搞清楚大脑可能是怎么学习它的连接的，那这件事就特别有意思。原因在于，据我所知，神经科学家非常确信大脑不可能实现反向传播，因为突触里的信号只能单向传递。"
+    },
+    {
+      "en": "And so if you have a neuroscience motivation, and you want to say — okay, how can I come up with something that tries to approximate the good properties of backpropagation without doing backpropagation? That's what the forward forward algorithm is trying to do. But if you are trying to just engineer a good system there is no reason to not use backpropagation. It's the only algorithm.",
+      "zh": "所以如果你有神经科学方面的动机，你想问——好吧，我怎样才能想出一种办法，不做反向传播，却能近似地获得反向传播的那些优良性质？forward-forward 算法想做的就是这件事。但如果你只是想工程化地造出一个好系统，那就没有理由不用反向传播。它是唯一的算法。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "I guess I've heard you in different contexts talk about using humans as the existing example case that AGI exists. At what point do you take the metaphor less seriously and don't feel the need to pursue it in terms of the research? Because it is important to you as a sort of existence case.",
+      "zh": "我记得在不同场合听你说过，人类是 AGI 存在的一个现成例证。到什么时候你会不再那么当真地看待这个类比，不再觉得有必要在研究中沿着它走？毕竟它对你来说是一个重要的存在性证明。"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "At what point do I stop caring about humans as an existence case of intelligence?",
+      "zh": "你是问，我什么时候会不再在意\"人类是智能存在性的例证\"这件事？"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Or as an example you want to follow in terms of pursuing intelligence in models.",
+      "zh": "或者说，什么时候不再把它当作你在模型中追求智能时想要效仿的范例。"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "I think it's good to be inspired by humans, it's good to be inspired by the brain. There is an art into being inspired by humans in the brain correctly, because it's very easy to latch on to a non-essential quality of humans or of the brain. And many people whose research is trying to be inspired by humans and by the brain often get a little bit specific. People get a little bit too — Okay, what cognitive science model should be followed? At the same time, consider the idea of the neural network itself, the idea of the artificial neuron. This too is inspired by the brain but it turned out to be extremely fruitful. So how do they do this? What behaviors of human beings are essential that you say this is something that proves to us that it's possible? What is an essential? No this is actually some emergent phenomenon of something more basic, and we just need to focus on getting our own basics right. One can and should be inspired by human intelligence with care.",
+      "zh": "我觉得从人类身上获得启发是好事，从大脑获得启发也是好事。但要正确地从中获得启发，是有讲究的，因为你很容易抓住人类或大脑身上某个非本质的特征。很多试图从人类和大脑汲取灵感的研究者，往往会做得有点过于具体。人们会有点太纠结于——好吧，我该遵循哪个认知科学模型？同时你也想想神经网络本身这个想法，人工神经元这个想法。它同样受大脑启发，结果却极其富有成效。那他们是怎么做到的？人类的哪些行为是本质的，让你可以说这就是向我们证明\"此事可行\"的东西？哪些才是本质？而哪些其实只是更基础的东西涌现出来的现象，我们只需要专注把自己的基础做对？人可以、也应该从人类智能中获得启发，但要谨慎。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Final question. Why is there, in your case, such a strong correlation between being first to the deep learning revolution and still being one of the top researchers? You would think that these two things wouldn't be that correlated. But why is there that correlation?",
+      "zh": "最后一个问题。就你而言，为什么\"最早投身深度学习革命\"和\"至今仍是顶尖研究者之一\"之间有这么强的相关性？按理说这两件事不该那么相关。可为什么偏偏就有这种相关性？"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "I don't think those things are super correlated. Honestly, it's hard to answer the question. I just kept trying really hard and it turned out to have sufficed thus far.",
+      "zh": "我不觉得这两件事有特别强的相关性。说实话，这个问题很难回答。我就是一直非常努力地去试，到目前为止，事实证明这就够了。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "So it's perseverance.",
+      "zh": "所以是坚持不懈。"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "It's a necessary but not a sufficient condition. Many things need to come together in order to really figure something out. You need to really go for it and also need to have the right way of looking at things. It's hard to give a really meaningful answer to this question.",
+      "zh": "这是必要条件，但不是充分条件。要真正搞明白一件事，需要很多东西凑到一起。你得真的全力以赴，同时还得有看待问题的正确方式。这个问题很难给出一个真正有意义的回答。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Ilya, it has been a true pleasure. Thank you so much for coming to The Lunar Society. I appreciate you bringing us to the offices. Thank you.",
+      "zh": "Ilya，这次交流真是愉快。非常感谢你来到 The Lunar Society，也谢谢你带我们参观办公室。谢谢。"
+    },
+    {
+      "en": "Ilya Sutskever",
+      "zh": "Ilya Sutskever"
+    },
+    {
+      "en": "Yeah, I really enjoyed it. Thank you very much.",
+      "zh": "嗯，我也很享受这次对话。非常感谢。"
+    },
+    {
+      "en": "#### Discussion about this episode",
+      "zh": "#### 关于本期节目的讨论"
+    },
+    {
+      "en": "CommentsRestacks",
+      "zh": "评论 转发（Restacks）"
+    },
+    {
+      "en": "Dwarkesh Podcast",
+      "zh": "Dwarkesh Podcast"
+    },
+    {
+      "en": "Deeply researched interviews",
+      "zh": "深度调研的访谈"
+    },
+    {
+      "en": "Deeply researched interviews",
+      "zh": "深度调研的访谈"
+    },
+    {
+      "en": "Substack App",
+      "zh": "Substack App"
+    },
+    {
+      "en": "RSS Feed",
+      "zh": "RSS 订阅"
+    },
+    {
+      "en": "Appears in episode",
+      "zh": "本期嘉宾"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Recent Episodes",
+      "zh": "近期节目"
+    },
+    {
+      "en": "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil",
+      "zh": "AI 研究者们激辩：我们下一步该做什么 —— Daniel Kokotajlo 与 Ege Erdil"
+    },
+    {
+      "en": "Nov 27 • Dwarkesh Patel",
+      "zh": "11 月 27 日 • Dwarkesh Patel"
+    },
+    {
+      "en": "Responding to objections to recursive self-improvement",
+      "zh": "回应对递归自我改进的种种质疑"
+    },
+    {
+      "en": "Nov 24 • Dwarkesh Patel",
+      "zh": "11 月 24 日 • Dwarkesh Patel"
+    },
+    {
+      "en": "Paul Christiano – We could be 12 months away from AIs that can overthrow the government",
+      "zh": "Paul Christiano —— 我们距离能推翻政府的 AI 可能只有 12 个月"
+    },
+    {
+      "en": "Nov 16 • Dwarkesh Patel",
+      "zh": "11 月 16 日 • Dwarkesh Patel"
+    },
+    {
+      "en": "What Robert Caro learned about power after studying it for 50 years",
+      "zh": "研究权力 50 年后，Robert Caro 对权力的认识"
+    },
+    {
+      "en": "Oct 30 • Dwarkesh Patel",
+      "zh": "10 月 30 日 • Dwarkesh Patel"
+    },
+    {
+      "en": "What I learned about power from LBJ and Robert Moses",
+      "zh": "我从 LBJ 和 Robert Moses 身上学到的权力之道"
+    },
+    {
+      "en": "Oct 29 • Dwarkesh Patel",
+      "zh": "10 月 29 日 • Dwarkesh Patel"
+    },
+    {
+      "en": "What will computer chips look like in 2045?",
+      "zh": "2045 年的计算机芯片会是什么样？"
+    },
+    {
+      "en": "Oct 22 • Dwarkesh Patel",
+      "zh": "10 月 22 日 • Dwarkesh Patel"
+    },
+    {
+      "en": "Si Sheppard – How did a few hundred Spanish soldiers topple two empires?",
+      "zh": "Si Sheppard —— 几百名西班牙士兵是如何颠覆两大帝国的？"
+    },
+    {
+      "en": "Oct 1 • Dwarkesh Patel",
+      "zh": "10 月 1 日 • Dwarkesh Patel"
+    },
+    {
+      "en": "Noam Brown – Agent swarms, alignment, & recursive self-improvement",
+      "zh": "Noam Brown —— Agent 集群、对齐与递归自我改进"
+    },
+    {
+      "en": "Sep 17 • Dwarkesh Patel",
+      "zh": "9 月 17 日 • Dwarkesh Patel"
+    }
+  ]
+}

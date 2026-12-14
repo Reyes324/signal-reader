@@ -1,0 +1,81 @@
+{
+  "id": "pg-foundermode",
+  "title": "Founder Mode",
+  "author": "Paul Graham",
+  "org": "Y Combinator",
+  "category": "Paul Graham",
+  "type": "essay",
+  "url": "https://paulgraham.com/foundermode.html",
+  "wordCount": 683,
+  "zhCharCount": 1243,
+  "audioFile": "/data/audio/pg-foundermode.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:13:39.752Z",
+  "summaryData": {
+    "title_zh": "创始人模式：为什么「招好人、放手让他们干」正在毁掉你的公司",
+    "one_liner": "规模化不等于交出方向盘：创始人该用创始人模式经营公司，而非模仿职业经理人。",
+    "summary": "2024年9月，Paul Graham 从 Brian Chesky 在 YC 的一场演讲谈起——现场创始人称其为听过最好的一次分享，连 Ron Conway 都破天荒忘了记笔记。Chesky 的结论是：关于如何经营大公司的传统智慧是错的。Airbnb 扩张时，善意的人们劝他「招优秀的人，给他们空间做事」，他照做了，结果是灾难；后来他部分借鉴乔布斯经营苹果的方式自己摸索，如今 Airbnb 的自由现金流利润率已位居硅谷前列。Graham 发现台下最成功的创始人几乎都遭遇过同样的建议与同样的损伤。他的解释是：人们教给创始人的，其实是「非创始人」的经营方式——职业经理人模式。于是存在两种模式：创始人模式与经理人模式，而硅谷一直默认规模化意味着切换到后者。经理人模式把组织架构图的子树当黑箱，插手细节被视为微观管理；但在实践中它常常变成「招来专业的伪装者，让他们把公司开进沟里」。对创业者、产品与技术负责人的启发是：当你被所有人反对你却仍觉得不对时，这可能是罕见的例外——别急着放弃你对细节的判断权。",
+    "key_points": [
+      "Brian Chesky 在 YC 的演讲被众多创始人称为「听过最好的一次」，Ron Conway 生平第一次忘了做笔记；核心观点是关于如何经营更大公司的传统智慧本身有误。",
+      "Airbnb 曾遵循「招好人、给他们空间」的建议，结果灾难性；Chesky 转而研究乔布斯如何经营苹果并自行摸索，如今 Airbnb 自由现金流利润率位列硅谷最佳之列。",
+      "Graham 的关键洞察：创始人被灌输的是「你没创办的公司该怎么管」，即职业经理人的操作方式；这种方式效率低得多，所以创始人用起来会觉得「坏掉了」——因为它确实坏了。",
+      "经理人模式类似模块化设计：把下属的组织子树当黑箱，只下达目标不碰细节，否则就是「微观管理」；但多位创始人的实证是，这往往等于雇来专业的伪装者并把公司拖垮。",
+      "创始人感到被双向 gaslight：一边是逼他们像经理人一样管理的人，一边是这样管理后为他们工作的人。没做过创始人的 VC 不懂创始人该如何经营，而 C 级高管作为一个群体包含世界上最擅长说谎的一些人。",
+      "据 Graham 所知，目前没有专门讲创始人模式的书，商学院甚至不知道它存在；现有的只是个别创始人的自我实验，他希望几年内它能像经理人模式一样被充分理解。"
+    ],
+    "quotes": [
+      "「招优秀的人，给他们空间去做他们的工作。」这么描述听起来很棒，对吧？只是在实践中，从一位又一位创始人的反馈来看，它常常意味着：招来专业的伪装者，然后让他们把公司开进沟里。",
+      "通常当身边所有人都不同意你时，你的默认假设应该是自己错了。但这是罕见的例外之一。"
+    ],
+    "tags": [
+      "创始人模式",
+      "创业管理",
+      "Paul Graham",
+      "Airbnb",
+      "YC",
+      "组织与领导力"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "September 2024",
+      "zh": "2024 年 9 月"
+    },
+    {
+      "en": "At a YC event last week Brian Chesky gave a talk that everyone who\nwas there will remember. Most founders I talked to afterward said\nit was the best they'd ever heard. Ron Conway, for the first time\nin his life, forgot to take notes. I'm not going to try to reproduce\nit here. Instead I want to talk about a question it raised.",
+      "zh": "上周在一场 YC 活动上，Brian Chesky 做了一场演讲，在场的人都会记住它。事后跟我聊过的大多数创始人都说，这是他们听过的最好的一场演讲。Ron Conway 这辈子第一次忘了做笔记。我不打算在这里复述那场演讲，我想谈的是它引出的一个问题。"
+    },
+    {
+      "en": "The theme of Brian's talk was that the conventional wisdom about\nhow to run larger companies is mistaken. As Airbnb grew, well-meaning\npeople advised him that he had to run the company in a certain way\nfor it to scale. Their advice could be optimistically summarized\nas \"hire good people and give them room to do their jobs.\" He\nfollowed this advice and the results were disastrous. So he had to\nfigure out a better way on his own, which he did partly by studying\nhow Steve Jobs ran Apple. So far it seems to be working. Airbnb's\nfree cash flow margin is now among the best in Silicon Valley.",
+      "zh": "Brian 演讲的主题是：关于如何经营大公司的通行智慧是错的。随着 Airbnb 长大，一些出于好意的人建议他，公司要想规模化，就必须按某种特定方式来管理。他们的建议乐观地概括起来就是\"招优秀的人，给他们空间去做自己的事\"。他照做了，结果是灾难性的。于是他只能自己摸索出更好的办法，其中一部分是靠研究 Steve Jobs 怎么经营苹果。目前看来这办法奏效了。Airbnb 如今的自由现金流利润率在硅谷名列前茅。"
+    },
+    {
+      "en": "The audience at this event included a lot of the most successful\nfounders we've funded, and one after another said that the same\nthing had happened to them. They'd been given the same advice about\nhow to run their companies as they grew, but instead of helping\ntheir companies, it had damaged them.",
+      "zh": "那场活动的听众里有不少我们投过的最成功的创始人，他们一个接一个地说，同样的事也发生在自己身上。公司长大时，他们收到的也是同样一套经营建议，但这套建议不但没帮到公司，反而伤害了公司。"
+    },
+    {
+      "en": "Why was everyone telling these founders the wrong thing? That was\nthe big mystery to me. And after mulling it over for a bit I figured\nout the answer: what they were being told was how to run a company\nyou hadn't founded — how to run a company if you're merely a\nprofessional manager. But this m.o. is so much less effective that\nto founders it feels broken. There are things founders can do that\nmanagers can't, and not doing them feels wrong to founders, because\nit is.",
+      "zh": "为什么所有人都在给这些创始人错误的建议？这是让我最困惑的地方。琢磨了一阵之后我想明白了答案：别人告诉他们的，是如何经营一家不是自己创办的公司——如果你只是个职业经理人，该怎么管公司。但这种做法的效率低得多，以至于在创始人看来它简直是坏掉的。有些事创始人能做而经理人做不了，不去做这些事会让创始人觉得不对劲，因为确实不对劲。"
+    },
+    {
+      "en": "In effect there are two different ways to run a company: founder\nmode and manager mode. Till now most people even in Silicon Valley\nhave implicitly assumed that scaling a startup meant switching to\nmanager mode. But we can infer the existence of another mode from\nthe dismay of founders who've tried it, and the success of their\nattempts to escape from it.",
+      "zh": "实际上，经营公司有两种不同的方式：创始人模式和经理人模式。到目前为止，即使在硅谷，大多数人也默认把创业公司的规模化等同于切换到经理人模式。但从那些尝试过这一模式的创始人的沮丧，以及他们摆脱它的尝试所取得的成功中，我们可以推断出还存在另一种模式。"
+    },
+    {
+      "en": "There are as far as I know no books specifically about founder mode.\nBusiness schools don't know it exists. All we have so far are the\nexperiments of individual founders who've been figuring it out for\nthemselves. But now that we know what we're looking for, we can\nsearch for it. I hope in a few years founder mode will be as well\nunderstood as manager mode. We can already guess at some of the\nways it will differ.",
+      "zh": "据我所知，还没有专门讲创始人模式的书。商学院甚至不知道它的存在。我们目前拥有的，只是一些创始人自己摸索出来的实验。但既然现在知道要找的是什么，我们就可以去找了。我希望几年之后，创始人模式能像经理人模式一样被充分理解。我们已经可以猜出它在某些方面会有何不同。"
+    },
+    {
+      "en": "The way managers are taught to run companies seems to be like modular\ndesign in the sense that you treat subtrees of the org chart as\nblack boxes. You tell your direct reports what to do, and it's up\nto them to figure out how. But you don't get involved in the details\nof what they do. That would be micromanaging them, which is bad.",
+      "zh": "教给经理人的那套经营公司的方式，似乎类似于模块化设计：你把组织架构图上的各个子树当成黑箱。你告诉直接下属要做什么，至于怎么做由他们自己去想。但你不能插手他们工作的细节，那叫微观管理，是不好的。"
+    },
+    {
+      "en": "Hire good people and give them room to do their jobs. Sounds great\nwhen it's described that way, doesn't it? Except in practice, judging\nfrom the report of founder after founder, what this often turns out\nto mean is: hire professional fakers and let them drive the company\ninto the ground.",
+      "zh": "招优秀的人，给他们空间去做自己的事。这么一说听起来很棒，对吧？可实践中，从一个又一个创始人的讲述来看，这句话往往变成了：招一批专业的骗子，然后让他们把公司搞垮。"
+    },
+    {
+      "en": "One theme I noticed both in Brian's talk and when talking to founders\nafterward was the idea of being gaslit. Founders feel like they're\nbeing gaslit from both sides — by the people telling them they\nhave to run their companies like managers, and by the people working\nfor them when they do. Usually when everyone around you disagrees\nwith you, your default assumption should be that you're mistaken.\nBut this is one of the rare exceptions. VCs who haven't been founders\nthemselves don't know how founders should run companies, and C-level\nexecs, as a class, include some of the most skillful liars in the\nworld.\n[1",
+      "zh": "在 Brian 的演讲里，以及事后和创始人们的交谈中，我注意到一个共同的主题：被煤气灯操纵（gaslight）的感觉。创始人觉得自己两头都在被 gaslight——一边是那些告诉他们必须像经理人那样经营公司的人，另一边是他们真这么做之后手下干活的人。通常，当身边所有人都不同意你时，你的默认假设应该是自己错了。但这是少数例外之一。自己没做过创始人的 VC 并不知道创始人该怎么经营公司，而 C 级高管这个群体里，包含了世界上一些最擅长撒谎的人。\n[1"
+    }
+  ]
+}

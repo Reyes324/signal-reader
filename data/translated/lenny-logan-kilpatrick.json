@@ -1,0 +1,723 @@
+{
+  "id": "lenny-logan-kilpatrick",
+  "title": "Logan Kilpatrick (Google DeepMind / ex-OpenAI): Inside Gemini & OpenAI developer ecosystems",
+  "author": "Logan Kilpatrick × Lenny Rachitsky",
+  "org": "Google DeepMind",
+  "category": "AI 前沿访谈",
+  "type": "podcast",
+  "url": "https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/logan-kilpatrick/transcript.md",
+  "wordCount": 13895,
+  "zhCharCount": 28163,
+  "audioFile": "/data/audio/lenny-logan-kilpatrick.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:31:35.487Z",
+  "summaryData": {
+    "title_zh": "Logan Kilpatrick 谈 OpenAI 开发者生态：垂直深耕、高能动性团队与 AI 新交互",
+    "one_liner": "OpenAI 只做通用底座，创业者的护城河在垂直场景与新交互；真正淘汰你的不是 AI，而是会用 AI 的人。",
+    "summary": "这期 Lenny's Podcast 访谈录制于 ChatGPT 发布一年多后，嘉宾 Logan Kilpatrick 时任 OpenAI 开发者关系负责人（后加入 Google DeepMind 负责 Gemini 生态），此前曾在 Apple 做机器学习工程师、为 NASA 开源政策提供咨询。他先复盘了 Sam Altman 被董事会罢免又回归的那个感恩节周末：消息来得突然，但周一一早全员已重新聚焦工作，这场风波反而成了继 ChatGPT、GPT-4 发布之后又一次凝聚团队的共同记忆。核心论点有三：其一，OpenAI 的资源都押在通用推理、编码与写作能力上，不会去做法律、销售这类垂直产品，创业者要么深耕领域知识（如法律 AI 公司 Harvey），要么做出与 ChatGPT「根本性不同」的体验，否则就是正面硬碰；其二，2024 年既是多模态之年，也是 AI 交互范式突破之年，Rabbit R1、tldraw 的无限画布说明聊天框远非终点；其三，招人只看两条——高能动性与紧迫感。对产品、技术与设计从业者而言，最实用的启发是：把 AI 当日常工具反复试错，用可复现的案例反馈问题，并以「以百计次」的心态积累复利。",
+    "key_points": [
+      "平台边界清晰：OpenAI 聚焦通用推理、编码、写作，不会推出 AI 销售代理等垂直产品；做通用助手的创业者将直接与其竞争，除非能一次性解决 ChatGPT 的十个痛点，否则难以突围。法律 AI 公司 Harvey 用定制模型与工具服务律所，是垂直深耕的范本。",
+      "2024 年是多模态之年，更是 AI 新 UX 范式之年：Rabbit R1 这类消费硬件、tldraw 的无限画布让他最兴奋——人类更适合在画布上看到文件、视频等关联信息，而非一长串聊天记录。",
+      "招聘只看两个特质：高能动性（high agency）与紧迫感。听到客户的问题就立刻推进解决方案，而不是等五十个人达成共识；他说如果今天招五个人，这两条就是首要标准。",
+      "组织韧性来自使命与文化透明：董事会风波后周一全员即刻回到工作，几乎没有被拖慢；他反而庆幸事件发生在「赌注还相对小」的今天，若五到十年后再发生，后果可能严重得多。",
+      "方法论上强调实证与复利：引用哈佛商学院与咨询公司关于 AI 带来数量级效率提升的研究；人生格言「以百计次衡量」——失败五次等于尝试零次；反馈 bug 必须附共享对话或可复现示例，「模型变懒」正是因缺少具体 prompt 而难以定位。"
+    ],
+    "quotes": [
+      "不是 AI 会取代人类，而是那些被 AI 增强、正在使用 AI 工具的人，会在就业市场上更有竞争力。",
+      "我的人生格言是「以百计次来衡量」——如果你只失败了五次，那等于你尝试了零次。人生的一切都建立在复利和反复尝试之上。"
+    ],
+    "tags": [
+      "OpenAI",
+      "开发者生态",
+      "AI 产品策略",
+      "提示工程",
+      "团队文化"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# Inside OpenAI | Logan Kilpatrick (head of developer relations)",
+      "zh": "# 走进 OpenAI | Logan Kilpatrick（开发者关系负责人）"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 访谈实录"
+    },
+    {
+      "en": "Logan Kilpatrick (00:00:00):\nFinding people who are high agency and work with urgency, if I was hiring five people today, those are some of the top two characteristics that I would look for in people because you can take on the world if you have people who have high agency and not needing to get 50 people's different consensus. They hear something from our customers about a challenge that they're having, and they're already pushing on what the solution for them is and not waiting for all the other things to happen that... People just go and do it and solve the problem, and I love that. It's so fun to be able to be a part of those situations.",
+      "zh": "Logan Kilpatrick (00:00:00)：\n找到那些主动性强、做事有紧迫感的人。如果今天让我招五个人，这两点会是我最看重的特质。因为只要有一群主动性极强的人，不需要征得五十个人的共识，你就能改变世界。他们从客户那里听到某个难题，就已经在推进解决方案了，而不是等着其他所有事情先落地……大家就是直接去做，把问题解决掉，我特别喜欢这一点。能身处这样的环境中，实在太有意思了。"
+    },
+    {
+      "en": "Lenny (00:00:36):\nToday my guest is Logan Kilpatrick. Logan is head of developer relations at OpenAI, where he supports developers building on open AI's, APIs and ChatGPT. Before OpenAI, Logan was a machine learning engineer at Apple and advised NASA on their open source policy. If you can believe it, ChatGPT launched just over a year ago and transformed the way that we think about AI and what it means for our products and our lives. Logan has been at the front lines of this change, and every day is helping developers and companies figure out how to leverage these new AI superpowers.",
+      "zh": "Lenny (00:00:36)：\n今天的嘉宾是 Logan Kilpatrick。Logan 是 OpenAI 的开发者关系负责人，负责支持那些基于 OpenAI 的 API 和 ChatGPT 做开发的开发者。加入 OpenAI 之前，Logan 在苹果做机器学习工程师，还为 NASA 的开源政策提供过咨询。你可能难以置信，ChatGPT 发布至今才一年多，却已经彻底改变了我们对 AI 的认知，以及它对我们的产品和生活意味着什么。Logan 一直站在这场变革的最前线，每天都在帮助开发者和公司搞清楚如何用好这些新的 AI 超能力。"
+    },
+    {
+      "en": "(00:01:10):\nIn our conversation, we dig into examples of how people are using ChatGPT and the new GPTs and other open AI APIs in their work and their life. Logan shares some really interesting advice on how to get better at prompt engineering. We also get into how OpenAI operates internally, how they ship so quickly, and the two key attributes they look for in the people that they hire, plus, where Logan sees the biggest opportunities for new products and new startups building on their APIs.",
+      "zh": "(00:01:10)：\n在这次对话中，我们深入聊了人们如何在工作和生活中使用 ChatGPT、新的 GPTs 以及 OpenAI 的其他 API。Logan 分享了一些非常有意思的建议，讲讲怎么把提示词工程做得更好。我们还聊到 OpenAI 内部是怎么运作的、他们为什么能这么快交付产品、招人时最看重的两个特质，以及 Logan 认为基于他们 API 做新产品、新创业的最大机会在哪里。"
+    },
+    {
+      "en": "(00:01:38):\nWe also get a little bit into the very dramatic weekend that OpenAI had with the board and Sam Altman and all of that, and so much more. A huge thank you to Dan Shipper and Dennis Ing for some great questions, suggestions. With that, I bring you Logan Kilpatrick after a short word from our sponsors.",
+      "zh": "(00:01:38)：\n我们也稍微聊了聊 OpenAI 与董事会、Sam Altman 之间那个极其戏剧性的周末，还有更多内容。特别感谢 Dan Shipper 和 Dennis Ing 提供的精彩问题和建议。接下来，在一段简短的赞助商信息之后，就请出 Logan Kilpatrick。"
+    },
+    {
+      "en": "(00:01:56):\nThis episode is brought to you by Hex. If you're a data person, you probably have to jump between different tools to run queries, build visualizations, write Python, and send around a lot of screenshots and CSV files. Hex brings everything together. Its powerful Notebook UI lets you analyze data in SQL, Python or no code in any combination and work together with live multiplayer and version control. And now Hex's AI tools can generate queries and code, create visualizations, and even kickstart a whole analysis for you, all from natural language prompts. It's like having an analytics copilot built right into where you're already doing your work.",
+      "zh": "(00:01:56)：\n本期节目由 Hex 赞助。如果你是做数据的，多半得在各种工具之间来回切换：跑查询、做可视化、写 Python，还要到处发截图和 CSV 文件。Hex 把这些全都整合到了一起。它强大的 Notebook UI 让你可以用 SQL、Python 或无代码方式，任意组合地分析数据，并通过实时多人协作和版本控制一起工作。现在 Hex 的 AI 工具还能生成查询和代码、创建可视化图表，甚至帮你启动一整套分析——全都只需要自然语言提示。就像在你日常工作的地方，内置了一个分析副驾。"
+    },
+    {
+      "en": "(00:02:34):\nThen, when you're ready to share, you can use Hex's drag and drop app builder to configure beautiful reports or dashboards that anyone can use. Join the hundreds of data teams like Notion, All Trails, Loom, Mixpanel, and Algolia using Hex every day to make their work more impactful. Sign up today at hex.tech/lenny to get a 60-day free trial of the Hex team plan. That's hex.tech/lenny.",
+      "zh": "(00:02:34)：\n等你准备好分享成果时，还可以用 Hex 的拖拽式应用搭建器，配置出任何人都能用的精美报告或仪表盘。已有数百家数据团队每天在用 Hex 让自己的工作更有影响力，比如 Notion、All Trails、Loom、Mixpanel 和 Algolia。今天就访问 hex.tech/lenny 注册，即可获得 Hex 团队版 60 天免费试用。网址是 hex.tech/lenny。"
+    },
+    {
+      "en": "(00:02:59):\nThis episode is brought to you by Whimsical, the iterative product workspace. Whimsical helps product managers build clarity and shared understanding faster with tools designed for solving product challenges. With Whimsical, you can easily explore new concepts using drag and drop wire frame and diagram components, create rich product briefs that show and sell your thinking, and keep your team aligned with one source of truth for all of your build requirements. Whimsical also has a library of easy-to-use templates from product leaders like myself, including a project proposal one pager and a go to market worksheet. Give them a try and see how fast and easy it is to build clarity with whimsical. Sign up at whimsical.com/lenny for 20% off a Whimsical Pro plan. That's whimsical.com/lenny.",
+      "zh": "(00:02:59)：\n本期节目还由 Whimsical 赞助，这是一个支持迭代的产品工作空间。Whimsical 用专为解决产品难题设计的工具，帮助产品经理更快地建立清晰思路和共同理解。用 Whimsical，你可以借助拖拽式的线框图和图表组件轻松探索新概念，撰写内容丰富的产品简报来展示并推销你的想法，还能把所有开发需求集中在一处，作为唯一事实来源让团队保持一致。Whimsical 还有一个易用模板库，来自像我这样的产品负责人，其中包括项目提案一页纸和 go-to-market 工作表。试试看，你会发现用 Whimsical 理清思路有多快、多简单。访问 whimsical.com/lenny 注册，可享 Whimsical Pro 套餐八折优惠。网址是 whimsical.com/lenny。"
+    },
+    {
+      "en": "(00:03:52):\nLogan, thank you so much for being here and welcome to the podcast.",
+      "zh": "(00:03:52)：\nLogan，非常感谢你来做客，欢迎来到这档播客。"
+    },
+    {
+      "en": "Logan Kilpatrick (00:03:55):\nThanks for having me, Lenny. I'm super excited.",
+      "zh": "Logan Kilpatrick (00:03:55)：\n谢谢你邀请我，Lenny。我特别兴奋。"
+    },
+    {
+      "en": "Lenny (00:03:57):\nI want to start with the elephant in the room, which I think the elephant is actually leaving the room because I think this is months ago at this point, but I'm still just really curious. What was it like on the inside of OpenAI during the very dramatic weekend with the board and Sam and all those things? What was it like? And is there a story maybe you could share that maybe people haven't heard about what it was like on the inside, what was going on?",
+      "zh": "Lenny (00:03:57)：\n我想先聊聊那个绕不开的话题——不过我觉得这头\"房间里的大象\"其实已经在往外走了，毕竟到现在已经过去好几个月了，但我还是很好奇。在董事会、Sam 还有那一连串事情发生的那个极其戏剧性的周末，OpenAI 内部是什么感受？当时是什么样子？有没有什么故事可以分享，是外界还没听说过的、关于内部到底发生了什么？"
+    },
+    {
+      "en": "Logan Kilpatrick (00:04:20):\nYeah, it was definitely a very stressful Thanksgiving week. I think in broad context, OpenAI had been pushing for a really long time, since ChatGPT came out, and that was supposed to be one of the first weeks that the whole company had taken time away to actually reset and have a break. So very selfishly, I was super excited to spend time with my family, all that stuff. And then, yeah, Friday afternoon we got the message that all of the changes were happening, and I think it was super shocking because I think, and this is a perspective a lot of folks share, everybody had and continues to have such deep trust in Sam and Greg and our leadership team that it was just very surprising. And we're also a very, as far as company cultures go, very transparent and very open. So when there's problems or there's things going on, we tend to hear about them. And again, it was the first time that a lot of us had heard some of the things that were happening between the board and the leadership team, so very, very surprising.",
+      "zh": "Logan Kilpatrick (00:04:20)：\n是的，那绝对是一个压力山大的感恩节周。放在大背景里看，自从 ChatGPT 发布以来，OpenAI 已经高强度冲刺了很久，而那本该是全公司第一批真正停下来休整、喘口气的假期之一。所以很自私地说，我当时特别期待能陪陪家人之类的。然后，周五下午我们就收到了消息，说所有这些变动正在发生。我觉得这非常令人震惊，因为——我想很多人都有同感——每个人当时乃至现在都对 Sam、Greg 和我们的领导团队有着极深的信任，所以这件事太出乎意料了。而且就公司文化而言，我们是非常透明、非常开放的。所以一旦有问题或者有什么状况，我们通常都会知道。而那是我们很多人第一次听说董事会和领导团队之间正在发生的某些事情，所以真的、真的太意外了。"
+    },
+    {
+      "en": "(00:05:20):\nI think my being someone who's not based in San Francisco, I was, again, very selfishly kind of happy that it happened over the Thanksgiving break because a lot of folks actually had gone home to different places. So it felt like I had a little bit of comfort knowing I wasn't the only one not in San Francisco, because everybody was meeting up in person to do a bunch of stuff and be together during that time. So it was nice to know that there was a few other folks who were sort of out of the loop with me.",
+      "zh": "(00:05:20)：\n作为一个不在旧金山办公的人，我还是有点自私地庆幸这事发生在感恩节假期，因为很多人其实都回老家或去了别的地方。所以知道我不是唯一一个不在旧金山的人，让我心里稍微踏实一点——那段时间大家都在面对面碰头、一起做各种事情、待在一起。知道还有几个人和我一样有点\"状况外\"，感觉还挺欣慰的。"
+    },
+    {
+      "en": "(00:05:51):\nI think the thing that surprised me the most was just how quickly everybody got back to business. I flew to San Francisco the next week after Thanksgiving, which I wasn't planning to do, to deal with the team in person and seeing, literally Monday morning, I was walking into the office being, like expecting, I don't know, something weird to be going on or happening. And really it was like people laser focused and back to work, and I think that speaks to the caliber of our team and everybody who's just so excited about building towards the mission that we're building towards. So I think that was, yeah, that was the most surprising thing of the whole incident. I think a lot of companies would've had the potential to truly be derailed for some non-trivial amount of time by this, and everybody was just right back to it, which I love.",
+      "zh": "(00:05:51)：\n最让我惊讶的，是大家恢复工作状态的速度有多快。感恩节后的那一周我飞去了旧金山，本来没这个计划，是为了当面和团队一起处理事情。周一早上走进办公室时，我心里还预期会看到点什么奇怪的场面或状况。结果大家完全是高度专注、重新投入工作的状态。我觉得这说明了我们团队的素质，每个人都对朝着我们的使命去构建产品充满热情。所以，是的，那是整个事件中最让我意外的地方。我想很多公司都可能因为这种事被真正打乱节奏，而且持续相当长一段时间，但大家立刻就回到了正轨，这一点我特别喜欢。"
+    },
+    {
+      "en": "Lenny (00:06:40):\nI feel like it also maybe brought the team closer together. It feels like it was this kind of traumatic experience that may bring folks together because it was something they all shared. Is there anything along those lines that's like, \"Wow, things are a little different now?\"",
+      "zh": "Lenny (00:06:40)：\n我感觉这件事也许还让团队更紧密了。它像是一次创伤性的经历，反而可能把大家凝聚在一起，因为这是所有人共同经历过的。有没有类似这样的感受——\"哇，现在好像有点不一样了\"？"
+    },
+    {
+      "en": "Logan Kilpatrick (00:06:52):\nOne of my takeaways was I'm actually very grateful that this happened when it happened. I think today the stakes are... They're still relatively high. People have built their businesses on top of OpenAI. We have tons of customers who love ChatGPT, so if something bad happens to us, we definitely impact our customers. But on the world scale, somebody else will build a model if OpenAI disappeared and continue towards this progress of general intelligence. I think fast-forward five or 10 years, if something like this would've happened and we hadn't gone through the hopeful upcoming work transformation and all those changes that are going to happen, I think it would've been a little bit, or potentially much worse, of an outcome. So I'm glad that things happened when the stakes are a little bit lower.",
+      "zh": "Logan Kilpatrick (00:06:52)：\n我的一个体会是，我其实很庆幸这件事发生在那个时间点。今天的利害关系……依然算比较高。有人把生意建立在 OpenAI 之上，我们有大量喜爱 ChatGPT 的客户，所以我们要是出了什么问题，肯定会影响他们。但放到全世界的尺度上看，就算 OpenAI 消失了，也会有别人去构建模型，继续推动通用智能的进展。我想如果把时间快进五年或十年，那时候再发生这样的事，而我们又没有经历那场有望到来的工作形态转型以及随之而来的种种变化，结果可能会更糟一些，甚至糟得多。所以我很庆幸，事情发生在利害关系还相对小的时候。"
+    },
+    {
+      "en": "(00:07:39):\nAnd I totally agree with you. It's like the team has been growing so rapidly over the last year since I joined. It's been crazy to think about how many new folks there are, and I really think that this really brought people together because most folks, historically, many of the folks when I joined, what kind of banded us all together was the launch of ChatGPT, the launch of GPT-4, and for folks who weren't around for some of those launches, it was perhaps step day. For folks who are on for dev day, it was probably this event. So I think we've had these events that have really brought the company together cross-functionally, so hopefully all the future ones will be really exciting things like GPT five, whenever that comes, and stuff like that.",
+      "zh": "(00:07:39):\n我完全同意你的看法。自从我加入以来，过去一年团队扩张得非常快。想想现在有多少新同事，真是不可思议。我真心觉得这件事把大家凝聚在了一起——因为从历史上看，我加入时很多人共同的纽带就是 ChatGPT 的发布、GPT-4 的发布；而对于那些没赶上这些发布节点的人来说，可能就是 DevDay（开发者日）了。对参加了 DevDay 的人来说，大概就是这个活动。所以我们有过这样一些真正把公司跨职能地凝聚在一起的时刻，希望未来所有的这类时刻都是真正令人兴奋的事情，比如 GPT-5，不管它什么时候来，诸如此类。"
+    },
+    {
+      "en": "Lenny (00:08:20):\nAwesome. We're going to talk about GPT-5. Going in a totally different direction, what is the most mind-blowing or surprising thing that you've seen AI do recently?",
+      "zh": "Lenny (00:08:20):\n太好了。我们会聊到 GPT-5 的。换个完全不同的方向：最近你见过的最让你震撼或意外的 AI 表现是什么？"
+    },
+    {
+      "en": "Logan Kilpatrick (00:08:31):\nThe things that are getting me most excited are these new interfaces around AI, like the Rabbit R-1. I don't know if you've seen that, but consumer hardware device, this company called TL Draw. I don't know if you've seen TL Draw.",
+      "zh": "Logan Kilpatrick (00:08:31):\n最让我兴奋的，是围绕 AI 出现的这些新交互界面，比如 Rabbit R1。不知道你有没有见过，那是一款消费级硬件设备。还有一家叫 tldraw 的公司，不知道你了解过 tldraw 没有。"
+    },
+    {
+      "en": "Lenny (00:08:44):\nI think. You sketch something and then it makes it as a website?",
+      "zh": "Lenny (00:08:44):\n好像有点印象。你画个草图，然后它就把它变成一个网站？"
+    },
+    {
+      "en": "Logan Kilpatrick (00:08:48):\nAnd that's only a small piece of what TL Draw is actually working on, but there's all of these new interfaces to interact with AI, and I think I was having a conversation with the TL Draw folks a couple of days ago, really blows my mind to think about how chat is the predominant way that folks are using AI today. And I actually think, and this is my bulk case for the folks at TL Draw, I'm super excited for them to build what they're building, but they're sort of building this infinite canvas experience and you can imagine how, as you're interacting with an AI on a daily basis, you might want to jump over to your infinite canvas, which the AI has filled in all the details and you might see a reference to a file and to a video and all of these different things.",
+      "zh": "Logan Kilpatrick (00:08:48):\n那只是 tldraw 实际在做的事情中很小的一部分。但现在涌现出了各种与 AI 交互的新界面。几天前我还和 tldraw 的人聊过，想到今天人们使用 AI 的主流方式竟然还是聊天，真的让我很震惊。我其实非常看好他们正在做的东西——这也是我对 tldraw 团队的看多理由（bull case），我特别期待他们把这个产品做出来。他们做的是一种\"无限画布\"的体验。你可以想象，当你每天和 AI 打交道时，你可能会想跳到自己的无限画布上，AI 已经把所有细节都填好了，你会看到对某个文件的引用、对某段视频的引用，以及各种各样的东西。"
+    },
+    {
+      "en": "(00:09:30):\nAnd it's such a cool way. It actually makes a lot more sense for us as humans to see stuff in that type of format than, I think, just listing out a bunch of stuff in chat. So I'm really, really excited to see more people. I think 2024 is the year of multimodal AI, but it's also the year that people really push the boundaries of some of these new UX paradigms around AI.",
+      "zh": "(00:09:30):\n这种方式太酷了。对我们人类来说，以这种形式看信息，其实比在聊天里罗列一堆东西要合理得多。所以我真的非常期待看到更多人做这样的尝试。我觉得 2024 年是多模态 AI 之年，但同时也是人们真正去突破这些围绕 AI 的新 UX 范式边界的一年。"
+    },
+    {
+      "en": "Lenny (00:09:53):\nIt's funny. I feel like Chatbots, as a PM for many years, it feels like every brainstorming session we had about new features, it's like, \"Hey, we should have built a Chatbot to solve this problem.\" It's like the perennial like, \"Oh, Chatbot,\" or, \"Someone's going to suggest we do a Chatbot,\" and now they're actually useful and working and everyone's building Chatbots, a lot of them based on OpenAI APIs.",
+      "zh": "Lenny (00:09:53):\n挺有意思的。我做了这么多年产品经理，感觉每次关于新功能的头脑风暴，总有人说：\"嘿，我们应该做个 chatbot 来解决这个问题。\"这是个万年老梗——\"哦，chatbot\"，或者\"总会有人提议我们做个 chatbot\"。而现在它们真的有用、真的能跑了，所有人都在做 chatbot，其中很多是基于 OpenAI 的 API。"
+    },
+    {
+      "en": "(00:10:12):\nThere's not really a question there, but maybe the question, I was going to get to this later, is just when people are thinking about building a product like, say, TL Draw, what should they think about? Where OpenAI is not going to go versus here's what OpenAI is going to do for us. We shouldn't worry about them building a version of TL Draw in the future. What's the way to think about where you won't be disrupted essentially by OpenAI, knowing also they may change their mind?",
+      "zh": "(00:10:12):\n这里面其实没什么问题，不过或许可以问一个我本来打算后面再聊的问题：当人们在考虑做一款产品，比如 tldraw 时，该怎么判断哪些领域是 OpenAI 不会涉足的，哪些又是\"OpenAI 会替我们做好、我们不用担心他们将来做一个 tldraw 版本\"的？换句话说，考虑到 OpenAI 也可能改变主意，创业者该怎么思考才能不被 OpenAI 颠覆？"
+    },
+    {
+      "en": "Logan Kilpatrick (00:10:36):\nThat's a great question. I think we're deeply focused on these very, very general use cases like the general reasoning capabilities, the general coding, the general writing abilities. I think where you start to get into some of these very vertical applications... And I think a great example of this is actually Harvey. I don't know if you've seen Harvey, but it's this legal AI use case where they're building custom models and tools to help lawyers and people at legal firms and stuff like that. And that's a great example of our models are probably never going to be as capable as some of the things that Harvey's doing because our goal and our mission is really to solve this very general use case and then people can do things like fine-tuning and build all their own custom UI and product features on top of that.",
+      "zh": "Logan Kilpatrick (00:10:36):\n这是个很好的问题。我觉得我们高度聚焦在那些非常非常通用的场景上，比如通用推理能力、通用编程能力、通用写作能力。而当你开始进入一些非常垂直的应用领域时……我觉得 Harvey 就是一个很好的例子。不知道你了解过 Harvey 没有，它是一个法律 AI 的应用场景，他们在构建定制模型和工具，帮助律师以及律所里的人等等。这是个很好的例子：我们的模型大概永远不会像 Harvey 做的某些东西那样强大，因为我们的目标和使命真的是解决那个非常通用的场景，然后人们可以在此基础上做微调，构建自己的定制 UI 和产品功能。"
+    },
+    {
+      "en": "(00:11:17):\nI have a lot of empathy and a lot of excitement for people who are building these very general products today. I talk to a lot of developers who are building just general purpose assistants and general purpose agents and stuff like that. I think it's cool and it's a good idea. I think the challenge for them is they are going to end up directly competing against us in those spaces and I think there's enough room for a lot of people to be successful, but to me you shouldn't be surprised when we end up launching some general purpose agent product because, again, we're sort of building that with GPTs today and versus we're not going to launch some of these varied verticalized products. We're not going to launch an AI sales agent. That's just not what we're building towards. And companies who are and have some domain specific knowledge and they're really excited about that problem space, they can go into that and leverage our models and end up continuing to be on the cutting edge without having to do all that R&D effort themselves.",
+      "zh": "(00:11:17):\n对于今天在做这些非常通用的产品的人，我有很多共情，也有很多兴奋。我和很多开发者聊过，他们在做通用助手、通用 Agent 之类的东西。我觉得这很酷，也是个好主意。但他们面临的挑战是，最终会在这些领域和我们直接竞争。我认为这个空间足够大，容得下很多人成功，但对我来说，当我们最终推出某个通用 Agent 产品时，你不应该感到意外——因为今天我们用 GPTs 其实就在做类似的事情。相反，我们不会去做那些五花八门的垂直化产品。我们不会推出一个 AI 销售 Agent，那根本不是我们要构建的方向。而那些正在做这件事、拥有特定领域知识、并且对那个问题空间充满热情的公司，他们可以深入进去，利用我们的模型，持续站在前沿，而不必自己承担全部的研发投入。"
+    },
+    {
+      "en": "Lenny (00:12:16):\nGot it. So the advice I'm hearing is get specific about use cases, and that could be either models that are tuned to be especially useful for a use case like sales or make an interface or experience solving a more specific problem.",
+      "zh": "Lenny (00:12:16):\n明白了。所以我听到的建议是：把使用场景做具体。可以是针对某个场景（比如销售）调优、让它特别好用的模型，也可以是打造解决更具体问题的界面或体验。"
+    },
+    {
+      "en": "Logan Kilpatrick (00:12:30):\nAnd I think if you're going to try and solve this very general, if you're going to try to build the next general assistant to compete with something like ChatGPT, it has to be so radically different. People have to really be like, \"Wow, this is solving these 10 problems that I have with ChatGPT, and therefore I'm going to go and try your new thing.\" Otherwise we're just putting a ton of engineering efforts and research effort into making that an incredible product, and it's just going to be the normal challenges of building companies. It's just hard to compete against something like that.",
+      "zh": "Logan Kilpatrick (00:12:30):\n我觉得如果你打算去解决那个非常通用的问题，如果你想做下一个通用助手来和 ChatGPT 之类的东西竞争，那它必须 radically different（有着根本性的不同）。人们必须真的会觉得：\"哇，这解决了我用 ChatGPT 时的十个痛点，所以我要去试试你这个新东西。\"否则的话，我们可是在投入大量工程和研究精力，把它打磨成一款出色的产品，而你面对的只是创业本身那些常规挑战——要和这样的东西竞争，实在太难了。"
+    },
+    {
+      "en": "Lenny (00:12:59):\nAwesome. Okay, that's great. I was going to get to that later, but I'm glad we touched on that. I imagine that's on the minds of many developers and founders. Kind of along the same lines, there's a lot of talk about how ChatGPT and GPTs and many of the tools you guys offer are going to make a company much more efficient. They don't need as many engineers, data scientists, PMs, things like that, but I think it's also hard for companies to think about what can we actually do to make our company more efficient. I'm curious if there's any examples that you can share of how companies have taken built a, say, a GPT internally to do something so that they don't have to spend engineering hours on it or generally just used OpenAI tooling to make their business internally more efficient?",
+      "zh": "Lenny (00:12:59):\n太好了，这个回答很棒。我本来打算后面再问，很高兴我们提前聊到了。我想这是很多开发者和创始人心里的疑问。沿着类似的思路，现在有很多讨论说 ChatGPT、GPTs 以及你们提供的许多工具会让公司效率大幅提升，不再需要那么多工程师、数据科学家、产品经理等等。但我觉得公司其实也很难想清楚：我们到底能做些什么来让公司更高效？我很好奇，你能不能分享一些例子，讲讲有哪些公司在内部搭了一个 GPT 来做某件事，从而省下工程工时，或者更 broadly 地说，用 OpenAI 的工具让内部业务运转得更高效？"
+    },
+    {
+      "en": "Logan Kilpatrick (00:13:42):\nYeah, that's a great question. I wonder if you can put this in the show notes or something like that, but there's a really great Harvard Business School study about... And I forgot which consulting firm they did it with. Maybe it was like Boston Consulting or something like that, but it might've been one of the other ones. And they talk about the order of magnitude of efficiency gain for those folks who are using AI tools, I think it was chat GPT specifically in those use cases that they were using, comparatively against folks who aren't using AI. I'm really excited, also, just as just more time passes between the release of this technology, for us to get more empirical studies. I feel just for myself, as somebody who's an engineer today, I use ChatGPT and I can ship things way faster than I would be able to.",
+      "zh": "Logan Kilpatrick (00:13:42):\n是的，这是个很好的问题。不知道你能不能把这个放到节目笔记里——哈佛商学院有一项非常棒的研究……我忘了他们是和哪家咨询公司合作做的，可能是波士顿咨询之类的，也可能是另外几家之一。研究讲的是使用 AI 工具的人相比不使用 AI 的人，在效率提升上的数量级差异，我记得在他们研究的那些场景里用的具体就是 ChatGPT。我也很期待，随着这项技术发布之后时间推移，我们能拿到更多实证研究。就我自己而言，作为一个今天还在写代码的工程师，我用 ChatGPT，交付东西的速度比以前快得多。"
+    },
+    {
+      "en": "(00:14:26):\nI don't have any good metrics for myself to put a specific number on it, but I'm guessing people are working on those studies right now. I think engineering is actually one of the highest leverage things that you could be using AI to do today and really unlocking, probably on the order of at least a 50% improvement, especially for some of the lower hanging fruit software engineering tasks. The models are just so capable at doing that work. And it's crazy to think... And I'm guessing, actually, GitHub probably has a bunch of really great studies they publish around copilots and you could use those as an analogy for what people are getting from ChatGPT as well. But those are probably the highest leverage things.",
+      "zh": "(00:14:26)：\n我自己没有什么好的指标能给出一个具体数字，但我猜现在应该有人正在做这类研究。我觉得工程其实是今天用 AI 能做的杠杆最高的事情之一，真正释放出来的效率提升，至少在 50% 这个量级上，尤其是那些比较容易摘到的软件工程任务。模型做这类工作实在太强了。而且想想还挺不可思议的……我猜 GitHub 大概已经发布了一堆围绕 Copilot 的很好的研究，你可以把它们类比过来，看看人们从 ChatGPT 那里得到了什么。但这些大概就是杠杆最高的用法了。"
+    },
+    {
+      "en": "(00:15:07):\nI think now with GPTs, people are able to go in and solve some of these more tactical problems. I think one of the general challenges with ChatGPT is it gives a decent answer for a lot of different use cases, but oftentimes it's not particular enough to the voice of your company or the nuance of the work that you're doing. And I think now with GPTs and people who are using the teams in ChatGPT and Enterprise in ChatGPT, they can actually build those things, incorporate the nuance of their own company, and make solving those tasks much, much more domain specific. So we literally just launched GPTs a couple of months ago, so I don't think there's been any good public success stories, but I'm guessing that success is happening right now at companies, and hopefully we'll hear more about that in the months to come as folks get super excited about sharing those case studies.",
+      "zh": "(00:15:07)：\n我觉得现在有了 GPTs，人们可以进去解决一些更具体的战术性问题。ChatGPT 的一个普遍难题是，它对很多不同的使用场景都能给出还不错的答案，但往往不够贴合你公司的语气，或者你所做工作的细微之处。而现在有了 GPTs，那些在用 ChatGPT Teams 版和 Enterprise 版的人，真的可以把这些东西搭出来，把自己公司的细微差别融进去，让这些任务的解决方案变得非常非常垂直、贴合具体领域。我们其实就是几个月前才刚推出 GPTs，所以我不觉得已经有什么公开的、好的成功案例，但我猜这种成功此刻正在各家公司里发生，希望接下来几个月，随着大家越来越兴奋地分享这些案例，我们能听到更多。"
+    },
+    {
+      "en": "Lenny (00:15:58):\nI'll share an example. So I have this good friend, his name's Dennis Yang, he works at Chime, and he told me about two things that they're doing at Chime that seem to be providing value. One is he built a GPT that helps write ads for Facebook and Google just gives you ideas for ads to run, and so that takes a little load off the marketing team or the growth team. And then he built another GPT that delivers experiment results, kind of like a data scientist, with here's the result of this experiment. And then you could talk to it and ask for like, \"Hey, how much longer do you think we should run this for,\" or, \"What might this imply about our product,\" and things like that. And I think it's really-",
+      "zh": "Lenny (00:15:58)：\n我举个例子。我有个好朋友叫 Dennis Yang，他在 Chime 工作，他跟我讲了他们在 Chime 做的两件事，看起来都挺有价值。一是他做了一个 GPT，帮忙写 Facebook 和 Google 的广告，就是给你一些投放广告的点子，这样就能给市场团队或增长团队减轻一点负担。然后他还做了另一个 GPT，用来输出实验结果，有点像数据科学家，告诉你\"这个实验的结果是这样\"。接着你可以跟它对话，问它比如\"嘿，你觉得我们还应该再跑多久\"，或者\"这可能说明我们的产品有什么问题\"之类的。我觉得这真的——"
+    },
+    {
+      "en": "Logan Kilpatrick (00:15:58):\nI love that.",
+      "zh": "Logan Kilpatrick (00:15:58)：\n我很喜欢这个。"
+    },
+    {
+      "en": "Lenny (00:16:35):\nLike you said. Is there anything else that comes to mind? Just things you've heard people do just like, \"Wow, that was a really smart way of... \" So I get there's engineering, co-piloting type tooling. Is there anything else that comes to mind? Just to give people a little inspiration of like, \"Wow, that's an interesting way I should be thinking about using some of these tools.\"",
+      "zh": "Lenny (00:16:35)：\n就像你说的。还有别的想到的吗？就是你听说别人做的某些事，让你觉得\"哇，这个用法真聪明……\"我知道有工程类的、Copilot 那类工具。还有别的想到的吗？就是给大家一点启发，让人觉得\"哇，这是个有意思的思路，我应该这么去考虑用这些工具\"。"
+    },
+    {
+      "en": "Logan Kilpatrick (00:16:50):\nI've seen some interesting GPTs around the planning use cases, like you want to do OKR planning for your team or something like that. I just actually saw somebody tweet it literally yesterday. I've seen some cool venture capital ones of doing diligence on a deal flow, which is kind of interesting, and getting some different perspectives. I think all of those horizontal use cases where you can bring in a different personality and get perspective on different things I think is really cool. I've personally used a GPT, the private GPT that I use myself that helps with some of the planning stuff for different quarters, and just making sure that I'm being consistent in how I'm framing things like driving back to individual metrics, stuff that, when people do planning, they often miss in our data, and then it's been super helpful for me to have a GPT to force me to think about some of those things.",
+      "zh": "Logan Kilpatrick (00:16:50)：\n我见过一些围绕规划场景的有意思的 GPTs，比如你想给团队做 OKR 规划之类的。其实就在昨天，我还看到有人发推讲这个。我也见过一些很酷的风险投资类的，用来对 deal flow 做尽调，挺有意思的，能获得一些不同的视角。我觉得所有这些横向的使用场景——你能引入一种不同的人格，从不同角度看待不同的事情——都特别酷。我自己就用过一个 GPT，是我私下自用的那种，帮我做一些不同季度的规划工作，确保我在表述 things 的时候保持一致，比如始终回溯到具体的指标——这些是人们做规划时经常在我们的数据里漏掉的东西。有一个 GPT 逼着我去想这些事情，对我帮助特别大。"
+    },
+    {
+      "en": "Lenny (00:17:43):\nWait, can you talk more about this? What does this GPT do for you and what do you feed it?",
+      "zh": "Lenny (00:17:43)：\n等等，你能多讲讲这个吗？这个 GPT 帮你做什么，你会喂给它什么？"
+    },
+    {
+      "en": "Logan Kilpatrick (00:17:48):\nYeah, I forgot what article I saw online, but it was some article that was talking about what are the best ways to set yourself up for success in planning. And I took a bunch of the... I'll see if I can make it public after this and send you a link, but took a bunch of the examples from that and went in and put some of those suggestions into the GPT, and then now when I do any of my planning of I want to build this thing, I put it through and have it generate a timeline, generate all the specifics of what are the metrics and success that I'm looking for, who might be some important cross-functional stakeholders to include in the planning process, all that stuff, and it's been helpful.",
+      "zh": "Logan Kilpatrick (00:17:48)：\n好，我忘了是在网上看到的哪篇文章了，但那篇文章讲的是，怎么做规划才能让自己最容易成功。我从里面拿了一堆……我回头看看能不能把它公开，然后发个链接给你。总之我从里面拿了很多例子，把其中一些建议放进了那个 GPT。现在我做任何规划，比如我想做某个东西，我就把它丢进去，让它生成一个时间线，生成所有细节：我追求的指标和成功标准是什么，规划过程中可能需要拉进来哪些重要的跨职能相关方，诸如此类，确实很有帮助。"
+    },
+    {
+      "en": "Lenny (00:18:25):\nWow, that is very cool. That would be awesome if you made it public. And if you do, we'll link to it and we'll make it the number one most popular GPT in the store.",
+      "zh": "Lenny (00:18:25)：\n哇，这也太酷了。你要是能公开就太棒了。如果你真公开了，我们会放上链接，把它做成商店里排名第一、最受欢迎的 GPT。"
+    },
+    {
+      "en": "Logan Kilpatrick (00:18:35):\nI love it.",
+      "zh": "Logan Kilpatrick (00:18:35)：\n我喜欢这个主意。"
+    },
+    {
+      "en": "Lenny (00:18:35):\nGoing in a slightly different direction, there's this whole genre of prompt engineering. It feels like it's one of these really emerging skills. I actually saw a startup hiring a prompt engineer, one of the startups I've invested in, and I think that's going to blow a lot of people's minds that there's this new job that's emerging. And I know the idea is this won't last forever, that in theory AI will be so smart you don't need to really think about how to be smart about asking it for things you need it to do. But can you just describe this idea of what is prompt engineering, this term that people might be hearing? And then even more interestingly, just what advice do you have for people to get better at writing prompts for, say, ChatGPT or through the API in general?",
+      "zh": "Lenny (00:18:35)：\n换个稍微不同的方向。现在有 prompt engineering（提示词工程）这一整个门类，感觉它是那种真正新兴的技能之一。我其实看到有一家创业公司在招 prompt engineer，是我投过的公司之一。我觉得这会让很多人大开眼界——居然冒出了这么一个新岗位。我知道大家的想法是这不会永远存在，理论上 AI 会聪明到你根本不需要费心琢磨怎么巧妙地向它提需求。但你能不能先解释一下 prompt engineering 这个概念，这个大家可能常听到的词？更有意思的是，你有什么建议，能让人们更擅长写 prompt，比如给 ChatGPT 写，或者通过 API 来用？"
+    },
+    {
+      "en": "Logan Kilpatrick (00:19:13):\nYeah, this is such an interesting space, and I think it's another space where I'm excited for people to do more scientific empirical studies about, because there's so much gut feeling, best practices that maybe aren't actually true in a certain way. I think the reason that prompt engineering exists and comes up at all is because the models are so inclined, because of the way that they're trained, to give you just an answer to the question that you ask. Crap in crap out. If you ask a pretty basic question, you're going to get a pretty basic response. And actually the same thing is true for humans, and you can think of a great example of this. When I go to another human and I ask, \"How's your day going,\" they say, \"It's going pretty good.\"",
+      "zh": "Logan Kilpatrick (00:19:13)：\n嗯，这是个特别有意思的领域，而且我觉得这也是另一个我很期待有人去做更多科学实证研究的领域，因为里面有太多凭直觉的\"最佳实践\"，可能在某种意义上根本不成立。我觉得 prompt engineering 之所以存在、之所以被提出来，是因为模型的训练方式决定了它们倾向于就你问的问题直接给你一个答案。垃圾进，垃圾出。你问一个很基础的问题，就会得到一个很基础的回答。其实对人也是一样的，你可以想到一个很好的例子：我去问另一个人\"你今天过得怎么样\"，他说\"还不错\"。"
+    },
+    {
+      "en": "(00:19:53):\nLiterally, absolutely zero detail, no nuance, not very interesting at all versus, again, if you have some context with a person, if you have a personal relationship with them and I ask you, \"Hey Lenny, how's your day going? How did the last podcast go,\" et cetera, et cetera, you just have a little bit more context and agency to go and answer my question. I think this is prompt engineering.",
+      "zh": "(00:19:53)：\n真的是一点细节都没有，没有任何微妙之处，完全不有趣。反过来，如果你和某个人有一些背景交集，你和他有私人关系，我问你\"嘿 Lenny，你今天过得怎么样？上一期播客录得如何\"等等等等，你就多了那么一点上下文和主动性来回答我的问题。我觉得这就是 prompt engineering。"
+    },
+    {
+      "en": "(00:20:13):\nMy whole position on this is prompt engineering is a very human thing. When we want to get some value out of a human, we do this prompt engineering. We try to effectively communicate with that human in order to get the best output. And the same thing is true of models. And I think it's like, again, because we're using a system that appears to be really smart, we assume that it has all this context, but it's really like imagine a human level intelligence but literally no context. It has no idea what you're going to ask it. It's never met you before. It has no idea who you are, what you do, what your goals are. And it's the reason that you get super generic responses sometimes is because people forget they need to put that context in the model.",
+      "zh": "(00:20:13)：\n我对这件事的整体看法是：prompt engineering 是一件非常\"人\"的事情。当我们想从一个人身上获得某种价值时，我们就是在做 prompt engineering——我们试着有效地和那个人沟通，以便得到最好的输出。模型也是一样。我觉得问题在于，因为我们面对的是一个看起来很聪明的系统，我们就假定它掌握了所有这些上下文，但实际上它更像是：拥有人类水平的智能，却完全没有上下文。它不知道你要问它什么，它从来没见过你，它不知道你是谁、你做什么、你的目标是什么。有时候你之所以得到极其笼统的回答，就是因为人们忘了要把这些上下文放进模型里。"
+    },
+    {
+      "en": "(00:20:57):\nSo I think the thing that is going to help solve this problem, and we already kind of do this in the context of Dali, so when you go to the image generation model that we have, Dali, and you say, \"I want a picture of a turtle,\" what it does is it actually takes that description. It says, \"I want a picture of a turtle,\" and it changes it into this high fidelity, like generate a picture of a turtle with a shell, with a green background and lily pads in the water and all this other. It adds all this fidelity because that's the way that the model is trained. It's trained on examples with super high fidelity. This will happen with text models.",
+      "zh": "(00:20:57)：\n所以我觉得有助于解决这个问题的做法，我们在 DALL·E 上其实已经这么干了。当你去用我们的图像生成模型 DALL·E，说\"我想要一张乌龟的图片\"，它做的事情其实是接过这句描述——\"我想要一张乌龟的图片\"——然后把它改写成高保真的版本，比如：生成一张乌龟的图片，要有龟壳，绿色背景，水面上有睡莲叶，等等等等。它补上了所有这些细节，因为模型就是这么训练的，它是在超高保真的样本上训练出来的。文本模型也会走上同样的路。"
+    },
+    {
+      "en": "(00:21:35):\nYou can imagine a world where you go into ChatGPT and you say, \"Write me a blog post about AI.\" It automatically will go and be like, \"Let me generate a much higher fidelity description of what this person really wants, which is generate me a blog post about AI that talks about the trade-offs between these different techniques and some example use cases and references some of the latest papers,\" and it does all that for you, and then you at the user will hopefully be able to be like, \"Yep, this is kind of what I wanted. Let me edit this. Let me edit this here.\"",
+      "zh": "(00:21:35):\n你可以想象这样一个场景：你打开 ChatGPT，说\"帮我写一篇关于 AI 的博客文章\"。它会自动去想：\"让我先生成一段更精细的描述，搞清楚这个人真正想要什么——他要的是一篇讨论不同技术路线之间取舍、带一些实际用例、并引用最新论文的博客文章。\"它替你把这一切都补全了，然后作为用户，你 hopefully 就能说：\"对，差不多就是我想要的。这里我改一下，那里我再改一下。\""
+    },
+    {
+      "en": "(00:22:02):\nAnd again, the inherent problem is we're lazy as humans. We don't want to type all... We don't really want to type what we mean, and I think AI systems are actually going to help solve some of that problem.",
+      "zh": "(00:22:02):\n再说一次，根本问题在于我们人类很懒。我们不想把所有话都打出来……我们其实并不愿意把自己真正的意思完整写下来，而我认为 AI 系统恰恰能帮着解决这个问题。"
+    },
+    {
+      "en": "Lenny (00:22:12):\nSo until that day, what can people do better when they're prompting, say ChatGPT? And I'll give you an example. Tim Ferris suggested this really good idea that I've been stealing, which is when you're preparing for an interview, you go to chat GPT. And so I did this for you. I was like, \"Hey, I'm interviewing Logan Kilpatrick, he is head of developer relations at OpenAI, on my podcast. Give me 10 questions to ask him in the style of Tyler Cowen,\" who I think is the best interviewer. He is so good at just very pointed original questions. So what advice would you have for me to improve on that prompt to have better results? The questions were fine. They're great. They're interesting enough, but they weren't like, \"Holy, these are incredible.\" So I guess what advice would you give me in that example?",
+      "zh": "Lenny (00:22:12):\n那么在那一天到来之前，人们在给 ChatGPT 之类的模型写提示词时，能做些什么改进？我举个例子。Tim Ferriss 提过一个特别好的点子，我一直在偷师：准备访谈的时候，先去问 ChatGPT。我就为你这么干过。我说：\"嘿，我要在我的播客上采访 Logan Kilpatrick，他是 OpenAI 的开发者关系负责人。请用 Tyler Cowen 的风格给我 10 个可以问他的问题。\"我觉得 Tyler Cowen 是最好的访谈者，他特别擅长提出那种一针见血、别出心裁的问题。那么，你会建议我怎么改进这个提示词，才能拿到更好的结果？那些问题还行，挺好的，也算有意思，但没到\"天哪，这些问题太绝了\"的程度。所以在这个例子里，你会给我什么建议？"
+    },
+    {
+      "en": "Logan Kilpatrick (00:22:57):\nYeah, that's a great example where thinking in context of who it is that you're asking questions about. I'm probably not somebody who has enough information about me on the internet where the model actually has been trained and knows the nuances of my background. I think there's probably much more famous guests where it might be that there's enough context on the internet to answer the questions. You actually have to do some of that work. You need to, say if you're using browse with Bing, for example, you could say, \"Here's a link to Logan's blog and some of the things that he's talked about. Here's a link to his Twitter. Go through some of his tweets, go through some of his blogs and see what his interesting perspectives are that we might want to surface on the blog,\" or something like that.",
+      "zh": "Logan Kilpatrick (00:22:57):\n嗯，这是个很好的例子，关键在于要站在\"你要问的是谁\"这个角度去想。我大概不是那种在网上有足够多公开信息、以至于模型在训练时就见过、了解我背景细节的人。我想有些名气大得多的嘉宾，网上关于他们的上下文足够多，模型是能答好这类问题的。你自己得先做一部分功课。比如说，如果你用的是 Bing 浏览功能，你可以说：\"这是 Logan 博客的链接，还有他谈过的一些内容。这是他 Twitter 的链接。去翻翻他的推文，看看他的博客，找出他有哪些有意思的观点，是我们可能想在节目里挖出来的。\"类似这样。"
+    },
+    {
+      "en": "(00:23:36):\nIt's, again, giving the model enough context to answer the question. I think, again, that prompt actually might work really well for somebody who has it, if you were interviewing Tom Cruise or something like that, somebody who has a lot of information about them on the internet. It probably works a little bit better.",
+      "zh": "(00:23:36):\n说到底，还是给模型足够的上下文来回答问题。我觉得那个提示词对某些人其实会非常好用——比如你采访的是 Tom Cruise 这类网上有大量个人信息的人，效果大概就会好一些。"
+    },
+    {
+      "en": "Lenny (00:23:52):\nSo the advice there is just give more context. It doesn't tell you, \"Hey, I don't actually know that much about Logan, so give me some more information.\" It's just like, \"Here you go. Here's a bunch of good questions.\"",
+      "zh": "Lenny (00:23:52):\n所以这里的建议就是：多给上下文。它不会告诉你\"嘿，我其实不太了解 Logan，你再给我点信息吧\"，而是直接说\"给你，这是一堆不错的问题\"。"
+    },
+    {
+      "en": "Logan Kilpatrick (00:24:00):\nExactly. It wants to. It so deeply wants to answer your question. It doesn't care that it doesn't have enough context. It's the most eager person in the world you could imagine to answer the question, and without that context it's just hard to do, to give anything a value. If we got t-shirts printed, they should say, \"Context is all you need. Context is the only thing that matters.\" It's such an important piece of getting a language model to do anything for you.",
+      "zh": "Logan Kilpatrick (00:24:00):\n没错。它想回答。它极其渴望回答你的问题。它压根不在乎自己有没有足够的上下文。它是你能想象到的、全世界最急于回答你问题的那个人，可没有上下文，它就很难办，很难给出任何有价值的东西。如果我们要印 T 恤，上面就该写：\"Context is all you need（上下文就是你所需要的一切）。上下文是唯一重要的东西。\"这是让语言模型替你做任何事情的关键一环。"
+    },
+    {
+      "en": "Lenny (00:24:26):\nAny other tips? Just as people are sitting there, maybe they have ChatGPT open right now as they're crafting a prompt, is there anything else that you'd say would help them have better results?",
+      "zh": "Lenny (00:24:26):\n还有别的技巧吗？比如大家此刻正坐在那儿，也许 ChatGPT 就开着，正在琢磨怎么写提示词，你还有什么建议能帮他们拿到更好的结果？"
+    },
+    {
+      "en": "Logan Kilpatrick (00:24:37):\nWe actually have a prompt engineering guide, which folks should go and check out. It has some of the examples. It depends on the order of magnitude of how much performance increase you can get. There's a lot of really small silly things, like adding a smiley face, increases the performance of the model. I'm sure folks have seen a lot of these silly examples, but telling the model to take a break and then answer the question, all these kinds of things. And again, if you think about it, it's because the corpus of information that's trained these models is the same things that humans have sent back and forth to each other. So you telling a human, \"When I go take a break and then I come back to work, I'm fresher and I'm able to answer questions better and do work better,\" so very similar things are true for these models. And again, when I see a smiley face at the end of someone's message, I feel empowered that this is going to be a positive interaction and I should be more inclined to give them a great answer and spend more effort on the thing that they asked me for.",
+      "zh": "Logan Kilpatrick (00:24:37):\n我们其实有一份提示词工程指南，建议大家去看看，里面有一些示例。至于能带来多大的性能提升，量级各不相同。有很多看起来很傻的小细节，比如加一个笑脸表情，就能提升模型的表现。我相信大家已经见过不少这类看似荒唐的例子，还有让模型\"先休息一下再回答问题\"之类的做法。原因还是那句话：训练这些模型的语料，就是人类彼此之间来回发送的那些内容。所以当你对一个人说\"我去休息一会儿再回来工作，会更精神，能更好地回答问题、更好地干活\"，对模型来说，非常类似的事情也成立。同样，当我看到别人消息末尾有个笑脸，我会觉得这次交流应该是友好的，我也就更愿意给他一个好答案，更愿意在他拜托我的事情上多花点力气。"
+    },
+    {
+      "en": "Lenny (00:25:34):\nWow, wait. So that's a real thing. If you had a smiley face, it might give you better results.",
+      "zh": "Lenny (00:25:34):\n哇，等等。所以这是真的？加个笑脸，可能就能拿到更好的结果。"
+    },
+    {
+      "en": "Logan Kilpatrick (00:25:39):\nAgain, it's like the challenge with all this stuff is it's very nuanced and it's also it's a small jump in performance. You could imagine on the order of one or 2%, which for a few sentence answer might not even be a discernible difference. Again, if you're generating an entire saga of texts, the smiley face could actually make a material difference for you, but for something small and textual it might not.",
+      "zh": "Logan Kilpatrick (00:25:39):\n还是那句话，这类事情的难点在于它非常微妙，而且性能提升幅度很小。你可以理解为大概 1% 到 2% 的量级，对于只有几句话的回答，这点差别甚至根本看不出来。但如果你要生成的是一整部长篇文本，笑脸就可能带来实质性的差异；而对于短小的文字内容，可能就没什么影响。"
+    },
+    {
+      "en": "Lenny (00:26:03):\nOkay, good tip. Amazing. Okay, we've talked about GPTs I think maybe might be helpful to describe what is this new thing that you guys launched, GPTs, and I'm curious just how it's going. This is a really big change and element of OpenAI now with this idea that you could build your own mini, and I'm almost explaining it, your mini open ChatGPT and then people can... I think you can pay for it. You can charge for your own GPT or is it all free right now?",
+      "zh": "Lenny (00:26:03):\n好，好技巧，太棒了。好，我们聊了 GPTs，我觉得也许有必要介绍一下你们推出的这个新东西 GPTs 到底是什么，我也很好奇它现在进展如何。这是 OpenAI 现在一个非常大的变化和组成部分——你可以搭建自己的迷你版……我这么说算是在解释了——你自己的迷你开放版 ChatGPT，然后别人可以……我记得是可以付费的吧？你可以给自己的 GPT 收费，还是现在全都免费？"
+    },
+    {
+      "en": "Logan Kilpatrick (00:26:29):\nIt's ll free right now. It's all free.",
+      "zh": "Logan Kilpatrick (00:26:29):\n现在全都免费。全部免费。"
+    },
+    {
+      "en": "Lenny (00:26:31):\nOkay. In the future I imagine people will be able to charge. So there's this whole store now. Basically it's the whole app store that you guys have launched. How's it going? What's happening? What surprised you there? What should people know?",
+      "zh": "Lenny (00:26:31):\n好。我想未来应该可以收费。所以现在有了这么一整个商店，基本上就是你们推出的一整个应用商店。进展怎么样？发生了什么？有什么让你意外的？大家应该知道些什么？"
+    },
+    {
+      "en": "Logan Kilpatrick (00:26:42):\nYeah, it's going great, and again, historically the thing that you would have to do, let's say for example, you have a really cool ChatGPT use case, what you would have to do to share it with somebody else is actually go in and start the conversation with the model, prompt it to do the things that you wanted to, and then you would share that link with somebody else before the action has actually happened and be like, here now you can essentially finish this conversation with ChatGPT that I started.",
+      "zh": "Logan Kilpatrick (00:26:42):\n嗯，进展很好。还是回顾一下过去的做法：假设你有一个特别酷的 ChatGPT 用法，你想分享给别人，你得先进去跟模型开一段对话，用提示词让它做你想做的事，然后在动作真正发生之前，把那个链接分享给别人，说：\"喏，现在你可以接着把我起的这段和 ChatGPT 的对话继续下去。\""
+    },
+    {
+      "en": "(00:27:08):\nSo GPT kind of changes this where you take all that important context, you put it into the model to begin with, and then people can go and chat with essentially a custom version of ChatGPT. And the thing that's really interesting is you can upload files, you can give it custom instructions, you can add all these different tools. Like a code interpreter is built in, which allows you to do math. Essentially you have browsing built in, image generation built in. You can also, for more advanced use cases if you're a developer, you can connect it to external APIs so you can connect it to the Notion API or Gmail or all these different things, and have it actually take actions on your behalf.",
+      "zh": "(00:27:08):\nGPTs 改变了这一点：你把所有重要的上下文一开始就放进模型里，然后人们就可以直接和一个定制版的 ChatGPT 聊天。真正有意思的是，你可以上传文件，可以给它自定义指令，可以加上各种工具。比如内置了代码解释器（code interpreter），可以做数学运算；基本上还内置了联网浏览、图像生成。如果你是开发者，还有更进阶的用法：可以把它接到外部 API 上，比如 Notion API、Gmail 等等，让它真正代你去执行操作。"
+    },
+    {
+      "en": "(00:27:44):\nSo there's so many cool things that people are unlocking. And what's been most exciting to me, actually, is the non-developer persona is now empowered to go and solve these really, really, really more challenging problems by giving the model enough context on what that problem is to be able to solve it. Going back to context is all you need, this is very true in the context of GPTs, and if you give it enough context, you can solve much more interesting problems.",
+      "zh": "(00:27:44):\n所以大家正在解锁很多很酷的东西。而最让我兴奋的其实是：非开发者这类人群，现在也有能力去解决那些非常非常棘手的问题了——只要给模型足够的上下文，说清楚问题是什么，它就能解决。回到那句\"上下文就是你所需要的一切\"，这在 GPTs 的场景下尤其成立：只要给足上下文，你就能解决有意思得多的问题。"
+    },
+    {
+      "en": "(00:28:11):\nThere's so many things that I'm excited about with this. I think monetization, when it comes to the store later this quarter, I think is going to be extremely exciting when people can get paid based on who's using their GPT. That's going to be a huge unlock and open a lot of people's eyes to the opportunity here. I also think continuing to push on making more capabilities accessible to GPTs for people who can't code is really exciting. Even for me as someone who is a software engineer, it's not super easy to connect the Notion API or the Gmail API to my GPT, and really I'd love to just be able to one click sign in with Gmail and then all of a sudden it's like my Gmail is accessible, or someone else can sign in with their Gmail and make it accessible. So I think over time all those types of things will come, but today it's really custom prompts is essentially one of the biggest value adds with GPTs.",
+      "zh": "(00:28:11):\n这里面让我兴奋的点太多了。我觉得变现这件事——本季度晚些时候商店上线之后——会非常令人期待，因为人们可以根据谁在用他们的 GPT 来获得收入。这会是一个巨大的解锁，会让很多人看到这里的机会。另外，持续推动把更多能力开放给 GPT、让不会写代码的人也能用上，这件事也很让人兴奋。哪怕对我这样一个软件工程师来说，把 Notion API 或者 Gmail API 接到我的 GPT 上也不算特别容易。我真正想要的是一键用 Gmail 登录，然后突然之间我的 Gmail 就能被访问了；或者别人用他们自己的 Gmail 登录，让他们的邮箱可以被访问。所以我觉得这类东西迟早都会有的，但今天来看，自定义提示词基本上还是 GPT 最大的价值增量之一。"
+    },
+    {
+      "en": "Lenny (00:29:03):\nAwesome. I have it pulled up here on different monitor and Canva has the top GPT currently, and I was trying to play with it as you're chatting just to see. I was going to make a big banner that said, \"It's the context stupid,\" and it doesn't. I'm not doing something right, but I'm not paying that much attention to it because we're talking, but this is very cool. Just maybe a final question there. Is there a GPT that you saw someone built that was like, \"Wow, that's amazing. That's so cool,\" something that surprised you? And I'll share one that was very cool, but is there anything that comes to mind when I ask that?",
+      "zh": "Lenny (00:29:03):\n太棒了。我在另一台显示器上打开了页面，目前排名第一的 GPT 是 Canva。你说话的时候我就顺手试了试，想看看效果。我本来想做一个大横幅，上面写着\"关键是上下文，笨蛋\"（It's the context, stupid），结果没成。应该是我哪里没弄对，不过我也没太专心，毕竟我们在聊天。但这确实很酷。也许最后再问一个问题：有没有哪个别人做的 GPT 让你觉得\"哇，太厉害了，太酷了\"，让你感到意外的？我待会儿也分享一个我觉得很酷的，但我这么一问，你脑子里有没有立刻冒出来的？"
+    },
+    {
+      "en": "Logan Kilpatrick (00:29:33):\nI think my instinct is the Zapier. All of the stuff that Zapier has done with GPTs is the most useful stuff that you could imagine. You can go so far with what... And I don't know how it's packaged for Zapier's GPT right now, but you can actually, as a third party developer, integrate Zapier without knowing how to code into your GPT. So they're pushing a lot of this stuff, and then basically all 5,000 connections that are possible with Zapier today, you can bring into your GPT and essentially enable it to do anything. So I'm incredibly excited for Zapier and for people who are building with them so many things that you can unlock using that platform. So I think that's probably the most exciting thing to me for people who aren't developers.",
+      "zh": "Logan Kilpatrick (00:29:33):\n我的第一反应是 Zapier。Zapier 在 GPT 上做的所有东西，都是你能想象到的最实用的那类。你能走得很远……我不清楚现在 Zapier 的 GPT 具体是怎么打包的，但作为第三方开发者，你确实可以在完全不会写代码的情况下把 Zapier 集成进你的 GPT。所以他们在大力推进这件事，而 Zapier 今天支持的那 5,000 个连接，基本上都能接进你的 GPT，让它几乎无所不能。所以我特别看好 Zapier，也看好那些基于它做东西的人——用这个平台能解锁的东西太多了。对非开发者来说，这大概是我最兴奋的一件事。"
+    },
+    {
+      "en": "Lenny (00:30:20):\nAwesome. Zapier's always in there, getting in there connecting things.",
+      "zh": "Lenny (00:30:20):\n太棒了。Zapier 总是无处不在，到处钻进去把东西连起来。"
+    },
+    {
+      "en": "Logan Kilpatrick (00:30:23):\nYeah, they're great.",
+      "zh": "Logan Kilpatrick (00:30:23):\n是啊，他们很棒。"
+    },
+    {
+      "en": "Lenny (00:30:25):\nSo the one that I had in mind, so I had a buddy of mine, [inaudible 00:30:28], who's the CEO of a company called Runway built this thing called Universal Primer which helps you learn. It's described as, \"Learn everything about anything,\" and basically, I think, it's kind of this Socratic method of helping you learn stuff. So it's like, \"Explain how transformers work in LMs,\" and then it just kind goes through stuff and then asks you questions, I think, and helps you learn new concepts. And I think it's the number two education GPT.",
+      "zh": "Lenny (00:30:25):\n我心里想的那个是这样：我有个朋友，[听不清 00:30:28]，他是一家叫 Runway 的公司的 CEO，做了一个叫 Universal Primer 的东西，帮你学习。它的介绍是\"学会关于任何事的一切\"（Learn everything about anything）。基本上，我觉得它有点像用苏格拉底式的方法帮你学东西。比如你说\"讲讲 Transformer 在语言模型里是怎么工作的\"，它就会一步步讲下去，然后向你提问，帮你掌握新概念。我记得它是教育类 GPT 里的第二名。"
+    },
+    {
+      "en": "Logan Kilpatrick (00:30:53):\nI love that. [inaudible 00:30:53] is incredible, so...",
+      "zh": "Logan Kilpatrick (00:30:53):\n我很喜欢这个。[听不清 00:30:53] 太厉害了，所以……"
+    },
+    {
+      "en": "Lenny (00:30:54):\nYes, it's true. Let me tell you about a product called Arcade. Arcade is an interactive demo platform that enables teams to create polished, on-brand demos in minutes. Telling the story of your product is hard and customers want you to show them your product, not just talk about it or gate it. That's why Product Four teams such as Atlassian, Carta and Retool use Arcade to tell better stories within their homepages, product change logs, emails and documentation.",
+      "zh": "Lenny (00:30:54):\n是的，确实如此。我来给大家介绍一个叫 Arcade 的产品。Arcade 是一个交互式演示平台，能让团队在几分钟内做出精致、符合品牌调性的 demo。讲好产品故事很难，而客户想看的是你把产品展示出来，而不只是嘴上说说，或者把它藏在门槛后面。正因如此，Atlassian、Carta 和 Retool 这样的产品团队都在用 Arcade，在官网首页、产品更新日志、邮件和文档里把故事讲得更好。"
+    },
+    {
+      "en": "(00:31:23):\nBut don't just take my word for it. Quantum Metric, the leading digital analytics platform created an interactive product tour library to drive more prospects. With Arcade, they achieved a 2X higher conversion rate for demos and saw five times more engagement than videos. On top of that, they built the demo 10 times faster than before. Creating a product demo has never been easier. With browser-based recording Arcade is the no-code solution for building personalized demos at scale.",
+      "zh": "(00:31:23):\n别只听我说。领先的数字分析平台 Quantum Metric 就建了一个交互式产品导览库，用来吸引更多潜在客户。用了 Arcade 之后，他们的 demo 转化率提高了 2 倍，互动量是视频的五倍。除此之外，他们做 demo 的速度比过去快了 10 倍。做产品演示从来没有这么简单过。借助基于浏览器的录制，Arcade 是规模化制作个性化 demo 的无代码方案。"
+    },
+    {
+      "en": "(00:31:50):\nArcade offers product customization options, designer approved editing tools and rich insights about how your viewers engage every step of the way. Ready to tell more engaging product stories that drive results? Head to arcade.software/lenny and get 50% off your first three months. That's arcade.software/lenny.",
+      "zh": "(00:31:50):\nArcade 提供产品定制选项、设计师认可的编辑工具，以及关于观众每一步如何互动的丰富洞察。想讲出更吸引人、更能带来结果的产品故事吗？访问 arcade.software/lenny，前三个月享五折优惠。网址是 arcade.software/lenny。"
+    },
+    {
+      "en": "(00:32:11):\nI want to talk about just what it's like to work at OpenAI and how the product team operates and how the company operates. So you worked at... Your two previous companies were Apple and NASA, which are not known for moving fast. And now you're at OpenAI, which is known for moving very fast, maybe too fast for some people's taste, as we saw it with the whole board thing. And so what I'm curious is just what is it that OpenAI does so well that allows them to build and ship so quickly and at such a high bar? Is there a process or a way of working that you've seen that you think other companies should try to move more quickly and ship better stuff?",
+      "zh": "(00:32:11):\n我想聊聊在 OpenAI 工作是什么感觉，产品团队怎么运作，公司整体又是怎么运作的。你之前待过的两家公司是 Apple 和 NASA，它们都不以快著称。而现在你在 OpenAI，一家以极快著称的公司——对某些人的口味来说也许太快了，董事会那场风波就是例子。所以我好奇的是：OpenAI 到底把什么做得特别好，才能这么快、又这么高标准地把东西做出来并发布出去？有没有什么流程或工作方式，是你觉得其他公司也该借鉴，好让自己跑得更快、交付更好的东西？"
+    },
+    {
+      "en": "Logan Kilpatrick (00:32:48):\nYeah, there's so many interesting trade-offs and all of this tension around how quickly companies can move. I think for us, again, if you think about Apple as an example, if you think about NASA as an example, just older institutions, lots of... Over time, the tendency is things slow down. There's additional checks and balances that are put in place, which drags things down a little bit. So we're young and a new company, so we don't have a lot of that institutional legacy barriers that have been put in place.",
+      "zh": "Logan Kilpatrick (00:32:48):\n是的，围绕公司能跑多快，这里有太多有意思的取舍和张力。对我们来说——还是拿 Apple 举例，拿 NASA 举例——这些都是更老的机构，随着时间推移，事情 tends to 慢下来。会有越来越多的制衡机制被加进来，把节奏拖慢一点。而我们还年轻，是一家新公司，所以没有那么多历史遗留下来的制度性障碍。"
+    },
+    {
+      "en": "(00:33:18):\nI think the biggest thing, and there's a good Sam tweet somewhere in the ether about this from, I think, 2022 or something like that, but finding people who are high agency and work with urgency is one of the most... If I was hiring five people today, those are some of the top two characteristics that I would look for in people because you can take on the world if you have people who have high agency and not needing to either get 50 people's different consensus, because you have people who you trust with high agency and they can just go and do the thing, I think, is one of the most... It is the most important thing, I'm pretty sure, if you were to distill it down.",
+      "zh": "(00:33:18):\n我觉得最关键的一点——Sam 大概在 2022 年前后发过一条相关的推文，散落在网络某处——就是找到那些高主动性（high agency）、有紧迫感的人。如果今天要招五个人，这会是我最看重的两个特质。因为有了高主动性的人，你就能去挑战整个世界，而不需要先拿到五十个人的共识：你信任他们，他们直接就去把事情做了。如果要提炼到最本质，我相当确定这就是最重要的那件事。"
+    },
+    {
+      "en": "(00:34:04):\nAnd I see this in folks that I work with. Folks are so high agency. They see a problem and they go and tackle it. They hear something from our customers about a challenge that they're having and they're already pushing on what the solution for them is and not waiting for all the other things to happen that I think traditional companies are stuck behind because they're like, \"Oh, let's check with all these seven different departments to try to get feedback on this.\" People just go and do it and solve the problem. And I love that. It's so fun to be able to be a part of those situations.",
+      "zh": "(00:34:04):\n我在共事的人身上就能看到这一点。大家的主动性都极强，看到问题就直接上手解决。听到客户反馈说遇到了什么难题，他们已经在推进解决方案了，而不是等着其他一堆事情先发生——传统公司往往卡在那儿，说\"哦，我们先找这七个不同部门征求一下意见吧\"。这里的人就是直接去做，把问题解决掉。我很喜欢这一点，能身处这样的环境里非常有意思。"
+    },
+    {
+      "en": "Lenny (00:34:35):\nThat is so cool. I really like these two characteristics because I haven't heard this before. Those are the two, maybe the two most important things you guys look for, high agency, high urgency. To give people a clear sense of what these actually look like when you're hiring, you shared maybe this example of customer service. Someone's hearing a bug and then going to fix it. Is there anything else that can illustrate what that looks like, high agency? And then a similar question on urgency other than just move, move, move, ship, ship, ship.",
+      "zh": "Lenny (00:34:35):\n太酷了。我特别喜欢这两个特质，因为我以前没听过这种说法。这可能是你们招人时最看重的两点：高主动性、高紧迫感。为了让大家清楚这在招聘中具体长什么样——你刚才举了客服的例子，有人听到一个 bug 就直接去修。还有别的例子能说明\"高主动性\"具体是什么样吗？关于紧迫感我也想问同样的问题，除了\"快快快、发发发\"之外。"
+    },
+    {
+      "en": "Logan Kilpatrick (00:35:01):\nI think the assistants API that we released for dev day, we continue to get this feedback from developers that people wanted these higher levels of abstraction on top of our existing APIs, and a bunch of folks on the team just came together and were like, \"Hey, let's put together what the plan would look like to build something like this,\" And then very quickly came together and actually built the actual API that now powers so many people's assistant applications that are out there. And I think that's a great example of it wasn't this top down, oh, someone's sitting there being like, \"Oh, let's do these five things,\" and then like, \"Okay, team, go and do that.\" It's like people really seeing these problems that are coming up and knowing that they can come together as a team and solve these problems really quickly. And I think the assistants API, and there's like 1,001 other examples of teams taking agency and doing this, but I think that's a great one at the top of my head",
+      "zh": "Logan Kilpatrick (00:35:01):\n我想到我们在 DevDay 上发布的 Assistants API。我们不断收到开发者的反馈，说希望在现有 API 之上有更高层的抽象。于是团队里一群人就凑到一起，说\"嘿，我们来把做这个东西的方案理一理\"，然后很快就聚起来，真的把这个 API 做出来了——现在外面很多助手类应用都跑在它上面。我觉得这是个很好的例子：它不是自上而下的，不是某个人坐在那儿说\"哦，我们来做这五件事\"，然后\"好了团队，去执行吧\"。而是大家真切地看到正在冒出来的问题，并且知道自己可以作为一个团队凑到一起，很快把这些问题解决掉。Assistants API 是一个，类似的团队主动出击的例子还有一千零一个，但这是我脑子里第一个蹦出来的。"
+    },
+    {
+      "en": "Lenny (00:35:55):\nThat makes me want to ask. Just how does planning work at OpenAI? So in this example is just like, \"Hey, we think we need to build this. Let's just go and build it.\" I imagine there's still a roadmap and priorities and goals and things that that team had. How does road mapping and prioritization and all of that generally work to allow for something like that?",
+      "zh": "Lenny (00:35:55):\n这让我想问一个问题：OpenAI 的规划到底是怎么做的？就拿刚才这个例子来说，是不是就是\"嘿，我们觉得得做这个东西，那就去做吧\"？我想团队应该还是有路线图、优先级、目标这些东西的。那一般来说，路线图和优先级排序这些工作是怎么运转的，才能容得下这样的做法？"
+    },
+    {
+      "en": "Logan Kilpatrick (00:36:14):\nI think this is one of the more challenging pieces at OpenAI. There's so many. Everyone wants everything from us, and today, especially, in the world of ChatGPT and how large and well-used our API is, people will just come to us and say, \"Hey, we want all of these things.\" I think there's a bunch of core guiding principles that we look at. One, going back to the mission, is this actually going to help us get to AGI? So there's a huge focus on there's this potential shiny reward right in front of us, which is optimize user engagement, or whatever it is. And is that really the thing? Maybe the answer is yes. Maybe that is what is going to help us get to AGI sooner, but looking at it through that lens I think is always the first step of deciding any of these problems.",
+      "zh": "Logan Kilpatrick (00:36:14):\n我觉得这是 OpenAI 比较有挑战的一块。需求太多了，所有人都想从我们这儿要到一切。尤其是今天，在 ChatGPT 这样的体量下，加上我们的 API 用得这么广，人们会直接找上来说：\"嘿，这些功能我们全都要。\"我觉得我们会看几条核心的指导原则。第一条，回到使命本身：这件事真的能帮我们走向 AGI 吗？所以我们非常警惕眼前那种诱人的\"闪亮奖励\"——比如优化用户参与度之类的。那真的是我们该做的事吗？也许答案是肯定的，也许它确实能让我们更快抵达 AGI。但用这个视角去审视，我认为永远是判断任何问题的第一步。"
+    },
+    {
+      "en": "(00:37:03):\nI think, on the developer side, there's also these core tenets of reliability like, \"Hey, it would be awesome if we had additional APIs that did all these cool things like new endpoints, new modalities, new abstractions, but are we giving customers a robust and reliable experience on our API?\" And that's often the first question. And I think there have been times where we've fallen short on that, and there was a bunch of other things that we've been thinking about doing and really bringing the focus and priority back to that reliability piece because, at the end of the day, nobody cares if you have something great if they can't use it robust and reliably.",
+      "zh": "(00:37:03):\n在开发者这一侧，我觉得还有一些核心信条，比如可靠性。\"要是我们能多做一些 API，实现各种酷炫的东西——新的 endpoint、新的模态、新的抽象层——那当然很棒，但我们有没有给客户提供一个稳健、可靠的 API 体验？\"这往往是第一个要问的问题。我觉得我们也有过没做到的时候，当时手上还有一堆别的想做的事情，后来还是把重心和优先级拉回到可靠性上。因为说到底，如果客户没法稳定可靠地用上你的东西，那你做得再好也没人在乎。"
+    },
+    {
+      "en": "(00:37:37):\nSo there's these core tenets. And I think, again, we have very, other than all the principles about how we're making the decision, I think the actual planning process is pretty standard. We come together. There's H1 Q1 goals. We all sprint on those. I think the real interesting thing is how stuff changes over time. You think we're going to do these very high level things and new models, new modalities, whatever it is. And then as time goes on, there's all of this turmoil and change, and it's interesting to have mechanisms to be like, \"Hey, how do we update our understanding of the world and our goals as everything the ground changes underneath of us as is happening in the craziness of the AI space today?\"",
+      "zh": "(00:37:37):\n所以就是这些核心信条。再补充一点，除了这些决策原则之外，我觉得实际的规划流程其实挺常规的。大家凑到一起，定 H1 的目标、Q1 的目标，然后一起冲刺。真正有意思的是事情随时间怎么变化。你原本以为要做的是那些很高层的东西——新模型、新模态，诸如此类。但随着时间推移，会出现各种动荡和变化。所以有一套机制来回答\"当地面在我们脚下不断变动时——就像今天 AI 领域这种疯狂状态——我们该怎么更新自己对世界的理解、更新自己的目标？\"，这就很有意思了。"
+    },
+    {
+      "en": "Lenny (00:38:22):\nIt's interesting that it sounds a lot like most other companies. There's H1 planning. There's Q1 planning. Are there metrics and goals like that that you guys have OKRs or anything like that? Or is it just, Here we're going to launch these products?\"",
+      "zh": "Lenny (00:38:22):\n有意思的是，这听起来跟大多数公司差不多：有 H1 规划，有 Q1 规划。那你们有没有相应的指标和目标，比如 OKR 之类的？还是说就是\"我们要发布这几个产品\"？"
+    },
+    {
+      "en": "Logan Kilpatrick (00:38:33):\nI think it's much higher level. I actually don't think OpenAI is a big OKR company. I don't think teams do OKRs today and I don't have a good understanding of why that's the case, whether or not. I don't even know if OKRs are still the industry. You're probably talking to a lot more folks about who are making those decisions. So I'm curious. Is that something that you're seeing from folks? Is it still common for people to do OKRs?",
+      "zh": "Logan Kilpatrick (00:38:33):\n我觉得要更高层一些。其实我不认为 OpenAI 是一家很看重 OKR 的公司。据我所知现在各个团队并不做 OKR，至于为什么是这样，我也说不太清楚。我甚至不知道 OKR 是不是还是行业主流。你接触的人比我多得多，很多都是做这类决策的人。所以我挺好奇：你现在还经常看到大家用 OKR 吗？这仍然是普遍做法吗？"
+    },
+    {
+      "en": "Lenny (00:38:55):\nYeah, absolutely. Many companies use OKRs, love OKRs. Many companies hate OKRs. I'm not surprised that OpenAI is not an OKR driven company. Along those lines, I don't know how much you can share about all this stuff, but how do you measure success for things that you launch? I know there's this ultimate goal, AGI. Is there some way to track we're getting closer? What else do you guys look at when you launch, say DPT Store or assistants or anything that's like, \"Cool, that was exactly what we're hoping for.\" Is it just adoption?",
+      "zh": "Lenny (00:38:55):\n是的，当然。很多公司用 OKR，也很喜欢 OKR；也有很多公司讨厌 OKR。OpenAI 不是一家 OKR 驱动的公司，这点我并不意外。顺着这个话题——我不知道这些你能透露多少——你们怎么衡量发布的东西是否成功？我知道有个终极目标是 AGI，那有没有什么办法追踪\"我们离它更近了\"？除此之外，当你们发布比如 GPT Store 或者 assistants 这类东西时，还会看什么，才会觉得\"很好，这正是我们期望的结果\"？就是看采用率吗？"
+    },
+    {
+      "en": "Logan Kilpatrick (00:39:20):\nYeah, adoption is a great one. I think there's a bunch of metrics around revenue, number of developers that are building on our platform, all those things. And a lot of these, and I don't want to dive... I'll let Sam or someone else on our leadership team go more into details, but I think a lot of these are actual abstractions towards something else. Even if revenue is a goal, it's like revenue is not actually the goal. Revenue is a proxy for getting more compute, which is then actually what helps us get towards getting more GPUs so that we can train better models and actually get to the goal. So there's all these intermediate layers where even if we say something is the goal, and you hear that in a vacuum and you're like, \"Oh, well OpenAI just wants to make money,\" and it's like, \"Well, really money is the mechanism to get better models so that we can achieve our mission.\" And I think there's a bunch of interesting angles like that as well.",
+      "zh": "Logan Kilpatrick (00:39:20):\n对，采用率是个很好的指标。我觉得还有一堆围绕收入、在我们平台上做开发的开发者数量之类的指标。这些里面有很多……我不想展开太深，具体细节留给 Sam 或者我们领导层的其他人来讲。但我觉得其中很多其实是通往别的东西的中间抽象。即便收入是一个目标，收入本身其实也不是真正的目标。收入是获取更多算力的代理指标，而算力才是真正帮我们拿到更多 GPU、从而训练出更好模型、最终抵达目标的东西。所以中间有这么多层：哪怕我们说某件事是目标，你孤立地听到这句话，可能会想\"哦，OpenAI 就是想赚钱\"，但实际上\"钱只是通往更好模型的手段，好模型才能让我们完成使命\"。我觉得类似这样有意思的角度还有不少。"
+    },
+    {
+      "en": "Lenny (00:40:12):\nI don't know if I've heard of a more ambitious vision for a company, to build artificial general intelligence. I love that. I imagine many companies are like, \"What's our version of that?\" Before we leave this topic, is there anything else that you've seen OpenAI do really well that allows it to move this fast and be this successful? You talked about hiring people with higher agency and high urgency. Is there anything else that's just like, \"Oh wow, that's a really good way of operating?\" I imagine part of it's just hiring incredibly smart people. I think that's probably an unsaid thing, but yeah, anything else?",
+      "zh": "Lenny (00:40:12):\n我不知道自己有没有听过比\"构建通用人工智能\"更有雄心的公司愿景。我很喜欢这一点。我猜很多公司都会想：\"我们那个版本的东西是什么？\"在结束这个话题之前，还有没有别的你观察到 OpenAI 做得特别好、让它能跑这么快、这么成功的地方？你提到了招那些主动性更强、紧迫感更强的人。还有什么让你觉得\"哇，这套运作方式真不错\"的？我猜有一部分就是招极其聪明的人，这大概是不言自明的。除此之外呢？"
+    },
+    {
+      "en": "Logan Kilpatrick (00:40:45):\nI think there's a non-trivial benefit to using Slack, and I think maybe that's controversial and maybe some people don't like Slack, but OpenAI has such a slack heavy culture and it really... The instantaneous real time communication on Slack is so crucial. And I just love being able to tag in different people from different teams and get everybody coalesced. So everybody is always on Slack, so even if you're remote or you're on a different team or in a different office, so much of the company culture is ingrained in Slack, and it allows us to really quickly coordinate where it's actually faster to send someone a Slack message sometimes than it would be to walk over to their desk because they're on Slack and they're going to be using it.",
+      "zh": "Logan Kilpatrick (00:40:45):\n我觉得用 Slack 带来的好处不容小觑。这话可能有争议，也许有些人不喜欢 Slack，但 OpenAI 的文化极度依赖 Slack，而且它真的……Slack 上那种即时、实时的沟通太关键了。我特别喜欢能把不同团队的人 @ 进来，让大家迅速聚到一起。所有人随时都在 Slack 上，所以无论你是远程办公、在别的团队，还是在另一间办公室，公司文化的很大一部分都沉淀在 Slack 里。这让我们能极快地协同——有时候给某人发条 Slack 消息，甚至比走到他工位那儿还快，因为他人就在 Slack 上，而且一定会用。"
+    },
+    {
+      "en": "(00:41:27):\nAnd I saw, if you saw, the recent Sam and Bill Gates interview, but Sam was talking about how Slack is his number one most used app on his phone and, \"I don't even look at the time thing on my phone anymore because I don't want to know how long I'm using Slack,\" but I'm sure the Salesforce people are looking at the numbers and they're like, \"This is exactly what we wanted.\"",
+      "zh": "(00:41:27):\n不知道你看过最近 Sam 和比尔·盖茨的那场访谈没有。Sam 说 Slack 是他手机上使用时长排第一的应用，还说\"我现在都不看手机上的屏幕使用时间了，因为我不想知道自己用了多久 Slack\"。不过我敢肯定 Salesforce 的人正在看这些数据，心里想着：\"这正是我们想要的效果。\""
+    },
+    {
+      "en": "Lenny (00:41:46):\nI also love Slack. I'm a big promoter Slack. I think there's a lot of Slack hate, but such a good product. I've tried so many alternatives and nothing compares. I think what's interesting about Slack for you guys is one of the... You don't know if someone in there is just an AGI, that is not actually a person that's just there working at the company.",
+      "zh": "Lenny (00:41:46):\n我也很喜欢 Slack，我是 Slack 的大力推荐者。我知道有不少人吐槽 Slack，但它真是个好产品。我试过很多替代品，没有一个能比得上。我觉得对你们来说，Slack 有意思的一点是——你根本不知道里面某个人会不会其实就是个 AGI，压根不是真人，只是在那儿\"上班\"而已。"
+    },
+    {
+      "en": "Logan Kilpatrick (00:42:01):\nI know there are real people. There is no AGIs yet. But I think, yeah, even Slack is building a bunch of really cool AI tools, which I'm excited to... And that's why there's so much cool AI progress. And at the end of the day, it's so exciting, from being a consumer of all these new AI products. Google's a great example. I'm so happy that Google is doing really cool AI stuff because I'm a Google Docs customer and I love using Google Docs. I like a bunch of their other products, and it's awesome that people are building such useful things around these models.",
+      "zh": "Logan Kilpatrick (00:42:01):\n我知道里面都是真人，目前还没有 AGI。不过说真的，连 Slack 自己也在做一堆很酷的 AI 工具，我很期待……这也正是为什么会有这么多令人兴奋的 AI 进展。说到底，作为这些新 AI 产品的使用者，这一切太让人兴奋了。Google 就是个很好的例子。我特别高兴 Google 在做很酷的 AI 东西，因为我是 Google Docs 的用户，我很喜欢用 Google Docs，也喜欢他们其他一些产品。看到大家围绕这些模型做出这么有用的东西，真的很棒。"
+    },
+    {
+      "en": "Lenny (00:42:33):\nHow big is the OpenAI team at this point, whatever you can share? Just to give people a sense of the scale.",
+      "zh": "Lenny (00:42:33):\nOpenAI 团队现在有多大规模？能说多少说多少，让大家有个概念就行。"
+    },
+    {
+      "en": "Logan Kilpatrick (00:42:38):\nYeah, I think the last public number was something around like 750 near the end of last year, 780 or something like that near the end of last year. And we're still growing so quickly, so I won't be the messenger to share the specific updated numbers, but the team is growing like crazy and we're also hiring across all of our engineering teams and PM teams, so folks who are interested, would love to hear from folks who are curious about joining.",
+      "zh": "Logan Kilpatrick (00:42:38):\n嗯，我记得最后一次公开的数字大概是去年年底的 750 人左右，或者 780 左右，差不多是去年年底那个时间点。我们还在飞速扩张，所以具体更新的数字就不由我来公布了，但团队确实在疯狂增长。我们所有工程团队和 PM 团队也都在招人，感兴趣的朋友，我们非常欢迎想了解加入机会的人来联系我们。"
+    },
+    {
+      "en": "Lenny (00:43:03):\nMaybe one last question here. So you're growing, maybe getting to 1,000 people, clearly still very innovative and moving incredibly fast. Is there anything you've seen about what OpenAI does well to enable innovation and not slow down new big ideas?",
+      "zh": "Lenny (00:43:03):\n那这里可能最后一个问题。你们在扩张，也许快到 1000 人了，但显然依然很有创新力，跑得飞快。你有没有观察到 OpenAI 在哪些方面做得好，既能促成创新，又不会拖慢那些新的大想法？"
+    },
+    {
+      "en": "Logan Kilpatrick (00:43:19):\nYeah, there's a couple of things, one of which is the actual research team, who seed most of the innovation that happens at OpenAI, is intentionally small. Most of the growth that OpenAI has seen is around our customer facing roles, our engineering roles to provide the infrastructure for ChatGPT and things like that. The research team is, again, intentionally kept small and there's all of this talk. And it's really interesting. I just saw this thread from one of our research folks who was talking about how in a world where you're constrained by the amount of GPU capacity that you have as a researcher, which is the case for open AI researchers, but also researchers everywhere else, each new researcher that you add is actually a net productivity loss for the research group unless that person is up-leveling everyone else in such a profound way that it increases the efficiency.",
+      "zh": "Logan Kilpatrick (00:43:19):\n是的，有几点。其中一点是，真正催生 OpenAI 大部分创新的研究团队，是被刻意保持在小规模的。OpenAI 的人员增长主要发生在面向客户的岗位，以及为 ChatGPT 之类产品提供基础设施的工程岗位上。研究团队则再一次被有意控制得很小。围绕这件事有很多讨论，而且非常有意思。我刚看到我们一位研究同事发的一个帖子，他说：在一个研究者受限于手上 GPU 算力的世界里——OpenAI 的研究者是这样，其他所有地方的研究者也一样——你每新增一名研究员，对整个研究组来说其实是净产出的损失，除非这个人能以某种极其深刻的方式提升其他所有人的水平，从而提高整体效率。"
+    },
+    {
+      "en": "(00:44:12):\nIf you just add somebody who's going to go and tackle some completely different research direction, you now have to share your GPUs with that person and everyone else is now slower on their experiments. So it's a really interesting trade-off that research folks have that I don't think product folks... If I add another engineer to our API team or to some of the ChatGPT teams, you can actually write more code and do more. And that's actually a net beneficial improvement for everybody. And that's always not the case in the case of researchers, which is interesting, in A GPU constrained world, which hopefully we won't always be in.",
+      "zh": "(00:44:12):\n如果你只是加进来一个人，让他去攻一个完全不同的研究方向，那你就得把 GPU 分给他，其他所有人做实验的速度都会变慢。所以研究人员面临的是一个很有意思的权衡，而我觉得产品这边不是这样……如果我给 API 团队或者某些 ChatGPT 团队再加一名工程师，我们确实能写出更多代码、做更多事情，这对所有人都是净收益。但在研究者身上并不总是如此，这挺有意思的——在一个 GPU 受限的世界里。希望我们不会永远处在这种状态。"
+    },
+    {
+      "en": "Lenny (00:44:46):\nI want to zoom out a bit and then there's going to be a couple follow-up questions here. Where are things heading with OpenAI? What's in the near future of what people should expect from the tools that you guys are going to have in launch?",
+      "zh": "Lenny (00:44:46):\n我想把视角拉远一点，然后再追问几个问题。OpenAI 接下来会往哪儿走？在不远的将来，大家可以期待你们推出什么样的工具？"
+    },
+    {
+      "en": "Logan Kilpatrick (00:44:58):\nYeah, new modalities. I think ChatGPT continuing to push all of the different experiences that are going to be possible. Today, ChatGPT is really just text in, text out or, I guess three months ago, it was just text in, text out. We started to change that with now you can do the voice mode and now you can generate images and now you can take pictures. So I think continuing to expand the way in which you interface with AI through ChatGPT is coming.",
+      "zh": "Logan Kilpatrick (00:44:58):\n嗯，新的模态。我觉得 ChatGPT 会不断拓展各种可能的体验形态。今天的 ChatGPT 基本上就是文本进、文本出——或者说，三个月前它还只是文本进、文本出。我们已经开始改变这一点了：现在你可以用语音模式，可以生成图像，也可以拍照上传。所以我认为，通过 ChatGPT 与 AI 交互的方式还会继续扩展。"
+    },
+    {
+      "en": "(00:45:24):\nI think GPTs is our first step towards the agent future. Again, today when you use A GPT, it's really you send a message, you get an answer back almost right away, and that's kind of the end of your interaction. I think as GPTs continue to get more robust, you'll actually be able to say, \"Hey, go and do this thing and just let me know when you're done. I don't need the answer right now. I want you to really spend time and be thoughtful about this.\"",
+      "zh": "(00:45:24):\n我觉得 GPTs 是我们迈向 Agent 未来的第一步。同样地，今天你用一个 GPT，基本上就是发一条消息、几乎立刻拿到一个回答，然后这次交互差不多就结束了。我认为随着 GPTs 变得越来越强大，你将可以对它说：\"嘿，去把这件事做了，做完告诉我就行。我现在不需要答案，我希望你真正花时间、认真琢磨这件事。\""
+    },
+    {
+      "en": "(00:45:48):\nAnd again, if you think back to all these human analogies, that's what we do as humans. I don't expect somebody, when I ask them to do something meaningful for me, to do it right away and give me the answer back right away. So I think pushing more towards those experiences is what is going to unlock so much more value for people.",
+      "zh": "(00:45:48):\n再回到那些人类类比上，我们人本来就是这么做事的。当我请别人帮我做一件有分量的事时，我并不指望他立刻做完、立刻把答案给我。所以我认为，朝着这类体验推进，才会为人们释放出多得多的价值。"
+    },
+    {
+      "en": "(00:46:06):\nAnd I think the last thing is GPTs as this mechanism to get the next few hundred million people into ChatGPT and into AI. So I think if you've had conversations with people who aren't close to the AI space, oftentimes you talk about, even if they've heard of ChatGPT... A lot of people haven't heard of ChatGPT, but if they have, they show up in ChatGPT and they're like, \"I don't really know what I'm supposed to do with this blank slate. I can kind of do anything. It's not super clear how this solves my specific problem.\"",
+      "zh": "(00:46:06):\n最后一点，我觉得 GPTs 是把接下来几亿人带进 ChatGPT、带进 AI 的一个机制。如果你和那些不在 AI 圈子里的人聊过，你会发现，即便他们听说过 ChatGPT……其实很多人根本没听说过 ChatGPT，但就算听说过，他们打开 ChatGPT 之后也会想：\"面对这么一片空白，我真不知道该拿它干什么。好像什么都能做，但它到底怎么解决我的具体问题，一点都不清楚。\""
+    },
+    {
+      "en": "(00:46:35):\nBut I think the cool thing about GPTs is you can package down like, \"Here's this one very specific problem that AI can solve for you and do it really well,\" and I can share that experience with you and now you can go and try that GPT, have it actually solve the problem and be like, \"Wow, it did this thing for me. I should probably spend the time to investigate these five other problems that I have to see if AI can also be a solution to those.\" So I think so many more people are going to come online and start using these tools because very narrow vertical tools are what's going to be a huge unlock for them.",
+      "zh": "(00:46:35):\n但我觉得 GPTs 妙的地方在于，你可以把它打包成：\"这里有一个非常具体的问题，AI 能帮你解决，而且解决得很好。\"我可以把这个体验分享给你，你去试试那个 GPT，让它真的把问题解决了，然后你会想：\"哇，它帮我做成了这件事。我大概该花点时间，把我另外那五个问题也拿出来看看，AI 是不是也能解决。\"所以我认为会有更多人开始上手使用这些工具，因为这种非常窄的垂直工具，才是真正为他们打开局面的东西。"
+    },
+    {
+      "en": "Lenny (00:47:07):\nSo in that last case, a classic horizontal product problem where it does so many things and people don't know what exactly it should do for them. So that makes a ton of sense. Just being a lot more template oriented, use case specific, helping people onboard makes tons of sense. A common problem for so many SaaS products out there. The other ones you mentioned, which was really interesting, basically more interfaces to more easily interact with OpenAI voice. You mentioned audio and things like that. That makes tons of sense. And then this agents piece where the idea is, instead of just it's a chat, it's like, \"Hey, go do this thing for me.\"",
+      "zh": "Lenny (00:47:07):\n你说的最后这种情况，是一个典型的横向产品问题：它能做的事太多，人们反而不知道它到底该为自己做什么。所以这非常说得通。更多地面向模板、面向具体用例，帮用户完成上手，这太合理了。市面上无数 SaaS 产品都有这个通病。你提到的另外几点也很有意思，基本上是提供更多交互界面，让人更容易与 OpenAI 互动，比如语音。你提到了音频之类的，这很合理。然后就是 Agent 这一块，思路是不再只是一场对话，而是\"嘿，去帮我把这件事办了\"。"
+    },
+    {
+      "en": "(00:47:42):\nKind of along those lines, GPT-5, we touched on this a bit. There's a lot of speculation about the much better version. People just have these wild expectations, I think, for where GPT is going. GPT-5 is going to solve all the world's problems. I know you're not going to tell me when it's launching and what it's going to do, but I heard from a friend that there's kind of this tip that when you're building products today, you should build towards a GPT-5 future, not based on limitations of GPT-4 today. So to help people do that, what should people think about that might be better in a world of GPT-5? Is it just faster? It's just smarter? Is there anything else that might be like, \"Oh wow, I should really rethink how I'm approaching my product?\"",
+      "zh": "(00:47:42):\n顺着这个思路聊聊 GPT-5，我们前面稍微提到过。关于这个\"强得多的版本\"有很多猜测。我觉得大家对 GPT 的未来抱着一些天马行空的期待——GPT-5 会解决世界上所有的问题。我知道你不会告诉我它什么时候发布、能做什么，但我从一个朋友那儿听到一种说法：今天做产品，应该朝着 GPT-5 的未来去做，而不是基于今天 GPT-4 的局限。为了帮大家做到这一点，在 GPT-5 的世界里，有哪些方面可能会变得更好？只是更快？只是更聪明？还是有什么别的东西会让人感叹\"哦，我真该重新想想我的产品该怎么做了\"？"
+    },
+    {
+      "en": "Logan Kilpatrick (00:48:22):\nIf folks have looked through the GPT-4 technical report that we released back in March when GPT-4 came out, GPT-4 was the first model that we trained where we could reliably predict the capabilities of that model beforehand based on the amount of computes that we were going to put into it. We did a scientific study to show like, \"Hey, this is what we predicted and here is what the actual outcome was.\" So it'll be, one I think, just as somebody who's interested in technology, but interesting to see does that continue to hold for GPT-5, and hopefully we'll some of that information whenever that model comes out.",
+      "zh": "Logan Kilpatrick (00:48:22):\n如果有人翻过我们在三月 GPT-4 发布时一同放出的 GPT-4 技术报告，就会知道：GPT-4 是我们训练的第一个模型，让我们能在训练之前，根据打算投入的算力，可靠地预测这个模型的能力。我们做了一项科学研究来展示：\"这是我们预测的结果，这是实际的结果。\"所以，作为一个对技术感兴趣的人，我觉得看看这一点在 GPT-5 上是否依然成立会很有意思。希望等那个模型发布时，我们也能公布一部分这类信息。"
+    },
+    {
+      "en": "(00:48:56):\nI also think you can probably draw a few observations. One of them, which is GPT-4 came out. The consensus from the world is, \"Everything is different. All of a sudden everything is different. This changes the world. This changes everything.\" And then slowly but surely, we come back to reality of like, \"This is a really effective tool and it's going to help solve my problems more effectively.\"",
+      "zh": "(00:48:56):\n我还觉得可以从中得出几点观察。其中一点是：GPT-4 刚出来时，全世界的共识是\"一切都不一样了。突然之间一切都变了。这会改变世界，这会改变一切。\"然后慢慢地、但确凿无疑地，我们又回到现实：\"这是一个非常有效的工具，它能帮我更高效地解决问题。\""
+    },
+    {
+      "en": "(00:49:21):\nAnd I think that is the, undoubtedly, the lens in which people should look at all of these model advancements, like GPT-5 is surely going to be extremely useful and solve some whole new echelon of problems. Hopefully it'll be faster. Hopefully It'll be better in all these ways, but fundamentally, the same problems that exists in the world are still going to be the same problems. You now just have a better tool to solve those problems.",
+      "zh": "(00:49:21):\n我认为，这毫无疑问应该是人们看待所有这些模型进步（比如 GPT-5）的视角。GPT-5 肯定会极其有用，会解决一整个全新层级的问题。希望它会更快，希望它在各方面都更好，但从根本上说，世界上存在的那些问题依然是同样的问题，你只是有了一个更好的工具去解决它们。"
+    },
+    {
+      "en": "(00:49:44):\nAnd I think going back to vertical use cases, I think people who are solving very specific use cases are just now going to be able to do that much more effectively. I don't think that's going to... People have these unrealistic expectations that GPT-5 is going to be doing back flips in the background in my bedroom while it also writes all my code for me and talks on the phone with my mom or something like that.",
+      "zh": "(00:49:44):\n再回到垂直用例上，我觉得那些解决非常具体场景的人，接下来只是能把这件事做得高效得多。我不认为会……人们对 GPT-5 有些不切实际的期待，比如它会一边在我卧室里后台翻跟头，一边帮我把所有代码写完，还顺便跟我妈通电话之类的。"
+    },
+    {
+      "en": "(00:50:06):\nI'm like, \"That's not the case.\" It's just going to be this very effective tool, very similar to GPT-4, and it's also going to be become very normal very quickly. And I think that is actually a really interesting piece. If you can plan for the world where people become very used to these tools very quickly, I actually think that's an edge, and assuming that this thing is going to absolutely change everything, and in many ways I think it's actually a downside, is the wrong mental framing to have of these tools as they come out.",
+      "zh": "(00:50:06):\n我会说：\"不是那样的。\"它只会是一个非常有效的工具，和 GPT-4 非常相似，而且它也会很快变得非常平常。我觉得这一点其实特别有意思。如果你能按照\"人们会很快习惯这些工具\"的世界来做规划，我其实认为这是一种优势；而假定这东西会彻底改变一切——在很多方面我觉得这反而是个劣势——在这些工具问世时，那是一种错误的心智框架。"
+    },
+    {
+      "en": "Lenny (00:50:39):\nKind of along these lines, you guys are investing a lot into B2B offerings. I think half the revenue, last I heard, was B2B and then half is B2C. I don't know if that's true, but that's something I heard. What is it that you get if you work with opening AI as a company, as a business? What does it unlock? Is it just called OpenAI Enterprise? What's it called and what do you get as a part of that?",
+      "zh": "Lenny (00:50:39):\n顺着这个话题说，你们在 B2B 上投入了不少。我上次听说，收入里一半来自 B2B，另一半来自 B2C。不知道是不是真的，反正我是这么听说的。作为一家公司、一个企业，跟 OpenAI 合作能得到什么？它解锁了什么能力？是叫 OpenAI Enterprise 吗？具体叫什么，你能从中获得什么？"
+    },
+    {
+      "en": "Logan Kilpatrick (00:51:01):\nYeah, so I think a lot of our B2B customers are using the API to build stuff. So I think that's one angle of it. I think if you're a ChatGPT B2B customer, we sell Teams, which is the ability to get multiple subscriptions of ChatGPT packaged together. We also have an enterprise version of ChatGPT. There's a bunch of enterprise-y things that enterprise companies want, around SSO and stuff like that, related to ChatGPT Enterprise.",
+      "zh": "Logan Kilpatrick (00:51:01):\n是这样，我觉得我们很多 B2B 客户是在用 API 做东西，这是一个角度。如果你是 ChatGPT 的 B2B 客户，我们有 Teams 版，就是把多个 ChatGPT 订阅打包在一起。我们还有 ChatGPT 的企业版。企业客户会想要一堆很\"企业级\"的功能，比如 SSO（单点登录）之类的，这些都包含在 ChatGPT Enterprise 里。"
+    },
+    {
+      "en": "(00:51:25):\nI think the coolest thing is actually being able to share some of these prompt templates and GPTs internally. So again, you can make custom things that work really well for your company with all of the information that's relevant to solving problems at your company and share those internally. And to me, that's like you want to be able to collaborate with your teammates on the cool things you create using AI. So that's a huge unlock for companies. I think that those are the two biggest value adds. There's higher limits and stuff like that on some of those models, but I think being able to share your very domain specific applications is the most useful thing.",
+      "zh": "(00:51:25):\n我觉得最酷的其实是能在公司内部共享这些 prompt 模板和 GPTs。也就是说，你可以把解决公司问题所需的全部相关信息喂进去，做出特别适合你们公司的定制工具，然后在内部共享。在我看来，你会希望能和同事一起协作，共同打磨你用 AI 做出来的好东西。这对企业来说是个巨大的能力释放。我觉得这是两个最大的价值点。某些模型还有更高的用量上限之类的好处，但我认为能分享你那些高度垂直、领域专属的应用，才是最有用的。"
+    },
+    {
+      "en": "Lenny (00:52:00):\nI think if you're a company listening and you think a lot of employees are using ChatGPT, basically the simplest thing you could do is just roll it up into a business account with single sign-on and that probably saves you money and makes it easier to coordinate and administer.",
+      "zh": "Lenny (00:52:00):\n我觉得如果你是一家公司，正在听这期节目，而且发现很多员工都在用 ChatGPT，那最简单的做法就是把这些订阅统一收拢到一个带单点登录的企业账号里，这样大概率还能省钱，协调和管理也更方便。"
+    },
+    {
+      "en": "Logan Kilpatrick (00:52:14):\nYeah, there's also a bunch of security stuff too, like if you want to control. You don't want people to use certain GPTs from the GPT store because you're worried about security or privacy and stuff like that. You don't want your private data going in places. It makes a lot of sense to sign up for that so that you have a little bit more control over what's happening.",
+      "zh": "Logan Kilpatrick (00:52:14):\n对，还有一堆安全方面的考虑，比如你想做管控。你不希望员工去用 GPT Store 里的某些 GPTs，因为你担心安全、隐私之类的问题，不希望自己的私有数据流到不该去的地方。所以开通企业版就很合理，你能对发生的事情有更多掌控。"
+    },
+    {
+      "en": "Lenny (00:52:29):\nOkay, got it. There's a launch happening tomorrow, I think, after we're recording this. Can you talk about what is new, what's coming out? I think this is going to come out a couple weeks after recording, but just what should people know that's new that's coming out from OpenAI tomorrow in our world?",
+      "zh": "Lenny (00:52:29):\n好，明白了。我们录完这期之后，明天好像就有一场发布。能聊聊有什么新东西、要发布什么吗？我想这期节目会在录制后几周才上线，但大家应该知道明天 OpenAI 会推出哪些新东西？"
+    },
+    {
+      "en": "Logan Kilpatrick (00:52:45):\nYeah, updated, so there's a few different things. A couple of quick ones are updated GPT-4 Turbo model, updated the preview model that we released that dev day. There's an updated version of that. It fixes this, if folks have seen online people talking about this sort of laziness phenomenon in the model. We improve on that and it fixes a lot of the cases where that was the case. So hopefully the model will be a little bit less lazy. The big thing is the third generation embeddings model. So we were talking off-camera before recording about all of the cool use cases for embedding. So if folks have used embeddings before, it's essentially the technology that powers many of these question and answering with your own documentation or your own corpus of knowledge. And like you were saying, you actually have a website where people can ask questions about recordings of the podcast.",
+      "zh": "Logan Kilpatrick (00:52:45):\n好，有几件不同的事。先说两个快的：一个是更新版的 GPT-4 Turbo 模型，也就是我们在 DevDay 上发布的那个 preview 模型的升级版。它修复了一个问题——如果大家在网上看到有人讨论模型\"变懒\"的现象，我们做了改进，修掉了大量出现这种情况的场景。所以希望模型能没那么懒。重头戏是第三代 embeddings 模型。我们录制前在镜头外还聊到 embedding 的各种酷炫用法。如果有人用过 embeddings，它本质上就是支撑\"用你自己的文档、你自己的知识库来做问答\"这类应用的技术。就像你说的，你其实有个网站，大家可以针对播客的录音内容提问。"
+    },
+    {
+      "en": "Lenny (00:53:34):\nLennybot.com. Check it out.",
+      "zh": "Lenny (00:53:34):\nLennybot.com，欢迎去看看。"
+    },
+    {
+      "en": "Logan Kilpatrick (00:53:35):\nYeah, lennybot.com. And my assumption was that lennybot.com is actually powered by embedding. So you take all of the corpus of knowledge. You take all the recordings, your blog post. You embed them, and then when people ask questions, you can actually go in and see the similarity between the question and the corpus of knowledge and then provide an answer to somebody's question and reference an empirical fact, something that's true from your knowledge base. And this is super useful and people are doing a ton of this. It's like trying to ground these models in reality, in what they know to be true. We know all the things from your podcast to be at least something that you've said before and to be true in that sense, and we can bring them into the answer that the model is actually generating in response to a question. So that'll be super cool.",
+      "zh": "Logan Kilpatrick (00:53:35):\n对，lennybot.com。我猜 lennybot.com 背后就是靠 embedding 驱动的。你把整个知识库——所有录音、你的博客文章——都拿来做 embedding，然后当有人提问时，你就能计算这个问题和知识库之间的相似度，进而给出答案，并引用一条实证事实，也就是你知识库里确实成立的内容。这非常有用，很多人在做这件事。本质上就是让这些模型锚定在现实里、锚定在已知为真的信息上。你播客里的所有内容，至少都是你亲口说过的，在这个意义上是真实的，我们可以把它们带进模型针对问题生成的回答里。所以这会非常酷。"
+    },
+    {
+      "en": "(00:54:20):\nAnd these new V3 embeddings models, again, state-of-the-art performance, the cool thing is actually the non-English performance has increased super significantly. I think historically, people really were only using embeddings for... It only worked really well for English, and I think now you can use it across so many new languages because it's just so much more performant across those languages and it's five times cheaper as well, which is wonderful. There's no better feeling than making things cheaper for people. I love it. I think now it's like you can embed, I'm pretty sure, it was like 62,000 pages of text for $1, which is very, very cheap. So lots of really cool things that you can do with embeddings and exciting to see people invent more stuff.",
+      "zh": "(00:54:20):\n这次新的 V3 embeddings 模型，性能依然是业界最优，而更酷的一点是，非英语的表现提升非常明显。我觉得过去大家基本上只用 embeddings 处理英文，因为它只有在英文上效果才够好。而现在你可以用在很多新语言上，因为它在这些语言上的表现强了太多。同时价格还便宜了五倍，这太棒了。没有什么比让用户花更少的钱更爽的事了，我很喜欢。我记得现在大概是 1 美元就能 embed 六万两千页文本，非常非常便宜。所以 embeddings 能玩出很多很酷的东西，也很期待看到大家发明更多玩法。"
+    },
+    {
+      "en": "Lenny (00:55:07):\nWhat a deal. Final question before we get to a very exciting lightning round. Say you're a product manager at a big company, or even a founder, what do you think are the biggest opportunities for them to leverage the tech that you guys are building, GPT-4, all the other APIs? How should people be thinking about, \"Here's how we should really think about leveraging this power in our existing product,\" or new product, whichever direction you want to go.",
+      "zh": "Lenny (00:55:07):\n真是划算。在进入激动人心的快问快答环节之前，最后一个问题。假设你是一家大公司的产品经理，或者是一位创业者，你觉得他们利用你们正在构建的技术——GPT-4、还有其他各种 API——最大的机会在哪里？大家该怎么思考\"我们应该如何在现有产品里真正用好这股力量\"，或者新产品也行，你想聊哪个方向都可以。"
+    },
+    {
+      "en": "Logan Kilpatrick (00:55:34):\nYeah, I think going back to this theme of new experiences is really exciting to me. I think consumers are just going to be... You are going to have an edge on other people if you're providing AI that's not accessible in a Chatbot. People are using a ton of chat and it's a really valuable service area. It's clearly valuable because people are using it. But I think products that move beyond this chat interface really are going to have such an advantage. And also, thinking about how to take your use case to the next level. I've tried a ton of chat examples that are very, very basic and providing a little bit of value to me, but I'm like, \"Really this should go much further and actually build your core experience from the ground up.\"",
+      "zh": "Logan Kilpatrick (00:55:34):\n我觉得回到\"全新体验\"这个主题，是最让我兴奋的。我认为消费者会……如果你提供的 AI 能力不是只能通过聊天机器人访问，你就相对别人有了优势。人们确实在大量使用聊天形式，这是个很有价值的服务形态，价值显而易见，因为大家都在用。但我认为，那些超越聊天界面的产品，真的会拥有巨大优势。另外还要想清楚，怎么把你的使用场景做到下一个层次。我试过大量非常非常基础的聊天类案例，它们给了我一点价值，但我心里想的是：\"这真的应该走得更远，应该从头开始围绕它重建你的核心体验。\""
+    },
+    {
+      "en": "(00:56:20):\nI've used this product that allows you to essentially manage or view the conversations that are happening online around certain topics and stuff like that. So I can go and look online. What are people saying about GPT-4? And what I just said out loud, \"What are people saying about GPT-4,\" is the actual question that I have. And in a normal product experience today, I have to go into a bunch of dashboards and change a bunch of filters and stuff like that. And what I really want is just ask my question. What are people doing? What are people saying about GPT-4? Get an answer to that question in a very data grounded way.",
+      "zh": "(00:56:20):\n我用过一个产品，可以管理或查看网上围绕某些话题正在发生的讨论。比如我可以上网看看，大家在怎么评价 GPT-4？而我刚刚大声说出来的那句\"大家在怎么评价 GPT-4\"，就是我真正想问的问题。但在今天典型的产品体验里，我得进一堆仪表盘，改一堆筛选条件等等。而我真正想要的，就是直接问出我的问题：大家在做什么？大家在怎么评价 GPT-4？然后得到一个有扎实数据支撑的答案。"
+    },
+    {
+      "en": "(00:56:55):\nAnd I've seen people solve part of this problem where, oh, they'll be like, \"Oh, well here's a few examples of what people are saying and, well, that's not really what I want. I want this summary of what's happening.\" And I think it just takes a little bit more engineering effort to make that happen. But I think it's like that is the magical unlock of like, \"Wow, this is an incredible product that I'm going to continue to use,\" instead of like, \"Yeah, this is kind of useful, but I really want more.\"",
+      "zh": "(00:56:55):\n我见过有人解决了这个问题的一部分，他们会说：\"喏，这里是几条大家的原话示例。\"但那并不是我想要的，我要的是对当下情况的总结。我觉得要做到这一步，只需要再多一点工程投入。但这恰恰就是那个神奇的临界点——从\"嗯，还挺有用，但我真希望它能更多\"，变成\"哇，这是个了不起的产品，我会一直用下去\"。"
+    },
+    {
+      "en": "Lenny (00:57:21):\nAwesome. I'll give a shout-out to a product. I'm not an investor, but I know the founder, called visualelectric.com, which I think is doing exactly this. It's basically a tool specifically built for creatives, I think specifically graphic design, to help them create imagery. So there's like Dali, obviously, but this takes it to a whole new level where it's kind of this canvas, infinite canvas, that you could just generate images, edit, tweak them, and continue to rate until you have the thing that you need. Visualelectric.com.",
+      "zh": "Lenny (00:57:21):\n太棒了。我想推荐一个产品，我不是投资人，但我认识创始人，叫 visualelectric.com，我觉得它做的正是这件事。它基本上是专为创意人群打造的工具，我想主要是平面设计，帮他们生成图像。市面上当然有 DALL·E，但这个把它带到了全新的层次：它有点像一块无限画布，你可以在上面生成图像、编辑、微调，不断迭代，直到得到你想要的东西。Visualelectric.com。"
+    },
+    {
+      "en": "Logan Kilpatrick (00:57:48):\nI'm going to try that out. Is it similar to Canva?",
+      "zh": "Logan Kilpatrick (00:57:48):\n我得去试试。它跟 Canva 类似吗？"
+    },
+    {
+      "en": "Lenny (00:57:50):\nIt's even more niche, I think, for more sophisticated graphic design, I think, is the use case. But I'm not a designer, so I'm not the target customer. But I will say my wife is a graphic designer. She had never used AI tools. I showed her this and she got hooked on it. She paid for it without even telling me that she was going to become a paid customer, and she created imagery of our dog and all this art. And now it's like on our TV. The art she created is now sitting... It's like we have a frame TV, and that's the image on our TV. So anyway...",
+      "zh": "Lenny (00:57:50):\n我觉得它更小众一些，面向的是更专业的平面设计场景。不过我不是设计师，所以不是它的目标用户。但我得说，我太太是平面设计师，她以前从没用过 AI 工具。我把这个给她看，她一下就迷上了。她都没跟我说要付费，就自己掏钱成了付费用户，然后用它给我们家的狗做了一堆图像和各种艺术作品。现在那些画就挂在我们电视上——我们家有一台画框电视，她做的图就成了电视上显示的画面。总之……"
+    },
+    {
+      "en": "Logan Kilpatrick (00:58:21):\nI love that. What was it called again?",
+      "zh": "Logan Kilpatrick (00:58:21):\n太棒了。它叫什么来着？"
+    },
+    {
+      "en": "Lenny (00:58:23):\nVisualelectric.com. Anyway, anything else you wanted to touch on or share before we get to a very exciting lightning round?",
+      "zh": "Lenny (00:58:23):\nVisualelectric.com。好了，在进入非常精彩的快问快答环节之前，你还有什么想聊的或者想分享的吗？"
+    },
+    {
+      "en": "Logan Kilpatrick (00:58:31):\nI've made this statement a few times online and other places, but for people who have cool ideas that they should build with AI, this is the moment. There are so many cool things that need to be built for the world using AI. And again, if I or other folks on the team at OpenAI can be helpful in getting you over the hump of starting that journey of building something really cool, please reach out. The world needs more cool solutions using these tools, and would love to hear about the awesome stuff that people are building.",
+      "zh": "Logan Kilpatrick (00:58:31):\n这句话我在网上和别的场合说过好几次了：如果你有很酷的想法，应该用 AI 把它做出来，现在正是时候。有太多很酷的东西等着人们用 AI 去为这个世界构建。还是那句话，如果我或者 OpenAI 团队里的其他人能帮你跨过起步阶段的那道坎，让你开始做出真正很酷的东西，请一定联系我。这个世界需要更多用这些工具做出来的酷炫解决方案，我也很想听听大家正在做的那些了不起的东西。"
+    },
+    {
+      "en": "Lenny (00:59:01):\nI would've asked you this at the end, but how would people reach out? What's the best way to actually do that?",
+      "zh": "Lenny (00:59:01):\n这个问题我本来打算最后再问的，不过既然说到了——大家该怎么联系你？最方便的方式是什么？"
+    },
+    {
+      "en": "Logan Kilpatrick (00:59:06):\nTwitter, LinkedIn. My email should be findable somewhere. I don't want to say it and then get slammed with a bunch of email. You should be able to sign my email, if you need it, online somewhere. But yeah, Twitter and LinkedIn is usually the easiest place.",
+      "zh": "Logan Kilpatrick (00:59:06):\nTwitter、LinkedIn。我的邮箱应该在某个地方能找到。我不想直接说出来，然后被一堆邮件淹没。如果需要的话，你应该能在网上找到我的邮箱。不过是的，Twitter 和 LinkedIn 通常是最方便的渠道。"
+    },
+    {
+      "en": "Lenny (00:59:18):\nAnd how do they find you on Twitter?",
+      "zh": "Lenny (00:59:18):\n那在 Twitter 上怎么找到你？"
+    },
+    {
+      "en": "Logan Kilpatrick (00:59:21):\nIt's just Logan Kilpatrick, or I think my name shows up as Logan.GPT or-",
+      "zh": "Logan Kilpatrick (00:59:21):\n就是 Logan Kilpatrick，或者我记得我显示的名字是 Logan.GPT，或者——"
+    },
+    {
+      "en": "Lenny (00:59:21):\nLogan.GPT?",
+      "zh": "Lenny (00:59:21):\nLogan.GPT？"
+    },
+    {
+      "en": "Logan Kilpatrick (00:59:26):\nOr official Logan K.",
+      "zh": "Logan Kilpatrick (00:59:26):\n或者是 official Logan K。"
+    },
+    {
+      "en": "Lenny (00:59:28):\nYeah. Awesome. Okay. And we'll link into it in the show notes. Amazing. Well Logan, with that, we've reached a very exciting lightning round. Are you ready?",
+      "zh": "Lenny (00:59:28):\n好，太好了。我们会在节目笔记里放上链接。很棒。那么 Logan，说到这里，我们就进入非常精彩的快问快答环节了。准备好了吗？"
+    },
+    {
+      "en": "Logan Kilpatrick (00:59:34):\nI'm ready.",
+      "zh": "Logan Kilpatrick (00:59:34):\n准备好了。"
+    },
+    {
+      "en": "Lenny (00:59:35):\nFirst question, what are two or three books that you've recommended most to other people?",
+      "zh": "Lenny (00:59:35):\n第一个问题，你最常推荐给别人的两三本书是什么？"
+    },
+    {
+      "en": "Logan Kilpatrick (00:59:39):\nI think the first one is one that I read a long time ago and came back to recently, is the One Room Schoolhouse by Sal Khan. Incredible. Yeah, I don't want... It's the lightning round so I won't say too much, but incredible story and AI is what is going to enable Sal Khan's vision of a teacher per student to actually happen. So I'm really excited about that. And the other one is, that I always come back to, is Why We Sleep. Sleep science are so cool. If you don't care about your sleep, it's one of the biggest up-levels that you can do for yourself.",
+      "zh": "Logan Kilpatrick (00:59:39):\n第一本是我很久以前读过、最近又重读的，Sal Khan 写的《The One Room Schoolhouse》（《一间教室的学校》）。非常了不起。这是快问快答，我就不多说了，但故事真的很棒，而 AI 正是能让 Sal Khan 那个\"每个学生都有一位老师\"的愿景真正落地的东西。所以我对此特别兴奋。另一本我总会回头翻的是《Why We Sleep》（《我们为什么要睡觉》）。睡眠科学太有意思了。如果你平时不太在意自己的睡眠，改善它是你能为自己做的最大提升之一。"
+    },
+    {
+      "en": "Lenny (01:00:14):\nWhat is a favorite recent movie or TV show that you really enjoyed?",
+      "zh": "Lenny (01:00:14):\n最近有没有哪部电影或剧集是你特别喜欢、看得很享受的？"
+    },
+    {
+      "en": "Logan Kilpatrick (01:00:18):\nI'm a sucker for a good inspirational human story. So I watched, with my family recently over the holidays, this Gran Turismo movie, and it's a story about someone who, a kid from London, who grew up doing SIM racing, which is a virtual race car, and did this competition, ended up becoming a real professional race car driver through some competition. And it's just really cool to see someone go from driving a virtual car to driving a real car and competing in the 24-hour Le Mans and all that stuff.",
+      "zh": "Logan Kilpatrick (01:00:18):\n我特别吃那种励志的人物故事。假期里我和家人一起看了《Gran Turismo》（《GT赛车：极速狂飙》），讲的是一个伦敦的孩子，从小玩模拟赛车——也就是虚拟赛车——后来参加了一个比赛，最终通过某个赛事成了真正的职业赛车手。看一个人从开虚拟赛车到开真车，还去参加勒芒 24 小时耐力赛之类的比赛，真的很酷。"
+    },
+    {
+      "en": "Lenny (01:00:50):\nI used to play that game and it was a lot of fun, but I don't think I have any clue how to drive a real car, race car. So that's inspiring. Do you have a favorite interview question that you'd like to ask candidates that you're interviewing?",
+      "zh": "Lenny (01:00:50):\n我以前也玩那个游戏，特别好玩，但我估计自己完全不知道怎么开真正的赛车。所以这确实挺励志的。面试候选人的时候，你有没有什么最喜欢问的问题？"
+    },
+    {
+      "en": "Logan Kilpatrick (01:01:03):\nYeah, I'm always curious to hear what people's... The thing that they so strongly believe that people disagree with them on.",
+      "zh": "Logan Kilpatrick (01:01:03):\n有，我总是很好奇人们……那件他们坚信不疑、但别人并不认同的事是什么。"
+    },
+    {
+      "en": "Lenny (01:01:12):\nWhat do you look for in an answer that seems like, Wow, that's a really good signal?\"",
+      "zh": "Lenny (01:01:12):\n什么样的回答会让你觉得\"哇，这是个很好的信号\"？"
+    },
+    {
+      "en": "Logan Kilpatrick (01:01:17):\nOftentimes, it's just an entertaining question to ask in some sense, but it's also... It's interesting to see what somebody's deeply held strong belief is, I think. And not to judge whether or not I believe in that, but just curious to see why people feel that way.",
+      "zh": "Logan Kilpatrick (01:01:17):\n很多时候，这在某种意义上就是个有意思的问题，但同时……我觉得看看一个人内心深处坚定的信念是什么，是件很有趣的事。倒不是要评判我自己认不认同，只是好奇人们为什么会那样想。"
+    },
+    {
+      "en": "Lenny (01:01:35):\nWhat is a favorite product that you've recently discovered that you really like?",
+      "zh": "Lenny (01:01:35):\n最近有没有发现什么特别喜欢的产品？"
+    },
+    {
+      "en": "Logan Kilpatrick (01:01:38):\nOn the narrative of sleep, I have this really nice sleep mask from this company called... Not being paid. I just say this, but it's called Manta Sleep or something like that. It's a weighted sleep mask and it feels incredible when I... I don't know. Maybe I just have a heavy head or something like that, but it feels good to wear a weighted sleep mask at night. I really appreciate it.",
+      "zh": "Logan Kilpatrick (01:01:38):\n接着睡眠这个话题说，我有一个特别好用的眼罩，是一家叫……没人给我钱啊，我就是单纯推荐，叫 Manta Sleep 之类的。它是个加重眼罩，戴上的感觉特别好。我也不知道，可能是我脑袋比较重吧，但晚上戴一个有分量的眼罩真的很舒服。我特别喜欢。"
+    },
+    {
+      "en": "Lenny (01:02:01):\nI have a competing sleep mask that I highly recommend. I'm trying to find it. I've emailed people about it a couple of times in my newsletter for gift guides.",
+      "zh": "Lenny (01:02:01):\n我有一款竞品眼罩，也非常推荐。我正想找出来。我在 newsletter 的礼物指南里给大家推荐过好几次。"
+    },
+    {
+      "en": "Logan Kilpatrick (01:02:09):\nYeah.",
+      "zh": "Logan Kilpatrick (01:02:09):\n嗯。"
+    },
+    {
+      "en": "Lenny (01:02:09):\nOkay. My favorite is called the Waoaw Sleep Mask, W-A-O-A-",
+      "zh": "Lenny (01:02:09):\n好，我最喜欢的那款叫 Waoaw 眼罩，W-A-O-A-"
+    },
+    {
+      "en": "Logan Kilpatrick (01:02:15):\nWhat do you like about it?",
+      "zh": "Logan Kilpatrick (01:02:15):\n你喜欢它哪一点？"
+    },
+    {
+      "en": "Lenny (01:02:16):\nW-A-O-A-W. I'll link to it in the show notes. It makes a lot of room. It's very large and there's space for your eyes, so your eyelashes and whatever eyes aren't pressed on, and it just fits really nicely around the head. And my wife, we both wear eye masks at night. It just, speaking of sleep, really helps us sleep. [inaudible 01:02:37] It doesn't have the weight-ness piece, so it might be worth trying, but everyone I've recommended this to is like, \"That changed my life. Thank you for helping me sleep better.\" And so we'll link to [inaudible 01:02:51].",
+      "zh": "Lenny (01:02:16):\nW-A-O-A-W。我会在节目笔记里放链接。它内部空间很大，眼睛那块留了空腔，睫毛什么的不会被压到，而且贴合头部的感觉特别好。我和我太太晚上都戴眼罩。说到睡眠，它真的帮我们睡得更好。[听不清 01:02:37] 它没有加重的那个设计，所以也许值得试试。我推荐过的每个人都说：\"这改变了我的生活，谢谢你让我睡得更好。\"我们会在 [听不清 01:02:51] 放上链接。"
+    },
+    {
+      "en": "Logan Kilpatrick (01:02:17):\nLook at that.",
+      "zh": "Logan Kilpatrick (01:02:17):\n瞧瞧我们。"
+    },
+    {
+      "en": "Lenny (01:02:50):\nLook at us. So adult. Two more questions. Do you have a favorite life motto that you often come back to share with friends or family, either in work or in life?",
+      "zh": "Lenny (01:02:50):\n看看咱俩，多成熟啊。还有两个问题。有没有哪句人生格言，是你经常拿来跟朋友或家人分享的，无论是工作还是生活方面？"
+    },
+    {
+      "en": "Logan Kilpatrick (01:02:58):\nYeah, I've got it. It's on a Post-It note that I... Right behind my camera and it's \"Measure in hundreds.\" I love this idea of measuring things in hundreds, and it's for folks who are at the beginning of some journey. I talk to people all the time, they're like, \"Yeah, I've tried this thing and it hasn't worked.\" And if your mental model is to measure in hundreds, \"I measure in hundreds,\" the five times that you failed at something, you failed and tried zero times. And I love that. It's such a great reminder that everything in life is built on compounding and multiple attempts at stuff. And if you don't try enough times, you're never going to be successful at it.",
+      "zh": "Logan Kilpatrick (01:02:58):\n有，我写在一张便利贴上，就贴在我摄像头后面，是\"以百为单位来衡量\"（Measure in hundreds）。我很喜欢这个思路，尤其是给那些刚踏上某段旅程的人。我经常碰到有人跟我说：\"是啊，我试过这事，没成。\"但如果你的心智模型是以百为单位来衡量——\"我以百为单位计数\"——那你失败的那五次，其实等于零次尝试。我特别喜欢这一点。它是个很好的提醒：生活中的一切都建立在复利和反复尝试之上。如果你尝试的次数不够多，就永远不可能成功。"
+    },
+    {
+      "en": "Lenny (01:03:38):\nI love that. I could see why you are successful at OpenAI and why you're a good fit there. Final question. So I asked ChatGPT for a very silly question. \"Give me a bunch of silly questions to ask Logan Kilpatrick, head of developer relations at OpenAI,\" and I went through a bunch. I have three here, but I'm going to pick one. If an AI started doing standup comedy, what do you think would be its go-to joke or funny observation about humans?",
+      "zh": "Lenny (01:03:38):\n我很喜欢这句话。我能理解你为什么在 OpenAI 做得这么成功，为什么你适合那里。最后一个问题。我问了 ChatGPT 一个很傻的问题：\"给我一堆傻问题，用来问 OpenAI 开发者关系负责人 Logan Kilpatrick。\"我翻了一大堆，这里挑出三个，但我打算只问一个。如果一个 AI 开始讲脱口秀，你觉得它最常拿来开涮人类的段子或者观察会是什么？"
+    },
+    {
+      "en": "Logan Kilpatrick (01:04:06):\nI think today, I think if you were to do this, I think the go-to question would be something along the, \"So an AI walks into a bar,\" and likely because, again, it's trained on some distribution of training data, and that's the most common joke that comes up, and that's probably... I wonder if you came up with a joke right now, whether or not that would show up in one of the examples.",
+      "zh": "Logan Kilpatrick (01:04:06):\n我觉得就今天而言，如果真让它来讲，最常用的开场大概是\"话说有个 AI 走进了一家酒吧\"这种。原因还是那句，它是在某个分布的训练数据上训练出来的，而这是最常见的笑话套路，所以很可能……我倒是好奇，如果你现在自己想一个段子出来，它会不会正好出现在其中某个示例里。"
+    },
+    {
+      "en": "Lenny (01:04:31):\nI love it. What would be the joke though? We need the joke. We need the punchline. I'm just joking. I know you can't come up with amazing-",
+      "zh": "Lenny (01:04:31):\n我喜欢。但那笑话到底是什么？我们得听到笑话本身，得有包袱啊。开个玩笑，我知道你没法当场想出特别精彩的——"
+    },
+    {
+      "en": "Logan Kilpatrick (01:04:37):\nThat's what we have ChatGPT for.",
+      "zh": "Logan Kilpatrick (01:04:37):\n这不正是 ChatGPT 的用武之地嘛。"
+    },
+    {
+      "en": "Lenny (01:04:41):\nWe're already irrelevant. Amazing. Logan, thank you so much for being here. Two final questions, even though you've already shared this information, but just for folks to remind them. Where can folks find you if they want to reach out and ask you more questions? And how can listeners be useful to you?",
+      "zh": "Lenny (01:04:41):\n我们已经没用了。太棒了。Logan，非常感谢你来参加节目。最后两个问题，虽然你已经说过这些信息了，但还是再提醒大家一下：如果听众想联系你、问你更多问题，可以在哪里找到你？以及，听众们能为你做些什么？"
+    },
+    {
+      "en": "Logan Kilpatrick (01:04:55):\nYeah, Twitter and LinkedIn, Logan Kilpatrick or Logan.GPT on Twitter. Please shoot me messages. I get a ton of DMs from people and it's always really, really interesting stuff. I think the thing that I would love to have help on is if people find bugs and things that don't work well in ChatGPT, I oftentimes see people be like, \"This thing didn't work really well.\" And the key, and I think we as OpenAI need to do a better job of messaging this to people, but having shared chats or actual, tangible, reproducible examples, are the two things that we need in order to actually fix the problems that people have. The model laziness was a good example where it was hard to figure out what was going on because people would be like, \"Oh, the model's lazier,\" but it's hard to figure out what were the prompts they were using. What was the examples, all that stuff? So send those examples as you come up on things that don't work well and we'll make stuff better for you.",
+      "zh": "Logan Kilpatrick (01:04:55):\nTwitter 和 LinkedIn 都可以，名字是 Logan Kilpatrick，Twitter 上也可以搜 Logan.GPT。欢迎给我发消息。我收到过大量私信，内容总是非常非常有意思。我最希望得到帮助的一件事是：如果大家在 ChatGPT 里发现了 bug 或者不好用的地方——我经常看到有人说\"这东西效果不太行\"。关键在于，我觉得我们 OpenAI 也需要把这一点传达得更清楚：分享出来的对话链接，或者具体、可复现的例子，这两样东西才是我们真正修复问题所需要的。模型变懒那次就是个很好的例子，当时很难搞清楚到底发生了什么，因为大家只会说\"哦，模型变懒了\"，但很难知道他们用的是什么 prompt、具体的例子是什么，这些信息都没有。所以当你遇到不好用的情况时，把这些例子发给我们，我们会把产品做得更好。"
+    },
+    {
+      "en": "Lenny (01:05:49):\nAmazing. And I'll also just remind people, if you're listening to this and you're like, \"Oh, okay, cool. A lot of cool ideas for OpenAI and ChatGPT,\" what you need to do is actually just go to chat.openai.com and try this stuff out. There's a lot of just theorizing, but I think once you actually start doing it, you start to see things a little differently. And at this point, every day I'm in there doing something, like asking for ideas for questions, doing research on a newsletter post, and it's just a tab I'm always coming back to. And I know there's a lot of people just talking about this sort of thing, and I just want to remind people. Just go. Sign in. Play with it. Ask it questions on something you're working on and just see how it goes and keep coming back to it. Is there anything else you want to share along those lines to inspire people to give this a shot?",
+      "zh": "Lenny (01:05:49):\n太棒了。我也想提醒一下大家，如果你正在听这期节目，心里想着\"哦，不错，关于 OpenAI 和 ChatGPT 有好多有意思的想法\"，那你真正该做的，是打开 chat.openai.com 去试一试。空谈理论的人很多，但我觉得一旦你真的动手用起来，看事情的角度就会有点不一样。到现在，我每天都会在上面做点什么，比如让它帮我想采访问题的点子，或者为一篇 newsletter 做调研，它已经成了我总会回到的那个标签页。我知道有很多人在谈论这类东西，我只是想提醒大家：直接去用。登录，玩一玩，拿你手头正在做的事情问它几个问题，看看效果如何，然后持续用下去。关于鼓励大家动手尝试这件事，你还有什么想补充的吗？"
+    },
+    {
+      "en": "Logan Kilpatrick (01:06:34):\nI love it. I think the phrase of people being worried about humans being replaced by AI, and I've seen this narrative online, that it's not AI that's going to replace humans. It's other humans that are being augmented and using AI tools that are going to be more competitive in a job market and stuff like that. So go and try these AI tools. This is the best time to learn. You're going to be more productive and empowered in your job and the things that you're excited about. So yeah, excited to see what people use ChatGPT for.",
+      "zh": "Logan Kilpatrick (01:06:34):\n我很喜欢这个说法。关于人们担心人类被 AI 取代这件事，我在网上看到过这样一种论调：取代人类的不会是 AI，而是那些借助 AI 工具增强了自己的其他人——他们在职场之类的竞争中会更有优势。所以去试试这些 AI 工具吧。现在是学习的最好时机。你会在工作中、在你热衷的事情上变得更高产、更有能力。总之，我很期待看到大家用 ChatGPT 做出什么来。"
+    },
+    {
+      "en": "Lenny (01:07:01):\nAnd then you can expense your account. I think it's 10 or 20 bucks a month. A lot of companies are paying for this for you, so ask your boss if you can just have it expensed and make sure you use the latest version. Anyway, Logan, thank you again so much for being here.",
+      "zh": "Lenny (01:07:01):\n而且你还可以报销账号费用。我记得是每月 10 或 20 美元。很多公司会替你付这笔钱，所以问问你老板能不能报销，另外记得用最新版本。总之，Logan，再次非常感谢你来参加节目。"
+    },
+    {
+      "en": "Logan Kilpatrick (01:07:16):\nThis is awesome, Lenny. Thanks for having me in. Thoughtful questions. Hopefully those weren't all from ChatGPT.",
+      "zh": "Logan Kilpatrick (01:07:16):\n这次聊得很开心，Lenny。谢谢邀请。问题都很有深度。希望这些问题不全都是 ChatGPT 生成的。"
+    },
+    {
+      "en": "Lenny (01:07:20):\nNope, only the last one. I did have a bunch of others I had in the belt or in the pocket. I don't know what the metaphor is. In the back pocket, that's the metaphor, but I did not get to them because we had enough great stuff. So no, that was all me. Human AI.",
+      "zh": "Lenny (01:07:20):\n没有，只有最后一个是。我确实还备着一堆其他问题，放在腰带里还是口袋里——我也不知道这个比喻该怎么说。\"后裤兜\"，对，就是这个说法。不过我没用上，因为我们已经聊了足够多的好内容。所以不是，那些都是我自己想的。人机结合。"
+    },
+    {
+      "en": "Logan Kilpatrick (01:07:35):\nThank you.",
+      "zh": "Logan Kilpatrick (01:07:35):\n谢谢。"
+    },
+    {
+      "en": "Lenny (01:07:36):\nThanks, Logan.",
+      "zh": "Lenny (01:07:36):\n谢谢你，Logan。"
+    },
+    {
+      "en": "Logan Kilpatrick (01:07:37):\nLenny.ai.",
+      "zh": "Logan Kilpatrick (01:07:37):\nLenny.ai。"
+    },
+    {
+      "en": "Lenny (01:07:39):\nI love it. Lennybot.com, check it out. Okay, thanks Logan. Bye everyone. Thank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com. See you in the next episode.",
+      "zh": "Lenny (01:07:39):\n我喜欢。Lennybot.com，去看看吧。好了，谢谢 Logan。大家再见。非常感谢你的收听。如果你觉得这期内容有价值，可以在 Apple Podcasts、Spotify 或你常用的播客应用上订阅本节目。也请考虑给我们打个分或留个评论，这真的能帮助更多听众找到这档播客。你可以在 lennyspodcast.com 上找到所有往期节目，或了解更多关于本节目的信息。下期见。"
+    }
+  ]
+}

@@ -1,0 +1,747 @@
+{
+  "id": "lenny-bret-taylor",
+  "title": "Bret Taylor (OpenAI Chair & Sierra CEO): AI Agents, enterprise software & product craft",
+  "author": "Bret Taylor × Lenny Rachitsky",
+  "org": "OpenAI 董事长 / Sierra",
+  "category": "OpenAI / GPT",
+  "type": "podcast",
+  "url": "https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/bret-taylor/transcript.md",
+  "wordCount": 16544,
+  "zhCharCount": 34178,
+  "audioFile": "/data/audio/lenny-bret-taylor.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:33:26.229Z",
+  "summaryData": {
+    "title_zh": "Bret Taylor：从 Google Maps 到 AI Agent，产品人的身份弹性与结果定价",
+    "one_liner": "整个软件市场都将走向 Agent 与按结果付费——这是构建和销售软件唯一正确的方式。",
+    "summary": "本期 Lenny's Podcast 请到 Bret Taylor：Google Maps 联合创造者、FriendFeed 创始人（点赞按钮与实时信息流的发明者）、前 Facebook CTO、Quip 创始人（7.5 亿美元卖给 Salesforce）、前 Salesforce 联席 CEO，现任 OpenAI 董事长与 Sierra CEO。对话从他的「失败角」开场：Google Local 拿到了 Google 首页入口却表现平平，因为那只是黄页的数字翻版；V2 把地图从配角变成画布，才有了首日千万用户的 Google Maps，以及卫星影像上线当天 9000 万用户的病毒时刻。他由此提炼出两条产品原则：不要数字化旧事物，要重组乐高积木造出新体验；「为什么开始用」和「为什么持续用」是两件事。第二条主线是身份弹性——他把自己定义为 builder 而非某个职位，每天只问「今天最有影响力的一件事是什么」。面向未来，他判断整个市场都会转向 Agent 与按结果付费，因为卖生产力软件太难；Cursor 这类工具只是过渡形态。对产品、技术与设计从业者，这是一份关于差异化、定位与商业模式的实战教材。",
+    "key_points": [
+      "Google Local 的失败教会他差异化：即便挂上 Google 首页链接也没做起来，因为它只是 Yahoo 黄页的数字复制品；V2 把地图从搜索结果旁的小配件反转为整个画布，整合地图、本地搜索与导航，最终成为 Google Maps，首日约 1000 万用户。",
+      "「牛排旁边的滋滋声」同样重要：2005 年 8 月接入 Keyhole 卫星影像后，单日 9000 万人涌进来看自家屋顶，甚至被《周六夜现场》的 Lazy Sunday 说唱调侃——吸引用户开始的理由与长期留存的价值，深度相关但并不相同。",
+      "身份要柔软，不要僵化：Facebook 同事视他为工程师，Google 同事视他为产品人，Salesforce 同事视他为「西装老板」。他自认是 builder，公司只是造产品最有效的载体；每天早上只问一句「今天我能做的最有影响力的事是什么」。",
+      "对 AI 市场的判断毫不含糊：整个市场都会走向 Agent 与 outcomes-based pricing（按结果付费），因为「卖生产力软件实在太难了，我是吃过苦头才明白的」；他看好 Cursor 但认为其当前形态是过渡产品，真正的兴奋点在 Codex 这类编码 Agent。"
+    ],
+    "quotes": [
+      "整个市场都会走向 Agent，整个市场都会走向按结果付费。这显然就是构建和销售软件的正确方式。",
+      "与其把过去的东西照搬成数字版，不如把乐高拆开重新拼成一个全新的体验——它才能回答新用户那个问题：我凭什么要花时间在这东西上？",
+      "预测未来最好的方式，就是亲手把它发明出来。"
+    ],
+    "tags": [
+      "AI Agent",
+      "产品方法论",
+      "商业模式与定价",
+      "Bret Taylor",
+      "创业与职业成长"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# Inside the expert network training every frontier AI model | Garrett Lord",
+      "zh": "# 揭秘为每一个前沿 AI 模型提供训练的专家网络 | Garrett Lord"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 访谈实录"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:00):\nYou're CTO of Meta. You are a co-CEO of Salesforce, you're chairman of the board at OpenAI. How do you think the AI market is going to play out?",
+      "zh": "Lenny Rachitsky (00:00:00):\n你做过 Meta 的 CTO，做过 Salesforce 的联席 CEO，现在还是 OpenAI 的董事会主席。你觉得 AI 市场接下来会怎么演变？"
+    },
+    {
+      "en": "Bret Taylor (00:00:07):\nThe whole market is going to go towards agents. I think the whole market is going to go towards outcomes-based pricing. It's just so obviously the correct way to build and sell software.",
+      "zh": "Bret Taylor (00:00:07):\n整个市场都会转向 Agent。我认为整个市场都会转向按结果定价。这显然就是构建和销售软件的正确方式。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:16):\nThis makes me think about, I had Marc Benioff on the podcast. You guys were co-CEOs. He was extremely agent-pilled.",
+      "zh": "Lenny Rachitsky (00:00:16):\n这让我想起我之前请 Marc Benioff 上过播客。你们当时是联席 CEO。他对 Agent 的信念极其坚定。"
+    },
+    {
+      "en": "Bret Taylor (00:00:21):\nIt's so hard to sell productivity software, which I learned the hard way.",
+      "zh": "Bret Taylor (00:00:21):\n生产力软件太难卖了，这是我吃过苦头才明白的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:24):\nWhat's a story that comes to mind when you think about your biggest mistake?",
+      "zh": "Lenny Rachitsky (00:00:24):\n一想到自己犯过的最大错误，你脑子里浮现的是哪个故事？"
+    },
+    {
+      "en": "Bret Taylor (00:00:27):\nI was the product manager for, it was called Google Local had a pretty tough product review with Marissa and Larry, and to not do that well with a link from the Google homepage is embarrassing.",
+      "zh": "Bret Taylor (00:00:27):\n我当时是一款产品的产品经理，那款产品叫 Google Local。我和 Marissa、Larry 开了一场相当难熬的产品评审会。手里握着 Google 首页的一个入口链接，却做成那样，实在挺丢人的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:37):\nI think it's really empowering for people to hear it's possible to succeed in spite of a massive failure like this.",
+      "zh": "Lenny Rachitsky (00:00:37):\n我觉得，让大家听到\"即便经历过这样的重大失败，依然有可能成功\"，是一件很给人力量的事。"
+    },
+    {
+      "en": "Bret Taylor (00:00:41):\nThey gave me another shot to do the V2 of it that resulted in Google Maps. We got about 10 million people using it on the first day.",
+      "zh": "Bret Taylor (00:00:41):\n他们又给了我一次机会，让我做第二版，最后做出了 Google Maps。上线第一天就有大约 1000 万人在用。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:48):\nWhat mindset contributed to you being successful in such a variety of roles?",
+      "zh": "Lenny Rachitsky (00:00:48):\n是什么样的思维方式，让你在这么多不同的角色上都能成功？"
+    },
+    {
+      "en": "Bret Taylor (00:00:52):\nWaking up every morning, what is the most impactful thing I could do today?",
+      "zh": "Bret Taylor (00:00:52):\n每天早上醒来都问自己：今天我能做的最有影响力的事情是什么？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:56):\nToday, my guest is Bret Taylor. Bret is an absolute legendary builder and founder. He co-created Google Maps at Google. He co-founded the social network, FriendFeed invented the like button and the real-time newsfeed, which he sold to Facebook. He then became CTO at Facebook. He then started a productivity company called Quip, which he sold to Salesforce for $750 million. He then became co-CEO of Salesforce. He's also currently chairman of the board at OpenAI. At one point he was chairman of the board at Twitter. Today, co-founder and CEO of Sierra an AI started building agent to help companies with customer service sales and more.",
+      "zh": "Lenny Rachitsky (00:00:56):\n今天我的嘉宾是 Bret Taylor。Bret 是一位传奇级的产品创造者和创业者。他在 Google 参与创造了 Google Maps；他联合创办了社交网络 FriendFeed，发明了点赞按钮和实时信息流，后来把它卖给了 Facebook；随后他出任 Facebook 的 CTO；接着他创办了一家名为 Quip 的生产力公司，以 7.5 亿美元卖给了 Salesforce；之后他成为 Salesforce 的联席 CEO。他目前还是 OpenAI 的董事会主席，此前也一度担任 Twitter 的董事会主席。如今，他是 Sierra 的联合创始人兼 CEO——这是一家 AI 创业公司，打造帮助企业做客服、销售等工作的 Agent。"
+    },
+    {
+      "en": "(00:01:32):\nIn our conversation, we cover so much ground, including what skills and mindsets have most helped Bret be so successful in so many roles, why we're all still sleeping on the impact that agents are going to have on the business world. How coding is going to change in the coming years, where the biggest opportunities remain for startups, lessons on pricing and go-to-market in AI, the story behind the like button and so much more. This is a truly epic conversation with a legendary builder.",
+      "zh": "(00:01:32):\n在这次对话里，我们聊了非常多的内容，包括：哪些技能和思维方式最有助于 Bret 在如此多的角色上都取得成功；为什么我们所有人都还低估了 Agent 将对商业世界产生的影响；未来几年编程会如何变化；创业公司最大的机会仍然在哪里；AI 时代定价与市场推广（go-to-market）的经验；点赞按钮背后的故事，等等。这是一场与传奇创造者之间真正史诗级的对话。"
+    },
+    {
+      "en": "(00:01:57):\nIf you enjoy this podcast, don't forget to subscribe and follow it in your favorite podcasting app or YouTube. Also, if you become an annual subscriber of my newsletter, you get a year free of a bunch of incredible products, including Replit, Lovable, Bolt, n8n, Linear, Superhuman, Descript, Wispr Flow, Gamma, Perplexity, Warp, Granola, Magic Patterns, Raycast, ChatPRD, Mobbin and more. Check it out at Lenny'snewsletter.com and click bundle. With that, I bring you Bret Taylor.",
+      "zh": "(00:01:57):\n如果你喜欢这档播客，别忘了在你常用的播客应用或 YouTube 上订阅并关注。另外，如果你成为我 newsletter 的年度订阅用户，就能免费获得一整年的一批优秀产品，包括 Replit、Lovable、Bolt、n8n、Linear、Superhuman、Descript、Wispr Flow、Gamma、Perplexity、Warp、Granola、Magic Patterns、Raycast、ChatPRD、Mobbin 等等。访问 Lenny'snewsletter.com，点击 bundle 了解详情。下面，就请出 Bret Taylor。"
+    },
+    {
+      "en": "(00:02:22):\nThis episode is brought to you by CodeRabbit, the AI code review platform transforming how engineering teams ship faster with AI without sacrificing code quality. Code reviews are critical, but time-consuming CodeRabbit acts as your AI co-pilot providing instant code review comments and potential impacts of every pull request. Beyond just flagging issues, CodeRabbit provides one click fix suggestions and lets you define custom code quality rules using AST GREP patterns, catching subtle issues that traditional static analysis tools might miss.",
+      "zh": "(00:02:22):\n本期节目由 CodeRabbit 赞助播出。CodeRabbit 是一个 AI 代码评审平台，正在改变工程团队的工作方式：借助 AI 更快交付，同时不牺牲代码质量。代码评审至关重要，但也很耗时间。CodeRabbit 就像你的 AI 副驾驶，为每一个 pull request 即时给出评审意见，并指出可能带来的影响。它不只是标记问题，还会提供一键修复建议，并允许你用 AST GREP 模式自定义代码质量规则，捕捉传统静态分析工具可能漏掉的细微问题。"
+    },
+    {
+      "en": "(00:02:55):\nCoderabbit also provides free AI code reviews directly in the IDE. It's available in VS. Code, Cursor and Windsurf. CodeRabbit has so far reviewed more than 10 million PRs installed on 1 million repositories and is used by over 70,000 open source projects. Get CodeRabbit for free for an entire year at CodeRabbit.ai using code, Lenny. That's CodeRabbit.ai.",
+      "zh": "(00:02:55):\nCodeRabbit 还能直接在 IDE 里提供免费的 AI 代码评审，支持 VS Code、Cursor 和 Windsurf。到目前为止，CodeRabbit 已评审超过 1000 万个 PR，安装在 100 万个代码仓库中，被 7 万多个开源项目使用。前往 CodeRabbit.ai，使用优惠码 Lenny，即可免费使用整整一年。网址是 CodeRabbit.ai。"
+    },
+    {
+      "en": "(00:03:20):\nThis episode is brought to you by Basecamp. Basecamp is the famously straightforward project management system from 37signals. Most project management systems are either inadequate or frustratingly complex, but Basecamp is refreshingly clear. It's simple to get started, easy to organize and Basecamp's visual tools help you see exactly what everyone is working on and how all work is progressing. Keep all your files and conversations about projects directly connected to the projects themselves so that you always know where stuff is and you're not constantly switching contexts. Running a business is hard. Managing your project should be easy. I've been a long time fan of what 37signals has been up to and I'm really excited to be sharing this with you. Sign up for a free account at basecamp.com/Lenny. Get somewhere with Basecamp.",
+      "zh": "(00:03:20):\n本期节目由 Basecamp 赞助播出。Basecamp 是 37signals 出品的项目管理系统，以简洁直白著称。大多数项目管理系统要么功能不够用，要么复杂得让人抓狂，而 Basecamp 清爽得令人耳目一新。上手简单，整理方便，它的可视化工具能让你清楚看到每个人在做什么、所有工作进展如何。把项目相关的所有文件和讨论都直接挂在项目本身下面，这样你永远知道东西在哪儿，也不用频繁切换上下文。经营一家公司很难，但管理项目应该很轻松。我一直是 37signals 所做事情的长期粉丝，很高兴能把这款产品分享给你。到 basecamp.com/Lenny 注册一个免费账号。用 Basecamp，把事情真正推进下去。"
+    },
+    {
+      "en": "(00:04:10):\nBret, thank you so much for being here and welcome to the podcast.",
+      "zh": "(00:04:10):\nBret，非常感谢你来参加节目，欢迎来到这档播客。"
+    },
+    {
+      "en": "Bret Taylor (00:04:14):\nThanks for having me.",
+      "zh": "Bret Taylor (00:04:14):\n谢谢你邀请我。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:04:15):\nMy pleasure. There's so much that I want to talk about. You've done so many incredible things over the course of your career. Just boggles the mind, the things that you've done, and we're going to talk about a lot of that sort of stuff, but I want to actually start with the opposite. I want to talk about a time that you messed up, a time that you screwed up in a big way. We have this recurring segment on the podcast called Fail Corner, and so, I thought it'd be fun to just start there before we get into all the great stuff you've done. What's a story that comes to mind when you think about maybe your biggest mistake in building a product?",
+      "zh": "Lenny Rachitsky (00:04:15):\n我的荣幸。想聊的东西太多了。你在职业生涯里做过太多了不起的事，光是想想都让人惊叹，这些我们后面会聊很多。但我其实想从反面开始：我想聊聊你搞砸的时候，某次栽了大跟头的经历。我们播客有个固定栏目叫\"失败角\"（Fail Corner），所以我觉得，在聊你做过的所有精彩事情之前，先从这里开始会很有意思。当你回想自己做产品时可能犯过的最大错误，脑子里浮现的是哪个故事？"
+    },
+    {
+      "en": "Bret Taylor (00:04:43):\nIt may not be the biggest, but it was my first prominent mistake as a product manager at Google. So for me, it feels big because it was very formative for me as a product designer. So I joined Google in late 2002, early 2003, and I was one of the earliest associate product managers at the company and first, was working on the search system, essentially expanding our index from 1 billion webpages to 10 billion, which was a big deal at the time. It seems quaint now. Then I did a decent job and so my boss, Marissa Meyer, gave me the opportunity to lead a new product initiative, which was a big bet on me and it was both an opportunity to do something for Google, but I was also being pretty scrutinized just as a young new product manager and the premise given to me was work on local search.",
+      "zh": "Bret Taylor (00:04:43):\n它未必是最大的那次，但那是我在 Google 做产品经理时第一次显眼的失误。对我来说它分量很重，因为它对我作为产品设计者的成长影响深远。我是 2002 年底、2003 年初加入 Google 的，是公司最早的助理产品经理（associate product manager）之一。一开始我做的是搜索系统，本质上是把我们的索引从 10 亿个网页扩展到 100 亿个，这在当时是件大事，现在听起来倒有点古早了。后来我干得还不错，于是我的老板 Marissa Meyer 给了我一个机会，让我牵头一个新的产品项目。这是对我的一次重注押宝：既是我为 Google 做点事的机会，同时作为一个年轻的新产品经理，我也被相当严格地审视着。交给我的命题是：做本地搜索。"
+    },
+    {
+      "en": "(00:05:40):\nAt the time, the Yellow Pages was still dominant and well, Google was really good at searching the web. It wasn't really good for finding a plumber or a restaurant just because it wasn't really a huge part of the internet at the time. So this content wasn't necessarily on the internet and even if it was, you didn't really want to find plumbers in Manhattan, you wanted to find plumbers in San Francisco, if you're me. And so it was both a technical problem and a product problem and a content problem.",
+      "zh": "(00:05:40):\n那时候黄页还占主导地位。Google 搜网页很在行，但要找一个水管工或者一家餐厅就不太行了，因为这类信息当时在互联网上占比很小。也就是说，这些内容不一定在网上；就算在网上，你想找的也不是曼哈顿的水管工——如果你是我，你要找的是旧金山的水管工。所以这既是技术问题，也是产品问题，还是内容问题。"
+    },
+    {
+      "en": "(00:06:11):\nWe launched the first version of that product that I was the product manager for, was called Google Local and it was, I'll be a little bit more critical now than I might've been at the time, but it was a little bit of a me too version of Yahoo Yellow Pages, essentially grafting on Yellow Pages search on top of Google Search and with a properly crafted query you could see those listings at the top of your search results but a standalone site at local.google.com. Actually, it was an important enough initiative that actually, there was on the Google homepage, it had Web, Images and Local was up there as well, so it's got top bill.",
+      "zh": "(00:06:11):\n我们推出了这款产品的第一版，我是它的产品经理，产品叫 Google Local。现在回头看，我会比当时更苛刻一点：它有点像是 Yahoo 黄页的跟风版本，本质上是在 Google 搜索之上嫁接了一层黄页搜索。只要查询词构造得当，你就能在搜索结果顶部看到那些商家列表；此外还有一个独立站点 local.google.com。事实上，这个项目重要到在 Google 首页上都有位置——首页当时有\"网页\"\"图片\"，\"本地\"也在上面，算是拿到了顶级曝光位。"
+    },
+    {
+      "en": "(00:06:54):\nI mean you could put almost any link on the Google homepage and get a lot of traffic to it. And despite that, it didn't do that well and to not do that well with a link from the Google homepage is embarrassing. There's not much one can do more than giving you that kind of traffic to give you an add that as a product leader or a product manager. And the product was fine, it worked, but it really wasn't differentiated. And in many ways, I think, again, I think I've had these reflections more sense than at the time, that I had some of the time, but why use this instead of Yahoo Yellow Pages? But more than anything else, why use this instead of the Yellow Pages? It was a digital version of something that had come before. Had a pretty tough product review with Marissa and Larry and others and it was fine. I wasn't about to get fired or something, but it was, I don't know, the shine on my reputation was waning a little bit.",
+      "zh": "(00:06:54)：\n说实话，你在 Google 首页上放几乎任何一个链接，都能给它带来巨大的流量。可即便如此，这个产品还是没做起来——而拿着 Google 首页的入口还做不起来，是件挺丢人的事。作为产品负责人或产品经理，你很难再要求比这更多的资源了，能给的流量都给你了。产品本身没问题，能用，但它真的没有差异化。很多方面，我想这些反思更多是事后才想明白的，当时也隐约有一些：为什么要用它，而不是用 Yahoo Yellow Pages？但更要命的问题是：为什么要用它，而不是用纸质黄页？它只是把一个已经存在的东西数字化了一遍。后来我和 Marissa、Larry 等人开了一次相当难受的产品评审会。倒也没到要被开除的地步，但怎么说呢，我声誉上的那层光环，开始有点褪色了。"
+    },
+    {
+      "en": "(00:07:52):\nAnd they gave me another shot to do a V2 of it and I got the impression it wasn't like my last shot, but I certainly was feeling a little dejected from going from a hot shot, new PM to a new thing. So, we spent a lot of time thinking about how can you make something that's just much more compelling and not just a digital version of the Yellow Pages and not just so similar to some of the other products out there. And that ended up being the thread that we pulled that resulted in Google Maps. We had licensed from MapQuest, the ability to put this little map next to the search results, it was always the ugliest part of the product and we always made these backhanded comments about it internally and we spent a lot of time saying, what if we inverted the hierarchy here and made the map the canvas?",
+      "zh": "(00:07:52)：\n他们又给了我一次机会，让我做 V2。我感觉那还不算是最后一次机会，但从一个风头正劲的新人 PM，到做出这么个东西，我确实有点沮丧。于是我们花了大量时间琢磨：怎么才能做出一个真正更有吸引力的东西，而不只是黄页的数字版，也不只是和市面上其他产品高度雷同的东西。这条思路一路拉下去，最后拉出了 Google Maps。当时我们从 MapQuest 那里买了授权，可以在搜索结果旁边放一张小地图。那一直是整个产品里最丑的部分，我们在内部总是拐弯抹角地吐槽它。我们花了很多时间讨论：如果把这里的层级关系倒过来，让地图成为画布，会怎么样？"
+    },
+    {
+      "en": "(00:08:49):\nWe ended up finding Lars and Jens Rasmussen who had been working on this Windows mapping product and we got them into the company and started exploring this space and it ended up where, through that exploration we ended up integrating a lot of different products. We ended up integrating mapping local search, driving directions, like all of these products at the time were actually separate product categories and ended up with something that redefined the industry and certainly my career. But it took, I think for me as a product leader, it changed the way I think about product just because there's feature and functionality and then there's like why should I use this thing in the first place? And it was notable, there was a couple of interesting moments.",
+      "zh": "(00:08:49)：\n后来我们找到了 Lars 和 Jens Rasmussen，他们当时在做一个 Windows 上的地图产品。我们把他们招进公司，开始探索这个方向。探索的结果是，我们把很多不同的产品整合到了一起：地图、本地搜索、驾车导航——在当时，这些其实都是各自独立的产品品类。最终做出来的东西重新定义了整个行业，当然也重新定义了我的职业生涯。对我这个产品负责人来说，它改变了我思考产品的方式：一层是特性和功能，另一层是\"我为什么一开始要用这个东西\"。这中间有几个特别有意思的时刻。"
+    },
+    {
+      "en": "(00:09:34):\nWhen we launched Google Maps we got about 10 million people using it on the first day, which at that scale of the internet at the time was huge. And then in August of 2005, we integrated satellite imagery from a recent acquisition called Keyhole, which became Google Earth and we got 90 million people using it on the same day. Everyone wanted to look at the top of their house when the imagery came out. And it was really interesting because there's so many subtle product lessons in there. First is, I think as you have these new technologies, rather than literally digitizing what came before, if you can create an entirely new experience, it answers the question for a new customer, why should I give this the time of day? And so, really disassembling the Lego set and reassembling into something new rather than just digitizing what was there before. Certainly, that was the lesson I think in Google Maps, really was native to the platform in a way that a paper map couldn't be and that was a really meaningful breakthrough.",
+      "zh": "(00:09:34)：\nGoogle Maps 上线第一天，大概有 1000 万人使用。以当时互联网的体量来看，这是个巨大的数字。然后在 2005 年 8 月，我们整合了刚收购的一家叫 Keyhole 的公司的卫星影像——它后来变成了 Google Earth——当天就有 9000 万人使用。影像一放出来，所有人都想看看自己家房顶长什么样。这里面藏着很多微妙的产品经验，特别有意思。第一点是，当你手里有了新技术，与其把过去的东西原样数字化，不如去创造一种全新的体验，这样才回答了一个新用户的问题：\"我凭什么要花时间在这上面？\"所以真正的做法是把那套乐高拆散，重新拼成一个新东西，而不是把原来的东西数字化一遍。我觉得这正是 Google Maps 的那一课：它以纸质地图不可能做到的方式，原生于这个平台。这是一次非常有意义的突破。"
+    },
+    {
+      "en": "(00:10:35):\nAnd then with satellite imagery, it honestly wasn't the most important part of Google Maps, but it was the sizzle to the steak and it created, I don't think the term viral was a thing people said back then, but it created a viral moment. We were on Saturday Night Live, which is the coolest thing. Andy Samberg in, I think it was called Lazy Sunday rapped about Google Maps and Lars and I were texting each other. We did it. We're on Saturday Live. Mission accomplished. And it was also showing that as you're there thinking about products, there's the why you decide to use a product and then what is the enduring value. And those are deeply related but not all the same thing. And I just learned so many lessons that I took with me for every subsequent product that I worked on.",
+      "zh": "(00:10:35)：\n再说卫星影像。老实讲，它并不是 Google Maps 最重要的部分，但它是牛排旁边那阵滋滋作响的香气。它制造了一个病毒式传播的时刻——我不确定那时候人们是否已经在用\"viral\"这个词了。我们上了《周六夜现场》（Saturday Night Live），这简直太酷了。Andy Samberg 在一个我记得叫《Lazy Sunday》的小品里，用说唱唱到了 Google Maps。Lars 和我互相发短信：我们做到了，我们上《周六夜现场》了，任务完成。这件事也说明，当你思考产品时，有两件事：一是用户为什么决定用它，二是它长期的价值是什么。这两者深度相关，但并不是一回事。我从中学到的经验太多了，后来做的每一个产品，我都带着这些经验。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:11:18):\nThat is an awesome story. One I think it's really empowering for people to hear, even you Bret, who I'm going to share all the successes you've had, have had a massive failure with the CEO of Google [inaudible 00:11:30] just like Bret, you screwed up. And it was such a big bet. So one, just it's possible to succeed as you have succeeded in spite of a massive failure like this. And then some of the product lessons you shared, just to highlight a few of these things because I think this is great, is just you will often not win if you just make something that's a better copy of something else, what you want to look for is something that is an entirely new experience, something that's differentiated, something that's a lot more compelling. Let's flip to talk about what you've learned from actually being very successful at a lot of things.",
+      "zh": "Lenny Rachitsky (00:11:18)：\n这个故事太棒了。我觉得它对人特别有鼓舞作用：连你 Bret——我接下来要把你所有的成功都列一遍——也有过一次巨大的失败，还被 Google 的 CEO [听不清 00:11:30] 说\"就跟 Bret 一样，你搞砸了\"。而且那还是个那么大的赌注。所以第一点，即便有过这样一次重大失败，你依然可以像你后来那样成功。第二点是你分享的那些产品经验，我想挑几条强调一下，因为我觉得说得特别好：如果你只是把别人的东西复制得更好一点，你往往赢不了；你要找的是全新的体验，是有差异化的东西，是吸引力强得多的东西。下面我们换个话题，聊聊你在那么多事情上真正做成之后，学到了什么。"
+    },
+    {
+      "en": "(00:12:02):\nSo I was looking at your resume and you basically have been very successful at every level of the career ladder and in such a huge variety of roles. So let me just read a few of these things for folks that aren't super familiar with your background. You were CTO of Meta, you were co-CEO of Salesforce, you're also CPO and COO at Salesforce. At Google, you joined as an associate product manager where you famously, you didn't mention this but you rebuilt Google Maps on weekend. We're not going to talk about that. You're chairman of the board at OpenAI. You were chairman of the board at Twitter. You've also founded three different companies, one social network, one productivity docs company called Quip, and now, Sierra. Fun fact, at FriendFeed you invented the like button and I don't know if people know that and also just the newsfeed, I'll just throw that out there to give you some credit.",
+      "zh": "(00:12:02)：\n我看了一下你的履历，基本上你在职业阶梯的每一层都非常成功，而且角色跨度极大。我给不太熟悉你背景的听众念几条：你做过 Meta 的 CTO，做过 Salesforce 的联席 CEO，还在 Salesforce 担任过 CPO 和 COO。在 Google，你是以助理产品经理（associate product manager）的身份加入的，还有件很有名的事你没提——你在一个周末重写了 Google Maps。这个我们今天就不聊了。你是 OpenAI 的董事会主席，也曾是 Twitter 的董事会主席。你还创办过三家不同的公司：一家社交网络，一家做生产力文档的公司 Quip，以及现在的 Sierra。有个冷知识：在 FriendFeed，你发明了\"点赞\"按钮，不知道大家知不知道这事；还有信息流（newsfeed）也是你做的，我顺便提一句，功劳得记在你头上。"
+    },
+    {
+      "en": "(00:12:50):\nSo you're basically an associate product manager, an IC product manager, an engineer, CPO, COO, CTO, CEO of three different companies including a public company. Very rare that somebody is successful at all these types of roles and all these levels. So, let me just ask you this question. What mindsets or habits or just ways of working have you worked on building in yourself that you think have most contributed to you being successful in such a variety of roles and levels?",
+      "zh": "(00:12:50)：\n所以你基本上做过助理产品经理、一线个人贡献者（IC）产品经理、工程师、CPO、COO、CTO，还当过三家公司的 CEO，其中包括一家上市公司。一个人能在这么多类型的角色、这么多层级上都成功，非常罕见。所以我想问你这个问题：你刻意在自己身上培养过哪些心态、习惯或者工作方式，你觉得它们对你在如此多样的角色和层级上都能成功，贡献最大？"
+    },
+    {
+      "en": "Bret Taylor (00:13:19):\nYeah. It's actually something I am proud of. I like the fact I've worn different hats. It's actually amusing when I meet colleagues that I've known from one of those jobs, they'll often think of me through the lens of that job. And so, I'll go to meet folks from Facebook and they think of me largely as an engineer. I'll meet folks from Google, they think me largely as a product person. At Salesforce, a lot of the folks there interacted with me as like a, lack of a better word, a suit, the boss. And I'm not sure they think of me as an engineer at all, even though I was still probably coding on the weekends for fun. And one of the things that is a principle for me is to have a really flexible view of my own identity. I probably would self-describe as an engineer, but more broadly I think of myself as a builder and I like to build products and I think companies are one of the most effective ways to build products.",
+      "zh": "Bret Taylor (00:13:19)：\n是的，这其实是我挺自豪的一点。我喜欢自己戴过不同的帽子。有意思的是，当我遇到某段工作经历里的老同事时，他们往往只透过那份工作来看我。我去见 Facebook 的老同事，他们基本上把我当工程师；见 Google 的人，他们主要把我当产品人；在 Salesforce，很多人跟我打交道时，把我当成一个——找不到更好的词——\"穿西装的\"，老板。我怀疑他们压根不觉得我是个工程师，尽管那时候我周末大概还在写着代码玩。对我来说有一条原则：对自己的身份保持非常灵活的看法。如果让我自我描述，我大概会说自己是工程师；但更宽泛地说，我把自己看作一个建造者（builder），我喜欢做产品，而我认为公司是做产品最有效的方式之一。"
+    },
+    {
+      "en": "(00:14:17):\nThere's also things like open source, but I think I'm a huge believer in the confluence of technology and capitalism to produce just incredible outcomes for customers. And as a consequence, I think to really build something of significance, I think to be a great founder, you really need to be able to not have such a ossified view of your identity that you can't transform into what the company needs you to be at that point. And every founder you'll talk to, one day, I think selling is a big part of being a founder. You have to sell investors on wanting to invest in your company. You have to sell candidates on wanting to work at your company. You have to sell customers to want to use the product that your customer produces. You have to have good design taste, not just for your product but for your marketing and essentially, soliciting your customers.",
+      "zh": "(00:14:17)：\n当然还有开源这样的方式，但我非常相信技术与资本主义的交汇，能为客户创造出不可思议的成果。因此我认为，要真正做出有分量的东西，要成为一个优秀的创始人，你不能对自己的身份抱着僵化的看法，僵化到无法转变成公司在那个阶段需要 you 成为的样子。你去问任何一个创始人都会知道：销售是创始人工作中很大的一部分。你得说服投资人愿意投你的公司，得说服候选人愿意来你的公司工作，得说服客户愿意用你公司做出的产品。你还得有很好的设计品味，不只是产品的设计，还包括营销，以及本质上你向客户推介自己的方式。"
+    },
+    {
+      "en": "(00:15:09):\nYou have to have good engineering. If you're building a technology company, the technology comes first. It's why this industry is so transformative. I probably credit, and I've told this story before, but I'm very grateful for her, but I probably credit Sheryl Sandberg for really changing the way I approach new jobs. The story, and I might be embellishment a little bit, but I think it's broadly accurate. So I had just become the chief technology officer of Facebook and when I first got the job, it was the flavor of CTO or that relatively small group reporting into me, but contributed almost as a very senior architect on a number of projects. And then at some point, Mark Zuckerberg reorganized the company and split it into a bunch of different groups. I ended up with a very large group, 100 under me and I was essentially running our platform and mobile groups, products, design engineering.",
+      "zh": "(00:15:09)：\n你还得有扎实的工程能力。如果你要创办一家科技公司，技术永远是第一位的。这也是这个行业为什么有如此强的变革力量。我大概要把功劳记在 Sheryl Sandberg 身上——这个故事我以前讲过，但我真的非常感激她——是她真正改变了我面对一份新工作的方式。故事是这样的，我可能稍微添了点油加了点醋，但大体上是准确的。当时我刚成为 Facebook 的 CTO，刚上任时，我这个 CTO 属于那种下面只有一个相对小的团队向我汇报的类型，我自己更像是一位非常资深的首席架构师，参与很多项目。后来某个时间点，Mark Zuckerberg 重组了公司，把它拆成了若干个不同的组。我最后接手了一个非常大的组织，手下有上千人，实际上负责我们的平台和移动端两大部门，涵盖产品、设计和工程。"
+    },
+    {
+      "en": "(00:16:10):\nSo I went from a handful of reports to, I don't know, over 1,000 or something. It was a big group. And it was the largest management job. I had become a manager at Google, but a modest team. And so, I was doing okay but not great. And I had this moment where Sheryl saw me, I think I was editing a presentation for a partner just because the presentation I got didn't meet my quality bar and I was editing it and griping about it. She pulled me into a room and gave me talking to a little bit about holding my team to as high of a standard as I have. If someone wasn't meeting my expectations, what was my plan to manage them out of the company or... Just giving me management one-on-one.",
+      "zh": "(00:16:10)：\n所以我从只有几个直接下属，一下子变成了一千多人，具体数字我也记不清了。那是个很大的组织，也是我做过的最大的一份管理工作。我在 Google 时也当过管理者，但团队规模不大。所以当时我做得还行，但算不上出色。然后就有那么一刻，Sheryl 看见了我——我记得我当时正在改一份给合作伙伴的演示文稿，因为拿到的版本没达到我的质量标准，我一边改一边抱怨。她把我拉进一个房间，跟我谈了谈，说我要用要求自己的那套高标准去要求团队。如果有人达不到我的预期，我打算怎么把他请出公司，或者……总之就是给我上了一堂一对一的管理课。"
+    },
+    {
+      "en": "(00:16:57):\nAnd she's a remarkable mentor in the sense she can give you feedback that's very direct and often, a bit uncomfortable, but you know she cares about you. And so it was the type of feedback you listen to. I went home that night and I was stewing on it and not very happy. I was like, you get naturally a little defensive in those moments. Is that really true? Am I really fucking it up or is she overreacting? And then I woke up the next day, I was like, \"No, she's right.\" And I had realized this subconscious limiter that was limiting my success in the job, which is, I was trying to conform the job to the things I thought I liked to do. So, I was spending a lot of my time on some product and technology things that I was passionate about, thinking I'm the boss. I should focus on what I want to focus on instead of thinking about, okay, I'm running the mobile and platform teams at Facebook. What's the most important thing to do today to make our mobile and developer platform successful?",
+      "zh": "(00:16:57)：\n她是一位非常了不起的导师，因为她能给你极其直接、常常让人有点难受的反馈，但你知道她是真心关心你。所以这种反馈你是听得进去的。那天晚上我回到家，心里一直翻腾，很不痛快。人在那种时刻自然会生出一点防御心理：这真的是事实吗？我是真的搞砸了，还是她反应过度了？结果第二天早上醒来，我想：\"不，她说得对。\"我意识到有一个潜意识里的限制器，一直在限制我在这份工作里的表现——那就是我总想把这份工作扭成我自己喜欢做的那些事。所以我花了大量时间在自己热衷的产品和技术问题上，心想我是老板，就该聚焦在我想聚焦的地方；而不是去想：好，我现在管着 Facebook 的移动端和平台团队，今天最重要的一件事是什么，才能让我们的移动业务和开发者平台成功？"
+    },
+    {
+      "en": "(00:18:03):\nAnd when I reframed the job that way, I did different things. And the thing that was the biggest pleasant surprise to me was I liked it. I thought I liked engineering and product, but in fact, when I changed an organization and it turned out to be more successful, I derived a great deal of joy from seeing that success. Our developer platform had a lot of partners and when there was an issue there and I'd spend time on partnerships and it worked and our platform became healthier, the partner became more successful. I took pride in that success and then I just started being better at my job and I realized that the actual act of engineering or product design or all the things I thought I liked, what I really liked is impact.",
+      "zh": "(00:18:03)：\n当我用这个视角重新定义这份工作时，我做的事情就不一样了。而最让我惊喜的一点是：我喜欢这样。我以为自己喜欢的是工程和产品，但事实上，当我改造了一个组织、它变得更成功时，我从那份成功里获得了巨大的快乐。我们的开发者平台有很多合作伙伴，一旦哪里出了问题，我就花时间去处理合作关系，结果奏效了，平台变得更健康，合作伙伴也更成功了。我为这样的成果感到自豪。于是我的工作开始越做越好，我也意识到，无论是写代码、做产品设计，还是那些我以为自己喜欢的事，我真正喜欢的其实是影响力。"
+    },
+    {
+      "en": "(00:18:49):\nAnd so, that conversation led to my waking up every morning, sometimes literally, but certainly, in the broadest sets of the words saying, \"What is the most impactful thing I can do today?\" And really thinking almost like, if you had an external board of advisors telling you what are the things where if you focus on them, you can maximize the likelihood that what you're trying to achieve will happen? Sometimes, it's recruiting, sometimes, it's product, sometimes, it's engineering, sometimes, it's sales. And I've become much more self-reflective just about what is important to work on. And I have become much more receptive to doing things that I previously would've said aren't my favorite things to do because I derive so much joy from having an impact that I enjoy a lot more things now. And so, I really credit Sheryl, I'm so grateful. And actually, it's interesting, I think a lot about this when I give feedback to people now, just those moments that can change the trajectory of your career. I give her all the credit for it.",
+      "zh": "(00:18:49)：\n所以那次谈话之后，我每天早上醒来都会问自己——有时是真的字面意义上地问，至少在最宽泛的意义上是这样——\"今天我能做的最有影响力的事是什么？\"我会认真设想：如果有一个外部顾问委员会告诉你，聚焦在哪几件事上，最能提高你想达成的目标实现的概率，那会是哪几件？有时是招聘，有时是产品，有时是工程，有时是销售。我变得更能自省，去思考什么才是值得投入的重要事情。我也变得更愿意去做那些我以前会说\"这不是我最喜欢做的事\"的事情，因为影响力带给我的快乐太大了，以至于我现在能享受的事情多了很多。所以我真的把功劳归于 Sheryl，我非常感激。而且有意思的是，现在我给别人反馈时，常常会想起这件事——就是那些能改变一个人职业轨迹的时刻。这一切都归功于她。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:19:53):\nThere's so many people that share stories of Sheryl Sandberg giving them advice and that changing their life. What a mensch.",
+      "zh": "Lenny Rachitsky (00:19:53)：\n有太多人讲过 Sheryl Sandberg 给了他们某条建议、从此改变了人生的故事。真是个厚道的好人。"
+    },
+    {
+      "en": "Bret Taylor (00:20:01):\nYeah.",
+      "zh": "Bret Taylor (00:20:01)：\n是啊。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:20:01):\nMy biggest takeaway from this, which is this question of what is the most impactful thing I could do today? Such a powerful heuristic just to keep in mind. To your point, you may realize you don't want to be doing sales or hiring, but if that's the most impactful thing and you end up doing it, you may realize I like this and I'm good at this and have thought about-",
+      "zh": "Lenny Rachitsky (00:20:01)：\n我从这段里最大的收获，就是那个问题：今天我能做的最有影响力的事是什么？这是一条极其有力的启发式准则，值得一直记在心里。就像你说的，你可能发现自己并不想做销售或招聘，但如果那是最有影响力的事，你去做了，也许就会发现：我挺喜欢这个，而且我做得不错，然后就想到——"
+    },
+    {
+      "en": "Bret Taylor (00:20:18):\nCan I double click on that though for a second?",
+      "zh": "Bret Taylor (00:20:18)：\n这一点我能再展开讲讲吗？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:20:19):\nAbsolutely.",
+      "zh": "Lenny Rachitsky (00:20:19)：\n当然。"
+    },
+    {
+      "en": "Bret Taylor (00:20:20):\nI think it's really hard. One of the dangers for founders and product managers, but I think particularly for founders is incorrect storytelling. People don't like my product because of X. And if you tell that to yourself and you tell it to your team, all of a sudden, it goes from being an intuition to being a fact. Well, you better hope you're right because if you orient your strategy around fixing a problem and you're wrong, your company's going to fail. So why did you lose a deal? You could talk to the salesperson who is on the account or perhaps maybe a product manager was involved in the conversation. It's very important to have intellectual honesty in those moments because you could say something like, \"Oh, they didn't buy it because the platform cost too much.\" And that's something a salesperson might say.",
+      "zh": "Bret Taylor (00:20:20)：\n我觉得这真的很难。创始人和产品经理面临的一个危险——我认为对创始人尤其如此——是讲错了故事。\"人们不喜欢我的产品，是因为 X。\"如果你对自己这么说，又对团队这么说，它一下子就从一个直觉变成了一个事实。那你最好祈祷自己是对的，因为如果你把整个战略都围绕\"修好这个问题\"来布局，而你判断错了，公司就会失败。那么，你为什么丢了一个单子？你可以去问负责这个客户的销售，或者参与过那次沟通的产品经理。在这种时刻保持智识上的诚实非常重要，因为你可能会听到这样的话：\"哦，他们没买，是因为平台太贵了。\"这是销售可能会给出的说法。"
+    },
+    {
+      "en": "(00:21:16):\nMaybe the real reason is they didn't actually see much value in your platform. So it was communicated to the salesperson as it was too expensive. But in fact, the problem was product differentiation. And you could end up going into a discussion on pricing when in fact, there was a much deeper, much harder problem to solve there. But just like when you break up with someone, you don't say, it's because I don't like you anymore. You say it's not you, it's me. You say all these pleasantries because we're all social animals and you want to be pleasant with the people around you. So literally taking what a customer says or what a user says in a focus group or a usability study is rarely correct. It often is related to what the truth is, but it's very important to get right. And so, I think one of the things I've observed with first time founders in particular is you're often a single issue voter based on your skillset.",
+      "zh": "(00:21:16)：\n但真实原因也许是，他们根本没看出你的平台有多大价值。只是传达给销售时，变成了\"太贵了\"。而实际问题在于产品的差异化。于是你可能一头扎进定价的讨论，可实际上背后有一个更深、更难解决的问题。这就像分手一样，你不会说\"因为我不再喜欢你了\"，你会说\"不是你的问题，是我的问题\"。你会说这些客套话，因为我们都是社会性动物，你希望对身边的人保持体面。所以，照字面意思采信客户说的话，或者用户在焦点小组、可用性测试里说的话，很少是对的。它往往和真相有关联，但把真相弄准确非常重要。所以我观察到，尤其是第一次创业的人，往往会根据自己的技能背景变成\"单一议题选民\"。"
+    },
+    {
+      "en": "(00:22:14):\nSo if you're a great engineer, the answer to almost every problem in your business is engineering. If you're a product designer, the answer almost to the proverbial redesign, I joke, it's like the dead cap balance of a consumer product like this next redesign will fix all of our problems. I don't know if it's ever, ever worked. And then I met a lot of entrepreneurs who come from a business development background, they're always thinking about partnerships and oh, if we just get this partnership done for this distribution channel, everything's going to change. And I think it's really important when you're a founder to be self-aware that you will naturally, subconsciously pick the thing that is your strength, your superpower as a solution to more problems. And in fact, if you think that's a solution to your problem, it may be right, but you probably by default should question it.",
+      "zh": "(00:22:14)：\n如果你是优秀的工程师，公司里几乎所有问题的答案都是工程。如果你是产品设计师，答案几乎永远是那句老话——重做一版设计。我开玩笑说，这就像消费类产品的\"死工资空间\"：下一次改版就能解决我们所有的问题。我不知道这招有没有真的、哪怕一次奏效过。我还见过很多出身商务拓展的创业者，他们脑子里永远想着合作，\"哦，只要把这个分销渠道的合作谈下来，一切都会不一样。\"我认为作为创始人，非常重要的是要有自知之明：你会天然地、下意识地挑自己最擅长的那件事、你的超能力，当成更多问题的解药。而事实上，如果你觉得那就是问题的解法，它可能是对的，但你默认应该先质疑它。"
+    },
+    {
+      "en": "(00:23:03):\nIf you think the thing that you've been doing your whole career is the way to fix your problem, it's at least 30% likely that you've chosen that because of comfort and familiarity not truth. And so, I think one of the skills I think is, it really goes around to do you have a good co-founder? Do you have a good leadership team? If you're a product manager, you're a partner in engineering, you're a partner in marketing, you really want to have very real conversations to ensure that you're actually working on the actual correct thing. And I think it's easy to say what's the most impactful thing to do today? My guess, if a lot of people try that, they'll lie to themselves more often than not. And it's a very challenging question to answer. The question's interesting. Being able to answer it accurately is actually the hard part.",
+      "zh": "（00:23:03）：\n如果你觉得，自己整个职业生涯一直在做的那件事就是解决问题的办法，那至少有 30% 的可能性，你选它是因为舒适和熟悉，而不是因为它真的对。所以我觉得有一项能力很关键——说到底还是那几个问题：你有没有一个好的联合创始人？有没有一支好的领导团队？如果你是产品经理，你在工程侧的搭档、在市场侧的搭档是谁？你真的需要和他们进行非常坦诚的对话，确保自己在做的确实是正确的事。\"今天最有影响力的事情是什么？\"这话说起来容易。但我猜，很多人真去试的时候，多半是在骗自己。这个问题本身很有意思，难的是准确地回答它。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:23:50):\nThis feels like such an important lesson you've learned. Is there an example that comes to mind where you learned this the hard way where you actually ended up-",
+      "zh": "Lenny Rachitsky（00:23:50）：\n这听起来是你学到的非常重要的一课。有没有哪个例子是你吃了苦头才明白的，最后你实际上——"
+    },
+    {
+      "en": "Bret Taylor (00:23:57):\nOh, yeah. You just want to spend this whole thing on my failures, but I'm fine with that.",
+      "zh": "Bret Taylor（00:23:57）：\n哦，有啊。你是想把整场访谈都用来聊我的失败是吧，不过我没意见。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:24:02):\nYou've had too much success.",
+      "zh": "Lenny Rachitsky（00:24:02）：\n你成功的经历太多了。"
+    },
+    {
+      "en": "Bret Taylor (00:24:04):\nFrontier was my first company. At our peak we had 12 employees, 12 of the best people I've ever worked with. Started the company with Jim Norris, who's an engineer I've known since Stanford and Paul Buhite and Sanjeev Singh who Paul started Gmail. Sanjeev was the first engineer at Gmail, so we had the Google Maps people and Gmail people. It was a pretty awesome founding team. We made a social network, as you said. We invented a lot of concepts that became popular in the newsfeed. We invented the like button. It was really neat. It was a fun time. We were only really popular in Turkey, Italy and Iran, and at one point, we were blocked in Iran, so we were only popular in Turkey and Italy and Silicon Valley. To this day, actually a lot of folks in Silicon Valley are like, \"I love FriendFeed.\" I'm like, that's awesome.",
+      "zh": "Bret Taylor（00:24:04）：\nFriendFeed 是我的第一家公司。巅峰时期我们有 12 名员工，是我共事过的最优秀的 12 个人。和我一起创业的是 Jim Norris，我从斯坦福时期就认识的工程师，还有 Paul Buchheit 和 Sanjeev Singh——Paul 做出了 Gmail，Sanjeev 是 Gmail 的第一位工程师。所以我们既有 Google Maps 的人，也有 Gmail 的人，创始团队相当豪华。就像你说的，我们做了一个社交网络。我们发明了很多后来在信息流（newsfeed）里流行起来的概念，点赞按钮就是我们发明的。真的很酷，那是一段快乐的时光。但我们其实只在土耳其、意大利和伊朗火过，后来在伊朗被封了，所以就只剩土耳其、意大利和硅谷了。直到今天，硅谷还有很多人跟我说\"我特别喜欢 FriendFeed\"，我就说，那太好了。"
+    },
+    {
+      "en": "(00:24:51):\nIt wasn't really a successful business. We were a follower-oriented social network, not a friendship-oriented social network, which meant a lot of our content was more like X or Twitter than it is Facebook in that respect. And a lot of sharing newspaper articles, interests, scientific communities, things like that. And there was a period when Twitter, which was one of our competitors at the time, that there was a lot more social networks at the time. I am probably screwing this up a little bit. I think Obama, Ashton Kutcher and Oprah Winfrey all went on Twitter in a summer and we just got our ass kicked.",
+      "zh": "（00:24:51）：\n但它算不上一个成功的生意。我们是一个以\"关注\"为导向的社交网络，而不是以\"好友关系\"为导向的社交网络，这意味着在内容形态上，我们更像 X 或 Twitter，而不是 Facebook。上面大量是分享报纸文章、兴趣爱好、科学社群之类的内容。有那么一段时间，Twitter——当时我们的竞争对手之一，那会儿社交网络比现在多得多——我可能记得有点出入——我记得奥巴马、Ashton Kutcher 和 Oprah Winfrey 是在同一个夏天先后上了 Twitter，然后我们就被打得落花流水。"
+    },
+    {
+      "en": "(00:25:31):\nAnd it was a great example of you... I think 11 of those 12 people were engineers and we were just making product and I think it was Biz Stone. If you talk to the Twitter folks, they could give you the history on this, but I think Biz was really focused on getting celebrities and public figures onto Twitter, which is totally obvious. If you have a social service that's oriented towards following people, put some people on there worth following and instead, we were exclusively focused on polishing the product.",
+      "zh": "（00:25:31）：\n这是个特别典型的例子。我们那 12 个人里，我记得有 11 个是工程师，我们就一门心思做产品。而 Twitter 那边，我想应该是 Biz Stone——你去问 Twitter 的人，他们能给你讲清楚这段历史——我记得 Biz 当时非常专注于把名人和公众人物拉到 Twitter 上。这道理其实再明显不过：如果你做的是一个以关注他人为核心的社交服务，那就得先放一些值得关注的人上去。而我们呢，全部精力都花在打磨产品上。"
+    },
+    {
+      "en": "(00:26:00):\nAnd we actually, I think at our peak of popularity, we were very confident just, I think it was a time when Twitter had the fail whale and it was down half the time and people couldn't even use it. And our product, we were innovating faster, we had more features, people liked it and we were up 100% of the time and we totally lost for no reason related to product at all. And it was an example of, I think somewhat famously not a lot of great entrepreneurs have come out of Google because Google was so successful, I think it's hard as a product manager to see distribution and product design and even business model when you have AdWords and money's raining from the sky. There wasn't as much scrutiny and I think folks like the PayPal Mafia I think learned a lot more about entrepreneurialism than a typical PM at Google. So, we're just getting punched in the face and learning this the hard way.",
+      "zh": "（00:26:00）：\n而且在我们最火的时候，我们特别自信。那时候 Twitter 老是出现\"宕机鲸\"（fail whale），一半时间都是挂的，用户根本用不了。而我们的产品迭代更快、功能更多，用户喜欢，还 100% 在线。结果我们输得一塌糊涂，原因跟产品一点关系都没有。这件事也说明了另一个有点出名的现象：Google 没出多少厉害的创业者，因为 Google 太成功了。当你有 AdWords、钱像下雨一样从天上掉下来的时候，作为产品经理，你很难看清渠道分发、产品设计，甚至商业模式这些东西。那时候没有那么多审视和拷问。所以我觉得像 PayPal 黑帮（PayPal Mafia）那批人，对创业的理解要比 Google 一个普通产品经理深得多。而我们就是被人一拳打在脸上，用惨痛的方式学会了这些。"
+    },
+    {
+      "en": "(00:26:57):\nAnd so, that was probably the most prominent example of it and I think we probably did have a... I can tell you all the flaws of that product, but I don't think that was the reason why we lost. There's a lot of reasons. I think there was a lot of flaws of the product, but it was a lot of other stuff. And so, I've learned, accumulated these skills over time, but I say the hard part of that question is answering it correctly, is it's hard when you don't have experience in something, than to have intuition in it. So I think if there's probably a structural flaw, it wasn't that... I don't know if I could have figured out how to reach out to Ashton Kutcher [inaudible 00:27:28], it's not he's on my Rolodex. But I probably wasn't soliciting advice from the right people.",
+      "zh": "（00:26:57）：\n所以那大概是最典型的一个例子。我们那个产品确实有……我能把它所有的毛病都给你列出来，但我不认为那是我们失败的原因。原因有很多，产品是有不少缺陷，但还有很多别的因素。这些能力我是随时间一点点积累起来的。我之所以说这个问题的难点在于\"答对\"，是因为你在某件事上没有经验时，就很难对它形成直觉。所以如果真有什么结构性的缺陷，那也不是……我不知道自己当年能不能想到办法去联系 Ashton Kutcher［听不清 00:27:28］，他又不在我的通讯录里。但我当时大概确实没有向对的人征求意见。"
+    },
+    {
+      "en": "(00:27:36):\nI think that what's great about the technology industry is there's a lot of advice. Choosing whom you listen to is actually quite difficult, but I think we're somewhat myopic. We're in our own little world, creating this product and we weren't asking people from the outside in to say, what are you seeing that could go wrong? What are you seeing that could go right? What are you seeing in the industry that we're not doing that you think we might want to do? And this is why boards are important. This is why finding the right advisors, the advisors will actually tell you what you not [inaudible 00:28:09] want to hear, but you need to hear. I think that was probably the missing part. I'm not sure I was great at market at the time, but if I had solicited the right advice, I could have learned that that was a shortcoming. And I think that was a deep lesson I took from that. I'm a huge believer in boards and getting good advice.",
+      "zh": "（00:27:36）：\n我觉得科技行业有个好处，就是建议特别多。难的是选择听谁的。但我们当时有点目光短浅，缩在自己的小世界里做产品，没有请外面的人来看看，问他们：你觉得哪里可能出问题？哪里可能做对？行业里有哪些别人在做、我们没做、而你觉得我们应该做的事？这就是董事会重要的原因，也是找对顾问重要的原因——好的顾问会告诉你那些你不［听不清 00:28:09］想听、但你必须听的话。我想我们缺的就是这一块。我不确定自己当时在市场这块做得有多好，但如果我征求了对的建议，我本可以意识到这是自己的短板。这是我从那段经历里得到的一个深刻教训。我非常相信董事会的价值，也非常相信获得好建议的价值。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:28:26):\nAny heuristics or advice for people to know whose advice to listen to? What do you pay attention to when you're like, okay, ignore this person but listen to this person?",
+      "zh": "Lenny Rachitsky（00:28:26）：\n关于该听谁的建议，有没有什么判断法则或经验？当你决定\"这个人的话忽略，那个人的话要听\"时，你看的是什么？"
+    },
+    {
+      "en": "Bret Taylor (00:28:35):\nYeah, that one's tough. It does come down to good judgment and being judge of people's character. One thing that is particularly hard is there's not a strong correlation between the confidence with which someone expresses an opinion and the quality of that opinion. I don't want to say it's inversely correlated, but that's funny, with all the podcasts out now, if there's topics I know a lot about, sometimes the most eloquent, confident statements about things I know a lot about, are the least accurate and it sounds extremely persuasive. And so, it does require very good judgment. One thing is I think, not just asking for advice but asking people, who should I talk to get good advice? And you'll find some common answers there and that's often a really strong signal of good judgment.",
+      "zh": "Bret Taylor（00:28:35）：\n嗯，这个不好说。归根结底还是靠判断力，靠你对一个人品性的判断。有一点特别麻烦：一个人表达观点时的自信程度，和这个观点的质量之间，并没有很强的相关性。我不想说是负相关，但有意思的是，现在播客这么多，遇到我很懂的话题时，那些讲得最雄辩、最自信的论断，往往恰恰是最不准确的，而且听起来极有说服力。所以这确实需要很好的判断力。有一个办法是，不光问别人要建议，还要问：\"我该去找谁才能拿到好建议？\"你会发现有些名字反复出现，这通常是很强的信号，说明这个人判断力不错。"
+    },
+    {
+      "en": "(00:29:26):\nAnd then one thing I found is when you ask for advice, don't just ask what to do but why. Be an obnoxious two-year-old kid, why? Why? Why? Why? And really try to understand the framework that someone is using to give you advice. The interesting thing about advice is people are often extrapolating from relatively few experiences. So they will say, never do this or always do that. And it's because they had one experience where something backfired or something could have gone better if they had done it. So it's a useful anecdote, but if you don't ask why and understand they had one experience and here's what happened, it can come across as a rule when in fact, it's [inaudible 00:30:08] data and if you ask advice of three people and they all have very similar interactions, you can create a first principles framework from which that advice emerges. And when you start applying it, you're applying it with a degree of nuance that you couldn't if you're just following a rule. So, I think one is, it does come down to good judgment, I think. I don't know how to teach that.",
+      "zh": "（00:29:26）：\n还有一点我发现很有用：向别人请教时，别只问该做什么，还要问为什么。像个烦人的两岁小孩那样，为什么？为什么？为什么？为什么？真正去理解对方给出这条建议时所依据的思考框架。建议有意思的地方在于，人们往往是从相当有限的几次经历里做外推。他们会说\"千万别这么做\"或者\"一定要那么做\"，而背后可能只是某一次事情搞砸了，或者某一次要是那么做了本可以更好。这是个有用的故事，但如果你不问为什么，不了解他其实只经历过一次、当时发生了什么，它听起来就像一条铁律，而实际上它只是一个［听不清 00:30:08］数据点。如果你问三个人，他们的经历都很相似，你就能从中提炼出一个第一性原理的框架，而这些建议正是从这个框架里长出来的。等你真正去应用时，你会带着一种细腻的分寸感，那是单纯照着规则做的人所不具备的。所以我觉得，第一条还是判断力。这个我真不知道怎么教。"
+    },
+    {
+      "en": "(00:30:30):\nI'm a huge believer in good judgment. It's one of the things I hire for. I just think that's something that probably comes from a mix of self perfection. You really need to hold yourselves accountable as an entrepreneur, as a product manager. If you made a bad decision, spend time reflecting on it, number one. And really, try to understand why and try to always improve your judgment. I think at the end of the day, that is why you are a good entrepreneur, a good product manager. And number two, when you get advice, really understand where it's coming from and why so that you can create your own independent view of where that advice came from and recognize that no one's advice is statistically significant or very rarely is it. If you're getting advice on investing from Warren Buffett, yeah, okay, it's statistically significant, but most advice is like something happened to you once and you have regrets.",
+      "zh": "(00:30:30)：\n我非常看重判断力。这是我招人时看重的素质之一。我觉得它大概来自两方面的结合。第一是自我要求——作为创业者、作为产品经理，你必须真正对自己负责。如果你做了一个糟糕的决定，第一件事就是花时间复盘，认真搞清楚为什么会这样，并不断打磨自己的判断力。我认为归根结底，这才是你能成为优秀创业者、优秀产品经理的原因。第二，当你听到一条建议时，要真正理解它是从哪儿来的、为什么会有这条建议，这样你才能对它的来源形成自己独立的判断，并且意识到：没有谁的建议具备统计显著性，或者说极少有。如果你是在向沃伦·巴菲特请教投资，那好吧，那确实有统计显著性；但大多数建议不过是\"某件事在你身上发生过一次，而你为此感到后悔\"。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:31:28):\nI love that you're like, I don't know if I have a great answer then you just give us an incredible answer to this question. I want to go in a different direction. You mentioned that you describe yourself as an engineer. I know I heard you code to relax still. Let me just ask you this question, something a lot of people in college are thinking about. Do you think it still makes sense to learn to code? Do you think this will significantly change in the next few years?",
+      "zh": "Lenny Rachitsky (00:31:28)：\n我特别喜欢这一点：你先说\"我不知道自己有没有一个好答案\"，然后就给出了一个极其精彩的回答。我想换个方向聊。你提到你把自己描述为一名工程师，我也听说你现在还会靠写代码来放松。那我就问一个很多大学生都在思考的问题：你觉得现在学编程还有意义吗？你觉得这件事在未来几年会发生重大变化吗？"
+    },
+    {
+      "en": "Bret Taylor (00:31:47):\nI do still think studying computer science is a different answer than learning to code, but I would say I still think it's extremely valuable to study computer science. I say that because I think computer science is more than coding. If you understand things like Big O notation or complexity theory or study algorithms and why a randomized algorithm works and why two algorithms with the same Big O complexity, one can then practice perform better than others and why a cache miss matters and just all these little... There's a lot more to coding than writing the code. The reason I think that is I do think the act of creating software is going to transform from typing into a terminal or typing into Visual Studio code to operating a code-generating machine. I think that is the future of creating software. But I think operating a code-generating machine requires systems thinking and I think that computer science, there are other disciplines as well, but computer science is a wonderful major to learn systems thinking and at the end of the day, AI will facilitate creating this software.",
+      "zh": "Bret Taylor (00:31:47)：\n我确实认为，\"学计算机科学\"和\"学写代码\"是两个不同的问题。我会说，学计算机科学依然极有价值。之所以这么说，是因为计算机科学远不止写代码。如果你理解大 O 记号、复杂度理论，学过算法，明白随机化算法为什么有效，明白两个大 O 复杂度相同的算法为什么在实际运行中一个比另一个更快，明白缓存未命中为什么重要——所有这些细枝末节……写代码这件事，远不只是把代码敲出来。我这么说的原因是：我确实认为，创造软件这个动作会从\"在终端里敲命令、在 Visual Studio Code 里敲代码\"，转变为\"操作一台生成代码的机器\"。我认为这就是软件开发的未来。但操作这样一台机器需要系统性思维。当然还有别的专业也能培养这种思维，但计算机科学是学习系统性思维的绝佳专业。归根结底，AI 会帮你把软件造出来。"
+    },
+    {
+      "en": "(00:33:08):\nWe may do a lot more in the next few years we can't even imagine, but your job as the operator of that code-generating machine is to make a product or to solve a problem and you really need to have great systems thinking and you're going to be managing this machine that's doing a lot of the tedious work of making the button or connecting to the network. But as you're thinking of the intersection of a technology and a business problem, you're trying to affect a system that will solve that problem at scale for your customers and that systems thinking is always the hardest part of creating products.",
+      "zh": "(00:33:08)：\n未来几年我们也许能做到很多今天根本无法想象的事，但作为那台代码生成机器的操作者，你的工作是做出一个产品、解决一个问题，这真的需要出色的系统性思维。你要管理这台机器，它替你完成了大量繁琐的工作——做个按钮、连上网络之类。但当你在思考技术与业务问题的交汇点时，你真正要构建的是一个能大规模为客户解决问题的系统。而这种系统性思维，永远是做产品最难的部分。"
+    },
+    {
+      "en": "(00:33:40):\nI'll just give you, it's this cheesy simple example, but I think it's representative. At Facebook, we spent a lot of time designing the newsfeed and if you ever had a really, really good designer and they showed you at the time, a Photoshop mock-up of the newsfeed, it was just all as beautiful. The photos, the family was happy and the photo was a perfect photo and the posts were all perfectly grammatically correct and of a completely normal length and the comments and there was the like... Everything was just perfect. And then you'd implement that design and you'd look at your own newsfeed and it looked like shit because it turns out not everyone's photos were made by a professional photographer. The posts were all these different lengths. The comments were like, you suck and... All that stuff.",
+      "zh": "(00:33:40)：\n我举个例子，虽然俗套又简单，但我觉得很有代表性。在 Facebook，我们花了大量时间设计信息流（newsfeed）。如果你遇到过一个特别特别优秀的设计师，他给你看当时用 Photoshop 做的信息流视觉稿，那画面简直美不胜收：照片里一家人其乐融融，照片本身完美无瑕，每条帖子的语法都无可挑剔、长度恰到好处，评论、点赞……一切都完美。然后你把这个设计实现出来，再看自己的信息流，简直惨不忍睹——因为事实证明，不是每个人的照片都是专业摄影师拍的；帖子长短五花八门；评论内容是\"你真烂\"之类的……全是这些东西。"
+    },
+    {
+      "en": "(00:34:29):\nAnd then all of a sudden you realize that designing a newsfeed, Photoshop is the easy part. You need to actually design a system that produces both in content and visual design, like a delightful experience given input you don't control. And that's a system, it's sort of a design and it's just, what we did practically, I am sure it's changed a lot since I left in 2012, but we made a system so designers had to show their newsfeed designs with real newsfeed data that was messy rather than anything artificial because I think it forced the process to be more realistic.",
+      "zh": "(00:34:29)：\n于是你突然意识到，在 Photoshop 里设计信息流是最容易的部分。你真正要设计的是一套系统：在你无法控制的输入之下，无论内容还是视觉呈现，都能产出令人愉悦的体验。这是一个系统设计问题。我们当时的实际做法是——我确信自从我 2012 年离开后已经变了很多——我们定了一条规矩：设计师必须用真实的、乱糟糟的信息流数据来展示他们的设计稿，而不是任何人为编造的内容。因为我觉得这能倒逼整个流程更贴近现实。"
+    },
+    {
+      "en": "(00:35:10):\nBut I say that because I think that whether AI is writing code or doing the design or doing all these other things, you need to learn how to have a system in your head. You need to understand the basics of what's hard and what's easy and what's possible and what's impossible. And AI can help you do that too, by the way. But I do think that's a really useful skill. I think in general, with the advent of AI agents and AI approaching super intelligence in certain domains, I think the tools with which we do our job will change a lot. I think it's very important to have a very loose attachment to the way we do our jobs and that story that we won't talk about when I rewrote Google Maps, everyone talks about that story and I think it's because of Paul [inaudible 00:35:57] who told it on some podcasts and that's where it made the rounds.",
+      "zh": "(00:35:10)：\n我说这些是因为，无论是 AI 在写代码、做设计，还是干别的这些事，你都需要学会在脑子里装下一套系统。你需要理解最基本的东西：什么是难的、什么是容易的、什么是可能的、什么是不可能的。顺便说一句，AI 也能帮你搞懂这些。但我确实认为这是一项非常有用的能力。总的来说，随着 AI Agent 的出现，以及 AI 在某些领域逼近超级智能，我认为我们干活所用的工具会发生很大变化。我觉得非常重要的一点是：不要对自己干活的方式有太多执念。就像我重写 Google Maps 的那个故事——我们本来不打算聊它——所有人都在讲这个故事，我想是因为 Paul [听不清 00:35:57] 在某档播客上讲了它，然后就传开了。"
+    },
+    {
+      "en": "(00:36:01):\nI think that's going to end up this vestige of the past, almost like the human calculators at NASA before the computers were invented, like wow, a person was a calculator? Whoa, that's fun. Tell me that story. I think just what I was good at will no longer be useful in the future or certainly not valuable in the future and that's okay. So I think we need to have a really loose view of it, but the idea that you shouldn't study these disciplines, it's like people say, I don't want to study math because I'm not going to use it in my career for X. Well, studying maths is quite important. It teaches you how to think. It teaches you how the world works, physics, math, and I think computer science especially, at least the foundations of it, will continue to be the foundations of how we build software and understanding that when you're interacting particularly with something that's smarter than you, producing code you might not completely understand how you constrain it and how you get it to produce these outcomes. I think it will require a lot of sophistication actually.",
+      "zh": "(00:36:01)：\n我觉得这件事最终会变成一段历史遗迹，就像计算机发明之前 NASA 的\"人肉计算员\"——哇，人居然是当计算器用的？哇，真有意思，快给我讲讲这个故事。我认为我当年擅长的那件事，在未来将不再有用，或者说至少不再值钱，而这没什么关系。所以我觉得我们要以一种非常松弛的心态看待它。但要说因此就不该学这些学科，那就好比有人说\"我不想学数学，因为我以后从事 X 行业用不上\"。可学数学相当重要，它教你如何思考，教你世界如何运转——物理、数学都是如此。我认为计算机科学尤其是它的基础部分，仍将继续是我们构建软件的根基。当你与之交互的对象比你更聪明、生成的代码你未必完全看得懂时，你该如何约束它、如何让它产出你想要的结果——理解这一点，其实需要相当高的功力。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:36:59):\nThat's such a great answer. There's this always sense of this binary, should I learn to code or not? And your point here is learn to understand how engineering works and how systems work and what your code does and how it all interconnects, but the way you actually do the coding at your desk will change significantly. This reminds me of something you mentioned on a podcast recently. This idea that you think there's going to, or there should be a new programming language that is more designed for LLMs versus humans. Can you just talk about that because I think a lot of people aren't thinking about that?",
+      "zh": "Lenny Rachitsky (00:36:59)：\n这个回答太棒了。人们总有一种非此即彼的感觉：到底该不该学编程？而你的观点是：要去理解工程是怎么运作的、系统是怎么运作的、你的代码在做什么、它们如何彼此连接；但你坐在桌前实际敲代码的方式，会发生巨大变化。这让我想起你最近在一档播客里提到的一个想法：你认为将会出现、或者说应该出现一种新的编程语言，它更多是为 LLM 而非人类设计的。能聊聊这个吗？我觉得很多人还没想到这一层。"
+    },
+    {
+      "en": "Bret Taylor (00:37:27):\nI don't know if it's a language, I would call it a programming system because I think language might be too limited. My reductive version of the past, what 40 years of computers maybe more, is we created the hardware for computers, then we created punch cards, which is the way in the late '70s you would tell a computer what to do or maybe mid to late '70s. Then we invented early operating systems and time-sharing systems from the invention of things like Unix at Bell Labs and Berkeley, you ended up with the C programming language, Fortran and a lot of higher level programming languages. I think Fortran and then C.",
+      "zh": "Bret Taylor (00:37:27)：\n我不确定该不该叫\"语言\"，我会称之为\"编程系统\"，因为\"语言\"这个词可能太局限了。我对过去四十年、也许更久的计算机历史有个简化版的概括：我们先造出了计算机硬件，然后发明了穿孔卡片——那是七十年代末、或者说七十年代中后期你告诉计算机该干什么的方式。接着我们发明了早期操作系统和分时系统，从贝尔实验室和伯克利发明的 Unix 这类东西开始，最终有了 C 语言、Fortran 以及一大批更高级的编程语言。我想是先有 Fortran，然后是 C。"
+    },
+    {
+      "en": "(00:38:15):\nAnd we moved up the layers of abstraction. No one does punch cards anymore, obviously. Few people write assembly language. Some people write C, some people write REST. But a lot of people write Python and TypeScript and things like that. And as we've invented more and more abstractions, we've made it easier to do high-leverage things. So, if you look at how remarkable Google was back in the day or Google Maps, you could probably give a lot of react programmers the task of make a draggable map now and I think a lot of people could do it. That was true RND back in the day.",
+      "zh": "(00:38:15)：\n我们不断往上攀升抽象层级。显然，现在没人再用穿孔卡片了，很少有人写汇编，有些人写 C，有些人写 REST，但更多人写 Python、TypeScript 之类的东西。随着我们发明出越来越多的抽象层，做高杠杆的事情变得更容易了。所以你看，当年的 Google 或者 Google Maps 有多了不起——而现在，你大概可以把\"做一个可拖拽的地图\"这个任务交给任何一个 React 程序员，我想很多人都能做得出来。但在当年，那可是真正的研发攻关。"
+    },
+    {
+      "en": "(00:38:54):\nWhen Salesforce was created in 1998, just putting a database in the cloud was hard and that alone was a technical moat that is now trivial with Amazon Web Services and that technical moat is comically narrow, but the product moat is quite large. I think that if the act of writing code is going from something that is very costly to the marginal cost of that going to zero, how many of the abstractions that we've built are based on human program or productivity? I think a ton. I always laugh that I assume Python is probably the most common generated code just because of how much it's in the training data and data scientists love Python and I love Python too. It's such a comically bad thing for AI to generate just because it's one of the most inefficient programming languages of all time. If you know the global interpreter lock and just slow. And I've written a lot of high-scale web services and it's just quite slow and it's very hard to verify.",
+      "zh": "(00:38:54)：\nSalesforce 在 1998 年成立的时候，光是把一个数据库放到云上就已经很难了，这件事本身就构成一道技术护城河。而今天有了 Amazon Web Services，这变得轻而易举，那道技术护城河窄得可笑，但产品护城河依然很宽。我在想，如果写代码这件事从成本极高变成边际成本趋近于零，那我们建立起来的这些抽象里，有多少是建立在人的编程能力、人的生产力之上的？我觉得非常多。我常觉得好笑的一点是：我猜 Python 大概是被生成得最多的语言，就因为训练数据里它的量太大，而且数据科学家爱用 Python，我也爱 Python。但对 AI 来说，生成 Python 实在是个滑稽的选择，因为它是有史以来效率最低的编程语言之一。你要是了解全局解释器锁（GIL），就知道它就是慢。我写过很多高并发的 Web 服务，它确实相当慢，而且很难验证。"
+    },
+    {
+      "en": "(00:40:00):\nIt's not as bad as Perl, but if you have a big Python program, how many errors will you find at runtime versus before releasing it? So, Python was designed to be very ergonomic, almost looked like pseudo code for humans, for me to write code in a delightful way. That's why data scientists love it so much. So as we move to a world where let's just postulate, and I'm not sure this will be completely true, that we're not going to write a lot of code as people. We're going to be operating these code-generating machines. We probably don't care how ergonomic the programming language is. What we care about is when this machine generates code, do we know that it did what we wanted it to do? And if it doesn't do we want it to do, can we change it easily? I think there's a lot of insights in programming languages that could serve this.",
+      "zh": "(00:40:00)：\n它还没 Perl 那么糟，但如果你有一个很大的 Python 程序，有多少错误是你在运行时才发现的，而不是发布之前就发现的？Python 的设计初衷就是极其顺手，几乎像是给人看的伪代码，让我能以一种愉悦的方式写代码。这也是数据科学家如此偏爱它的原因。那么，假设我们进入这样一个世界——我先这么假定，也不确定它会不会完全成真——人类不再大量亲手写代码，而是去操作这些生成代码的机器。这时我们大概就不在乎编程语言顺不顺手了。我们在乎的是：这台机器生成代码之后，我们能不能确认它做的就是我们想要的？如果它没做到，我们能不能轻松地改？我觉得编程语言领域有很多洞见可以服务于这一点。"
+    },
+    {
+      "en": "(00:40:48):\nSo Rust I think, is interesting because if I asked you to look at a C program and say, \"Does it leak memory?\" You probably couldn't do it that well just because it's really hard and if it's a very, a million line C program, it's going to be very, very hard. If I asked you to verify that a Rust program doesn't leak memory, you would just have to compile it. And because it has compile time, memory safety, just the act of compiling successfully tells you that's true. I think we need more things like that because if an AI is generating this code, by definition, if you have to read every line that is going to be the limiting factor for producing the code or worse, you're just not going to read every line and you're going to emit a bunch of unsafe unverified code into the wild.",
+      "zh": "(00:40:48)：\n所以我觉得 Rust 很有意思。如果我让你看一个 C 程序，然后问：\"它会内存泄漏吗？\"你多半答不太好，因为这真的很难；如果是一个上百万行的 C 程序，那就难上加难。但如果我让你验证一个 Rust 程序不会内存泄漏，你只要编译一下就行。因为它有编译期的内存安全保证，编译能通过这个动作本身就告诉你结论成立。我觉得我们需要更多这样的机制。因为如果是 AI 在生成代码，那么按定义，只要你必须逐行去读，读代码就会成为产出代码的瓶颈；更糟的情况是，你干脆不逐行读了，于是把一堆不安全、未经验证的代码放到了外面。"
+    },
+    {
+      "en": "(00:41:36):\nAnd so, the question is how do you enable humans to have as much leverage as possible? Which means using computers to do the work on your behalf. You could have obviously the simplest form of this, is AI supervising AI and doing code reviews and that's great. Certainly, self-reflection is a really effective way of improving the robustness of an AI system. But I do think if it doesn't matter how tedious it is to write the code, you could probably layer on some techniques that are out of fashion, like formal verification, unit testing, other things. And if you layer all these on, I'm thinking about it as, I as a... It's like the guy in the matrix with the green letters coming down, how can I make something so I as a operator of the code generating machine can produce incredibly complex scale software, incredibly quickly and know that it works?",
+      "zh": "(00:41:36)：\n所以问题是：怎样让人获得尽可能大的杠杆？也就是让计算机替你干活。当然，最简单的形式就是让 AI 监督 AI、做 code review，这很好。自我反思确实是提升 AI 系统健壮性的有效手段。但我确实认为，既然写代码有多繁琐已经不重要了，你完全可以叠加一些如今不太流行的技术，比如形式化验证、单元测试等等。把这些都叠上去，我脑子里的画面是——我作为一个……就像《黑客帝国》里那个看着绿色字符往下落的人——我要怎么设计，才能让我这个操作代码生成机器的人，极快地造出极其复杂、规模极大的软件，并且确信它能跑通？"
+    },
+    {
+      "en": "(00:42:26):\nIf you start with that as your design center, I think you'd probably changed the languages, you'd probably changed the systems, you'd probably change all these things and you're probably going to bring to bear a lot of things. And what's really fun about it is you can loosen a lot of constraints, like coding is free. Okay, so that's neat. With that in mind, what do you want to do? What would be best suited for the language, the compiler for testing, for self-reflection, for supervisor models, all these things. I think that's more of a programming system than a language, but I think when we create something like that, it can really enable creators, builders to create incredibly robust, incredibly complex systems.",
+      "zh": "(00:42:26)：\n如果你以此为设计中心，我想你大概会换掉语言，换掉系统，换掉这一切，还会把很多东西重新搬上台面。真正有意思的地方在于，你可以松开很多约束，比如：写代码是免费的。好，这就很妙。带着这个前提，你想做什么？什么样的语言、编译器、测试机制、自我反思机制、监督模型，才是最合适的？我觉得这更像是一套编程系统，而不是一门语言。但我认为，一旦我们造出这样的东西，它就能真正让创造者、构建者做出极其健壮、极其复杂的系统。"
+    },
+    {
+      "en": "(00:43:04):\nAnd I'm super excited about VibeCoding, but I don't know generating a prototype has been the limiting factor in software ever. It's actually building increasingly complex systems and actually changing them with agility. If you look at the famous Netscape one to Netscape two rewrite, somewhat, a lot of people attribute that to part of their failure against Internet Explorer. It's like making these things is not hard. Maintaining them is hard and ensuring they're robust is hard. And I think we're in the very early phases of defining what this new system for developing software looks like and I'm very excited to see what emerges.",
+      "zh": "(00:43:04)：\n我对 Vibe Coding 非常兴奋，但我不觉得\"生成一个原型\"什么时候曾是软件的瓶颈。真正的难点是把系统越做越复杂，还能敏捷地改动它。你看 Netscape 1 到 Netscape 2 那次著名的重写，不少人把它算作他们败给 Internet Explorer 的部分原因。做出这些东西不难，维护它们才难，保证它们健壮才难。我觉得我们还处在非常早期的阶段，正在定义这套新的软件开发体系到底长什么样，我很期待看到最终浮现出来的东西。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:43:42):\nI feel like we're definitely living in the future when someone like you is suggesting that we build a matrix like experience and that's going to be potentially the future of coding and building. I can't wait for that. It feels like a great opportunity and a fun project.",
+      "zh": "Lenny Rachitsky (00:43:42)：\n当你这样的人开始建议我们去做一个《黑客帝国》式的体验，还说这可能就是编程和构建的未来时，我真觉得我们已经活在未来了。我等不及了。这听起来是个绝佳的机会，也是个有趣的项目。"
+    },
+    {
+      "en": "(00:43:57):\nThis episode is brought to you by Vanta and I'm very excited to have Christina Cacioppo CEO and co-founder Vanta joining me for this very short conversation.",
+      "zh": "(00:43:57)：\n本期节目由 Vanta 赞助。我非常高兴请到 Vanta 的 CEO 兼联合创始人 Christina Cacioppo，来做一段很短的对话。"
+    },
+    {
+      "en": "Christina Cacioppo (00:44:06):\nGreat to be here. Big fan of the podcast and the newsletter.",
+      "zh": "Christina Cacioppo (00:44:06)：\n很高兴来到这里。我是这个播客和 newsletter 的忠实粉丝。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:44:09):\nVanta is a long time sponsor of the show, but for some of our newer listeners, what does Vanta do and who is it for?",
+      "zh": "Lenny Rachitsky (00:44:09)：\nVanta 一直是节目的长期赞助商，不过对一些新听众来说，Vanta 是做什么的？面向谁？"
+    },
+    {
+      "en": "Christina Cacioppo (00:44:16):\nSure. So we started Vanta in 2018 focused on founders helping them start to build out their security programs and get credit for all of that hard security work with compliance certifications like SOC 2 or ISO 2701. Today, we currently help over 9,000 companies including some start-up household names like Atlassian Ramp and LangChain, start and scale their security programs and ultimately, build trust by automating compliance, centralizing GRC, and accelerating security reviews.",
+      "zh": "Christina Cacioppo (00:44:16)：\n好的。我们在 2018 年创办 Vanta，最初聚焦于创始人，帮他们着手搭建自己的安全体系，并通过 SOC 2、ISO 2701 这类合规认证，让这些辛苦的安全工作得到认可。今天，我们服务超过 9,000 家公司，其中包括 Atlassian、Ramp、LangChain 这些耳熟能详的名字，帮助他们启动并扩展安全体系，最终通过自动化合规、集中管理 GRC、加速安全审查来建立信任。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:44:46):\nThat is awesome. I know from experience that these things take a lot of time and a lot of resources and nobody wants to spend time doing this.",
+      "zh": "Lenny Rachitsky (00:44:46)：\n太棒了。我自己有经验，这些事既耗时间又耗资源，而且没人愿意花时间做这个。"
+    },
+    {
+      "en": "Christina Cacioppo (00:44:54):\nThat is very much our experience, but before the company and to some extent, during it. But the idea is with automation, with AI, with software, we are helping customers build trust with prospects and customers in an efficient way. And our joke, we started this compliance company so you don't have to.",
+      "zh": "Christina Cacioppo (00:44:54)：\n这也完全是我们的体会——创业之前是这样，创业过程中某种程度上也是。但我们的想法是，借助自动化、AI 和软件，帮客户以高效的方式与潜在客户和现有客户建立信任。我们常开的玩笑是：我们开了这家合规公司，这样你就不用自己开了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:45:10):\nWe appreciate you for doing that. And you have a special discount for listeners. They can get $1,000 off Vanta at vanta.com/lenny. That's V-A-N-T-A .com/lenny for $1,000 off Vanta. Thanks for that, Christina.",
+      "zh": "Lenny Rachitsky (00:45:10)：\n感谢你们做了这件事。你们还给听众准备了专属优惠：在 vanta.com/lenny 可以减免 1,000 美元。也就是 V-A-N-T-A .com/lenny，Vanta 立减 1,000 美元。谢谢你，Christina。"
+    },
+    {
+      "en": "Christina Cacioppo (00:45:25):\nThank you.",
+      "zh": "Christina Cacioppo (00:45:25)：\n谢谢。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:45:26):\nOkay. One more question along these lines and then I want to zoom out on just where AI is heading and something I love to ask folks like you that are at the cutting edge of AI is what you're teaching your kids. I know you have kids, I feel like the world is going to be very different when they grow up. What are you encouraging them to learn that you think is different maybe from previous generations to help them be successful in a world of AI abundance?",
+      "zh": "Lenny Rachitsky (00:45:26)：\n好，沿着这个话题再问最后一个问题，然后我想把视角拉远，聊聊 AI 的走向。我很喜欢问你这样处在 AI 最前沿的人一个问题：你在教你的孩子什么？我知道你有孩子，我感觉等他们长大时，世界会非常不一样。你在鼓励他们学些什么——你觉得可能和前几代人不同的东西——来帮助他们在一个 AI 极大丰裕的世界里取得成功？"
+    },
+    {
+      "en": "Bret Taylor (00:45:53):\nI don't know if I'm teaching them differently, but I'm really trying to encourage them to make AI a part of their lives. I was reflecting actually when I took the AP calculus exams in '97, '98 AB and BC, I could use a graphing calculator. And I haven't done this research I was meaning to plug this into ChatGPT before our conversation, but I'll do it after. Did the calculus exam change before and after they allowed the calculator in the exam? I assume it did. But essentially, to when you allow the calculator in the exam, you need to make sure that none of the questions benefit people for having a calculator or not, which actually forces you to rethink the problems to test calculus knowledge that don't benefit from like road arithmetic or the other things you can do on a graphing calculator.",
+      "zh": "Bret Taylor (00:45:53)：\n我不确定我教他们的方式有什么不同，但我确实在努力鼓励他们把 AI 变成生活的一部分。我其实回想了一下：我在 '97、'98 年考 AP 微积分 AB 和 BC 的时候，是可以用图形计算器的。我没做过这方面的考证，本来打算在我们聊之前把这个问题丢给 ChatGPT，结果只能事后再问了——允许在考试中使用计算器前后，微积分考试本身有没有变化？我猜是变了的。因为本质上，一旦允许带计算器进考场，你就必须确保没有任何一道题会因为考生有没有计算器而产生优劣差别，这实际上逼着你重新设计题目：要考察微积分知识，又不能让人靠机械的算术运算、或者图形计算器上的其他功能占到便宜。"
+    },
+    {
+      "en": "(00:46:47):\nI think that a lot of education doesn't presume you have a super intelligence in your pocket. And so, if you ask someone to write an essay on a book that they read, you could probably hallucinate one pretty easily from one of the big providers like ChatGPT. And maybe if you are skilled enough that prompting, maybe even your teacher won't know it's written by an AI. So what do you do? How do you teach kids differently? It's really hard for teachers right now because I think we haven't gone through the transition of adding calculators to the exams. So, I think a lot of the mechanisms we have to evaluate students are broken by the existence of ChatGPT and the like. So I think we're in a very awkward phase, but I think we can still both teach kids how to think and teach kids how to learn. And I think our education system can catch up and I actually think these models can be one of the most effective educational tools in history.",
+      "zh": "(00:46:47)：\n我觉得现在的很多教育，都没有预设你口袋里装着一个超级智能。所以，如果你让学生就自己读过的一本书写篇文章，他大概很容易就能用 ChatGPT 这类大模型服务商的产品编出一篇来。要是他的提示词技巧足够娴熟，说不定连老师都看不出这是 AI 写的。那你怎么办？该怎么换一种方式教孩子？现在当老师真的很难，因为我觉得我们还没走完\"把计算器带进考场\"那样的转型。所以我们现有的很多学生评价机制，都被 ChatGPT 这类东西打破了。我认为我们正处在一个非常尴尬的阶段，但我们依然可以既教孩子怎么思考，也教孩子怎么学习。我相信教育体系能跟上来，而且我真心认为，这些模型有可能成为历史上最有效的教育工具之一。"
+    },
+    {
+      "en": "(00:47:46):\nI don't know if you're a visual learner or reading learner. I like to read. I didn't love going to lectures. I don't learn that well from them. I like to read the book and if you have a teacher who doesn't teach in your style, you can now go home and ask ChatGPT to teach you in another mechanism. My kids use ChatGPT to quiz them before a test. You can use audio mode or chat mode. It's better than cue cards. My daughter took home a Shakespeare book, she took a picture of a page she didn't understand and ChatGPT explained it to her way better than I would've as well. I think every child in this world has a personalized tutor that can teach them in the way that they best learn, visually, over audio, reading. We have a platform that can test you, that can quiz you. I think it's really an amplifier of agency.",
+      "zh": "(00:47:46)：\n我不知道你是视觉型学习者还是阅读型学习者。我喜欢读，不太爱去听课，从讲座里学不到太多东西，我更愿意自己看书。如果碰上一位讲课风格不适合你的老师，你现在可以回家让 ChatGPT 换一种方式教你。我的孩子会在考试前用 ChatGPT 给自己出题测验，可以用语音模式，也可以用聊天模式，比抽认卡还好用。我女儿带了一本莎士比亚的书回家，把看不懂的那一页拍下来，ChatGPT 给她讲得比我自己讲得好多了。我觉得这世上每个孩子都能拥有一位私人教师，按他最擅长的方式教他——看图、听声音、或者阅读。我们有了一个能考你、能给你出题的平台。我认为它真正放大的是一个人的主动性（agency）。"
+    },
+    {
+      "en": "(00:48:39):\nI think the kids who have agency, who have aspirations to learn something, I think you have what is the best combination of every teacher you've ever had and these models and you can use it. So with my kids, my oldest daughter learned how to code and she was making a website and every time she had a question for me, I would just make her use ChatGPT. Not because I was trying to be an obnoxious father, but I'm like she needs to learn to use this tool because it's amazing.",
+      "zh": "(00:48:39)：\n我觉得对于那些有主动性、有心想学点东西的孩子来说，你等于是把你这辈子遇到过的所有好老师的优点，和这些模型结合在了一起，而且随时可用。拿我家孩子来说，我大女儿学编程，想做一个网站，每次她来问我问题，我都让她去用 ChatGPT。不是我想当个讨人嫌的爸爸，而是我觉得她必须学会用这个工具，因为它太好用了。"
+    },
+    {
+      "en": "(00:49:13):\nSo, I really am trying to have them learn how to use it constructively in their lives. But all that said, I just feel a ton of empathy for public school teachers right now. It's very hard because the technology is moving faster than our educational system. And I think particularly as it relates to evaluation, it's just really challenging for teachers right now. And I worry because these technologies amplify agency, the opposite can also be true. If you are a student trying to not learn something, I think these tools probably provide a lot of mechanisms to avoid it as well. And so, I think there's a challenge for parents and teachers and I think we're going to end up with a handful of years here.",
+      "zh": "(00:49:13)：\n所以我确实在努力让他们学会把它用在正道上。但话说回来，我现在对公立学校的老师充满同情。这太难了，技术跑得比教育体系快。尤其是在考核评价这件事上，老师们眼下真的很难。我也担心一点：既然这些技术会放大主动性，那反过来也一样成立。如果一个学生本来就不想学，这些工具恐怕也提供了大量逃避学习的办法。所以我觉得这对家长和老师都是个挑战，而且这样的日子还得持续几年。"
+    },
+    {
+      "en": "(00:49:53):\nBut I brought up the calculus AP exam because obviously, a graphing calculator is not ChatGPT, don't get me wrong. But I think we've been able to figure out a way to conform homework and in-class learning and tests around the technologies available to us fairly successfully to date. And I'm fairly confident we'll figure it out and I think it's going to... And on the much more positive side, I don't know, I went to public schools, I don't know if you did too. You end up with some pretty bad teachers at times and now, you have an outlet. You don't need to be the rich kid who can afford a tutor anymore to get tutoring. If you are a kid who excels in math and your school doesn't have advanced statistics classes, well, now you do.",
+      "zh": "(00:49:53)：\n我之所以提 AP 微积分考试，是因为——当然，图形计算器不是 ChatGPT，别误会我的意思——但我觉得到目前为止，我们已经相当成功地围绕手头的技术，把作业、课堂教学和考试都调整过来了。我挺有信心我们能搞定这件事，而且我觉得它会……换个更积极的说法吧。我上的是公立学校，不知道你是不是也是。在公立学校，你时不时会碰上一些挺糟糕的老师，而现在你有了一条出路。你不必再是那种请得起家教的富家子弟，才能获得辅导。如果你数学很好，而学校不开高等统计课，那现在，你有了。"
+    },
+    {
+      "en": "(00:50:40):\nSo I think this is just an incredibly democratizing force with kids who have agency and I think that's very exciting. I'm hopeful that there's a 11-year-old right now who's going to start a really amazing company 10 years from now whose ChatGPT is going to be their primary tutor that led to that outcome. And I think that's pretty cool.",
+      "zh": "(00:50:40)：\n所以我觉得，对于那些有主动性的孩子，这是一股极其强大的普惠力量，非常令人兴奋。我很期待：现在有个 11 岁的孩子，10 年后创办了一家了不起的公司，而 ChatGPT 就是把他带到那一步的主要老师。我觉得这挺酷的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:51:02):\nI have a two-year-old and it feels like there's a new milestone of, there's like when to give them a phone, when to give them, I don't know, Snapchat, whatever kids use these days and then it's like when to give them their first ChatGPT account. Well no, I wonder how soon that's supposed to happen.",
+      "zh": "Lenny Rachitsky (00:51:02)：\n我有个两岁的孩子，感觉育儿的里程碑又多了一个：什么时候给孩子手机，什么时候给他用……我不知道，Snapchat 之类的，反正现在小孩都在用的那些东西，然后就是——什么时候给他开第一个 ChatGPT 账号。说真的，我还挺好奇这事儿该多早发生。"
+    },
+    {
+      "en": "Bret Taylor (00:51:16):\nI think my personal take is, it's different than the former two. I don't think mobile phones are great in school or great for kids and I personally advocate for waiting a long time. But I think that ChatGPT is more like Google search and it's one thing to have a device in your pocket that's addictive and has push notifications, but it's another thing to use AI to learn. And so, I think the two are different. And I really think of AI fundamentally as a utility. I don't think a lot of parents before ChatGPT said, \"When should I let my kid use Google search?\" That's a different type of tool. I think thinking of it like that is the way I think about these technologies.",
+      "zh": "Bret Taylor (00:51:16)：\n我个人的看法是，这跟前两件事不一样。我不觉得手机在学校里、对孩子有什么好处，我个人主张尽量往后拖。但 ChatGPT 更像谷歌搜索。口袋里揣着一台会让人上瘾、不停推送通知的设备是一回事，用 AI 来学习是另一回事。所以我认为这两者不同。我从根本上把 AI 看作一种基础设施型的实用工具。在 ChatGPT 出现之前，我没见过多少家长会问：\"我该什么时候让孩子用谷歌搜索？\"那是另一类工具。我就是这样看待这些技术的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:51:55):\nIs the form factor for your kids like an iPad or a laptop or something?",
+      "zh": "Lenny Rachitsky (00:51:55)：\n你孩子用的设备形态是什么？iPad、笔记本，还是别的？"
+    },
+    {
+      "en": "Bret Taylor (00:51:58):\nYeah. They use the computer on the desk.",
+      "zh": "Bret Taylor (00:51:58)：\n嗯，他们用书桌上的那台电脑。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:52:01):\nGot it. All right. Good tips. This is good for me to learn all these things as my kid ages. Okay, I'm going to zoom out and let's talk about business strategy AI. One of the biggest questions a lot of founders think about these days is just where should I build? What will foundational model companies not squash and do themselves? Being someone building a very successful AI business and also being on the board of OpenAI, feel like you have a really unique perspective on what is probably a good idea and it's probably not a good idea. How do you think the AI market is going to play out and where do you think founders should focus and also just try to avoid?",
+      "zh": "Lenny Rachitsky (00:52:01)：\n明白了。好建议。孩子慢慢长大，这些对我都很有用。好，我们把视角拉远一点，聊聊 AI 时代的商业战略。现在很多创始人心里最大的一个问题是：我该在哪儿做？哪些事情是基础模型公司不会顺手碾过去、自己做的？你既在做一家非常成功的 AI 公司，又是 OpenAI 的董事会成员，对于什么是好主意、什么大概率不是好主意，我觉得你的视角相当独特。你认为 AI 市场会怎么演化？创始人应该聚焦在哪里，又该避开哪里？"
+    },
+    {
+      "en": "Bret Taylor (00:52:36):\nI think there's three segments of the AI market that will end up fairly meaningful markets and then I'll end with how I think it's going to play out. So first is the frontier model market or foundation model market. I think this will end up the small handful of hyperscalers and really big labs just like the cloud infrastructure as a service market. And the reason for that is that creating a frontier model is entirely a function of CapEx. And you need a company with huge amounts of CapEx capacity to build one of these models. All of the companies that were startups that tried to do this have already been consolidated or almost all of them, inflection, adapt, character and others. And I think there doesn't appear to be a viable business model for a startup because of the amount of CapEx required and there's just not enough fundraising runway to get to escape velocity. And also, the models deteriorate in value fairly quickly as an asset class.",
+      "zh": "Bret Taylor (00:52:36)：\n我觉得 AI 市场里有三个细分领域最终会成为相当有分量的市场，最后我再讲讲我认为整体格局会怎么演变。第一块是前沿模型市场，或者说基础模型市场。我认为这里最终只会剩下少数几家超大规模厂商和真正的大型实验室，就像云基础设施即服务（IaaS）市场那样。原因在于，做一个前沿模型完全是资本开支（CapEx）的函数，你需要一家有巨额资本开支能力的公司才能造出这样的模型。所有试图做这件事的创业公司，已经被整合掉了，或者说几乎全部——Inflection、Adept、Character 等等。我认为对创业公司来说，这里似乎不存在可行的商业模式，因为所需的资本开支太大，融资跑道根本不足以让你达到逃逸速度。而且作为一类资产，模型的价值衰减得相当快。"
+    },
+    {
+      "en": "(00:53:33):\nAnd so, you need just a lot of scale to make a return on the investment for a model that deteriorates in value so quickly. So, I think that's going to end up probably no entrepreneur should build a frontier model. That's my take.",
+      "zh": "(00:53:33)：\n所以，面对一个价值衰减这么快的模型，你需要极大的规模才能收回投资。因此我的判断是：创业者大概不该去做前沿模型。这是我的看法。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:53:47):\nUnless you're Elon.",
+      "zh": "Lenny Rachitsky (00:53:47)：\n除非你是马斯克。"
+    },
+    {
+      "en": "Bret Taylor (00:53:51):\nYeah. Oh, yeah. He's different. And he has the capacity to raise billions in capital and my guess is most of your other listeners don't, and then he is the greatest of all time for reason and he's different. You don't compare yourself to him. The other part of the market is the tooling, and I think there's a lot of folks selling pickaxes in the Gold Rush. This is data labeling, services. This is data platforms, it's eval tools. More specialized models like 11 Labs has a great set of voice models that a lot of companies use that are really high quality and it's like if you're trying to be successful in AI, what are the different tools and services that you need?",
+      "zh": "Bret Taylor (00:53:51)：\n对，哦对，他是另一回事。他有能力融到几十亿美元，而我猜你的其他听众大多没有这个本事；再说他是史上最强，自有其道理，他是个例外，你别拿自己去跟他比。市场的第二块是工具层，我觉得有很多人在淘金热里卖铲子：数据标注服务、数据平台、评测（eval）工具，还有更专用的模型——比如 ElevenLabs 有一整套很棒的语音模型，质量非常高，很多公司都在用。思路就是：如果你想在 AI 上做成事，你需要哪些工具和服务？"
+    },
+    {
+      "en": "(00:54:31):\nThere is some risk to the tooling market because it's pretty close to the sun. So, if you look at the infrastructure as a service market and the cloud tooling market like the Confluent and Databricks and Snowflake, a lot of the Amazon and Azure and others have competing products in those areas because they're very adjacent to the infrastructure itself and every infrastructure provider is trying to differentiate by moving up the stack and you're right there.",
+      "zh": "(00:54:31)：\n工具层市场是有风险的，因为它离太阳太近了。你看看基础设施即服务市场和云工具市场，比如 Confluent、Databricks、Snowflake，亚马逊、Azure 等厂商在这些领域都有竞品，因为它们与基础设施本身高度相邻，而每一家基础设施提供商都想往上层走来做差异化——而你正好就站在那儿。"
+    },
+    {
+      "en": "(00:54:57):\nSo, there's some real meaningful companies as I mentioned, like Snowflake, Databricks, Confluent and others, but there's a lot of others that were obviated by technology from the infrastructure providers themselves. So those companies probably are the most at risk for a developer day from one of these big foundation model companies releasing exactly what they do. So there's probably a lot of people who need your tool, but the question will be if or when is probably the right way to think about it, one of these large infrastructure providers introduces a competitor, why will people continue to choose you? So it's a good market but it's a little bit close to the end as I said.",
+      "zh": "(00:54:57):\n所以，正如我提到的，确实有一些很有分量的公司，比如 Snowflake、Databricks、Confluent 等等，但也有大量公司被基础设施提供商自己的技术给淘汰掉了。这些公司恐怕风险最大——某家大型基础模型公司开个开发者大会，发布的东西就正好把它们做的事覆盖了。所以，需要你这个工具的人可能很多，但问题在于：某家大型基础设施提供商推出竞品，是迟早的事，用\"会不会\"还是\"什么时候\"来思考这个问题才更准确——到那时，人们为什么还会继续选你？所以这是个好市场，但就像我说的，离太阳有点近。"
+    },
+    {
+      "en": "(00:55:38):\nThen there's the applied AI market. I think this will play out for companies who build agents. I think agent is the new app. I think that's going to be the product form factor. There's companies like Sierra, we help companies build agents to answer the phone or answer the chat for customer experience and customer service. There's companies like Harvey that make agents for both a legal, paralegal profession, anti-trust reviews, reviewing contracts etc, etc. There's companies that do content marketing. There's companies that do supply chain analysis. I think this is like the software as a service market. They'll probably be higher margin companies because you're selling something that achieves a business outcome as opposed to being a byproduct of the models themselves. They will almost certainly pay taxes down to the model providers, which is why those model providers will end up extremely large scale but probably slightly lower margin and I think the market for them will be probably less technical.",
+      "zh": "(00:55:38):\n再就是应用层 AI 市场。我觉得这个市场会在做 Agent 的公司身上展开。我认为 Agent 就是新一代的应用，它会成为产品的形态。有像 Sierra 这样的公司，我们帮企业构建 Agent，用来接电话、接在线聊天，服务客户体验和客户服务；有像 Harvey 这样的公司，为法律、律师助理这类职业做 Agent，做反垄断审查、合同审阅等等；还有做内容营销的公司，做供应链分析的公司。我觉得这就像 SaaS（软件即服务）市场。它们的利润率大概会更高，因为你卖的是能达成某种业务成果的东西，而不是模型本身的副产品。它们几乎肯定要向模型提供商\"交税\"，这也是为什么那些模型提供商最终规模会极其庞大，但利润率可能略低一些，而且我觉得它们面对的市场技术性会更弱。"
+    },
+    {
+      "en": "(00:56:37):\nIf you think about the purest form of software as a service, it's not like you ask what database do you use? It's really about the feature and function. I think that's where agents will go. I think it's going to be more about product than it is about technology over time. Just going back to my metaphor, in 1998 when Mark and Parker started Salesforce, just getting that database running in the cloud was like a technical achievement. Nowadays, no one asks about that because you can just spin up a database in AWS or Azure and it's like no problem. I think today, orchestrating an agentic process on top of the models, sounds really fancy and it's really hard and all that stuff. I'm pretty sure that's going to be easy in three or four years. It's just like just as the technology improves. And so, over time you say, what is an agent company? Well, it looks a little bit like [inaudible 00:57:30] as a service.",
+      "zh": "(00:56:37):\n想想最纯粹形态的 SaaS：没人会问你用的是什么数据库，大家关心的是功能和特性。我觉得 Agent 也会走到这一步。随着时间推移，重点会越来越偏向产品，而不是技术。回到我刚才那个比喻：1998 年 Mark 和 Parker 创办 Salesforce 的时候，光是把数据库跑在云上就算是一项技术成就。今天没人问这个了，因为你在 AWS 或 Azure 上随手就能起一个数据库，完全不是问题。我觉得今天，在模型之上编排一套 Agent 流程，听起来很高大上，也确实很难，诸如此类。但我很确定，三四年后这事会变得很容易，就像技术进步带来的其他变化一样。所以久而久之，你再问\"一家 Agent 公司是什么样的\"，它看起来就有点像 [听不清 00:57:30] 即服务。"
+    },
+    {
+      "en": "(00:57:30):\nYou talk a little bit less about how you deal with the models in the same way modern SaaS, few people ask what database you use, but you'll probably ask a lot about the workflows and what business outcomes that you're driving. Are you generating leads for a sales team? Are you minimizing your procurement spend? Whatever value you're providing, it's going to slowly evolve towards that.",
+      "zh": "(00:57:30):\n你会少谈一些自己是怎么跟模型打交道的，就像今天的 SaaS，很少有人问你用什么数据库；但你大概会被大量追问工作流，以及你在推动什么业务成果。你是在为销售团队生成线索吗？你是在压低采购支出吗？不管你提供的是什么价值，都会慢慢朝这个方向演化。"
+    },
+    {
+      "en": "(00:57:53):\nI'm very excited. I don't think startups should probably build foundation models. But you can shoot your shot if you have a vision for the future, go for it. But I think it's probably a challenging market that's already consolidated. I'm very excited about the other two markets. I'm particularly excited as building agents becomes easier, to see a lot of long tail agent companies come out. I was looking at a website for the top 50 software companies in the stock market and obviously, the top five are the big, big boom ones like Microsoft, Amazon, Google, all that, but the next 50 are all SaaS companies and some of them are very exciting, some of them are super boring, but this is how the software market has evolved and I think we're going to see something similar with agents.",
+      "zh": "(00:57:53):\n我非常兴奋。我不认为创业公司应该去做基础模型。当然，如果你对未来有自己的愿景，也可以放手一搏，去试试。但我觉得那是个很有挑战、而且已经高度集中的市场。另外两个市场让我非常兴奋。尤其是随着构建 Agent 变得越来越容易，我特别期待看到大量长尾的 Agent 公司冒出来。我之前看过一个网站，列了股市上市值最高的 50 家软件公司，显然前五名都是微软、亚马逊、谷歌这种巨无霸，但接下来的那批全是 SaaS 公司，有些非常令人兴奋，有些超级无聊——软件市场就是这么演化过来的，我觉得 Agent 领域也会出现类似的情况。"
+    },
+    {
+      "en": "(00:58:38):\nIt's not just going to be these huge markets like we're in customer service and software engineering. It's going to be a lot of things where people are spending a lot of time and resources that an agent can just solve, but it requires an entrepreneur who actually understands that business problem, and deeply, and I think that's where a lot of the value is going to be unlocked in the AI market.",
+      "zh": "(00:58:38):\n不会只有客户服务、软件工程这类巨大的市场。还会有很多场景，人们在其中投入了大量时间和资源，而一个 Agent 就能把它解决掉——但这需要一个真正理解那个业务问题、而且理解得很深的创业者。我觉得 AI 市场的很大一部分价值，就会在这里被释放出来。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:59:00):\nThat is incredibly helpful. This makes me think about, I had Marc Benioff on the podcast, you guys were co-CEOs and he was extremely agent-pilled. All he wanted to talk about was Agentforce. Clearly you're also very agent-pilled. What is it that-",
+      "zh": "Lenny Rachitsky (00:59:00):\n这太有帮助了。这让我想起，我请 Marc Benioff 上过这个播客，你们俩当时是联席 CEO，他简直是彻底\"Agent 上脑\"了，满口只想聊 Agentforce。显然你也非常\"Agent 上脑\"。到底是什么——"
+    },
+    {
+      "en": "Bret Taylor (00:59:14):\nI've never heard the term agent-pilled [inaudible 00:59:18].",
+      "zh": "Bret Taylor (00:59:14):\n我还从没听过 \"agent-pilled\" 这个词 [听不清 00:59:18]。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:59:18):\nClearly you guys saw something that was just like, okay, we need to go all in on agents. This is the future. What is it you think people are missing about just why this is such a critical change in the way software is going to work? What are people not seeing?",
+      "zh": "Lenny Rachitsky (00:59:18):\n显然你们看到了某种东西，让你们觉得：好，我们必须全力押注 Agent，这就是未来。你觉得关于\"为什么这会是软件运作方式的一次关键变革\"，人们忽略了什么？大家没看到的是什么？"
+    },
+    {
+      "en": "Bret Taylor (00:59:31):\nIf you talk to an economist like Larry Summers who, on the OpenAI board with me, they'll talk about what is the value of technology? Will it help strive productivity in the economy. And if you look at one of the big jumps in productivity in the economy was in the '90s, and I think a lot of folks I talked to think it was actually that very first wave of computing where people made ERP systems and just put accounting into computers and databases, even mainframes, we're talking like the PC era. Because it was such a huge step-up, just imagine the ledgers of numbers that you'd have for a large multinational company before and it truly just transformed departments.",
+      "zh": "Bret Taylor (00:59:31):\n如果你跟经济学家聊聊，比如和我一起在 OpenAI 董事会的 Larry Summers，他们会谈技术的价值是什么？它能不能推动经济中的生产率提升。你看经济史上生产率的一次大跃升发生在 90 年代，我和很多人聊过，大家觉得那其实要归功于最早那一波计算浪潮——人们做出 ERP 系统，把会计搬进计算机和数据库，甚至是大型机，我们说的还是 PC 时代。因为那是一次巨大的台阶式提升，你只要想象一下，在那之前，一家大型跨国公司得有多少本记满数字的账簿——它真的彻底改造了一个个部门。"
+    },
+    {
+      "en": "(01:00:14):\nI'll give you a little toy example. My dad just retired. He was a mechanical engineer and he was talking about when he first started his career in the late '70s and he went into a mechanical engineering firm, the majority of the firm were drafts people. So basically, you take an engineering design but you needed to do all the different vantage points and for all the different floors and to give to the contractor to do the thing. Now, there are zero drafts people at his company. You just make the design in first AutoCAD and now Revit and it's a 3D model and the drafting has actually been eliminated. It's just not a thing one needs to do anymore. The actual design and drafting, drafting is not a thing that exists. It's just a design. That's true productivity gains, right? It's like the job of the mechanical engineering firm was to do a design. The drafting was this necessary output for the contractor, but it wasn't really adding value. It was just like the supply chain change.",
+      "zh": "(01:00:14):\n给你举个小例子。我爸刚退休，他是机械工程师。他讲起自己 70 年代末刚开始工作时进了一家机械工程公司，那时候公司里大多数人都是制图员。 basically，你有了一个工程设计，但还得画出各个视角、各个楼层的图纸，交给承包商去施工。现在他公司里一个制图员都没有了。你直接在 AutoCAD、如今是 Revit 里做设计，那是一个三维模型，制图这件事实际上被消灭了，它不再是人们需要做的事。设计和制图这两件事里，制图已经不存在了，只剩设计。这才是真正的生产率提升，对吧？机械工程公司的工作本来就是做设计，制图只是为了交给承包商而必须产出的东西，它本身并不真正创造价值，只是供应链上的一个环节变化。"
+    },
+    {
+      "en": "(01:01:12):\nIf you look at the history of the software industry from the PC on, there's been meaningful productivity gains but just not nearly as meaningful as that first huge jump. And I'm not smart enough to know exactly why, but it is interesting, the promise of productivity gains from technology hasn't been as realized I think as some people thought. I think agents will truly start to bend the curve again like we did in the very early days of computing because software is going from helping an individual be slightly more productive to actually accomplishing a job autonomously. And as a consequence, just like you don't need drafts people in a mechanical engineering firm, you just won't need someone doing that thing anymore. It means they can do something else that's higher leverage and more productive and you can actually... A smaller group of people can accomplish more and truly drive productivity gains in the economy.",
+      "zh": "(01:01:12):\n如果你看从 PC 之后软件行业的历史，确实有过可观的生产率提升，但远不如最初那次大跃升那么显著。我没那么聪明，说不清确切原因，但有意思的是，技术带来生产率提升的这个承诺，我觉得并没有像有些人预期的那样兑现。我认为 Agent 会真正让这条曲线重新弯上去，就像计算技术最早期那样，因为软件正在从\"帮一个人稍微更高效一点\"，变成\"自主完成一项工作\"。结果就是，就像机械工程公司不再需要制图员一样，你也不再需要有人去做那件事了。这意味着他们可以去做杠杆更高、更有产出的事，你实际上可以……用更少的一群人完成更多事情，真正推动经济中的生产率提升。"
+    },
+    {
+      "en": "(01:02:15):\nAnd I think if you've ever sold enterprise software, you end up in these discussions as a vendor with the customer where you'll have a value discussion and you'll do these somewhat convoluted things like okay, it's like you're selling a sales thing. Okay, well, if every salesperson sells 5% more... And you should pay us a million dollars. And it's roughly that conversation and it's so unattributable especially... And it's why it's so hard to sell productivity software, which I learned the hard way, it's just hard to know what's the value of making everyone 10% more productive? Did you actually make them 10% more productive or did something else change? You don't really know all these things. But now with an agent actually accomplishing a job, not only is it actually truly driving productivity in a very real way, but it's measurable as well.",
+      "zh": "(01:02:15):\n我觉得，只要你卖过企业软件，作为供应商就会和客户陷入这样的讨论：你们要谈价值，然后做一些相当绕的推演，比如你卖的是销售相关的东西，好吧，如果每个销售的业绩多 5%……那你就该付我们一百万美元。大致就是这么个对话，而且归因极其困难，尤其是……这也是为什么生产率类软件那么难卖——我是吃过苦头才明白的——让人人效率提高 10%，到底值多少钱？你真的让他们提高了 10%，还是别的什么东西变了？这些你其实都说不清。但现在，Agent 是真的在完成一项工作，它不仅以非常实在的方式真正推动了生产率，而且是可衡量的。"
+    },
+    {
+      "en": "(01:03:10):\nSo all those things combined means I think this is actually a step change in how we think about software because it does a job autonomously, which is more self-evident, a productivity driver. It's measurable so people value it differently as well, which is why I also believe in outcomes-based pricing for software.",
+      "zh": "(01:03:10)：\n所以这些因素加在一起，我认为这确实是我们看待软件方式的一次阶跃式变化——因为它能自主完成一项工作，作为生产力的驱动力更加不言自明。而且它是可衡量的，所以人们对它的价值判断也不一样了。这也是我为什么相信软件应该采用基于结果的定价（outcomes-based pricing）。"
+    },
+    {
+      "en": "(01:03:32):\nAnd all of that combined to me, it feels like as significant as the cloud or I think more technologically, but just in terms of how it transforms the business model of the software industry where there's going to be a before and after. I don't know how many people still sell perpetually licensed on premises software, but it's de minimis at this point. I think we're going to go through a similar transition. The whole market is going to go towards agents. I think the whole market is going to go towards outcomes-based pricing, not because it's the only way, but the market is going to pull everyone there because it's just so obviously the correct way to build and sell software.",
+      "zh": "(01:03:32)：\n所有这些加起来，对我来说，其意义不亚于云计算——从技术上讲我觉得甚至更大——但仅就它如何改变软件行业的商业模式而言，会出现一个明显的\"之前\"和\"之后\"。我不知道现在还有多少人在卖永久授权、本地部署的软件，但这个比例已经微乎其微了。我认为我们会经历一次类似的转变。整个市场都会转向 Agent，整个市场也都会转向基于结果的定价。不是因为这是唯一的方式，而是市场会把所有人往那个方向拉，因为这显然就是构建和销售软件的正确方式。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:04:08):\nLet me pull on that last thread. So we had Madhavan on the podcast recently, pricing expert, legend, monetizing innovation author and he talked about pricing strategy for AI companies and he was very much in your camp of, if you can, you need to price your product as an outcome-based product and the access uses exactly what you shared, which is, you can do that if you can attribute the impact and it's autonomous, it's running on its own. And he actually used Sierra as one of the shining examples of this being successful. Can you just briefly just explain a little bit what is outcome-based pricing for people that haven't heard this term before and then just how does it work for Sierra to give an example?",
+      "zh": "Lenny Rachitsky (01:04:08)：\n我想顺着最后这条线再往下聊聊。我们最近请了 Madhavan 上播客，他是定价专家、传奇人物，《Monetizing Innovation》（《变现创新》）的作者。他谈到了 AI 公司的定价策略，观点和你高度一致：只要条件允许，你就应该把产品按结果来定价。他用的判断标准和你刚才分享的完全一样——如果你能把影响归因清楚，而且它是自主运行、自己跑的，那你就可以这么做。他还把 Sierra 当作这方面成功的一个典范案例。你能不能简单解释一下，对没听过这个词的人来说，什么是基于结果的定价？然后再举个例子说说 Sierra 是怎么做的？"
+    },
+    {
+      "en": "Bret Taylor (01:04:45):\nYeah, I'll start with the example and then I'll broaden it. So at Sierra, we help companies make customer facing AI agents primarily for customer service, but more broadly, for customer experience. So if you have a problem with your [inaudible 01:04:58], you'll call or chat with Harmony, who's their AI agent. If you have ADT home security and your alarm doesn't work, you can chat with their AI agent. Sonos speakers, a lot of different consumer brands. And if you think about running a call center, there's a cost for every phone call that you take. Most of it is labor costs, but if you have, let's just say a typical phone call is anywhere between 10 and $20 USD. Some of it's software, some of it's telephony, but a lot of it is just like the hourly wage of the person answering the phone.",
+      "zh": "Bret Taylor (01:04:45)：\n好，我先讲例子，再展开说。在 Sierra，我们帮企业打造面向客户的 AI Agent，主要用于客服，但更广义地说是客户体验。比如你的 [听不清 01:04:58] 出了问题，你可以打电话或者跟 Harmony 聊天，那是他们的 AI Agent。如果你用的是 ADT 家庭安防，报警器不工作了，你可以和他们的 AI Agent 对话。还有 Sonos 音箱，以及很多不同的消费品牌。你想想运营一个呼叫中心的成本：每接一通电话都是有成本的，其中大部分是人力成本。假设一通典型的电话成本在 10 到 20 美元之间，一部分是软件，一部分是通信线路，但很大一部分其实就是接电话那个人的时薪。"
+    },
+    {
+      "en": "(01:05:32):\nSo if an AI agent can take that call and solve it, that is in the industry often called a call deflection or a containment. And that essentially means you saved, call it $15 because you didn't have to have someone pick up the phone. So in our industry, basically we say, \"Hey, if the AI agent solves the customer's problem, they're happy with it and you didn't have to pick up the phone,\" there's a pre-negotiated rate for that and we call it resolution based. There are other outcomes as well. We have some sales agents being paid a sales commission, believe it or not. We do. We really think of our agents as truly customer experience like the concierge for your brand and we want to make sure that our business model is aligned with our customer's business model.",
+      "zh": "(01:05:32)：\n所以如果一个 AI Agent 能接下这通电话并解决问题，行业里通常称之为\"来电分流\"（call deflection）或\"自助闭环\"（containment）。这本质上意味着你省下了大约 15 美元，因为你不需要让人去接这个电话。所以在我们这个行业，基本上我们会说：\"如果 AI Agent 解决了客户的问题，客户满意，而你不用派人接电话\"，那就按一个事先谈好的费率结算，我们称之为基于解决结果的计费（resolution based）。还有其他类型的结果。信不信由你，我们有一些销售 Agent 是按销售佣金拿钱的。真的。我们确实把自家的 Agent 看作真正的客户体验角色，就像品牌的礼宾管家，我们希望确保自己的商业模式和客户的商业模式是对齐的。"
+    },
+    {
+      "en": "(01:06:22):\nAs you said, these agents need to be autonomous and the outcome has to be measurable. That's not always possible, but I think it's broadly possible. And what's really neat about it is if you talk to any CFO or head of procurement with their big vendors, they look at the bill of materials and it's overwhelming and it's impossible to know if you're getting the value that you hoped from that contract. I think consumption based, which was popular particularly in the infrastructure space is closer to it. But I'm not sure a token is actually a good measure of value from AI either. I always use the analogy, like right now, most of the coding agents are priced per token or per utilization, but there's this famous story of an Apple engineer who had a bad manager who's like had you report how many lines of code you wrote every day? Which every engineer in the world knows is an idiotic way to measure productivity.",
+      "zh": "(01:06:22)：\n正如你所说，这些 Agent 必须是自主的，结果必须是可衡量的。这不是在所有场景下都成立，但我认为在大多数场景下是可行的。这里面特别妙的一点是：你去问任何一位 CFO 或者采购负责人，面对大供应商时，他们看着那份物料清单（bill of materials）会觉得一头雾水，根本没法判断这份合同有没有带来当初期望的价值。我觉得按用量计费（consumption based）——尤其在基础设施领域很流行——离这个目标更近一些。但我不确定 token 是不是衡量 AI 价值的好指标。我常打一个比方：现在大多数编程 Agent 都是按 token 或按使用量计费的，但有个著名的故事，说苹果有位工程师碰上了一个糟糕的经理，要求他每天汇报自己写了多少行代码——全世界的工程师都知道，这是衡量生产力最愚蠢的方式。"
+    },
+    {
+      "en": "(01:07:16):\nHe famously went in with a report that had a negative number because I think he did a big refactoring, deleted a bunch and it was his way of saying like, fuck you to the man. I think tokens are similar. Yeah, you used a lot of tokens, like good for you, did it produce a pull request that was good? And I think that's the whole point of all this. I think there's a huge difference between outcomes-based pricing and usage based pricing because especially in AI, they're not necessarily even correlated and you could have a long phone call and not solve the customer's problem and they give you a negative review online and call the call center again, all that effort was for nothing. In fact, you might've added negative value. And so, I am a huge believer in this.",
+      "zh": "(01:07:16)：\n后来这位工程师交上去一份报告，数字是负的，我记得是因为他做了一次大规模重构，删掉了一大堆代码，这就是他对管理层说\"去你的\"的方式。我觉得 token 也是类似的道理。是啊，你用了很多 token，恭喜你了，但它有没有产出一个像样的 pull request？我觉得这才是整件事的关键。基于结果的定价和基于用量的定价之间有巨大差别，尤其在 AI 领域，两者甚至不一定相关。你可能打了一通很长的电话，却没解决客户的问题，客户在网上给你差评，然后又打了一次客服热线——所有这些努力都白费了。事实上，你可能还创造了负价值。所以我极其信奉这套逻辑。"
+    },
+    {
+      "en": "(01:07:58):\nAnd what's fun about it is it really just aligns... I think every technology company aspires to be a partner, not a vendor. And I think at Sierra, we are truly a partner to every single one of our customers because we're all aligned on what we want to achieve. And I think that is really where the software industry should go. It requires a lot of different shape of a company. You have to be able to help your customers achieve those outcomes. You can't just throw software at the wall because you'll never get paid if it doesn't. Your orientation becomes so extremely customer-centric when you do this the right way. I think it's just a better version of the software industry. So I think it's right from first principles, it's right for procurement partners and I think it's right for the world.",
+      "zh": "(01:07:58)：\n有意思的地方在于，它真正实现了利益对齐……我觉得每家科技公司都想成为合作伙伴，而不是供应商。我认为在 Sierra，我们对每一位客户来说都真正是合作伙伴，因为我们在要达成什么目标这件事上完全一致。我觉得这才是软件行业应该走的方向。这要求公司呈现出一种很不一样的形态：你必须有能力帮客户拿到那些结果。你不能只是把软件往墙上一扔就不管了，因为如果没效果，你根本收不到钱。当你把这件事做对了，你的取向会变得极度以客户为中心。我认为这就是软件行业更好的一个版本。所以从第一性原理看它是对的，对采购方来说是对的，对整个世界来说也是对的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:08:43):\nWe've been chatting a little bit about productivity gains. There's a lot of skepticism in the headlines these days of just like what is AI actually doing? Is it actually helping people be more productive? There was a recent study actually, I don't know if you saw, where they showed engineers were less productive with AI because it was just putting them in different directions. They had to research all what's going wrong here? So I think CX is a really good example where you clearly are seeing gains. Are you seeing actual gains at your company or any other company you work with outside of CX in terms of productivity that is like clearly yes, this is working and a huge deal?",
+      "zh": "Lenny Rachitsky (01:08:43)：\n我们刚才聊了一些生产力提升的话题。现在媒体上有不少质疑声：AI 到底在干什么？它真的让人更高效了吗？最近有一项研究，不知道你看到没有，结果显示工程师用了 AI 之后反而效率更低了，因为 AI 把他们引向了不同的方向，他们得花时间去排查\"这里到底哪儿出问题了\"。所以我觉得客户体验（CX）是个很好的例子，收益是看得见的。那在你自己公司，或者你合作的其他公司里，在 CX 之外的领域，你有没有看到实实在在的生产力收益，就是那种明确可以说\"没错，这东西管用，而且影响巨大\"的？"
+    },
+    {
+      "en": "Bret Taylor (01:09:15):\nI'm extremely bullish on the productivity gains from AI, but I do think the tools and products right now are somewhat immature and it's quite counterintuitive. So, for example, almost every software engineering firm I know uses something like Cursor to help their software engineers. Most people use Cursor right now as a coding autocomplete, though they have a lot of agentic solutions and there's a lot of... OpenAI has Codex and Cloud has... I can't remember the Anthropic products. So there's lots of agentic agents coming as well. One of the interesting things because the technology is immature, the code it produces often has problems. There's a lot of people approaching this to actually realize those productivity gains because as any engineer who's written a lot of code will tell you, it's pretty easy to look at and edit and fix code you wrote.",
+      "zh": "Bret Taylor (01:09:15)：\n我对 AI 带来的生产力提升极其看好，但我确实认为现在的工具和产品还不太成熟，而且情况相当反直觉。举个例子，我认识的几乎每一家软件工程公司都在用 Cursor 之类的工具来辅助工程师。目前大多数人把 Cursor 当成编程自动补全在用，尽管他们有很多 agentic 的方案，而且这类东西还有很多……OpenAI 有 Codex，Cloud 有……我记不清 Anthropic 的产品名了。总之各种 agentic 的 Agent 也在不断涌现。有意思的一点是，由于技术还不成熟，它生成的代码经常有问题。很多人正在摸索该怎么真正把生产力收益兑现出来，因为任何一个写过大量代码的工程师都会告诉你：看自己写的代码、改自己写的代码、修自己写的 bug，是相当容易的。"
+    },
+    {
+      "en": "(01:10:10):\nReviewing other people's code or particularly finding a subtle logical error in someone else's code is actually really hard. It's actually much harder than editing code that you wrote yourself. So if the code produced by a coding agent is often incorrect, it actually can take a lot of cognitive load and time to fix it. And in fact, if you end up producing lots of issues with your customers, you could end up producing a lot of features, but actually, is like mucking up the machine a little bit and having something that's not ideal. There's a couple of techniques that I think are interesting. First, I think there's a lot of AI starts now working on things like code reviews. I think this idea of self-reflection in agents is really important. Having AI supervise the AI is actually very effective. Just think about it this way, if you produce an AI agent that's right 90% of the time, that's not that great, but how hard would it be to make another AI agent to find the errors the other 10% of the time? That might be a tractable problem.",
+      "zh": "(01:10:10):\n审查别人的代码，尤其是要在别人写的代码里找出一个隐蔽的逻辑错误，其实非常难。这比修改自己写的代码难得多。所以，如果编程 Agent 生成的代码经常出错，修复它反而会消耗大量的脑力和时间。事实上，如果你因此给客户制造了一堆问题，那你可能确实产出了很多功能，但实际上是把整台机器搞得有点乱，结果并不理想。有几种做法我觉得挺有意思。第一，现在有很多 AI 初创公司在做代码审查这类事情。我认为 Agent 的自我反思这个思路非常重要。让 AI 来监督 AI，效果其实很好。你可以这样想：如果你做出一个正确率 90% 的 AI Agent，那不算特别好；但再做一个 AI Agent，专门去找出剩下那 10% 的错误，难度有多大？这可能是个可解的问题。"
+    },
+    {
+      "en": "(01:11:10):\nAnd if that thing's right 90% of the time, just for argument's sake, you can wire those things together and have something that's right 99% of the time. So it's just a math problem and it turns out that you can make something to generate code, you can make something to review code and you're essentially using compute for cognitive capacity and you can layer on more layers of cognition and thinking and reasoning and produce things increasingly robust. So I'm very excited about that. The other thing though is root cause analysis. So we have an engineer at Sierra who exclusively focuses on the model context protocol server serving our cursor instance. And our whole philosophy is, if cursor generated something incorrect, rather than just fixing it, try to root cause it. Try to get it so the next time Cursor will produce the correct code and essentially, is context engineering.",
+      "zh": "(01:11:10):\n假设这第二个东西的正确率也是 90%——纯粹为了举例——你把两者串起来，就能得到一个正确率 99% 的系统。所以这就是道数学题。事实证明，你可以做一个东西来生成代码，再做一个东西来审查代码，本质上就是用算力换认知能力，而且你可以一层层叠加更多的认知、思考和推理，让产出越来越稳健。这一点让我非常兴奋。另一件事是根因分析。我们 Sierra 有一位工程师，专门负责为我们内部的 Cursor 实例提供服务的 Model Context Protocol（MCP）服务器。我们的整套理念是：如果 Cursor 生成了错误的东西，不要只是把它改对，而要做根因分析，想办法让 Cursor 下一次就能生成正确的代码——本质上，这就是上下文工程（context engineering）。"
+    },
+    {
+      "en": "(01:12:05):\nWhat context did Cursor not have that would've been necessary to produce the right outcome? So I think people who are trying to get productivity gains in departments like software engineering need to stop waiting for the models to magically work if they want to see the gains now. And you really have to create root cause analysis and systems and say, how do we go root cause every bad line of code and actually give the right context and produce the right system so the models can do it today? Over time that'll probably be less necessary and you'll have less context engineering necessary to do it, but you really have to think of this as a system and I think people are waiting for the models to just magically get better. And I'm like, well that will happen eventually, but if you want the gains now you got to put in the work. That's essentially why applied AI companies exist.",
+      "zh": "(01:12:05):\nCursor 缺了哪些上下文，才没能得出正确的结果？所以我认为，想在软件工程这类部门拿到生产力提升的人，如果想现在就见到收益，就别再等着模型哪天突然变神奇。你必须真正建立起根因分析的机制和系统，问自己：我们怎么对每一行糟糕的代码做根因分析，给出正确的上下文、搭出正确的系统，让模型今天就能干成这件事？随着时间推移，这种必要性大概会降低，需要做的上下文工程也会越来越少，但你真的得把这当成一个系统来看。我觉得很多人都在等模型自己神奇地变好。我的看法是：那一天终究会来，但如果你想现在就拿到收益，就得下功夫。这基本上就是应用型 AI 公司存在的理由。"
+    },
+    {
+      "en": "(01:12:53):\nAnd the work is non-trivial, but you can do it. And so, for customers using platforms like Sierra, yeah, AI agents aren't perfect, but we're creating a system that lets customers create a virtuous cycle of improvement. If you want to go from a 65% automated resolution rate to 75%, we have a billion tools to let AI help you do that, identify opportunities for improvement, figure out why people are frustrated, what new capabilities can we add to our agent to improve the resolution rate? And you let AI put the needles at the top of the haystack on your behalf and I think that's really the way to optimize these systems.",
+      "zh": "(01:12:53):\n这些工作并不轻松，但你做得成。所以对于使用 Sierra 这类平台的客户来说，是的，AI Agent 并不完美，但我们在打造一套系统，让客户能形成持续改进的良性循环。如果你想把自动解决率从 65% 提到 75%，我们有一大堆工具，让 AI 来帮你做到：找出改进机会，弄清用户为什么不满，我们还能给 Agent 加上什么新能力来提升解决率？你让 AI 替你把大海捞针里的针挑到草堆最上面来——我认为这才是优化这类系统的正确方式。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:13:28):\nI've never heard of this technique of improving Cursor by adding additional context. What's the actual way of doing that? You build an MCP server that everything runs through or is it like you add Cursor rules? What's the actual approach there?",
+      "zh": "Lenny Rachitsky (01:13:28):\n我从没听说过通过补充上下文来改进 Cursor 的这个做法。具体是怎么操作的？你是搭一个 MCP 服务器，让所有东西都走它，还是加 Cursor rules？实际的做法是什么？"
+    },
+    {
+      "en": "Bret Taylor (01:13:41):\nI'm probably out of my depth here, but it's essentially MCP because that's how you provide context to Cursor. And I think that almost always when you have a model making a poor decision, if it's a good model, it's lack of context. And so, you really want to find the intersection of your particular product and code base with the context available to these coding agents and systems and fix it at the root is the principle here.",
+      "zh": "Bret Taylor (01:13:41):\n这方面我可能已经超出自己的能力范围了，但本质上就是 MCP，因为这是给 Cursor 提供上下文的方式。我认为，如果一个不错的模型做出了糟糕的判断，几乎总是因为缺少上下文。所以这里的原则是：你要找到自家产品和代码库，与这些编程 Agent 和系统所能获取的上下文之间的那个交集，然后从根上把它补好。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:14:06):\nGot it. That is very cool. I hadn't heard of people doing that, model context protocol, makes sense. We've talked about productivity gains outside TX. Just to give you a chance to share how amazing what you've built is, what are some of the gains you see from people using Sierra?",
+      "zh": "Lenny Rachitsky (01:14:06):\n明白了，这很酷。我之前没听说有人这么做，用 Model Context Protocol，说得通。我们聊了技术之外的生产力提升。趁这个机会，也让你讲讲你们做出来的东西有多厉害：人们用 Sierra 都获得了哪些收益？"
+    },
+    {
+      "en": "Bret Taylor (01:14:18):\nYeah, our customers see anywhere between 50 and 90% of their customer service interactions completely automated, which I think is really exciting. And we serve just a really, really broad range of customers. We serve the health insurance industry, the healthcare provider space, banks. You can actually refinance your home using an agent. One of our customers built on our platform to the telecommunications industry, DIRECTV, SiriusXM to a lot of retailers as well, which is really fun. Everyone from Wayfair to clothing retailers like OluKai and Chubbies Shorts. What's really neat about it is it's a pretty diverse range of use cases and it's everything from helping you sign up for... We have an agent that helps with customer support in one of the big dating applications to helping you upgrade or downgrade your SiriusXM plan. Actually, it's really funny, we do technical support from everything from home alarm systems to sonar speakers to more recently, CAT scan machines, which I think is amazing.",
+      "zh": "Bret Taylor (01:14:18):\n是的，我们的客户有 50% 到 90% 的客服交互实现了完全自动化，我觉得这非常令人兴奋。而且我们服务的客户范围极其广泛：健康保险行业、医疗服务机构、银行——你甚至可以通过我们平台上一家客户构建的 Agent 来做房屋贷款再融资——还有电信行业，DIRECTV、SiriusXM，以及大量零售商，这部分特别有意思，从 Wayfair 到 OluKai、Chubbies Shorts 这样的服装品牌都有。真正妙的是用例非常多样：从帮你注册……我们有一个 Agent 为某款大型约会应用提供客服支持，到帮你升级或降级 SiriusXM 套餐。说起来还挺好笑，我们做的技术支持涵盖家庭安防报警系统、Sonos 音箱，最近还接了 CT 扫描仪，我觉得这太神奇了。"
+    },
+    {
+      "en": "(01:15:28):\nSo technicians going in and fixing the CAT scan machine can chat with an AI agent to help them guide them through that process. We're the leader in the space, we're trying to enable every company in the world to create their agent with their brand at the top that I think will become as meaningful of a digital touch point as their website or their mobile app. In the short term, it can really transform the costs of running a customer service team. And what's remarkable is do so with really high customer satisfaction scores. That Weight Watchers agent, I believe has a customer satisfaction score of 4.6 out of five, which is pretty amazing. And what's interesting about service too, it's often people having a problem. And so, when you have a clear, I don't know if you use them in the airport, I think that agent has a CSAT score of 4.7 out of five people are coming in with a problem and [inaudible 01:16:19] delighted. And I think that's really the opportunity here.",
+      "zh": "(01:15:28):\n所以上门维修 CT 扫描仪的技术人员，可以跟 AI Agent 对话，让它一步步指导整个维修过程。我们是这个领域的领先者，我们希望让世界上每一家公司都能打造出挂着自己品牌的 Agent——我认为它会成为和官网、移动 App 同等重要的数字触点。短期来看，它能真正改变运营一支客服团队的成本结构。而更了不起的是，做到这一点的同时，客户满意度还非常高。Weight Watchers 那个 Agent，我记得客户满意度是 4.6 分（满分 5 分），相当惊人。客服有意思的地方在于，来找你的往往是遇到了问题的人。所以当你能给出清晰的……不知道你在机场有没有用过 CLEAR，我记得那个 Agent 的 CSAT（客户满意度）得分是 4.7 分（满分 5 分）——人们带着问题进来，[听不清 01:16:19]，最后却很满意。我觉得这正是机会所在。"
+    },
+    {
+      "en": "(01:16:22):\nAnd our whole vision is that we're going to move towards a world where every single one of the interactions with your customers can be instant. It can be multilingual, it can be over audio, it can be over chat, it can be digital, it can be over the phone and it can be very personalized. And I think that's really, really exciting. And if you think about all the best moments you've had with a brand, it's like that store associate who you know, and it's like for me, it's like the butcher at the grocery store. I love to cook, he knows me. We talk. Can you actually produce that at scale for a company with 100 million customers and can you do it in a really personal way? And I think we're really on the cusp of enabling that.",
+      "zh": "(01:16:22):\n我们的整体愿景是，走向这样一个世界：你与客户的每一次互动都可以是即时的，可以是多语言的，可以通过语音、通过聊天、通过数字渠道、通过电话，而且可以高度个性化。我觉得这真的非常令人兴奋。你想想自己和某个品牌之间那些最好的时刻，往往就是那位你熟识的店员——对我来说，是超市里的那位肉贩。我爱做饭，他认识我，我们会聊天。你能不能为一家拥有 1 亿客户的公司规模化地复制这种体验，而且做得非常有人情味？我认为我们正处在实现这件事的临界点上。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:17:03):\nLet me ask you one more question before we get to a very exciting lighting round. There's a lot of founders struggling with go-to-market in AI with their AI apps. There's so many apps these days, so many products, so many things coming at buyers, at large B2B companies. Clearly you guys have figured something out. I imagine your name helps, investors help, but what have you learned about just how to successfully do go-to-market with an AI product, say an agent-specific product that you think would be helpful for folks trying to do this better?",
+      "zh": "Lenny Rachitsky (01:17:03):\n在进入非常精彩的快问快答环节之前，我再问你一个问题。很多创始人在 AI 应用的市场推广（go-to-market）上很挣扎。如今应用太多、产品太多，涌向买家、涌向大型 B2B 公司的东西太多。显然你们摸出了一些门道。我想你的名气有帮助，投资人也有帮助，但就如何成功地把一款 AI 产品——比如一款 Agent 类产品——推向市场，你学到了哪些经验，是那些想把这件事做得更好的人能用上的？"
+    },
+    {
+      "en": "Bret Taylor (01:17:35):\nI think there's a small handful of go-to-market models that have been proven to work, and I think it's important to choose the right one for the product category you're going after. One category I would say is developer-led. This is somewhere famously Stripe and Twilio where probably two of the original that did this exceptionally. And essentially, the go-to-market motion there is to appeal to an individual engineer often within the department of the CTO who have accountability and a fair amount of latitude to choose a solution. This works if your product is a platform product. It doesn't work, for example, if your product is trying to help a line of business because lines of business typically don't have dedicated engineering teams or let alone, the latitude to just go download a new library or start using a web service like that. It particularly works well if you sell to startups just because startups tend to have engineering teams with quite a bit of latitude to choose services to help them solve the problem given by the founder.",
+      "zh": "Bret Taylor (01:17:35):\n我觉得真正被验证有效的 go-to-market（市场进入）模式就那么几种，关键在于针对你所切入的产品品类选对模式。一类我称之为\"开发者驱动\"。这方面最出名的例子大概是 Stripe 和 Twilio，它们可能是最早把这套打法做到极致的两家。这种模式的本质，是去打动某一个具体的工程师——通常在 CTO 分管的部门里，这个人既有决策责任，也有相当大的自主权去选择解决方案。如果你的产品是平台型产品，这套打法就行得通。但如果你的产品是想服务某条业务线，它就不灵了，因为业务线通常没有专属的工程团队，更别说有权限随手下载一个新库、或者直接开始用某个 Web 服务了。如果你卖给创业公司，这套打法尤其有效，因为创业公司的工程团队往往有很大的自主权，可以自行挑选服务来解决创始人交给他们的问题。"
+    },
+    {
+      "en": "(01:18:44):\nThen there's product-led growth. It's a broad term, obviously every company's product matters, but product-led growth more specifically means users can sign up from the website, often get put on a trial. Often you can buy a couple of seats with a credit card and those work where your user and your buyer are the same person. So it works for small business software almost always because sole proprietors do everything. And so you're selling small business software like Shopify in the early days and there's a lot of other products like that where you're trying to sell to small merchants. That's great. It doesn't work well when your buyer and the user of the software are different. So I'll use the example of something like expense reporting software. The user of that software is an individual employee, but the buyer is often a finance department. And so having sign up and buy with your credit card doesn't make sense because the person using is not the person with the credit card and it just doesn't work.",
+      "zh": "(01:18:44):\n再就是产品驱动增长（PLG）。这是个很宽泛的说法，显然每家公司的产品都重要，但 PLG 更具体的含义是：用户可以直接在官网上注册，通常会先进入试用；很多时候还能刷信用卡买几个席位。这套打法适用于使用者和买单者是同一个人的场景。所以它在小微企业软件上几乎总是奏效，因为个体经营者什么都自己干。比如早期的 Shopify，还有很多类似的产品，都是卖给小商家的，这就很合适。但当买单者和软件使用者不是同一个人时，它就不太管用了。举个报销软件的例子：用它的是普通员工，买单的却往往是财务部门。这时候让人在网站上注册、刷信用卡付款就说不通了，因为用软件的人手里并没有那张信用卡，这条路根本走不通。"
+    },
+    {
+      "en": "(01:19:39):\nAnd then there's direct sales. And direct sales had gone, I don't want to say out of fashion, but if I think of the best direct sales companies, probably there's a lot of lineage from Oracle, but you think SAP, Oracle, ServiceNow, Salesforce, Adobe perhaps, and there's others as well. And these were companies that sold into large lines of business in a relatively traditional sales motion. I think because product-led growth became very popular. I think a lot companies use that, which is great, that motion produces great products, but if PLG means that you aren't actually engaging with the buyer of your software, you're not going to grow. And so, I've actually seen more recently, with a lot of AI companies, direct sales come a little bit more back into fashion because I think so many of the opportunities in AI actually meet that qualification where the buyer and the user are not necessarily the same person and it really requires that go-to-market motion.",
+      "zh": "(01:19:39):\n然后就是直销。直销曾经有点……我不想说\"过时\"，但你想想那些最强的直销公司，很多都能追溯到 Oracle 的血脉——SAP、Oracle、ServiceNow、Salesforce，也许还有 Adobe，以及其他一些。这些公司都是用相对传统的销售打法，把产品卖进大企业的各条业务线。我觉得，正因为 PLG 变得非常流行，很多公司都在用它——这本身是好事，这套打法能催生优秀的产品——但如果 PLG 意味着你压根没跟真正买单的人打交道，那你就长不大。所以最近我确实看到，在很多 AI 公司里，直销又有点回潮了。因为 AI 领域的很多机会恰好符合那个条件：买单者和使用者未必是同一个人，这就真的需要直销这套打法。"
+    },
+    {
+      "en": "(01:20:40):\nWhere I see entrepreneurs stumble is they'll choose a go-to-market motion without thinking through what is the process of purchasing this software? What is the process of evaluating the value of this software? And I think people just need to be much more first principles about it and much more thoughtful about it. And candidly, I think a lot of companies should leverage direct sales more than they do. And even though because of the sometimes justified reputation of the quality of products of some of these direct sales companies, it had gotten a bad name. And I think I'm thankful to see it coming back in a lot of the AI market.",
+      "zh": "(01:20:40):\n我看到创业者栽跟头的地方在于，他们选定一种 go-to-market 模式时，没有想清楚：这款软件的采购流程是怎样的？评估它价值的流程又是怎样的？我觉得大家需要更多地从第一性原理出发，把这件事想得更透。坦白说，我认为很多公司应该比现在更多地借助直销。虽然由于某些直销公司的产品质量口碑——有时候这口碑也不冤——直销一度背上了坏名声，但我很欣慰地看到它在 AI 市场上重新回归。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:21:20):\nI feel like this message is something a lot of founders need to hear, especially founders that aren't from a business background that sales turns them off, they don't think they're going to be great at sales. Just this push of this might be what you have to get really good at and this is how you win and you can't just rely on product like growth.",
+      "zh": "Lenny Rachitsky (01:21:20):\n我觉得这番话是很多创始人需要听到的，尤其是那些非商业背景出身、一提销售就反感、觉得自己不可能擅长销售的创始人。你这番推动，可能正是他们需要的那句话：这件事你也许必须练到很强，这才是你取胜的方式，不能光指望产品驱动增长。"
+    },
+    {
+      "en": "Bret Taylor (01:21:36):\nYeah.",
+      "zh": "Bret Taylor (01:21:36):\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:21:38):\nBret, is there anything else that you wanted to share? Any last nugget of wisdom? Anything you want to double click on before we get to our very exciting lightning round?",
+      "zh": "Lenny Rachitsky (01:21:38):\nBret，在进入我们激动人心的快问快答环节之前，你还有什么想分享的吗？有没有最后一点心得，或者哪个话题想再展开讲讲？"
+    },
+    {
+      "en": "Bret Taylor (01:21:47):\nNo, go ahead.",
+      "zh": "Bret Taylor (01:21:47):\n没有了，你继续吧。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:21:48):\nOkay, let's do it. Here we go. Welcome to our very exciting lightning round. I've got five questions for you. Are you ready?",
+      "zh": "Lenny Rachitsky (01:21:48):\n好，那就开始。来了。欢迎来到我们激动人心的快问快答环节。我有五个问题要问你。准备好了吗？"
+    },
+    {
+      "en": "Bret Taylor (01:21:53):\nYeah, go ahead.",
+      "zh": "Bret Taylor (01:21:53):\n准备好了，问吧。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:21:54):\nWhat are two or three books that you find yourself recommending most to other people?",
+      "zh": "Lenny Rachitsky (01:21:54):\n你最常推荐给别人的两三本书是什么？"
+    },
+    {
+      "en": "Bret Taylor (01:21:59):\nI don't read a lot of nonfiction, but probably if I had to pick one in the area of the topics we talked about, Competing Against Luck, which was the book that produced Jobs to be Done, which is a framework I really believe in. My only critique is I think most of these business books should be like an article. So maybe buy the book and punch it into ChatGPT and get the summary. But buy the book it's Clayton Christensen talked about it, but it's a really good framework for thinking about delivering value with your products. And I think it definitely influenced me.",
+      "zh": "Bret Taylor (01:21:59):\n我非虚构类读得不多，但如果一定要在我们聊的这些话题里挑一本，那就是《与运气竞争》（Competing Against Luck）——\"待办任务\"（Jobs to be Done）这个框架就是从这本书里出来的，我非常认同这个框架。我唯一的吐槽是，这类商业书大多其实写成一篇文章就够了。所以你可以买下这本书，然后把它丢进 ChatGPT，让它给你出个摘要。不过书还是值得买，作者是克莱顿·克里斯坦森（Clayton Christensen），它确实是一个思考\"如何用产品交付价值\"的好框架，对我影响很大。"
+    },
+    {
+      "en": "(01:22:37):\nActually one book I do recommend is Endurance, which is the story of Shackleton's trip to go to the South Pole. Half the book is him starving to death and eating seal meat with his crew of people frozen in their boat. I've never seen a better story of grit in my entire life. It's remarkable that it's a true story and if you're an entrepreneur going through a hard time, read that, you'd be like, okay, it could be worse. It's a great book too. It's just remarkable that it's a true story.",
+      "zh": "(01:22:37):\n另外有一本我是真心推荐的，叫《耐力》（Endurance），讲的是沙克尔顿（Shackleton）远征南极的故事。半本书都在写他和船员被困在船里、冻得不行、靠吃海豹肉苟活、差点饿死。我这辈子没见过比这更好的关于坚韧的故事。而且它是真事，这一点太震撼了。如果你是正在经历艰难时刻的创业者，读读它，你会想：好吧，还能更糟。这本书很棒，最不可思议的就是它居然是真实发生的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:23:08):\nAnd one thing he did a great job at is setting expectations for folks that joined that famous newspaper-",
+      "zh": "Lenny Rachitsky (01:23:08):\n他做得特别好的一件事，是给那些应征加入的人提前设定预期，就是那则著名的报纸——"
+    },
+    {
+      "en": "Bret Taylor (01:23:13):\nThat ad. That newspaper ad. I don't know if that's true. It's remarkable if that's true.",
+      "zh": "Bret Taylor (01:23:13):\n那则广告。那则报纸广告。我不确定那是不是真的。如果是真的，那可太了不起了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:23:17):\nOh, it might not be true.",
+      "zh": "Lenny Rachitsky (01:23:17):\n哦，可能不是真的。"
+    },
+    {
+      "en": "Bret Taylor (01:23:17):\nI don't know. The internet. Who knows?",
+      "zh": "Bret Taylor (01:23:17):\n我不知道。互联网嘛，谁知道呢。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:23:20):\nGoddam. Deep fakes even back then. Okay. Do you have a favorite recent movie or TV show that you've really enjoyed?",
+      "zh": "Lenny Rachitsky (01:23:20):\n我去。那时候就有深度伪造了。好吧。最近有没有哪部电影或剧集是你特别喜欢的？"
+    },
+    {
+      "en": "Bret Taylor (01:23:27):\nI haven't gone to any new TV shows recently? We just watched Inception with the kids and they loved it and made me appreciate Christopher Nolan and what a cool movie. It's the type of movie when you watch the film and you can a conversations for two days afterwards about it. So, just a great film.",
+      "zh": "Bret Taylor (01:23:27):\n我最近没追什么新剧。我们刚和孩子们一起看了《盗梦空间》，他们特别喜欢，也让我重新体会到克里斯托弗·诺兰有多厉害，这片子太酷了。它属于那种看完之后，你还能连着两天跟人聊个不停的电影。总之，是部很棒的片子。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:23:46):\nI saw someone using I think VO 3 to create their own Inception videos where the worlds wrapping in on each other. Oh, man. Okay. Do you have a favorite product that you have recently discovered that you love or one you've loved for a long time?",
+      "zh": "Lenny Rachitsky (01:23:46):\n我看到有人用 VO3（Veo 3）做了自己的《盗梦空间》视频，就是世界一层层折叠起来的那种效果。天哪。好，下一个问题：有没有哪款产品是你最近发现并且很喜欢的，或者你已经喜欢了很久的？"
+    },
+    {
+      "en": "Bret Taylor (01:23:59):\nI'm really a big fan of Cursor. I think it's changed. I love creating software and I'm excited though for agents. I've been really excited. I was very excited to see Codex from OpenAI and others. So I think Cursor will be in its current form, is a transition product. And I know they're working on agents as well, but I really enjoyed taking something I love and it's been my life's passion and really diving into this AI tool and seeing how it transforms how I create software. So I've just been spending a lot of time with the product just because it's so core to what I love to do and it's a really well crafted product.",
+      "zh": "Bret Taylor (01:23:59):\n我是 Cursor 的忠实粉丝。我觉得它会变。我热爱写软件，同时对 Agent 充满期待，一直很兴奋。看到 OpenAI 的 Codex 以及其他同类产品时，我特别激动。所以我认为，Cursor 目前这个形态是一款过渡性产品。我知道他们也在做 Agent，但我真的很享受把自己热爱的、可以说是毕生热情所在的事情，交给这样一款 AI 工具，看它如何改变我创造软件的方式。所以我在这个产品上花了大量时间，因为它正好切中我最热爱的事，而且它本身打磨得非常精致。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:24:39):\nI think that's the first time someone's actually mentioned Cursor in this answer, so might be the beginning of a trend. Michael Trell was on the podcast and he actually had a very similar message as you had at the beginning of this chat about the future of code, what comes after code and this concept that there's going to be this additional pseudo code layer on top of code. Very aligned with your thinking. Do you have a favorite life motto that you often come back to and find useful in work or in life?",
+      "zh": "Lenny Rachitsky (01:24:39):\n我想这是第一次有人在这个问题里提到 Cursor，说不定是个趋势的开端。Michael Trell 上过节目的时候，他对代码的未来、代码之后会是什么的看法，跟你在这次对话开头讲的几乎一样——都认为在代码之上还会多出一层伪代码。跟你的思路高度一致。下一个问题：有没有一句你常常回想、在工作或生活中觉得很有用的人生格言？"
+    },
+    {
+      "en": "Bret Taylor (01:25:05):\nThe best way to predict the future is to invent it, which I think I attribute to Alan Kay of Xerox PARC. He invented a lot of the core abstractions that we use in computing today. I'm an entrepreneur, it's why I love to build things and it's definitely a life motto for me.",
+      "zh": "Bret Taylor (01:25:05):\n\"预测未来最好的方式，就是去发明它。\"我记得这句话出自施乐帕克研究中心（Xerox PARC）的艾伦·凯（Alan Kay）。我们今天计算领域用到的很多核心抽象概念，都是他发明的。我是个创业者，这正是我热爱造东西的原因，这句话也确实是我的人生格言。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:25:29):\nI feel like many people say this, I feel like you've actually done this so many times. You're really living this motto. Final question. We talked about you inventing the like button at FriendFeed. Were there other thoughts of what they would call it other than like? Was it just obviously like? Or was there other thinking there?",
+      "zh": "Lenny Rachitsky (01:25:29):\n我觉得很多人都说过这句话，但你是真的做到了很多次。你确实在践行这句座右铭。最后一个问题。我们聊到你在 FriendFeed 发明了点赞按钮。当时有没有考虑过用别的名字，而不是 like？还是说 like 就是显而易见的选择？中间有过别的想法吗？"
+    },
+    {
+      "en": "Bret Taylor (01:25:48):\nThis was before emoji. So, if you read the comments on FriendFeed posts, at least 70% of them are cool or wow or yeah or neat. And one of the principle uses of FriendFeed was to have discussions about things. So you'd have a post and then a pretty fulsome discussion underneath. And compared to Twitter and others, it was a great place to have those discussions. And so, the product problem we were trying to solve is get all the one word answers out so that the discussion was actually actual comments as opposed to acknowledgements that you read the thing.",
+      "zh": "Bret Taylor (01:25:48):\n那时候还没有 emoji。如果你去看 FriendFeed 帖子下面的评论，至少 70% 都是\"酷\"\"哇\"\"是啊\"\"不错\"这类词。FriendFeed 的一个主要用途就是围绕某件事展开讨论：有人发一条帖子，下面跟着一场相当充分的讨论。跟 Twitter 之类的产品相比，它是个很适合做这种讨论的地方。所以我们要解决的产品问题是：把这些一个词的回复都清理掉，让讨论区里留下的是真正的评论，而不只是\"我看过了\"的确认。"
+    },
+    {
+      "en": "(01:26:30):\nSo, the original framing was one click comment. That was how we thought about it. And so, the first version that I made had a heart, and she denies remembering this, but Anna Yang, now Anna Muller who has worked at the company, she hated it. She said, \"If I look at hearts on every post, I'm going to vomit. It's too much.\" And it also was interesting, we were simulating, it was like an article about a tragedy or something. A heart was just not the right thing. Like which actually turned out to be really hard to translate was just a much more neutral sentiment, and that's why it was hard to translate because it was subtle. So that's how we ended up with this.",
+      "zh": "(01:26:30):\n所以最初的定位是\"一键评论\"，我们是这么想的。我做的第一版用的是爱心图标。Anna Yang——现在叫 Anna Muller，当时在公司工作——她特别讨厌这个设计，虽然她自己否认记得这件事。她说：\"要是每条帖子下面都是一堆爱心，我会吐的，太多了。\"还有一点很有意思：我们当时在模拟各种场景，比如一篇讲悲剧事件的报道，配个爱心就完全不合适。而 like 其实后来发现特别难翻译，因为它表达的情绪中性得多——也正因为这种微妙，才难翻译。这就是我们最后选定它的过程。"
+    },
+    {
+      "en": "(01:27:17):\nWe started with a heart, and I don't know if we ever heard the word love, but we definitely started off with the iconography and then like, which just felt like this positive yet as neutral as possible within the realm of positive so that it could work for a more complex story. But it was all because we needed a one-click comment. That's where the concept came from.",
+      "zh": "(01:27:17):\n我们从爱心开始，我不记得当时有没有人提过 love 这个词，但我们确实是从图标出发的，然后才想到 like。它给人的感觉是积极的，但在\"积极\"这个范围里又尽可能中性，这样面对更复杂的内容时也说得通。不过归根结底，一切都是因为我们需要一个一键评论的功能。这个概念就是这么来的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:27:36):\nWow. I've never heard the story before. It makes me think about LinkedIn now. They're basically trying to solve that same problem. They have all these auto-reply pill tag things. I don't think people like those very much.",
+      "zh": "Lenny Rachitsky (01:27:36):\n哇，我从没听过这个故事。这让我想到现在的 LinkedIn，他们基本上也在解决同一个问题。他们有一堆自动回复的胶囊标签之类的东西。我觉得大家并不怎么喜欢那些。"
+    },
+    {
+      "en": "Bret Taylor (01:27:37):\nYeah. They have a lot of features.",
+      "zh": "Bret Taylor (01:27:37):\n是啊，他们功能太多了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:27:48):\nSo many AI features. Bret, this was incredible. This was an honor. I so appreciate you coming on this podcast. Two final questions, where can folks find you online if they want to reach out, maybe go see if they want to work at Sierra and how can listeners be useful to you?",
+      "zh": "Lenny Rachitsky (01:27:48):\n太多 AI 功能了。Bret，这次聊得实在太棒了，我很荣幸。非常感谢你来上这个播客。最后两个问题：如果大家想联系你，或者想去 Sierra 看看有没有工作机会，可以在网上哪里找到你？还有，听众能帮你做点什么？"
+    },
+    {
+      "en": "Bret Taylor (01:28:00):\nIf you want an AI agent to help with customer service, go to sierra.ai. If you want to apply here, sierra.ai/careers where we have offices in San Francisco and New York, Atlanta and London and are hiring pretty aggressively in every department. So please reach out if you're interested.",
+      "zh": "Bret Taylor (01:28:00):\n如果你想要一个处理客服的 AI Agent，去 sierra.ai。如果你想申请加入我们，去 sierra.ai/careers。我们在旧金山、纽约、亚特兰大和伦敦都有办公室，各个部门都在大力招人。有兴趣的话欢迎联系我们。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:28:19):\nAnd how can listeners be useful to you? Is it tryout Sierra, anything else there?",
+      "zh": "Lenny Rachitsky (01:28:19):\n那听众能帮你做什么呢？是试用 Sierra，还是别的？"
+    },
+    {
+      "en": "Bret Taylor (01:28:21):\nYeah, tryout Sierra. I'm a single issue voter.",
+      "zh": "Bret Taylor (01:28:21):\n对，试用 Sierra。我是那种只认一个议题的选民。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:28:26):\n[inaudible 01:28:26] message. I love it.",
+      "zh": "Lenny Rachitsky (01:28:26):\n[听不清 01:28:26] 的信息。我喜欢这个态度。"
+    },
+    {
+      "en": "Bret Taylor (01:28:26):\nYeah.",
+      "zh": "Bret Taylor (01:28:26):\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:28:27):\nBret, thank you so much for being here.",
+      "zh": "Lenny Rachitsky (01:28:27):\nBret，太感谢你来参加节目了。"
+    },
+    {
+      "en": "Bret Taylor (01:28:29):\nYeah, thanks for having me.",
+      "zh": "Bret Taylor (01:28:29):\n也谢谢你邀请我。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:28:30):\nBye, everyone.",
+      "zh": "Lenny Rachitsky (01:28:30):\n各位，再见。"
+    },
+    {
+      "en": "(01:28:32):\nThank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at Lennyspodcast.com. See you in the next episode.",
+      "zh": "(01:28:32):\n非常感谢你的收听。如果你觉得这期内容有价值，可以在 Apple Podcasts、Spotify 或你常用的播客应用上订阅本节目。也请考虑给我们打分或留下评论，这能帮助更多听众发现这个播客。你可以在 Lennyspodcast.com 找到所有往期节目，或了解更多关于本节目的信息。下期再见。"
+    }
+  ]
+}

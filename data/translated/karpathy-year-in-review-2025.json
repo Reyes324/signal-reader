@@ -1,0 +1,170 @@
+{
+  "id": "karpathy-year-in-review-2025",
+  "title": "2025 LLM Year in Review",
+  "author": "Andrej Karpathy",
+  "org": "Eureka Labs / 前 OpenAI 联创",
+  "category": "OpenAI / GPT",
+  "type": "essay",
+  "url": "https://karpathy.bearblog.dev/year-in-review-2025/",
+  "wordCount": 1776,
+  "zhCharCount": 4331,
+  "audioFile": "/data/audio/karpathy-year-in-review-2025.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:18:08.919Z",
+  "summaryData": {
+    "title_zh": "Karpathy 2025 LLM 年度复盘：六大范式转变，我们不是在养动物，而是在召唤幽灵",
+    "one_liner": "RLVR 重塑训练栈、Cursor 与 Claude Code 定义应用新层：LLM 是参差不齐的幽灵，潜力兑现不足一成。",
+    "summary": "这是 Andrej Karpathy 在 2025 年末写下的个人年度复盘，不谈榜单分数，只挑六个真正改变格局的\"范式转变\"。他的论证脉络清晰：训练侧，RLVR（可验证奖励强化学习）成为预训练、SFT、RLHF 之外的第四个主阶段，吞掉了原本给预训练的算力，带来\"模型尺寸相近、RL 跑得更久\"的一年，并新增\"思考时间\"这一测试时算力旋钮；认知侧，他提出\"幽灵而非动物\"——LLM 的架构、数据与优化压力都与生物截然不同，能力呈锯齿状分布，而基准测试天然可验证，因而必然被 RLVR 与合成数据\"刷穿\"。产品侧，Cursor 证明了\"LLM 应用层\"的存在（上下文工程、DAG 编排、专用 GUI、自主性滑块），Claude Code 则证明 Agent 应该活在你自己的电脑里而非云端容器；vibe coding 让代码变得免费、临时、可丢弃，Nano banana 则预示 LLM 的\"GUI 时刻\"。对从业者而言，最大的启发是：别用人类智能的形状去想象 AI 产品，要在锯齿能力的缝隙里设计人机协作，而当前能力下行业连 10% 的潜力都还没兑现。",
+    "key_points": [
+      "RLVR 成为 2025 年事实上的新训练主阶段：不同于 SFT/RLHF 的\"薄\"微调，它对着不可作弊的客观奖励做长时优化，性价比极高，吞掉了原计划给预训练的算力，因此全年呈现\"模型规模相近、RL 运行更长\"，并新增了以测试时算力（思考时长）换能力的缩放旋钮；o1 是首次演示，o3 才是明显的拐点。",
+      "\"我们在召唤幽灵，而不是培育动物\"：LLM 被优化去模仿人类文本、在数学题里拿奖励、在 LM Arena 骗到点赞，而非在丛林中求生，于是能力在可验证领域附近\"尖峰化\"，同时是天才博学者与随时会被越狱骗走数据的小学生。基准几乎按定义就是可验证环境，天然易被 RLVR 与合成数据攻破——\"在测试集上训练成了一门新艺术\"。",
+      "Cursor 揭示了新的\"LLM 应用层\"：做上下文工程、把多次 LLM 调用编排成日益复杂的 DAG 并权衡性能与成本、提供垂直场景 GUI 与\"自主性滑块\"。Karpathy 判断实验室负责培养\"通才大学生\"，应用层则用私有数据、传感器执行器与反馈回路，把他们组织成特定行业的专业团队；Claude Code 则押对了本地优先——关键不是算力在哪跑，而是那台已开机、装好环境、带着密钥与上下文的电脑和低延迟交互。",
+      "vibe coding 跨过能力门槛：他在 nanochat 里直接用英语 vibe code 出 Rust 写的高效 BPE tokenizer，甚至为找一个 bug 而写一次性 App——代码突然变得免费、短暂、可塑、用完即弃，普通人比专业人士受益更多。Nano banana 则是\"LLM GUI\"的早期信号：文本是机器的母语而非人类的偏好，真正的突破在于文本生成、图像生成与世界知识在同一份权重里的联合能力。"
+    ],
+    "quotes": [
+      "我们不是在\"进化/培育动物\"，我们是在\"召唤幽灵\"。它们同时是天才般的博学者，又是困惑、认知受限的小学生，下一秒就可能被越狱骗走你的数据。",
+      "刷爆所有基准却依然没拿到 AGI，会是什么样子？在测试集上训练，已经成了一门新的艺术形式。"
+    ],
+    "tags": [
+      "LLM",
+      "RLVR",
+      "AI Agent",
+      "vibe coding",
+      "Karpathy"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# 2025 LLM Year in Review",
+      "zh": "# 2025 LLM 年度回顾"
+    },
+    {
+      "en": "19 Dec, 2025",
+      "zh": "2025 年 12 月 19 日"
+    },
+    {
+      "en": "2025 has been a strong and eventful year of progress in LLMs. The following is a list of personally notable and mildly surprising \"paradigm changes\" - things that altered the landscape and stood out to me conceptually.",
+      "zh": "2025 年是 LLM 进展强劲、大事不断的一年。下面列出的是我个人觉得值得注意、也略感意外的几次\"范式转变\"——那些改变了格局、在概念层面让我印象深刻的东西。"
+    },
+    {
+      "en": "### 1. Reinforcement Learning from Verifiable Rewards (RLVR)",
+      "zh": "### 1. 基于可验证奖励的强化学习（RLVR）"
+    },
+    {
+      "en": "At the start of 2025, the LLM production stack in all labs looked something like this:",
+      "zh": "2025 年初，各家实验室的 LLM 生产流程大致都是这个样子："
+    },
+    {
+      "en": "- Pretraining (GPT-2/3 of ~2020)",
+      "zh": "- 预训练（约 2020 年的 GPT-2/3）"
+    },
+    {
+      "en": "- Supervised Finetuning (InstructGPT ~2022) and",
+      "zh": "- 监督微调（InstructGPT，约 2022 年），以及"
+    },
+    {
+      "en": "- Reinforcement Learning from Human Feedback (RLHF ~2022)",
+      "zh": "- 基于人类反馈的强化学习（RLHF，约 2022 年）"
+    },
+    {
+      "en": "This was the stable and proven recipe for training a production-grade LLM for a while. In 2025, Reinforcement Learning from Verifiable Rewards (RLVR) emerged as the de facto new major stage to add to this mix. By training LLMs against automatically verifiable rewards across a number of environments (e.g. think math/code puzzles), the LLMs spontaneously develop strategies that look like \"reasoning\" to humans - they learn to break down problem solving into intermediate calculations and they learn a number of problem solving strategies for going back and forth to figure things out (see DeepSeek R1 paper for examples). These strategies would have been very difficult to achieve in the previous paradigms because it's not clear what the optimal reasoning traces and recoveries look like for the LLM - it has to find what works for it, via the optimization against rewards.",
+      "zh": "在相当长一段时间里，这就是训练一个生产级 LLM 的稳定且经过验证的配方。到了 2025 年，基于可验证奖励的强化学习（Reinforcement Learning from Verifiable Rewards，RLVR）成为事实上要加进这套组合的新的重要阶段。通过在一系列环境中用可自动验证的奖励来训练 LLM（比如数学题、代码谜题），模型会自发地发展出在人类看来像是\"推理\"的策略——它们学会把解题过程拆解成一步步中间计算，也学会了各种来回试探、把问题想明白的解题策略（例子可参见 DeepSeek R1 论文）。这些策略在此前的范式下很难获得，因为我们并不清楚对 LLM 来说最优的推理轨迹和纠错回溯应该长什么样——它必须通过对奖励做优化，自己找出对自己有效的方式。"
+    },
+    {
+      "en": "Unlike the SFT and RLHF stage, which are both relatively thin/short stages (minor finetunes computationally), RLVR involves training against objective (non-gameable) reward functions which allows for a lot longer optimization. Running RLVR turned out to offer high capability/$, which gobbled up the compute that was originally intended for pretraining. Therefore, most of the capability progress of 2025 was defined by the LLM labs chewing through the overhang of this new stage and overall we saw ~similar sized LLMs but a lot longer RL runs. Also unique to this new stage, we got a whole new knob (and and associated scaling law) to control capability as a function of test time compute by generating longer reasoning traces and increasing \"thinking time\". OpenAI o1 (late 2024) was the very first demonstration of an RLVR model, but the o3 release (early 2025) was the obvious point of inflection where you could intuitively feel the difference.",
+      "zh": "SFT 和 RLHF 这两个阶段都相对轻薄短小（从算力上看只是小规模微调），而 RLVR 不同，它针对的是客观的、无法被钻空子的奖励函数，因此可以支撑长得多的优化过程。事实证明，跑 RLVR 的性价比（能力/美元）很高，于是它吞掉了原本打算用于预训练的算力。所以 2025 年的大部分能力进展，都可以归结为各家 LLM 实验室在消化这个新阶段留下的算力冗余；总体上我们看到的是规模差不多的 LLM，但 RL 训练跑得长了很多。这个新阶段还有一个独特之处：我们多了一个全新的旋钮（以及与之对应的 Scaling Law），可以通过生成更长的推理轨迹、增加\"思考时间\"，把测试时算力转化为能力。OpenAI o1（2024 年末）是 RLVR 模型的首次演示，但真正的拐点显然是 o3 的发布（2025 年初）——那一刻你能直观地感受到差别。"
+    },
+    {
+      "en": "### 2. Ghosts vs. Animals / Jagged Intelligence",
+      "zh": "### 2. 幽灵 vs. 动物 / 参差不齐的智能"
+    },
+    {
+      "en": "2025 is where I (and I think the rest of the industry also) first started to internalize the \"shape\" of LLM intelligence in a more intuitive sense. We're not \"evolving/growing animals\", we are \"summoning ghosts\". Everything about the LLM stack is different (neural architecture, training data, training algorithms, and especially optimization pressure) so it should be no surprise that we are getting very different entities in the intelligence space, which are inappropriate to think about through an animal lens. Supervision bits-wise, human neural nets are optimized for survival of a tribe in the jungle but LLM neural nets are optimized for imitating humanity's text, collecting rewards in math puzzles, and getting that upvote from a human on the LM Arena. As verifiable domains allow for RLVR, LLMs \"spike\" in capability in the vicinity of these domains and overall display amusingly jagged performance characteristics - they are at the same time a genius polymath and a confused and cognitively challenged grade schooler, seconds away from getting tricked by a jailbreak to exfiltrate your data.",
+      "zh": "正是在 2025 年，我（我想整个行业也一样）开始以更直观的方式理解 LLM 智能的\"形状\"。我们不是在\"进化/养育动物\"，而是在\"召唤幽灵\"。LLM 技术栈的一切都不一样（神经架构、训练数据、训练算法，尤其是优化压力），所以我们得到的是智能空间中截然不同的实体，这一点毫不意外，也不适合用动物的视角去理解它们。从监督信号的比特层面看，人类的神经网络是为部落在丛林中生存而优化的，而 LLM 的神经网络是为模仿人类的文本、在数学谜题中拿奖励、以及在 LM Arena 上获得人类那个赞而优化的。由于可验证的领域适合做 RLVR，LLM 的能力会在这些领域附近\"尖峰式\"突起，整体呈现出一种有趣而参差不齐的表现特征——它们同时既是博学的天才，又是一个困惑、认知吃力的小学生，随时可能被一句越狱提示骗到，把你的数据泄露出去。"
+    },
+    {
+      "en": "(human intelligence: blue, AI intelligence: red. I like this version of the meme (I'm sorry I lost the reference to its original post on X) for pointing out that human intelligence is also jagged in its own different way.)",
+      "zh": "（人类智能：蓝色，AI 智能：红色。我喜欢这个版本的表情包（抱歉，我弄丢了它在 X 上原帖的出处），因为它指出人类智能同样也是参差不齐的，只是参差的方式不同。）"
+    },
+    {
+      "en": "Related to all this is my general apathy and loss of trust in benchmarks in 2025. The core issue is that benchmarks are almost by construction verifiable environments and are therefore immediately susceptible to RLVR and weaker forms of it via synthetic data generation. In the typical benchmaxxing process, teams in LLM labs inevitably construct environments adjacent to little pockets of the embedding space occupied by benchmarks and grow jaggies to cover them. Training on the test set is a new art form.",
+      "zh": "与此相关的，是我在 2025 年对各类 benchmark 普遍的冷淡和信任流失。核心问题在于，benchmark 几乎从构造上就是可验证的环境，因此天然容易被 RLVR、以及通过合成数据生成实现的弱化版 RLVR 所攻破。在典型的\"刷榜\"（benchmaxxing）过程中，实验室团队不可避免地会围绕 benchmark 所占据的那些嵌入空间小角落，构造出相邻的环境，再长出尖峰去覆盖它们。在测试集上训练，成了一门新的艺术。"
+    },
+    {
+      "en": "What does it look like to crush all the benchmarks but still not get AGI?",
+      "zh": "把所有 benchmark 都刷爆，却依然没拿到 AGI，是什么样子？"
+    },
+    {
+      "en": "I have written a lot more on the topic of this section here:",
+      "zh": "关于本节的话题，我在下面这些地方写了更多："
+    },
+    {
+      "en": "- Animals vs. Ghosts",
+      "zh": "- Animals vs. Ghosts（动物 vs. 幽灵）"
+    },
+    {
+      "en": "- Verifiability",
+      "zh": "- Verifiability（可验证性）"
+    },
+    {
+      "en": "- The Space of Minds",
+      "zh": "- The Space of Minds（心智空间）"
+    },
+    {
+      "en": "### 3. Cursor / new layer of LLM apps",
+      "zh": "### 3. Cursor / LLM 应用的新层级"
+    },
+    {
+      "en": "What I find most notable about Cursor (other than its meteoric rise this year) is that it convincingly revealed a new layer of an \"LLM app\" - people started to talk about \"Cursor for X\". As I highlighted in my Y Combinator talk this year (transcript and video), LLM apps like Cursor bundle and orchestrate LLM calls for specific verticals:",
+      "zh": "Cursor 最让我觉得值得注意的地方（除了它今年的火箭式崛起之外），是它令人信服地揭示出了\"LLM 应用\"这一新层级——人们开始谈论\"X 领域的 Cursor\"。正如我今年在 Y Combinator 演讲中所强调的（有文字稿和视频），像 Cursor 这样的 LLM 应用，是在为特定垂直领域打包并编排 LLM 调用："
+    },
+    {
+      "en": "- They do the \"context engineering\"",
+      "zh": "- 它们负责\"上下文工程\"（context engineering）"
+    },
+    {
+      "en": "- They orchestrate multiple LLM calls under the hood strung into increasingly more complex DAGs, carefully balancing performance and cost tradeoffs.",
+      "zh": "- 它们在底层编排多次 LLM 调用，串成越来越复杂的 DAG（有向无环图），并在性能与成本之间小心权衡。"
+    },
+    {
+      "en": "- They provide an application-specific GUI for the human in the loop",
+      "zh": "- 它们为处在回路中的人提供面向具体应用的 GUI"
+    },
+    {
+      "en": "- They offer an \"autonomy slider\"",
+      "zh": "- 它们提供一个\"自主性滑块\""
+    },
+    {
+      "en": "A lot of chatter has been spent in 2025 on how \"thick\" this new app layer is. Will the LLM labs capture all applications or are there green pastures for LLM apps? Personally I suspect that LLM labs will trend to graduate the generally capable college student, but LLM apps will organize, finetune and actually animate teams of them into deployed professionals in specific verticals by supplying private data, sensors and actuators and feedback loops.",
+      "zh": "2025 年有很多讨论都在争论这个新应用层到底有多\"厚\"。LLM 实验室会吃掉所有应用，还是说 LLM 应用仍有丰美的草场？我个人倾向于认为，LLM 实验室会趋向于培养出一个通用的、能力不错的大学毕业生，而 LLM 应用则通过提供私有数据、传感器与执行器以及反馈回路，把这样一批毕业生组织起来、加以微调，真正激活成部署在特定垂直领域的专业团队。"
+    },
+    {
+      "en": "### 4. Claude Code / AI that lives on your computer",
+      "zh": "### 4. Claude Code / 住在你电脑里的 AI"
+    },
+    {
+      "en": "Claude Code (CC) emerged as the first convincing demonstration of what an LLM Agent looks like - something that in a loopy way strings together tool use and reasoning for extended problem solving. In addition, CC is notable to me in that it runs on your computer and with your private environment, data and context. I think OpenAI got this wrong because they focused their early codex / agent efforts on cloud deployments in containers orchestrated from ChatGPT instead of simply localhost. And while agent swarms running in the cloud feels like the \"AGI endgame\", we live in an intermediate and slow enough takeoff world of jagged capabilities that it makes more sense to run the agents directly on the developer's computer. Note that the primary distinction that matters is not about where the \"AI ops\" happen to run (in the cloud, locally or whatever), but about everything else - the already-existing and booted up computer, its installation, context, data, secrets, configuration, and the low-latency interaction. Anthropic got this order of precedence correct and packaged CC into a delightful, minimal CLI form factor that changed what AI looks like - it's not just a website you go to like Google, it's a little spirit/ghost that \"lives\" on your computer. This is a new, distinct paradigm of interaction with an AI.",
+      "zh": "Claude Code（CC）是第一个令人信服的 LLM Agent 演示——它以循环的方式把工具使用和推理串起来，进行长时间的问题求解。此外，CC 让我觉得重要的一点是，它运行在你的电脑上，用的是你的私有环境、数据和上下文。我认为 OpenAI 在这件事上判断错了：他们早期的 codex / agent 工作聚焦于云端容器部署、由 ChatGPT 来编排，而不是简单地跑在 localhost 上。虽然云端运行的 agent 集群感觉像是\"AGI 终局\"，但我们身处的是一个能力参差不齐、起飞足够缓慢的中间世界，把 agent 直接跑在开发者的电脑上更合理。注意，真正重要的区别不在于\"AI 运算\"恰好在哪里跑（云端、本地或别的什么地方），而在于其余的一切——那台已经存在、已经开机的电脑，它的安装环境、上下文、数据、密钥、配置，以及低延迟的交互。Anthropic 把这个优先级顺序搞对了，并把 CC 打包成一个令人愉悦、极简的 CLI 形态，改变了 AI 的样子——它不再只是一个你像访问 Google 那样打开的网站，而是一个\"住\"在你电脑里的小精灵/幽灵。这是一种全新、独立的与 AI 交互的范式。"
+    },
+    {
+      "en": "### 5. Vibe coding",
+      "zh": "### 5. Vibe coding（氛围编程）"
+    },
+    {
+      "en": "2025 is the year that AI crossed a capability threshold necessary to build all kinds of impressive programs simply via English, forgetting that the code even exists. Amusingly, I coined the term \"vibe coding\" in this shower of thoughts tweet totally oblivious to how far it would go :). With vibe coding, programming is not strictly reserved for highly trained professionals, it is something anyone can do. In this capacity, it is yet another example of what I wrote about in Power to the people: How LLMs flip the script on technology diffusion, on how (in sharp contrast to all other technology so far) regular people benefit a lot more from LLMs compared to professionals, corporations and governments. But not only does vibe coding empower regular people to approach programming, it empowers trained professionals to write a lot more (vibe coded) software that would otherwise never be written. In nanochat, I vibe coded my own custom highly efficient BPE tokenizer in Rust instead of having to adopt existing libraries or learn Rust at that level. I vibe coded many projects this year as quick app demos of something I wanted to exist (e.g. see menugen, llm-council, reader3, HN time capsule). And I've vibe coded entire ephemeral apps just to find a single bug because why not - code is suddenly free, ephemeral, malleable, discardable after single use. Vibe coding will terraform software and alter job descriptions.",
+      "zh": "2025 年，AI 跨过了一道能力门槛：只用英语就能构建各种令人惊艳的程序，甚至可以忘掉代码本身的存在。有意思的是，我是在那条\"洗澡时想到的\"推文里造出\"vibe coding\"这个词的，完全没料到它会传播得这么广 :)。有了 vibe coding，编程不再是受过高度训练的专业人士的专属，而是任何人都能做的事。在这个意义上，它又是我在《Power to the people: How LLMs flip the script on technology diffusion》中所写观点的一个例证：与此前所有技术形成鲜明对比的是，普通人从 LLM 中获得的收益，远大于专业人士、企业和政府。而 vibe coding 不只是让普通人能够接触编程，它也让受过训练的专业人士写出大量本来根本不会被写出来的（vibe coded）软件。在 nanochat 里，我用 vibe coding 在 Rust 中写了自己的定制高效 BPE tokenizer，而不必去采用现成的库，或者把 Rust 学到那个水平。今年我用 vibe coding 做了很多项目，都是一些我希望存在的东西的快速应用 demo（比如 menugen、llm-council、reader3、HN time capsule）。我甚至为了找一个 bug 就 vibe code 出一整个用完即弃的应用——为什么不呢？代码突然变得免费、短暂、可塑，用一次就可以扔掉。Vibe coding 将重塑软件的地貌，也会改变岗位描述。"
+    },
+    {
+      "en": "### 6. Nano banana / LLM GUI",
+      "zh": "### 6. Nano banana / LLM 的 GUI"
+    },
+    {
+      "en": "Google Gemini Nano banana is one of the most incredible, paradigm-shifting models of 2025. In my world view, LLMs are the next major computing paradigm similar to computers of the 1970s, 80s, etc. Therefore, we are going to see similar kinds of innovations for fundamentally similar kinds of reasons. We're going to see equivalents of personal computing, of microcontrollers (cognitive core), or internet (of agents), etc etc. In particular, in terms of the UIUX, \"chatting\" with LLMs is a bit like issuing commands to a computer console in the 1980s. Text is the raw/favored data representation for computers (and LLMs), but it is not the favored format for people, especially at the input. People actually dislike reading text - it is slow and effortful. Instead, people love to consume information visually and spatially and this is why the GUI has been invented in traditional computing. In the same way, LLMs should speak to us in our favored format - in images, infographics, slides, whiteboards, animations/videos, web apps, etc. The early and present version of this of course are things like emoji and Markdown, which are ways to \"dress up\" and lay out text visually for easier consumption with titles, bold, italics, lists, tables, etc. But who is actually going to build the LLM GUI? In this world view, nano banana is a first early hint of what that might look like. And importantly, one notable aspect of it is that it's not just about the image generation itself, it's about the joint capability coming from text generation, image generation and world knowledge, all tangled up in the model weights.",
+      "zh": "Google Gemini 的 Nano banana 是 2025 年最令人惊叹、最具范式转移意义的模型之一。在我的世界观里，LLM 是下一个重大计算范式，类似于 1970 年代、80 年代的计算机。因此，出于根本相似的原因，我们会看到相似类型的创新。我们会看到个人计算的对应物、微控制器的对应物（认知内核）、互联网的对应物（Agent 的互联网），等等。特别是在 UI/UX 层面，与 LLM\"聊天\"有点像在 1980 年代对着计算机控制台敲命令。文本是计算机（以及 LLM）原生偏好的数据表示形式，但它并不是人类偏好的格式，尤其是在输入端。人们其实不喜欢读文字——又慢又费劲。相反，人们喜欢以视觉化、空间化的方式获取信息，这正是传统计算中 GUI 被发明出来的原因。同样地，LLM 也应该用我们偏好的格式跟我们交流——图像、信息图、幻灯片、白板、动画/视频、Web 应用等等。这件事的早期版本和当下版本，当然就是 emoji 和 Markdown 之类的东西，它们通过标题、粗体、斜体、列表、表格等方式给文本\"穿衣打扮\"、做视觉排版，让人更容易消化。但究竟谁会来打造 LLM 的 GUI？在这个世界观下，nano banana 是关于它可能长什么样的第一个早期线索。而且重要的是，它有一个值得注意的特点：关键不只在于图像生成本身，而在于文本生成、图像生成和世界知识三者交织在模型权重中所产生的联合能力。"
+    },
+    {
+      "en": "TLDR. 2025 was an exciting and mildly surprising year of LLMs. LLMs are emerging as a new kind of intelligence, simultaneously a lot smarter than I expected and a lot dumber than I expected. In any case they are extremely useful and I don't think the industry has realized anywhere near 10% of their potential even at present capability. Meanwhile, there are so many ideas to try and conceptually the field feels wide open. And as I mentioned on my Dwarkesh pod earlier this year, I simultaneously (and on the surface paradoxically) believe that we will both see rapid and continued progress and that yet there is a lot of work to be done. Strap in.",
+      "zh": "总结一下。2025 年是 LLM 令人兴奋、也略带惊喜的一年。LLM 正在作为一种新型智能浮现出来，它既比我预期的聪明得多，也比我预期的笨得多。无论如何，它们都极其有用，而且我认为即便以当下的能力水平，整个行业连它们潜力的 10% 都远远没有发挥出来。与此同时，有太多想法值得尝试，从概念上看这个领域仍然是一片开阔地。正如我今年早些时候在 Dwarkesh 的播客上所说，我同时相信两件表面上看似矛盾的事：我们会看到快速而持续的进展，同时还有大量工作要做。系好安全带。"
+    }
+  ]
+}

@@ -1,0 +1,2252 @@
+{
+  "id": "dwarkesh-francois-chollet",
+  "title": "François Chollet — LLMs Won't Lead to AGI, ARC-AGI & True Intelligence",
+  "author": "François Chollet × Dwarkesh Patel",
+  "org": "ARC Prize / Keras 作者",
+  "category": "AI 前沿访谈",
+  "type": "podcast",
+  "url": "https://www.dwarkesh.com/p/francois-chollet",
+  "wordCount": 16117,
+  "zhCharCount": 33340,
+  "audioFile": "/data/audio/dwarkesh-francois-chollet.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:43:00.208Z",
+  "summaryData": {
+    "title_zh": "Chollet 对话 Dwarkesh：LLM 到不了 AGI，ARC-AGI 百万美元悬赏真正的智能",
+    "one_liner": "技能不等于智能：大模型靠记忆插值刷分，真正的智能是面对全新任务的即时适应力。",
+    "summary": "Keras 作者、ARC-AGI 设计者 François Chollet 与 Zapier 联合创始人 Mike Knoop 做客 Dwarkesh Podcast，宣布启动百万美元 ARC Prize，并系统阐述他为何认定「把 LLM 做大」不会通向 AGI。他的核心区分是技能（skill）与智能（intelligence）：LLM 本质是一个巨大的插值式记忆库，靠塞入更多模式扩展能力；而智能是面对训练分布之外的新任务时高效适应的能力——世界每天都在变，你不可能预训练完所有可能。ARC 正是为此设计的「机器智商测试」：只依赖四岁儿童就具备的核心知识（物体、计数、几何、对称），每道题都是全新的，无法从记忆里检索答案。主持人以多模态、缩放定律、人类智商谱系等角度反复质询，Chollet 则拆解 Jack Cole 方案的高分来源——数百万合成题目预训练加测试时微调，指出真正解锁性能的是被主流忽视的「主动推理」。他认为下一步突破在于深度学习与离散程序合成的融合。对从业者的启发是：别把基准分数当能力上限，要为新颖性而非覆盖率做设计，并把测试时学习纳入架构考量。",
+    "key_points": [
+      "ARC 是抗记忆的「机器智商测试」，只需核心知识（物体性、计数、几何、对称）。普通人实测约 85 分，五岁儿童也能超过 50%，而纯静态推理的 LLM 只有 1~2%。",
+      "Jack Cole 用 2.4 亿参数模型拿到 35% 的关键有二：在数百万道生成的类 ARC 题上预训练，以及对每道测试题做测试时微调。去掉后者成绩几乎归零——这说明缺的是主动推理，不是参数量。",
+      "当前两条互不重叠的技术路线各占一极：海量向量程序库＋浅层重组，对上仅 100~200 个原语的小 DSL＋深度程序搜索（后者完全不含深度学习却接近 SOTA）。Chollet 判断赢家会是把两者优雅融合的人。",
+      "百万美元奖金只颁给可复现的开源方案，私下刷穿私有测试集不算数；用代码解释器合法，靠穷举生成海量任务去撞测试集属于作弊。「没有共享，就没有进步。」"
+    ],
+    "quotes": [
+      "他们混淆了技能和智能。",
+      "如果世界真存在一个固定的分布，我们根本不需要智能——进化会把完美的行为程序直接写进我们的基因里。"
+    ],
+    "tags": [
+      "ARC-AGI",
+      "AGI 路线之争",
+      "程序合成"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "Dwarkesh Podcast",
+      "zh": "Dwarkesh 播客"
+    },
+    {
+      "en": "Francois Chollet — Why the biggest AI models can&#x27;t solve simple puzzles",
+      "zh": "François Chollet —— 为什么最大的 AI 模型解不了简单的谜题"
+    },
+    {
+      "en": "Current time: 0:00 / Total time: -1:33:52",
+      "zh": "当前时间：0:00 / 总时长：-1:33:52"
+    },
+    {
+      "en": "-1:33:52",
+      "zh": "-1:33:52"
+    },
+    {
+      "en": "Audio playback is not supported on your browser. Please upgrade.",
+      "zh": "你的浏览器不支持音频播放，请升级。"
+    },
+    {
+      "en": "## Francois Chollet — Why the biggest AI models can&#x27;t solve simple puzzles",
+      "zh": "## François Chollet —— 为什么最大的 AI 模型解不了简单的谜题"
+    },
+    {
+      "en": "“They&#x27;re confusing skill and intelligence.”",
+      "zh": "“他们把技能和智能混为一谈了。”"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Jun 11, 2024",
+      "zh": "2024 年 6 月 11 日"
+    },
+    {
+      "en": "Transcript",
+      "zh": "文字稿"
+    },
+    {
+      "en": "Here is my conversation with Francois Chollet and Mike Knoop on the $1 million ARC-AGI Prize they&#x27;re launching today.",
+      "zh": "以下是我与 François Chollet 和 Mike Knoop 的对谈，主题是他们今天启动的百万美元 ARC-AGI 大奖。"
+    },
+    {
+      "en": "I did a bunch of socratic grilling throughout, but Francois’s arguments about why LLMs won’t lead to AGI are very interesting and worth thinking through.",
+      "zh": "整个过程中我做了不少苏格拉底式的追问，但 François 关于 LLM 为何不会通向 AGI 的论证非常有意思，值得仔细琢磨。"
+    },
+    {
+      "en": "It was really fun discussing/debating the cruxes. Enjoy!",
+      "zh": "围绕这些关键分歧点展开讨论和辩论，实在过瘾。希望你喜欢！"
+    },
+    {
+      "en": "Watch on YouTube. Listen on Apple Podcasts, Spotify, or any other podcast platform. Read the full transcript here.",
+      "zh": "可在 YouTube 观看，在 Apple Podcasts、Spotify 或其他任意播客平台收听。完整文字稿见此处。"
+    },
+    {
+      "en": "## Timestamps",
+      "zh": "## 时间轴"
+    },
+    {
+      "en": "(00:00:00) – The ARC benchmark",
+      "zh": "(00:00:00) – ARC 基准测试"
+    },
+    {
+      "en": "(00:11:10) – Why LLMs struggle with ARC",
+      "zh": "(00:11:10) – 为什么 LLM 在 ARC 上表现吃力"
+    },
+    {
+      "en": "(00:19:00) – Skill vs intelligence",
+      "zh": "(00:19:00) – 技能与智能之别"
+    },
+    {
+      "en": "(00:27:55) - Do we need “AGI” to automate most jobs?",
+      "zh": "(00:27:55) - 自动化大部分工作，需要“AGI”吗？"
+    },
+    {
+      "en": "(00:48:28) – Future of AI progress: deep learning + program synthesis",
+      "zh": "(00:48:28) – AI 进展的未来：深度学习 + 程序合成"
+    },
+    {
+      "en": "(01:00:40) – How Mike Knoop got nerd-sniped by ARC",
+      "zh": "(01:00:40) – Mike Knoop 是如何被 ARC “钓”住的"
+    },
+    {
+      "en": "(01:08:37) – Million $ ARC Prize",
+      "zh": "(01:08:37) – 百万美元 ARC 大奖"
+    },
+    {
+      "en": "(01:10:33) – Resisting benchmark saturation",
+      "zh": "(01:10:33) – 抵抗基准测试饱和"
+    },
+    {
+      "en": "(01:18:08) – ARC scores on frontier vs open source models",
+      "zh": "(01:18:08) – 前沿模型与开源模型的 ARC 得分"
+    },
+    {
+      "en": "(01:26:19) – Possible solutions to ARC Prize",
+      "zh": "(01:26:19) – ARC 大奖的可能解法"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 文字稿"
+    },
+    {
+      "en": "### (00:00:00) – The ARC benchmark",
+      "zh": "### (00:00:00) – ARC 基准测试"
+    },
+    {
+      "en": "Dwarkesh Patel 00:00:00",
+      "zh": "Dwarkesh Patel 00:00:00"
+    },
+    {
+      "en": "Today I have the pleasure to speak with François Chollet, who is an AI researcher at Google and creator of Keras. He’s launching a prize in collaboration with Mike Knoop, the co-founder of Zapier, whom we’ll also be talking to in a second. It’s a million dollar prize to solve the ARC benchmark that he created.",
+      "zh": "今天我很荣幸请到 François Chollet，他是 Google 的 AI 研究者，也是 Keras 的作者。他正与 Zapier 联合创始人 Mike Knoop 合作发起一项大奖，稍后我们也会和 Mike 聊聊。这是一项百万美元的奖金，用来攻克他创建的 ARC 基准测试。"
+    },
+    {
+      "en": "First question, what is the ARC benchmark? Why do you even need this prize? Why won’t the biggest LLM we have in a year be able to just saturate it?",
+      "zh": "第一个问题：ARC 基准测试是什么？你为什么需要设这个奖？一年之后，我们手上最大的 LLM 难道不能直接把它刷爆吗？"
+    },
+    {
+      "en": "François Chollet 00:00:28",
+      "zh": "François Chollet 00:00:28"
+    },
+    {
+      "en": "ARC is intended as a kind of IQ test for machine intelligence. What makes it different from most LLM benchmarks out there is that it’s designed to be resistant to memorization. The way LLMs work is that they’re basically this big interpolative memory. The way you scale up their capabilities is by trying to cram as much knowledge and patterns as possible into them.",
+      "zh": "ARC 的定位是给机器智能做的一种智商测试。它与市面上大多数 LLM 基准测试的不同之处在于，它在设计上就抗记忆。LLM 的工作方式，本质上是一个巨大的插值式记忆库。要提升它的能力，办法就是尽可能往里面塞进更多的知识和模式。"
+    },
+    {
+      "en": "By contrast, ARC does not require a lot of knowledge at all. It’s designed to only require what’s known as core knowledge. It’s basic knowledge about things like elementary physics, objectness, counting, that sort of thing. It’s the sort of knowledge that any four-year-old or five-year-old possesses.",
+      "zh": "相比之下，ARC 根本不需要多少知识。它在设计上只要求所谓的“核心知识”（core knowledge）——关于基础物理、物体性、计数之类的基本认知。这是任何四五岁小孩都具备的知识。"
+    },
+    {
+      "en": "What’s interesting is that each puzzle in ARC is novel. It’s something that you’ve probably not encountered before, even if you’ve memorized the entire internet. That’s what makes ARC challenging for LLMs. So far, LLMs have not been doing very well on it. In fact, the approaches that are working well are more towards discrete program search, program synthesis.",
+      "zh": "有意思的是，ARC 里的每一道谜题都是全新的。哪怕你把整个互联网都背下来了，也大概率没遇到过它。这正是 ARC 对 LLM 构成挑战的原因。到目前为止，LLM 在上面表现都不太好。事实上，真正有效的路线更偏向离散程序搜索、程序合成。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:01:42",
+      "zh": "Dwarkesh Patel 00:01:42"
+    },
+    {
+      "en": "First of all, I’ll make a comment that I’m glad that as a skeptic of LLM, you have yourself put out a benchmark. Is it accurate to say that if the biggest model we have in a year is able to get 80% on this, then your view would be that we are on track to get AGI with LLMs? How would you think about that?",
+      "zh": "首先我想说一句：作为一个 LLM 的怀疑者，你亲自拿出了一个基准测试，这让我很高兴。可以这么理解吗——如果一年后我们最大的模型能在上面拿到 80%，你就会认为我们正走在用 LLM 实现 AGI 的路上？你会怎么看这件事？"
+    },
+    {
+      "en": "François Chollet 00:02:02",
+      "zh": "François Chollet 00:02:59"
+    },
+    {
+      "en": "I’m pretty skeptical that we’re going to see an LLM do 80% in a year. That said, if we do see it, you would also have to look at how this was achieved. If you just train the model on millions or billions of puzzles similar to ARC, you’re relying on the ability to have some overlap between the tasks that you train on and the tasks that you’re going to see at test time. You’re still using memorization.",
+      "zh": "我相当怀疑一年内会有 LLM 做到 80%。话虽如此，如果真出现了，你还得看它是怎么做到的。如果你只是拿几百万、几十亿道类似 ARC 的谜题去训练模型，那你依赖的就是训练任务与测试时遇到的任务之间存在某种重叠。你用的仍然是记忆。"
+    },
+    {
+      "en": "Maybe it can work. Hopefully, ARC is going to be good enough that it’s going to be resistant to this sort of brute force attempt but you never know. Maybe it could happen. I’m not saying it’s not going to happen. ARC is not a perfect benchmark. Maybe it has flaws. Maybe it could be hacked in that way.",
+      "zh": "也许这行得通。但愿 ARC 足够好，能扛住这类暴力破解的尝试，但谁也说不准。也许真会发生。我不是说它一定不会发生。ARC 不是一个完美的基准测试，也许它有缺陷，也许它能被这样攻破。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:02:50",
+      "zh": "Dwarkesh Patel 00:02:50"
+    },
+    {
+      "en": "What would GPT-5 have to do so that you would be very confident that it’s on the path to AGI?",
+      "zh": "GPT-5 要做到什么，才会让你非常确信它走在通往 AGI 的路上？"
+    },
+    {
+      "en": "François Chollet 00:02:59",
+      "zh": "François Chollet 00:02:59"
+    },
+    {
+      "en": "This is what would make me change my mind about LLMs. I would need to start seeing a critical mass of cases where you show the model something it has not seen before — a task that&#x27;s truly novel from the perspective of its training data — and it can actually adapt on the fly.",
+      "zh": "这才是能让我改变对 LLM 看法的东西。我需要开始看到足够多的案例：给模型看它从未见过的东西——从它的训练数据角度看真正全新的任务——而它能当场适应。"
+    },
+    {
+      "en": "This is true for LLMs but really this would catch my attention for any AI technique out there. If I can see the ability to adapt to novelty on the fly and pick up new skills efficiently, then I would be extremely interested. I would think this is on the path to AGI.",
+      "zh": "这一点对 LLM 成立，但其实对任何一种 AI 技术，只要能做到这一点都会引起我的注意。如果我能看到即时适应新事物、高效习得新技能的能力，我会极其感兴趣。我会认为这就走在通往 AGI 的路上。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:03:39",
+      "zh": "Dwarkesh Patel 00:03:39"
+    },
+    {
+      "en": "The advantage they have is that they do get to see everything. Maybe I&#x27;ll take issue with how much they are relying on that, but obviously they&#x27;re relying on that more than humans do. They do have so much in distribution, to the extent that we have trouble distinguishing whether an example is in distribution or not.",
+      "zh": "它们的优势在于，它们确实能见到一切。也许我会质疑它们对此依赖的程度，但显然它们比人类更依赖这一点。它们分布内的东西实在太多了，多到我们很难分辨某个例子究竟是不是分布内的。"
+    },
+    {
+      "en": "If they have everything in distribution, then they can do everything that we can do. Maybe it&#x27;s not in distribution for us. Why is it so crucial that it has to be out of distribution for them? Why can&#x27;t we just leverage the fact that they do get to see everything?",
+      "zh": "如果一切都在它们的分布之内，那它们就能做我们能做的一切。也许那件事对我们来说不在分布内。为什么“对它们而言必须是分布外的”这一点如此关键？我们为什么不能干脆利用它们能见到一切这个事实？"
+    },
+    {
+      "en": "François Chollet 00:04:12",
+      "zh": "François Chollet 00:04:12"
+    },
+    {
+      "en": "Basically you’re asking what&#x27;s the difference between actual intelligence — the ability to adapt to things you&#x27;ve not been prepared for — and pure memorization, like reciting what you&#x27;ve seen before.",
+      "zh": "你其实是在问：真正的智能——适应你未曾为之做好准备的事物的能力——和纯粹的记忆，也就是复述你见过的东西，两者有什么区别。"
+    },
+    {
+      "en": "It&#x27;s not just some semantic difference. The big difference is that you can never pre-train on everything that you might see at test time because the world changes all the time. It&#x27;s not just the fact that the space of possible tasks is infinite. If you&#x27;re trained on millions of them, you&#x27;ve only seen zero percent of the total space. It&#x27;s also the fact that the world is changing every day.",
+      "zh": "这不只是措辞上的差别。最大的区别在于，你永远不可能预训练覆盖测试时会遇到的一切，因为世界一直在变。不仅仅是可能任务的空间是无限的——就算你训练了几百万个，你也只见过整个空间的百分之零。还在于世界每天都在变化。"
+    },
+    {
+      "en": "This is why we, the human species, have developed intelligence in the first place. If there was such a thing as a distribution for the world — for the universe, for our lives — then we would not need intelligence at all. In fact, many creatures, many insects for instance, do not have intelligence. Instead they have hardcoded programs in their connectomes, in their genes, behavioral programs that map some stimuli to appropriate responses. They can actually navigate their lives and their environment in a way that&#x27;s very evolutionarily fit without needing to learn anything.",
+      "zh": "这正是我们人类这个物种当初演化出智能的原因。如果世界——宇宙、我们的生活——真存在一个所谓的分布，那我们压根就不需要智能。事实上，很多生物，比如许多昆虫，就没有智能。它们有的是写死在连接组里、写死在基因里的程序，是把某些刺激映射到恰当反应的行为程序。它们靠这些就能在自己的生活和环境中游刃有余，非常契合演化上的适应性，完全不需要学任何东西。"
+    },
+    {
+      "en": "If our environment were static and predictable enough, what would have happened is that evolution would have found the perfect behavioral program: a hard-coded, static behavioral program. It would have written it into our genes. We would have a hard-coded brain connectome. That&#x27;s what we would be running on. But that&#x27;s not what happened.",
+      "zh": "如果我们的环境足够静态、足够可预测，那么演化就会找到那套完美的行为程序：一套硬编码的、静态的行为程序。它会把它写进我们的基因。我们会有一副硬编码的大脑连接组，运行的就是那套东西。但事情并非如此。"
+    },
+    {
+      "en": "Instead, we have general intelligence. We are born with extremely little knowledge about the world. We are born with the ability to learn very efficiently and to adapt in the face of things that we&#x27;ve never seen before. That&#x27;s what makes us unique. That&#x27;s what is really, really challenging to recreate in machines.",
+      "zh": "相反，我们拥有通用智能。我们出生时对世界的知识极少，却带着高效学习、面对从未见过的事物即时适应的能力。这才是我们的独特之处，也正是极难在机器上复现的东西。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:06:12",
+      "zh": "Dwarkesh Patel 00:06:12"
+    },
+    {
+      "en": "Before we dive deeper into that, I&#x27;m going to overlay some examples of what an ARC-like challenge looks like for the YouTube audience. For people listening on audio, can you describe what a sample ARC challenge would look like?",
+      "zh": "在深入这个话题之前，我会给 YouTube 观众叠加一些 ARC 类挑战的示例画面。对于听音频的朋友，你能描述一下一道典型的 ARC 题目长什么样吗？"
+    },
+    {
+      "en": "François Chollet 00:06:27",
+      "zh": "François Chollet 00:06:27"
+    },
+    {
+      "en": "One ARC puzzle looks kind of like an IQ test puzzle. You have a number of demonstration input-output pairs. One pair is made up of two grids. One grid shows you an input, and the second grid shows you what you should produce as a response to that input.",
+      "zh": "一道 ARC 谜题有点像智商测试题。你会拿到若干组示范用的输入—输出配对。每一对由两个网格组成：一个网格给你输入，另一个网格告诉你针对这个输入应该产出什么。"
+    },
+    {
+      "en": "You get a couple pairs like this to demonstrate the nature of the task and what you&#x27;re supposed to do with your inputs. You then get a new test input. Your job is to produce the corresponding test output. You look at the demonstration pairs and from that you figure out what you&#x27;re supposed to do. You show that you&#x27;ve understood it on this new test pair.",
+      "zh": "你会拿到几对这样的示例，用来展示任务的性质、以及你该对输入做什么。然后你会得到一个新的测试输入，你的任务是产出对应的测试输出。你看那些示范配对，从中推断出该怎么做，再在这个新的测试配对上证明你理解了。"
+    },
+    {
+      "en": "Importantly, the knowledge basis you need to approach these challenges is just core knowledge. It includes basic concepts like what makes an object, counting, geometry, topology, symmetries, etc. It&#x27;s extremely basic knowledge. LLMs for sure possess such knowledge. Any child possesses such knowledge.",
+      "zh": "重要的是，应对这些挑战所需的知识基础只是核心知识。它包括一些基本概念，比如什么构成一个物体、计数、几何、拓扑、对称性等等。都是极其基础的知识。LLM 肯定具备这类知识，任何一个小孩也都具备。"
+    },
+    {
+      "en": "What&#x27;s really interesting is that each puzzle is new. It&#x27;s not something you&#x27;ll find elsewhere on the internet. Whether you&#x27;re a human or a machine, you have to approach every puzzle from scratch and reason your way through it. You can&#x27;t just fetch the response from memory.",
+      "zh": "真正有意思的地方在于，每道题都是全新的。你在互联网上别处找不到它。无论你是人还是机器，面对每一道题都得从零开始，靠推理一步步解出来。你没法直接从记忆里调取答案。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:08:04",
+      "zh": "Dwarkesh Patel 00:08:04"
+    },
+    {
+      "en": "One contention here is that we are only now getting multimodal models that are trained to do spatial reasoning due to the data they&#x27;re trained on. Whereas not only humans but our ancestors have had to learn over billions of years of evolution how to understand abstract physical and spatial properties and recognize patterns there.",
+      "zh": "这里有一个论点：我们直到现在才开始有了因为训练数据而具备空间推理能力的多模态模型。而人类——不只是人类，还有我们的祖先——是在数十亿年的演化中学会理解抽象的物理与空间属性、识别其中的模式的。"
+    },
+    {
+      "en": "One view is that in the next year, as we gain models that are natively multimodal capability rather than as an add-on, they will understand these kinds of patterns because that&#x27;s something we &#x27;d see natively. Right now, ARC sees a JSON string of 100100 and is supposed to recognize a pattern there. Even if you showed a human a sequence of these numbers, they would have a challenge making sense of the question you&#x27;re asking.",
+      "zh": "有一种看法是，未来一年里，随着我们拿到原生具备多模态能力（而不是把多模态当作外挂附加上去）的模型，它们就能理解这类模式，因为这本来就是我们天生就能看到的东西。现在 ARC 给模型看的是一串「100100」这样的 JSON 字符串，然后指望它从中识别出模式。就算你把这样一串数字摆在一个人类面前，他也很难搞明白你到底在问什么。"
+    },
+    {
+      "en": "Why wouldn&#x27;t multimodal models, which we&#x27;re on the path to unlocking right now, be so much better at ARC-type spatial reasoning as soon as we get them?",
+      "zh": "既然我们眼下正走在解锁多模态模型的路上，那等它们一出来，为什么不会在 ARC 这类空间推理上强得多呢？"
+    },
+    {
+      "en": "François Chollet 00:09:09",
+      "zh": "François Chollet 00:09:09"
+    },
+    {
+      "en": "That&#x27;s an empirical question. I guess we&#x27;ll see the answer within a few months. My response is that our grids are just discrete 2D grids of symbols and are pretty small. If you flatten an image as a sequence of pixels for example, you get something that’s actually very difficult to parse.",
+      "zh": "这是个实证问题。我想几个月内我们就能看到答案。我的回应是：我们的网格只是离散的二维符号网格，而且相当小。举个例子，如果你把一张图像摊平成一串像素序列，得到的东西其实非常难解析。"
+    },
+    {
+      "en": "That’s not true for ARC because the grids are very small. You only have 10 possible symbols, They are 2D grids that are actually very easy to flatten as sequences. Transformers, LLMs, are very good at processing sequences.",
+      "zh": "但 ARC 不是这样，因为网格很小。只有 10 种可能的符号，而且是二维网格，摊平成序列非常容易。Transformer、LLM 本来就擅长处理序列。"
+    },
+    {
+      "en": "In fact, you can show that LLMs do fine with processing ARC-like data by simply fine-tuning an LLM on subsets of the tasks and then testing it on small variations of these tasks. You&#x27;ll see that the LLM can encode solution programs just fine for tasks it has seen before. It doesn&#x27;t really have a problem parsing the input or figuring out the program.",
+      "zh": "事实上，你可以证明 LLM 处理 ARC 这类数据没什么问题：只要拿一部分任务对 LLM 做微调，再用这些任务的小变体去测试它。你会发现，对于见过的任务，LLM 完全能把解题程序编码出来。它在解析输入或者想出程序这两件事上，其实都没什么困难。"
+    },
+    {
+      "en": "The reason LLMs don&#x27;t do well on ARC is really just the unfamiliarity aspect. Each new task is different from every other task. You cannot memorize the solution programs in advance. You have to synthesize a new solution program on the fly for each new task. That&#x27;s really what LLMs are struggling with.",
+      "zh": "LLM 在 ARC 上表现不好，真正的原因就是「陌生」这一点。每道新题都跟其他所有题不一样。你没法提前把解题程序背下来，必须针对每道新题当场合成一个新的解题程序。这才是 LLM 真正卡住的地方。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:10:37",
+      "zh": "Dwarkesh Patel 00:10:37"
+    },
+    {
+      "en": "Before I play more devil&#x27;s advocate, I just want to step back and explain why I&#x27;m especially interested in having this conversation. Obviously there’s the million dollar ARC Prize and I’m excited to play around with it myself.",
+      "zh": "在我继续唱反调之前，我想先退一步，说说我为什么特别想聊这个话题。显然，这里有百万美元的 ARC Prize，我自己也很兴奋能上手玩一玩。"
+    },
+    {
+      "en": "The Vesuvius Challenge was Nat Friedman&#x27;s prize for decoding scrolls from the Herculaneum library that were buried in the volcano. The winner of that was a 22-year-old who was listening to this podcast, Luke Farritor. Hopefully somebody listening to this will find this challenge intriguing and find a solution.",
+      "zh": "Vesuvius Challenge 是 Nat Friedman 设立的奖项，目标是解读赫库兰尼姆（Herculaneum）图书馆里那些被火山掩埋的卷轴。获奖者是一位 22 岁的年轻人 Luke Farritor，他当时正在听这档播客。希望正在收听这期节目的某个人也会觉得这个挑战有意思，并且找到解法。"
+    },
+    {
+      "en": "### (00:11:10) – Why LLMs struggle with ARC",
+      "zh": "### (00:11:10) – 为什么 LLM 在 ARC 上表现挣扎"
+    },
+    {
+      "en": "Dwarkesh Patel 00:11:10",
+      "zh": "Dwarkesh Patel 00:11:10"
+    },
+    {
+      "en": "I&#x27;ve recently had on a lot of people who are bullish on LLMs. I&#x27;ve had discussions with them before interviewing you about how we explain the fact that LLMs don&#x27;t seem to be natively performing that well on ARC.",
+      "zh": "我最近请了很多看好 LLM 的嘉宾。在采访你之前，我跟他们讨论过：该怎么解释 LLM 在 ARC 上的原生表现似乎并不好这件事。"
+    },
+    {
+      "en": "I found their explanations somewhat contrived. I&#x27;ll try out some of their reasons on you. It is actually an intriguing fact that some of these problems are relatively straightforward for humans to understand, yet the models struggle with them if you just input them natively.",
+      "zh": "我觉得他们的解释有点牵强。我打算把其中一些理由拿来跟你过一遍。有个事实确实挺耐人寻味：有些题目对人类来说相当直白，可你要是就这么原样喂给模型，它们却做得很吃力。"
+    },
+    {
+      "en": "François Chollet 00:11:42",
+      "zh": "François Chollet 00:11:42"
+    },
+    {
+      "en": "All of them are very easy for humans. Any smart human should be able to do 90-95% on ARC. Even a five-year-old with very, very little knowledge could definitely do over 50%.",
+      "zh": "所有题目对人类来说都很容易。任何一个聪明人都应该能在 ARC 上做到 90–95%。哪怕是一个知识极其有限的五岁小孩，也肯定能做到 50% 以上。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:11:57",
+      "zh": "Dwarkesh Patel 00:11:57"
+    },
+    {
+      "en": "I agree that smart humans will do very well on this test, but the average human will probably be mediocre.",
+      "zh": "我同意聪明人在这个测试上会表现很好，但普通人大概只能算一般。"
+    },
+    {
+      "en": "François Chollet 00:12:10",
+      "zh": "François Chollet 00:12:10"
+    },
+    {
+      "en": "Not really, we actually tried with average humans. They scored about 85.",
+      "zh": "其实不然，我们真的拿普通人试过。他们的得分大约是 85。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:12:14",
+      "zh": "Dwarkesh Patel 00:12:14"
+    },
+    {
+      "en": "That was with Amazon Mechanical Turk workers, right? I honestly don&#x27;t know the demographic profile of Amazon Mechanical Turk workers. Imagining them interacting with Amazon&#x27;s remote work platform, I’m guessing that&#x27;s not the median human across the planet.",
+      "zh": "那是用 Amazon Mechanical Turk 上的众包工人做的，对吧？说实话，我不清楚 Amazon Mechanical Turk 工人的人群画像。想象一下他们在亚马逊这个远程工作平台上接活的样子，我猜他们并不能代表全球人口的中位数水平。"
+    },
+    {
+      "en": "The broader point here is that we see the spectrum in humans and humans obviously have AGI. But even within humans you see a spectrum where some people are relatively dumber. They&#x27;ll perform worse on IQ-like tests.",
+      "zh": "更宏观的一点是：我们在人类身上看到的是一个连续谱，而人类显然拥有 AGI。但即便在人类内部，你也能看到这个谱系——有些人相对笨一些，他们在类似 IQ 测试的题目上表现会更差。"
+    },
+    {
+      "en": "For example, there’s Raven&#x27;s Progressive Matrices. Look at how the average person performs on that. If you look at the kind of questions that are hit or miss — half of people will get it right, half of people will get it wrong — we might think they’re kind of trivial.",
+      "zh": "比如瑞文渐进矩阵（Raven's Progressive Matrices）。看看普通人在上面的表现。如果你去看那些「一半人做对、一半人做错」的题目，我们可能会觉得它们挺小儿科的。"
+    },
+    {
+      "en": "Humans have AGI but from relatively small tweaks, you can go from somebody who misses these kinds of basic IQ test questions to somebody who gets them all right. We&#x27;ll talk about some of the previous performances that people have tried with these models.",
+      "zh": "人类拥有 AGI，但只要相对微小的一些调整，你就能从一个连这类基础 IQ 题都会做错的人，变成一个全做对的人。我们接下来聊聊人们在这些模型上尝试过的一些成绩。"
+    },
+    {
+      "en": "Jack Cole with a 240 million parameter model got 35%. Doesn&#x27;t that suggest that they&#x27;re on this spectrum that clearly exists within humans, and they&#x27;re going to be saturated pretty soon?",
+      "zh": "Jack Cole 用一个 2.4 亿参数的模型拿到了 35%。这难道不说明，它们已经处在人类内部那条明确存在的谱系上，而且很快就要把这个测试刷满了吗？"
+    },
+    {
+      "en": "François Chollet 00:13:25",
+      "zh": "François Chollet 00:13:25"
+    },
+    {
+      "en": "There&#x27;s a bunch of interesting points here. There is indeed a branch of LLM approaches spearheaded by Jack Cole that are doing quite well. They are state-of-the art in fact.. But you have to look at what&#x27;s going on there. There are two things.",
+      "zh": "这里有一堆有意思的点。确实有一支由 Jack Cole 领衔的 LLM 路线做得相当不错，事实上是目前的最先进水平。但你得看清楚那里到底发生了什么。有两件事。"
+    },
+    {
+      "en": "The first thing is that to get these numbers, you need to pre-train your LLM on millions of generated ARC tasks. Of course, compare that to a five-year-old child looking at ARC for the first time. The child has never done an IQ test before and has never seen something like an ARC test before.",
+      "zh": "第一，要拿到这些分数，你得先用数百万条生成的 ARC 任务对 LLM 做预训练。当然，把这跟一个第一次看到 ARC 的五岁小孩比一比：这孩子从没做过 IQ 测试，也从没见过 ARC 这类东西。"
+    },
+    {
+      "en": "The only overlap between what they know and what they have to do in the test is core knowledge. It’s knowing about counting, objects, symmetries, etc. They&#x27;re still going to do really well. They&#x27;re going to do much better than the LLM trained on millions of similar tasks.",
+      "zh": "他已有的知识和测试要求他做的事之间，唯一的重叠就是核心知识——关于计数、物体、对称性等等。可他照样会做得非常好，会比那个在数百万条相似任务上训练过的 LLM 好得多。"
+    },
+    {
+      "en": "There’s a second thing to note about the Jack Cole approach. One thing that&#x27;s really critical to making the model work at all is test time fine-tuning. By the way, that&#x27;s something that&#x27;s really missing from LLM approaches right now. Most of the time when you&#x27;re using an LLM, it&#x27;s just doing static inference. The model is frozen. You&#x27;re just prompting it and getting an answer. The model is not actually learning anything on the fly. Its state is not adapting to the task at hand.",
+      "zh": "关于 Jack Cole 的方法，还有第二点值得注意。让这个模型能跑起来的一个关键要素是测试时微调（test-time fine-tuning）。顺便说一句，这恰恰是当下 LLM 路线里非常缺失的东西。大多数时候你用 LLM，它只是在做静态推理：模型是冻结的，你给它提示词，拿到答案。模型并没有在过程中真正学到任何东西，它的状态不会针对手头的任务做出适应。"
+    },
+    {
+      "en": "What Jack Cole is actually doing is that for every test problem, it’s on-the-fly fine-tuning a version of the LLM for that task. That&#x27;s really what&#x27;s unlocking performance. If you don&#x27;t do that, you get like 1-2%, something completely negligible. If you do test time fine-tuning and you add a bunch of tricks on top, then you end up with interesting performance numbers.",
+      "zh": "Jack Cole 实际在做的是：对每一道测试题，都当场针对该任务微调出一个 LLM 版本。真正解锁性能的正是这一步。如果不这么做，你只能拿到 1–2% 这种完全可以忽略不计的成绩。如果你做了测试时微调，再叠加一堆技巧，最后才能得到有意思的性能数字。"
+    },
+    {
+      "en": "What it&#x27;s doing is trying to address one of the key limitations of LLMs today: the lack of active inference. It&#x27;s actually adding active inference to LLMs. That&#x27;s working extremely well, actually. So that&#x27;s fascinating to me.",
+      "zh": "它做的事情，是在试图弥补当今 LLM 的一个关键局限：缺少主动推理（active inference）。它实际上是在给 LLM 加上主动推理。而这效果极好。所以这件事让我很着迷。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:15:30",
+      "zh": "Dwarkesh Patel 00:15:30"
+    },
+    {
+      "en": "There are so many interesting rabbit holes there. A lot of the scale maximalists share your broader perspective that you need to unlock the adaptive/test time compute. They think that in addition to scaling, you need things like adaptive compute or some sort of RL to get the System 2 working. Their perspective is that this is a relatively straightforward thing that will be added atop the representations that a scaled up model has greater access to.",
+      "zh": "这里面有好多值得深挖的兔子洞。很多「规模至上派」（scale maximalists）其实认同你更宏观的判断：必须解锁自适应计算／测试时计算。他们认为，除了扩大规模，还需要自适应计算或者某种 RL，才能让 System 2 运转起来。他们的看法是，这是一件相对简单的事，可以直接加在一个规模扩大后能获取更丰富表征的模型之上。"
+    },
+    {
+      "en": "François Chollet 00:16:14",
+      "zh": "François Chollet 00:16:14"
+    },
+    {
+      "en": "It&#x27;s not just a technical detail. It&#x27;s not a straightforward thing. It is everything. It is the important part. The scale maximalists refer to scaling laws, which are the empirical relationship that you can draw between how much compute you spend on training a model and the performance you&#x27;re getting on benchmark.",
+      "zh": "这不只是一个技术细节，也不是一件简单的事。它就是一切，它才是重要的那部分。规模至上派援引的是 Scaling Law，也就是你在「训练模型花了多少算力」和「你在基准测试上拿到多少分」之间总结出的经验关系。"
+    },
+    {
+      "en": "Of course the key question here is, how do you measure performance? What is it that you&#x27;re actually improving by adding more compute and more data? It&#x27;s benchmark performance.",
+      "zh": "当然，这里的关键问题是：你怎么衡量性能？投入更多算力、更多数据，你真正提升的到底是什么？是基准测试上的分数。"
+    },
+    {
+      "en": "The way you measure performance is not a technical detail. It&#x27;s not an afterthought because it&#x27;s going to narrow down the set of questions that you&#x27;re asking. Accordingly, it&#x27;s going to narrow down the set of answers that you&#x27;re looking for.",
+      "zh": "衡量性能的方式不是一个技术细节，也不是事后才想起来的东西。因为它会收窄你提出的问题集合，相应地，也会收窄你所寻找的答案集合。"
+    },
+    {
+      "en": "If you look at the benchmarks we are using for LLMs, they are all memorization-based benchmarks. Sometimes they are literally just knowledge-based, like a school test. Even if you look at the ones that are explicitly about reasoning, if you look closely you realize that in order to solve them, it&#x27;s enough to memorize a finite set of reasoning patterns. You just reapply them. They&#x27;re like static programs.",
+      "zh": "看看我们给 LLM 用的那些基准测试，它们全都是基于记忆的基准。有些干脆就是知识型的，跟学校考试一样。即便是那些明确标榜考推理的，你仔细看就会发现，要解出它们，只要记住一组有限的推理模式就够了，然后照搬套用即可。它们就像静态程序。"
+    },
+    {
+      "en": "LLMs are very good at memorizing small static programs. They&#x27;ve got this sort of bank of solution programs. When you give them a new puzzle, they can just fetch the appropriate program and apply it. It looks like reasoning but it&#x27;s not really doing any sort of on-the-fly program synthesis. All it&#x27;s doing is program fetching.",
+      "zh": "LLM 非常擅长记忆这类小型静态程序。它手里有一个解题程序的仓库。你给它一道新题，它就把对应的程序取出来用一遍。看上去像在推理，但它并没有做任何即时的程序合成，它做的只是程序检索。"
+    },
+    {
+      "en": "You can actually solve all these benchmarks with memorization. If you look at the models and what you&#x27;re scaling up here, they are big parametric curves fitted to a data distribution. They&#x27;re basically these big interpolative databases, interpolative memories. Of course, if you scale up the size of your database and cram more knowledge and patterns into it, you are going to be increasing its performance as measured by a memorization benchmark.",
+      "zh": "这些基准测试其实靠记忆就能全部搞定。看看这些模型，看看你在这里放大的到底是什么——它们是拟合到某个数据分布上的巨大参数曲线，本质上就是大型插值数据库、插值记忆。当然，你把数据库做大，往里塞更多知识和模式，那么用记忆型基准来衡量，它的表现自然会提升。"
+    },
+    {
+      "en": "That&#x27;s kind of obvious. But as you&#x27;re doing it, you are not increasing the intelligence of the system one bit. You are increasing the skill of the system. You are increasing its usefulness, its scope of applicability, but not its intelligence because skill is not intelligence. That&#x27;s the fundamental confusion that people run into. They&#x27;re confusing skill and intelligence.",
+      "zh": "这几乎是显而易见的。但在这个过程中，系统的智能一点也没有增加。你增加的是系统的技能，是它的实用性、它的适用范围，而不是它的智能——因为技能不等于智能。这正是人们陷入的根本混淆：把技能和智能混为一谈。"
+    },
+    {
+      "en": "### (00:19:00) – Skill vs intelligence",
+      "zh": "### (00:19:00) – 技能与智能"
+    },
+    {
+      "en": "Dwarkesh Patel 00:19:00",
+      "zh": "Dwarkesh Patel 00:19:00"
+    },
+    {
+      "en": "There are a lot of fascinating things to talk about here: skill, intelligence, interpolation. Let’s talk about the point that they’re fitting some manifold that maps the input data. A reductionist way to talk about the human brain is that it&#x27;s just axons firing at each other. But we don&#x27;t care about the reductionist explanation. We care about what happens at the macroscopic level when these things combine.",
+      "zh": "这里有很多有意思的话题可以聊：技能、智能、插值。先说它们在拟合某个映射输入数据的流形这一点。用还原论的说法，人脑不过是一堆轴突在互相放电。但我们并不关心还原论层面的解释，我们关心的是这些东西组合起来之后，在宏观层面发生了什么。"
+    },
+    {
+      "en": "As far as interpolation goes, let&#x27;s look at one of the benchmarks. There&#x27;s a benchmark that does grade school math. These are problems that a smart high schooler would be able to solve. It&#x27;s called GSM8K. These models get 95% on it. Basically, they always nail it.",
+      "zh": "说到插值，我们来看其中一个基准测试。有个做小学数学题的基准，题目是聪明的高中生就能解出来的那种，叫 GSM8K。这些模型能拿到 95% 的分数，基本上就是次次都做对。"
+    },
+    {
+      "en": "François Chollet 00:19:50",
+      "zh": "François Chollet 00:19:50"
+    },
+    {
+      "en": "Sure, that&#x27;s a memorization benchmark.",
+      "zh": "没错，那是个记忆型基准。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:19:51",
+      "zh": "Dwarkesh Patel 00:19:51"
+    },
+    {
+      "en": "Let&#x27;s talk about what that means. Here&#x27;s one question from that benchmark:",
+      "zh": "我们来聊聊这意味着什么。这是那个基准里的一道题："
+    },
+    {
+      "en": "\"30 students are in a class. One-fifth of them are 12-year-olds, One-third are 13-year-olds, One-tenth are 11-year-olds. How many of them are not 11, 12, or 13 years old?",
+      "zh": "“一个班有 30 名学生。其中五分之一是 12 岁，三分之一是 13 岁，十分之一是 11 岁。有多少人的年龄不是 11 岁、12 岁或 13 岁？"
+    },
+    {
+      "en": "I agree this is not rocket science. You can write down on paper how you go through this problem. A smart high school kid should be able to solve it. About memorization, it still has to reason through how to think about fractions, the context of the whole problem, and then combine different calculations to write the final answer.",
+      "zh": "我同意这不是什么高深的东西。你可以在纸上把解题过程一步步写下来，一个聪明的高中生应该能解出来。但说到记忆，它仍然得推理：怎么处理分数，怎么理解整道题的语境，然后把不同的计算组合起来，写出最终答案。"
+    },
+    {
+      "en": "François Chollet 00:20:24",
+      "zh": "François Chollet 00:20:24"
+    },
+    {
+      "en": "It depends on how you want to define reasoning. There are two definitions you can use. One is, I have available a set of program templates. It’s the structure of the puzzle, which can also generate its solution. I&#x27;m going to identify the right template, which is in my memory, input the new values into the template, run the program, and get the solution. You could say this is reasoning. I say, “yeah sure, okay.”",
+      "zh": "这取决于你想怎么定义推理。有两种定义可用。第一种是：我手上有一组程序模板，也就是谜题的结构，这个结构同时也能生成它的解法。我要做的是找出记忆里那个正确的模板，把新的数值填进去，运行程序，得到答案。你可以把这叫做推理。我会说：“行吧，随你怎么叫。”"
+    },
+    {
+      "en": "Here’s another definition of reasoning. When you&#x27;re faced with a puzzle and you don&#x27;t already have a program in memory to solve it, it’s the ability to synthesize on the fly a new program based on bits and pieces of existing programs that you have. You have to do on-the-fly program synthesis. That&#x27;s actually dramatically harder than just fetching the right memorized program and reapplying it.",
+      "zh": "另一种推理的定义是这样的：当你面对一道谜题，而记忆里并没有现成的程序能解它时，你能用手头已有程序的零碎片段，即时合成出一个新程序。你必须做即时的程序合成。这比单纯检索出记住的正确程序再套用一遍，难度高出太多。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:21:18",
+      "zh": "Dwarkesh Patel 00:21:18"
+    },
+    {
+      "en": "Maybe we are overestimating the extent to which humans are so sample efficient. They also need training in this way. They have to drill in these pathways of reasoning through certain kinds of problems.",
+      "zh": "也许我们高估了人类的样本效率。人类同样需要这种意义上的训练，他们必须通过某类问题反复打磨这些推理路径。"
+    },
+    {
+      "en": "Let&#x27;s take math, for example. It&#x27;s not like you can just show a baby the axioms of set theory and now they know math. When they&#x27;re growing up, you have to teach them years of pre-algebra. Then you have a year of teaching them drills and going through the same kind of problem in algebra, then geometry, pre-calculus, calculus.",
+      "zh": "拿数学来说。不是说你把集合论的公理摆在一个婴儿面前，他就懂数学了。在他成长的过程中，你得教他好几年的代数预备知识，然后花一年时间做练习、反复做同一类代数题，接着是几何、预备微积分、微积分。"
+    },
+    {
+      "en": "Isn&#x27;t that like the same kind of thing? You can&#x27;t just see one example and now you have the program. You actually have to drill it. These models also had to drill it with a bunch of pre-training data.",
+      "zh": "这不就是同一回事吗？你不可能看一个例子就拿到了程序，你实际上得反复练。这些模型也是靠大量预训练数据反复练出来的。"
+    },
+    {
+      "en": "François Chollet 00:22:02",
+      "zh": "François Chollet 00:22:02"
+    },
+    {
+      "en": "Sure. In order to do on-the-fly program synthesis, you actually need building blocks to work from. Knowledge and memory are tremendously important in the process. I&#x27;m not saying it&#x27;s memory vs. reasoning. In order to do effective reasoning, you need memory.",
+      "zh": "当然。要做即时的程序合成，你确实需要有可供调用的构件。知识和记忆在这个过程中极其重要。我不是在说记忆和推理二选一。要进行有效的推理，你需要记忆。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:22:21",
+      "zh": "Dwarkesh Patel 00:22:21"
+    },
+    {
+      "en": "But it sounds compatible with your story. Through seeing a lot of different kinds of examples, these things can learn to reason within the context of those examples. We can also see it within bigger and bigger models.",
+      "zh": "但这听起来和你的说法是相容的。通过见过大量不同类型的例子，这些东西可以学会在这些例子的语境中进行推理。而且在越来越大的模型上，我们也能看到这一点。"
+    },
+    {
+      "en": "That was an example of a high school-level math problem. Let&#x27;s say a model that&#x27;s smaller than GPT-3 couldn&#x27;t do that at all. As these models get bigger, they seem to be able to pick up bigger and bigger patterns.",
+      "zh": "刚才那道是高中水平的数学题。假设一个比 GPT-3 更小的模型完全做不出来。随着模型变大，它们似乎能捕捉到越来越大的模式。"
+    },
+    {
+      "en": "François Chollet 00:22:43",
+      "zh": "François Chollet 00:22:43"
+    },
+    {
+      "en": "It&#x27;s not really a size issue. It&#x27;s more like a training data issue in this case.",
+      "zh": "这其实不是规模的问题。在这个例子里，更像是训练数据的问题。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:22:47",
+      "zh": "Dwarkesh Patel 00:22:47"
+    },
+    {
+      "en": "Well, bigger models can pick up these kinds of circuits. Smaller models apparently don&#x27;t do a good job of doing that even if you were to train them on this kind of data. Doesn&#x27;t that just suggest that as you have bigger and bigger models, they can pick up bigger and bigger pathways or more general ways of reasoning?",
+      "zh": "可是，更大的模型能学到这类回路，而更小的模型即便你用同样的数据去训练，显然也做不好。这不正说明，模型越大，就能学到越大的通路、或者说越通用的推理方式吗？"
+    },
+    {
+      "en": "François Chollet 00:23:01",
+      "zh": "François Chollet 00:23:01"
+    },
+    {
+      "en": "Absolutely.",
+      "zh": "完全正确。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:23:02",
+      "zh": "Dwarkesh Patel 00:23:02"
+    },
+    {
+      "en": "But then isn&#x27;t that intelligence?",
+      "zh": "那这不就是智能吗？"
+    },
+    {
+      "en": "François Chollet 00:23:03",
+      "zh": "François Chollet 00:23:03"
+    },
+    {
+      "en": "No, it&#x27;s not. If you scale up your database and keep adding more knowledge and program templates to it, then sure it becomes more and more skillful. You can apply it to more and more tasks. But general intelligence is not task-specific skill scaled up to many skills, because there is an infinite space of possible skills.",
+      "zh": "不，不是。如果你把数据库做大，不断往里加知识和程序模板，它当然会越来越熟练，你能把它用在越来越多的任务上。但通用智能不是把特定任务的技能扩展成很多种技能，因为可能的技能空间是无限的。"
+    },
+    {
+      "en": "General intelligence is the ability to approach any problem, any skill, and very quickly master it using very little data. This is what makes you able to face anything you might ever encounter. This is the definition of generality. Generality is not specificity scaled up. It is the ability to apply your mind to anything at all, to arbitrary things. This fundamentally requires the ability to adapt, to learn on the fly efficiently.",
+      "zh": "通用智能是这样一种能力：面对任何问题、任何技能，都能用极少的数据迅速掌握它。正是这一点让你能应对你可能遇到的任何情况。这就是通用性的定义。通用性不是特殊性的放大，而是把你的心智运用到任何事物、任意事物上的能力。这从根本上要求具备适应能力，要求能够高效地即时学习。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:23:54",
+      "zh": "Dwarkesh Patel 00:23:54"
+    },
+    {
+      "en": "My claim is that by doing pre-training on bigger and bigger models, you are gaining that capacity to generalize very efficiently. Let me give you an example. Your own company Google, in their paper on Gemini 1.5, had this very interesting example. They would give the model, in context, the grammar book and the dictionary of a language that has fewer than 200 living speakers. It&#x27;s not in the pre-training data. You just give it the dictionary and it basically is able to speak this language and translate to it, including the complex and organic ways in which languages are structured.",
+      "zh": "我的主张是：通过在越来越大的模型上做预训练，你正在获得这种高效泛化的能力。举个例子。你自己的公司 Google 在 Gemini 1.5 的论文里有个非常有意思的例子：他们在上下文里给模型提供一门语言的语法书和词典，而这门语言的使用者不足 200 人，也不在预训练数据里。你只要把词典给它，它基本上就能说这门语言、能翻译，包括语言结构中那些复杂而有机的部分。"
+    },
+    {
+      "en": "If you showed me a dictionary from English to Spanish, I&#x27;m not going to be able to pick up how to structure sentences and how to say things in Spanish. Because of the representations that it has gained through this pre-training, it is able to now learn a new language extremely efficiently. Doesn&#x27;t that show that this kind of pre-training actually does increase your ability to learn new tasks?",
+      "zh": "如果你给我一本英西词典，我可没法就此学会怎么组织句子、怎么用西班牙语表达。而模型凭借预训练获得的表征，现在能够极其高效地学会一门新语言。这不正说明这种预训练确实提升了学习新任务的能力吗？"
+    },
+    {
+      "en": "François Chollet 00:25:58",
+      "zh": "François Chollet 00:25:58"
+    },
+    {
+      "en": "If you were right, LLMs would do really well on ARC puzzles because ARC puzzles are not complex. Each one of them requires very little knowledge. Each one of them is very low on complexity. You don&#x27;t need to think very hard about it. They&#x27;re actually extremely obvious for human",
+      "zh": "如果你说得对，LLM 在 ARC 谜题上就该表现很好，因为 ARC 谜题并不复杂。每一道题需要的知识都极少，复杂度都很低，你不需要费多大劲去想。对人类来说，它们其实极其显而易见"
+    },
+    {
+      "en": "Even children can do them but LLMs cannot. Even LLMs that have 100,000x more knowledge than you do still cannot. The only thing that makes ARC special is that it was designed with this intent to resist memorization. This is the only thing. This is the huge blocker for LLM performance.",
+      "zh": "连小孩子都能做出来，LLM 却不行。哪怕是知识量比你多十万倍的 LLM，照样做不出来。ARC 唯一的特别之处，就在于它在设计时就刻意要抵抗记忆化。仅此一点。而这一点恰恰是 LLM 表现的最大障碍。"
+    },
+    {
+      "en": "If you look at LLMs closely, it&#x27;s pretty obvious that they&#x27;re not really synthesizing new programs on the fly to solve the task that they&#x27;re faced with. They&#x27;re very much reapplying things that they&#x27;ve stored in memory. For instance, one thing that&#x27;s very striking is that LLMs can solve a Caesar cipher, transposing letters to code a message. That’s a very complex algorithm, but it comes up quite a bit on the internet. They&#x27;ve basically memorized it.",
+      "zh": "如果你仔细观察 LLM，就会很明显地发现，它们并不是在临场合成新的程序来解决眼前的任务，而是在很大程度上重新调用记忆里存下来的东西。举个例子，有一点很引人注目：LLM 能解凯撒密码，也就是通过字母移位来给消息加密。这是个相当复杂的算法，但它在互联网上出现得相当频繁。它们基本上是把它背下来了。"
+    },
+    {
+      "en": "What&#x27;s really interesting is that they can do it for a transposition length of like three or five, because those are very common numbers in examples provided on the internet. If you try to do it with an arbitrary number like nine, it&#x27;s going to fail. It does not encode the generalized form of the algorithm, but only specific cases. It has memorized specific cases of the algorithm. If it could actually synthesize on the fly the solver algorithm, then the value of n would not matter at all, because it does not increase the problem complexity.",
+      "zh": "真正有意思的是，移位长度为三或五时它们能做对，因为这些数字在互联网上的示例里非常常见。你要是换成九这样一个随意的数字，它就会失败。它编码的不是这个算法的通用形式，而只是若干特定情形。它记住的是算法的具体案例。如果它真能临场合成求解算法，那么 n 取什么值根本无关紧要，因为这并不会增加问题的复杂度。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:26:48",
+      "zh": "Dwarkesh Patel 00:26:48"
+    },
+    {
+      "en": "I think this is true of humans as well.",
+      "zh": "我觉得人类也是这样。"
+    },
+    {
+      "en": "François Chollet 00:26:51",
+      "zh": "François Chollet 00:26:51"
+    },
+    {
+      "en": "Humans use memorization pattern matching all the time, of course, but humans are not limited to memorization pattern matching. They have this very unique ability to adapt to new situations on the fly. This is exactly what enables you to navigate every new day in your life.",
+      "zh": "当然，人类一直在用记忆和模式匹配，但人类并不局限于记忆和模式匹配。人类有一种非常独特的能力：临场适应新情境。正是这种能力，让你能应付生命中每一个崭新的日子。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:27:07",
+      "zh": "Dwarkesh Patel 00:27:07"
+    },
+    {
+      "en": "There was some study that chess grandmasters will perform very well within the context of the moves that—",
+      "zh": "有项研究说，国际象棋特级大师在那些棋步的范围内表现得非常好——"
+    },
+    {
+      "en": "François Chollet 00:27:14",
+      "zh": "François Chollet 00:27:14"
+    },
+    {
+      "en": "That’s an excellent example because chess, at the highest level, is all about memorization, chess memorization.",
+      "zh": "这是个绝佳的例子，因为最高水平的国际象棋，靠的全是记忆，是对棋局的记忆。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:27:19",
+      "zh": "Dwarkesh Patel 00:27:19"
+    },
+    {
+      "en": "What is your explanation for the original question of why Gemini 1.5 was able, in context, to learn a language, including the complex grammar structure? Doesn&#x27;t that show that they can pick up new knowledge?",
+      "zh": "那你怎么解释最初那个问题：Gemini 1.5 为什么能在上下文中习得一门语言，包括复杂的语法结构？这不就说明它们能获取新知识吗？"
+    },
+    {
+      "en": "François Chollet 00:27:35",
+      "zh": "François Chollet 00:27:35"
+    },
+    {
+      "en": "I would assume that it has simply mined from its extremely extensive, unimaginably vast training data. It has mined the required template and then it&#x27;s just reusing it. We know that LLMs have a very poor ability to synthesize new program templates like this on the fly or even adapt existing ones. They&#x27;re very much limited to fetching.",
+      "zh": "我猜它只是从自己极其庞大、大到难以想象的训练数据里挖出了所需的模板，然后拿来复用而已。我们知道，LLM 临场合成这类新程序模板的能力很差，甚至连改造已有模板都很吃力。它们在很大程度上只能做检索。"
+    },
+    {
+      "en": "### (00:27:55) - Do we need “AGI” to automate most jobs?",
+      "zh": "### (00:27:55) - 自动化大多数工作，需要“AGI”吗？"
+    },
+    {
+      "en": "Dwarkesh Patel 00:27:55",
+      "zh": "Dwarkesh Patel 00:27:55"
+    },
+    {
+      "en": "Suppose there&#x27;s a programmer at Google. They go into the office in the morning. At what point are they doing something that 100% cannot be due to fetching some template?",
+      "zh": "假设 Google 有个程序员，早上到公司上班。他在什么时候做的事情，是百分之百不可能靠调取某个模板完成的？"
+    },
+    {
+      "en": "Suppose they were an LLM. What could they not do if they had only fetched some template from their program? At what point do they have to use this so-called extreme generalization capability?",
+      "zh": "假设他是个 LLM。如果他只会从自己的程序里调取某个模板，那他有什么是做不到的？到了哪一步，他就必须动用这种所谓的极端泛化能力？"
+    },
+    {
+      "en": "François Chollet 00:28:12",
+      "zh": "François Chollet 00:28:12"
+    },
+    {
+      "en": "Forget about Google software developers. For every human, every day of their lives is full of novel things that they&#x27;ve not been prepared for. You cannot navigate your life based on memorization alone. It&#x27;s impossible.",
+      "zh": "先别管 Google 的软件开发者。对每个人来说，生命中的每一天都充满了他毫无准备的新情况。你不可能只靠记忆来过日子。那是不可能的。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:28:25",
+      "zh": "Dwarkesh Patel 00:28:25"
+    },
+    {
+      "en": "It seems like you also agree they&#x27;re not doing just “memorization.” It seems like you&#x27;re saying they&#x27;re less capable of generalization. I&#x27;m just curious about the kind of generalization they do.",
+      "zh": "听起来你也同意，他们并不是只在做“记忆”。你似乎是在说，他们的泛化能力更弱。我只是好奇，他们做的究竟是哪一种泛化。"
+    },
+    {
+      "en": "If you get into the office and you try to do this kind of generalization, you&#x27;re going to fail at your job. Let’s say you&#x27;re a programmer. What is the first point when you try to do that kind of generalization, you would lose your job because you can&#x27;t do the extreme generalization?",
+      "zh": "如果你到了公司，试着做这种泛化，你的工作就干砸了。就说你是个程序员吧。在哪一个节点上，你一旦试图做那种泛化，就会因为做不到极端泛化而丢掉工作？"
+    },
+    {
+      "en": "François Chollet 00:28:51",
+      "zh": "François Chollet 00:28:51"
+    },
+    {
+      "en": "Take this situation, for instance. You&#x27;ve never been here in this room. Maybe you&#x27;ve been in this city a few times. There&#x27;s a fair amount of novelty. You&#x27;ve never been interviewing me. There&#x27;s a fair amount of novelty in every hour of every day in your life. By and large, it’s in fact more novelty than any LLM could handle. If you just put an LLM in a robot, it could not be doing all the things that you&#x27;ve been doing today.",
+      "zh": "就拿眼下这个场景来说。你从没来过这个房间。这座城市你也许来过几次。这里有相当多的新鲜成分。你从没采访过我。你生命中每一天的每一个小时，都有相当多的新鲜成分。总体而言，这些新鲜成分其实超出了任何 LLM 能应付的范围。如果你把一个 LLM 装进机器人里，它没法完成你今天做过的所有事情。"
+    },
+    {
+      "en": "Take self-driving cars, for instance. You take a self-driving car operating in the Bay Area. Do you think you could just drop it in New York City or drop it in London, where people drive on the left? No, it&#x27;s going to fail. Not only can it not generalize to a change in driving rules, but you cannot even make it generalize to a new city. It needs to be trained on each specific environment.",
+      "zh": "再比如自动驾驶汽车。一辆在湾区运行的自动驾驶车，你觉得能直接把它扔到纽约，或者扔到靠左行驶的伦敦吗？不行，它会失败。它不仅无法泛化到驾驶规则的变化，你甚至没法让它泛化到一座新城市。它需要在每一个具体环境里单独训练。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:29:55",
+      "zh": "Dwarkesh Patel 00:29:55"
+    },
+    {
+      "en": "I agree that self-driving cars aren&#x27;t AGI.",
+      "zh": "我同意自动驾驶汽车不是 AGI。"
+    },
+    {
+      "en": "François Chollet 00:29:58",
+      "zh": "François Chollet 00:29:58"
+    },
+    {
+      "en": "But it&#x27;s the same type of model. They&#x27;re transformers as well. It&#x27;s the same architecture.",
+      "zh": "但它是同一类模型。它们也是 Transformer，架构是一样的。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:30:02",
+      "zh": "Dwarkesh Patel 00:30:02"
+    },
+    {
+      "en": "I don’t know. Apes also have brains with neurons in them, but they&#x27;re less intelligent because they&#x27;re smaller.",
+      "zh": "我说不好。猿类的大脑里也有神经元，但它们没那么聪明，因为脑子更小。"
+    },
+    {
+      "en": "We can get into that. I still don&#x27;t understand this concrete thing. We also need training. That&#x27;s why education exists. That&#x27;s why we had to spend the first 18 years of our life doing drills.",
+      "zh": "这个我们可以展开聊。但我还是没搞懂这个具体的问题。我们也需要训练啊。所以才要有教育。所以我们人生头十八年都得反复做练习。"
+    },
+    {
+      "en": "François Chollet 00:30:19",
+      "zh": "François Chollet 00:30:19"
+    },
+    {
+      "en": "We have a memory, but we are not a memory. We are not limited to just a memory.",
+      "zh": "我们拥有记忆，但我们不等于记忆。我们并不局限于记忆。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:30:24",
+      "zh": "Dwarkesh Patel 00:30:24"
+    },
+    {
+      "en": "I’m denying the premise that that&#x27;s the only thing these models are necessarily doing.",
+      "zh": "我不接受这个前提：这些模型必然只在做这一件事。"
+    },
+    {
+      "en": "Suppose you just subbed out a remote work with an LLM and they&#x27;re a programmer. What is the first point at which you realize this is not a human, this is an LLM?",
+      "zh": "假设你把一个远程岗位的人换成 LLM，他是个程序员。你在哪个节点上会意识到，这不是人，这是个 LLM？"
+    },
+    {
+      "en": "François Chollet 00:30:40",
+      "zh": "François Chollet 00:30:40"
+    },
+    {
+      "en": "How about I just send them an ARC puzzle and see how they do?",
+      "zh": "那我干脆发给他一道 ARC 谜题，看看他做得怎么样？"
+    },
+    {
+      "en": "Dwarkesh Patel 00:30:44",
+      "zh": "Dwarkesh Patel 00:30:44"
+    },
+    {
+      "en": "No, like part of their job.",
+      "zh": "不，我是说工作内容里的事。"
+    },
+    {
+      "en": "François Chollet 00:30:46",
+      "zh": "François Chollet 00:30:46"
+    },
+    {
+      "en": "You have to deal with novelty all the time.",
+      "zh": "你时时刻刻都得应对新情况。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:30:49",
+      "zh": "Dwarkesh Patel 00:30:49"
+    },
+    {
+      "en": "Is there a world in which all the programmers are replaced and we&#x27;re still saying, \"ah, but they&#x27;re only doing memorization-laden programming tasks.\" In that world, are they still producing a trillion dollars worth of output in the form of code?",
+      "zh": "有没有这样一种可能：所有程序员都被取代了，我们却还在说，“啊，可他们做的只是充满记忆的编程任务”。在那个世界里，他们是不是仍然以代码的形式产出了一万亿美元的产值？"
+    },
+    {
+      "en": "François Chollet 00:31:03",
+      "zh": "François Chollet 00:31:03"
+    },
+    {
+      "en": "Software development is actually a pretty good example of a job where you&#x27;re dealing with novelty all the time. If you&#x27;re not, I&#x27;m not sure what you&#x27;re doing.",
+      "zh": "软件开发其实是个很好的例子，这份工作里你时时刻刻都在应对新情况。如果你不是这样，我都不知道你在干什么。"
+    },
+    {
+      "en": "I personally use generative AI very little in my software development job. Before LLMs, I was also using Stack Overflow very little. Some people maybe are just copy-pasting stuff from Stack Overflow, or nowadays copy-pasting stuff from an LLM.",
+      "zh": "我个人在自己的软件开发工作中很少用生成式 AI。在 LLM 出现之前，我也很少用 Stack Overflow。有些人可能就是从 Stack Overflow 上复制粘贴，如今则是从 LLM 那里复制粘贴。"
+    },
+    {
+      "en": "Personally, I try to focus on problem-solving. The syntax is just a technical detail. What&#x27;s really important is problem-solving. The essence of programming is engineering mental models and mental representations of the problem you&#x27;re trying to solve.",
+      "zh": "就我自己而言，我尽量把精力放在解决问题上。语法只是个技术细节。真正重要的是解决问题。编程的本质，是为你要解决的问题构建心智模型和心智表征。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:31:46",
+      "zh": "Dwarkesh Patel 00:31:46"
+    },
+    {
+      "en": "We have many people who can interact with these systems themselves. You can go to ChatGPT and say, \"here&#x27;s a specification of the kind of program I want.\" They&#x27;ll build it for you.",
+      "zh": "有很多人可以自己跟这些系统打交道。你可以打开 ChatGPT 说：“这是我想要的程序的规格说明。”它就会帮你写出来。"
+    },
+    {
+      "en": "François Chollet 00:31:56",
+      "zh": "François Chollet 00:31:56"
+    },
+    {
+      "en": "As long as there are many examples of this program on GitHub, Stack Overflow, and so on, sure they will fetch the program for you from their memory.",
+      "zh": "只要 GitHub、Stack Overflow 之类的地方有大量这类程序的示例，那当然，它们会从记忆里把这个程序给你调出来。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:32:03",
+      "zh": "Dwarkesh Patel 00:32:03"
+    },
+    {
+      "en": "But you can change arbitrary details. You can say, \"I need it to work on this different kind of server.\"",
+      "zh": "但你可以随意改动细节啊。你可以说：“我需要它能在另一种服务器上跑。”"
+    },
+    {
+      "en": "François Chollet 00:32:09",
+      "zh": "François Chollet 00:32:09"
+    },
+    {
+      "en": "If that were true, there would be no software engineers today.",
+      "zh": "如果真是这样，今天就不会有软件工程师了。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:32:12",
+      "zh": "Dwarkesh Patel 00:32:12"
+    },
+    {
+      "en": "I agree we&#x27;re not at a full AGI yet. These models have fewer than a trillion parameters. A human brain has somewhere on the order of 10-30 trillion synapses. If you were just doing some naive math, you&#x27;re at least 10x underparameterized. I agree we&#x27;re not there yet, but I&#x27;m confused about why we&#x27;re not on the spectrum.",
+      "zh": "我同意我们还没到完整的 AGI。这些模型的参数量不到一万亿。人脑大约有几万亿个突触。哪怕只是做个粗略的算术，你也至少差了一个数量级，参数少了十倍。我同意我们还没到那一步，但我不明白的是，为什么我们连这条谱系上都不算。"
+    },
+    {
+      "en": "Yes, I agree that there are many kinds of generalization they can&#x27;t do. But it seems like they&#x27;re on this kind of smooth spectrum that we see even within humans. Some humans would have a hard time doing an ARC-type test. We see that based on the performance on Raven&#x27;s progressive matrices-type IQ tests.",
+      "zh": "是的，我同意有很多种类的泛化它们做不到。但看起来，它们处在那种平滑的谱系上——这种谱系我们在人类内部也能看到。有些人做 ARC 那类测试也会很吃力。从瑞文渐进矩阵这类 IQ 测试的表现上就能看出来。"
+    },
+    {
+      "en": "François Chollet 00:32:48",
+      "zh": "François Chollet 00:32:48"
+    },
+    {
+      "en": "I&#x27;m not a fan of IQ tests because, for the most part, you can train on IQ tests and get better at them. They&#x27;re very much memorization-based. This is actually the main pitfall that ARC tries not to fall for.",
+      "zh": "我不喜欢 IQ 测试，因为在很大程度上，你可以针对 IQ 测试做训练，然后成绩就会变好。它们非常依赖记忆。而这恰恰是 ARC 力图避免的主要陷阱。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:33:02",
+      "zh": "Dwarkesh Patel 00:33:02"
+    },
+    {
+      "en": "Let’s say all remote jobs are automated in the next five years. I mean at least the remote jobs that don&#x27;t require you to be a sort of a service, like a salesperson, where you want the human to be talking. I mean more like programming.",
+      "zh": "假设未来五年内，所有远程工作都被自动化了。我指的是至少那些不需要你充当某种服务角色的远程工作——比如销售，那种场合你还是希望由真人来对话。我说的更多是编程这类工作。"
+    },
+    {
+      "en": "In that world, would you say that that&#x27;s not possible because a programmer needs to do many things that definitely require things that would not be in any pre-training corpus?",
+      "zh": "在那个世界里，你会不会说这不可能实现，因为程序员需要做的很多事情，必然涉及任何预训练语料里都不会有的东西？"
+    },
+    {
+      "en": "François Chollet 00:33:25",
+      "zh": "François Chollet 00:33:25"
+    },
+    {
+      "en": "Sure. In five years, there will be more software engineers than there are today, not fewer.",
+      "zh": "当然。五年之后，软件工程师会比今天更多，而不是更少。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:33:30",
+      "zh": "Dwarkesh Patel 00:33:30"
+    },
+    {
+      "en": "I&#x27;m still not sure. I studied computer science. If I had become a code monkey out of college, what would I be doing? I go to my job. My boss tells me to do something? When does he realize I&#x27;m an LLM, if I were an LLM?",
+      "zh": "我还是不太确定。我学的是计算机科学。假如我毕业后成了一个码农，我会做什么？我去上班，老板让我做点事情。如果我是一个 LLM，他什么时候会发现我是个 LLM？"
+    },
+    {
+      "en": "François Chollet 00:33:46",
+      "zh": "François Chollet 00:33:46"
+    },
+    {
+      "en": "Probably on the first day. Again, if it were true that LLMs could generalize to novel problems like this — actually develop software to solve a problem they&#x27;ve never seen before — you would not need software engineers anymore.",
+      "zh": "大概第一天就发现了。再说一次，如果 LLM 真的能像这样泛化到全新问题——真正开发软件去解决一个它从未见过的问题——那你就不再需要软件工程师了。"
+    },
+    {
+      "en": "If I look at how people are using LLMs in their software engineering job today, they&#x27;re using it as a Stack Overflow replacement. They&#x27;re using it as a way to copy-paste code snippets to perform very common actions. What they actually need is a database of code snippets. They don&#x27;t actually need any of the abilities that actually make them software engineers.",
+      "zh": "看看今天人们在软件工程工作中怎么用 LLM：他们把它当成 Stack Overflow 的替代品，用它复制粘贴代码片段来完成非常常见的操作。他们真正需要的是一个代码片段数据库，并不需要那些真正让他们成为软件工程师的能力。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:34:27",
+      "zh": "Dwarkesh Patel 00:34:27"
+    },
+    {
+      "en": "Let&#x27;s step back on interpolation. Why isn&#x27;t creativity just interpolation in a higher dimension where —  if we&#x27;re going to use the ML language — a bigger model can learn a more complex manifold?",
+      "zh": "我们退一步谈插值。为什么创造力不能就是更高维度上的插值呢——用机器学习的语言来说——更大的模型可以学到更复杂的流形（manifold）？"
+    },
+    {
+      "en": "If you read a biography of a scientist, they’re not zero-shotting new scientific theories. They&#x27;re playing with existing ideas. They&#x27;re trying to juxtapose them in their head. In the tree of intellectual descendants, they try out some slightly different evolutionary path. You sort of run the experiment there in terms of publishing the paper or whatever.",
+      "zh": "如果你读一位科学家的传记，会发现他们并不是零样本（zero-shot）地凭空提出新科学理论。他们是在摆弄已有的想法，试着在脑子里把这些想法并置在一起。在思想传承的谱系树上，他们尝试某条略有不同的演化路径。然后你通过发表论文之类的方式，把这个实验跑一遍。"
+    },
+    {
+      "en": "It seems like a similar kind of thing to what humans are doing. There&#x27;s a higher level of generalization. Bigger and bigger models seem to be approaching higher and higher levels of generalization. GPT-2 couldn&#x27;t do grade school-level math problems that required more generalization than it had the capability to do. GPT-3 and GPT-4 can.",
+      "zh": "这看起来和人类在做的事情是同一类。只是泛化的层级更高。越来越大的模型似乎正在逼近越来越高的泛化水平。GPT-2 做不了小学数学题，因为那需要的泛化超出了它的能力；GPT-3 和 GPT-4 就能做。"
+    },
+    {
+      "en": "François Chollet 00:35:32",
+      "zh": "François Chollet 00:35:32"
+    },
+    {
+      "en": "Not quite. GPT-4 has a higher degree of skill and a higher range of skills. It has the same degree of generalization.",
+      "zh": "不完全是。GPT-4 的技能水平更高，技能覆盖面更广，但泛化程度是一样的。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:35:39",
+      "zh": "Dwarkesh Patel 00:35:39"
+    },
+    {
+      "en": "I don&#x27;t want to get into semantics here. Why can&#x27;t creativity just be interpolation on a higher dimension?",
+      "zh": "我不想在这里纠缠措辞。为什么创造力不能就是更高维度上的插值？"
+    },
+    {
+      "en": "François Chollet 00:35:49",
+      "zh": "François Chollet 00:35:49"
+    },
+    {
+      "en": "Interpolation can absolutely be creative. To your point, I do think that on some level humans also do a lot of memorization, reciting, pattern matching, and interpolation as well. It&#x27;s very much a spectrum between pattern matching and true reasoning. Humans are never really at one end of the spectrum. They&#x27;re never really doing pure pattern matching or pure reasoning. They&#x27;re usually doing some mixture of both.",
+      "zh": "插值完全可以是有创造力的。就你说的这点，我确实认为在某种程度上，人类也在大量做记忆、复述、模式匹配和插值。模式匹配与真正的推理之间，很大程度上是一个连续的谱系。人类从来不会真正处在这个谱系的某一端，既不是纯粹的模式匹配，也不是纯粹的推理，通常做的是两者的某种混合。"
+    },
+    {
+      "en": "This is true even if you&#x27;re doing something that seems very reasoning-heavy, like proving a mathematical theorem. As you&#x27;re doing it, you&#x27;re doing quite a bit of discrete search in your mind and quite a bit of actual reasoning. You&#x27;re also very much guided by intuition and pattern matching. You’re guided by the shape of proofs that you&#x27;ve seen before, by your knowledge of mathematics.",
+      "zh": "即便你在做的事情看起来非常依赖推理，比如证明一个数学定理，也是如此。在证明的过程中，你在脑中做了相当多的离散搜索和相当多的实际推理，同时也深受直觉和模式匹配的引导——被你以前见过的证明形态所引导，被你的数学知识所引导。"
+    },
+    {
+      "en": "All of our thoughts, everything we do, is a mixture of interpolated memorization-based thinking, Type 1 thinking, and Type 2 thinking.",
+      "zh": "我们所有的思考、所做的一切，都是基于插值和记忆的思维（也就是系统 1 思维）与系统 2 思维的混合。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:36:55",
+      "zh": "Dwarkesh Patel 00:36:55"
+    },
+    {
+      "en": "Why are bigger models more sample efficient?",
+      "zh": "为什么更大的模型样本效率更高？"
+    },
+    {
+      "en": "François Chollet 00:36:59",
+      "zh": "François Chollet 00:36:59"
+    },
+    {
+      "en": "Because they have more reusable building blocks that they can lean on to pick up new patterns in their training data.",
+      "zh": "因为它们拥有更多可复用的构件，可以借助这些构件从训练数据中捕捉新的模式。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:37:09",
+      "zh": "Dwarkesh Patel 00:37:09"
+    },
+    {
+      "en": "Does that pattern keep continuing as you keep getting bigger and bigger?",
+      "zh": "随着模型越做越大，这个规律会一直延续下去吗？"
+    },
+    {
+      "en": "François Chollet 00:37:12",
+      "zh": "François Chollet 00:37:12"
+    },
+    {
+      "en": "It does to the extent that the new patterns you’re giving the model to learn are a good match for what it has learned before. If you present something that’s actually novel that is not in a steady distribution, like an ARC puzzle for instance, it will fail.",
+      "zh": "只要你给模型学习的新模式与它此前学到的东西高度契合，就会延续。但如果你给它的是真正新颖、不在一个稳定分布内的东西，比如一道 ARC 谜题，它就会失败。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:37:25",
+      "zh": "Dwarkesh Patel 00:37:25"
+    },
+    {
+      "en": "Let me make this claim. The program synthesis is a very useful intuition pump. Why can’t this be the case for what’s happening in the transformer?",
+      "zh": "我来提一个说法。程序合成是一个很有用的直觉泵（intuition pump）。为什么 Transformer 内部发生的事情不能就是这样？"
+    },
+    {
+      "en": "The early layers are figuring out how to represent the inputting tokens. The middle layers do this kind of program search, program synthesis, and they combine the inputs to all the circuits in the model. They go from the low-level representation to a higher-level representation near the middle of the model. They use these programs. They combine these concepts. What comes out the other end is the reasoning based on that high-level intelligence.",
+      "zh": "靠前的层负责搞清楚如何表征输入的 token。中间的层做这种程序搜索、程序合成，把输入组合进模型里的各种电路。它们在模型中段附近，从低层表征走向更高层的表征。它们使用这些程序，组合这些概念。最后从另一端输出的，就是基于这种高层智能的推理。"
+    },
+    {
+      "en": "François Chollet 00:38:01",
+      "zh": "François Chollet 00:38:01"
+    },
+    {
+      "en": "Possibly. Why not? But if these models were actually capable of synthesizing novel programs, however simple, they should be able to do ARC. Because for any ARC task, if you write down the solution program in Python, it’s not a complex program. It’s extremely simple. Humans can figure it out. Why can’t LLMs do it?",
+      "zh": "有可能啊，为什么不行？但如果这些模型真的有能力合成新程序，哪怕再简单，它们就应该能做 ARC。因为对任何一道 ARC 任务，如果你把解题程序用 Python 写下来，那都不是个复杂程序，而是极其简单的。人类能想出来，为什么 LLM 做不到？"
+    },
+    {
+      "en": "Dwarkesh Patel 00:38:26",
+      "zh": "Dwarkesh Patel 00:38:26"
+    },
+    {
+      "en": "That’s a fair point. To turn the question around to you, suppose it’s the case that in a year a multimodal model can solve ARC. Let’s say it gets 80% or whatever the average human would get. Are we then on track for AGI?",
+      "zh": "这点说得有道理。反过来问你：假设一年后有个多模态模型能解 ARC，比如说拿到 80%，也就是普通人类的平均水平。那我们是不是就走在通往 AGI 的路上了？"
+    },
+    {
+      "en": "François Chollet 00:38:43",
+      "zh": "François Chollet 00:38:43"
+    },
+    {
+      "en": "Quite possibly, yes. Honestly, what I would like to see is an LLM-type model solving ARC at 80%, but after having only been trained on core knowledge-related stuff.",
+      "zh": "很有可能，是的。老实说，我想看到的是：一个 LLM 类型的模型在 ARC 上拿到 80%，但它只用核心知识（core knowledge）相关的内容训练过。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:38:59",
+      "zh": "Dwarkesh Patel 00:38:59"
+    },
+    {
+      "en": "But human kids, we’re necessarily just trained on what we have in our genes…",
+      "zh": "可是人类小孩，我们必然也只是被基因里自带的东西\"训练\"出来的……"
+    },
+    {
+      "en": "François Chollet 00:39:04",
+      "zh": "François Chollet 00:39:04"
+    },
+    {
+      "en": "Let me rephrase that. I want it to be only trained on information that is not explicitly trying to anticipate what’s going to be in the ARC test set.",
+      "zh": "我换个说法。我希望它只用那些并非刻意针对 ARC 测试集内容做预判的信息来训练。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:39:15",
+      "zh": "Dwarkesh Patel 00:39:15"
+    },
+    {
+      "en": "Isn’t the whole point of ARC that you can’t? It’s a new type of intelligence test every single time?",
+      "zh": "ARC 的全部意义不就在于你没法这么做吗？每一次都是一种全新类型的智力测试？"
+    },
+    {
+      "en": "François Chollet 00:39:21",
+      "zh": "François Chollet 00:39:21"
+    },
+    {
+      "en": "Yes, that is the point. If ARC were a perfect, flawless benchmark, it would be impossible to anticipate what’s in the test set. ARC was released more than four years ago and so far it’s been resistant to memorization. It has, to some extent, passed the test of time. But it’s not perfect.",
+      "zh": "对，这正是关键所在。如果 ARC 是一个完美无缺的基准测试，那就不可能预判测试集里有什么。ARC 发布至今已经四年多了，到目前为止它一直抵御住了记忆化的侵蚀，在某种程度上经受住了时间的考验。但它并不完美。"
+    },
+    {
+      "en": "Let’s say you try to make by hand hundreds of thousands of ARC tasks. You try to multiply them by programmatically generating variations. You end up with maybe hundreds of millions of tasks. Just by brute forcing the task space, there will be enough overlap between what you’re trained on and what’s in the test set that you can actually score very highly. With enough scale, you can always cheat.",
+      "zh": "比方说，你手工造出几十万道 ARC 任务，再通过程序化生成变体来扩增，最后可能得到几亿道任务。仅仅靠暴力覆盖任务空间，训练数据和测试集之间就会有足够的重叠，让你实际上能拿到很高的分数。只要规模够大，你总能作弊。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:40:05",
+      "zh": "Dwarkesh Patel 00:40:05"
+    },
+    {
+      "en": "If you can do this for every single thing that supposedly requires intelligence, then what good is intelligence? Apparently, you can just brute force intelligence.",
+      "zh": "如果对每一件据称需要智能的事情都能这么干，那智能还有什么用？看来你只要暴力穷举就能搞定智能。"
+    },
+    {
+      "en": "François Chollet 00:40:12",
+      "zh": "François Chollet 00:40:12"
+    },
+    {
+      "en": "If the world, if your life, were a static distribution then sure, you could just brute force the space of possible behaviors. There are several metaphors for intelligence I like to use. One is that you can think of intelligence as a pathfinding algorithm in future situation space.",
+      "zh": "如果世界、如果你的人生是一个静态分布，那当然，你可以直接暴力穷举所有可能行为的空间。关于智能，我喜欢用几个比喻。其中一个：你可以把智能看作在未来情境空间中做寻路的算法。"
+    },
+    {
+      "en": "I don&#x27;t know if you&#x27;re familiar with RTS game development. You have a map, a 2D map, and you have partial information about it. There is some fog of war on your map. There are areas that you haven&#x27;t explored yet. You know nothing about them. There are also areas that you&#x27;ve explored but you only know what they were like in the past. You don&#x27;t know how they are like today.",
+      "zh": "不知道你熟不熟悉 RTS（即时战略）游戏的开发。你有一张地图，一张二维地图，而你只掌握它的部分信息。地图上有一些战争迷雾，有些区域你还没探索过，对它们一无所知；还有些区域你探索过，但你只知道它们过去是什么样，不知道它们今天是什么样。"
+    },
+    {
+      "en": "Now, instead of thinking about a 2D map, think about the space of possible future situations that you might encounter and how they&#x27;re connected to each other. Intelligence is a pathfinding algorithm. Once you set a goal, it will tell you how to get there optimally. Of course, it&#x27;s constrained by the information you have. It cannot pathfind in an area that you know nothing about. It also cannot anticipate changes.",
+      "zh": "现在，别去想二维地图，而是去想你可能遇到的所有未来情境构成的空间，以及它们彼此之间如何连接。智能就是一个寻路算法。一旦你设定目标，它就会告诉你如何以最优方式抵达。当然，它受限于你掌握的信息：在你一无所知的区域里，它无法寻路，也无法预判变化。"
+    },
+    {
+      "en": "If you had complete information about the map, then you could solve the pathfinding problem by simply memorizing every possible path, every mapping from point A to point B. You could solve the problem with pure memory. The reason you cannot do that in real life is because you don&#x27;t actually know what&#x27;s going to happen in the future. Life is ever changing.",
+      "zh": "如果你对地图拥有完整信息，那你只要记住每一条可能的路径、每一个从 A 点到 B 点的映射，就能解决寻路问题——纯靠记忆就能解决。而在现实生活中你做不到这一点，原因就是你并不知道未来会发生什么。生活是不断变化的。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:41:56",
+      "zh": "Dwarkesh Patel 00:41:56"
+    },
+    {
+      "en": "I feel like you&#x27;re using words like “memorization,” which we would never use for human children. If your kid learns to do algebra and then learns to do calculus, you wouldn&#x27;t say they&#x27;ve memorized calculus. If they can solve any arbitrary algebraic problem, you wouldn&#x27;t say they&#x27;ve memorized algebra. You’d say they&#x27;ve learned algebra.",
+      "zh": "我觉得你在用\"记忆\"这类词，而我们从来不会这样形容人类小孩。如果你的孩子学会了代数，接着又学会了微积分，你不会说他是把微积分背下来了。如果他能解任意一道代数题，你也不会说他把代数背下来了。你会说，他学会了代数。"
+    },
+    {
+      "en": "François Chollet 00:42:11",
+      "zh": "François Chollet 00:42:11"
+    },
+    {
+      "en": "Humans are never really doing pure memorization or pure reasoning.",
+      "zh": "人类从来不是纯粹在记忆，也不是纯粹在推理。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:42:15",
+      "zh": "Dwarkesh Patel 00:42:15"
+    },
+    {
+      "en": "That&#x27;s only because you&#x27;re semantically labeling what the human does as skill. But it&#x27;s a memorization when the exact same skill is done by the LLM, as you can measure by these benchmarks. You can just plug in any sort of math problem.",
+      "zh": "那只是因为你在语义上把人类做的事标注成了\"技能\"。可当 LLM 做出完全相同的技能时，你就叫它记忆——这些基准测试是可以量出来的。你随便丢一道数学题进去就行。"
+    },
+    {
+      "en": "François Chollet 00:42:22",
+      "zh": "François Chollet 00:42:22"
+    },
+    {
+      "en": "Sometimes humans are doing the exact same as the LLM is doing. For instance, if you learn to add numbers you&#x27;re memorizing an algorithm. You&#x27;re memorizing a program and then you can reapply it. You are not synthesizing on the fly the addition program.",
+      "zh": "有时候人类做的事和 LLM 一模一样。比如你学加法，其实是在记住一个算法。你记住了一段程序，然后可以反复套用它。你并不是当场合成出加法这套程序的。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:42:38",
+      "zh": "Dwarkesh Patel 00:42:38"
+    },
+    {
+      "en": "Obviously at some point, some human had to figure out how to do addition. A kid doesn’t figure it out by starting from the axioms of set theory and going to how to do addition.",
+      "zh": "显然，在某个时间点上，总得有人类琢磨出加法该怎么做。小孩子可不是从集合论的公理出发，一路推导出加法的。"
+    },
+    {
+      "en": "François Chollet 00:42:47",
+      "zh": "François Chollet 00:42:47"
+    },
+    {
+      "en": "What you learn in school is mostly memorization.",
+      "zh": "你在学校里学的东西，大部分就是记忆。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:42:50",
+      "zh": "Dwarkesh Patel 00:42:50"
+    },
+    {
+      "en": "My claim is that these models are vastly underparameterized relative to how many flops, how many parameters, you have in the human brain. So it makes sense that they&#x27;re not going to be coming up with new theorems like the smartest humans can. Most humans can&#x27;t do that either. What most humans do sounds like something similar to what you are calling memorization, which is memorizing skills or memorizing techniques that you&#x27;ve learned. So it sounds like it&#x27;s compatible.",
+      "zh": "我的主张是：相对于人脑拥有的浮点运算量和参数量，这些模型的参数规模远远不足。所以它们没法像最聪明的人类那样提出新定理，这很合理。大多数人类也做不到。大多数人做的事，听起来跟你所说的\"记忆\"差不多，也就是把学到的技能、把学到的技巧记下来。所以这两者听起来是相容的。"
+    },
+    {
+      "en": "Tell me if this is wrong. Is it compatible in your world if all the remote workers are gone but they&#x27;re doing skills which we can potentially make synthetic data out of? We record every single remote worker&#x27;s screen. We sort of understand the skills they&#x27;re performing there. Now we&#x27;ve trained a model that can do all this. All the remote workers are unemployed. We&#x27;re generating trillions of dollars of economic activity from AI remote workers. In that world, are we still in the memorization regime?",
+      "zh": "你告诉我这个想法哪里不对。假设所有远程办公的人都没了工作，但他们做的那些技能，我们有可能拿来造合成数据：我们录下每一个远程工作者的屏幕，大致搞清楚他们在执行什么技能，然后训练出一个能干完这一切的模型。所有远程工作者都失业了，而 AI 远程工作者创造出数万亿美元的经济活动。在那个世界里，我们还处在记忆的范畴里吗？"
+    },
+    {
+      "en": "François Chollet 00:43:45",
+      "zh": "François Chollet 00:43:45"
+    },
+    {
+      "en": "Sure, with memorization you can automate almost anything as long as it&#x27;s a static distribution, as long as you don&#x27;t have to deal with change.",
+      "zh": "当然，只要面对的是一个静态分布，只要你不需要应对变化，靠记忆几乎可以自动化任何事情。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:43:54",
+      "zh": "Dwarkesh Patel 00:43:54"
+    },
+    {
+      "en": "Are most jobs part of such a static distribution?",
+      "zh": "大多数工作属于这样的静态分布吗？"
+    },
+    {
+      "en": "François Chollet 00:43:57",
+      "zh": "François Chollet 00:43:57"
+    },
+    {
+      "en": "Potentially, there are lots of things that you can automate. LLMs are an excellent tool for automation. But you have to understand that automation is not the same as intelligence. I&#x27;m not saying that LLMs are useless. I&#x27;ve been a huge proponent of deep learning for many years.",
+      "zh": "有可能，能自动化的事情很多。LLM 是极好的自动化工具。但你得明白，自动化不等于智能。我不是说 LLM 没用。多年来我一直是深度学习的坚定支持者。"
+    },
+    {
+      "en": "For many years, I&#x27;ve been saying two things. I&#x27;ve been saying that if you keep scaling up deep learning, it will keep paying off. At the same time I&#x27;ve been saying if you keep scaling up deep learning, this will not lead to AGI.",
+      "zh": "这么多年我一直在说两件事。一是，如果你不断扩大深度学习的规模，它会持续带来回报。二是，如果你不断扩大深度学习的规模，这并不会通向 AGI。"
+    },
+    {
+      "en": "We can automate more and more things. Yes, this is economically valuable. Yes, potentially there are many jobs you could automate away like this. That would be economically valuable. You&#x27;re still not going to have intelligence.",
+      "zh": "我们可以自动化越来越多的事情。是的，这有经济价值。是的，可能有很多岗位能被这样自动化掉，那会带来经济价值。但你依然不会拥有智能。"
+    },
+    {
+      "en": "So you can ask, what does it matter if we can generate all this economic value? Maybe we don&#x27;t need intelligence after all. You need intelligence the moment you have to deal with change, novelty, and uncertainty.",
+      "zh": "所以你可能会问：既然能创造这么多经济价值，那又有什么关系？也许我们压根就不需要智能。可一旦你必须应对变化、新情况和不确定性，你就需要智能了。"
+    },
+    {
+      "en": "As long as you&#x27;re in a space that can be exactly described in advance, you can just rely on pure memorization. In fact, you can always solve any problem. You can always display arbitrary levels of skills on any task without leveraging any intelligence whatsoever, as long as it is possible to describe the problem and its solution very, very precisely.",
+      "zh": "只要你处在一个可以被事先精确描述的空间里，你就可以纯靠记忆。事实上，你总能解决任何问题。只要能把问题及其解法描述得非常非常精确，你就能在任何任务上展现出任意水平的技能，而完全不需要动用任何智能。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:45:17",
+      "zh": "Dwarkesh Patel 00:45:17"
+    },
+    {
+      "en": "When they do deal with novelty, then you just call it interpolation.",
+      "zh": "等它们真的应对了新情况，你就管那叫插值。"
+    },
+    {
+      "en": "François Chollet 00:45:21",
+      "zh": "François Chollet 00:45:21"
+    },
+    {
+      "en": "No, interpolation is not enough to deal with all kinds of novelty. If it were, then LLMs would be AGI.",
+      "zh": "不，插值不足以应对所有类型的新情况。如果够的话，LLM 就已经是 AGI 了。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:45:30",
+      "zh": "Dwarkesh Patel 00:45:30"
+    },
+    {
+      "en": "I agree they&#x27;re not AGI. I&#x27;m just trying to figure out if we’re on the path to AGI. The crux here is that it seems to me that these things are on a spectrum and we&#x27;re clearly covering the earliest part of the spectrum with LLMs.",
+      "zh": "我同意它们还不是 AGI。我只是想弄清楚，我们是不是走在通往 AGI 的路上。这里的关键在于，在我看来这些东西处在一个连续谱上，而 LLM 显然已经覆盖了这个谱最开始的那一段。"
+    },
+    {
+      "en": "François Chollet 00:45:43",
+      "zh": "François Chollet 00:45:43"
+    },
+    {
+      "en": "I think so.",
+      "zh": "我也这么认为。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:45:44",
+      "zh": "Dwarkesh Patel 00:45:44"
+    },
+    {
+      "en": "Okay, interesting. Here&#x27;s another thing that I think is evidence for this: grokking.",
+      "zh": "好，有意思。还有一件事我觉得也是证据：grokking（顿悟式泛化）。"
+    },
+    {
+      "en": "Clearly, even within deep learning, there&#x27;s a difference between the memorization regime and the generalization regime. At first they&#x27;ll just memorize the data set. If you&#x27;re doing modular addition it’s how to add digits. At some point, if you keep training on that, they&#x27;ll learn the skill.",
+      "zh": "很明显，即便在深度学习内部，记忆区和泛化区也是有区别的。一开始模型只会把数据集背下来。如果你做的是模加法，那就是记住各位数字怎么相加。但训练到某个点上，如果你继续训下去，它们就会真正学会这项技能。"
+    },
+    {
+      "en": "The fact that there is that distinction suggests that for the generalized circuit that deep learning can learn, there is a regime where it generalizes if you have an overparameterized model. We don&#x27;t have that in comparison to all the tasks we want these models to do right now.",
+      "zh": "这种区别的存在说明：对于深度学习能学到的那种泛化电路，只要模型是过参数化的，就存在一个让它泛化的区间。只不过相对于我们现在想让这些模型完成的所有任务，我们还没达到那个状态。"
+    },
+    {
+      "en": "François Chollet 00:46:20",
+      "zh": "François Chollet 00:46:20"
+    },
+    {
+      "en": "Grokking is a very, very old phenomenon. We&#x27;ve been observing it for decades. It&#x27;s basically an instance of the minimum description length principle. Given a problem, you can just memorize a pointwise input-to-output mapping, which is completely overfit.",
+      "zh": "Grokking 是个非常非常古老的现象，我们已经观察了几十年。它本质上就是最小描述长度原理的一个实例。给定一个问题，你可以直接记住逐点的输入到输出映射，这是彻底的过拟合。"
+    },
+    {
+      "en": "It does not generalize at all, but it solves the problem on the trained data. From there, you can actually keep pruning it and making your mapping simpler and more compressed. At some point, it will start generalizing.",
+      "zh": "它完全不泛化，但能在训练数据上把问题解决掉。从这里出发，你可以不断剪枝，让映射变得更简单、更压缩。到了某个点，它就开始泛化了。"
+    },
+    {
+      "en": "That&#x27;s something called the minimum description length principle. It&#x27;s this idea that the program that will generalize best is the shortest. It doesn&#x27;t mean that you&#x27;re doing anything other than memorization. You&#x27;re doing memorization plus regularization.",
+      "zh": "这就是所谓的最小描述长度原理：泛化得最好的程序，是最短的那个。这并不意味着你做的不是记忆。你做的是记忆加正则化。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:47:15",
+      "zh": "Dwarkesh Patel 00:47:15"
+    },
+    {
+      "en": "A.k.a. generalization?",
+      "zh": "也就是泛化？"
+    },
+    {
+      "en": "François Chollet 00:47:17",
+      "zh": "François Chollet 00:47:17"
+    },
+    {
+      "en": "Yeah, that absolutely leads to generalization.",
+      "zh": "对，那确实会带来泛化。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:47:20",
+      "zh": "Dwarkesh Patel 00:47:20"
+    },
+    {
+      "en": "So you do that within one skill. The pattern you see here of meta-learning is that it&#x27;s more efficient to store a program that can perform many skills rather than one skill. This is what we might call fluid intelligence. So as you get bigger and bigger in models, you would expect it to go up this hierarchy of generalization. It generalizes to a skill, then it generalizes across multiple skills.",
+      "zh": "所以你是在单项技能内部做这件事。而元学习呈现出的规律是：存一段能执行多项技能的程序，比只存一项技能更高效。这可能就是我们所说的流体智力。那么随着模型越来越大，你会预期它沿着这个泛化层级往上走：先泛化到一项技能，再跨多项技能泛化。"
+    },
+    {
+      "en": "François Chollet 00:47:38",
+      "zh": "François Chollet 00:47:38"
+    },
+    {
+      "en": "That&#x27;s correct. LLMs are not infinitely large. They have only a fixed number of parameters. They have to compress their knowledge as much as possible. In practice, LLMs are mostly storing reusable bits of programs like vector programs. Because they have this need for compression, every time they&#x27;re learning a new program they&#x27;re going to try to express it in terms of existing bits and pieces of programs that they&#x27;ve already learned before.",
+      "zh": "没错。LLM 不是无限大的，它们只有固定数量的参数，必须尽可能压缩自己的知识。实践中，LLM 存储的大多是可复用的程序片段，比如向量程序。正因为有压缩的需求，每次学一个新程序时，它们都会试着用之前已经学到的那些程序碎片来表达它。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:48:08",
+      "zh": "Dwarkesh Patel 00:48:08"
+    },
+    {
+      "en": "Isn&#x27;t this generalization?",
+      "zh": "这不就是泛化吗？"
+    },
+    {
+      "en": "François Chollet 00:48:10",
+      "zh": "François Chollet 00:48:10"
+    },
+    {
+      "en": "Absolutely. Clearly LLMs have some degree of generalization. This is precisely why. It&#x27;s because they have to compress.",
+      "zh": "当然是。LLM 显然具备某种程度的泛化能力，原因正是这个——因为它们必须压缩。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:48:19",
+      "zh": "Dwarkesh Patel 00:48:19"
+    },
+    {
+      "en": "Why is that intrinsically limited? At some point it has to learn a higher level of generalization and a higher level, and then the highest level is the fluid intelligence.",
+      "zh": "那为什么这会有内在的上限呢？到了某个点，它就得学会更高一层的泛化，再更高一层，而最高的那一层就是流体智力。"
+    },
+    {
+      "en": "### (00:48:28) – Future of AI progress: deep learning + program synthesis",
+      "zh": "### (00:48:28) – AI 进展的未来：深度学习 + 程序合成"
+    },
+    {
+      "en": "François Chollet 00:48:28",
+      "zh": "François Chollet 00:48:28"
+    },
+    {
+      "en": "It&#x27;s intrinsically limited because the substrate of your model is a big parametric curve. All you can do with this is local generalization. If you want to go beyond this towards broader or even extreme generalization, you have to move to a different type of model. My paradigm of choice is discrete program search, program synthesis.",
+      "zh": "它有内在上限，是因为模型的载体是一条巨大的参数化曲线。你能用它做到的只有局部泛化。如果你想超越这一点，走向更广乃至极端的泛化，就必须换一种模型。我偏好的范式是离散程序搜索，也就是程序合成。"
+    },
+    {
+      "en": "If you want to understand that, you can sort of compare and contrast it with deep learning. In deep learning your model is a differentiable parametric curve. In program synthesis, your model is a discrete graph of operators. You&#x27;ve got a set of logical operators, like a domain-specific language. You&#x27;re picking instances of it. You&#x27;re structuring that into a graph that&#x27;s a program. That&#x27;s actually very similar to a program you might write in Python or C++ and so on. We are doing machine learning here. We&#x27;re trying to automatically learn these models.",
+      "zh": "想理解这一点，可以把它跟深度学习对照着看。在深度学习里，你的模型是一条可微的参数化曲线；在程序合成里，你的模型是一张由算子构成的离散图。你有一组逻辑算子，类似一门领域专用语言（DSL），你从中挑选实例，把它们组织成一张图，这张图就是一段程序。这其实跟你用 Python 或 C++ 之类写出来的程序非常相似。我们在这里做的仍然是机器学习——我们要自动地学出这些模型。"
+    },
+    {
+      "en": "In deep learning your learning engine is gradient descent. Gradient descent is very compute efficient because you have this very strong informative feedback signal about where the solution is. You can get to the solution very quickly, but it is very data inefficient. In order to make it work, you need a dense sampling of the operating space. You need a dense sampling of the data distribution. Then you&#x27;re limited to only generalizing within that data distribution. The reason why you have this limitation is because your model is a curve.",
+      "zh": "在深度学习里，你的学习引擎是梯度下降。梯度下降的计算效率非常高，因为你有一个信息量极强的反馈信号，告诉你解在哪里。你可以很快找到解，但它的数据效率很低。要让它奏效，你需要对运行空间做密集采样，需要对数据分布做密集采样。然后你就只能在这个数据分布内部做泛化。之所以有这个限制，是因为你的模型是一条曲线。"
+    },
+    {
+      "en": "Meanwhile, if you look at discrete program search, the learning engine is combinatorial search. You&#x27;re just trying a bunch of programs until you find one that actually meets your spec. This process is extremely data efficient. You can learn a generalizable program from just one example, two examples. This is why it works so well on ARC, by the way. The big limitation is that it&#x27;s extremely compute inefficient because you&#x27;re running into combinatorial explosion, of course.",
+      "zh": "反过来看离散程序搜索，它的学习引擎是组合搜索。你就是不断尝试各种程序，直到找到一个真正满足规格要求的。这个过程的数据效率极高。仅凭一个例子、两个例子，你就能学到一个可泛化的程序。顺便说一句，这也是它在 ARC 上表现如此出色的原因。它最大的局限在于计算效率极低，因为你当然会遭遇组合爆炸。"
+    },
+    {
+      "en": "You can sort of see here how deep learning and discrete program search have very complementary strengths, and limitations as well. Every limitation of deep learning has a corresponding strength in program synthesis and inversely. The path forward is going to be to merge the two.",
+      "zh": "你大概能看出来，深度学习和离散程序搜索的长处非常互补，短板也一样。深度学习的每一个局限，都对应着程序合成的一项长处，反之亦然。未来的路径就是把两者融合起来。"
+    },
+    {
+      "en": "Here’s another way you can think about it. These parametric curves trained with gradient descent are great fits for everything that&#x27;s System 1-type thinking: pattern recognition, intuition, memorization, etc. Discrete program search is a great fit for Type 2 thinking: planning, reasoning. It’s quickly figuring out a generalizable model that matches just one or two examples, like for an ARC puzzle for instance.",
+      "zh": "还可以换个角度来理解。用梯度下降训练出来的这些参数化曲线，非常适合所有系统 1 式的思考：模式识别、直觉、记忆等等。离散程序搜索则非常适合系统 2 式的思考：规划、推理。它能迅速找出一个可泛化的模型，只匹配一两个例子就行，比如一道 ARC 谜题。"
+    },
+    {
+      "en": "Humans are never doing pure System 1 or pure System 2. They&#x27;re always mixing and matching both. Right now, we have all the tools for System 1. We have almost nothing for System 2. The way forward is to create a hybrid system.",
+      "zh": "人类从来不会纯粹用系统 1 或纯粹用系统 2，而是始终把两者混着用。眼下，系统 1 的工具我们全都有了，系统 2 的工具几乎一无所有。前进的方向是打造一个混合系统。"
+    },
+    {
+      "en": "The form it&#x27;s going to take is mostly System 2. The outer structure is going to be a discrete program search system. You&#x27;re going to fix the fundamental limitation of discrete program search, which is combinatorial explosion, with deep learning. You&#x27;re going to leverage deep learning to guide and to provide intuition in program space, to guide the program search.",
+      "zh": "它的形态会以系统 2 为主。外层结构是一个离散程序搜索系统。你要用深度学习去解决离散程序搜索的根本局限，也就是组合爆炸。你要借助深度学习在程序空间中提供引导和直觉，为程序搜索指路。"
+    },
+    {
+      "en": "That&#x27;s very similar to what you see when you&#x27;re playing chess or when you&#x27;re trying to prove a theorem, for instance. It&#x27;s mostly a reasoning thing, but you start out with some intuition about the shape of the solution. That&#x27;s very much something you can get via a deep learning model. Deep learning models are very much like intuition machines. They&#x27;re pattern matching machines.",
+      "zh": "这跟你下棋或者试图证明一个定理时的情形非常相似。那主要是推理的过程，但你一开始会对解的形状有一些直觉。这种直觉恰恰是深度学习模型能给你的东西。深度学习模型很像直觉机器，它们是模式匹配机器。"
+    },
+    {
+      "en": "You start from this shape of the solution, and then you&#x27;re going to do actual explicit discrete program search. But you&#x27;re not going to do it via brute force. You&#x27;re not going to try things randomly. You&#x27;re actually going to ask another deep learning model for suggestions. It’ll be like, “here&#x27;s the most likely next step. Here&#x27;s where in the graph you should be going.” You can also use yet another deep learning model for feedback like “well, here&#x27;s what I have so far. Is it looking good? Should I just backtrack and try something new?” Discrete program search is going to be the key but you want to make it dramatically better, orders of magnitude more efficient, by leveraging deep learning.",
+      "zh": "你先从解的大致形状出发，然后去做真正的、显式的离散程序搜索。但你不会靠蛮力，不会随机乱试。你会去问另一个深度学习模型要建议。它会说：“这是最有可能的下一步，你应该往图里的这个位置走。”你还可以再用一个深度学习模型来做反馈，比如“这是我目前做出来的东西，看起来靠谱吗？我是不是该回退，换个思路试试？”离散程序搜索会是关键，但你要借助深度学习让它大幅改进，效率提升几个数量级。"
+    },
+    {
+      "en": "By the way, another thing that you can use deep learning for is of course things like common sense knowledge and knowledge in general. You&#x27;re going to end up with this sort of system where you have this on-the-fly synthesis engine that can adapt to new situations.",
+      "zh": "顺便说一句，深度学习还能用来做另一件事，当然是常识知识以及一般意义上的知识。最终你会得到这样一个系统：它有一个即时合成引擎，能适应新情境。"
+    },
+    {
+      "en": "The way it adapts is that it&#x27;s going to fetch from a bank of patterns, modules that could be themselves curves, differentiable modules, and some others that could be algorithmic in nature. It&#x27;s going to assemble them via this intuition-guided process. For every new situation you might be faced with, it&#x27;s going to give you a generalizable model that was synthesized using very, very little data. Something like this would solve ARC.",
+      "zh": "它适应的方式是从一个模式库中调取模块，这些模块本身可以是曲线、可微模块，也有一些本质上是算法性的。它会通过这个由直觉引导的过程把它们组装起来。对于你可能遇到的每一个新情境，它都能给你一个用极少极少数据合成出来的、可泛化的模型。这样的东西就能解决 ARC。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:54:18",
+      "zh": "Dwarkesh Patel 00:54:18"
+    },
+    {
+      "en": "That&#x27;s actually a really interesting prompt. There’s an interesting crux here. I talk to my friends who are extremely optimistic about LLMs and expect AGI within the next couple of years. In some sense, they also agree that scaling is not all you need but that the rest of the progress is undergirded and enabled by scaling. You still need to add the System 2 and the test time compute on top of these models.",
+      "zh": "这其实是个很有意思的思路。这里有个关键的分歧点。我跟一些对 LLM 极度乐观、预期未来几年内就会出现 AGI 的朋友聊过。某种意义上，他们也同意 scaling 不是万能的，但剩下的进展是由 scaling 支撑和促成的。你仍然需要在这些模型之上加上系统 2 和测试时计算（test time compute）。"
+    },
+    {
+      "en": "Their perspective is that it&#x27;s relatively straightforward to do that because you have this library of representations that you built up from pre-training. It&#x27;s almost like it&#x27;s just skimming through textbooks. You need some more deliberate way in which it engages with the material it learns. In-context learning is extremely sample efficient. To actually distill that into the weights, you need the model to talk through the things it sees and then add it back to the weights.",
+      "zh": "他们的看法是，这件事相对 straightforward，因为你已经通过预训练积累起了一个表征库。差不多就像只是把教科书翻了一遍。你需要一种更刻意的方式，让它去消化所学的材料。上下文学习（in-context learning）的样本效率极高。而要真正把这些东西蒸馏进权重里，你需要让模型把它看到的东西讲一遍，然后再写回权重。"
+    },
+    {
+      "en": "As far as the System 2 goes, they talk about adding some kind of RL setup so that it is encouraged to proceed on the reasoning traces that end up being correct. They think this is relatively straightforward stuff that will be added within the next couple of years.",
+      "zh": "至于系统 2，他们说要加上某种 RL 设置，鼓励模型沿着最终正确的推理轨迹走下去。他们认为这些都是相对简单的事，未来几年内就会补上。"
+    },
+    {
+      "en": "François Chollet 00:55:32",
+      "zh": "François Chollet 00:55:32"
+    },
+    {
+      "en": "That&#x27;s an empirical question so we’ll see.",
+      "zh": "这是个实证问题，我们拭目以待。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:55:35",
+      "zh": "Dwarkesh Patel 00:55:35"
+    },
+    {
+      "en": "I assume your intuition is not that. I&#x27;m curious why.",
+      "zh": "我猜你的直觉不是这样。我很好奇为什么。"
+    },
+    {
+      "en": "François Chollet 00:55:37",
+      "zh": "François Chollet 00:55:37"
+    },
+    {
+      "en": "My intuition is that this whole System 2 architecture is the hard part. It’s the very hard and unobvious part. Scaling up the interpolative memory is the easy part. It&#x27;s literally just a big curve. All you need is more data. It&#x27;s an interpolative representation of a data set. That&#x27;s the easy part.",
+      "zh": "我的直觉是，整个系统 2 架构才是难的部分，是非常难、也非常不显然的部分。把插值式记忆做大反而是容易的部分。它说白了就是一条大曲线，你只需要更多数据。它是对一个数据集的插值式表征。这是容易的部分。"
+    },
+    {
+      "en": "The hard part is the architecture of intelligence. Memory and intelligence are separate components. We have the memory. We don&#x27;t have the intelligence yet. I agree with you that having the memory is actually very useful. If you just had the intelligence but it was not hooked up to an extensive memory, it would not be that useful because it would not have enough material to work from.",
+      "zh": "难的是智能的架构。记忆和智能是两个独立的组件。我们已经有了记忆，但还没有智能。我同意你说的，拥有记忆确实非常有用。如果你只有智能，却没有接上一个庞大的记忆库，那它也不会有太大用处，因为它没有足够的素材可供加工。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:56:21",
+      "zh": "Dwarkesh Patel 00:56:21"
+    },
+    {
+      "en": "Former guest Trenton Bricken advanced an alternative hypothesis that intelligence is just hierarchically associated memory. When Sherlock Holmes goes into a crime scene he&#x27;s extremely sample efficient. He can just look at a few clues and figure out who was the murderer. He&#x27;s able to do that because he has learned higher level associations. It&#x27;s memory in some fundamental sense.",
+      "zh": "之前来过节目的 Trenton Bricken 提出过另一种假说：智能不过是层级化关联的记忆。夏洛克·福尔摩斯走进犯罪现场时，样本效率高得惊人。他只要看几条线索就能推断出凶手是谁。他能做到这一点，是因为他学到了更高层次的关联。从某种根本意义上说，这就是记忆。"
+    },
+    {
+      "en": "Here&#x27;s one way to ask the question. In the brain, supposedly we do program synthesis, but it is just synapses connected to each other. Physically, it&#x27;s got to be that you just query the right circuit, right?",
+      "zh": "可以这样来问这个问题：在大脑里，据说我们做的是程序合成，但它不过是一堆彼此相连的突触。从物理层面讲，你无非就是查询了正确的那条回路，对吧？"
+    },
+    {
+      "en": "François Chollet 00:57:01",
+      "zh": "François Chollet 00:57:01"
+    },
+    {
+      "en": "You are, yeah. It&#x27;s a matter of degree.",
+      "zh": "是的，你在查询。这是个程度问题。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:57:04",
+      "zh": "Dwarkesh Patel 00:57:04"
+    },
+    {
+      "en": "Training in the environment that human ancestors were trained in means you learn those circuits. If you train on the same kinds of outputs that humans produce — which to replicate, requires these kinds of circuits — wouldn&#x27;t that train the same thing that is whatever humans have?",
+      "zh": "在人类祖先所处的那种环境中训练，意味着你会学到那些回路。如果你用人类产出的同类输出来训练——而要复现这些输出，就需要这类回路——那难道不会训练出跟人类所拥有的东西一样的东西吗？"
+    },
+    {
+      "en": "François Chollet 00:57:19",
+      "zh": "François Chollet 00:57:19"
+    },
+    {
+      "en": "It&#x27;s a matter of degree. If you have a system that has a memory and is only capable of doing local generalization from that, it&#x27;s not going to be very adaptable. To be really general, you need the memory plus the ability to search to quite some depth to achieve broader and even extreme generalization.",
+      "zh": "这是个程度问题。如果一个系统有记忆，却只能在此基础上做局部泛化，那它的适应性就不会很强。要做到真正的通用，你需要记忆，再加上搜索到相当深度的能力，才能实现更广乃至极端的泛化。"
+    },
+    {
+      "en": "One of my favorite psychologists is Jean Piaget, the founder of developmental psychology. He had a very good quote about intelligence. He said, \"intelligence is what you use when you don&#x27;t know what to do.\" As a human living your life, in most situations you already know what to do because you&#x27;ve been in this situation before. You already have the answer.",
+      "zh": "我最喜欢的心理学家之一是让·皮亚杰（Jean Piaget），发展心理学的奠基人。他关于智能有一句非常好的话。他说：“智能，就是在你不知道该做什么时所用的东西。”作为一个人过日子，大多数情况下你已经知道该怎么做，因为你以前遇到过这种情境，答案早就有了。"
+    },
+    {
+      "en": "You&#x27;re only going to need to use intelligence when you&#x27;re faced with novelty, with something you didn&#x27;t expect. It’s something that you weren&#x27;t prepared for, either by your own life experience or your evolutionary history. This day that you&#x27;re living right now is different in some important ways from every day you&#x27;ve lived before. It&#x27;s also different from any day ever lived by any of your ancestors. You&#x27;re still capable of being functional. How is that possible?",
+      "zh": "只有在面对新奇事物、面对意料之外的东西时，你才需要动用智能。那是你没准备好的东西——无论是你的人生经验还是你的演化史，都没让你为此做好准备。你正在度过的这一天，在某些重要方面不同于你此前活过的每一天，也不同于你任何一位祖先活过的任何一天。而你依然能正常应对。这怎么可能呢？"
+    },
+    {
+      "en": "Dwarkesh Patel 00:58:39",
+      "zh": "Dwarkesh Patel 00:58:39"
+    },
+    {
+      "en": "I&#x27;m not denying that generalization is extremely important and the basis for intelligence. That&#x27;s not the crux. The crux is how much of that is happening in the models.",
+      "zh": "我并不否认泛化极其重要，也不否认它是智能的基础。这不是争论的关键。关键在于：模型里到底发生了多少真正的泛化。"
+    },
+    {
+      "en": "Okay, let me ask a separate question about the differences in intelligence between humans. Maybe because of the reasons you mentioned, the intelligence tests  are not measuring it well. But clearly there&#x27;s differences in intelligence between different humans.",
+      "zh": "好，那我换个问题，问人和人之间的智力差异。也许正如你所说，现有的智力测试没能很好地衡量它。但显然，不同人之间的智力是有差别的。"
+    },
+    {
+      "en": "What is your explanation for what&#x27;s going on there? That&#x27;s sort of compatible with my story. There&#x27;s a spectrum of generality and these models are climbing up to a human level. Even some humans haven&#x27;t even climbed up to the Einstein level or the François level.",
+      "zh": "你怎么解释这件事？这其实和我那套说法是兼容的：通用性是一个连续谱，这些模型正在往上爬，逼近人类水平。而有些人也还没爬到爱因斯坦的水平，或者 François 的水平。"
+    },
+    {
+      "en": "François Chollet 00:59:18",
+      "zh": "François Chollet 00:59:18"
+    },
+    {
+      "en": "That&#x27;s a great question. There is extensive evidence that differences in intelligence are mostly genetic in nature. That means that if you take someone who is not very intelligent, there is no amount of training data you can expose that person to that would make them become Einstein. This points to the fact that you really need a better architecture. You need a better algorithm. More training data is not in fact all you need.",
+      "zh": "这是个很好的问题。有大量证据表明，智力差异主要来自遗传。这意味着，如果你找一个不那么聪明的人，无论给他喂多少训练数据，都不可能把他变成爱因斯坦。这说明你真正需要的是更好的架构、更好的算法。更多的训练数据，事实上并不是你需要的全部。"
+    },
+    {
+      "en": "Dwarkesh Patel 00:59:50",
+      "zh": "Dwarkesh Patel 00:59:50"
+    },
+    {
+      "en": "I think I agree with that. I might phrase it in this way. The people who are smarter have, in ML language, better initializations. If you look at the neural wiring, it&#x27;s more efficient. Maybe they have greater density of firing.",
+      "zh": "这一点我大概同意。我可能会这么表述：用机器学习的语言说，更聪明的人拥有更好的初始化。看神经连接的话，他们的布线更高效，也许放电密度更大。"
+    },
+    {
+      "en": "Some part of the story is scaling. There is some correlation between brain size and intelligence. Within the context of “scaling” LLMs, people talk about architectural improvements. A model like Gemini 1.5 Flash performs as well as GPT-4 did when GPT-4 was released a year ago, but is 57 times cheaper on output. Part of the scaling story is that we&#x27;re in like extremely low-hanging fruit territory when it comes to those architectural improvements.",
+      "zh": "这个故事里有一部分就是 scaling。脑容量和智力之间确实存在某种相关性。在 LLM“scaling”的语境里，人们也会谈架构改进。像 Gemini 1.5 Flash 这样的模型，表现已经和一年前刚发布时的 GPT-4 一样好，但输出成本便宜了 57 倍。scaling 故事的一部分就在于：在架构改进这件事上，我们还处在遍地都是低垂果实的阶段。"
+    },
+    {
+      "en": "### (01:00:40) – How Mike Knoop got nerd-sniped by ARC",
+      "zh": "### (01:00:40) – Mike Knoop 是如何被 ARC “钓”住的"
+    },
+    {
+      "en": "Dwarkesh Patel 01:00:40",
+      "zh": "Dwarkesh Patel 01:00:40"
+    },
+    {
+      "en": "We&#x27;re back now with the co-founder of Zapier, Mike Knoop. You&#x27;re funding this prize and you&#x27;re running this prize with François. Tell me about how this came together. What prompted you guys to launch this prize?",
+      "zh": "现在我们请到了 Zapier 的联合创始人 Mike Knoop。你在出资支持这个奖项，也和 François 一起在运营它。跟我说说这件事是怎么促成的？是什么让你们决定发起这个奖？"
+    },
+    {
+      "en": "Mike Knoop 01:00:58",
+      "zh": "Mike Knoop 01:00:58"
+    },
+    {
+      "en": "I&#x27;ve been AI curious for 13 years. I co-founded Zapier and I’ve been running it for the last 13 years.",
+      "zh": "我对 AI 感兴趣已经有 13 年了。我联合创办了 Zapier，过去 13 年一直在经营它。"
+    },
+    {
+      "en": "I first got introduced to your work during COVID. I went down the rabbit hole. I had a lot of free time. It was right after you&#x27;d published your paper, \"On the Measure of Intelligence”. You introduced the concept of AGI and that this efficiency of skill acquisition is the right definition, and the ARC puzzles.",
+      "zh": "我第一次接触到你的工作是在疫情期间。我一头钻了进去，当时空闲时间很多。那正好是你发表《On the Measure of Intelligence》（论智能的度量）这篇论文之后。你在里面提出了 AGI 的概念，主张技能获取的效率才是正确的定义，还有 ARC 谜题。"
+    },
+    {
+      "en": "I don&#x27;t think the first Kaggle contest had been done yet. It was still running. It was interesting but I just parked the idea. I had bigger fish to fry at Zapier. We were in the middle of this big turnaround of trying to get to our second product.",
+      "zh": "我记得那时第一届 Kaggle 比赛还没办，还在进行中。挺有意思，但我只是把这个念头先搁在一边。Zapier 那边有更重要的事要处理，我们正处在一次大转型中间， trying to 做出第二款产品。"
+    },
+    {
+      "en": "It was January 2022 when the chain-of-thought paper came out. That really awoke me to the progress. I even gave a whole presentation to Zapier on the GPT-3 paper. I felt like I had priced in everything that LLMs could do. That paper was really shocking to me in terms of all these latent capabilities that LLMs have that I didn&#x27;t expect they had.",
+      "zh": "2022 年 1 月，思维链（chain-of-thought）那篇论文出来了。它真正让我意识到进展有多大。我甚至在公司内部就 GPT-3 那篇论文做过一整场分享。我原本以为 LLM 能做什么，我心里都已经算进去了。但那篇论文让我很震惊——LLM 身上有那么多我没预料到的潜在能力。"
+    },
+    {
+      "en": "I actually gave up my exec team role. I was running half the company at that point. I went back to being an individual contributor and just doing AI research alongside Bryan, my co-founder. Ultimately, that led me back towards ARC. I was looking into it again. I had expected to see this saturation effect that MMLU and GMS8K have.",
+      "zh": "我后来干脆辞掉了高管团队的职务。当时我管着公司一半的业务。我回去做一线贡献者，和我的联合创始人 Bryan 一起做 AI 研究。最终，这条路又把我带回了 ARC。我重新去看它，本以为会看到 MMLU 和 GSM8K 上那种饱和效应。"
+    },
+    {
+      "en": "When I looked at the scores and the progress over the last four years, I was really shocked to see that we&#x27;d made very little objective progress towards it. It felt like a really important eval. As I spent the last year quizzing people about it in my network and community, very few people even knew it existed. If it&#x27;s right that this is a really globally, singularly unique AGI eval — and it&#x27;s different from every other eval that exists that more narrowly measures AI skill — then more people should know about this thing.",
+      "zh": "可当我看了分数、看了过去四年的进展，我很震惊：我们在这上面几乎没有取得什么客观进展。它感觉是一个非常重要的评测。过去一年，我在自己的人脉和社区里到处问这件事，结果几乎没人知道它的存在。如果这个判断是对的——它是一个在全球范围内独一无二的 AGI 评测，和其他那些只衡量某项狭窄 AI 技能的评测都不一样——那就应该有更多人知道它。"
+    },
+    {
+      "en": "I had my own ideas on how to beat ARC as well. I was working nights and weekends on that. I flew up to meet François earlier this year to quiz him and show him my ideas. Ultimately I asked him why more people didn’t know about ARC? You should actually answer that. It&#x27;s a really interesting question. Why don&#x27;t you think more people know about ARC?",
+      "zh": "我自己也有一套攻克 ARC 的想法，一直利用晚上和周末在做。今年早些时候我飞过去见 François，向他请教，也把我的想法拿给他看。最后我问他：为什么没有更多人知道 ARC？这个问题其实该你来回答，它很有意思。你觉得为什么知道 ARC 的人不多？"
+    },
+    {
+      "en": "François Chollet 01:03:17",
+      "zh": "François Chollet 01:03:17"
+    },
+    {
+      "en": "Benchmarks that gain traction in the research community are benchmarks that are already fairly tractable. The dynamic is that some research group is going to make some initial breakthrough and then this is going to catch the attention of everyone else. You&#x27;re going to get follow-up papers with people trying to beat the first team and so on.",
+      "zh": "能在研究社区里流行起来的基准，通常本身就已经相当可解。它的 dynamics 是这样的：某个研究组先做出一点初步突破，然后吸引所有人的注意，接着就会出现一批跟进论文，大家试图超过第一支队伍，如此循环。"
+    },
+    {
+      "en": "This has not really happened for ARC because ARC is actually very hard for existing AI techniques. ARC requires you to try new ideas. That&#x27;s very much the point. The point is not that you should just be able to apply existing technology and solve ARC. The point is that existing technology has reached a plateau. If you want to go beyond that and start being able to tackle problems that you haven&#x27;t memorized or seen before, you need to try new ideas.",
+      "zh": "ARC 身上并没有发生这种事，因为对现有 AI 技术来说，ARC 实在太难了。ARC 逼你去尝试新想法——而这恰恰就是它的用意。它的目的不是让你把现有技术拿来就能解决；它的目的是指出现有技术已经到了平台期。如果你想越过这个平台，开始处理那些你没背过、没见过的问题，你就必须尝试新想法。"
+    },
+    {
+      "en": "ARC is not just meant to be this sort of measure of how close we are to AGI. It&#x27;s also meant to be a source of inspiration. I want researchers to look at these puzzles and be like, \"hey, it&#x27;s really strange that these puzzles are so simple and most humans can just do them very quickly. Why is it so hard for existing AI systems? Why is it so hard for LLMs and so on?\"",
+      "zh": "ARC 不只是用来衡量我们离 AGI 还有多远，它也应该是一个灵感来源。我希望研究者看着这些谜题会想：“奇怪，这些谜题这么简单，大多数人很快就能做出来，为什么现有 AI 系统做起来这么难？为什么 LLM 之类的做起来这么难？”"
+    },
+    {
+      "en": "This is true for LLMs, but ARC was actually released before LLMs were really a thing. The only thing that made it special at the time was that it was designed to be resistant to memorization. The fact that it has survived LLMs so well, and GenAI in general, shows that it is actually resistant to memorization.",
+      "zh": "这对 LLM 成立，但 ARC 其实是在 LLM 真正成气候之前发布的。当时它唯一的特别之处，就是被设计成能抵抗记忆。而它在 LLM、乃至整个生成式 AI 面前依然屹立不倒，恰恰说明它确实抗记忆。"
+    },
+    {
+      "en": "Mike Knoop 01:04:56",
+      "zh": "Mike Knoop 01:04:56"
+    },
+    {
+      "en": "This is what nerd-sniped me. I went and took a bunch of the puzzles myself. I&#x27;ve shown it to all my friends and family too. They&#x27;re all like, \"oh yeah, this is super easy. Are you sure AI can&#x27;t solve this?\" That&#x27;s the reaction and the same one for me as well. The more you dig in, you realize there&#x27;s not just empirical evidence over the last four years that it&#x27;s unbeaten, but there are theoretical concepts behind why. I completely agree at this point that new ideas are needed to beat ARC.",
+      "zh": "这就是把我“钓”住的地方。我自己去做了一堆谜题，也拿给所有朋友和家人看。他们都说：“哦，这也太简单了吧，你确定 AI 做不出来？”这就是他们的反应，我自己也一样。但你越往里挖就越会发现：不只有过去四年它未被攻克的实证证据，背后还有理论上的原因。到现在我完全同意：要攻克 ARC，必须有新想法。"
+    },
+    {
+      "en": "There’s a lot of current trends in the world that are actually working against that happening. We’re actually less likely to generate new ideas right now. One of the trends is the closing up of frontier research, right? The GPT-4 paper from OpenAI had no technical detail shared. The Gemini paper had no technical detail shared, like the longer context part of that work.",
+      "zh": "而当下世界上有很多趋势，其实在阻碍这件事发生。我们现在产生新想法的可能性反而更低了。其中一个趋势是前沿研究的封闭化，对吧？OpenAI 的 GPT-4 论文没有披露任何技术细节，Gemini 的论文也没有，比如其中长上下文那部分的工作。"
+    },
+    {
+      "en": "Yet that open innovation and progress and sharing is what got us to transformers in the first place. That&#x27;s what got us to LLMs in the first place. So it&#x27;s actually a little bit disappointing that so much frontier work has gone closed. It&#x27;s really making a bet that these individual labs are going to be the ones to have the breakthrough and not the ecosystem. The internet and open source has shown that it&#x27;s the most powerful innovation ecosystem that&#x27;s ever existed, probably in the entire world.",
+      "zh": "可正是开放的创新、进步与共享，才让我们最初走到了 Transformer，才让我们最初走到了 LLM。所以这么多前沿工作转为封闭，其实挺让人失望的。这本质上是在押注：突破会出自这些单独的实验室，而不是整个生态。互联网和开源已经证明，它是有史以来最强大的创新生态，可能是全世界范围内最强大的。"
+    },
+    {
+      "en": "François Chollet 01:06:08",
+      "zh": "François Chollet 01:06:08"
+    },
+    {
+      "en": "It&#x27;s actually really sad that frontier research is no longer being published. If you look back four years ago, everything was just openly shared. All of the state-of-the-art results were published. This is no longer the case.",
+      "zh": "前沿研究不再公开发表，这件事真的很令人难过。回头看四年前，所有东西都是公开分享的，所有最先进的成果都会发表。现在不再是这样了。"
+    },
+    {
+      "en": "OpenAI single-handedly changed the game. OpenAI basically set back progress towards AGI by quite a few years, probably like 5-10 years. That’s for two reasons. One is that they caused this complete closing down of frontier research publishing.",
+      "zh": "OpenAI 凭一己之力改变了游戏规则。OpenAI 基本上让通往 AGI 的进程倒退了好几年，大概是 5 到 10 年。原因有两个。一是他们导致前沿研究的发表彻底封闭。"
+    },
+    {
+      "en": "But they also triggered this initial burst of hype around LLMs. Now LLMs have sucked the oxygen out of the room. Everyone is just doing LLMs. I see LLMs as more of an off-ramp on the path to AGI actually. All these new resources are actually going to LLMs instead of everything else they could be going to.",
+      "zh": "二是他们还引爆了围绕 LLM 的第一波炒作。如今 LLM 把房间里的氧气都吸光了，所有人都在做 LLM。在我看来，LLM 更像是通往 AGI 这条路上的一个岔道出口。所有这些新资源都流向了 LLM，而不是它们本可以流向的其他方向。"
+    },
+    {
+      "en": "If you look further into the past to like 2015 or 2016, there were like a thousand times fewer people doing AI back then. Yet the rate of progress was higher because people were exploring more directions. The world felt more open-ended. You could just go and try. You could have a cool idea of a launch, try it, and get some interesting results. There was this energy. Now everyone is very much doing some variation of the same thing.",
+      "zh": "如果你把时间往前推到 2015、2016 年，那时候做 AI 的人比现在少了一千倍。但进步的速度反而更快，因为大家在探索更多方向。那个世界感觉更开放、更没有边界。你可以直接上手去试。你有一个很酷的想法，就去实现它、试一试，然后拿到一些有意思的结果。当时有那么一股劲头。而现在，所有人做的几乎都是同一件事的各种变体。"
+    },
+    {
+      "en": "The big labs also tried their hand on ARC, but because they got bad results they didn&#x27;t publish anything. People only publish positive results.",
+      "zh": "那些大实验室也在 ARC 上试过身手，但因为结果不好，他们什么都没发表。人们只发表正面的结果。"
+    },
+    {
+      "en": "Dwarkesh Patel 01:07:55",
+      "zh": "Dwarkesh Patel 01:07:55"
+    },
+    {
+      "en": "I wonder how much effort people have put into trying to prompt or scaffold, do some Devin-type approach, into getting the frontier models to produce good solutions on ARC. I mean the frontier models of today, not just a year ago. A lot of post-training has gone into making them better. There’s Claude 3 Opus or GPT-4o.",
+      "zh": "我很好奇，人们到底花了多少力气去尝试用提示词、搭脚手架，或者搞一套 Devin 式的方案，让前沿模型在 ARC 上给出好的解法。我说的是今天的前沿模型，不只是一年前的。后训练已经投入了大量工作让它们变得更强。比如 Claude 3 Opus 或者 GPT-4o。"
+    },
+    {
+      "en": "I hope that one of the things this episode does is get people to try out this open competition. They have to put in an open source model to compete, but we could also figure out if maybe the capability is latent in Claude and just see if you can show that. That would be super interesting.",
+      "zh": "我希望这期节目能起到的一个作用，就是让更多人去试试这个公开竞赛。参赛必须提交一个开源模型，但我们也可以顺便搞清楚：这种能力会不会其实潜藏在 Claude 里，只是需要有人把它展示出来。那会非常有意思。"
+    },
+    {
+      "en": "### (01:08:37) – Million $ ARC Prize",
+      "zh": "### (01:08:37) – 百万美元的 ARC Prize"
+    },
+    {
+      "en": "Dwarkesh Patel 01:08:37",
+      "zh": "Dwarkesh Patel 01:08:37"
+    },
+    {
+      "en": "Let&#x27;s talk about the prize. How much do you win if you solve it? Let’s say you get whatever percent on ARC. How much do you get if you get the best submission but don&#x27;t crack it?",
+      "zh": "我们来聊聊奖金。解出来能拿多少钱？假设你在 ARC 上拿到了某个百分比的分数。如果你提交了最好的方案，但没有彻底攻克它，能拿多少？"
+    },
+    {
+      "en": "Mike Knoop 01:08:47",
+      "zh": "Mike Knoop 01:08:47"
+    },
+    {
+      "en": "We have a little over a million dollars in the prize pool. We’re running the contest on an annual basis. We&#x27;re starting today through the middle of November. The goal is to get 85%. That&#x27;s the lower bound of the human average that you guys talked about earlier. There&#x27;s a $500,000 prize for the first team that can get to the 85% benchmark.",
+      "zh": "我们的奖池有一百多万美元。这个比赛是按年度办的。今年从今天开始，一直到十一月中旬。目标是达到 85%，也就是你们前面提到的人类平均水平的那个下限。第一个能达到 85% 这条基准线的团队，可以拿到 50 万美元的奖金。"
+    },
+    {
+      "en": "We don&#x27;t expect that to happen this year. One of the early statisticians at Zapier gave me this line that has always stuck with me: \"the longer it takes, the longer it takes.\" My prior is that ARC is going to take years to solve. We&#x27;re also going to break down and do a progress prize this year.",
+      "zh": "我们不指望今年就能实现。Zapier 早期的一位统计学家跟我说过一句话，我一直记着：“花的时间越长，要花的时间就越长。”我的先验判断是，ARC 需要好几年才能被解决。今年我们还会拆分出一笔进步奖。"
+    },
+    {
+      "en": "There&#x27;s a $100,000 progress prize which we will pay out to the top scores. $50,000 is going to go to the top objective scores this year on the Kaggle leaderboard. We&#x27;re hosting it on Kaggle. We&#x27;re then going to have a $50,000 pot set for the best paper that explains conceptually the scores that they were able to achieve.",
+      "zh": "其中有 10 万美元的进步奖，会发给得分最高的参赛者。5 万美元给今年 Kaggle 排行榜上客观分数最高的方案——比赛就托管在 Kaggle 上。另外 5 万美元留给最佳论文，要求是从概念层面解释清楚他们是怎么拿到这些分数的。"
+    },
+    {
+      "en": "One of the interesting things is we&#x27;re also going to be requiring that in order to win the prize money, you put the solution or your paper out into the public domain. Typically with contests, you see a lot of closed-up sharing. People are private and secret. They want to hold their alpha to themselves during the contest period.",
+      "zh": "有一点挺有意思：我们还要求，想拿奖金，就必须把解法或论文公开，放入公共领域。通常在这类竞赛里，你会看到大量的封闭做法。大家都藏着掖着，保密得很。在比赛期间，他们想把自己的独门优势牢牢攥在手里。"
+    },
+    {
+      "en": "Because we expect it&#x27;s going to be multiple years, we want an interactive game here. The plan is that at the end of November we will award the $100,000 prize money to the top progress prize. We’ll use the down time between December through February to share out all the knowledge from the top scores and the approaches folks were taking. That way we’ll re-baseline the community up to whatever the state of the art is and then run the contest again next year. We’ll keep doing that on a yearly basis until we get 85%.",
+      "zh": "因为我们预计这事要持续好几年，所以我们希望它是一个互动式的游戏。计划是这样：十一月底把 10 万美元的进步奖发出去。然后利用十二月到二月这段空档期，把高分方案背后的知识和大家采用的思路全部分享出来。这样就能把整个社区的基线重新抬到当时的最高水平，明年再办一轮比赛。我们会一年一年这么办下去，直到有人达到 85%。"
+    },
+    {
+      "en": "### (01:10:33) – Resisting benchmark saturation",
+      "zh": "### (01:10:33) – 抵抗基准测试的饱和"
+    },
+    {
+      "en": "Dwarkesh Patel 01:10:33",
+      "zh": "Dwarkesh Patel 01:10:33"
+    },
+    {
+      "en": "I&#x27;ll give people some context on why I think this prize is very interesting. I was having conversations with my friends who are very much believers in models as they exist today. First of all, it was intriguing to me that they didn&#x27;t know about ARC. These are experienced ML researchers.",
+      "zh": "我来给大家补充一点背景，说明为什么我觉得这个奖很有意思。我跟几个朋友聊过，他们非常相信今天这些模型的能力。首先让我觉得意外的是，他们居然不知道 ARC。这些人可都是经验丰富的机器学习研究者。"
+    },
+    {
+      "en": "This happened a couple nights ago. We went to dinner and I showed them an example problem. They said, \"of course, an LLM would be able to solve something like this.\" We took a screenshot of it. We just put it into our ChatGPT app. It didn’t get the pattern.",
+      "zh": "这事就发生在几天前的晚上。我们去吃饭，我给他们看了一道例题。他们说：“这种题 LLM 当然能解。”我们截了个图，直接丢进手机上的 ChatGPT。它没看出规律。"
+    },
+    {
+      "en": "So it&#x27;s very interesting. It is a notable fact. I was playing devil&#x27;s advocate against you on these kinds of questions but this is a very intriguing fact. This prize is extremely interesting because we&#x27;re going to learn something fascinating one way or another.",
+      "zh": "所以这很有意思。这是个值得注意的事实。在这类问题上我本来是站在反方跟你唱反调的，但这个事实确实很耐人寻味。这个奖极其有意思，因为无论如何，我们都会学到一些 fascinating 的东西。"
+    },
+    {
+      "en": "With regards to the 85%, separate from this prize, I&#x27;d be very curious if somebody could replicate that result. Obviously in psychology and other kinds of fields, which this result seems to be analogous to, when you run tests on some small sample of people they&#x27;re often hard to replicate.",
+      "zh": "关于那个 85%，抛开这个奖不谈，我很想知道有没有人能复现那个结果。显然，在心理学以及其他一些领域——这个结果看起来跟那些领域的测试类似——当你在一小群人的样本上做测试时，结果往往很难复现。"
+    },
+    {
+      "en": "I&#x27;d be very curious to know, if you try to replicate this, how does the average human perform on ARC? I’m also curious about the difficulty of how long it will take to crack this benchmark. It&#x27;s very interesting thinking of the other benchmarks that are now fully saturated, like MMLU and MATH. Dan Hendrycks and Collin Burns who did MMLU and MATH, they were grad students or college students when they made it.",
+      "zh": "我很想知道，如果真去复现一遍，普通人在 ARC 上的平均表现到底如何？我也好奇攻克这个基准的难度，以及要花多长时间。想想那些如今已经被完全刷爆的基准，比如 MMLU 和 MATH，就很有意思。做出 MMLU 和 MATH 的 Dan Hendrycks 和 Collin Burns，当时还是研究生或者本科生。"
+    },
+    {
+      "en": "The goal when they made it just a couple of years ago was that it would be a test of AGI. Of course they got totally saturated. I know you&#x27;ll argue that these are tests of memorization. But there’s been a pattern we’ve seen. In fact, Epoch AI has a very interesting graph where you see this almost exponential curve. It gets 5%, 10%, 30%, 40% as you increase the compute across models, and then it just shoots up.",
+      "zh": "就在几年前他们做这些基准的时候，目标是让它成为对 AGI 的测试。当然，后来它们被彻底刷爆了。我知道你会说这些测的是记忆。但我们确实看到了一个反复出现的模式。事实上，Epoch AI 有一张很有意思的图，你能看到一条近乎指数型的曲线：随着模型算力增加，分数先是 5%、10%、30%、40%，然后就一下子冲上去了。"
+    },
+    {
+      "en": "In the GPT-4 technical report, they had this interesting graph of the HumanEval problem set, which was 22 coding problems. They had to graph it on the mean log pass curve. Early on in training, or even with smaller models, they can have the right idea of how to solve this problem.",
+      "zh": "在 GPT-4 的技术报告里，有一张关于 HumanEval 题集的有意思的图，那是 22 道编程题。他们不得不把结果画在平均对数通过率（mean log pass）曲线上。在训练早期，甚至用更小的模型，它们其实已经能想到正确的解题思路。"
+    },
+    {
+      "en": "It takes a lot of reliability to make sure they stay on track to solve the whole problem. You really want to upweight the signal where they get it right at least some of the time, maybe 1/100 or 1/1000. They go from 1/1000 to 1/100 and 1/10 and then they just totally saturate it.",
+      "zh": "难的是可靠性——要保证它一路不跑偏，把整道题完整解出来。所以你真正想做的是给“至少偶尔能做对”的信号加权，哪怕只有百分之一或者千分之一。它们从千分之一到百分之一，再到十分之一，然后就彻底把这道题刷满了。"
+    },
+    {
+      "en": "Here’s the question this is all leading up to. Why won&#x27;t the same thing happen with ARC? People had to try really hard with bigger models. Now they figured out these techniques like the ones Jack Cole has figured out that can get 35% with only a 240 million parameter language model.",
+      "zh": "铺垫了这么多，我想问的问题是：为什么同样的事情不会发生在 ARC 上？以前人们得靠更大的模型苦苦尝试。现在他们已经摸索出一些技巧，比如 Jack Cole 搞出来的那套，只用一个 2.4 亿参数的语言模型就能拿到 35%。"
+    },
+    {
+      "en": "Shouldn&#x27;t we see the same pattern we saw across all these other benchmarks? You just eke out and then once you get the general idea, you just go all the way to a hundred?",
+      "zh": "难道我们不该看到跟其他所有基准一样的模式吗？先一点点抠出成绩，一旦摸到了大致的门道，就一路冲到一百分？"
+    },
+    {
+      "en": "François Chollet 01:13:27",
+      "zh": "François Chollet 01:13:27"
+    },
+    {
+      "en": "That&#x27;s an empirical question. We&#x27;ll see in practice what happens. What Jack Cole is doing is actually very unique. It&#x27;s not just pre-training an LLM and then prompting it. He&#x27;s actually trying to do active inference.",
+      "zh": "这是个实证问题。实践中会发生什么，我们拭目以待。Jack Cole 做的事情其实非常独特。他不只是预训练一个 LLM 然后给它写提示词。他实际上是在尝试做主动推理（active inference）。"
+    },
+    {
+      "en": "Mike Knoop 01:13:40",
+      "zh": "Mike Knoop 01:13:40"
+    },
+    {
+      "en": "He&#x27;s doing test-time, right? He&#x27;s doing test-time fine-tuning.",
+      "zh": "他是在测试时做，对吧？他做的是测试时微调（test-time fine-tuning）。"
+    },
+    {
+      "en": "François Chollet 01:13:42",
+      "zh": "François Chollet 01:13:42"
+    },
+    {
+      "en": "Exactly, he’s doing test-time fine-tuning. This is actually trying to lift one of the key limitations of LLMs. At inference time, they cannot learn anything new. They cannot adapt on the fly to what they&#x27;re seeing. He&#x27;s actually trying to learn.",
+      "zh": "没错，他做的是测试时微调。这实际上是在试图突破 LLM 的一个关键限制：在推理阶段，它们学不到任何新东西，无法针对眼前看到的情况即时调整。而他是在真的尝试学习。"
+    },
+    {
+      "en": "What he&#x27;s doing is effectively a form of program synthesis. LLMs contain a lot of useful building blocks, programming building blocks. By fine-tuning it on the task at test time, you are trying to assemble these building blocks into the right pattern that matches the task. This is exactly what program synthesis is about.",
+      "zh": "他做的事情，本质上是一种程序合成（program synthesis）。LLM 里包含了大量有用的构件，编程意义上的构件。通过在测试时用具体任务对它做微调，你是在试着把这些构件组装成与任务匹配的正确模式。这正是程序合成要做的事。"
+    },
+    {
+      "en": "I would contrast this approach with discrete program search. In discrete program search, you&#x27;re trying to assemble a program from a set of primitives. You have very few primitives. For instance, people working on discrete program search on ARC tend to work with DSLs that have 100 to 200 primitive programs. It’s a very small DSL but they&#x27;re trying to combine these primitives into very complex programs. There&#x27;s a very deep depth of search.",
+      "zh": "我会把这种做法和离散程序搜索（discrete program search）对照来看。在离散程序搜索里，你是要从一组原语出发拼装出一个程序。你手上的原语非常少。比如说，在 ARC 上做离散程序搜索的人，通常用的 DSL 只有 100 到 200 个原语程序。这是个非常小的 DSL，但他们试图把这些原语组合成极其复杂的程序。搜索的深度非常大。"
+    },
+    {
+      "en": "On the other hand, is what Jack Cole is doing with LLMs. He&#x27;s got this vector program database DSL of millions of building blocks in the LLM. They’re mined by pre-training the LLM, not just on a ton of programming problems, but also on millions of generated ARC-like tasks. You have an extraordinarily large DSL and the fine-tuning is very shallow recombination of these primitives.",
+      "zh": "另一边则是 Jack Cole 用 LLM 做的事。他拥有的是一个由 LLM 中数百万个构件组成的向量化程序数据库式 DSL。这些构件是通过预训练挖掘出来的——不只是喂了大量编程题，还喂了数百万个生成的类 ARC 任务。于是你有了一个规模极其庞大的 DSL，而微调只是对这些原语做非常浅层的重组。"
+    },
+    {
+      "en": "Discrete program search is very deep recombination with a very small set of primitive programs. The LLM approach is the same but on the complete opposite end of that spectrum. You scale up the memorization by a massive factor and you&#x27;re doing very shallow search. They are the same thing, just different ends of the spectrum.",
+      "zh": "离散程序搜索是用一小组非常小的原语程序做很深的重组。LLM 的路子本质上是同一件事，只不过处在这个光谱完全相反的另一端：你把记忆的规模放大到极其夸张的量级，然后只做非常浅的搜索。两者是同一回事，只是站在光谱的两头。"
+    },
+    {
+      "en": "I think where you&#x27;re going to get the most value for your compute cycles is somewhere in between. You want to leverage memorization to build up a richer, more useful bank of primitive programs. You don&#x27;t want them to be hard-coded like what we saw for the typical RTS. You want them to be learned from examples. You also want to do some degree of deep search. As long as you&#x27;re only doing very shallow search, you are limited to local generalization. If you want to generalize further and more broadly, depth of search is going to be critical.",
+      "zh": "我觉得，要让算力花得最值，落点应该在中间某处。你要利用记忆去积累一个更丰富、更好用的原语程序库。你不希望它们像典型的 RTS 那样被硬编码进去，而希望它们是从样例中学出来的。同时你也想做一定程度的深度搜索。只要你停留在非常浅的搜索上，你就只能做到局部泛化。如果你想泛化得更远、更广，搜索的深度就是关键。"
+    },
+    {
+      "en": "Dwarkesh Patel 01:16:26",
+      "zh": "Dwarkesh Patel 01:16:26"
+    },
+    {
+      "en": "I might argue that the reason that he had to rely so heavily on the synthetic data was because he used a 240 million parameter model. The Kaggle competition at the time required him to use a P100 GPU which has like a tenth or something of the flops of an H100.",
+      "zh": "我倒想说，他之所以那么依赖合成数据，是因为他用的是一个 2.4 亿参数的模型。当时那场 Kaggle 比赛要求他必须用 P100 GPU，而 P100 的浮点算力大概只有 H100 的十分之一左右。"
+    },
+    {
+      "en": "For context for the listeners, the frontier models today are literally a thousand times bigger than that. For your competition, submissions can&#x27;t make any API calls, can&#x27;t go online, and have to run on NVIDIA Tesla P100. It&#x27;s significantly less powerful.",
+      "zh": "给听众补充个背景：今天的前沿模型，规模 literally 是那个的一千倍。而在你们这个比赛里，提交的方案不能调用任何 API，不能联网，还必须跑在 NVIDIA Tesla P100 上。这算力弱得多。"
+    },
+    {
+      "en": "Mike Knoop 01:17:20",
+      "zh": "Mike Knoop 01:17:20"
+    },
+    {
+      "en": "There&#x27;s basically a 12 hour runtime limit. There&#x27;s a forcing function of efficiency in the eval.",
+      "zh": "基本上有个 12 小时的运行时长上限。评测里内置了一个逼你讲效率的约束机制。"
+    },
+    {
+      "en": "François Chollet 01:17:24",
+      "zh": "François Chollet 01:17:24"
+    },
+    {
+      "en": "But here&#x27;s the thing, you only have 100 test tasks. The amount of computing available for each task is actually quite a bit, especially if you contrast that with the simplicity of each task.",
+      "zh": "但问题在于，你只有 100 道测试任务。分到每道任务上的算力其实相当可观，尤其是跟每道任务的简单程度对比来看。"
+    },
+    {
+      "en": "Dwarkesh Patel 01:17:35",
+      "zh": "Dwarkesh Patel 01:17:35"
+    },
+    {
+      "en": "Basically, it would be 7 minutes per task. People who have tried to do these estimates of how many flops does a human brain have. You can take them with a grain of salt but as a sort of anchor, it&#x27;s basically the amount of flops an H100 has.",
+      "zh": "算下来差不多是每道题 7 分钟。有人估算过人脑有多少 flops，这类估算姑且听之，但作为一个参照锚点，它大致就是一块 H100 的浮点算力。"
+    },
+    {
+      "en": "Maybe you would argue that a human brain can solve this question in faster than 7.2 minutes. Even with a tenth of the compute, you should be able to do it in seven minutes. Obviously we have less than petabytes of fast access memory in the brain and these 29 GB or whatever in the H100.",
+      "zh": "也许你会说，人脑解这道题用不了 7.2 分钟。那即便只有十分之一的算力，你也应该能在七分钟内做完。当然，我们大脑里的高速访问内存显然不到 PB 级，而 H100 有 29 GB 之类的显存。"
+    },
+    {
+      "en": "### (01:18:08) – ARC scores on frontier vs open source models",
+      "zh": "### (01:18:08) – 前沿模型与开源模型的 ARC 成绩"
+    },
+    {
+      "en": "Dwarkesh Patel 01:18:08",
+      "zh": "Dwarkesh Patel 01:18:08"
+    },
+    {
+      "en": "The broader point is that I wish there were a way to also test this prize with some sort of scaffolding on the biggest models, as a way to test whether scaling is the path to solving ARC.",
+      "zh": "更宏观的一点是，我希望有办法在最大的那些模型上加某种脚手架来测这个奖，以此检验 scaling 是不是通往解决 ARC 的路。"
+    },
+    {
+      "en": "François Chollet 01:18:26",
+      "zh": "François Chollet 01:18:26"
+    },
+    {
+      "en": "Absolutely. In the context of the competition, we want to see how much progress we can do with limited resources. But you&#x27;re entirely right that it&#x27;s a super interesting open question, what could the biggest model out there actually do on ARC?",
+      "zh": "完全同意。就比赛本身而言，我们想看的是在有限资源下能推进到什么程度。但你说得完全对，这是个特别有意思的开放问题：当下最大的模型在 ARC 上究竟能做到什么？"
+    },
+    {
+      "en": "We actually also want to make available a private, one-off track where you can submit to us a VM. You can put on it any model you want. You can take one of the largest open source models out there, fine-tune it, do whatever you want, and just give us an image. Then we run it on the H100 for 24 hours or something. You see what you get.",
+      "zh": "我们其实也想开一条私有的、一次性的赛道：你可以给我们提交一个虚拟机镜像，上面装什么模型都行。你可以拿现在最大的某个开源模型，微调它，随便怎么折腾，然后把镜像交给我们。我们在 H100 上跑个 24 小时之类的，看看结果如何。"
+    },
+    {
+      "en": "Mike Knoop 01:19:03",
+      "zh": "Mike Knoop 01:19:03"
+    },
+    {
+      "en": "It&#x27;s worth pointing out that there&#x27;s two different test sets. There is a public test set that&#x27;s in the public GitHub repository that anyone can use to train. You can put in an open API call, whatever you&#x27;d like to do. Then there&#x27;s the private test set, which is the hundred that is actually measuring the state of the art.",
+      "zh": "值得指出的是，这里有两套不同的测试集。一套是公开测试集，放在公开的 GitHub 仓库里，任何人都可以拿去训练，你可以接开放的 API 调用，想怎么弄都行。另一套是私有测试集，就是那 100 道题，真正用来衡量当前最高水平的。"
+    },
+    {
+      "en": "It is pretty open-ended and interesting to have folks at least attempt to use the public test set and go try it. Now there is an asterisk on any score that&#x27;s reported on against the public test set because it is public. It could have leaked into the training data somewhere.",
+      "zh": "让大家至少试着用公开测试集去跑一跑，这件事本身挺开放、也挺有意思。不过任何基于公开测试集报出来的分数都得打个星号，因为它是公开的，有可能已经以某种方式泄漏进了训练数据。"
+    },
+    {
+      "en": "François Chollet 01:19:32",
+      "zh": "François Chollet 01:19:32"
+    },
+    {
+      "en": "This is actually what people are already doing. You can already try to prompt one of the best models, like the latest Gemini or the latest GPT-4, with tasks from the public evaluation set. Again, the problem is that these tasks are available as JSON files on GitHub. These models are also trained on GitHub. So they&#x27;re actually trained on these tasks.",
+      "zh": "这其实就是大家已经在做的事。你现在就可以拿公开评测集里的任务去 prompt 最好的模型之一，比如最新的 Gemini 或最新的 GPT-4。但问题还是那个：这些任务以 JSON 文件的形式挂在 GitHub 上，而这些模型也是拿 GitHub 训练的。所以它们实际上就是在这些任务上训练过的。"
+    },
+    {
+      "en": "That kind of creates uncertainty. If they can actually solve some of the tasks, is that because they memorized the answer or not? Maybe you would be better off trying to create your own private, ARC-like very novel test set. Don&#x27;t make the tasks difficult. Don&#x27;t make them complex. Make them very obvious for humans, but make sure to make them original as much as possible. Make them unique, different, and see how well your GPT-4 or GPT-5 does on them.",
+      "zh": "这就带来了不确定性。如果它们真能解出其中一些任务，那是因为记住了答案，还是别的？也许更好的做法是自己造一套私有的、类 ARC 的、非常新颖的测试集。别把题目做得难，别做得复杂，要让人一眼就能看明白，但务必尽可能原创。让它们独特、与众不同，然后看看你的 GPT-4 或 GPT-5 在上面表现如何。"
+    },
+    {
+      "en": "Dwarkesh Patel 01:20:25",
+      "zh": "Dwarkesh Patel 01:20:25"
+    },
+    {
+      "en": "There have been tests on whether these models are being overtrained on these benchmarks.",
+      "zh": "已经有人测过这些模型是不是在这些 benchmark 上过度训练了。"
+    },
+    {
+      "en": "Scale recently did this with GSM8K. They basically replicated the benchmark, but with different questions. Some of the models actually were extremely overfit on the benchmark, like Mistral and so forth. Frontier models like Claude and GPT actually did as well on their novel benchmark as they did on the specific questions that were in the existing public benchmark.",
+      "zh": "Scale 最近就用 GSM8K 做了这件事。他们 basically 复刻了这个 benchmark，但换了题目。有些模型确实在原 benchmark 上严重过拟合，比如 Mistral 之类。而 Claude、GPT 这样的前沿模型，在新造的 benchmark 上的表现，跟它们在原有公开 benchmark 那些具体题目上的表现一样好。"
+    },
+    {
+      "en": "I would be relatively optimistic about them just training on the JSON. I was joking with Mike that you should allow API access but keep an even more private validation set of these ARC questions. So you allow API access and people can play with GPT-4 scaffolding to enter into this contest. Maybe later on you run the validation set on the API. If it performs worse than the test set that you originally allowed the API to access, that means that OpenAI is training on your API calls. You go public with this and show them like, \"oh my god, they&#x27;ve leaked your data.\"",
+      "zh": "对于\"只是在 JSON 上训练过\"这件事，我相对乐观。我跟 Mike 开玩笑说，你们应该允许 API 访问，但同时留一套更加私密的 ARC 题目验证集。这样你开放 API，大家可以拿 GPT-4 加脚手架来参赛。之后你再拿这套验证集去跑 API，如果表现比你原先允许 API 访问的那套测试集更差，那就说明 OpenAI 在拿你的 API 调用做训练。你就可以把这事公开出来，告诉他们：\"天哪，他们把你的数据泄漏进去了。\""
+    },
+    {
+      "en": "Mike Knoop 01:21:31",
+      "zh": "Mike Knoop 01:21:31"
+    },
+    {
+      "en": "We do want to evolve the ARC dataset. That is a goal that we want to do. François mentioned that it&#x27;s not perfect.",
+      "zh": "我们确实想让 ARC 数据集继续演进，这是我们想达成的目标。François 也提到它并不完美。"
+    },
+    {
+      "en": "François Chollet 01:21:38",
+      "zh": "François Chollet 01:21:38"
+    },
+    {
+      "en": "Yeah, ARC is not a perfect benchmark. I made it over four years ago, almost five now. This was in a time before LLMs. We’ve actually learned a lot since about what potential flaws there might be. There is some redundancy in the set of tasks, which is of course against the goals of the benchmark. Every task is supposed to be unique in practice. That&#x27;s not quite true. Every task is also supposed to be very novel, but in practice, they might not be. They might be structurally similar to something that you might find online somewhere.",
+      "zh": "是的，ARC 不是个完美的 benchmark。我是四年多前做的，快五年了，那时候还没有 LLM。这些年我们对它可能存在哪些缺陷学到了不少。任务集合里存在一定的冗余，这当然违背了 benchmark 的初衷——每道题在实践中都应该是独一无二的，但事实并非完全如此。每道题也都应该非常新颖，但实际上未必，它们可能在结构上跟你在网上某处能找到的东西相似。"
+    },
+    {
+      "en": "So we want to keep iterating and release an ARC 2.0 version later this year. When we do that, we&#x27;re going to want to make the old private test set available. Maybe we won&#x27;t be releasing it publicly, but what we could do is just create a test server where you can query, get a task, and submit a solution. Of course you can use whatever frontier model you want there.",
+      "zh": "所以我们想持续迭代，今年晚些时候发布 ARC 2.0。到时候我们会把旧的私有测试集开放出来。也许不会公开发布，但我们可以搭一个测试服务器，你可以在上面查询、领取一道任务、提交解答。当然，在那上面你想用什么前沿模型都行。"
+    },
+    {
+      "en": "Because you actually have to query this API, you&#x27;re making sure that no one is going to accidentally train on this data. It&#x27;s unlike the current public ARC data, which is literally on GitHub. There&#x27;s actually no question about whether the models are trained on it. They are because they train on GitHub.",
+      "zh": "因为你必须通过这个 API 来查询，就确保了不会有人不小心拿这些数据去训练。这跟现在的公开 ARC 数据不一样——那些数据就明晃晃地挂在 GitHub 上。模型有没有在上面训练过根本不用问，肯定训过，因为它们就是拿 GitHub 训练的。"
+    },
+    {
+      "en": "By gating access to requiring this API, we would avoid this issue. For people who want to try whatever technique they have in mind, using whatever resources they want, that would be a way for them to get an answer.",
+      "zh": "把访问门槛设成必须走这个 API，就能避开这个问题。对于那些想用自己构想的任何技术、动用任何资源来试一试的人，这就是一条能拿到答案的途径。"
+    },
+    {
+      "en": "Dwarkesh Patel 01:23:11",
+      "zh": "Dwarkesh Patel 01:23:11"
+    },
+    {
+      "en": "I wonder what might happen. I&#x27;m not sure. One answer is that they come up with a whole new algorithm for AI with some explicit program synthesis. Now we&#x27;re on a new track. Another is that they did something hacky with the existing models in a way that actually is valid, which reveals that maybe intelligence is more of getting things to the right part of the distribution. Then it can reason.",
+      "zh": "我很好奇会发生什么，我也说不准。一种可能是，他们搞出了一套全新的 AI 算法，带有某种显式的程序合成，那我们就进入了一条新路线。另一种可能是，他们在现有模型上做了某种取巧的处理，而且这处理确实站得住脚——那就说明，智能或许更多在于把问题送到分布中正确的位置上，然后它就能推理了。"
+    },
+    {
+      "en": "In that world, that will be interesting. Maybe that&#x27;ll indicate that you had to do something hacky with current models. As they get better you won&#x27;t have to do something hacky. I&#x27;m also going to be very curious to see if these multimodal models will natively perform much better at ARC-like tests.",
+      "zh": "在那个世界里，事情会很有意思。也许那意味着你眼下必须在现有模型上做点取巧的操作，而随着模型变强，你就不必再取巧了。我也非常好奇，这些多模态模型会不会天生就在类 ARC 的测试上表现好得多。"
+    },
+    {
+      "en": "Mike Knoop 01:23:51",
+      "zh": "Mike Knoop 01:23:51"
+    },
+    {
+      "en": "If ARC survives three months from here, we&#x27;ll up the prize. We&#x27;re about to make a really important moment of contact with reality by blowing up the prize, putting a much bigger prize pool against it. We&#x27;re going to learn really quickly if there&#x27;s a lot of low-hanging fruit ideas.",
+      "zh": "如果三个月后 ARC 还没被攻克，我们就加码奖金。我们即将迎来一个与现实真正碰撞的重要时刻：把奖金池大幅提高。这样我们很快就能知道，是不是还有一大堆唾手可得的点子。"
+    },
+    {
+      "en": "Again, I think new ideas are needed. Anyone listening might have the idea in their head. I&#x27;d encourage everyone to give it a try. As time goes on, that adds strength to the argument that we&#x27;ve stalled out in progress and that new ideas are necessary to beat ARC.",
+      "zh": "我还是那句话，我们需要新的想法。正在听的各位，说不定脑子里就有这样的想法。我鼓励每个人都来试一试。随着时间推移，如果一直没有进展，那就越来越说明我们在 ARC 上确实卡住了，必须要有新思路才能攻克它。"
+    },
+    {
+      "en": "François Chollet 01:24:19",
+      "zh": "François Chollet 01:24:19"
+    },
+    {
+      "en": "Yeah, that&#x27;s the point of having a money prize. You attract more people and you get them to try to solve it. If there&#x27;s an easy way to hack the benchmark, that reveals that the benchmark is flawed. You’re going to know about it. In fact, that was the point of the original Kaggle competition for ARC back in 2020. I was running this competition because I had released this dataset and I wanted to know if it was hackable, if you could cheat.",
+      "zh": "对，这就是设奖金的意义所在。你能吸引更多人，让他们来尝试解决这个问题。如果存在某种轻松钻空子的办法能刷高分数，那恰恰说明这个基准测试有缺陷——而你会因此发现这一点。事实上，2020 年最早那场 ARC 的 Kaggle 竞赛，目的正是如此。我当时办这场比赛，是因为我刚发布了这个数据集，我想知道它能不能被钻空子，能不能作弊。"
+    },
+    {
+      "en": "There was a small money prize at the time. It was like $20K. This was right around the same time as GPT-3 was released. People of course tried GPT-3 on the public data. It scored zero. What the first contest taught us is that there is no obvious shortcut. Now there&#x27;s more money. There&#x27;s going to be more people looking into it. We&#x27;re going to find out. We&#x27;re going to see if the benchmark is going to survive.",
+      "zh": "当时的奖金不多，大概两万美元。那差不多正好是 GPT-3 发布的时候。大家当然都拿 GPT-3 在公开数据上试了一遍，得分是零。第一届比赛告诉我们的是：没有显而易见的捷径。现在奖金更多了，会有更多人来研究它。我们会弄清楚的，我们会看到这个基准测试到底扛不扛得住。"
+    },
+    {
+      "en": "Let’s say we end up with a solution that is not like trying to brute force the space of possible ARC tasks. It’s just trained on core knowledge. I don&#x27;t think it&#x27;s necessarily going to be in and of itself AGI, but it&#x27;s probably going to be a huge milestone on the way to AGI. What it represents is the ability to synthesize a problem-solving program from just two or three examples. That alone is a new way to program.",
+      "zh": "假设我们最后得到的解法，不是靠暴力穷举所有可能的 ARC 任务空间，而是只在核心知识（core knowledge）上训练出来的。我不认为它本身就一定是 AGI，但它很可能是通往 AGI 路上的一个巨大里程碑。它所代表的能力是：仅凭两三个示例，就能合成出一个解决问题的程序。光是这一点，就是一种全新的编程方式。"
+    },
+    {
+      "en": "It&#x27;s an entirely new paradigm for software development. You can start programming potentially quite complex programs that will generalize very well. Instead of programming them by coming up with the shape of the program in your mind and then typing it up, you&#x27;re actually just showing the computer what output you want. You let the computer figure it out. That&#x27;s what is extremely powerful.",
+      "zh": "这是一种全新的软件开发范式。你可以着手编写可能相当复杂、同时泛化能力又很强的程序。你不再是在脑子里构思出程序的形状、然后把它敲出来，而是直接给计算机演示你想要的输出，让计算机自己去琢磨怎么实现。这才是极其强大的地方。"
+    },
+    {
+      "en": "### (01:26:19) – Possible solutions to ARC Prize",
+      "zh": "### (01:26:19) – ARC Prize 的可能解法"
+    },
+    {
+      "en": "Dwarkesh Patel 01:26:19",
+      "zh": "Dwarkesh Patel 01:26:19"
+    },
+    {
+      "en": "I want to riff a little bit on what kinds of solutions might be possible here, and which you would consider defeating the purpose of ARC vs. which are valid.",
+      "zh": "我想稍微发散一下，聊聊这里可能存在哪些类型的解法，以及在你看来，哪些算是违背了 ARC 的初衷，哪些是正当有效的。"
+    },
+    {
+      "en": "Here&#x27;s one I&#x27;ll mention. My friends Ryan and Buck stayed up last night because I told them about this. They were like, \"oh, of course LLMs can solve this.\"",
+      "zh": "我先说一个。我的朋友 Ryan 和 Buck 昨晚熬夜没睡，就是因为我跟他们讲了这件事。他们的反应是：\"哦，LLM 当然能解决这个。\""
+    },
+    {
+      "en": "Mike Knoop 01:26:37",
+      "zh": "Mike Knoop 01:26:37"
+    },
+    {
+      "en": "Good. Thank you for spreading the word.",
+      "zh": "太好了，谢谢你帮忙宣传。"
+    },
+    {
+      "en": "Dwarkesh Patel 01:26:39",
+      "zh": "Dwarkesh Patel 01:26:39"
+    },
+    {
+      "en": "They were trying to prompt Claude Opus on this and they say they got 25% on the public ARC test. What they did was have other examples of some of the ARC tests and in context explain the reasoning of why you went from one output to another output and now you have the current problem. I think there was also expressing the JSON in a way that is more amenable to the tokenizer.",
+      "zh": "他们试着用 Claude Opus 来做题，说是在公开的 ARC 测试集上拿到了 25%。他们的做法是：在上下文里放入另外一些 ARC 题目的例子，并解释清楚从一个输出到另一个输出背后的推理过程，然后再给出当前这道题。我记得他们还把 JSON 换了一种表达方式，让它更适合 tokenizer 处理。"
+    },
+    {
+      "en": "Another thing was using the code interpreter. Do you think the code interpreter, which keeps getting better as these models get smarter, is just the program synthesis right there? What they were able to do was get the actual output of the cells, that JSON output, through the code interpreter, like “write the Python program that gets the right output here.”",
+      "zh": "另一招是用代码解释器（code interpreter）。你觉得代码解释器——随着模型越来越聪明，它也在不断变强——是不是就是你说的程序合成？他们能做到的是，通过代码解释器真正跑出单元格里的输出，也就是那个 JSON 输出，相当于告诉模型\"写一段 Python 程序，让它在这里得出正确的输出\"。"
+    },
+    {
+      "en": "Do you think that the program synthesis kind of research you&#x27;re talking about will just look like using the code interpreter in large language models?",
+      "zh": "你觉得你所说的那类程序合成研究，最终会不会就长成\"在大语言模型里用代码解释器\"这个样子？"
+    },
+    {
+      "en": "François Chollet 01:27:36",
+      "zh": "François Chollet 01:27:36"
+    },
+    {
+      "en": "I think whatever solution we see that will score well is probably going to need to leverage some aspects from deep learning models and LLMs in particular. We&#x27;ve shown already that LLMs can do quite well. That&#x27;s basically the Jack Cole approach.",
+      "zh": "我认为，任何能拿到高分的解法，恐怕都得借助深度学习模型的某些能力，尤其是 LLM。我们已经证明 LLM 可以做得相当不错，这基本上就是 Jack Cole 的路子。"
+    },
+    {
+      "en": "We&#x27;ve also shown that pure discrete program search from a small DSL does very well. Before Jack Cole, this was the state of the art. In fact, it&#x27;s still extremely close to the state of the art and there&#x27;s no deep learning involved at all in these models.",
+      "zh": "我们也证明了，基于一个小型 DSL 做纯离散的程序搜索，效果同样很好。在 Jack Cole 之前，这就是当时的最高水平。事实上，它到现在依然非常接近最高水平，而这些方法里完全不涉及深度学习。"
+    },
+    {
+      "en": "We have two approaches that have basically no overlap, that are doing quite well. They&#x27;re very much at two opposite ends of one spectrum. On one end, you have these extremely large banks of millions of vector programs, but very shallow recombination, simplistic recombination. On the other end, you have very simplistic DSLs, 100-200 primitives, but very deep, very sophisticated program search.",
+      "zh": "所以我们手上有两条几乎没有交集、但都表现不错的路线。它们几乎处在同一个光谱的两个极端。一端是极其庞大的程序库，里面存着数以百万计的向量程序，但重组方式非常浅、非常简单；另一端是非常简单的 DSL，只有一两百个原语，但程序搜索做得非常深、非常精巧。"
+    },
+    {
+      "en": "The solution is going to be somewhere in between. The people who are going to be winning the ARC competition and making the most progress towards near-term AGI are going to be those that manage to merge the deep learning paradigm and the discrete program search paradigm into one elegant way.",
+      "zh": "真正的解法会落在两者之间的某个位置。那些能赢得 ARC 竞赛、在近期 AGI 方向上取得最大进展的人，一定是能把深度学习范式和离散程序搜索范式优雅地融为一体的那批人。"
+    },
+    {
+      "en": "You asked what would be legitimate and what would be cheating. If you want to add a code interpreter to the system, I think that&#x27;s great. That&#x27;s legitimate. The part that would be cheating is trying to anticipate what might be in the test, like brute force the space of possible tasks and train a memorization system on that. You rely on the fact that you&#x27;re generating so many tasks, millions and millions. Inevitably there&#x27;s going to be some overlap between what you&#x27;re generating and what&#x27;s in the test set.",
+      "zh": "你问什么算正当、什么算作弊。如果你想给系统加一个代码解释器，我觉得很好，这是正当的。算作弊的部分是去预判测试集里可能出现什么，比如暴力穷举所有可能的任务空间，然后在这上面训练一个记忆系统。你赌的就是自己生成的任务足够多——几百万、上千万个——那么你生成的东西和测试集里的内容之间，不可避免地会有重叠。"
+    },
+    {
+      "en": "That&#x27;s defeating the purpose of the benchmark because then you can just solve it with that and you need to adapt just by fetching a memorized solution. Hopefully ARC will resist that, but no benchmark is perfect. Maybe there&#x27;s a way to hack it. We&#x27;re going to get an answer very soon.",
+      "zh": "这就违背了这个基准测试的初衷，因为这样一来你只要靠调取一个记住的答案就能解题，所谓的适应不过是把 memorized solution 检索出来而已。希望 ARC 能扛住这一招，但没有哪个基准测试是完美的，也许真有办法钻它的空子。我们很快就会得到答案。"
+    },
+    {
+      "en": "Dwarkesh Patel 01:29:41",
+      "zh": "Dwarkesh Patel 01:29:41"
+    },
+    {
+      "en": "Although some amount of fine tuning is valid because they have to use open source language models to compete here and they’re natively language. They’d need to be able to think in the ARC-type way.",
+      "zh": "不过一定程度的微调应该是允许的，因为参赛者必须用开源语言模型，而这些模型天生是面向语言的。它们得学会用 ARC 那种方式来思考。"
+    },
+    {
+      "en": "François Chollet 01:29:58",
+      "zh": "François Chollet 01:29:58"
+    },
+    {
+      "en": "Yes. You want to input core knowledge, ARC-like core knowledge, into the model but surely you don&#x27;t need tens of millions of tasks to do this. Core knowledge is extremely basic.",
+      "zh": "是的。你想把核心知识、类似 ARC 所涉及的那种核心知识灌进模型里，但你显然不需要几千万个任务才能做到这一点。核心知识是极其基础的东西。"
+    },
+    {
+      "en": "Dwarkesh Patel 01:30:08",
+      "zh": "Dwarkesh Patel 01:30:08"
+    },
+    {
+      "en": "If you look at some of these ARC-type questions, I actually do think they rely a little bit on things I have seen throughout my life. For example, something bounces off a wall and comes back and you see that pattern. I&#x27;ve played arcade games and I&#x27;ve seen Pong or something.",
+      "zh": "如果你看看这些 ARC 类型的题目，我倒真觉得它们有点依赖我这辈子见过的一些东西。比如某个物体撞到墙上弹回来，你看到这种模式——我玩过街机游戏，见过 Pong 之类的东西。"
+    },
+    {
+      "en": "For example, you see the Flynn effect and people&#x27;s intelligence, as measured on Raven&#x27;s progressive matrices, increasing on these kinds of questions. It&#x27;s probably a similar story where since childhood now, we actually see these sorts of patterns in TV and whatever, these spatial patterns.",
+      "zh": "再比如弗林效应（Flynn effect）：用瑞文渐进矩阵（Raven's progressive matrices）测出来的人类智力，在这类题目上的得分一直在提高。原因可能也类似——从小到大，我们在电视之类的东西里其实经常看到这类空间模式。"
+    },
+    {
+      "en": "So I don&#x27;t think this is core knowledge. This is actually also part of the “fine-tuning” that humans have as they grow up, seeing different kinds of spatial patterns and trying to pattern match to them.",
+      "zh": "所以我不认为这属于核心知识。这其实也是人类成长过程中所受\"微调\"的一部分：见到各种各样的空间模式，然后试着去做模式匹配。"
+    },
+    {
+      "en": "François Chollet 01:30:54",
+      "zh": "François Chollet 01:30:54"
+    },
+    {
+      "en": "I would definitely file that under core knowledge. Core knowledge includes basic physics, for instance bouncing or trajectories. That would be included.",
+      "zh": "我肯定把这个归到核心知识里。核心知识包含基础物理，比如反弹或者运动轨迹，这些都算在内。"
+    },
+    {
+      "en": "But yeah, you&#x27;re entirely right. The reason why, as a human, you&#x27;re able to quickly figure out the solution is because you have this set of building blocks, this set of patterns, in your mind that you can recombine.",
+      "zh": "不过你说得完全没错。作为人类，你之所以能很快想出解法，正是因为你脑子里有这么一套积木、这么一套可供重组的模式。"
+    },
+    {
+      "en": "Dwarkesh Patel 01:31:12",
+      "zh": "Dwarkesh Patel 01:31:12"
+    },
+    {
+      "en": "Is core knowledge required to attain intelligence? For any algorithm you have, does the core knowledge have to be, in some sense, hardcoded? Or can even the core knowledge be learned through intelligence?",
+      "zh": "获得智能一定需要核心知识吗？对任何一个算法来说，核心知识是否必须在某种意义上被硬编码进去？还是说，连核心知识本身也能靠智能学出来？"
+    },
+    {
+      "en": "François Chollet 01:31:22",
+      "zh": "François Chollet 01:31:22"
+    },
+    {
+      "en": "Core knowledge can be learned. In the case of humans, some amount of core knowledge is something that you&#x27;re born with. We&#x27;re actually born with a small amount of knowledge about the world we&#x27;re going to live in. We&#x27;re not blank slates.",
+      "zh": "核心知识是可以学来的。就人类而言，有一部分核心知识是与生俱来的。我们出生时其实就带着一点关于这个即将生活于其中的世界的知识，我们不是一块白板。"
+    },
+    {
+      "en": "But most core knowledge is acquired through experience. The thing with core knowledge is that it&#x27;s not going to be acquired in school for instance. It&#x27;s actually acquired very early in the first 3-4 years of your life. By age four, you have all the core knowledge you&#x27;re going to need as an adult.",
+      "zh": "但大部分核心知识是通过经验获得的。核心知识的特点是，它不会在学校里习得，而是在人生最初的三四年里非常早就 acquired 的。到四岁时，你作为一个成年人所需要的全部核心知识就已经具备了。"
+    },
+    {
+      "en": "Dwarkesh Patel 01:31:52",
+      "zh": "Dwarkesh Patel 01:31:52"
+    },
+    {
+      "en": "Interesting. On the prize itself, I&#x27;m super excited to see the open source versions, maybe with a Llama (70B) or something, and what people can score in the competition itself. I’m also excited to test specifically the scaling hypothesis and I&#x27;m very curious if you can prompt on the public version of ARC.",
+      "zh": "有意思。说到这个奖项本身，我特别期待看到开源版本的方案，也许是用 Llama（70B）之类的模型，也想看看大家在正式比赛里能拿到多少分。我还很期待专门检验一下 scaling 假说，也非常好奇能不能直接在 ARC 的公开版本上做 prompt。"
+    },
+    {
+      "en": "You won&#x27;t be able to submit that to this competition itself but I&#x27;d be very curious to see if people can crack that and get ARC working there. Would that update your views on AGI?",
+      "zh": "这种做法没法提交到正式比赛里，但我很好奇有没有人能把它攻下来，让 ARC 在那上面跑通。如果真做到了，会改变你对 AGI 的看法吗？"
+    },
+    {
+      "en": "Mike Knoop 01:32:23",
+      "zh": "Mike Knoop 01:32:23"
+    },
+    {
+      "en": "It&#x27;s really going to be motivating. We&#x27;re going to keep running the contest until somebody puts a reproducible open source version in the public domain. Even if somebody privately beats the ARC eval, we&#x27;re going to still keep the prize money until someone can reproduce it and put the public reproducible version out there.",
+      "zh": "这会非常有激励作用。我们会一直办这个比赛，直到有人做出一个可复现的开源版本并公开发布。哪怕有人私下里跑通了 ARC 评测，我们也会继续保留奖金，直到有人能复现它，并把公开可复现的版本放出来。"
+    },
+    {
+      "en": "François Chollet 01:32:37",
+      "zh": "François Chollet 01:32:37"
+    },
+    {
+      "en": "Exactly. The goal is to accelerate progress towards AGI. A key part of that is that any meaningful bits of progress need to be shared, need to be public, so everyone can know about it and try to iterate on it. If there&#x27;s no sharing, there&#x27;s no progress.",
+      "zh": "正是如此。目标是加速通往 AGI 的进展。其中关键的一点是，任何有意义的进展都必须分享出来、必须公开，这样所有人都能知道，并在此基础上继续迭代。没有分享，就没有进步。"
+    },
+    {
+      "en": "Dwarkesh Patel 01:32:51",
+      "zh": "Dwarkesh Patel 01:32:51"
+    },
+    {
+      "en": "What I&#x27;m especially curious about is disaggregating the bets. Can we make an open version of this or is this just possible with scaling? We can test both of them based on the public and the private version.",
+      "zh": "我特别好奇的是把不同的赌注拆开来看：我们能不能做出一个开放版本？还是说这件事只能靠 scaling 来实现？我们可以用公开版和私有版分别检验这两种可能。"
+    },
+    {
+      "en": "Mike Knoop 01:33:06",
+      "zh": "Mike Knoop 01:33:06"
+    },
+    {
+      "en": "We&#x27;re making contact with reality as well with this. We&#x27;re gonna learn a lot about what the actual limits of the compute are. If someone showed up and said, “hey, here&#x27;s a closed source model and I&#x27;m getting +50% with it,” that would probably update us. We’d think, “okay, perhaps we should increase the amount of compute that we give on the private test set in order to balance.”",
+      "zh": "这么做也是在跟现实接轨。我们会从中了解到算力的真实边界在哪里。如果有人跑出来说：“嘿，这是一个闭源模型，我用它拿到了 +50% 的成绩”，那大概会改变我们的判断。我们会想：“好吧，也许应该提高私有测试集上给的算力额度，来做个平衡。”"
+    },
+    {
+      "en": "Some of the decisions initially are somewhat arbitrary in order to learn about what people want. What does progress look like? Both of us are committed to evolving it over time in order to be the best or the closest to perfect as we can get it",
+      "zh": "最初的一些决定多少有点随意，目的是先摸清大家想要什么。进展到底长什么样？我们俩都承诺会随时间不断调整规则，让它尽可能做到最好、尽可能接近完美。"
+    },
+    {
+      "en": "Dwarkesh Patel 01:33:32",
+      "zh": "Dwarkesh Patel 01:33:32"
+    },
+    {
+      "en": "Awesome. Where can people go to learn more about the prize and maybe try their hand at it?",
+      "zh": "太棒了。大家去哪儿可以了解更多关于这个奖项的信息，或者亲自试一试？"
+    },
+    {
+      "en": "Mike Knoop 01:33:36",
+      "zh": "Mike Knoop 01:33:36"
+    },
+    {
+      "en": "Arcprize.org. It’s live now.",
+      "zh": "Arcprize.org。现在已经上线了。"
+    },
+    {
+      "en": "Dwarkesh Patel 01:33:37",
+      "zh": "Dwarkesh Patel 01:33:37"
+    },
+    {
+      "en": "It goes live today. One million dollars is on the line, people.",
+      "zh": "今天正式上线。各位，一百万美元就摆在那儿。"
+    },
+    {
+      "en": "Thank you guys for coming on the podcast. It&#x27;s super fun to go through all the cruxes on intelligence and get a different perspective and also to announce a prize here. This is awesome.",
+      "zh": "感谢两位来做客这档播客。把关于智能的所有关键分歧点梳理一遍，听到不一样的视角，还顺便在这儿宣布了一个奖项，实在太有意思了。太棒了。"
+    },
+    {
+      "en": "Mike Knoop 01:33:50",
+      "zh": "Mike Knoop 01:33:50"
+    },
+    {
+      "en": "Thank you for helping break the news.",
+      "zh": "谢谢你帮我们把这个消息发布出去。"
+    },
+    {
+      "en": "François Chollet 01:33:51",
+      "zh": "François Chollet 01:33:51"
+    },
+    {
+      "en": "Thank you for having us.",
+      "zh": "谢谢你邀请我们。"
+    },
+    {
+      "en": "#### Discussion about this episode",
+      "zh": "#### 关于本期的讨论"
+    },
+    {
+      "en": "CommentsRestacks",
+      "zh": "评论 Restacks"
+    },
+    {
+      "en": "Dwarkesh Podcast",
+      "zh": "Dwarkesh Podcast"
+    },
+    {
+      "en": "Deeply researched interviews",
+      "zh": "深度调研的访谈"
+    },
+    {
+      "en": "Deeply researched interviews",
+      "zh": "深度调研的访谈"
+    },
+    {
+      "en": "Subscribe",
+      "zh": "订阅"
+    },
+    {
+      "en": "Listen on",
+      "zh": "收听平台"
+    },
+    {
+      "en": "Substack App",
+      "zh": "Substack App"
+    },
+    {
+      "en": "Apple Podcasts",
+      "zh": "Apple Podcasts"
+    },
+    {
+      "en": "Spotify",
+      "zh": "Spotify"
+    },
+    {
+      "en": "YouTube",
+      "zh": "YouTube"
+    },
+    {
+      "en": "RSS Feed",
+      "zh": "RSS 订阅"
+    },
+    {
+      "en": "Appears in episode",
+      "zh": "本期嘉宾"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Recent Episodes",
+      "zh": "近期节目"
+    },
+    {
+      "en": "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil",
+      "zh": "AI 研究者激辩：我们下一步该做什么 —— Daniel Kokotajlo 与 Ege Erdil"
+    },
+    {
+      "en": "Nov 27 • Dwarkesh Patel",
+      "zh": "11 月 27 日 • Dwarkesh Patel"
+    },
+    {
+      "en": "Responding to objections to recursive self-improvement",
+      "zh": "回应对递归自我改进的质疑"
+    },
+    {
+      "en": "Nov 24 • Dwarkesh Patel",
+      "zh": "11 月 24 日 • Dwarkesh Patel"
+    },
+    {
+      "en": "Paul Christiano – We could be 12 months away from AIs that can overthrow the government",
+      "zh": "Paul Christiano —— 距离能推翻政府的 AI，可能只剩 12 个月"
+    },
+    {
+      "en": "Nov 16 • Dwarkesh Patel",
+      "zh": "11 月 16 日 • Dwarkesh Patel"
+    },
+    {
+      "en": "What Robert Caro learned about power after studying it for 50 years",
+      "zh": "研究权力 50 年后，Robert Caro 对权力的理解"
+    },
+    {
+      "en": "Oct 30 • Dwarkesh Patel",
+      "zh": "10 月 30 日 • Dwarkesh Patel"
+    },
+    {
+      "en": "What I learned about power from LBJ and Robert Moses",
+      "zh": "我从 LBJ 和 Robert Moses 身上学到的权力之道"
+    },
+    {
+      "en": "Oct 29 • Dwarkesh Patel",
+      "zh": "10 月 29 日 • Dwarkesh Patel"
+    },
+    {
+      "en": "What will computer chips look like in 2045?",
+      "zh": "2045 年的计算机芯片会是什么样？"
+    },
+    {
+      "en": "Oct 22 • Dwarkesh Patel",
+      "zh": "10 月 22 日 • Dwarkesh Patel"
+    },
+    {
+      "en": "Si Sheppard – How did a few hundred Spanish soldiers topple two empires?",
+      "zh": "Si Sheppard —— 几百名西班牙士兵是如何颠覆两大帝国的？"
+    },
+    {
+      "en": "Oct 1 • Dwarkesh Patel",
+      "zh": "10 月 1 日 • Dwarkesh Patel"
+    },
+    {
+      "en": "Noam Brown – Agent swarms, alignment, & recursive self-improvement",
+      "zh": "Noam Brown —— Agent 集群、对齐与递归自我改进"
+    },
+    {
+      "en": "Sep 17 • Dwarkesh Patel",
+      "zh": "9 月 17 日 • Dwarkesh Patel"
+    }
+  ]
+}

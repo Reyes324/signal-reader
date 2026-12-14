@@ -1,0 +1,574 @@
+{
+  "id": "lenny-hamilton-helmer",
+  "title": "Hamilton Helmer (7 Powers): Strategic moats & enduring business value",
+  "author": "Hamilton Helmer × Lenny Rachitsky",
+  "org": "《7 Powers》作者",
+  "category": "产品战略与思维",
+  "type": "podcast",
+  "url": "https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/hamilton-helmer/transcript.md",
+  "wordCount": 9995,
+  "zhCharCount": 21344,
+  "audioFile": "/data/audio/lenny-hamilton-helmer.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:29:36.435Z",
+  "summaryData": {
+    "title_zh": "《7 Powers》作者 Hamilton Helmer：真正的护城河，是「收益 + 壁垒」",
+    "one_liner": "跑得快不是护城河：只有同时具备收益与壁垒的结构性优势，才能撑起企业的长期价值。",
+    "summary": "Hamilton Helmer 是《7 Powers》的作者，Patrick Collison、Peter Thiel、Reed Hastings、Daniel Ek 等人都把这本书视为构建持久公司的思想底座。在这场与 Lenny Rachitsky 的对谈中，他先修正了自己过去的判断：战略不该等到 PMF 之后才想，而是「永远都要想」——早期不是做完整的战略规划，而是判断你正在试的商业假设，其底层特征是否天然倾向于某种 Power。他把战略收窄为「商业价值的根本决定因素」，即长期现金流的净现值，并用珍珠港事件说明战术胜利可能是战略灾难。Power 的定义被他压缩成一道「to be or not to be」测试：既要有成本或价格上的收益，也要有让竞争者拿不走的壁垒。据此他给出创业公司的取舍清单：品牌、流程能力、资源型优势基本可以先划掉，剩下反定位、规模经济、转换成本与网络效应，且它们有先后次序，多数创业公司从反定位起步。对产品与技术从业者的启发很直接：别把团队执行力、迭代速度当成护城河，那只是不能停下的跑步机；真正要设计的是别人复制不了的结构。",
+    "key_points": [
+      "战略思考的时点被前移：Helmer 承认过去「先 PMF、再战略」的看法是错的，与早期创始人聊战略同样有价值——不是做定价与竞品应对的完整规划，而是在多个商业假设中判断哪些底层特征更可能通向 Power，是在「调整概率」而非确定结果。",
+      "Power = 收益 + 壁垒（他称之为 to be or not to be 测试）。以 Netflix 为例：内容成本约占其成本结构的 50% 且高度固定，订阅用户越多，单用户成本越低；在同样售价下利润更高，这就是规模经济型 Power。",
+      "创业公司可先划掉三类：品牌（超级碗买广告就能获得知名度，那是花钱买的，不是 Power）、流程能力（本质是可被模仿的卓越运营）、资源型优势（如专利药，属于另一类生意）。剩下反定位、规模经济、转换成本、网络效应，且按业务生命周期依次开放，多数创业公司从反定位开始，因为 PMF 本质上是一次替代。",
+      "「最棒的团队、跑得最快」几乎从不是 Power：你在跑步机上，一停下来就被碾压，但驱动卓越运营的要素都能被模仿。此外，标志性企业常有第二幕、第三幕——AWS、Intel 转向 CPU、苹果做 iPhone 都不是起点业务，而是把建立 Power 的过程重新走一遍。"
+    ],
+    "quotes": [
+      "你在跑步机上，一旦停下脚步就会被碾碎——但那不是 Power。驱动卓越运营的那些东西，是可以被模仿的。",
+      "一切事情，永远都关乎别的什么东西。（Everything is always about something else.）"
+    ],
+    "tags": [
+      "竞争战略",
+      "7 Powers",
+      "护城河",
+      "创业方法论",
+      "产品管理"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# Monetizing passions, scaling marketplaces, and stories from a creator economy vet | Camille Hearst",
+      "zh": "# 把热爱变成生意、扩张市场平台，以及一位创作者经济老兵的故事 | Camille Hearst"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 访谈逐字稿"
+    },
+    {
+      "en": "Hamilton Helmer (00:00:00):\nWarren Buffett famously said, in business.",
+      "zh": "Hamilton Helmer (00:00:00)：\n沃伦·巴菲特有句名言，说在商业世界里——"
+    },
+    {
+      "en": "Audio (00:00:02):\nI look for economic castles protected by unbreachable moats.",
+      "zh": "音频 (00:00:02)：\n我要找的是那种由无法逾越的护城河守护着的经济城堡。"
+    },
+    {
+      "en": "Hamilton Helmer (00:00:04):\nPower requires a benefit and a barrier, so he's taking care of the benefit part by saying a castle, you have to have a pretty good understanding of why it's a castle and not a shack.",
+      "zh": "Hamilton Helmer (00:00:04)：\nPower（力量）需要两个要素：收益和壁垒。他说\"城堡\"，就是在处理收益这一半——你得相当清楚，它凭什么是一座城堡，而不是一间破棚屋。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:15):\nSo in a lot of decks it's like, \"Oh, we have the most amazing team. We move the fastest.\" You mention how rarely is that actually a power?",
+      "zh": "Lenny Rachitsky (00:00:15)：\n很多融资 PPT 里都会写：\"我们有最牛的团队，我们跑得最快。\"你提到过，这些其实很少算得上真正的 power？"
+    },
+    {
+      "en": "Hamilton Helmer (00:00:20):\nYou're on a treadmill and if you stop running on that treadmill, you get creamed, but it's not power. The things that drive operational excellence can be mimicked.",
+      "zh": "Hamilton Helmer (00:00:20)：\n你是在跑步机上跑，一旦停下来就会被碾过去，但这不是 power。驱动卓越运营的那些东西，是可以被模仿的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:30):\nLet's actually talk about achieving these powers.",
+      "zh": "Lenny Rachitsky (00:00:30)：\n那我们就来聊聊，怎么真正获得这些 power。"
+    },
+    {
+      "en": "Hamilton Helmer (00:00:32):\nThere's a thing called power progression. There are times when certain types of power are available. The path to power is where the rubber meets the road.",
+      "zh": "Hamilton Helmer (00:00:32)：\n有个概念叫\"power 演进\"（power progression）。某些类型的 power，只在特定的时间窗口里才拿得到。通往 power 的路径，才是真正见真章的地方。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:44):\nToday my guest is Hamilton Helmer. Hamilton is a legend in the world of strategy. He's the author of 7 Powers, which outlines a framework for identifying and developing sustainable competitive advantage. It is widely considered to be the best book on strategy and people like Patrick Carlson, Peter Thiel, Reed Hastings, Daniel Eck, and so many more leaders credit the book and Hamilton's teachings for helping them build durable lasting companies. In our conversation, Hamilton shares what sources of power startups can start developing early, which types of power companies often think they have but they don't, how power relates to strategy and moats, when to start thinking about power as a startup and also what individual product managers and non-leaders can do about these insights about power. Also, how Hamilton sees AI impacting various entry and the sources of power. He also gives a preview of his new book that he's working on currently and so much more.",
+      "zh": "Lenny Rachitsky (00:00:44)：\n今天我的嘉宾是 Hamilton Helmer。Hamilton 是战略领域的传奇人物，著有《7 Powers》（七种力量），书中给出了一套识别和构建可持续竞争优势的框架。这本书被广泛认为是最好的战略著作，Patrick Carlson、Peter Thiel、Reed Hastings、Daniel Eck 等众多领导者都表示，正是这本书和 Hamilton 的教导，帮助他们打造出经久不衰的公司。在这次对话中，Hamilton 分享了：创业公司早期就可以着手培育哪些 power 来源；哪些 power 是公司自以为拥有、其实并没有的；power 与战略、护城河之间是什么关系；创业公司该从什么时候开始思考 power；以及普通产品经理和非管理者能拿这些关于 power 的洞察做些什么。此外，还有 Hamilton 如何看待 AI 对各种进入方式和 power 来源的影响。他也预告了目前正在写的新书，内容远不止这些。"
+    },
+    {
+      "en": "(00:01:40):\nWith that, I bring you Hamilton Helmer after a short word from our sponsors. And if you enjoy this podcast, don't forget to subscribe and follow it in your favorite podcasting app or YouTube. It's the best way to avoid missing future episodes and it helps the podcast tremendously. This episode is brought to you by WorkOS. If you're building a SaaS app, at some point your customers will start asking for enterprise features like SAML authentication and SCIM provisioning. That's where WorkOS comes in, making it fast and painless to add enterprise features to your app. Their APIs are easy to understand so that you can ship quickly and get back to building other features. Today, hundreds of companies are already powered by WorkOS, including ones you probably know like Vercel, Webflow and Loom. WorkOS also recently acquired Warrant, the fine-grained authorization service. Warrant's product is based on a groundbreaking authorization system called Zanzibar, which was originally designed for Google to power Google Docs and YouTube.",
+      "zh": "(00:01:40)：\n接下来，先听一段赞助商的简短介绍，然后我们就进入与 Hamilton Helmer 的对话。如果你喜欢这档播客，别忘了在你常用的播客应用或 YouTube 上订阅关注，这是不错过后续节目的最好方式，也对播客帮助极大。本期节目由 WorkOS 赞助。如果你在做 SaaS 应用，迟早会有客户开始要求企业级功能，比如 SAML 认证和 SCIM 用户开通。这正是 WorkOS 的用武之地——它能让你快速、无痛地为应用加上企业级功能。他们的 API 很好理解，你可以迅速上线，然后回去继续做别的功能。如今已有数百家公司在用 WorkOS，其中不乏你可能听过的名字，比如 Vercel、Webflow 和 Loom。WorkOS 最近还收购了细粒度授权服务 Warrant。Warrant 的产品基于一套开创性的授权系统 Zanzibar，这套系统最初是为 Google 设计的，用来支撑 Google Docs 和 YouTube。"
+    },
+    {
+      "en": "(00:02:42):\nThis enables fast authorization checks at enormous scale while maintaining a flexible model that can be adapted to even the most complex use cases. If you're currently looking to build role-based access control or other enterprise features like single sign-on, SCIM or user management, you should consider WorkOS. It's a drop-in replacement for Auth0 and supports up to 1 million monthly active users for free. Check it out at WorkOS.com to learn more. That's WorkOS.com.",
+      "zh": "(00:02:42)：\n它能在超大规模下完成快速的权限校验，同时保持模型的灵活性，连最复杂的用例也能适配。如果你正打算搭建基于角色的访问控制，或者单点登录、SCIM、用户管理这类企业级功能，不妨考虑 WorkOS。它可以无缝替换 Auth0，并且支持最多 100 万月活用户免费使用。访问 WorkOS.com 了解更多，网址是 WorkOS.com。"
+    },
+    {
+      "en": "(00:03:13):\nThis episode is brought to you by Vanta. When it comes to ensuring your company has top-notch security practices, things get complicated fast. Now you can assess risk, secure the trust of your customers and automate compliance for SOC 2, ISO 27001, HIPAA and more with a single platform Vanta. Vanta's market-leading trust management platform helps you continuously monitor compliance alongside reporting and tracking risks. Plus you can save hours by completing security questionnaires with Vanta AI. Join thousands of global companies that use Vanta to automate evidence collection, unify risk management, and streamline security reviews. Get $1,000 off Vanta when you go to vanta.com/Lenny. That's Vanta.com/Lenny. Hamilton Helmer, thank you so much for being here. Welcome to the podcast.",
+      "zh": "(00:03:13)：\n本期节目由 Vanta 赞助。要确保公司具备一流的安全实践，事情很快就会变得复杂。现在，你可以用 Vanta 这一个平台完成风险评估、赢得客户信任，并自动化 SOC 2、ISO 27001、HIPAA 等合规工作。Vanta 领先的信任管理平台，帮你持续监控合规状态，同时生成报告、追踪风险。此外，用 Vanta AI 填写安全问卷，还能省下好几个小时。全球已有数千家公司用 Vanta 自动收集证据、统一风险管理、简化安全审查。访问 vanta.com/Lenny 可减免 1,000 美元，网址是 Vanta.com/Lenny。Hamilton Helmer，非常感谢你来参加节目，欢迎来到这档播客。"
+    },
+    {
+      "en": "Hamilton Helmer (00:04:12):\nHi Lenny, a pleasure to be here.",
+      "zh": "Hamilton Helmer (00:04:12)：\n你好 Lenny，很高兴来到这里。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:04:14):\nIt's even more my pleasure. I want to start by talking about when power becomes important. When do you recommend founders start thinking about power in terms of pre-product market fit, post-product market fit? Is it worth spending time thinking about power early? Obviously it's good to think about a little bit, but how much and how seriously should founders be thinking about it before they found something that people actually want?",
+      "zh": "Lenny Rachitsky (00:04:14)：\n我更高兴。我想先从\"power 什么时候变得重要\"聊起。你会建议创始人在什么阶段开始考虑 power——是在实现产品市场契合（PMF）之前，还是之后？早期就花时间琢磨 power 值得吗？显然稍微想一想是有好处的，但在做出人们真正想要的东西之前，创始人到底该投入多少精力、多认真地对待这件事？"
+    },
+    {
+      "en": "Hamilton Helmer (00:04:38):\nOne of the things that has really surprised me in the last five years has been that my understanding of the answer to that question has changed. And before I thought it was you do product market fit and then you do strategy, and if you try and put strategy before product market fit, it is not much you can do with it. That's wrong. Actually, I mentioned before one of the great pleasures for me in my work is being able to talk to company founders and one of the things that has surprised me is that conversations with them, even at an early stage about strategic matters have a richness and relevance to me that was unexpected.",
+      "zh": "Hamilton Helmer (00:04:38)：\n过去五年里，有一件事让我非常意外：我对这个问题答案的理解变了。以前我认为，先做产品市场契合，再做战略；如果你把战略放在产品市场契合之前，也做不了什么。这个看法是错的。我之前提过，工作中最大的乐趣之一就是能和公司创始人交流，而让我惊讶的是，哪怕在公司很早期，跟他们聊战略问题，那些对话的深度和现实意义都超出了我的预期。"
+    },
+    {
+      "en": "(00:05:41):\nAnd founders are practical people. I mean it's very hard to do what they're doing and they have to be extremely focused and choose what's worthwhile spending time on. And so in observing their reactions and that dialogue, I could see that there was something going on that was meaningful to them. And this second book we're working on, we'll tease out why that's so more, but the answer to your question is when should you thinking about this? The answer is always. And that's an odd answer. And so even before you have product-market fit, it's worth thinking about strategy. Now it's not strategy in the sense of this fully articulated strategic planning, we're going to do this, these are going to be the competitors, this is how we're going to answer them. This is how we'll price. Not like that at all. At the earlier stage, you can imagine wildly more degrees of freedom and the questions are of the business propositions that you're thinking of in trying to get to product-market fit, what are the underlying characteristics that might tilt them towards the availability of power or not?",
+      "zh": "(00:05:41)：\n创始人都是很务实的人。他们做的事非常难，必须极度专注，必须挑出值得花时间的事情。所以在观察他们的反应和这些对话时，我能看出来，其中确实有些东西对他们是有意义的。我们正在写的第二本书会更详细地拆解为什么会这样。但回到你的问题：什么时候该考虑这件事？答案是——任何时候。这是个有点奇怪的答案。也就是说，哪怕还没做到产品市场契合，也值得思考战略。当然，这里的战略不是那种完整成型的战略规划：我们要做这个，竞争对手会是那些，我们这样应对，这样定价。完全不是那样。在更早的阶段，你可以想象自由度要大得多，问题在于：为了找到产品市场契合，你正在考虑的那些商业构想，它们底层有哪些特征，会让天平更偏向于能获得 power，还是相反？"
+    },
+    {
+      "en": "(00:07:10):\nAnd those actually are meaningful conversations and certainly by no means certain. You're tilting probabilities, you're not creating a determinative things. And then later on, once you've already have product-market fit, then you have to understand your source of power to understand what competitive position is because then you have to establish that. And then later on in a more stable phase when you're in a stability phase of business, you have to know what your source of power is if you have one, because you have to know how to defend it. And then also it is also the foundational knowledge that you need for if there's another step. Because another thing that's quite surprising about iconic businesses is they often have a second act or a third act or fourth act. I mean think of AWS or Intel going into CPUs or Apple going into iPhones, all not the origin of business. And that's actually common, not unusual, and that's starting the process all over again.",
+      "zh": "(00:07:10)：\n这些确实是有意义的对话，当然也远谈不上确定。你是在调整概率，而不是在造出什么板上钉钉的东西。再往后，等你已经实现了产品市场契合，你就必须弄清自己的 power 来源，才能明白自己的竞争地位是什么，因为这时候你得把它确立起来。再往后，进入更平稳的阶段，也就是业务的稳定期，如果你有 power，就必须知道它的来源是什么，因为你得知道怎么守住它。而且这也是你需要的基础认知，用来判断是否还有下一步。因为标志性企业还有一个相当令人意外的特点：它们往往会有第二幕、第三幕甚至第四幕。想想 AWS，或者英特尔转向 CPU，或者苹果做 iPhone——这些都不是它们最初的业务。这种情况其实很常见，并不罕见，而这等于把整个过程重新走一遍。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:08:24):\nAwesome. You mentioned this word strategy. I want to set a little foundation here. How does strategy relate to power when people are thinking about these two concepts? And then do you have just a nice definition of what strategy is? Everyone's always just like, \"What the heck do you mean when you're talking about the strategy?\"",
+      "zh": "Lenny Rachitsky (00:08:24)：\n太好了。你提到了\"战略\"这个词，我想在这儿先打点基础。当人们思考这两个概念时，战略和 power 之间是什么关系？另外，你能给战略下一个清晰的定义吗？大家总是问：\"你说的战略到底是什么意思？\""
+    },
+    {
+      "en": "Hamilton Helmer (00:08:41):\nAs I said, I'm a concept person and so when you develop concepts, you have to be very highly constrained by their usefulness. I'm a great fan of the great mathematician, John von Neumann, and he had a view which really irritated a lot of mathematicians, which is that if mathematics wasn't guided by what was useful, it would become, I think the word he used was aesthetic to aesthetic. And so any concept developments like that, it needs to be guided by usefulness. And so in dealing with strategy, the question is what domain of things do you want to include in that conversation? Because the term is ubiquitous in business. I mean do a Google search sometime. I've done one recently on Google Scholar for the word strategy and you'll get a million, I'm not exaggerating, a million hits. And so strategy for some people might mean everything that gets to the pile, it gets to the top of a pile in terms of what you have to do that year.",
+      "zh": "Hamilton Helmer (00:08:41):\n我说过，我是个概念型的人。而你在构建概念时，必须严格受\"有用性\"的约束。我非常推崇伟大的数学家约翰·冯·诺依曼，他有一个观点让很多数学家很不舒服：如果数学不以有用性为导向，它就会变得——我记得他用的词是\"审美\"——沦为纯粹的审美游戏。所以任何概念的构建，都必须以有用性为指引。那么谈到战略，问题就在于：你希望把哪些东西纳入这场讨论？因为这个词在商业世界里无处不在。你不妨去 Google 搜一下。我最近在 Google Scholar 上搜过 strategy 这个词，结果有一百万条——我没夸张，真的是一百万条。所以对某些人来说，战略可能意味着所有那些堆到最上面、当年你必须去做的事情。"
+    },
+    {
+      "en": "(00:09:58):\nEverything is... And that's a perfectly legitimate definition, but what I have found is that there is a very important narrowing that makes it much more useful. So that's coming back to what I was saying [inaudible 00:10:17] makes it much more useful to the business. So my view is that you want to focus, it's very useful for a business to focus on the fundamental determinants of business value and that's an arbitrary choice. It could be something else, but I can tell you from decades of business experience that that narrowing is very useful. And then so once you make that... Once you reach that understanding, it tells you some important things. So if you understand what drives business value, I mean if you do the math of it right, it's NPV of cash flow, right? Expected cash flow. And what that tells you is that strategy is a long time concept. You're looking far out in the future.",
+      "zh": "(00:09:58):\n什么都是……这完全是个合理的定义。但我发现，有一种非常重要的收窄，能让这个概念有用得多。这就回到我刚才说的[听不清 00:10:17]，让它对企业更有用。我的看法是，企业应该聚焦于商业价值的根本决定因素，这么聚焦非常有用。当然这是个任意的选择，你也可以选别的，但凭我几十年的商业经验，我可以告诉你，这种收窄极其有用。一旦你做出这个选择……一旦你达成这个理解，它就会告诉你一些重要的东西。如果你明白是什么驱动了商业价值——我是说，如果你把这笔账算对了，它就是现金流的净现值（NPV），对吧？预期现金流。而这告诉你的是：战略是一个长时间尺度的概念。你的目光要投向很远的未来。"
+    },
+    {
+      "en": "(00:11:10):\nSo think of Pearl Harbor, Pearl Harbor for the Japanese was this enormous tactical success. They just destroyed the US ability, naval ability in the Pacific Ocean and the worst possible strategic move because it completely solved Franklin Delano Roosevelt's problem of how he could get the US citizens on board to attacking Hitler. The strategy of it was US's industrial might would eventually win the war and population. And the difference there is time constant, tactical short, strategy long. And so if you focus on value that narrows what you think about and allows you to get rather concise and offer up advice to founders about what they need to pay attention to.",
+      "zh": "(00:11:10):\n想想珍珠港。对日本人来说，偷袭珍珠港是一次巨大的战术成功。他们几乎摧毁了美国在太平洋的海军力量，但这却是最糟糕的战略举措，因为它彻底替富兰克林·德拉诺·罗斯福解决了一个难题：如何让美国民众支持对希特勒开战。从战略层面看，美国的工业实力加上人口规模，最终会赢得这场战争。两者的差别在于时间常数：战术短，战略长。所以如果你聚焦于价值，就能收窄你思考的范围，从而给出相当精炼的建议，告诉创始人该关注什么。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:12:09):\nSo then how specifically is power informing strategies? Like the way you think about it, focus on your power and that will inform your strategy?",
+      "zh": "Lenny Rachitsky (00:12:09):\n那么具体来说，Power（力量）是如何指导战略的？按你的思路，是不是先聚焦于你的 Power，再由它来决定你的战略？"
+    },
+    {
+      "en": "Hamilton Helmer (00:12:17):\nEarlier I talked about these economic structures that provide durability of return in terms of refuge from withering arbitrage of everybody who wants to eat your lunch. And so that's what power is. So you have to understand what is an economics? You're asking me questions that get pretty deep into theory or I hope you don't, this is too conceptual. But you have to say, you have to understand how competition takes place and say what is it that creates some kind of refuge? And what it is is there's something in what you do that gives you either a cost or price advantage over others. So let's say you're lower cost and that's the benefit. And the barrier side is that there's something that is durable about that that makes it over time that you can't, the competitors can't take away from you. So benefit and a barrier, we call it the to be or not to be test. And if you have that, you can think of that immediately translating into a value because that will give you good margins out into the foreseeable future, which is what you're after.",
+      "zh": "Hamilton Helmer (00:12:17):\n前面我讲到过那些经济结构，它们能让你在所有想抢你饭碗的人发起的残酷套利中，找到一个避难所，从而获得持久的回报。这就是 Power。所以你得先理解什么是经济学？你问的这些问题已经相当深入理论了——或者说我希望没有，别太抽象了。但你必须搞清楚竞争是怎么发生的，然后问：是什么造就了某种避难所？答案是：你所做的事情里，有某种东西让你相对别人拥有成本优势或价格优势。假设你的成本更低，这就是\"收益\"（benefit）。而\"壁垒\"（barrier）那一面是指，这种优势具有持久性，随着时间推移，竞争对手无法把它从你手里夺走。收益加壁垒——我们称之为\"生存还是毁灭\"测试（to be or not to be test）。如果你具备这两点，就可以立刻把它换算成价值，因为它能在可预见的未来给你带来良好的利润率，而这正是你追求的东西。"
+    },
+    {
+      "en": "(00:13:44):\nI don't know if that's... We're getting into the weeds here, but that's what it's about. And so power is those structures. Let me give you a quick example. So one I use in the book. So Netflix with scale economies, they have more subscribers. The cost of their content is a very large fixed cost, about 50% of their cost structure every year. They can take that fixed cost and spread it over more subscribers so their cost per subscriber is less versus somebody with fewer subscribers. So if they face the same prices for subscriptions as their competitors, they will be more profitable. And that's a scale economy and that's an example of a type of power and a common one I'd say. But these things are hard to achieve, right? Because there's the holy grail.",
+      "zh": "(00:13:44):\n我不知道这是不是……我们已经钻进细节里了，但核心就是这个。所以 Power 就是这些结构。我举个简单的例子，书里用过的一个。Netflix 的规模经济：他们的订阅用户更多。内容成本是一笔非常大的固定成本，每年约占其成本结构的 50%。他们可以把这笔固定成本摊到更多订阅用户身上，因此相比订阅用户更少的对手，他们的单用户成本更低。所以如果他们和竞争对手的订阅价格相同，他们的利润就更高。这就是规模经济，也是 Power 的一种类型，而且我认为是很常见的一种。但这些东西很难做到，对吧？因为它是圣杯。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:14:47):\nSo let's actually talk about achieving these powers. Essentially the argument here is your power informs everything you do because this is the thing that'll allow you to stay durable and competitive and last. There's seven powers. We're not going to talk about all of them. If you want to go understand each of them, go read the book.",
+      "zh": "Lenny Rachitsky (00:14:47):\n那我们就来聊聊怎么获得这些 Power。这里的核心论点是：你的 Power 决定了你做的一切，因为正是它让你能够持久、保持竞争力、活得长久。一共有七种 Power。我们不会全部展开讲。如果你想逐一了解，去读那本书。"
+    },
+    {
+      "en": "Hamilton Helmer (00:15:07):\nYeah. Let's not. That conversation always goes too long.",
+      "zh": "Hamilton Helmer (00:15:07):\n对，别讲了。那个话题一聊起来总是没完没了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:15:08):\nYeah, exactly. So what I'm wondering is, okay, so say you're looking at this list of seven powers and you're a specific type of startup, do you have a heuristic that tells you here's most likely the power and set of subsets that will most likely be an option for you? Like B2B SaaS companies, is there a smaller subset? Probably one of these has to be one of your options versus B2C.",
+      "zh": "Lenny Rachitsky (00:15:08):\n是的，没错。我想问的是：假设你看着这七种 Power 的清单，而你是某一类特定的创业公司，你有没有一套经验法则，能告诉你哪几种 Power、哪个子集最有可能成为你的选项？比如 B2B SaaS 公司，是不是有一个更小的子集？其中大概率有一种必须成为你的选项，而 B2C 又是另一回事。"
+    },
+    {
+      "en": "Hamilton Helmer (00:15:32):\nThat's a great question Lenny, because I think the path to power is where the rubber meets the road and it's very complicated and nuanced. But I'll give you a few thoughts along it and frankly our next book, the Second Invention, that's what it's about. It's about power, the entire book.",
+      "zh": "Hamilton Helmer (00:15:32):\n这个问题问得好，Lenny。因为我认为，通往 Power 的路径才是真正见真章的地方，而且它非常复杂、充满微妙之处。我给你几点想法。坦白说，我们的下一本书《The Second Invention》讲的就是这个。整本书都在讲 Power。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:15:56):\n[Inaudible 00:15:56] I'll try to read it.",
+      "zh": "Lenny Rachitsky (00:15:56):\n[听不清 00:15:56] 我会想办法读一读。"
+    },
+    {
+      "en": "Hamilton Helmer (00:15:58):\nSo in a book there's a thing called power progression, which says there are... It tells over the cycle of a business, there are times when certain types of power are available and the converse of that is times when they're not available. And so there's some that only are really available in when you reach a stability phase of a business pretty far out there.",
+      "zh": "Hamilton Helmer (00:15:58):\n书里有个概念叫\"Power 演进\"（power progression），它讲的是：在企业生命周期的不同阶段，某些类型的 Power 是可以获得的；反过来说，也有某些阶段它们根本不可得。有些 Power 只有在企业进入相当靠后的稳定期时才真正可用。"
+    },
+    {
+      "en": "(00:16:25):\nAnd so if you're starting a company, take those off the table. So those two are branding and process power. So often I find that there's a confusion about this because brand recognition for a startup may be incredibly important, but you can get brand recognition by buying an ad in the Super Bowl. That's not power, that you paid for it. So take branding and process power and process power is really operational excellence on steroids and usually is imitable, so it's usually not.",
+      "zh": "(00:16:25):\n所以如果你是在创办一家公司，就把这些先从桌面上拿掉。这两种就是品牌（branding）和流程力量（process power）。我发现这里常常有混淆，因为对初创公司来说，品牌知名度可能极其重要，但你花钱在超级碗上买条广告就能获得品牌知名度。那不是 Power，那是你花钱买来的。所以把品牌和流程力量拿掉——流程力量其实就是打了激素的卓越运营，通常是可被模仿的，所以一般不算。"
+    },
+    {
+      "en": "(00:17:05):\nSo take those off the table and then a resource type of power, which is you have something that is of value that if you transferred it to somebody else it would be of value to them, but you own the rights. So the barrier is law for example, or lack of knowledge from others. And there are classes of businesses that are like that. So prescription pharmaceuticals, if you are the first person to come up with Viagra, that's worth a lot of money. If you took that license and gave it to somebody else, it'd be worth a lot of money to them. But that's a different class and it's usually not the types of things that I'm dealing with and it's obvious to everybody. So the key challenge there is can you invent a pharmaceutical that's effective for a large market. So you can take those three off the table and that then leaves counter positioning, scale economies, switching costs and network economies.",
+      "zh": "(00:17:05):\n把这两种拿掉，然后再拿掉资源型的 Power：你手里有某种有价值的东西，如果转让给别人，对别人同样有价值，但产权归你。这里的壁垒是法律，或者别人的无知。有一类生意就是这样的。比如处方药，如果你是第一个发明伟哥的人，那就值很多钱。你把那个专利许可给别人，对别人也值很多钱。但那是另一类生意，通常不是我打交道的那类，而且它对所有人都是显而易见的。那里的关键挑战是：你能不能发明出一种对大市场有效的药。所以这三种都可以拿掉，剩下的就是反向定位（counter positioning）、规模经济、转换成本和网络经济。"
+    },
+    {
+      "en": "(00:18:13):\nAnd the important thing to keep in mind there is that they're sequenced. So almost every startup that you want to deal with starts with counter positioning because remember what product market fit is primarily is a substitution. You are coming up with a way to satisfy a more or less existing need in a novel way that creates more value. Now sometimes you tap into entirely new needs, but it's not so often. I mean Amazon was up against brick and mortar stores, Google was up against Yahoo and so on, and so you're usually substituting and that substitution, so your competition at that point is functional competition.",
+      "zh": "(00:18:13):\n这里要记住的重要一点是：它们是有先后顺序的。几乎所有你想打交道的那种初创公司，都是从反向定位起步的。因为别忘了，产品市场匹配（product market fit）本质上是一种替代。你是用一种新颖的方式，去满足一个或多或少已经存在的需求，并创造出更多价值。有时候你会挖掘出全新的需求，但这种情况并不多。亚马逊面对的是实体店，Google 面对的是雅虎，诸如此类。所以你通常是在做替代，而这种替代意味着，此时你面对的是功能性竞争。"
+    },
+    {
+      "en": "(00:19:19):\nAnd if you don't have counter positioning at that point you're pretty high risk from an incumbent who already has the capabilities necessary to do that. They just have to extend their product or do this or that, but counter positioning is the refuge from that. And then you go into the other three types of power scale economies, switching costs and network economies, and those depend on your scale relative to competitors. This is pretty cursory, but that's what I'd say. I'll focus on those four and I would recommend that you think pretty hard about whether you think you have counter positioning to start.",
+      "zh": "(00:19:19)：\n如果在那个阶段你没有反定位（counter positioning），面对一个已经具备相应能力的在位者，你的风险就相当高了。他们只需要把产品延伸一下，或者做点这个那个就行，而反定位正是躲避这种威胁的庇护所。接下来才是另外三种力量：规模经济、转换成本和网络经济，它们取决于你相对于竞争对手的规模。这里讲得很粗略，但我要说的就是这些。我会聚焦在这四种上，并且建议你认真想一想：一开始你到底有没有反定位。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:20:08):\nAwesome. I actually want to double down on that thread, but just to summarize, I have the list here. Basically you're saying if you're an early stage startup, the four to really that are actually potential powers for you at least early on, counter positioning, which your point is you could just start with that. That's essentially positioning and business model design, which happens at the beginning and then you can start to think about network economy, scale economy, switching costs as powers.",
+      "zh": "Lenny Rachitsky (00:20:08)：\n太好了。我其实想顺着这条线再深挖一下，不过先做个总结，我这儿列了个清单。基本上你是说，如果你是一家早期创业公司，真正有可能成为你的力量的有四种，至少在早期是这样：首先是反定位，你的观点是可以直接从它入手。它本质上就是定位和商业模式设计，发生在最开始；然后你才可以开始考虑网络经济、规模经济、转换成本这几种力量。"
+    },
+    {
+      "en": "Hamilton Helmer (00:20:33):\nRight. And you've done the right thing by not having me go through and define each of those. But your listeners will need to go back to my book and see what those things are to get... We're going through the shorthand as we should, but all of what we've said won't be completely obvious to them.",
+      "zh": "Hamilton Helmer (00:20:33)：\n对。你没让我逐个去定义这些概念，这么做是对的。但你的听众得回去翻我的书，看看这些东西到底是什么才能理解……我们现在用的是简称，本该如此，但我们说的这些对他们来说未必一目了然。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:20:54):\nYeah, I think a simple Google search I find just gives you a very simple definition of these.",
+      "zh": "Lenny Rachitsky (00:20:54)：\n是的，我觉得随便 Google 搜一下，就能找到这些概念非常简明的定义。"
+    },
+    {
+      "en": "Hamilton Helmer (00:20:58):\nYeah, that's right. There's some people who have done some really good summaries of this.",
+      "zh": "Hamilton Helmer (00:20:58)：\n对，没错。有些人做过相当不错的总结。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:21:02):\nOr ChatGPT, even better in a lot of cases.",
+      "zh": "Lenny Rachitsky (00:21:02)：\n或者用 ChatGPT，很多情况下还更好。"
+    },
+    {
+      "en": "Hamilton Helmer (00:21:05):\nChatGPT if they get it right sometimes I find they hallucinate.",
+      "zh": "Hamilton Helmer (00:21:05)：\nChatGPT 得答对才行，我有时发现它会胡说八道（hallucinate）。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:21:12):\nHallucinate an eighth power. You mentioned how some companies think they have a certain power or it's common to think you have a certain power. If you look at every startup deck, there's always like, \"Here's our moat, here's the way we're going to have barriers to entry.\" I'm guessing in almost every case they're delusional about the power that they actually have and the power they think they'll have. Do you also find that to be true that often founders are wrong about how much barrier they've actually created and is there a power you often find most wrong and mistaken?",
+      "zh": "Lenny Rachitsky (00:21:12)：\n凭空幻觉出第八种力量。你提到有些公司以为自己拥有某种力量，或者说人们常常自以为拥有某种力量。翻开任何一份创业公司的融资 deck，总能看到这样的内容：\"这是我们的护城河，这是我们打算建立的进入壁垒。\"我猜绝大多数情况下，他们对自己实际拥有的力量、以及自以为将来会拥有的力量，都是抱有幻想的。你是不是也发现，创始人常常搞错自己究竟建立了多少壁垒？有没有哪一种力量是你发现最常被误判、被搞错的？"
+    },
+    {
+      "en": "Hamilton Helmer (00:21:43):\nYeah, so I agree with your observation, but I don't want to be unkind. So I mean there are two things to keep in mind here in terms of making people feel better about that incorrect slide in the deck. One is that founders have to be optimistic. I think it's an important quality that they maybe understate the risk a little bit, but they're so committed to I'm going to do this thing that they go through that and that may give them an advantage over a large corporation trying to do the same thing. The other is that despite the name 7 Powers, which makes it sound like, oh, you can sort this out. Actually understanding whether or not there is a type of power in place is hard. I mean I did it with my colleagues here at Strategy Capital and we're looking at a well-known company, it might take us weeks to answer that question for a single company.",
+      "zh": "Hamilton Helmer (00:21:43)：\n是的，我同意你的观察，但我不想说得太刻薄。关于 deck 里那张不准确的幻灯片，有两点可以让人心里好受一些。第一，创始人必须乐观。我认为这是一种重要品质——他们可能会稍微低估风险，但他们一门心思认定\"我就要把这件事做成\"，于是硬闯过去，而这可能让他们相对于试图做同一件事的大公司占据优势。第二，尽管书名叫《7 Powers》，听起来好像\"哦，这事儿能理清楚\"，但实际上，判断某种力量是否存在是很难的。我和 Strategy Capital 的同事们一起做这件事，我们研究的是一家知名公司，可能要花上好几周才能回答这一个问题。"
+    },
+    {
+      "en": "(00:22:47):\nAnd it comes down to the hard part is industry economics is what really are the economic relationships and it's very hard. So with those caveats that... Give them some courtesy, I'll say some of the obvious ones are I mentioned before, people sometimes think they have branding power, but another one that I think I've heard you mention is people often think that they get scale economies through data. And I'd say that that's possible, but it's rare. And the reason it's rare is not because there aren't scale economies in data, but rather that the range of scale that the existing competitors have are often large enough to be able to put them in shouting distance of each so that the differences in their cost per unit is not that great.",
+      "zh": "(00:22:47)：\n难点归结起来在于行业经济学：真正的经济关系究竟是什么样的，这非常难。有了这些前提，也给他们留点情面，我说几个明显的例子。前面提过，人们有时以为自己拥有品牌力量；另一个我想我听你也提到过的，是人们常以为自己能通过数据获得规模经济。我会说这有可能，但很罕见。之所以罕见，不是因为数据里没有规模经济，而是因为现有竞争者所处的规模区间往往已经足够大，彼此差距不大，以至于单位成本上的差异并不显著。"
+    },
+    {
+      "en": "(00:23:50):\nThe curve flattens in other words, which is typical of any, because the most common scale economy is you've got a big fixed cost and you prorate that. And as you get more and more scale, the percentage cost advantage of a fixed cost advantage like that goes down and that often. So that's a pretty frequent one that we see. We laugh whenever we hear somebody say they have a flywheel, which gives you the idea of network economies. There are often flywheels, the ones that really are material, are rare. The key thing here is materiality, not whether the flywheel exists, but whether the effect is strong enough to really tilt returns.",
+      "zh": "(00:23:50)：\n换句话说，曲线变平了，这在任何情况下都很典型。因为最常见的规模经济就是：你有一大笔固定成本，然后把它摊薄。随着规模越来越大，这种固定成本优势带来的成本优势百分比就会下降，而且经常如此。所以这是我们相当常见到的一种误判。每当听到有人说自己有\"飞轮\"，我们都会笑——这个词让人联想到网络经济。飞轮确实常常存在，但真正有实质意义的很少。这里的关键是\"实质性\"（materiality）：不是飞轮存不存在，而是这个效应是否强到足以真正改变回报。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:24:39):\nI was actually going to ask about that one because in software and social consumer products, network effects is always the pitch. Once we get big enough, we create this huge barrier. You mentioned just now you often find that's not actually true. It's rarely something that'll become a barrier. Is there anything else you find with network? And I know your power is called network economies, not network effect. I guess just to be clear, are these the same thing in your mind with different words?",
+      "zh": "Lenny Rachitsky (00:24:39)：\n我正想问这个，因为在软件、社交和消费类产品里，网络效应永远是那套说辞：等我们规模够大，就能建立起巨大的壁垒。你刚才说，你常常发现事实并非如此，它很少真的能成为壁垒。关于网络，你还发现了别的什么吗？另外我知道你把这种力量叫做\"网络经济\"（network economies），而不是\"网络效应\"（network effect）。我想确认一下：在你看来，这两个只是说法不同、其实是同一回事吗？"
+    },
+    {
+      "en": "Hamilton Helmer (00:25:02):\nYeah, kind of. I mean I have called it a type of power. So for me it's only those things which clear the significance barrier, hurdle rather that they're a large material. And so there are lots of things that I would say have network effects but not network economies.",
+      "zh": "Hamilton Helmer (00:25:02)：\n嗯，算是吧。我把它称为一种\"力量\"。所以对我来说，只有那些跨过了重要性门槛——准确说是跨栏——的东西才算，也就是影响足够大、有实质意义。因此有很多东西我会说它有网络效应，但没有网络经济。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:25:26):\nOh, interesting. Wait, can you speak to that? So there is a difference between these terms, network economies?",
+      "zh": "Lenny Rachitsky (00:25:26)：\n哦，有意思。等等，能展开讲讲吗？所以这两个词——网络经济——之间是有区别的？"
+    },
+    {
+      "en": "Hamilton Helmer (00:25:30):\nYeah. So for me the difference is materiality is that whether the value benefit is large enough to engender a price delta significant enough to give you materially different margins into the future.",
+      "zh": "Hamilton Helmer (00:25:30)：\n对。对我来说区别就在于实质性：这种价值收益是否大到足以带来足够显著的价格差，从而在未来给你带来实质上不同的利润率。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:25:50):\nBasically, does that network effect have an actual impact on your business and your ability to price?",
+      "zh": "Lenny Rachitsky (00:25:50)：\n basically 就是说，这个网络效应对你的业务、对你的定价能力，有没有实际影响？"
+    },
+    {
+      "en": "Hamilton Helmer (00:25:55):\nYeah, it's not an impact, it's a material impact. So it could have... If it's a penny to your bottom line, that's one thing if it's a billion dollars or something else.",
+      "zh": "Hamilton Helmer (00:25:55)：\n对，但不是\"有影响\"，而是\"有实质性影响\"。它可能有影响……如果对你的净利润只贡献一分钱，那是一回事；如果是十亿美元，那就是另一回事了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:26:06):\nWow, that's actually really interesting. Is there an example of a company that comes to mind, they had network effects but not network economies as a power?",
+      "zh": "Lenny Rachitsky (00:26:06)：\n哇，这真的很有意思。有没有哪家公司的例子浮现在你脑海里——它有网络效应，但网络经济并没有成为一种力量？"
+    },
+    {
+      "en": "Hamilton Helmer (00:26:12):\nI think you could turn almost anywhere and get some modest network effects and any platform business would probably likely have some modest network effects. You asked me earlier and you sent me about Uber and Lyft, I'd say that they probably have network effects involved but not network economies.",
+      "zh": "Hamilton Helmer (00:26:12)：\n我觉得几乎随便往哪儿看，都能找到一些程度有限的网络效应，任何平台型生意大概都会有一些不大的网络效应。你之前问过我、也发给我关于 Uber 和 Lyft 的问题，我会说它们大概涉及网络效应，但没有网络经济。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:26:40):\nWow, that's interesting. And the reason you're saying they don't have network economies is because they're still so competitive they still have to spend so much money to stay ahead and so the network is not-",
+      "zh": "Lenny Rachitsky (00:26:40)：\n哇，有意思。你说它们没有网络经济，原因是竞争依然如此激烈，它们还得花那么多钱才能保持领先，所以这个网络并不是——"
+    },
+    {
+      "en": "Hamilton Helmer (00:26:51):\nYeah. Right. The advantage that they get, it's not material. Right.",
+      "zh": "Hamilton Helmer (00:26:51)：\n对，没错。它们获得的优势不具有实质性。就是这样。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:26:59):\nWow, that's so interesting. Along those lines, it's so interesting to see Uber and Lyft these days. In theory they both had some sort of strong network effect. I was just looking, so Lyft is 5% the market cap of Uber. Is there a lesson from just what it is that allowed Uber to just win and kind of run away with the market essentially?",
+      "zh": "Lenny Rachitsky (00:26:59)：\n哇，太有意思了。顺着这个话题，如今看 Uber 和 Lyft 真是很有意思。理论上它们都拥有某种强网络效应。我刚查了一下，Lyft 的市值只有 Uber 的 5%。从 Uber 能够胜出、基本上把市场甩在身后这件事里，能得出什么教训吗？"
+    },
+    {
+      "en": "Hamilton Helmer (00:27:25):\nI'm not entirely sure, I'll take a guess, but take it as a unformed guess. I haven't really studied it carefully. I think that over time there, if I had to guess, I'd say they're probably modest scale economies in the business. And over time Uber has just very successfully played a war of attrition. And that's both been in how they run their... They made one initial misstep, which is they misdefined their business. They said it was international transportation and it's not. That business is extremely geographically specific.",
+      "zh": "Hamilton Helmer (00:27:25)：\n我不完全确定，我猜一下，但请把它当作一个尚未成形的猜测，我没有仔细研究过。如果非要猜，我会说这门生意里大概存在一些不大的规模经济。而随着时间推移，Uber 非常成功地打了一场消耗战。这既体现在他们如何运营……他们最初犯过一个失误，就是把自己的业务定义错了。他们说这是\"国际 transportation（国际运输）\"业务，其实不是。这门生意的地域属性极强。"
+    },
+    {
+      "en": "(00:28:14):\nIf you have a great position in the Bay Area, it doesn't help you in London. And so their forays into China and everything really didn't make, but they pulled back on that, focused down on understanding their source of power, which was a geographically specific scale economy. And then they've done interesting things like Uber Eats where they've tried to utilize the platform that they have to get other opportunities for the one side of their platform, the drivers. And so if I had to guess, I'd say it was a well-played war of attrition with modest scale economies.",
+      "zh": "(00:28:14):\n如果你在湾区占据了很好的位置，这对伦敦毫无帮助。所以他们进军中国之类的尝试其实并不合理，但他们后来收缩了战线，把注意力集中到理解自己的力量之源上——那是一种高度依赖特定地理区域的规模经济。之后他们又做了一些有意思的事，比如 Uber Eats，试图利用已有的平台，为平台的其中一边（也就是司机）创造别的机会。所以如果让我猜，我会说这是一场打得不错的消耗战，加上适度的规模经济。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:29:02):\nAnd is that attrition coming from a source of power or is that just like a broader, more strict?",
+      "zh": "Lenny Rachitsky (00:29:02):\n那这种消耗战本身是源自某种力量，还是说它只是一种更宽泛、更严格的……？"
+    },
+    {
+      "en": "Hamilton Helmer (00:29:06):\nYeah, it only works because there are modest scale economies. If there weren't any then if they did all this stuff, they'd still have a global and see.",
+      "zh": "Hamilton Helmer (00:29:06):\n是的，它之所以奏效，正是因为存在适度的规模经济。如果没有规模经济，那么就算他们把这一整套动作都做完了，最后也还是会……（此处录音不清）。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:29:16):\nGot it. Let me go in a slightly different direction. We've talked about power, we've talked about strategy. There's also, there's this word moat that comes up a lot. Everyone's always trying to build a moat. In your mind, is a moat equivalent to a power? Is there a difference when people talk about these two?",
+      "zh": "Lenny Rachitsky (00:29:16):\n明白了。我换个稍微不同的方向。我们聊了力量，也聊了战略。还有一个词经常出现，就是\"护城河\"（moat）。所有人都在想方设法挖一条护城河。在你看来，护城河等同于力量吗？人们谈这两个概念时，有区别吗？"
+    },
+    {
+      "en": "Hamilton Helmer (00:29:30):\nPower requires a benefit and a barrier, you have to have something that you do that gives you a better outcome than your competitors, lower cost or higher price, and then something that makes it impossible for somebody else to mimic that. So moat is the second. So it's not synonymous with power because you can have a moat around a very undesirable piece of property and wouldn't get you far. But I think it is pretty synonymous with barrier. I think Warren Buffett, Charlie Munger, I admire enormously. I think I get credit for popularizing those concepts and I think the way they think about it is good. I'd say that 7 Powers is probably more systematic and comprehensive in saying that. I don't think. This is wonderful. I don't know if you've read any of the Microsoft antitrust literature that came out of their-",
+      "zh": "Hamilton Helmer (00:29:30):\n力量需要两样东西：收益和壁垒。你得有一件自己做得比竞争对手更好的事，带来更好的结果——成本更低，或者价格更高；然后还得有某种东西，让别人无法模仿这一点。护城河指的是第二样。所以它跟力量不是同义词，因为你完全可以在一块很糟糕的地产周围挖一条护城河，那对你没什么用。但我觉得它跟\"壁垒\"基本是同义的。沃伦·巴菲特和查理·芒格，我非常敬佩他们。我想推广这些概念的功劳应该记在他们头上，而且我认为他们的思考方式很好。我只会说，《7 Powers》在表述上大概更系统、更全面一些。我不觉得……这非常精彩。不知道你读过微软反垄断案衍生出来的那些文献没有——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:30:42):\nNo.",
+      "zh": "Lenny Rachitsky (00:30:42):\n没读过。"
+    },
+    {
+      "en": "Hamilton Helmer (00:30:42):\n...lawsuit, but there was a communication between Bill Gates and Warren Buffett where Warren Buffett was saying why he couldn't invest in Microsoft. He just didn't understand it. And so that meant the idea of network economies and what the moat was there he didn't understand. But I think the concept of a moat is a good one. The idea that you have something that gives you a refuge from competing forces.",
+      "zh": "Hamilton Helmer (00:30:42):\n……就是那场诉讼。当时比尔·盖茨和沃伦·巴菲特之间有过一次通信，巴菲特在里面解释他为什么不能投资微软。他就是看不懂这门生意。也就是说，网络经济这个概念，以及微软的护城河到底在哪里，他没弄明白。但我认为护城河是个好概念——你拥有某种东西，能让你在竞争力量面前有个避难所。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:31:14):\nIn terms of Warren Buffett, I found the quote about moats. Warren Buffett famously said, \"In business, I look for economic castles protected by unreachable moats.\"",
+      "zh": "Lenny Rachitsky (00:31:14):\n说到巴菲特，我找到了那句关于护城河的话。巴菲特有句名言：\"在商业上，我要找的是被无法逾越的护城河保护着的经济城堡。\""
+    },
+    {
+      "en": "Hamilton Helmer (00:31:22):\nRight. And so he's taking care of the benefit part by saying a castle.",
+      "zh": "Hamilton Helmer (00:31:22):\n对。他用\"城堡\"这个词，就把收益那部分照顾到了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:31:27):\nRight. He's got it covered.",
+      "zh": "Lenny Rachitsky (00:31:27):\n没错，他两头都覆盖了。"
+    },
+    {
+      "en": "Hamilton Helmer (00:31:29):\nBut one of the tricks to understanding power is you have to have a pretty good understanding of why it's a castle and not a shack. So I'll give you a Netflix example. So a company I admire a lot, and I think if some of the things that they had to do to develop their business were so important for their business that don't guarantee a castle. So for example, UI development, it's been an enormous amount of resources on trying to get just the very best UI, I mean a zillion AB tests, all kinds of things. Their recommendation engine, everybody's knows the story about how that went, their interface with the content world and all this. So those things are important. They're things they have to spend a lot of time and resources on, but they can largely be mimicked.",
+      "zh": "Hamilton Helmer (00:31:29):\n但理解力量的一个诀窍在于：你必须相当清楚地知道，它为什么是一座城堡，而不是一间棚屋。我给你举个 Netflix 的例子。这是我非常欣赏的一家公司。我觉得他们为了发展业务而不得不做的一些事情，对业务极其重要，但并不保证你能得到一座城堡。比如 UI 开发，他们投入了海量资源，就为了做出最好的 UI——数不清的 A/B 测试，各种手段。还有他们的推荐引擎，那段故事大家都知道；以及他们与内容行业的对接界面，等等。这些事情都很重要，都是他们必须花大量时间和资源去做的，但基本上都可以被模仿。"
+    },
+    {
+      "en": "(00:32:31):\nSo when Netflix in an earlier phase was fighting Blockbuster, when Blockbuster finally threw in the towel, said, \"Well, we done. Well, better do a mail or a DVD business.\" If you look at the Blockbuster site, their UI site, you couldn't tell it different from Netflix. They just copied it. And so all that thoughtfulness about which things you put first and how you structure it and all that to make this suitable was mimicable. So that's an understanding of looking at the properties you have and trying to figure out if they're a castle or a shack.",
+      "zh": "(00:32:31):\n所以在更早的阶段，Netflix 和 Blockbuster 打仗的时候，Blockbuster 最后认输投降，说：\"好吧，我们完了，我们也得做邮寄 DVD 的生意。\"如果你去看 Blockbuster 的网站，看他们的 UI，你根本分辨不出跟 Netflix 有什么区别。他们直接照抄。所以说，哪些内容放在前面、整体怎么组织，所有这些为了让产品好用而做的深思熟虑，都是可模仿的。这就是所谓\"审视你手上的这些属性，判断它们究竟是城堡还是棚屋\"的意思。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:33:06):\nI love that. This episode is brought to you by Paragon, the embedded integration platform for B2B SaaS product development teams. Are your users constantly requesting new integrations with other SaaS platforms that they use? Unfortunately, native product integrations take months of engineering to build and the maintenance never ends. Paragon enables your engineering team to ship integrations seven times faster than building in-house by removing the complexities around authentication, messy third-party APIs and debugging integration errors. Engineering teams at companies like CopyAI, Cinch, TLDB and over 100 other SaaS companies are using Paragon so they can focus their efforts on core product features, not integrations.",
+      "zh": "Lenny Rachitsky (00:33:06):\n我很喜欢这个说法。本期节目由 Paragon 赞助，它是面向 B2B SaaS 产品开发团队的嵌入式集成平台。你的用户是不是总在要求接入他们使用的其他 SaaS 平台？遗憾的是，原生产品集成要花上几个月的工程时间才能做出来，而且维护永无止境。Paragon 帮你把身份认证、杂乱的第三方 API、集成报错调试这些复杂性都处理掉，让工程团队交付集成的速度比自研快七倍。CopyAI、Cinch、TLDB 以及另外 100 多家 SaaS 公司的工程团队都在用 Paragon，这样他们就能把精力放在核心产品功能上，而不是集成上。"
+    },
+    {
+      "en": "(00:33:53):\nThe results, their shipping integrations on demand, which has led to higher product usage, better retention and more customer upsells. Visit useparagon.com/Lenny to see how Paragon can help you go to market faster with integrations today. That's use paragon.com/Lenny. So let's take this concept of 7 Powers. A lot of people listening to this are just like individual contributor product managers on teams building new products or iterating on products they already have. What do you suggest they do with this knowledge of there exists these ways to build benefits and barriers? I'm working on say a new product. What do you recommend they do? What's something they could do this week, next month to infuse these lessons into the products they're building?",
+      "zh": "(00:33:53):\n结果是：他们能按需交付集成，从而带来更高的产品使用率、更好的留存，以及更多的客户增购。访问 useparagon.com/Lenny，看看 Paragon 今天就能如何帮你借助集成更快上市。网址是 useparagon.com/Lenny。回到《7 Powers》这个概念。听这期节目的很多人，只是团队里的一线产品经理（individual contributor），在做新产品，或者迭代已有的产品。既然知道了存在这些构建收益和壁垒的方法，你建议他们怎么用这些知识？假设我正在做一个新产品，你建议他们做什么？这周、下个月可以做点什么，把这些经验融进自己正在做的产品里？"
+    },
+    {
+      "en": "Hamilton Helmer (00:34:41):\nI'd say they're a few and it's a little bit different. I'm not a great fan of the strategically driven organization because that idea, because it fuzzes over how this knowledge is useful at different stages in the business. And so for somebody in that position, say a product manager in an existing successful business. So it is important in terms of just understanding their business to know what their source of power is because they... And that can inform them about what it is that they're working for. And also they may see things since they're down in the weeds, they may see things that are important to that that they need to bring to other people's attention. Because they're the ones that really have the knowledge of what the heck's going on. There's another aspect I mentioned before, this idea of transforming, of starting up entirely new things. And usually... I wouldn't say, usually I say it's not uncommon for ideas about that to bubble up from down below.",
+      "zh": "Hamilton Helmer (00:34:41):\n我想说有几种情况，而且略有不同。我不太喜欢\"战略驱动型组织\"这个提法，因为这个概念模糊了一件事：这些知识在企业不同阶段的用处是不一样的。对于处在那个位置上的人，比如一家已经成功的现有业务里的产品经理，了解自己的业务的力量之源是什么很重要，因为这能让他们明白自己究竟在为什么而努力。而且，由于他们身处一线细节之中，可能会看到一些对力量之源很关键的东西，需要提请其他人注意。因为真正搞清楚状况到底如何的人，是他们。还有我之前提到的另一个方面，就是\"转型\"，也就是开创全新业务的想法。通常……我不会说\"通常\"，我说这种情况并不少见：这类想法是从下面冒上来的。"
+    },
+    {
+      "en": "(00:36:03):\nAnd so that's another source. So let's separate a business into three phases, origination, takeoff, and stability. So the answers I've given are more in the stability phase. In the takeoff phase, let's say you've launched a product, you've gotten customer traction, now you're in a phase where there's just very rapid growth, probably other entrants like you, what are you facing? What you're facing is remember that underneath all of this is a change in technology. That's what made the product market fit possible in the first place. But that doesn't just stop. That if you're in a technology wave, often there are all kinds of offshoots both for you and the compliments to your business and everything else going on at the same time.",
+      "zh": "(00:36:03):\n所以那是另一个来源。我们把一门生意分成三个阶段：起源（origination）、起飞（takeoff）和稳定（stability）。我刚才给的答案更多是针对稳定阶段。在起飞阶段，假设你已经发布了产品，获得了客户牵引力，现在进入了一个高速增长的阶段，很可能还有其他跟你类似的进入者，那你面对的是什么？你要记住，这一切底下是技术的变化。正是技术变化才让产品市场匹配（product-market fit）成为可能。但它不会就此停下。如果你正处在一波技术浪潮里，往往会同时冒出各种分支——既有你自己的机会，也有你业务的互补品，以及其他同时在发生的事情。"
+    },
+    {
+      "en": "(00:36:59):\nAnd to win at that stability phase, which is really a market share win, you have to be aware of those and understand, okay, we have to incorporate this new feature. Or maybe now things have gotten to the point where this new market segment is, our product is attractive before it wasn't. This is meat and potato stuff for somebody at that level and it may well be the decisive element in terms of whether you win that market share battle with the other contenders. And so you have a very, very important role at that point. And so I'd say the first thing to do with your question is to make sure you think about the different phases of this and then ask what those responsibilities are.",
+      "zh": "(00:36:59):\n而要赢下那个稳定阶段——本质上是一场市场份额之争——你必须意识到这些变化并理解它们：好，我们得把这个新功能纳进来；或者，现在情况变了，这个新的细分市场对我们的产品有吸引力了，而之前没有。对那个层级的人来说，这些都是最日常的基本功，但它很可能就是决定你能否在与其他对手的市场份额争夺战中胜出的关键因素。所以在那个节点上，你的角色非常非常重要。因此针对你的问题，我要说的第一件事就是：先确保你把这几个不同阶段想清楚，然后再问每个阶段各自的责任是什么。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:37:51):\nWhat about for people that are just trying to get better at being strategic, thinking strategically something every product leader is always encouraged to do, become a better strategic thinker, build as muscle of strategy, what do you often advise to people just get better at the stuff? Obviously read your book.",
+      "zh": "Lenny Rachitsky (00:37:51):\n那对于那些只是想提升战略能力的人呢？每个产品负责人都会被鼓励要有战略思维，成为更好的战略思考者，把战略练成一种肌肉记忆。你通常会给什么建议，让人在这方面变得更强？显然，读你的书是一条。"
+    },
+    {
+      "en": "Hamilton Helmer (00:38:09):\nRead the book, and then have conversations with your colleagues about the topic because as you internalize what that means and how, have conversations with them about do we really have this kind of power? What's going on here? What's important? What isn't. Those conversations tend to allow you to get a better grip on things. I mean in the case of Netflix, Reed actually had me come in and train the top a hundred people in Netflix and strategy. We actually ran classes in the company, but that's unusual I'd say. And I didn't have the book yet. And so I think the book gets people pretty far down that path already.",
+      "zh": "Hamilton Helmer (00:38:09):\n读书，然后跟同事就这个话题展开讨论。因为当你逐渐内化这些概念的含义和用法时，跟他们聊聊：我们真的拥有这种力量吗？这里到底发生了什么？什么是重要的，什么不重要？这类对话往往能让你把事情看得更透。就拿 Netflix 来说，Reed 当年真的把我请进去，给 Netflix 最高层的一百号人做战略培训。我们在公司内部开了课，但我觉得这种情况并不常见。而且那时候我还没写出这本书。所以我认为，这本书已经能让人在这条路上走得相当远了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:38:55):\nAnd you don't do that anymore, I imagine if someone wanted to do that today, not an option.",
+      "zh": "Lenny Rachitsky (00:38:55):\n我猜你现在不做这个了。如果今天有人想请你去讲课，应该是没戏了。"
+    },
+    {
+      "en": "Hamilton Helmer (00:38:59):\nI sadly don't have the time. I mean I do often do fireside chats at company meetings and that kind of thing, but not a full-blown course and I'm not teaching at Stanford anymore either. And so I don't. I enjoyed that immensely wonderful people to work with. But sadly I don't have the time.",
+      "zh": "Hamilton Helmer (00:38:59):\n很遗憾，我没时间了。我倒是经常在公司会议上做炉边对谈之类的活动，但不会开一整门课，我也不在斯坦福教书了。所以确实不做了。我非常享受那段经历，共事的人都特别棒。可惜现在没时间。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:39:23):\nYou're about to get a lot of requests for fireside chats. I hope you're ready. You mentioned AI at some point in our chat. I'm curious how you think AI is going to change your 7 Powers framework. Do you think defensibility goes down in general? Will certain forms of power become more important or harder to achieve? How do you think about AI?",
+      "zh": "Lenny Rachitsky (00:39:23):\n你马上会收到一大堆炉边对谈的邀请，希望你做好准备了。你在我们聊天中提到过 AI。我很好奇，你觉得 AI 会怎么改变你的\"七种力量\"框架？你认为防御性会普遍下降吗？某些力量会变得更重要，或者更难获得吗？你怎么看 AI？"
+    },
+    {
+      "en": "Hamilton Helmer (00:39:44):\nYeah, it's a great question. I mean we're all in this phase of wondering exactly how generative AI is going to play out. My own view, currently I don't see any change in seven powers from it in terms of an eighth power or something. But the issues that it brings up, like scale economies, I mean think of scale economies. If you have a fixed cost of trying to develop a model of a billion dollars or something or network effects, will AI models develop so that they learn in a way that for one user's interaction helps another user's interaction? That would be a powerful network economy. Or if it learns, if you think of if it learns about you and becomes a better psychiatrist or something, then that's a switching cost. So all these things are relevant to which business models will work and I find that useful.",
+      "zh": "Hamilton Helmer (00:39:44):\n这是个好问题。我们都处在这样一个阶段：琢磨生成式 AI 究竟会怎么演化。就我目前的看法，我不认为它会给七种力量带来什么变化，比如冒出第八种力量之类的。但它引出的那些议题是有意义的，比如规模经济——想想规模经济：如果你开发一个模型的固定成本是十亿美元量级；再比如网络效应：AI 模型会不会演化成这样一种学习方式，一个用户的交互能改善另一个用户的交互体验？那就会形成强大的网络经济。或者说，如果它了解你之后，变成一个更好的心理医生之类的角色，那就是转换成本。所有这些都关系到哪些商业模式能跑通，我觉得这个视角很有用。"
+    },
+    {
+      "en": "(00:40:51):\nBut I think in general, the way I think about it is it's a standard form of potentially very powerful technology that is being introduced into the business world and just asking how that plays out. I currently tend to think of that there's three types of plays. There's the company that's the technology play itself. So if you think of microprocessors, it would be Intel. There's the companies that wouldn't exist without the technology. So for semiconductors it would be Microsoft. And then there are the companies that utilize the technology, but it had existed before and after. So for semiconductors it would be automobiles. They used a ton of chips, but there were still cars before, after.",
+      "zh": "(00:40:51):\n但总体上，我的看法是：它是一种可能极其强大的技术，正被引入商业世界，我们要问的就是它会如何展开。我目前倾向于把它分成三类玩法。第一类是技术本身的公司。以微处理器为例，那就是英特尔。第二类是没有这项技术就不会存在的公司。以半导体为例，那就是微软。第三类是使用这项技术、但在技术出现前后都存在的公司。以半导体为例，那就是汽车业。它们用了大量芯片，但汽车在此之前存在，在此之后也照样存在。"
+    },
+    {
+      "en": "(00:41:48):\nAnd so I'm of the view, I'm very much uncertain at this point that generative AI, its biggest impact will be that tertiary class. It will be used in a lot of things that existed before and exist after, but are made better by it like semiconductors and automobiles. And so it reminds me, if you think of really big technology shifts like this, it reminds me of electricity. When electricity came, you could completely reconfigure a factory floor. You no longer had to have... You could have the power source essentially at the operating unit of an operator. But that took a lot of redesign, incorporation, investment, learning, complements, all kinds of stuff. I tend to think this will be more like that. There will be some pure cases. People will want to have them write their term paper with ChatGPT or something. But if you think of businesses, it's hard for me to think of a single functional area in a business that with redesign couldn't benefit. So accounting, HR, R&D all have uses of this but requires incorporation, which is always troublesome.",
+      "zh": "(00:41:48):\n所以我倾向于认为——当然此刻我还非常不确定——生成式 AI 最大的影响会落在第三类上。它会被用在很多本来就存在、之后也继续存在的事物上，只是因为这些事物用了它而变得更好，就像半导体之于汽车。这让我想起电力。如果你回想这种真正重大的技术变革，电力就是个例子。电力出现后，你可以彻底重新配置工厂车间。你不再需要……你基本上可以把动力源放到操作工人的作业单元旁边。但那需要大量的重新设计、整合、投资、学习、配套设施等等。我倾向于认为这次会更像那样。会有一些纯粹的案例，比如有人想让 ChatGPT 帮自己写学期论文之类的。但如果从企业角度看，我很难想出有哪个职能领域，在经过重新设计之后不能从中受益。会计、人力资源、研发都能用上它，但都需要整合落地，而整合从来都是件麻烦事。"
+    },
+    {
+      "en": "(00:43:30):\nAnd so that's my view. But there certainly will be businesses that couldn't exist without it. And there's some that are coming up and some of those are in fact the businesses that empower the tertiary need, they're the ones that bring in. But if you go back, this will date me, but if you go back into business history, back in, I guess it was the 90s, there was this thing called business process re-engineering, the idea that you could take a computer sensibility into business processes, redesign them and get these monstrous cost savings. And it was a gigantic consulting opportunity for people. Whole companies got developed based on that and it feels more like that to me, but it's very interesting. I could be wrong, but it feels different than crypto. It feels like there's more of a real ultimate use case. I mean, if it really is true what they say that a 50% improvement in programming efficacy is not uncommon, just that proposition alone is worth an awful lot of money if you think how many programmers are in the world.",
+      "zh": "(00:43:30):\n这就是我的看法。当然，肯定会有一些没有它就无法存在的企业。现在已经有一些冒出来了，其中有些恰恰是在为第三类需求提供支撑的公司，是它们把技术带进来的。不过如果你回顾商业史——这话会暴露我的年纪——大概是九十年代吧，当时有个东西叫\"业务流程再造\"（business process re-engineering），核心思路是把计算机的思维带入业务流程，重新设计流程，从而获得惊人的成本节约。那对咨询行业来说是个巨大的机会，一批公司就是靠这个发展起来的。我感觉这次更像那个，但这很有意思。我可能判断错了，但它给我的感觉跟加密货币不一样。它似乎有一个更实在的最终应用场景。我是说，如果他们说的属实——编程效率提升 50% 并不罕见——光这一条就值一大笔钱，你想想全世界有多少程序员。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:44:56):\nNo question. You mentioned eighth power. I just want to check, is there an emerging eighth power you wish you maybe would've included or maybe added in the future that's like, \"Oh, maybe this is on the edge,\" or it's like, \"Nope, we got these seven?\"",
+      "zh": "Lenny Rachitsky (00:44:56):\n毫无疑问。你提到了第八种力量。我想确认一下：有没有某种正在浮现的第八种力量，让你觉得当初或许该把它写进去，或者未来可能会补上，像是\"嗯，也许这个已经在边缘上了\"？还是说\"没有，就这七种\"？"
+    },
+    {
+      "en": "Hamilton Helmer (00:45:15):\nIt's a great question. I'm always looking for it because if you find it it probably means it's so obscure there, it'll also be a great investment opportunity. We're looking all the time, but so far, no. So far I'm pretty satisfied that seven is an exhaustive set, but never say never. That's an empirical seven, not a theoretical seven.",
+      "zh": "Hamilton Helmer (00:45:15):\n好问题。我一直在找，因为如果真找到了，那多半意味着它极其隐蔽，同时也会是个绝佳的投资机会。我们一直在留意，但到目前为止，没有。目前我相当确信这七种构成了一个穷尽的集合，不过话不能说死。这是一个经验意义上的\"七\"，不是理论推导出来的\"七\"。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:45:37):\nIf we start seeing you making incredible returns, you've clearly found an eighth power [inaudible 00:45:41]-",
+      "zh": "Lenny Rachitsky (00:45:37):\n要是我们哪天看到你投资回报高得离谱，那显然是你找到第八种力量了[听不清 00:45:41]——"
+    },
+    {
+      "en": "Hamilton Helmer (00:45:41):\nThat's right.",
+      "zh": "Hamilton Helmer (00:45:41):\n没错。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:45:43):\nI want to close one thread on a power that you mentioned that is often a pitfall, which is around process power and basically execution. A lot of people think so in a lot of decks it's like, oh, we have the most amazing team, we move the fastest, we're earliest. You mentioned how rarely is that actually a power actually being able to execute and create a process that is an actual barrier? Can you just talk a bit more about that to help people understand okay, it's probably not our power?",
+      "zh": "Lenny Rachitsky (00:45:43):\n我想收尾一个话题，关于你提到的一种常常被误认的力量，也就是流程力量，本质上关乎执行力。很多人这么以为，所以在很多融资 PPT 里都会写：我们有最牛的团队，我们跑得最快，我们入场最早。你说过，真正能靠执行、靠打造出一套构成实际壁垒的流程而形成力量的情况，其实非常罕见。能不能再多讲讲这一点，帮大家理解：好吧，这多半不是我们的力量所在？"
+    },
+    {
+      "en": "Hamilton Helmer (00:46:09):\nOne of the great thinkers in strategy was this Harvard professor Michael Porter, and he in probably 40 years ago, made the very controversial statement that operational excellence is not strategy. He got a lot of people of the Harvard Business School faculty really mad at him because that's what their careers were about and it sounded like he was dissing them. But the point he was making was when you get to this end state, if you already have power that things that drive operational excellence can be mimicked because you can hire a consulting firm who has best practices, knowledges that come in and get you up to snuff. You can hire people from your competitors who know how to do it better. And that's true, but it's also true in this takeoff phase in a business that we talked about before, when you're trying to attain competitive position, operational excellence is everything.",
+      "zh": "Hamilton Helmer (00:46:09):\n战略领域最伟大的思想家之一是哈佛教授迈克尔·波特。大概四十年前，他提出了一个极具争议的观点：运营卓越不是战略。这让哈佛商学院的很多教授非常恼火，因为他们的整个职业生涯就是围绕这个展开的，听起来他像是在贬低他们。但他想说的是：当你走到终局状态，如果你已经拥有了力量，那些驱动运营卓越的做法是可以被模仿的——你可以请一家掌握最佳实践知识的咨询公司进来，把你提升到应有水准；你也可以从竞争对手那里挖来更懂怎么做的人。这是事实。但在我们前面谈到的企业起飞阶段，当你还在争取竞争地位的时候，运营卓越就是一切。"
+    },
+    {
+      "en": "(00:47:14):\nAnd so if you think of strategy, not statically endpoints like Professor Porter was, but if you look at dynamically how you get there, operational excellence is essential for a strategy. So think of those things I mentioned before about Netflix, about their UI and recommendation engine and so on, or international rollout, all those things. They were in a battle to get more subscribers than other people and those were critical for that. But in themselves, they're critical in attaining competitive position, but in themselves, they're not sources of power typically, unless there's some very tight considerations here or very demanding considerations for the... Unless if they have to be material, but they also have to be opaque or some way people can't easily imitate them. Either they don't understand what's going on or they might be opaque. So for example, think of TSMC. So when they put up the latest fab and get that operational, are there a lot of steps in doing that?",
+      "zh": "(00:47:14)：\n所以，如果你不像波特教授那样静态地看待战略的终局，而是动态地看你怎么走到那一步，那么卓越运营对战略来说是不可或缺的。想想我前面提到的 Netflix 的那些东西——它的 UI、推荐引擎等等，还有国际化的推进，所有这些。他们当时是在打一场争夺订阅用户的仗，要比别人拿到更多用户，这些东西对此至关重要。它们在获取竞争地位的过程中确实关键，但就其本身而言，通常并不是力量的来源——除非这里有一些非常严苛的条件……除非它们既足够重要，又足够不透明，或者说别人没法轻易模仿。要么别人搞不懂里面到底发生了什么，要么它本身就是不透明的。举个例子，想想台积电。当他们建起最新的晶圆厂并让它运转起来时，这中间是不是有大量的步骤？"
+    },
+    {
+      "en": "(00:48:43):\nThey know how to do with their staff is trained to do it, but it's not documented necessarily and you can't imitate it. Then maybe they have it. I don't know if they have process power or not, but it takes that level of complexity. In my book, I use the example of Toyota and a car manufacturing is complex enough that you can have this opacity in terms of material steps, but it's not common. So if you're in a stability phase of business, you're stuck with this funny thing, which is most of your day is on those issues and it should be because if you don't do it, a competitor can and they can end up better than you. And so you're on a treadmill and that's the way business is. That's fine. And if you stop running that treadmill, you get creamed. So you got to do it, it's most of your day, but it's not power. And there are those rare cases where it's so material and so inimitable that it can be power, but they're rare.",
+      "zh": "(00:48:43)：\n他们知道怎么做，员工受过训练会做，但这些未必被写成文档，你也没法模仿。那也许他们就拥有这种力量。我不知道他们到底有没有流程力量（Process Power），但需要达到那种复杂程度才行。我在书里用了丰田的例子：汽车制造足够复杂，所以在那些实质性的步骤上可以存在这种不透明性，但这种情况并不常见。所以如果你的企业处在稳定期，你就会陷入一个很有意思的处境：你一天中的大部分时间都花在这些事情上，而且本该如此，因为你不做，竞争对手就会做，最后可能比你更强。于是你就在跑步机上停不下来，生意就是这样。这没问题。可一旦你从跑步机上停下来，就会被碾压。所以你必须做，它占掉你一天的大部分时间，但它不是力量。当然也有极少数情况，某件事既足够重要又足够难以模仿，以至于能构成力量，但那种情况很罕见。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:50:02):\nI like the heuristic that if you haven't written it down or you can't describe it, that might be a sign that maybe process power is a power of yours.",
+      "zh": "Lenny Rachitsky (00:50:02)：\n我很喜欢这个判断标准：如果你没把它写下来，或者你根本描述不出来，那可能就是个信号——流程力量或许正是你的力量之一。"
+    },
+    {
+      "en": "Hamilton Helmer (00:50:13):\nYeah. And there isn't a consulting firm that offers to bring you up to speed on that.",
+      "zh": "Hamilton Helmer (00:50:13)：\n对。而且市面上没有哪家咨询公司能提供这项服务，把你在这件事上带到同等水平。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:50:20):\nThey'll make you more like Amazon as a service. Kind of along these same lines, you talk about how the only things that create value in a company are power, market size and operational excellence. And I think hearing that will blow a lot of people's minds because they think there's so many things that contribute to the value of a company and you whittle it down to these three things. What can you say about that insight?",
+      "zh": "Lenny Rachitsky (00:50:20)：\n他们会把你变得更像亚马逊云服务（AWS）。顺着同样的思路，你谈到一家公司里真正创造价值的只有三样东西：力量、市场规模和卓越运营。我觉得很多人听到这个会很震惊，因为他们认为影响公司价值的因素多得数不清，而你把它精简到了这三样。关于这个洞察，你能说点什么？"
+    },
+    {
+      "en": "Hamilton Helmer (00:50:47):\nSo I'd say they're right and I'm right. They're right because there are this incredible... I mean business is really hard and there are just a multitude of things you have to pay attention for. I'm right because all those things fall into those three categories. So it's an exhaustive set and it simply comes out of the math. So we're both right I'd say.",
+      "zh": "Hamilton Helmer (00:50:47)：\n我会说，他们是对的，我也是对的。他们对，是因为确实有海量的……我是说，做生意真的很难，你必须留意的东西多到数不清。我对，是因为所有这些东西都可以归进这三个类别。所以这是一个穷尽的分类，而且它就是从数学里推出来的。所以我会说，我们都对。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:51:16):\nFinal question, the intent of a lot of your work is to empower founders. I'm curious if you've noticed any broad economic trends or shifts that you think will make life easier or harder for founders in the coming years?",
+      "zh": "Lenny Rachitsky (00:51:16)：\n最后一个问题。你很多工作的意图都是赋能创始人。我很好奇，你有没有注意到什么大的经济趋势或变化，你觉得会让未来几年创始人的日子更好过或更难过？"
+    },
+    {
+      "en": "Hamilton Helmer (00:51:32):\nPersonally, I am very, very concerned about the debt trajectory of the United States and of many countries around the world, but I'll pick on the United States, but it's a trend going on everywhere. We're on a trajectory for this extremely high indebtedness. And so if you think about the last 30 years, right? There's been a crisis about once every 10 years. So there's the dot-com bust, there's the financial crisis, there was COVID. Nothing makes me think that the frequency will be a lot less. I don't know what, who knows? These are all uncertain events. But imagine if we got to one of those and we had no dry powder and dry powder for us is the ability to heavily deficit spend take on debt. And fortunately our government did that in both the financial crisis and in COVID. And because that people had jobs. My own view about the financial crisis is that if we hadn't done that, plus having Ben Bernanke as the head of the Fed, we would've gone into another great depression.",
+      "zh": "Hamilton Helmer (00:51:32)：\n就我个人而言，我非常非常担心美国以及世界上许多国家的债务走势——我就拿美国来说吧，但这个趋势到处都在发生。我们正走在一条通往极高负债的轨道上。你想想过去 30 年，对吧？大约每 10 年就有一次危机。互联网泡沫破裂、金融危机、新冠疫情。没有任何理由让我觉得这个频率会大幅降低。我不知道下一次会是什么，谁知道呢？这些都是不确定事件。但设想一下，如果我们又碰上一次这样的危机，而手里已经没有\"弹药\"了——对我们来说，所谓弹药就是大规模赤字支出、大举借债的能力。所幸在金融危机和新冠期间，我们的政府都这么做了。正因为如此，人们才保住了工作。我自己对金融危机的看法是：如果当时没有那样做，再加上没有本·伯南克执掌美联储，我们恐怕已经陷入又一场大萧条了。"
+    },
+    {
+      "en": "(00:52:52):\nIt was that ugly. So this current debt trajectory, you don't know how long it will take exactly when, but eventually that will mean we will not have dry powder. People will not respect the credit worthiness of this country. So that worries me a lot. And it utterly will affect the idea of company founding because if you get into a crisis like that, the capital markets lock up and it gets very difficult to do anything. And to really stretch my credibility here, I'll opine on just how hard a problem this is to solve. The reason this is so difficult for this country to solve and other countries is that it is right at the crux of the delicate dance between capitalism and democracy. So if you think about the problem, of course that's driving all this is entitlements. There's discretionary spending, certain recovery programs and stuff, but those can go away. The underlying trend that people just can't get their arms around is entitlements. And anybody who looks at the numbers can see that. Every economist knows that. But that's not an easy fix.",
+      "zh": "(00:52:52)：\n当时的局面就是那么难看。所以现在这条债务轨迹，你不知道具体还要多久、什么时候会发生，但最终它意味着我们将不再有弹药。人们不会再认可这个国家的信用。这让我非常担忧。而且它会彻底影响到创业这件事，因为一旦陷入那样的危机，资本市场就会冻结，你想做任何事都会变得极其困难。接下来我要冒点风险、超出自己的专业可信度范围，来谈谈这个问题到底有多难解。这个问题对美国、对其他国家之所以如此难解，是因为它正好处在资本主义与民主之间那场微妙博弈的核心。你想想这个问题的根源，推动这一切的当然是福利性支出（entitlements）。也有可自由支配的支出、某些复苏计划之类的，但那些是可以砍掉的。真正让人束手无策的底层趋势，是福利性支出。任何看过数字的人都能看出来，每个经济学家都知道。但这不是个好解决的问题。"
+    },
+    {
+      "en": "(00:54:18):\nAnd the reason it's not an easy fix is there are two opposing views of what's going on, and there's no way to resolve those two views. One is that capitalism is rapacious and results in more and more inequality and the government has to do something about it. And the other is that the government is on a path that is creeping socialism that will undermine our freedom and economic sufficiency. And the poster child for the rapacious capitalism. One is, I don't know if you've seen the recent analysis of inequality in the United States just came out, much more robust analysis. And it said that basically inequality in the last 60 years of the United States is unchanged, but that's post-transfer, post-tax inequality, which basically says the amount of taxing and transferring going on was about right. So it says that the amount we're spending is about right from that perspective, that it compensates for the other inequities and we should be spending that much so we should tax more.",
+      "zh": "(00:54:18)：\n之所以不好解决，是因为对现状存在两种截然对立的看法，而且这两种看法根本无法调和。一种认为资本主义贪得无厌，导致越来越严重的不平等，政府必须有所作为。另一种认为政府正走在一条渐进社会主义的道路上，会侵蚀我们的自由和经济上的自足。先说\"贪婪资本主义\"这一派的典型论据。我不知道你有没有看到最近刚发布的那份关于美国不平等的分析，是一份严谨得多的研究。它基本上说，美国过去 60 年的不平等程度没有变化——但那是转移支付之后、税收之后的不平等，这基本等于说，目前的征税和转移支付规模大致是合适的。也就是说，从这个角度看，我们的支出规模是对的，它补偿了其他方面的不公，我们就该花这么多钱，所以我们应该征更多的税。"
+    },
+    {
+      "en": "(00:55:30):\nAnd the poster child for the other point of view of the dangers of government is the steadily increasing without interruption percentage of the economy that is government. And to levels that 75 years ago, people would've thought absolutely impossible. So there are these two views about what's going on. One is that we're compensating for the normal inequities of capitalism, and the other is that we're headed down a path to socialism and ruin. And that leads to a deadlock, which is you don't tax anymore and you don't cut spending and that leaves deficits. So anyway, a long, long rant, sorry but that trend is extremely politically difficult to deal with and extremely threatening and that concerns me immensely.",
+      "zh": "(00:55:30)：\n而另一派——警惕政府危险的那一派——的典型论据是：政府在经济中所占的比例持续不断地上升，从未中断，而且升到了 75 年前人们认为绝对不可能的水平。所以对现状就有这两种看法：一种认为我们是在补偿资本主义天然带来的不公，另一种认为我们正走向社会主义和毁灭。这就导致了僵局：既不加税，也不削减支出，剩下的就是赤字。总之，抱歉发了这么长一通牢骚，但这个趋势在政治上极难处理，同时又极具威胁性，这让我忧心忡忡。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:56:32):\nNot to leave listeners with a very sad state of affairs.",
+      "zh": "Lenny Rachitsky (00:56:32)：\n可别给听众留下这么一幅惨兮兮的图景啊。"
+    },
+    {
+      "en": "Hamilton Helmer (00:56:36):\nYeah, sorry.",
+      "zh": "Hamilton Helmer (00:56:36)：\n是啊，抱歉。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:56:37):\nNo, no. I think this is important. I think it's important people think about this and know these things. Is there anything that gives you hope? Is there anything that gets you excited about either for founders or anyone in general, just to leave folks with maybe on a happy?",
+      "zh": "Lenny Rachitsky (00:56:37)：\n不不，我觉得这很重要。我认为让大家思考这些、了解这些很重要。有没有什么让你抱有希望的东西？有没有什么让你感到兴奋的事——无论是对创始人还是对所有人——好让大家在结束时心情稍微愉快一点？"
+    },
+    {
+      "en": "Hamilton Helmer (00:56:50):\nYeah, I mean, I am an optimist really in a way, and I do. There's a famous Austrian and eventually American economist named Joseph Schumpeter who wrote this wonderful book Theory of Economic Development way back when over a hundred years ago, where he took the unusual view of saying that the vitality of an economy depended on entrepreneurs. And I ascribe to that. I think that creativity and action are the ways society and people advance. And I think the US's and a free society has huge advantages in that. And I think that I feel very lucky to be in a place I'm in Silicon Valley, but to be in a place in a country where that is vital and active and I think that's ground zero for me. And so I think you see that alive and well, I think. And there are people that are very Enthusiastic about that as I am.",
+      "zh": "Hamilton Helmer (00:56:50)：\n有的。其实从某种意义上说，我是个乐观主义者，确实是。有一位著名的奥地利经济学家、后来成为美国经济学家的约瑟夫·熊彼特，早在一百多年前写了一本精彩的书《经济发展理论》，他在书中提出了一个不同寻常的观点：一个经济的活力取决于企业家。我认同这一点。我认为创造力和行动才是社会与人得以进步的方式。我也认为美国和自由社会在这方面有巨大的优势。我觉得自己非常幸运，能身处硅谷这样的地方，身处一个把这件事视为命脉、充满活力的国家——对我来说，那就是一切的起点。所以我认为，你能看到这股力量依然生机勃勃。而且有一批人和我一样，对此满怀热情。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:58:12):\nBeautiful way to close out our chat. Is there anything else you want to share before we get to our very exciting lightning round? Is there anything you want to leave listeners with or any last tidbit of advice?",
+      "zh": "Lenny Rachitsky (00:58:12):\n用这样的方式为我们的对谈收尾，真是再好不过了。在进入激动人心的快问快答环节之前，你还有什么想分享的吗？有没有什么想留给听众的话，或者最后一点建议？"
+    },
+    {
+      "en": "Hamilton Helmer (00:58:22):\nI alluded to it before, but just that remember, action is the first principle of business. You do stuff and my book is very oriented towards that. The idea was not to tell you what to do, but to give you guideposts while you're on that journey. People that are enthused about it, I encourage you to do stuff. That's where it all starts and I can think about it and maybe help a little bit, but it's mostly doing stuff.",
+      "zh": "Hamilton Helmer (00:58:22):\n我前面提到过，但还是要再说一遍：记住，行动是商业的第一原则。你得去做事，我的书也正是围绕这一点写的。它的目的不是告诉你该做什么，而是在你踏上这段旅程时给你一些路标。对那些对此充满热情的人，我想说：去做事吧。一切都从这里开始。我可以思考，也许能帮上一点忙，但最重要的还是动手去做。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:58:59):\nI love that point so much. It was something I was going to touch on but I didn't get to is just there's so many people that just sit around and theorize about a strategy of their business, especially in their early stage. Here's our grand master plan, here's an amazing strategy or just read about startup ideas and don't actually try it. I love this final note of just try it. Just do it. Don't just sit there and-",
+      "zh": "Lenny Rachitsky (00:59:18)——抱歉，应为 Lenny Rachitsky (00:58:59):\n我太喜欢这一点了。这本来也是我想聊、但没来得及展开的话题：有太多人只是坐在那里空谈自己公司的战略，尤其是在早期阶段。这是我们的宏伟蓝图，这是一套绝妙的战略——或者只是读一堆创业点子，却从不真正去试。我很喜欢你最后这个落点：去试试，去做，别光坐在那儿——"
+    },
+    {
+      "en": "Hamilton Helmer (00:59:18):\nYeah, yeah, just do it. And life is full of surprises. You'll end up in a place you didn't expect.",
+      "zh": "Hamilton Helmer (00:59:18):\n对，对，就是去做。而且人生充满意外，你最终会走到一个自己都没预料到的地方。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:59:24):\nAmazing. Speaking of ending up in a place you didn't expect, it's time for our very exciting lightning round. Are you ready?",
+      "zh": "Lenny Rachitsky (00:59:24):\n太棒了。说到\"走到一个自己都没预料到的地方\"，现在正是我们激动人心的快问快答时间。准备好了吗？"
+    },
+    {
+      "en": "Hamilton Helmer (00:59:32):\nOh, sure. I'll do my best here. I'm not very good on lightning.",
+      "zh": "Hamilton Helmer (00:59:32):\n哦，当然。我尽力吧，我不太擅长快问快答。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:59:37):\nFirst question, what are two or three books that you've recommended most to other people?",
+      "zh": "Lenny Rachitsky (00:59:37):\n第一个问题：你最常推荐给别人的两三本书是什么？"
+    },
+    {
+      "en": "Hamilton Helmer (00:59:42):\nOne book that is extremely wonky, and I can only take it in very small doses, but is magnificent, is one called The Road to Reality by Roger Penrose, who's this brilliant mathematician. And it will be very daunting for anybody unless you're a deep math person, but his brilliance in erudition just shines through in this thing. And it's an amazing book. I would say there's another book, boy, I wish I could remember the name. Maybe you can get the name of the author called Gene by this geneticist. And I think he's a Harvard Medical School professor that's about the history of genetics and he is an absolutely luminous writer. I mean, it puts me to shame. I'm embarrassed when I read it because I think how pedestrian my writing is and incredibly knowledgeable about the history of genetics and I think that's such an important topic. So those are two that I would recommend highly, fairly wonky, but I like them both.",
+      "zh": "Hamilton Helmer (00:59:42):\n有一本极其硬核的书，我自己也只能一小口一小口地啃，但它非常了不起，叫《通向实在之路》（The Road to Reality），作者是罗杰·彭罗斯（Roger Penrose），一位才华横溢的数学家。除非你是深谙数学的人，否则读起来会相当吃力，但他的才智与学识在书中处处闪光。真是一本好书。还有一本，唉，我要是能想起书名就好了。也许你能查到作者的名字——是一位遗传学家写的《基因传》（Gene）。我记得他是哈佛医学院的教授，这本书讲的是遗传学的历史，而他的文笔实在是光彩照人。我是说，让我自惭形秽。读的时候我都不好意思，觉得自己的文字太平淡了。他对遗传学史的掌握也极其深厚，而我认为这是个非常重要的主题。所以这两本我都强烈推荐，都挺硬核的，但我都很喜欢。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:00:56):\nI love them. The author, I just looked him up. Siddhartha Mukherjee.",
+      "zh": "Lenny Rachitsky (01:00:56):\n我很喜欢。作者我刚查了一下，悉达多·穆克吉（Siddhartha Mukherjee）。"
+    },
+    {
+      "en": "Hamilton Helmer (01:01:01):\nYes. Just amazing. You read it and you go, \"How did he think of that phrasing?\" I mean, it's just, he's amazing.",
+      "zh": "Hamilton Helmer (01:01:01):\n对。简直神了。你读的时候会想：\"他是怎么想出这样的措辞的？\"我是说，他真的太厉害了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:01:10):\nDo you have a favorite recent movie or TV show you really enjoyed?",
+      "zh": "Lenny Rachitsky (01:01:10):\n最近有没有哪部电影或剧集是你特别喜欢的？"
+    },
+    {
+      "en": "Hamilton Helmer (01:01:14):\nI'm a huge movie fan and have been all my life, and I'm particularly keen on animated films. But the movie that I've recently seen that I liked particularly it was American Fiction. I thought that was... It didn't make any of the easy choices in a movie and as a result was just incredibly interesting and thoughtful I thought.",
+      "zh": "Hamilton Helmer (01:01:14):\n我是个超级影迷，一辈子都是，尤其偏爱动画电影。不过最近看的、我特别喜欢的一部是《美国小说》（American Fiction）。我觉得它……它没有走任何一条电影里常见的省事路线，结果就是格外有趣、格外有想法。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:01:39):\nDo you have a favorite product you recently discovered that you really love?",
+      "zh": "Lenny Rachitsky (01:01:39):\n最近有没有发现什么让你特别喜欢的产品？"
+    },
+    {
+      "en": "Hamilton Helmer (01:01:43):\nIn my office, just this last week, we actually put a Persian rug in our entry room, and this is what's called a Farahan Sarouk rug and it's 150 years old. And it had an effect in me that I didn't expect, which is it is a work of great beauty. And it was before, it was all hand-done before machines. You get all this wonderful variation of the actual icons in the rug and the different dye colors. And I find that every morning when I walk in, I go, \"That's really beautiful,\" and it's uplifting and it shows you the importance of, or the value of the quality of art. I mean, just blows my mind actually. So that's probably not the usual product discussion that you get.",
+      "zh": "Hamilton Helmer (01:01:43):\n就在上周，我们在办公室的门厅铺了一张波斯地毯，是所谓的法拉罕-萨鲁克（Farahan Sarouk）地毯，有 150 年历史了。它给我带来的感受出乎意料：这是一件极美的作品。它诞生于机器出现之前，全部由手工织成。地毯上那些图案纹样、各种染料的颜色，都有美妙的细微变化。我发现每天早上走进来，我都会想：\"真美啊。\"它让人心情振奋，也让你体会到艺术品质的分量、艺术品质的价值。说真的，它让我震撼。所以这大概不是你平时听到的那种产品答案。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:02:50):\nNo, I love that answer. Recently we've had some really unique choices. One is a very nice Mercedes and a Rivian and a minivan recently. We've got a lot of very nice things.",
+      "zh": "Lenny Rachitsky (01:02:50):\n不，我很喜欢这个回答。最近我们收到的答案都挺特别的：有人说是很不错的奔驰，有人说是 Rivian，还有人说是一辆小型货车（minivan）。好东西还真不少。"
+    },
+    {
+      "en": "Hamilton Helmer (01:03:00):\nOh, that's great. I'm a car guy too, so I didn't answer on the car question.",
+      "zh": "Hamilton Helmer (01:03:00):\n哦，那太好了。我也是个车迷，所以刚才没往车这个方向答。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:03:05):\nOh man, I love that. We have Rory Sutherland coming on the podcast soon. He is one of the leaders of Ogilvy and he has a whole thing about how buying a home is the best value of art to buy art if you live in a home that makes you feel inspired and is beautiful.",
+      "zh": "Lenny Rachitsky (01:03:05):\n哎呀，我太喜欢了。Rory Sutherland 很快也要来上我们的播客。他是奥美（Ogilvy）的领军人物之一，他有个观点：买房是最划算的艺术投资——如果你住在一个能让你受到启发、又很美的房子里，那就是在买艺术。"
+    },
+    {
+      "en": "Hamilton Helmer (01:03:20):\nYeah, I'm a big believer in that. I mean, I think that your place and how you connect to it has an important grounding effect. And then before I talked earlier about creativity and I think surrounding yourself in an environment that stimulates that is really important. And so I couldn't agree with him more.",
+      "zh": "Hamilton Helmer (01:03:20):\n是的，我非常认同。我觉得你身处的空间、以及你与它的连接，有一种重要的\"定锚\"作用。另外我前面谈到创造力，我认为让自己处在一个能激发创造力的环境里非常重要。所以我完全同意他的看法。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:03:51):\nTwo more questions. Do you have a favorite life motto that you often think about, come back to share with friends or family?",
+      "zh": "Lenny Rachitsky (01:03:51):\n还有两个问题。有没有哪句人生格言是你常常想起、反复拿出来跟朋友或家人分享的？"
+    },
+    {
+      "en": "Hamilton Helmer (01:03:58):\nOne is what Clint Eastwood's advice to actors, which is don't just do something, stand there. And so there are a lot of things that are long-termish with low signal to noise. And you can often just do a lot of stuff that you think makes a difference, but it really doesn't. And so that's one. The other one which is somewhat more profound I think was one that I had a famous Sri Lankan journalist was a mentor of mine and very dear friend, and he had a favorite expression that I adhere to all the time, which is everything is always about something else.",
+      "zh": "Hamilton Helmer (01:03:58):\n一句是克林特·伊斯特伍德（Clint Eastwood）给演员的建议：\"别光顾着做点什么，站在那儿。\"很多事情是长周期的，信噪比很低。你常常可以做一大堆自以为有用的事，其实根本没用。这是一句。另一句我觉得更深刻一些：我有一位导师兼挚友，是斯里兰卡一位很有名的记者，他有句口头禅，我一直奉为准则——\"一切事情，永远关乎的是别的东西。\""
+    },
+    {
+      "en": "Lenny Rachitsky (01:04:49):\nWow. Deep.",
+      "zh": "Lenny Rachitsky (01:04:49):\n哇，好深刻。"
+    },
+    {
+      "en": "Hamilton Helmer (01:04:53):\nAnd that's so true if you're dealing with this power stuff when if you really dig down, everything is always about something else.",
+      "zh": "Hamilton Helmer (01:04:53):\n如果你在琢磨\"力量\"这套东西，就会发现这话太对了：只要真正往下挖，一切事情永远关乎的是别的东西。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:04:58):\nSpeaking of power, final question. People that have a lot of power are leaders in the world. I'm curious, do you have a favorite historical leader?",
+      "zh": "Lenny Rachitsky (01:04:58):\n说到力量（power），最后一个问题。掌握巨大力量的人往往是世界的领导者。我很好奇，你有没有最喜欢的历史人物中的领袖？"
+    },
+    {
+      "en": "Hamilton Helmer (01:05:07):\nSo yeah. I have some that I admire a great deal. I'm a tremendous fan of Winston Churchill's. Most really great people are quirky and he qualified. There are things you could say about him that you might not have liked that so much, but he was a genius and had great fortitude, human sense. He understood things long before other people. I've give him high marks. Some of the great artists I admire enormously. I'm reading a book right now on the last 20 years of Michelangelo, which wonderful book actually, and which is a very interesting period because in his first 70 years he finished up all that, he wasn't going to do sculpture anymore. He just finished The Last Judgment, which was the wall of the Sistine Chapel.",
+      "zh": "Hamilton Helmer (01:05:07):\n有的。有几位我非常敬佩。我是温斯顿·丘吉尔的超级拥趸。真正伟大的人大多有些古怪，他也不例外。他身上有些事你可能不那么喜欢，但他是个天才，有极强的意志力，也有对人性的洞察。他比别人早很久就看明白了很多事。我给他打高分。还有一些伟大的艺术家，我也极为仰慕。我现在正在读一本讲米开朗基罗最后二十年的书，其实是本很好的书。那段时期很有意思：他在人生的前七十年把该做的都做完了，之后打算不再做雕塑。他刚刚完成《最后的审判》，也就是西斯廷礼拜堂的那面墙。"
+    },
+    {
+      "en": "(01:06:08):\nAnd I think the last major fresco he did. And a lot of his friends at that time, he was exiled from Florence and living in Rome and he had this Roman community and a lot of his close friends that had recently died or had difficulties. So he's at this inflection point in his life at 70, which in those days was very old, and yet he went on to do some of the most remarkable architecture in the history of the world. And so you've got to admire that. I mean, just doing that, which is that rare second act. But I think for world leaders, Winston Churchill is very high. I'm a fan of Teddy Roosevelt, I must say too, in this country.",
+      "zh": "(01:06:08):\n我想那是他最后一幅大型湿壁画。那时候他的很多朋友——他当时被逐出佛罗伦萨，住在罗马，有一个罗马的社交圈——不少挚友刚刚去世，或者处境艰难。所以七十岁的他正处在人生的一个转折点上，而在当时七十岁已经算很高寿了。可就是在这样的节点上，他接着做出了世界历史上最了不起的一些建筑。这你不能不佩服。我是说，能做出这样的成就，那是罕见的\"第二幕\"。不过要说世界领袖，丘吉尔在我心里排得很高。我还得说，在美国这边，我也很喜欢西奥多·罗斯福（Teddy Roosevelt）。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:07:00):\nI love that. Hamilton, you are wonderful. I feel like we have helped a lot of people up-level their ability to think about strategy and moats and power. Thank you so much for being here. Two final questions. Where can folks find more online if they want to dig in further, and how can listeners be useful to you?",
+      "zh": "Lenny Rachitsky (01:07:00):\n我很喜欢。Hamilton，你太棒了。我觉得我们帮助很多人提升了思考战略、护城河和力量的能力。非常感谢你来参加节目。最后两个问题：如果大家想进一步了解，可以在网上哪里找到你？以及听众能为你做点什么？"
+    },
+    {
+      "en": "Hamilton Helmer (01:07:15):\nYeah, so as I say, I'm an idea person and I'm about trying to empower company founders, and so only thing I can say is read the book, spread the ideas, start your own company. Those are the things that would make me happy.",
+      "zh": "Hamilton Helmer (01:07:15):\n嗯，就像我说的，我是个做思想的人，我一心想的是赋能公司创始人。所以我能说的只有：读这本书，传播这些理念，去创办你自己的公司。这些就是能让我开心的事。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:07:37):\nAmazing. Hamilton, Thank you so much for being here.",
+      "zh": "Lenny Rachitsky (01:07:37):\n太好了。Hamilton，非常感谢你的到来。"
+    },
+    {
+      "en": "Hamilton Helmer (01:07:40):\nGreat. My pleasure, Lenny.",
+      "zh": "Hamilton Helmer (01:07:40):\n很好。这是我的荣幸，Lenny。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:07:42):\nBye everyone. Thank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at Lenny'sPodcasts.com. See you in the next episode.",
+      "zh": "Lenny Rachitsky (01:07:42):\n大家再见。非常感谢你的收听。如果你觉得这期内容有价值，可以在 Apple Podcasts、Spotify 或你常用的播客应用上订阅本节目。也欢迎给我们打分或留下评论，这能帮助更多听众发现这档播客。你可以在 Lenny'sPodcasts.com 找到往期所有节目，或了解更多关于本节目的信息。下期再见。"
+    }
+  ]
+}

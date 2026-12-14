@@ -1,0 +1,82 @@
+{
+  "id": "karpathy-hacker-tube",
+  "title": "HackerTube",
+  "author": "Andrej Karpathy",
+  "org": "Eureka Labs / 前 OpenAI 联创",
+  "category": "OpenAI / GPT",
+  "type": "essay",
+  "url": "https://karpathy.bearblog.dev/hacker-tube/",
+  "wordCount": 393,
+  "zhCharCount": 1009,
+  "audioFile": "/data/audio/karpathy-hacker-tube.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:15:41.743Z",
+  "summaryData": {
+    "title_zh": "HackerTube：Karpathy 用两小时，把 YouTube 重做了一遍",
+    "one_liner": "当推荐算法只服务中位数用户，Karpathy 干脆让 AI 从 HN 评论里重建了一个属于自己的 YouTube。",
+    "summary": "2026 年 10 月的一个周五深夜，Karpathy 打开 YouTube，看到的却是一堵「被劣质化（enshittified）的垃圾内容之墙」：夸张缩略图、重复话题、蠢到《蠢蛋进化论》级别的推荐。他承认这套算法对互联网上的「中位数用户」很有效，但对他无效。于是周六早上，他把任务交给 Opus 5.5：基于 Hacker News 上被推荐过的视频，做一个自己的 YouTube 克隆。AI 下载并过滤全站评论，用 Claude Code 的 Workflow 跑 Sonnet 清洗垃圾信息，筛出 4 万条含视频推荐的评论，最终得到 2007–2026 年间、跨 150 个话题的 6454 个视频，套上 YouTube 式界面，买域名、推 VPS、加固优化——hackertube.org 上线，全程约两小时。产品细节透着强烈的个人品味：用视频 50% 处的帧代替上传缩略图以杜绝标题党，无需账号、状态存本地浏览器的 ForYou 推荐，键盘快捷键，以及可导出全站数据交给自己的 agent 复刻一份。更值得注意的是他的工作方式自述：他已经不再做任何传统意义上的工程操作，只与 Claude 对话；手动部分仅剩申请 API key、开 VPS、买域名。对产品与设计从业者而言，这既是「个性化软件」成本坍缩的信号，也是一次关于内容策展权该归谁的提醒。",
+    "key_points": [
+      "起点是对平台算法的失望：Karpathy 直言 YouTube 首页是「一堵被劣质化的垃圾内容之墙」，算法服务的是中位数用户而非他本人——这是典型的「大众最优 ≠ 个体最优」问题。",
+      "数据管线全部由 AI 完成：Opus 5.5 抓取并过滤 HN 全部评论，用 Claude Code 的 Workflow 调 Sonnet 去spam，得到 4 万条视频推荐评论，收敛为 6454 个视频、150 个话题、覆盖 2007–2026 年。",
+      "反标题党的产品设计：强制使用视频播放到 50% 处的画面作为缩略图，而非上传者精心设计的封面；无账号体系，推荐状态存在本地浏览器会话中，另配键盘快捷键与全站数据导出（便于让自己的 agent 复刻）。",
+      "工作方式的分水岭：他自称已不再读写代码或敲终端命令，只与 Claude 对话；唯一的手工活是 Google Cloud 申请 API key、开一台 VPS、买域名，且是在等待 AI 干活的间隙完成的——「仍有点像团队协作」。全流程约 2 小时。"
+    ],
+    "quotes": [
+      "我确信这套算法对互联网上的中位数用户很好用，但它对我绝对不好用。",
+      "我已经不再做任何类似传统工程的事了（读写代码、在终端里跑命令等等），我只跟 Claude 说话，让它把所有事做完。"
+    ],
+    "tags": [
+      "Karpathy",
+      "AI编程",
+      "个性化软件",
+      "推荐算法",
+      "Claude Code"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# HackerTube",
+      "zh": "# HackerTube"
+    },
+    {
+      "en": "31 Oct, 2026",
+      "zh": "2026 年 10 月 31 日"
+    },
+    {
+      "en": "It was Friday night at 11pm, I was tired, I went to YouTube to watch something and realized that I was looking at an enshittified wall of slop. Insanely exaggerated thumbnails, dumb recommendations of the same tired topics, truly terrible idiocracy-grade content. I'm sure this algorithm works well for the median person on the internet, but it definitely does not work for me. So this morning (Saturday) I took a hold of my Opus 5.5 and gave it the task: Let's write our own YouTube clone based on whatever videos have been recommended on Hacker News. And Opus came back with: hackertube.org!",
+      "zh": "周五晚上 11 点，我很累，打开 YouTube 想看点什么，结果发现自己面对的是一堵被\"劣化\"（enshittified）的垃圾内容之墙。夸张到离谱的缩略图，翻来覆去那几个老掉牙话题的弱智推荐，真正糟糕透顶、《蠢蛋进化论》级别的内容。我相信这套算法对互联网上的中位数用户很有效，但它对我肯定不管用。于是今天早上（周六），我拿起我的 Opus 5.5，给它派了个任务：咱们自己写一个 YouTube 克隆版吧，内容就用 Hacker News 上被推荐过的那些视频。Opus 交回来的成果是：hackertube.org！"
+    },
+    {
+      "en": "Opus downloaded all comments of HackerNews, filtered them, ran Sonnet over them in a Workflow (Claude Code feature), got rid of spam, and narrowed everything down to 40K comments recommending a YouTube video. In total, we get 6,454 YouTube videos that have been recommended by a few people on HN from 2007-2026 across 150 topics. Then we wrap it up in a YouTube UI, get a domain, push to a VPS, secure, harden, optimize and voila!",
+      "zh": "Opus 下载了 Hacker News 的全部评论，做了筛选，用一个 Workflow（Claude Code 的功能）跑 Sonnet 处理这些评论，剔除垃圾信息，最后收敛到 4 万条推荐了某个 YouTube 视频的评论。汇总下来，我们得到 6,454 个 YouTube 视频，都是 2007—2026 年间在 HN 上被若干人推荐过的，覆盖 150 个话题。然后套上一层 YouTube 风格的 UI，买个域名，推到 VPS 上，做安全加固、优化，搞定！"
+    },
+    {
+      "en": "HackerTube:",
+      "zh": "HackerTube："
+    },
+    {
+      "en": "- Contains quality content",
+      "zh": "- 内容质量有保证"
+    },
+    {
+      "en": "- Uses the 50% thumbnail instead of the uploaded thumbnail",
+      "zh": "- 用视频进度 50% 处的画面作缩略图，而不是上传者自己传的缩略图"
+    },
+    {
+      "en": "- Custom and good ForYou recommendations without any user accounts, storing state in local browser session",
+      "zh": "- 定制化且好用的 ForYou（为你推荐），完全不需要用户账号，状态存在本地浏览器会话里"
+    },
+    {
+      "en": "- Keyboard shortcuts",
+      "zh": "- 键盘快捷键"
+    },
+    {
+      "en": "- Export of the site's data available to give to your agent to easily create your own version",
+      "zh": "- 可导出站点数据，交给你的 agent，轻松做出你自己的版本"
+    },
+    {
+      "en": "This takes ~2 hours now. I can breathe again. Thank you Opus 5.5 \nEDIT: A little bit more on my process. I use Claude Code (desktop app for Mac). I use Opus 5.5 on Medium effort as my default. I don't actually do anything resembling traditional engineering anymore (read/write code, run commands in a terminal, or etc.), I only talk to Claude and have it do everything. In this case, the only \"manual work\" I did was: 1) I had to create some kind of API key from Google Cloud UI to query YouTube for video metadata, 2) I booted up a VPS box and 3) I bought the domain name. I worked on this in between Claude's actual work so it still feels a little bit like team work :) Once the box was up I gave Claude the IP and told it update, deploy, secure, harden and optimize the code, and it did the whole thing.",
+      "zh": "现在做这么个东西大约要 2 小时。我又能喘口气了。谢谢 Opus 5.5\n补充：再多说一点我的流程。我用的是 Claude Code（Mac 桌面应用），默认设置是 Opus 5.5、Medium 档 effort。我现在其实已经不做任何类似传统工程的事了（读写代码、在终端里敲命令等等），我只跟 Claude 对话，让它把所有事都干了。这次唯一算得上\"手工活\"的是：1）我得在 Google Cloud 的界面里创建某种 API key，用来向 YouTube 查询视频元数据；2）我开了一台 VPS；3）我买了域名。这些我是在 Claude 干活的间隙做的，所以还是有点团队协作的感觉 :) 机器起来之后，我把 IP 给 Claude，让它更新、部署、做安全加固和优化代码，它就把整套流程全做完了。"
+    }
+  ]
+}

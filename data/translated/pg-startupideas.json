@@ -1,0 +1,480 @@
+{
+  "id": "pg-startupideas",
+  "title": "How to Get Startup Ideas",
+  "author": "Paul Graham",
+  "org": "Y Combinator",
+  "category": "Paul Graham",
+  "type": "essay",
+  "url": "https://paulgraham.com/startupideas.html",
+  "wordCount": 7209,
+  "zhCharCount": 13433,
+  "audioFile": "/data/audio/pg-startupideas.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:50:14.977Z",
+  "summaryData": {
+    "title_zh": "如何获得创业点子：别去「想」，要去「看见」",
+    "one_liner": "好点子不是想出来的，而是活在未来的人，顺手补上世界缺失的那一块。",
+    "summary": "这是 Paul Graham 在 Y Combinator 多年观察后写下的经典方法论。他的核心判断反直觉：刻意「想创业点子」恰恰是最危险的路径——它产出的不是少量好点子，而是大量听起来合理、足以骗你投入数年的坏点子，YC 称之为「情景喜剧式点子」（比如宠物社交网络）。真正的解法是间接的：先让自己成为某个快速变化领域前沿的人，然后去注意那些「明显缺失」的东西。文章用微软 Altair Basic、Facebook 哈佛起步、Airbnb 会议租地板等案例，提出「井」形需求模型——宁做少数人极度需要的窄而深，不做多数人略微心动的宽而浅；再论证从小市场向外扩张的路径往往事后才显现，因此早期应关掉「这能做成大公司吗」这个过滤器。对产品经理、工程师与设计师而言，这是一份关于需求真伪、用户洞察与自我准备的长期主义指南：与其头脑风暴，不如把自己变成会自然长出点子的那种人。",
+    "key_points": [
+      "最好的创业点子有三个共性：创始人自己想要、自己能造、且很少有人意识到值得做。微软、苹果、雅虎、Google、Facebook 皆由此起步；Graham 自己 1995 年做画廊上网项目失败六个月，正是因为无视真实用户、执着于脑中虚构的世界模型。",
+      "警惕「听起来合理」的陷阱：宠物主人社交网络这类点子，朋友只会说「也许我会用」，把这种反应乘以全体人群，结果是零用户。看似合理的点子集合远大于真正好的点子集合，所以仅凭「合理」就应默认它是坏的。",
+      "需求要挖「井」而非「浅坑」：要么很多人轻微想要，要么少数人极度想要——选后者。Altair Basic 只服务几千台机器的主人，但没有它就只能写机器码；Facebook 起初只面向几千名哈佛学生，却让他们非用不可。关键自问：谁现在就要，甚至愿意用一个两人小团队做的粗糙初版？",
+      "方法论是「活在未来，然后造出缺失的东西」。点子应被「注意到」而非「想出」：Drew Houston 忘带 U 盘才有 Dropbox。若不在前沿，花一年走到前沿是值得的投资（创业本身要耗 3–5 年）；同时关掉「这能成大公司吗」的过滤器，允许自己做看起来像玩具的东西，并给自己足够时间等待那个刺激撞上准备好的头脑。"
+    ],
+    "quotes": [
+      "活在未来，然后把缺失的东西造出来。",
+      "关于创业点子，你该用的动词不是「想出」，而是「注意到」。"
+    ],
+    "tags": [
+      "创业方法论",
+      "Paul Graham",
+      "用户需求洞察"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "How to Get Startup Ideas -->",
+      "zh": "如何获得创业点子 -->"
+    },
+    {
+      "en": "Want to start a startup? Get funded by\nY Combinator.",
+      "zh": "想创业？来 Y Combinator 拿投资。"
+    },
+    {
+      "en": "The way to get startup ideas is not to try to think of startup\nideas. It's to look for problems, preferably problems you have\nyourself.",
+      "zh": "获得创业点子的方法，不是刻意去想创业点子，而是去寻找问题——最好是你自己遇到的问题。"
+    },
+    {
+      "en": "The very best startup ideas tend to have three things in common:\nthey're something the founders themselves want, that they themselves\ncan build, and that few others realize are worth doing. Microsoft,\nApple, Yahoo, Google, and Facebook all began this way.",
+      "zh": "最好的创业点子往往有三个共同点：创始人自己想要、创始人自己能做出来、而且很少有人意识到它值得做。微软、苹果、雅虎、谷歌和 Facebook 都是这样起步的。"
+    },
+    {
+      "en": "Why is it so important to work on a problem you have? Among other\nthings, it ensures the problem really exists. It sounds obvious\nto say you should only work on problems that exist. And yet by far\nthe most common mistake startups make is to solve problems no one\nhas.",
+      "zh": "为什么解决自己遇到的问题这么重要？原因之一是，这能确保问题真实存在。\"只该解决真实存在的问题\"，这话听起来是废话。然而创业者最常犯的错误，恰恰就是去解决根本没人有的问题。"
+    },
+    {
+      "en": "I made it myself. In 1995 I started a company to put art galleries\nonline. But galleries didn't want to be online. It's not how the\nart business works. So why did I spend 6 months working on this\nstupid idea? Because I didn't pay attention to users. I invented\na model of the world that didn't correspond to reality, and worked\nfrom that. I didn't notice my model was wrong until I tried\nto convince users to pay for what we'd built. Even then I took\nembarrassingly long to catch on. I was attached to my model of the\nworld, and I'd spent a lot of time on the software. They had to\nwant it!",
+      "zh": "我自己就犯过。1995 年我创办了一家公司，想把画廊搬到网上。可画廊并不想上网，艺术品生意不是这么做的。那我为什么还在这个蠢点子上花了 6 个月？因为我没关注用户。我凭空构想了一套与现实不符的世界模型，然后照着它干。直到我试图说服用户为我们做出来的东西付钱，才发现自己的模型是错的。即便如此，我还是过了很久才反应过来，久得让人难堪。我太执着于自己那套世界模型，而且在软件上投入了太多时间。他们必须想要这东西才对！"
+    },
+    {
+      "en": "Why do so many founders build things no one wants? Because they\nbegin by trying to think of startup ideas. That m.o. is doubly\ndangerous: it doesn't merely yield few good ideas; it yields bad\nideas that sound plausible enough to fool you into working on them.",
+      "zh": "为什么这么多创始人做出没人想要的东西？因为他们一开始就在刻意想创业点子。这种做法有两重危险：它不仅产不出多少好点子，还会产出一些听上去挺像样、足以骗你投入进去的坏点子。"
+    },
+    {
+      "en": "At YC we call these \"made-up\" or \"sitcom\" startup ideas. Imagine\none of the characters on a TV show was starting a startup. The\nwriters would have to invent something for it to do. But coming\nup with good startup ideas is hard. It's not something you can do\nfor the asking. So (unless they got amazingly lucky) the writers\nwould come up with an idea that sounded plausible, but was actually\nbad.",
+      "zh": "在 YC，我们把这类点子叫做\"编出来的\"或\"情景喜剧式\"的创业点子。想象某部电视剧里的角色要创业，编剧总得给他编出个业务来。可想出好的创业点子很难，不是想要就能有的。于是（除非运气好到离谱）编剧多半会编出一个听着合理、实则糟糕的点子。"
+    },
+    {
+      "en": "For example, a social network for pet owners. It doesn't sound\nobviously mistaken. Millions of people have pets. Often they care\na lot about their pets and spend a lot of money on them. Surely\nmany of these people would like a site where they could talk to\nother pet owners. Not all of them perhaps, but if just 2 or 3\npercent were regular visitors, you could have millions of users.\nYou could serve them targeted offers, and maybe charge for premium\nfeatures. \n[1]",
+      "zh": "比如，做一个宠物主人的社交网络。这听上去并不明显有问题。几百万人养宠物，他们往往很在意自己的宠物，也愿意为之花不少钱。这些人当中肯定有不少会喜欢一个能和其他宠物主人交流的网站吧。也许不是所有人，但只要有 2% 到 3% 的人经常来，你就能有几百万用户。你可以向他们推送定向优惠，或许还能对高级功能收费。\n[1]"
+    },
+    {
+      "en": "The danger of an idea like this is that when you run it by your\nfriends with pets, they don't say \"I would never use this.\" They\nsay \"Yeah, maybe I could see using something like that.\" Even when\nthe startup launches, it will sound plausible to a lot of people.\nThey don't want to use it themselves, at least not right now, but\nthey could imagine other people wanting it. Sum that reaction\nacross the entire population, and you have zero users. \n[2]",
+      "zh": "这类点子的危险在于：当你拿去问养宠物的朋友时，他们不会说\"我绝不会用这个\"，而是说\"嗯，说不定我会用用这样的东西\"。哪怕公司真的上线了，很多人也依然觉得它听着靠谱。他们自己并不想用，至少现在不想，但他们能想象别人会想要。把所有人的这种反应加起来，结果就是零用户。\n[2]"
+    },
+    {
+      "en": "When a startup launches, there have to be at least some users who\nreally need what they're making &mdash; not just people who could see\nthemselves using it one day, but who want it urgently. Usually\nthis initial group of users is small, for the simple reason that\nif there were something that large numbers of people urgently needed\nand that could be built with the amount of effort a startup usually\nputs into a version one, it would probably already exist. Which\nmeans you have to compromise on one dimension: you can either build\nsomething a large number of people want a small amount, or something\na small number of people want a large amount. Choose the latter.\nNot all ideas of that type are good startup ideas, but nearly all\ngood startup ideas are of that type.",
+      "zh": "一家创业公司上线时，至少得有一部分用户真正需要它做的东西——不是那种觉得自己哪天可能会用用的人，而是此刻就急着要的人。通常这批初始用户规模很小，原因很简单：如果有一件事是大量的人都急需、而且靠创业公司做第一版通常投入的那点力气就能做出来的，那它多半早就存在了。这意味着你必须在一个维度上妥协：要么做很多人稍微有点想要的东西，要么做少数人非常想要的东西。选后者。并非所有这类点子都是好的创业点子，但几乎所有好的创业点子都属于这一类。"
+    },
+    {
+      "en": "Imagine a graph whose x axis represents all the people who might\nwant what you're making and whose y axis represents how much they\nwant it. If you invert the scale on the y axis, you can envision\ncompanies as holes. Google is an immense crater: hundreds of\nmillions of people use it, and they need it a lot. A startup just\nstarting out can't expect to excavate that much volume. So you\nhave two choices about the shape of hole you start with. You can\neither dig a hole that's broad but shallow, or one that's narrow\nand deep, like a well.",
+      "zh": "想象一张图，x 轴代表所有可能想要你这个产品的人，y 轴代表他们想要的程度。如果把 y 轴的刻度反过来，你就可以把公司想象成一个个坑。谷歌是一个巨大的陨石坑：几亿人在用它，而且非常依赖它。刚起步的创业公司别指望挖出这么大的体量。所以起步时坑的形状有两种选择：要么挖一个宽而浅的坑，要么挖一个窄而深的坑，像口井。"
+    },
+    {
+      "en": "Made-up startup ideas are usually of the first type. Lots of people\nare mildly interested in a social network for pet owners.",
+      "zh": "编出来的创业点子通常属于第一种。很多人都对宠物主人社交网络略有兴趣。"
+    },
+    {
+      "en": "Nearly all good startup ideas are of the second type. Microsoft\nwas a well when they made Altair Basic. There were only a couple\nthousand Altair owners, but without this software they were programming\nin machine language. Thirty years later Facebook had the same\nshape. Their first site was exclusively for Harvard students, of\nwhich there are only a few thousand, but those few thousand users\nwanted it a lot.",
+      "zh": "几乎所有好的创业点子都属于第二种。微软做出 Altair Basic 时就是一口井。Altair 的用户只有几千人，但没有这个软件，他们就得用机器语言编程。三十年后的 Facebook 也是同样的形状。他们的第一个网站只面向哈佛学生，而哈佛学生不过几千人，但这几千人非常想要它。"
+    },
+    {
+      "en": "When you have an idea for a startup, ask yourself: who wants this\nright now? Who wants this so much that they'll use it even when\nit's a crappy version one made by a two-person startup they've never\nheard of? If you can't answer that, the idea is probably bad. \n[3]",
+      "zh": "当你有了一个创业点子，问问自己：谁现在就想要它？谁想要到即便它只是一个从没听说过的两人小团队做出的粗糙第一版，也照样会用？如果你答不上来，这个点子多半不好。\n[3]"
+    },
+    {
+      "en": "You don't need the narrowness of the well per se. It's depth you\nneed; you get narrowness as a byproduct of optimizing for depth\n(and speed). But you almost always do get it. In practice the\nlink between depth and narrowness is so strong that it's a good\nsign when you know that an idea will appeal strongly to a specific\ngroup or type of user.",
+      "zh": "你要的并不是\"井口窄\"本身，而是深度；窄只是你为深度（和速度）做优化时的副产品。但这个副产品几乎总会出现。实践中深度和窄度的关联如此之强，以至于当你知道某个点子会强烈吸引某一特定群体或某一类用户时，这就是个好兆头。"
+    },
+    {
+      "en": "But while demand shaped like a well is almost a necessary condition\nfor a good startup idea, it's not a sufficient one. If Mark\nZuckerberg had built something that could only ever have appealed\nto Harvard students, it would not have been a good startup idea.\nFacebook was a good idea because it started with a small market\nthere was a fast path out of. Colleges are similar enough that if\nyou build a facebook that works at Harvard, it will work at any\ncollege. So you spread rapidly through all the colleges. Once you\nhave all the college students, you get everyone else simply by\nletting them in.",
+      "zh": "不过，井状的需求虽然几乎是好创业点子的必要条件，却不是充分条件。如果马克·扎克伯格做的东西永远只能吸引哈佛学生，那它就不是个好创业点子。Facebook 之所以是好点子，是因为它从一个小市场起步，而这个市场有一条快速走出去的路。各所大学足够相似，只要你的 facebook 在哈佛行得通，在任何大学都行得通。于是你能迅速铺遍所有大学。拿下全部大学生之后，只要开放注册，其他人自然就来了。"
+    },
+    {
+      "en": "Similarly for Microsoft: Basic for the Altair; Basic for other\nmachines; other languages besides Basic; operating systems;\napplications; IPO.",
+      "zh": "微软也一样：Altair 上的 Basic；其他机器上的 Basic；Basic 之外的其他语言；操作系统；应用软件；IPO。"
+    },
+    {
+      "en": "How do you tell whether there's a path out of an idea? How do you\ntell whether something is the germ of a giant company, or just a\nniche product? Often you can't. The founders of Airbnb didn't\nrealize at first how big a market they were tapping. Initially\nthey had a much narrower idea. They were going to let hosts rent\nout space on their floors during conventions. They didn't foresee\nthe expansion of this idea; it forced itself upon them gradually.\nAll they knew at first is that they were onto something. That's\nprobably as much as Bill Gates or Mark Zuckerberg knew at first.",
+      "zh": "怎么判断一个点子有没有走出去的路？怎么判断它是一家大公司的胚芽，还是仅仅一款小众产品？很多时候你判断不了。Airbnb 的创始人起初也没意识到自己撬动的是多大的市场。他们最初的想法窄得多：在会议期间，让房东把自家地板上的空位租出去。他们并没有预见到这个想法后来的扩张，那是逐渐逼到他们面前的。他们起初只知道，自己摸到了点什么。比尔·盖茨和马克·扎克伯格最初知道的，大概也就这么多。"
+    },
+    {
+      "en": "Occasionally it's obvious from the beginning when there's a path\nout of the initial niche. And sometimes I can see a path that's\nnot immediately obvious; that's one of our specialties at YC. But\nthere are limits to how well this can be done, no matter how much\nexperience you have. The most important thing to understand about\npaths out of the initial idea is the meta-fact that these are hard\nto see.",
+      "zh": "偶尔，从最初的小众市场走出去的路径从一开始就很明显。有时我也能看出一些不那么显眼的路线——这是我们在 YC 的专长之一。但无论你有多少经验，这件事能做到什么程度是有上限的。关于从最初点子走出去的路径，最重要的一点是一个元事实：这些路径很难看清。"
+    },
+    {
+      "en": "So if you can't predict whether there's a path out of an idea, how\ndo you choose between ideas? The truth is disappointing but\ninteresting: if you're the right sort of person, you have the right\nsort of hunches. If you're at the leading edge of a field that's\nchanging fast, when you have a hunch that something is worth doing,\nyou're more likely to be right.",
+      "zh": "那么，既然无法预测一个点子有没有出路，你又该如何在点子之间做选择？答案令人失望，却很有意思：如果你是合适的那种人，你就会有合适的那种直觉。如果你身处一个快速变化领域的最前沿，当你直觉某件事值得做时，你对的可能性更大。"
+    },
+    {
+      "en": "In Zen and the Art of Motorcycle Maintenance, Robert Pirsig says:",
+      "zh": "罗伯特·波西格在《禅与摩托车维修艺术》中说："
+    },
+    {
+      "en": "You want to know how to paint a perfect painting? It's easy. Make\n yourself perfect and then just paint naturally.",
+      "zh": "你想知道怎么画出一幅完美的画吗？很简单。先把自己变得完美，然后自然地画就行了。"
+    },
+    {
+      "en": "I've wondered about that passage since I read it in high school.\nI'm not sure how useful his advice is for painting specifically,\nbut it fits this situation well. Empirically, the way to have good\nstartup ideas is to become the sort of person who has them.",
+      "zh": "自从高中读到这段话，我就一直在琢磨它。我不确定他的建议对绘画本身有多大用处，但用在这里非常贴切。经验表明，获得好创业点子的方法，就是让自己成为能想出好点子的那种人。"
+    },
+    {
+      "en": "Being at the leading edge of a field doesn't mean you have to be\none of the people pushing it forward. You can also be at the leading\nedge as a user. It was not so much because he was a programmer\nthat Facebook seemed a good idea to Mark Zuckerberg as because he\nused computers so much. If you'd asked most 40 year olds in 2004\nwhether they'd like to publish their lives semi-publicly on the\nInternet, they'd have been horrified at the idea. But Mark already\nlived online; to him it seemed natural.",
+      "zh": "身处一个领域的最前沿，并不意味着你必须是推动它前进的人之一。作为用户，你同样可以站在前沿。Facebook 在马克·扎克伯格看来是个好点子，与其说因为他是程序员，不如说因为他用电脑用得太多。如果你在 2004 年问大多数 40 岁的人，愿不愿意把自己的生活半公开地发布到互联网上，他们会被这个念头吓到。但马克本来就活在网上，对他来说这再自然不过。"
+    },
+    {
+      "en": "Paul Buchheit says that people at the leading edge of a rapidly\nchanging field \"live in the future.\" Combine that with Pirsig and\nyou get:",
+      "zh": "保罗·布赫海特说，处在快速变化领域前沿的人\"活在未来\"。把这句话和波西格的话结合起来，就得到："
+    },
+    {
+      "en": "Live in the future, then build what's missing.",
+      "zh": "活在未来，然后把缺失的东西造出来。"
+    },
+    {
+      "en": "That describes the way many if not most of the biggest startups got\nstarted. Neither Apple nor Yahoo nor Google nor Facebook were even\nsupposed to be companies at first. They grew out of things their\nfounders built because there seemed a gap in the world.",
+      "zh": "这句话描述了大多数——即便不是绝大多数——最成功的创业公司最初的起点。苹果、雅虎、谷歌、Facebook，一开始都没打算做成公司。它们都是从创始人随手做出来的东西里长出来的，因为世界上似乎缺了点什么。"
+    },
+    {
+      "en": "If you look at the way successful founders have had their ideas,\nit's generally the result of some external stimulus hitting a\nprepared mind. Bill Gates and Paul Allen hear about the Altair and\nthink \"I bet we could write a Basic interpreter for it.\" Drew Houston\nrealizes he's forgotten his USB stick and thinks \"I really need to\nmake my files live online.\" Lots of people heard about the Altair.\nLots forgot USB sticks. The reason those stimuli caused those\nfounders to start companies was that their experiences had prepared\nthem to notice the opportunities they represented.",
+      "zh": "如果你去看那些成功创始人是怎么得到想法的，通常都是某个外部刺激撞上了一个有准备的头脑。比尔·盖茨和保罗·艾伦听说了 Altair，心想\"我打赌我们能给它写个 Basic 解释器\"。Drew Houston 发现自己忘了带 U 盘，心想\"我真得让文件都放到网上去\"。听说过 Altair 的人很多，忘带 U 盘的人也很多。这些刺激之所以让那几位创始人办起了公司，是因为他们过往的经历让他们做好了准备，能看出这些刺激背后代表的机会。"
+    },
+    {
+      "en": "The verb you want to be using with respect to startup ideas is not\n\"think up\" but \"notice.\" At YC we call ideas that grow naturally\nout of the founders' own experiences \"organic\" startup ideas. The\nmost successful startups almost all begin this way.",
+      "zh": "谈到创业想法，你该用的动词不是\"想出\"，而是\"注意到\"。在 YC，我们把那些从创始人自身经历中自然生长出来的想法称为\"有机的\"（organic）创业想法。最成功的创业公司几乎都是这么起步的。"
+    },
+    {
+      "en": "That may not have been what you wanted to hear. You may have\nexpected recipes for coming up with startup ideas, and instead I'm\ntelling you that the key is to have a mind that's prepared in the\nright way. But disappointing though it may be, this is the truth.\nAnd it is a recipe of a sort, just one that in the worst case takes\na year rather than a weekend.",
+      "zh": "这可能不是你想听到的答案。你也许期待的是产生创业想法的配方，而我告诉你的却是：关键在于拥有一个以正确方式做好准备的头脑。尽管令人失望，但事实就是如此。而且这也算是一种配方，只不过在最坏的情况下要花上一年，而不是一个周末。"
+    },
+    {
+      "en": "If you're not at the leading edge of some rapidly changing field,\nyou can get to one. For example, anyone reasonably smart can\nprobably get to an edge of programming (e.g. building mobile apps)\nin a year. Since a successful startup will consume at least 3-5\nyears of your life, a year's preparation would be a reasonable\ninvestment. Especially if you're also looking for a cofounder.\n[4]",
+      "zh": "如果你还没处在某个快速变化领域的前沿，你可以走到那里去。比如，任何还算聪明的人，大概都能在一年内走到编程的某个前沿（例如做移动应用）。既然一家成功的创业公司至少要占掉你三到五年的人生，花一年做准备是笔合理的投资。尤其是当你还在找联合创始人的时候。[4]"
+    },
+    {
+      "en": "You don't have to learn programming to be at the leading edge of a\ndomain that's changing fast. Other domains change fast. But while\nlearning to hack is not necessary, it is for the foreseeable future\nsufficient. As Marc Andreessen put it, software is eating the world,\nand this trend has decades left to run.",
+      "zh": "要站在一个快速变化领域的前沿，并不一定得学编程。别的领域也在快速变化。但学写代码虽然不是必要条件，在可预见的未来却是充分条件。正如 Marc Andreessen 所说，软件正在吞噬世界，而这个趋势还要再走上几十年。"
+    },
+    {
+      "en": "Knowing how to hack also means that when you have ideas, you'll be\nable to implement them. That's not absolutely necessary (Jeff Bezos\ncouldn't) but it's an advantage. It's a big advantage, when you're\nconsidering an idea like putting a college facebook online, if\ninstead of merely thinking \"That's an interesting idea,\" you can\nthink instead \"That's an interesting idea. I'll try building an\ninitial version tonight.\" It's even better when you're both a\nprogrammer and the target user, because then the cycle of generating\nnew versions and testing them on users can happen inside one head.",
+      "zh": "会写代码还意味着，一旦有了想法，你能把它实现出来。这不是绝对必要的（Jeff Bezos 就不会），但它是个优势。当你在考虑\"把大学的 facebook 搬到网上\"这类想法时，如果你不只是想\"这想法挺有意思\"，而是能想\"这想法挺有意思，今晚我就试着做个初版出来\"，那就是很大的优势。如果你既是程序员又是目标用户，那就更好了，因为做出新版本、拿给用户测试的这个循环，可以在一个人的脑子里完成。"
+    },
+    {
+      "en": "Once you're living in the future in some respect, the way to notice\nstartup ideas is to look for things that seem to be missing. If\nyou're really at the leading edge of a rapidly changing field, there\nwill be things that are obviously missing. What won't be obvious\nis that they're startup ideas. So if you want to find startup\nideas, don't merely turn on the filter \"What's missing?\" Also turn\noff every other filter, particularly \"Could this be a big company?\"\nThere's plenty of time to apply that test later. But if you're\nthinking about that initially, it may not only filter out lots\nof good ideas, but also cause you to focus on bad ones.",
+      "zh": "一旦你在某个方面活在了未来，发现创业想法的办法就是去找那些看起来缺失的东西。如果你真的处在一个快速变化领域的前沿，一定会有些明显缺失的东西。不明显的是：它们就是创业想法。所以如果你想找创业想法，别只打开\"缺了什么？\"这个过滤器，还要把其他所有过滤器都关掉，尤其是\"这能做成一家大公司吗？\"。以后有的是时间做这道检验。但如果一开始就想着这个，它不仅可能滤掉大量好想法，还可能让你把注意力放在糟糕的想法上。"
+    },
+    {
+      "en": "Most things that are missing will take some time to see. You almost\nhave to trick yourself into seeing the ideas around you.",
+      "zh": "大多数缺失的东西都需要一段时间才能看见。你几乎得用点手段骗自己，才能看到身边的这些想法。"
+    },
+    {
+      "en": "But you know the ideas are out there. This is not one of those\nproblems where there might not be an answer. It's impossibly\nunlikely that this is the exact moment when technological progress\nstops. You can be sure people are going to build things in the\nnext few years that will make you think \"What did I do before x?\"",
+      "zh": "但你知道这些想法就在那儿。这不是那种可能根本没有答案的问题。技术进步恰好在此刻停下来，这种可能性小到不可能。你可以确信，未来几年人们一定会造出一些东西，让你感叹\"在有 x 之前我是怎么过来的？\""
+    },
+    {
+      "en": "And when these problems get solved, they will probably seem flamingly\nobvious in retrospect. What you need to do is turn off the filters\nthat usually prevent you from seeing them. The most powerful is\nsimply taking the current state of the world for granted. Even the\nmost radically open-minded of us mostly do that. You couldn't get\nfrom your bed to the front door if you stopped to question everything.",
+      "zh": "而等到这些问题被解决，回头看时它们大概会显得显而易见、扎眼得很。你要做的，是关掉那些平时挡住你视线的过滤器。其中最强大的一个，就是把世界的现状视为理所当然。哪怕是我们当中思想最开放的人，大部分时候也是这么干的。要是对每件事都停下来质疑一番，你连从床上走到大门口都做不到。"
+    },
+    {
+      "en": "But if you're looking for startup ideas you can sacrifice some of\nthe efficiency of taking the status quo for granted and start to\nquestion things. Why is your inbox overflowing? Because you get\na lot of email, or because it's hard to get email out of your inbox?\nWhy do you get so much email? What problems are people trying to\nsolve by sending you email? Are there better ways to solve them?\nAnd why is it hard to get emails out of your inbox? Why do you\nkeep emails around after you've read them? Is an inbox the optimal\ntool for that?",
+      "zh": "但如果你在找创业想法，就可以牺牲一点\"把现状视为理所当然\"带来的效率，开始质疑一些事情。为什么你的收件箱总是满溢？是因为你收到的邮件太多，还是因为邮件很难从收件箱里清出去？为什么你会收到这么多邮件？人们给你发邮件，是想解决什么问题？有没有更好的解决办法？还有，为什么邮件很难从收件箱里清出去？读完之后你为什么还留着它们？收件箱是干这件事的最佳工具吗？"
+    },
+    {
+      "en": "Pay particular attention to things that chafe you. The advantage\nof taking the status quo for granted is not just that it makes life\n(locally) more efficient, but also that it makes life more tolerable.\nIf you knew about all the things we'll get in the next 50 years but\ndon't have yet, you'd find present day life pretty constraining,\njust as someone from the present would if they were sent back 50\nyears in a time machine. When something annoys you, it could be\nbecause you're living in the future.",
+      "zh": "特别留意那些让你觉得别扭、磨得你不舒服的东西。把现状视为理所当然的好处，不只是让生活（在局部）更高效，还在于它让生活更能忍受。如果你知道未来 50 年里我们会拥有、而现在还没有的所有东西，你会觉得今天的生活相当束手束脚——就像把一个现代人用时光机送回 50 年前，他也会有同样的感受。当某件事让你烦躁时，可能是因为你活在了未来。"
+    },
+    {
+      "en": "When you find the right sort of problem, you should probably be\nable to describe it as obvious, at least to you. When we started\nViaweb, all the online stores were built by hand, by web designers\nmaking individual HTML pages. It was obvious to us as programmers\nthat these sites would have to be generated by software.\n[5]",
+      "zh": "当你找到对路的那类问题时，你大概能把它描述成显而易见的，至少对你自己而言是这样。我们创办 Viaweb 的时候，所有网店都是手工搭出来的，由网页设计师一页一页地写 HTML。作为程序员，我们觉得显而易见：这些网站必须由软件生成。[5]"
+    },
+    {
+      "en": "Which means, strangely enough, that coming up with startup ideas\nis a question of seeing the obvious. That suggests how weird this\nprocess is: you're trying to see things that are obvious, and yet\nthat you hadn't seen.",
+      "zh": "说来奇怪，这意味着产生创业想法其实是个\"看见显而易见之物\"的问题。这也说明这个过程有多古怪：你要努力去看见那些明明摆在那儿、你却一直没看见的东西。"
+    },
+    {
+      "en": "Since what you need to do here is loosen up your own mind, it may\nbe best not to make too much of a direct frontal attack on the\nproblem &mdash; i.e. to sit down and try to think of ideas. The best\nplan may be just to keep a background process running, looking for\nthings that seem to be missing. Work on hard problems, driven\nmainly by curiosity, but have a second self watching over your\nshoulder, taking note of gaps and anomalies. \n[6]",
+      "zh": "既然这里要做的是放松自己的头脑，也许最好不要对这个问题发起太直接的正面进攻——也就是坐下来硬想点子。最好的办法可能只是让一个后台进程一直跑着，寻找那些看起来缺失的东西。去做难题，主要由好奇心驱动，但同时让另一个自我站在你肩后看着，记下那些缺口和异常。[6]"
+    },
+    {
+      "en": "Give yourself some time. You have a lot of control over the rate\nat which you turn yours into a prepared mind, but you have less\ncontrol over the stimuli that spark ideas when they hit it. If\nBill Gates and Paul Allen had constrained themselves to come up\nwith a startup idea in one month, what if they'd chosen a month\nbefore the Altair appeared? They probably would have worked on a\nless promising idea. Drew Houston did work on a less promising\nidea before Dropbox: an SAT prep startup. But Dropbox was a much\nbetter idea, both in the absolute sense and also as a match for his\nskills.\n[7]",
+      "zh": "给自己一点时间。你能在很大程度上控制自己的头脑多快变成\"有准备的头脑\"，但对那些撞上它、擦出想法的刺激，你的控制力就小得多。假如比尔·盖茨和保罗·艾伦限定自己必须在一个月内想出一个创业想法，而他们选中的恰好是 Altair 出现之前的那个月呢？他们很可能就去做一个前景没那么好的想法了。Drew Houston 在做 Dropbox 之前确实做过一个前景没那么好的想法：一家 SAT 备考创业公司。但 Dropbox 是个好得多的想法，无论是就其本身而言，还是就与他技能的匹配度而言。[7]"
+    },
+    {
+      "en": "A good way to trick yourself into noticing ideas is to work on\nprojects that seem like they'd be cool. If you do that, you'll\nnaturally tend to build things that are missing. It wouldn't seem\nas interesting to build something that already existed.",
+      "zh": "骗自己注意到想法的一个好办法，是去做那些看起来很酷的项目。这么做，你自然会倾向于造出缺失的东西。造一个已经存在的东西，就没那么有意思了。"
+    },
+    {
+      "en": "Just as trying to think up startup ideas tends to produce bad ones,\nworking on things that could be dismissed as \"toys\" often produces\ngood ones. When something is described as a toy, that means it has\neverything an idea needs except being important. It's cool; users\nlove it; it just doesn't matter. But if you're living in the future\nand you build something cool that users love, it may matter more\nthan outsiders think. Microcomputers seemed like toys when Apple\nand Microsoft started working on them. I'm old enough to remember\nthat era; the usual term for people with their own microcomputers\nwas \"hobbyists.\" BackRub seemed like an inconsequential science\nproject. The Facebook was just a way for undergrads to stalk one\nanother.",
+      "zh": "正如硬想创业想法往往想出糟糕的想法，去做那些可能被贬为\"玩具\"的东西，反而常常产出好想法。当一个东西被称为玩具，意思是它具备了一个想法所需的一切，唯独不够重要。它很酷，用户很喜欢，只是无关紧要。但如果你活在未来，做出了一个很酷、用户又喜欢的东西，它的重要性可能超出外人的想象。苹果和微软刚开始捣鼓微型计算机时，那玩意儿看着就像玩具。我年纪够大，还记得那个年代；当时对那些拥有自己微型计算机的人，通常的叫法是\"爱好者\"。BackRub 看上去像个无关紧要的科研项目。The Facebook 不过是本科生用来互相窥探近况的工具。"
+    },
+    {
+      "en": "At YC we're excited when we meet startups working on things that\nwe could imagine know-it-alls on forums dismissing as toys. To us\nthat's positive evidence an idea is good.",
+      "zh": "在 YC，当我们遇到一些创业公司在做的事情，能想象论坛上的万事通们会不屑地斥之为玩具时，我们会很兴奋。对我们来说，这是一个想法不错的正面证据。"
+    },
+    {
+      "en": "If you can afford to take a long view (and arguably you can't afford\nnot to), you can turn \"Live in the future and build what's missing\"\ninto something even better:",
+      "zh": "如果你有余地把眼光放长远（而且可以说，你并没有不放长远的余地），你可以把\"活在未来，然后把缺失的东西造出来\"升级成一个更好的版本："
+    },
+    {
+      "en": "Live in the future and build what seems interesting.",
+      "zh": "活在未来，然后做那些看起来有意思的东西。"
+    },
+    {
+      "en": "That's what I'd advise college students to do, rather than trying\nto learn about \"entrepreneurship.\" \"Entrepreneurship\" is something\nyou learn best by doing it. The examples of the most successful\nfounders make that clear. What you should be spending your time\non in college is ratcheting yourself into the future. College is\nan incomparable opportunity to do that. What a waste to sacrifice\nan opportunity to solve the hard part of starting a startup &mdash; becoming \nthe sort of person who can have organic startup ideas &mdash; by \nspending time learning about the easy part. Especially since\nyou won't even really learn about it, any more than you'd learn\nabout sex in a class. All you'll learn is the words for things.",
+      "zh": "这就是我会建议大学生去做的事，而不是去学什么\"创业学\"。\"创业\"这件事，最好的学法就是亲自去做。最成功的那批创始人的经历已经把这一点说得很清楚了。你在大学里该花时间去做的，是把自己一步步推向未来。大学是做这件事无可比拟的机会。创业最难的那一环——成为那种能自然冒出创业点子的人——你本可以在大学里解决，却把时间花在学最简单的那一环上，白白牺牲了这个机会，实在可惜。更何况你根本学不到什么真东西，就像你不可能在课堂上学会性一样。你学到的只是各种事物的名词而已。"
+    },
+    {
+      "en": "The clash of domains is a particularly fruitful source of ideas.\nIf you know a lot about programming and you start learning about\nsome other field, you'll probably see problems that software could\nsolve. In fact, you're doubly likely to find good problems in\nanother domain: (a) the inhabitants of that domain are not as likely\nas software people to have already solved their problems with\nsoftware, and (b) since you come into the new domain totally ignorant,\nyou don't even know what the status quo is to take it for granted.",
+      "zh": "不同领域的碰撞是格外丰产的点子来源。如果你很懂编程，又开始去了解另一个领域，你多半会看到一些软件可以解决的问题。事实上，你在别的领域找到好问题的概率要翻倍：（a）那个领域的人不像软件圈的人那样，很可能已经用软件把自己的问题解决了；（b）你对这个新领域一无所知地闯进去，连现状是什么都不知道，也就不会把它当成理所当然。"
+    },
+    {
+      "en": "So if you're a CS major and you want to start a startup, instead\nof taking a class on entrepreneurship you're better off taking a\nclass on, say, genetics. Or better still, go work for a biotech\ncompany. CS majors normally get summer jobs at computer hardware\nor software companies. But if you want to find startup ideas, you\nmight do better to get a summer job in some unrelated field. \n[8]",
+      "zh": "所以，如果你是计算机专业的学生，又想创业，与其去上一门创业课，不如去上一门比如遗传学的课。或者更好的选择：去一家生物科技公司打工。计算机专业的学生通常会在暑期去硬件或软件公司实习。但如果你想找创业点子，去一个毫不相干的行业做暑期工可能收获更大。[8]"
+    },
+    {
+      "en": "Or don't take any extra classes, and just build things. It's no\ncoincidence that Microsoft and Facebook both got started in January.\nAt Harvard that is (or was) Reading Period, when students have no\nclasses to attend because they're supposed to be studying for finals.\n[9]",
+      "zh": "或者干脆别多上课，就动手做东西。微软和 Facebook 都是在一月起步的，这并非巧合。在哈佛，那段时间是（或曾经是）Reading Period（复习周），学生不用上课，因为按理说他们该在为期末考试复习。[9]"
+    },
+    {
+      "en": "But don't feel like you have to build things that will become startups. That's\npremature optimization. Just build things. Preferably with other\nstudents. It's not just the classes that make a university such a\ngood place to crank oneself into the future. You're also surrounded\nby other people trying to do the same thing. If you work together\nwith them on projects, you'll end up producing not just organic\nideas, but organic ideas with organic founding teams &mdash; and that,\nempirically, is the best combination.",
+      "zh": "但也别觉得你做的东西必须变成创业项目。那是过早优化。就做东西好了，最好和其他同学一起做。让大学成为把自己推向未来的绝佳场所的，不只是课程。你身边还围着一群同样在做这件事的人。如果你和他们一起做项目，最终产出的就不只是自然生长出来的点子，而是自然生长出来的点子配上自然生长出来的创始团队——从经验上看，这是最好的组合。"
+    },
+    {
+      "en": "Beware of research. If an undergrad writes something all his friends\nstart using, it's quite likely to represent a good startup idea.\nWhereas a PhD dissertation is extremely unlikely to. For some\nreason, the more a project has to count as research, the less likely\nit is to be something that could be turned into a startup.\n[10]\nI think the reason is that the subset of ideas that count as research\nis so narrow that it's unlikely that a project that satisfied that\nconstraint would also satisfy the orthogonal constraint of solving\nusers' problems. Whereas when students (or professors) build\nsomething as a side-project, they automatically gravitate toward\nsolving users' problems &mdash; perhaps even with an additional energy\nthat comes from being freed from the constraints of research.",
+      "zh": "当心科研。如果一个本科生写出来的东西，他的朋友们都开始用，那它很可能就是一个不错的创业点子。而一篇博士论文则极不可能。不知为何，一个项目越是要算得上\"科研成果\"，它就越不可能被转化成一家创业公司。[10]\n我认为原因在于，能算作科研的点子集合实在太窄，一个满足了这个约束的项目，很难同时满足另一个正交的约束：解决用户的问题。而当学生（或教授）把某个东西当作副业项目来做时，他们会自动朝着解决用户问题的方向靠拢——甚至可能因为摆脱了科研的种种约束而多出一股额外的劲头。"
+    },
+    {
+      "en": "Because a good idea should seem obvious, when you have one you'll\ntend to feel that you're late. Don't let that deter you. Worrying\nthat you're late is one of the signs of a good idea. Ten minutes\nof searching the web will usually settle the question. Even if you\nfind someone else working on the same thing, you're probably not\ntoo late. It's exceptionally rare for startups to be killed by\ncompetitors &mdash; so rare that you can almost discount the possibility.\nSo unless you discover a competitor with the sort of lock-in that\nwould prevent users from choosing you, don't discard the idea.",
+      "zh": "正因为好点子应该显得显而易见，当你想到一个时，你往往会觉得自己来晚了。别让这个念头把你劝退。担心自己来晚了，恰恰是好点子的征兆之一。上网搜十分钟，通常就能把这个问题弄清楚。即便你发现已经有别人在做同样的事，你大概也不算太晚。创业公司被竞争对手搞死的情况极其罕见——罕见到你几乎可以把这种可能性忽略不计。所以，除非你发现的竞争对手已经形成了某种锁定效应，让用户没法选你，否则别把这个点子扔掉。"
+    },
+    {
+      "en": "If you're uncertain, ask users. The question of whether you're too\nlate is subsumed by the question of whether anyone urgently needs\nwhat you plan to make. If you have something that no competitor\ndoes and that some subset of users urgently need, you have a\nbeachhead. \n[11]",
+      "zh": "如果你拿不准，就去问用户。\"你是不是来晚了\"这个问题，其实被\"有没有人迫切需要你打算做的东西\"这个问题所包含。如果你手上有某样竞争对手都没有、而某一部分用户又迫切需要的东西，你就有了一块滩头阵地。[11]"
+    },
+    {
+      "en": "The question then is whether that beachhead is big enough. Or more\nimportantly, who's in it: if the beachhead consists of people doing\nsomething lots more people will be doing in the future, then it's\nprobably big enough no matter how small it is. For example, if\nyou're building something differentiated from competitors by the\nfact that it works on phones, but it only works on the newest phones,\nthat's probably a big enough beachhead.",
+      "zh": "接下来的问题是，这块滩头阵地够不够大。或者更重要的是：里面都是些什么人。如果这块阵地上的人正在做的事，未来会有更多得多的人去做，那么无论它现在多小，大概都够大了。举个例子，如果你做的东西与竞品的差异在于它能在手机上用，但它只能在最新款的手机上用，那这块滩头阵地大概也够大。"
+    },
+    {
+      "en": "Err on the side of doing things where you'll face competitors.\nInexperienced founders usually give competitors more credit than\nthey deserve. Whether you succeed depends far more on you than on\nyour competitors. So better a good idea with competitors than a\nbad one without.",
+      "zh": "宁可去做那些会遇到竞争对手的事。没经验的创始人往往高估对手。你能不能成，取决于你自己的程度远大于取决于对手。所以，一个有竞争者的好点子，胜过一个没有竞争者的坏点子。"
+    },
+    {
+      "en": "You don't need to worry about entering a \"crowded market\" so long\nas you have a thesis about what everyone else in it is overlooking.\nIn fact that's a very promising starting point. Google was that\ntype of idea. Your thesis has to be more precise than \"we're going\nto make an x that doesn't suck\" though. You have to be able to\nphrase it in terms of something the incumbents are overlooking.\nBest of all is when you can say that they didn't have the courage\nof their convictions, and that your plan is what they'd have done\nif they'd followed through on their own insights. Google was that\ntype of idea too. The search engines that preceded them shied away\nfrom the most radical implications of what they were doing &mdash; particularly \nthat the better a job they did, the faster users would\nleave.",
+      "zh": "只要你对\"这个市场里所有人都忽略了什么\"有一个明确的判断，就不必担心进入一个\"拥挤的市场\"。事实上，这是个非常有前景的起点。Google 就属于这类点子。不过你的判断得比\"我们要做一个不烂的 x\"更精确。你必须能把它表述成在位者忽略了的某件具体的事。最理想的情况是，你能说他们缺乏坚持自己信念的勇气，而你的方案正是他们当初若把自己的洞察贯彻到底就会做出来的东西。Google 也属于这一类。在它之前的搜索引擎都不敢面对自己所做之事最激进的那层含义——尤其是：它们做得越好，用户离开得就越快。"
+    },
+    {
+      "en": "A crowded market is actually a good sign, because it means both\nthat there's demand and that none of the existing solutions are\ngood enough. A startup can't hope to enter a market that's obviously\nbig and yet in which they have no competitors. So any startup that\nsucceeds is either going to be entering a market with existing\ncompetitors, but armed with some secret weapon that will get them\nall the users (like Google), or entering a market that looks small\nbut which will turn out to be big (like Microsoft). \n[12]",
+      "zh": "市场拥挤其实是个好信号，因为它同时意味着两件事：有需求，而且现有的解决方案都不够好。一家创业公司别指望能进入一个明显很大、却又没有竞争对手的市场。所以任何成功的创业公司，要么是进入一个已有竞争者的市场，但手里握着某件能把用户全都吸引过来的秘密武器（比如 Google），要么是进入一个看起来很小、日后却会变大的市场（比如微软）。[12]"
+    },
+    {
+      "en": "There are two more filters you'll need to turn off if you want to\nnotice startup ideas: the unsexy filter and the schlep filter.",
+      "zh": "要想注意到创业点子，你还得关掉另外两个过滤器：\"不性感\"过滤器和\"苦差事\"过滤器。"
+    },
+    {
+      "en": "Most programmers wish they could start a startup by just writing\nsome brilliant code, pushing it to a server, and having users pay\nthem lots of money. They'd prefer not to deal with tedious problems\nor get involved in messy ways with the real world. Which is a\nreasonable preference, because such things slow you down. But this\npreference is so widespread that the space of convenient startup\nideas has been stripped pretty clean. If you let your mind wander\na few blocks down the street to the messy, tedious ideas, you'll\nfind valuable ones just sitting there waiting to be implemented.",
+      "zh": "大多数程序员都希望创业就是写一段漂亮的代码，推到服务器上，然后用户大把大把地给他们付钱。他们宁愿不去应付那些琐碎烦人的问题，也不想跟现实世界纠缠不清。这种偏好是合理的，因为这些事确实会拖慢你。但这种偏好太普遍了，以至于\"省事\"的那片创业点子空间已经被扫荡得相当干净。如果你让自己的思绪沿着街往下走几个街区，走到那些 messy、繁琐的点子上，你会发现有价值的点子就那么摆在那儿，等着人去实现。"
+    },
+    {
+      "en": "The schlep filter is so dangerous that I wrote a separate essay\nabout the condition it induces, which I called \nschlep blindness.\nI gave Stripe as an example of a startup that benefited from turning\noff this filter, and a pretty striking example it is. Thousands\nof programmers were in a position to see this idea; thousands of\nprogrammers knew how painful it was to process payments before\nStripe. But when they looked for startup ideas they didn't see\nthis one, because unconsciously they shrank from having to deal\nwith payments. And dealing with payments is a schlep for Stripe,\nbut not an intolerable one. In fact they might have had net less\npain; because the fear of dealing with payments kept most people\naway from this idea, Stripe has had comparatively smooth sailing\nin other areas that are sometimes painful, like user acquisition.\nThey didn't have to try very hard to make themselves heard by users,\nbecause users were desperately waiting for what they were building.",
+      "zh": "\"苦差事\"过滤器危险到让我专门写了一篇文章，讲它引发的那种症状，我称之为 schlep blindness（苦差事盲区）。我在文中举了 Stripe 作为关掉这个过滤器后受益的例子，而这个例子相当惊人。成千上万的程序员本来都有机会看到这个点子；成千上万的程序员都知道在 Stripe 出现之前处理支付有多痛苦。可当他们寻找创业点子时，却没看见这一个，因为他们下意识地退缩了，不想去碰支付这件事。而对 Stripe 来说，处理支付确实是件苦差事，但还没到无法忍受的地步。事实上，他们承受的痛苦总量可能反而更少：正因为对支付的畏惧把大多数人挡在了这个点子之外，Stripe 在其他那些有时也很折磨人的环节——比如获取用户——反倒走得比较顺。他们不必费多大劲就能让用户听见自己的声音，因为用户早就在苦苦等待他们正在做的东西了。"
+    },
+    {
+      "en": "The unsexy filter is similar to the schlep filter, except it keeps\nyou from working on problems you despise rather than ones you fear.\nWe overcame this one to work on Viaweb. There were interesting\nthings about the architecture of our software, but we weren't\ninterested in ecommerce per se. We could see the problem was one\nthat needed to be solved though.",
+      "zh": "\"不性感\"过滤器和\"苦差事\"过滤器类似，区别在于它挡住的是你瞧不上的问题，而不是你害怕的问题。我们当年做 Viaweb 时就克服了这个过滤器。我们软件的架构里有些有意思的东西，但我们对电商本身并不感兴趣。不过我们看得出来，这是个需要被解决的问题。"
+    },
+    {
+      "en": "Turning off the schlep filter is more important than turning off\nthe unsexy filter, because the schlep filter is more likely to be\nan illusion. And even to the degree it isn't, it's a worse form\nof self-indulgence. Starting a successful startup is going to be\nfairly laborious no matter what. Even if the product doesn't entail\na lot of schleps, you'll still have plenty dealing with investors,\nhiring and firing people, and so on. So if there's some idea you\nthink would be cool but you're kept away from by fear of the schleps\ninvolved, don't worry: any sufficiently good idea will have as many.",
+      "zh": "关掉\"苦活过滤器\"比关掉\"不性感过滤器\"更重要，因为苦活过滤器更可能是一种错觉。而且即便它不是错觉，也是一种更糟糕的自我放纵。创办一家成功的创业公司，无论如何都会相当辛苦。就算产品本身不涉及太多苦活，你在应付投资人、招人开人等事情上也照样有一大堆苦活要干。所以，如果你觉得某个想法很酷，却因为害怕其中的苦活而不敢去做，别担心：任何足够好的想法，苦活都一样多。"
+    },
+    {
+      "en": "The unsexy filter, while still a source of error, is not as entirely\nuseless as the schlep filter. If you're at the leading edge of a\nfield that's changing rapidly, your ideas about what's sexy will\nbe somewhat correlated with what's valuable in practice. Particularly\nas you get older and more experienced. Plus if you find an idea\nsexy, you'll work on it more enthusiastically. \n[13]",
+      "zh": "\"不性感过滤器\"虽然仍是错误的来源，却不像苦活过滤器那样毫无用处。如果你身处一个快速变化领域的最前沿，你觉得什么性感，与实践中什么有价值，多少会有些相关性。尤其是随着你年龄增长、经验积累，这种相关性会更强。另外，如果你觉得一个想法性感，你做起来也会更有热情。\n[13]"
+    },
+    {
+      "en": "While the best way to discover startup ideas is to become the sort\nof person who has them and then build whatever interests you,\nsometimes you don't have that luxury. Sometimes you need an idea\nnow. For example, if you're working on a startup and your initial\nidea turns out to be bad.",
+      "zh": "发现创业想法最好的办法，是让自己成为那种能自然冒出想法的人，然后去做任何让你感兴趣的东西。但有时你没有这份奢侈。有时你现在就需要一个想法。比如你正在做一家创业公司，却发现最初的想法行不通。"
+    },
+    {
+      "en": "For the rest of this essay I'll talk about tricks for coming up\nwith startup ideas on demand. Although empirically you're better\noff using the organic strategy, you could succeed this way. You\njust have to be more disciplined. When you use the organic method,\nyou don't even notice an idea unless it's evidence that something\nis truly missing. But when you make a conscious effort to think\nof startup ideas, you have to replace this natural constraint with\nself-discipline. You'll see a lot more ideas, most of them bad,\nso you need to be able to filter them.",
+      "zh": "本文接下来的部分，我会讲一些按需想出创业想法的技巧。虽然从经验上看，用有机的方式效果更好，但靠这些技巧你也可能成功，只是必须更加自律。用有机方法时，除非有证据表明某样东西确实缺失，否则你根本不会注意到那个想法。但当你刻意去想创业想法时，就必须用自律来替代这种天然的约束。你会看到多得多的想法，其中大部分都很糟，所以你得有能力筛选。"
+    },
+    {
+      "en": "One of the biggest dangers of not using the organic method is the\nexample of the organic method. Organic ideas feel like inspirations.\nThere are a lot of stories about successful startups that began\nwhen the founders had what seemed a crazy idea but \"just knew\" it\nwas promising. When you feel that about an idea you've had while\ntrying to come up with startup ideas, you're probably mistaken.",
+      "zh": "不用有机方法的最大危险之一，恰恰来自有机方法的示范效应。有机产生的想法感觉像灵感。有很多故事讲成功的创业公司如何起步：创始人冒出一个看似疯狂的想法，却\"就是知道\"它有前途。但当你在刻意想创业想法的过程中对某个想法产生这种感觉时，你多半是搞错了。"
+    },
+    {
+      "en": "When searching for ideas, look in areas where you have some expertise.\nIf you're a database expert, don't build a chat app for teenagers\n(unless you're also a teenager). Maybe it's a good idea, but you\ncan't trust your judgment about that, so ignore it. There have to\nbe other ideas that involve databases, and whose quality you can\njudge. Do you find it hard to come up with good ideas involving\ndatabases? That's because your expertise raises your standards.\nYour ideas about chat apps are just as bad, but you're giving\nyourself a Dunning-Kruger pass in that domain.",
+      "zh": "寻找想法时，要在你有专长的领域里找。如果你是数据库专家，就别去做面向青少年的聊天应用（除非你自己也是青少年）。也许那是个好主意，但你无法信任自己在这方面的判断，所以忽略它。一定还有别的涉及数据库、而你能判断其优劣的想法。你觉得很难想出好的数据库相关想法？那是因为你的专长抬高了你的标准。你关于聊天应用的想法同样糟糕，只不过在那个领域你给了自己一张邓宁-克鲁格效应的通行证。"
+    },
+    {
+      "en": "The place to start looking for ideas is things you need. There\nmust be things you need.\n[14]",
+      "zh": "开始找想法的地方，是你自己需要的东西。你一定有需要而未被满足的东西。\n[14]"
+    },
+    {
+      "en": "One good trick is to ask yourself whether in your previous job you\never found yourself saying \"Why doesn't someone make x? If someone\nmade x we'd buy it in a second.\" If you can think of any x people\nsaid that about, you probably have an idea. You know there's demand,\nand people don't say that about things that are impossible to build.",
+      "zh": "一个好用的技巧是问问自己：在上一份工作里，你有没有说过\"怎么没人做个 x 出来？要是有人做了 x，我们马上就买。\"如果你能想起任何一个被人这样念叨过的 x，你大概就有了一个想法。你知道需求是存在的，而且人们不会对根本造不出来的东西说这种话。"
+    },
+    {
+      "en": "More generally, try asking yourself whether there's something unusual\nabout you that makes your needs different from most other people's.\nYou're probably not the only one. It's especially good if you're\ndifferent in a way people will increasingly be.",
+      "zh": "更一般地说，试着问问自己：你身上有没有什么与众不同之处，使你的需求跟大多数人不一样。你很可能不是唯一这样的人。如果你的不同之处正是越来越多人将会具备的，那就更好了。"
+    },
+    {
+      "en": "If you're changing ideas, one unusual thing about you is the idea\nyou'd previously been working on. Did you discover any needs while\nworking on it? Several well-known startups began this way. Hotmail\nbegan as something its founders wrote to talk about their previous\nstartup idea while they were working at their day jobs. \n[15]",
+      "zh": "如果你正在换想法，那么你身上一个与众不同之处，就是你之前在做的那个想法。做它的过程中，你有没有发现什么需求？好几家知名创业公司都是这么起步的。Hotmail 最初只是它的创始人在白天上班之余，为了讨论上一个创业想法而写的一个东西。\n[15]"
+    },
+    {
+      "en": "A particularly promising way to be unusual is to be young. Some\nof the most valuable new ideas take root first among people in their\nteens and early twenties. And while young founders are at a\ndisadvantage in some respects, they're the only ones who really\nunderstand their peers. It would have been very hard for someone\nwho wasn't a college student to start Facebook. So if you're a\nyoung founder (under 23 say), are there things you and your friends\nwould like to do that current technology won't let you?",
+      "zh": "一种特别有前景的\"与众不同\"，是年轻。有些最有价值的新想法，最先在十几岁到二十出头的人群中扎根。年轻创始人虽然在某些方面处于劣势，但他们是唯一真正理解同龄人的人。一个不是大学生的人，很难做出 Facebook。所以如果你是年轻创始人（比如 23 岁以下），有没有什么事是你和朋友们想做、而现有技术做不到的？"
+    },
+    {
+      "en": "The next best thing to an unmet need of your own is an unmet need\nof someone else. Try talking to everyone you can about the gaps\nthey find in the world. What's missing? What would they like to\ndo that they can't? What's tedious or annoying, particularly in\ntheir work? Let the conversation get general; don't be trying too\nhard to find startup ideas. You're just looking for something to\nspark a thought. Maybe you'll notice a problem they didn't consciously\nrealize they had, because you know how to solve it.",
+      "zh": "仅次于你自己未被满足的需求的，是别人未被满足的需求。试着跟你能找到的每个人聊聊，他们觉得这个世界还缺什么。什么东西是缺失的？他们想做什么却做不到？什么是枯燥或烦人的，尤其是在他们的工作中？让谈话保持宽泛，别太刻意去找创业想法。你只是在找一个能激发念头的火花。也许你会注意到一个他们自己都没意识到的问题——因为你知道怎么解决它。"
+    },
+    {
+      "en": "When you find an unmet need that isn't your own, it may be somewhat\nblurry at first. The person who needs something may not know exactly\nwhat they need. In that case I often recommend that founders act\nlike consultants &mdash; that they do what they'd do if they'd been\nretained to solve the problems of this one user. People's problems\nare similar enough that nearly all the code you write this way will\nbe reusable, and whatever isn't will be a small price to start out\ncertain that you've reached the bottom of the well.\n[16]",
+      "zh": "当你发现的未被满足的需求不是你自己的，它一开始可能有些模糊。有需求的那个人未必清楚自己到底需要什么。这种情况下，我常建议创始人像顾问那样行事——就当自己被雇来解决这一个用户的问题，按那个思路去做。人们的问题足够相似，这样写出来的代码几乎全都能复用；而不能复用的那部分，代价也很小，换来的是你一开始就确信自己已经挖到了井底。\n[16]"
+    },
+    {
+      "en": "One way to ensure you do a good job solving other people's problems\nis to make them your own. When Rajat Suri of E la Carte decided\nto write software for restaurants, he got a job as a waiter to learn\nhow restaurants worked. That may seem like taking things to extremes,\nbut startups are extreme. We love it when founders do such things.",
+      "zh": "要确保把别人的问题解决好，一个办法是把它变成自己的问题。E la Carte 的 Rajat Suri 决定为餐厅写软件时，就去当了服务员，弄清餐厅是怎么运转的。这看起来似乎有点极端，但创业本来就是极端的。我们就喜欢创始人做这种事。"
+    },
+    {
+      "en": "In fact, one strategy I recommend to people who need a new idea is\nnot merely to turn off their schlep and unsexy filters, but to seek\nout ideas that are unsexy or involve schleps. Don't try to start\nTwitter. Those ideas are so rare that you can't find them by looking\nfor them. Make something unsexy that people will pay you for.",
+      "zh": "事实上，对于需要新想法的人，我推荐的一个策略不只是关掉苦活过滤器和不性感过滤器，而是主动去找那些不性感、或者包含大量苦活的想法。别想着做一个 Twitter。那样的想法太稀有，靠刻意寻找是找不到的。做点不性感、但人们愿意付钱的东西。"
+    },
+    {
+      "en": "A good trick for bypassing the schlep and to some extent the unsexy\nfilter is to ask what you wish someone else would build, so that\nyou could use it. What would you pay for right now?",
+      "zh": "绕过苦活过滤器、并在一定程度上绕过不性感过滤器的一个好技巧，是问自己：你希望别人做出什么东西，好让你能用？你现在愿意为什么掏钱？"
+    },
+    {
+      "en": "Since startups often garbage-collect broken companies and industries,\nit can be a good trick to look for those that are dying, or deserve\nto, and try to imagine what kind of company would profit from their\ndemise. For example, journalism is in free fall at the moment.\nBut there may still be money to be made from something like journalism.\nWhat sort of company might cause people in the future to say \"this\nreplaced journalism\" on some axis?",
+      "zh": "创业公司常常像垃圾回收一样，清理掉那些坏掉的公司和行业。所以一个好技巧是去找那些正在死去、或者该死的公司和行业，然后设想什么样的公司能从它们的消亡中获利。比如新闻业眼下正在自由落体式下滑。但从类似新闻业的事情里，可能仍然有钱可赚。什么样的公司会让未来的人在某个维度上说\"这东西取代了新闻业\"？"
+    },
+    {
+      "en": "But imagine asking that in the future, not now. When one company\nor industry replaces another, it usually comes in from the side.\nSo don't look for a replacement for x; look for something that\npeople will later say turned out to be a replacement for x. And\nbe imaginative about the axis along which the replacement occurs.\nTraditional journalism, for example, is a way for readers to get\ninformation and to kill time, a way for writers to make money and\nto get attention, and a vehicle for several different types of\nadvertising. It could be replaced on any of these axes (it has\nalready started to be on most).",
+      "zh": "但要设想是在未来问这个问题，而不是现在。当一家公司或一个行业取代另一个时，通常是从侧面进来的。所以别去找 x 的替代品；去找那种日后人们会说\"原来它成了 x 的替代品\"的东西。而且要对\"替代发生在哪个维度上\"发挥想象力。比如传统新闻业，是读者获取信息和打发时间的方式，是作者赚钱和获得关注的方式，也是好几种广告的载体。它可能在任何一个维度上被取代（其中大多数维度上，替代已经开始了）。"
+    },
+    {
+      "en": "When startups consume incumbents, they usually start by serving\nsome small but important market that the big players ignore. It's\nparticularly good if there's an admixture of disdain in the big\nplayers' attitude, because that often misleads them. For example,\nafter Steve Wozniak built the computer that became the Apple I, he\nfelt obliged to give his then-employer Hewlett-Packard the option\nto produce it. Fortunately for him, they turned it down, and one\nof the reasons they did was that it used a TV for a monitor, which\nseemed intolerably d�class� to a high-end hardware company like HP\nwas at the time. \n[17]",
+      "zh": "创业公司吞噬在位者时，通常先从大玩家忽视的某个小而重要的市场做起。如果大玩家的态度里还掺着一丝不屑，那就更好了，因为这往往会误导他们。比如 Steve Wozniak 造出后来成为 Apple I 的那台电脑后，觉得自己有义务先给当时的雇主惠普一个生产它的机会。对他来说幸运的是，惠普拒绝了，而拒绝的原因之一是它用电视机当显示器——这在当时 HP 这样的高端硬件公司看来，实在有失身份。\n[17]"
+    },
+    {
+      "en": "Are there groups of \nscruffy \nbut sophisticated users like the early\nmicrocomputer \"hobbyists\" that are currently being ignored by the\nbig players? A startup with its sights set on bigger things can\noften capture a small market easily by expending an effort that\nwouldn't be justified by that market alone.",
+      "zh": "有没有哪一群用户，像早期微型电脑的\"爱好者\"那样，外表邋遢但品味老练，如今正被大玩家们忽视？一家志在更大目标的创业公司，往往能轻松拿下一个小市场，所付出的努力若单看这个小市场并不划算，但对它的大目标而言是值得的。"
+    },
+    {
+      "en": "Similarly, since the most successful startups generally ride some\nwave bigger than themselves, it could be a good trick to look for\nwaves and ask how one could benefit from them. The prices of gene\nsequencing and 3D printing are both experiencing Moore's Law-like\ndeclines. What new things will we be able to do in the new world\nwe'll have in a few years? What are we unconsciously ruling out\nas impossible that will soon be possible?",
+      "zh": "同样，既然最成功的创业公司通常都是搭上了某股比自己更大的浪潮，那么主动去寻找浪潮、再问自己怎样才能从中获益，也许是个不错的办法。基因测序和 3D 打印的价格都在以类似摩尔定律的速度下降。几年后的那个新世界里，我们能做到哪些今天做不到的事？有哪些我们下意识认定不可能、其实很快就会成为可能的事？"
+    },
+    {
+      "en": "But talking about looking explicitly for waves makes it clear that\nsuch recipes are plan B for getting startup ideas. Looking for\nwaves is essentially a way to simulate the organic method. If\nyou're at the leading edge of some rapidly changing field, you don't\nhave to look for waves; you are the wave.",
+      "zh": "不过，一旦把\"寻找浪潮\"明确说成一种方法，也就暴露出这类套路只是获取创业点子的 B 计划。寻找浪潮本质上是在模拟那种自然生长的方式。如果你本身就身处某个飞速变化领域的最前沿，你根本不需要去找浪潮——你就是浪潮。"
+    },
+    {
+      "en": "Finding startup ideas is a subtle business, and that's why most\npeople who try fail so miserably. It doesn't work well simply to\ntry to think of startup ideas. If you do that, you get bad ones\nthat sound dangerously plausible. The best approach is more indirect:\nif you have the right sort of background, good startup ideas will\nseem obvious to you. But even then, not immediately. It takes\ntime to come across situations where you notice something missing.\nAnd often these gaps won't seem to be ideas for companies, just\nthings that would be interesting to build. Which is why it's good\nto have the time and the inclination to build things just because\nthey're interesting.",
+      "zh": "发现创业点子是件微妙的事，这也是为什么大多数尝试的人都败得很惨。单纯地\"努力想出创业点子\"并不管用。这么做，你只会得到一些听起来像模像样、实则糟糕的点子。更好的路径要迂回一些：如果你有合适的背景，好的创业点子在你眼里会显得理所当然。但即便如此，也不会立刻出现。你得花时间去碰上那些让你察觉\"这里缺了点什么\"的场景。而且这些缺口往往看上去并不像是开公司的点子，只像是些做起来会很有意思的东西。所以，有时间、也有兴致去做纯粹因为有趣而值得做的东西，是件好事。"
+    },
+    {
+      "en": "Live in the future and build what seems interesting. Strange as\nit sounds, that's the real recipe.",
+      "zh": "活在未来，然后做出你觉得有趣的东西。听上去有点怪，但这才是真正的秘诀。"
+    },
+    {
+      "en": "[1]\nThis form of bad idea has been around as long as the web. It\nwas common in the 1990s, except then people who had it used to say\nthey were going to create a portal for x instead of a social network\nfor x. Structurally the idea is stone soup: you post a sign saying\n\"this is the place for people interested in x,\" and all those people\nshow up and you make money from them. What lures founders into\nthis sort of idea are statistics about the millions of people who\nmight be interested in each type of x. What they forget is that\nany given person might have 20 affinities by this standard, and no\none is going to visit 20 different communities regularly.",
+      "zh": "[1]\n这类坏点子自互联网诞生起就存在了。它在 1990 年代很常见，只不过那时人们会说要做\"面向 x 的门户网站\"，而不是\"面向 x 的社交网络\"。这个点子的结构就是\"石头汤\"：你挂出一块牌子，写着\"这里是对 x 感兴趣的人聚集的地方\"，然后这些人就都来了，你就能从他们身上赚钱。诱使创始人掉进这类点子的，是那些统计数据——每一类 x 都可能有几百万人感兴趣。他们忘了的是，按这个标准，任何一个人身上都可能挂着 20 种兴趣标签，而没有人会经常光顾 20 个不同的社区。"
+    },
+    {
+      "en": "[2]\nI'm not saying, incidentally, that I know for sure a social\nnetwork for pet owners is a bad idea. I know it's a bad idea the\nway I know randomly generated DNA would not produce a viable organism.\nThe set of plausible sounding startup ideas is many times larger\nthan the set of good ones, and many of the good ones don't even\nsound that plausible. So if all you know about a startup idea is\nthat it sounds plausible, you have to assume it's bad.",
+      "zh": "[2]\n顺便说一句，我并不是说我确知\"宠物主人的社交网络\"是个坏点子。我知道它是坏点子的方式，就像我知道随机生成的 DNA 造不出能存活的生物一样。听上去靠谱的创业点子的集合，比真正好的点子的集合大出许多倍，而很多好点子甚至听上去都不怎么靠谱。所以，如果你对某个创业点子的全部了解就是\"它听起来挺合理\"，那你就得假定它是个坏点子。"
+    },
+    {
+      "en": "[3]\nMore precisely, the users' need has to give them sufficient\nactivation energy to start using whatever you make, which can vary\na lot. For example, the activation energy for enterprise software\nsold through traditional channels is very high, so you'd have to\nbe a lot better to get users to switch. Whereas the activation\nenergy required to switch to a new search engine is low. Which in\nturn is why search engines are so much better than enterprise\nsoftware.",
+      "zh": "[3]\n更准确地说，用户的需求必须强到足以提供足够的活化能（activation energy），让他们开始使用你做出来的东西，而这个门槛高低差别很大。比如，通过传统渠道销售的企业软件，活化能非常高，你得比现有产品好上一大截，用户才愿意换。而换一个新搜索引擎所需的活化能就很低。这也正是搜索引擎比企业软件好那么多的原因。"
+    },
+    {
+      "en": "[4]\nThis gets harder as you get older. While the space of ideas\ndoesn't have dangerous local maxima, the space of careers does.\nThere are fairly high walls between most of the paths people take\nthrough life, and the older you get, the higher the walls become.",
+      "zh": "[4]\n年纪越大，这件事就越难。点子的空间里没有危险的局部极大值，但职业的空间里有。人们在人生中选择的不同路径之间，隔着相当高的墙；而你年纪越大，墙就越高。"
+    },
+    {
+      "en": "[5]\nIt was also obvious to us that the web was going to be a big\ndeal. Few non-programmers grasped that in 1995, but the programmers\nhad seen what GUIs had done for desktop computers.",
+      "zh": "[5]\n在我们看来，Web 将会是件大事，这一点也很明显。1995 年时，非程序员里几乎没人意识到这一点，但程序员们已经见识过 GUI 给台式电脑带来了什么。"
+    },
+    {
+      "en": "[6]\nMaybe it would work to have this second self keep a journal,\nand each night to make a brief entry listing the gaps and anomalies\nyou'd noticed that day. Not startup ideas, just the raw gaps and\nanomalies.",
+      "zh": "[6]\n也许可以让这个\"第二自我\"记日记，每晚写一小段，列出当天注意到的缺口和异常。不是创业点子，只是原始的缺口和异常。"
+    },
+    {
+      "en": "[7]\nSam Altman points out that taking time to come up with an\nidea is not merely a better strategy in an absolute sense, but also\nlike an undervalued stock in that so few founders do it.",
+      "zh": "[7]\nSam Altman 指出，花时间慢慢酝酿点子，不只是绝对意义上更好的策略，它还像一只被低估的股票——因为这么做的创始人太少了。"
+    },
+    {
+      "en": "There's comparatively little competition for the best ideas, because\nfew founders are willing to put in the time required to notice them.\nWhereas there is a great deal of competition for mediocre ideas,\nbecause when people make up startup ideas, they tend to make up the\nsame ones.",
+      "zh": "最好的点子面临的竞争相对很小，因为很少有创始人愿意投入必要的时间去发现它们。而平庸的点子竞争极其激烈，因为人们凭空编造创业点子时，编出来的往往是同一批。"
+    },
+    {
+      "en": "[8]\nFor the computer hardware and software companies, summer jobs\nare the first phase of the recruiting funnel. But if you're good\nyou can skip the first phase. If you're good you'll have no trouble\ngetting hired by these companies when you graduate, regardless of\nhow you spent your summers.",
+      "zh": "[8]\n对计算机软硬件公司来说，暑期实习是招聘漏斗的第一环。但如果你足够优秀，可以跳过第一环。如果你足够优秀，毕业时进这些公司毫无问题，不管你的暑假是怎么过的。"
+    },
+    {
+      "en": "[9]\nThe empirical evidence suggests that if colleges want to help\ntheir students start startups, the best thing they can do is leave\nthem alone in the right way.",
+      "zh": "[9]\n经验证据表明，如果大学想帮学生创业，最好的做法就是以恰当的方式别去管他们。"
+    },
+    {
+      "en": "[10]\nI'm speaking here of IT startups; in biotech things are different.",
+      "zh": "[10]\n我这里说的是 IT 创业公司；生物科技领域情况不同。"
+    },
+    {
+      "en": "[11]\nThis is an instance of a more general rule: focus on users,\nnot competitors. The most important information about competitors\nis what you learn via users anyway.",
+      "zh": "[11]\n这是一条更普适规律的一个实例：关注用户，而不是竞争对手。关于竞争对手，最重要的信息本来就是通过用户了解到的。"
+    },
+    {
+      "en": "[12]\nIn practice most successful startups have elements of both.\nAnd you can describe each strategy in terms of the other by adjusting\nthe boundaries of what you call the market. But it's useful to\nconsider these two ideas separately.",
+      "zh": "[12]\n实践中，大多数成功的创业公司两种成分都有。而且只要调整你对\"市场\"边界的定义，就能用其中一种策略来描述另一种。但把这两种思路分开来考虑仍然有用。"
+    },
+    {
+      "en": "[13]\nI almost hesitate to raise that point though. Startups are\nbusinesses; the point of a business is to make money; and with that\nadditional constraint, you can't expect you'll be able to spend all\nyour time working on what interests you most.",
+      "zh": "[13]\n不过这一点我几乎不太想提。创业公司是企业，企业的目的是赚钱；加上这条约束，你就别指望能把所有时间都花在自己最感兴趣的事情上。"
+    },
+    {
+      "en": "[14]\nThe need has to be a strong one. You can retroactively\ndescribe any made-up idea as something you need. But do you really\nneed that recipe site or local event aggregator as much as Drew\nHouston needed Dropbox, or Brian Chesky and Joe Gebbia needed Airbnb?",
+      "zh": "[14]\n这种需求必须足够强烈。任何编造出来的点子，你都可以事后把它说成是自己需要的东西。但你对那个菜谱网站或本地活动聚合站的需求，真的有 Drew Houston 对 Dropbox、Brian Chesky 和 Joe Gebbia 对 Airbnb 那么强烈吗？"
+    },
+    {
+      "en": "Quite often at YC I find myself asking founders \"Would you use this\nthing yourself, if you hadn't written it?\" and you'd be surprised\nhow often the answer is no.",
+      "zh": "在 YC，我经常问创始人：\"如果这东西不是你自己写的，你会用它吗？\"答案是否定的频率之高，会让你吃惊。"
+    },
+    {
+      "en": "[15]\nPaul Buchheit points out that trying to sell something bad\ncan be a source of better ideas:",
+      "zh": "[15]\nPaul Buchheit 指出，试着去卖一个糟糕的东西，反而可能催生更好的点子："
+    },
+    {
+      "en": "\"The best technique I've found for dealing with YC companies that\nhave bad ideas is to tell them to go sell the product ASAP (before\nwasting time building it). Not only do they learn that nobody\nwants what they are building, they very often come back with a\nreal idea that they discovered in the process of trying to sell\nthe bad idea.\"",
+      "zh": "\"我发现，对付那些点子很糟的 YC 公司，最好的办法就是让他们赶紧去卖产品（别浪费时间先把它做出来）。他们不但会明白没人想要自己正在做的东西，还常常在推销这个坏点子的过程中发现一个真正的点子，然后带着它回来。\""
+    },
+    {
+      "en": "[16]\nHere's a recipe that might produce the next Facebook, if\nyou're college students. If you have a connection to one of the\nmore powerful sororities at your school, approach the queen bees\nthereof and offer to be their personal IT consultants, building\nanything they could imagine needing in their social lives that\ndidn't already exist. Anything that got built this way would be\nvery promising, because such users are not just the most demanding\nbut also the perfect point to spread from.",
+      "zh": "[16]\n如果你是大学生，这里有个也许能造出下一个 Facebook 的方法。如果你跟学校里某个比较有影响力的女生联谊会（sorority）有联系，就去接近其中的\"蜂后\"，提出给她们当私人 IT 顾问，为她们社交生活中任何想得到、但市面上还没有的需求做东西。这样做出来的任何东西都会很有前景，因为这类用户不仅最挑剔，也是绝佳的扩散起点。"
+    },
+    {
+      "en": "I have no idea whether this would work.",
+      "zh": "我不知道这招到底行不行。"
+    },
+    {
+      "en": "[17]\nAnd the reason it used a TV for a monitor is that Steve Wozniak\nstarted out by solving his own problems. He, like most of his\npeers, couldn't afford a monitor.",
+      "zh": "[17]\n而它之所以用电视机当显示器，是因为 Steve Wozniak 一开始就是在解决自己的问题。他和当时大多数同好一样，买不起显示器。"
+    },
+    {
+      "en": "Thanks to Sam Altman, Mike Arrington, Paul Buchheit, John Collison,\nPatrick Collison, Garry Tan, and Harj Taggar for reading drafts of\nthis, and Marc Andreessen, Joe Gebbia, Reid Hoffman, Shel Kaphan,\nMike Moritz and Kevin Systrom for answering my questions about\nstartup history.",
+      "zh": "感谢 Sam Altman、Mike Arrington、Paul Buchheit、John Collison、Patrick Collison、Garry Tan 和 Harj Taggar 阅读本文草稿，感谢 Marc Andreessen、Joe Gebbia、Reid Hoffman、Shel Kaphan、Mike Moritz 和 Kevin Systrom 解答我关于创业史的问题。"
+    }
+  ]
+}

@@ -1,0 +1,522 @@
+{
+  "id": "anthropic-building-effective-agents",
+  "title": "Building Effective Agents",
+  "author": "Anthropic Engineering",
+  "org": "Anthropic",
+  "category": "Claude / Anthropic",
+  "type": "essay",
+  "url": "https://www.anthropic.com/engineering/building-effective-agents",
+  "wordCount": 2776,
+  "zhCharCount": 6797,
+  "audioFile": "/data/audio/anthropic-building-effective-agents.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:09:47.444Z",
+  "summaryData": {
+    "title_zh": "构建高效 Agent：Anthropic 的实战经验与极简主义方法论",
+    "one_liner": "最成功的 Agent 不靠复杂框架，而靠简单可组合的模式——只在复杂度确实带来收益时才增加它。",
+    "summary": "过去一年，Anthropic 与数十个跨行业团队合作构建 LLM Agent，发现一个反直觉的规律：最成功的实现都没有使用复杂框架或专用库，而是用简单、可组合的模式搭建。本文首先厘清概念边界——workflow 是通过预定义代码路径编排 LLM 与工具，agent 则由 LLM 自主决定流程与工具调用；并给出克制的决策原则：先找最简方案，很多场景优化单次 LLM 调用配合检索与示例就已足够，agentic 系统本质是用延迟和成本换取任务表现。随后文章以「增强型 LLM」为基石，逐级展开五种 workflow 模式（提示链、路由、并行化、编排者-工作者、评估者-优化器）及各自的适用判据与真实案例，再过渡到自主 agent 的循环机制、环境反馈与停止条件。附录进一步落地到客服与编码两大高价值场景，并提出被低估的关键工程命题：工具定义本身需要 prompt engineering，ACI（agent-计算机接口）值得投入与 HCI 同等的心力。对从业者而言，这是一份把「少即是多」转化为可执行架构选择的实战指南。",
+    "key_points": [
+      "架构上区分 workflow 与 agent：前者由预定义代码路径编排 LLM 与工具，适合可预测、边界清晰的任务；后者由模型动态掌控流程与工具使用，适合无法硬编码路径的开放性问题，但代价是更高成本与误差累积。",
+      "五种可组合的 workflow 模式各有明确触发条件：提示链用延迟换准确率；路由分离关注点（简单问题给 Haiku、难题给 Sonnet 以优化性价比）；并行化分「分段」与「投票」两变体（如一个模型答复、另一个专做护栏审查，效果优于同一次调用兼顾两者）；编排者-工作者的子任务由模型动态决定而非预设；评估者-优化器适用于有清晰评价标准且迭代确有价值的情形。",
+      "框架（Claude Agent SDK、Strands、Rivet、Vellum 等）便于起步，但额外抽象层会遮蔽底层 prompt 与响应、增加调试难度，并诱导不必要的复杂度。建议先直接调用 LLM API——许多模式几行代码即可实现；若用框架，务必理解其底层实现，错误假设是客户报错的常见根源。",
+      "工具设计是被低估的核心工程：在 SWE-bench agent 开发中，团队优化工具的时间超过优化整体 prompt。例如模型在离开根目录后用相对路径频繁出错，改为强制绝对路径后几乎零失误。原则包括：留足 token 让模型先「思考」、格式贴近互联网自然文本、消除计数与转义等格式开销，并像给初级工程师写 docstring 一样打磨参数说明，用 poka-yoke 思路让犯错更难。"
+    ],
+    "quotes": [
+      "在 LLM 领域取得成功，不在于构建最精巧复杂的系统，而在于构建真正契合你需求的系统。",
+      "一个经验法则：想想人类在人机界面（HCI）上投入了多少心力，然后计划投入同样多的心力去打造优秀的 agent-计算机界面（ACI）。"
+    ],
+    "tags": [
+      "AI Agent",
+      "LLM 工程实践",
+      "Anthropic",
+      "系统架构设计",
+      "工具设计与 Prompt Engineering"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "### 01What are agents?",
+      "zh": "### 01 什么是 Agent？"
+    },
+    {
+      "en": "Related articles",
+      "zh": "相关文章"
+    },
+    {
+      "en": "- Migrating our Messages API to Rust",
+      "zh": "- 将我们的 Messages API 迁移到 Rust"
+    },
+    {
+      "en": "View more",
+      "zh": "查看更多"
+    },
+    {
+      "en": "Note: Much of the tooling landscape described in this post has changed since December 2024. For our current approach, see how we built Claude Managed Agents and the Managed Agents documentation.",
+      "zh": "注：本文描述的工具生态自 2024 年 12 月以来已有不少变化。想了解我们目前的做法，请参阅我们如何构建 Claude Managed Agents，以及 Managed Agents 文档。"
+    },
+    {
+      "en": "Over the past year, we've worked with dozens of teams building large language model (LLM) agents across industries. Consistently, the most successful implementations weren't using complex frameworks or specialized libraries. Instead, they were building with simple, composable patterns.",
+      "zh": "过去一年里，我们与数十个团队合作，帮助他们在各行各业构建大语言模型（LLM）Agent。一个反复出现的规律是：最成功的实现并没有使用复杂的框架或专门的库，而是用简单、可组合的模式搭建起来的。"
+    },
+    {
+      "en": "In this post, we share what we’ve learned from working with our customers and building agents ourselves, and give practical advice for developers on building effective agents.",
+      "zh": "在这篇文章中，我们会分享与客户合作以及自己动手构建 Agent 过程中的经验，并为开发者提供构建高效 Agent 的实用建议。"
+    },
+    {
+      "en": "## What are agents?",
+      "zh": "## 什么是 Agent？"
+    },
+    {
+      "en": "\"Agent\" can be defined in several ways. Some customers define agents as fully autonomous systems that operate independently over extended periods, using various tools to accomplish complex tasks. Others use the term to describe more prescriptive implementations that follow predefined workflows. At Anthropic, we categorize all these variations as agentic systems, but draw an important architectural distinction between workflows and agents:",
+      "zh": "“Agent”可以有好几种定义。有些客户把 Agent 定义为完全自主的系统：它们能长时间独立运行，调用各种工具来完成复杂任务。另一些客户则用这个词来指代那些遵循预定义工作流、执行路径更为固定的实现。在 Anthropic，我们把这些变体统称为 agentic systems（智能体系统），但在架构上区分了两个重要概念：workflow（工作流）和 agent。"
+    },
+    {
+      "en": "- Workflows are systems where LLMs and tools are orchestrated through predefined code paths.",
+      "zh": "- Workflow 是指通过预先写好的代码路径来编排 LLM 和工具的系统。"
+    },
+    {
+      "en": "- Agents, on the other hand, are systems where LLMs dynamically direct their own processes and tool usage, maintaining control over how they accomplish tasks.",
+      "zh": "- Agent 则是指由 LLM 动态决定自身流程和工具使用方式的系统，任务的完成方式由模型自己掌控。"
+    },
+    {
+      "en": "Below, we will explore both types of agentic systems in detail. In Appendix 1 (“Agents in Practice”), we describe two domains where customers have found particular value in using these kinds of systems.",
+      "zh": "下面我们会详细探讨这两类 agentic system。在附录 1（“Agent 实战”）中，我们介绍了两个领域，客户在这些领域中发现这类系统尤其有价值。"
+    },
+    {
+      "en": "## When (and when not) to use agents",
+      "zh": "## 什么时候该用 Agent（以及什么时候不该用）"
+    },
+    {
+      "en": "When building applications with LLMs, we recommend finding the simplest solution possible, and only increasing complexity when needed. This might mean not building agentic systems at all. Agentic systems often trade latency and cost for better task performance, and you should consider when this tradeoff makes sense.",
+      "zh": "用 LLM 构建应用时，我们建议先找尽可能简单的方案，只在确有必要时才增加复杂度。这可能意味着根本不需要构建 agentic system。Agentic system 往往是用延迟和成本换取更好的任务表现，你需要判断这种取舍是否值得。"
+    },
+    {
+      "en": "When more complexity is warranted, workflows offer predictability and consistency for well-defined tasks, whereas agents are the better option when flexibility and model-driven decision-making are needed at scale. For many applications, however, optimizing single LLM calls with retrieval and in-context examples is usually enough.",
+      "zh": "当确实需要更高的复杂度时，workflow 能为定义明确的任务带来可预测性和一致性；而当需要在大规模场景下具备灵活性和由模型驱动的决策能力时，agent 是更好的选择。不过对许多应用来说，优化单次 LLM 调用，配合检索和上下文示例，通常就足够了。"
+    },
+    {
+      "en": "## When and how to use frameworks",
+      "zh": "## 何时以及如何使用框架"
+    },
+    {
+      "en": "There are many frameworks that make agentic systems easier to implement, including:",
+      "zh": "目前有不少框架能让 agentic system 更容易实现，包括："
+    },
+    {
+      "en": "- The Claude Agent SDK;",
+      "zh": "- Claude Agent SDK；"
+    },
+    {
+      "en": "- Strands Agents SDK by AWS;",
+      "zh": "- AWS 推出的 Strands Agents SDK；"
+    },
+    {
+      "en": "- Rivet, a drag and drop GUI LLM workflow builder; and",
+      "zh": "- Rivet，一个拖拽式 GUI 的 LLM 工作流构建工具；以及"
+    },
+    {
+      "en": "- Vellum, another GUI tool for building and testing complex workflows.",
+      "zh": "- Vellum，另一款用于构建和测试复杂工作流的 GUI 工具。"
+    },
+    {
+      "en": "These frameworks make it easy to get started by simplifying standard low-level tasks like calling LLMs, defining and parsing tools, and chaining calls together. However, they often create extra layers of abstraction that can obscure the underlying prompts ​​and responses, making them harder to debug. They can also make it tempting to add complexity when a simpler setup would suffice.",
+      "zh": "这些框架把调用 LLM、定义和解析工具、串联多次调用等标准底层操作做了简化，让人很容易上手。但它们往往引入了额外的抽象层，可能遮蔽底层的 prompt 和响应，让调试变得更困难。它们也容易诱使你在简单方案就够用的情况下，硬加上不必要的复杂度。"
+    },
+    {
+      "en": "We suggest that developers start by using LLM APIs directly: many patterns can be implemented in a few lines of code. If you do use a framework, ensure you understand the underlying code. Incorrect assumptions about what's under the hood are a common source of customer error.",
+      "zh": "我们建议开发者先从直接使用 LLM API 开始：很多模式只需几行代码就能实现。如果你确实要用框架，请确保自己理解其底层代码。对框架内部机制的错误假设，是客户出错的常见原因。"
+    },
+    {
+      "en": "See our cookbook for some sample implementations.",
+      "zh": "可以参考我们的 cookbook，里面有一些示例实现。"
+    },
+    {
+      "en": "## Building blocks, workflows, and agents",
+      "zh": "## 基础构件、workflow 与 agent"
+    },
+    {
+      "en": "In this section, we’ll explore the common patterns for agentic systems we’ve seen in production. We'll start with our foundational building block—the augmented LLM—and progressively increase complexity, from simple compositional workflows to autonomous agents.",
+      "zh": "本节我们会梳理在生产环境中见过的常见 agentic system 模式。我们从最基础的构件——增强型 LLM（augmented LLM）——讲起，然后逐步提升复杂度，从简单的组合式 workflow 一直到自主 agent。"
+    },
+    {
+      "en": "### Building block: The augmented LLM",
+      "zh": "### 基础构件：增强型 LLM"
+    },
+    {
+      "en": "The basic building block of agentic systems is an LLM enhanced with augmentations such as retrieval, tools, and memory. Our current models can actively use these capabilities—generating their own search queries, selecting appropriate tools, and determining what information to retain.",
+      "zh": "Agentic system 的基本构件是一个经过增强的 LLM，增强手段包括检索、工具和记忆。我们当前的模型能够主动运用这些能力——自己生成搜索查询、选择合适的工具、决定保留哪些信息。"
+    },
+    {
+      "en": "The augmented LLM",
+      "zh": "增强型 LLM"
+    },
+    {
+      "en": "We recommend focusing on two key aspects of the implementation: tailoring these capabilities to your specific use case and ensuring they provide an easy, well-documented interface for your LLM. While there are many ways to implement these augmentations, one approach is through our recently released Model Context Protocol, which allows developers to integrate with a growing ecosystem of third-party tools with a simple client implementation.",
+      "zh": "我们建议在实现时重点关注两件事：让这些能力贴合你的具体用例，以及确保它们为 LLM 提供易用且文档完善的接口。实现这些增强能力的方式有很多，其中一种是使用我们最近发布的 Model Context Protocol（MCP），开发者只需实现一个简单的客户端，就能接入不断壮大的第三方工具生态。"
+    },
+    {
+      "en": "For the remainder of this post, we'll assume each LLM call has access to these augmented capabilities.",
+      "zh": "在本文余下部分，我们都假定每次 LLM 调用都能使用这些增强能力。"
+    },
+    {
+      "en": "### Workflow: Prompt chaining",
+      "zh": "### Workflow：Prompt 链式调用（Prompt chaining）"
+    },
+    {
+      "en": "Prompt chaining decomposes a task into a sequence of steps, where each LLM call processes the output of the previous one. You can add programmatic checks (see \"gate” in the diagram below) on any intermediate steps to ensure that the process is still on track.",
+      "zh": "Prompt chaining 把一个任务拆解成一串步骤，每次 LLM 调用处理上一次的输出。你可以在任意中间步骤加上程序化检查（见下图中的 “gate”），确保整个流程没有跑偏。"
+    },
+    {
+      "en": "The prompt chaining workflow",
+      "zh": "Prompt chaining workflow"
+    },
+    {
+      "en": "When to use this workflow: This workflow is ideal for situations where the task can be easily and cleanly decomposed into fixed subtasks. The main goal is to trade off latency for higher accuracy, by making each LLM call an easier task.",
+      "zh": "何时使用这种 workflow：当任务可以轻松、干净地拆成固定子任务时，这种 workflow 最为理想。它的核心思路是让每次 LLM 调用面对更简单的任务，用延迟换取更高的准确率。"
+    },
+    {
+      "en": "Examples where prompt chaining is useful:",
+      "zh": "Prompt chaining 适用的例子："
+    },
+    {
+      "en": "- Generating Marketing copy, then translating it into a different language.",
+      "zh": "- 先生成营销文案，再把它翻译成另一种语言。"
+    },
+    {
+      "en": "- Writing an outline of a document, checking that the outline meets certain criteria, then writing the document based on the outline.",
+      "zh": "- 先写出文档大纲，检查大纲是否满足特定标准，然后根据大纲撰写文档。"
+    },
+    {
+      "en": "### Workflow: Routing",
+      "zh": "### Workflow：路由（Routing）"
+    },
+    {
+      "en": "Routing classifies an input and directs it to a specialized followup task. This workflow allows for separation of concerns, and building more specialized prompts. Without this workflow, optimizing for one kind of input can hurt performance on other inputs.",
+      "zh": "Routing 对输入进行分类，然后把它导向专门的后续任务。这种 workflow 实现了关注点分离，也便于构建更有针对性的 prompt。如果不做路由，为某一类输入做的优化可能会损害其他输入的表现。"
+    },
+    {
+      "en": "The routing workflow",
+      "zh": "Routing workflow"
+    },
+    {
+      "en": "When to use this workflow: Routing works well for complex tasks where there are distinct categories that are better handled separately, and where classification can be handled accurately, either by an LLM or a more traditional classification model/algorithm.",
+      "zh": "何时使用这种 workflow：当复杂任务包含若干界限清晰、分开处理效果更好的类别，并且分类本身可以由 LLM 或更传统的分类模型/算法准确完成时，routing 很有效。"
+    },
+    {
+      "en": "Examples where routing is useful:",
+      "zh": "Routing 适用的例子："
+    },
+    {
+      "en": "- Directing different types of customer service queries (general questions, refund requests, technical support) into different downstream processes, prompts, and tools.",
+      "zh": "- 把不同类型的客服问题（一般咨询、退款请求、技术支持）分别导向不同的下游流程、prompt 和工具。"
+    },
+    {
+      "en": "- Routing easy/common questions to smaller, cost-efficient models like Claude Haiku 4.5 and hard/unusual questions to more capable models like Claude Sonnet 4.5 to optimize for best performance.",
+      "zh": "- 把简单/常见的问题路由到更小、更省成本的模型（如 Claude Haiku 4.5），把困难/罕见的问题路由到能力更强的模型（如 Claude Sonnet 4.5），以获得最佳整体表现。"
+    },
+    {
+      "en": "### Workflow: Parallelization",
+      "zh": "### Workflow：并行化（Parallelization）"
+    },
+    {
+      "en": "LLMs can sometimes work simultaneously on a task and have their outputs aggregated programmatically. This workflow, parallelization, manifests in two key variations:",
+      "zh": "LLM 有时可以同时处理一个任务，再由程序汇总它们的输出。这种 workflow 叫做并行化，主要有两种形式："
+    },
+    {
+      "en": "- Sectioning: Breaking a task into independent subtasks run in parallel.",
+      "zh": "- 分段（Sectioning）：把任务拆成相互独立的子任务，并行执行。"
+    },
+    {
+      "en": "- Voting: Running the same task multiple times to get diverse outputs.",
+      "zh": "- 投票（Voting）：把同一个任务跑多次，得到多样化的输出。"
+    },
+    {
+      "en": "The parallelization workflow",
+      "zh": "Parallelization workflow"
+    },
+    {
+      "en": "When to use this workflow: Parallelization is effective when the divided subtasks can be parallelized for speed, or when multiple perspectives or attempts are needed for higher confidence results. For complex tasks with multiple considerations, LLMs generally perform better when each consideration is handled by a separate LLM call, allowing focused attention on each specific aspect.",
+      "zh": "何时使用这种 workflow：当拆分出的子任务可以并行执行以提升速度，或者需要多个视角、多次尝试来提高结果可信度时，并行化很有效。对于需要考虑多个因素的复杂任务，如果每个因素都交给单独一次 LLM 调用处理，让模型专注于某个具体方面，LLM 通常表现更好。"
+    },
+    {
+      "en": "Examples where parallelization is useful:",
+      "zh": "并行化适用的例子："
+    },
+    {
+      "en": "- Sectioning:\n- Implementing guardrails where one model instance processes user queries while another screens them for inappropriate content or requests. This tends to perform better than having the same LLM call handle both guardrails and the core response.",
+      "zh": "- 分段：\n- 实现护栏（guardrails）：一个模型实例处理用户查询，另一个实例筛查其中是否有不当内容或请求。这通常比让同一次 LLM 调用同时负责护栏和核心回复效果更好。"
+    },
+    {
+      "en": "- Automating evals for evaluating LLM performance, where each LLM call evaluates a different aspect of the model’s performance on a given prompt.",
+      "zh": "- 自动化 evals 来评估 LLM 表现：每次 LLM 调用评估模型在给定 prompt 上表现的某一个方面。"
+    },
+    {
+      "en": "- Voting:\n- Reviewing a piece of code for vulnerabilities, where several different prompts review and flag the code if they find a problem.",
+      "zh": "- 投票：\n- 审查一段代码是否存在漏洞：用几个不同的 prompt 分别审查，发现问题就标记出来。"
+    },
+    {
+      "en": "- Evaluating whether a given piece of content is inappropriate, with multiple prompts evaluating different aspects or requiring different vote thresholds to balance false positives and negatives.",
+      "zh": "- 判断某段内容是否不当：用多个 prompt 评估不同方面，或要求不同的投票阈值，以平衡误报和漏报。"
+    },
+    {
+      "en": "### Workflow: Orchestrator-workers",
+      "zh": "### Workflow：编排者—工作者（Orchestrator-workers）"
+    },
+    {
+      "en": "In the orchestrator-workers workflow, a central LLM dynamically breaks down tasks, delegates them to worker LLMs, and synthesizes their results.",
+      "zh": "在 orchestrator-workers workflow 中，一个中心 LLM 动态拆解任务，把子任务分派给 worker LLM，最后综合它们的结果。"
+    },
+    {
+      "en": "The orchestrator-workers workflow",
+      "zh": "Orchestrator-workers workflow"
+    },
+    {
+      "en": "When to use this workflow: This workflow is well-suited for complex tasks where you can’t predict the subtasks needed (in coding, for example, the number of files that need to be changed and the nature of the change in each file likely depend on the task). Whereas it’s topographically similar, the key difference from parallelization is its flexibility—subtasks aren't pre-defined, but determined by the orchestrator based on the specific input.",
+      "zh": "何时使用这种 workflow：这种 workflow 很适合那些无法预判需要哪些子任务的复杂任务（比如在编码场景中，需要改动多少个文件、每个文件要改什么，很可能取决于具体任务）。虽然它在结构上与并行化相似，但关键区别在于灵活性——子任务不是预先定义好的，而是由 orchestrator 根据具体输入来决定。"
+    },
+    {
+      "en": "Example where orchestrator-workers is useful:",
+      "zh": "编排者-工作者模式适用的场景示例："
+    },
+    {
+      "en": "- Coding products that make complex changes to multiple files each time.",
+      "zh": "- 每次都需要对多个文件进行复杂修改的编程类产品。"
+    },
+    {
+      "en": "- Search tasks that involve gathering and analyzing information from multiple sources for possible relevant information.",
+      "zh": "- 需要从多个来源收集并分析信息、以寻找可能相关内容的搜索任务。"
+    },
+    {
+      "en": "### Workflow: Evaluator-optimizer",
+      "zh": "### 工作流：评估者-优化者（Evaluator-optimizer）"
+    },
+    {
+      "en": "In the evaluator-optimizer workflow, one LLM call generates a response while another provides evaluation and feedback in a loop.",
+      "zh": "在评估者-优化者工作流中，一次 LLM 调用负责生成回复，另一次则在循环中提供评估与反馈。"
+    },
+    {
+      "en": "The evaluator-optimizer workflow",
+      "zh": "评估者-优化者工作流"
+    },
+    {
+      "en": "When to use this workflow: This workflow is particularly effective when we have clear evaluation criteria, and when iterative refinement provides measurable value. The two signs of good fit are, first, that LLM responses can be demonstrably improved when a human articulates their feedback; and second, that the LLM can provide such feedback. This is analogous to the iterative writing process a human writer might go through when producing a polished document.",
+      "zh": "何时使用这一工作流：当我们有明确的评估标准，且迭代式打磨能带来可衡量的价值时，这一工作流尤其有效。判断是否适用有两个信号：第一，当人类把反馈意见明确表达出来后，LLM 的回复能有明显改进；第二，LLM 本身也能给出这样的反馈。这类似于人类作者在打磨一篇文稿时所经历的反复修改过程。"
+    },
+    {
+      "en": "Examples where evaluator-optimizer is useful:",
+      "zh": "评估者-优化者模式适用的场景示例："
+    },
+    {
+      "en": "- Literary translation where there are nuances that the translator LLM might not capture initially, but where an evaluator LLM can provide useful critiques.",
+      "zh": "- 文学翻译：负责翻译的 LLM 起初可能捕捉不到某些细微之处，而负责评估的 LLM 能给出有价值的批评意见。"
+    },
+    {
+      "en": "- Complex search tasks that require multiple rounds of searching and analysis to gather comprehensive information, where the evaluator decides whether further searches are warranted.",
+      "zh": "- 复杂的搜索任务：需要多轮搜索与分析才能收集到全面的信息，由评估者判断是否有必要继续搜索。"
+    },
+    {
+      "en": "### Agents",
+      "zh": "### Agent"
+    },
+    {
+      "en": "Agents are emerging in production as LLMs mature in key capabilities—understanding complex inputs, engaging in reasoning and planning, using tools reliably, and recovering from errors. Agents begin their work with either a command from, or interactive discussion with, the human user. Once the task is clear, agents plan and operate independently, potentially returning to the human for further information or judgement. During execution, it's crucial for the agents to gain “ground truth” from the environment at each step (such as tool call results or code execution) to assess its progress. Agents can then pause for human feedback at checkpoints or when encountering blockers. The task often terminates upon completion, but it’s also common to include stopping conditions (such as a maximum number of iterations) to maintain control.",
+      "zh": "随着 LLM 在几项关键能力上日趋成熟——理解复杂输入、进行推理与规划、可靠地使用工具、从错误中恢复——Agent 开始在生产环境中崭露头角。Agent 的工作始于人类用户的一条指令，或与用户的交互式讨论。任务一旦明确，Agent 便独立规划并执行，必要时再回到人类这里获取更多信息或判断。在执行过程中，Agent 必须在每一步都从环境中获得\"真实情况\"（ground truth，比如工具调用结果或代码执行结果），以此评估自身进展。随后，Agent 可以在检查点或遇到阻碍时暂停，等待人类反馈。任务通常在完成后终止，但也常常会设置停止条件（比如最大迭代次数）以保持可控。"
+    },
+    {
+      "en": "Agents can handle sophisticated tasks, but their implementation is often straightforward. They are typically just LLMs using tools based on environmental feedback in a loop. It is therefore crucial to design toolsets and their documentation clearly and thoughtfully. We expand on best practices for tool development in Appendix 2 (\"Prompt Engineering your Tools\").",
+      "zh": "Agent 能处理复杂任务，但实现方式往往很直接：它们通常不过是 LLM 在循环中根据环境反馈使用工具而已。因此，清晰、周全地设计工具集及其文档至关重要。我们在附录 2（《为你的工具做提示工程》）中详细展开工具开发的最佳实践。"
+    },
+    {
+      "en": "Autonomous agent",
+      "zh": "自主 Agent"
+    },
+    {
+      "en": "When to use agents: Agents can be used for open-ended problems where it’s difficult or impossible to predict the required number of steps, and where you can’t hardcode a fixed path. The LLM will potentially operate for many turns, and you must have some level of trust in its decision-making. Agents' autonomy makes them ideal for scaling tasks in trusted environments.",
+      "zh": "何时使用 Agent：对于那些难以或无法预测所需步骤数量、也无法硬编码固定路径的开放性问题，可以使用 Agent。LLM 可能会运行很多轮，你必须对它的决策有一定程度的信任。Agent 的自主性使它非常适合在可信环境中规模化地处理任务。"
+    },
+    {
+      "en": "The autonomous nature of agents means higher costs, and the potential for compounding errors. We recommend extensive testing in sandboxed environments, along with the appropriate guardrails.",
+      "zh": "Agent 的自主特性意味着更高的成本，以及错误层层累积的可能。我们建议在沙箱环境中进行充分测试，并配上适当的护栏机制。"
+    },
+    {
+      "en": "Examples where agents are useful:",
+      "zh": "Agent 适用的场景示例："
+    },
+    {
+      "en": "The following examples are from our own implementations:",
+      "zh": "以下示例来自我们自己的实现："
+    },
+    {
+      "en": "- A coding Agent to resolve SWE-bench tasks, which involve edits to many files based on a task description;",
+      "zh": "- 用于解决 SWE-bench 任务的编程 Agent，这类任务需要根据任务描述修改多个文件；"
+    },
+    {
+      "en": "- Our “computer use” reference implementation, where Claude uses a computer to accomplish tasks.",
+      "zh": "- 我们的\"computer use\"（计算机操作）参考实现，由 Claude 操作计算机来完成任务。"
+    },
+    {
+      "en": "High-level flow of a coding agent",
+      "zh": "编程 Agent 的高层流程"
+    },
+    {
+      "en": "## Combining and customizing these patterns",
+      "zh": "## 组合与定制这些模式"
+    },
+    {
+      "en": "These building blocks aren't prescriptive. They're common patterns that developers can shape and combine to fit different use cases. The key to success, as with any LLM features, is measuring performance and iterating on implementations. To repeat: you should consider adding complexity only when it demonstrably improves outcomes.",
+      "zh": "这些构建模块并非硬性规定，而是一些常见模式，开发者可以按不同用例加以调整和组合。与任何 LLM 功能一样，成功的关键在于衡量效果并不断迭代实现。再强调一遍：只有当复杂度确实能改善结果时，你才应该考虑引入它。"
+    },
+    {
+      "en": "## Summary",
+      "zh": "## 小结"
+    },
+    {
+      "en": "Success in the LLM space isn't about building the most sophisticated system. It's about building the right system for your needs. Start with simple prompts, optimize them with comprehensive evaluation, and add multi-step agentic systems only when simpler solutions fall short.",
+      "zh": "在 LLM 领域取得成功，靠的不是构建最精巧复杂的系统，而是构建最适合你需求的系统。先从简单的提示词入手，通过全面的评估来优化它们，只有当简单方案不够用时，才加入多步骤的 agentic 系统。"
+    },
+    {
+      "en": "When implementing agents, we try to follow three core principles:",
+      "zh": "在实现 Agent 时，我们尽量遵循三条核心原则："
+    },
+    {
+      "en": "- Maintain simplicity in your agent's design.",
+      "zh": "- 保持 Agent 设计的简洁。"
+    },
+    {
+      "en": "- Prioritize transparency by explicitly showing the agent’s planning steps.",
+      "zh": "- 优先考虑透明度，明确展示 Agent 的规划步骤。"
+    },
+    {
+      "en": "- Carefully craft your agent-computer interface (ACI) through thorough tool documentation and testing.",
+      "zh": "- 通过详尽的工具文档和测试，精心打造你的 agent-computer interface（ACI，Agent-计算机接口）。"
+    },
+    {
+      "en": "Frameworks can help you get started quickly, but don't hesitate to reduce abstraction layers and build with basic components as you move to production. By following these principles, you can create agents that are not only powerful but also reliable, maintainable, and trusted by their users.",
+      "zh": "框架能帮你快速起步，但在走向生产环境时，不妨果断减少抽象层，用基础组件来搭建。遵循这些原则，你就能打造出不仅强大，而且可靠、易维护、值得用户信赖的 Agent。"
+    },
+    {
+      "en": "## Appendix 1: Agents in practice",
+      "zh": "## 附录 1：Agent 实战"
+    },
+    {
+      "en": "Our work with customers has revealed two particularly promising applications for AI agents that demonstrate the practical value of the patterns discussed above. Both applications illustrate how agents add the most value for tasks that require both conversation and action, have clear success criteria, enable feedback loops, and integrate meaningful human oversight.",
+      "zh": "在与客户的合作中，我们发现了两类特别有前景的 AI Agent 应用，它们印证了上文所讨论模式的实际价值。这两类应用都说明：当一项任务既需要对话又需要行动、有明确的成功标准、能形成反馈闭环，并且能纳入有意义的人类监督时，Agent 带来的价值最大。"
+    },
+    {
+      "en": "### A. Customer support",
+      "zh": "### A. 客户支持"
+    },
+    {
+      "en": "Customer support combines familiar chatbot interfaces with enhanced capabilities through tool integration. This is a natural fit for more open-ended agents because:",
+      "zh": "客户支持把人们熟悉的聊天机器人界面与工具集成带来的增强能力结合起来。它天然适合更开放的 Agent，原因在于："
+    },
+    {
+      "en": "- Support interactions naturally follow a conversation flow while requiring access to external information and actions;",
+      "zh": "- 客服交互本身就遵循对话流程，同时又需要访问外部信息、执行外部操作；"
+    },
+    {
+      "en": "- Tools can be integrated to pull customer data, order history, and knowledge base articles;",
+      "zh": "- 可以集成工具来拉取客户数据、订单历史和知识库文章；"
+    },
+    {
+      "en": "- Actions such as issuing refunds or updating tickets can be handled programmatically; and",
+      "zh": "- 退款、更新工单等操作可以通过程序自动处理；"
+    },
+    {
+      "en": "- Success can be clearly measured through user-defined resolutions.",
+      "zh": "- 成功与否可以通过用户认定的问题是否解决来清晰衡量。"
+    },
+    {
+      "en": "Several companies have demonstrated the viability of this approach through usage-based pricing models that charge only for successful resolutions, showing confidence in their agents' effectiveness.",
+      "zh": "已有若干公司通过按用量计费的商业模式验证了这一路径的可行性——只对成功解决的案例收费，这也体现出他们对自家 Agent 效果的信心。"
+    },
+    {
+      "en": "### B. Coding agents",
+      "zh": "### B. 编程 Agent"
+    },
+    {
+      "en": "The software development space has shown remarkable potential for LLM features, with capabilities evolving from code completion to autonomous problem-solving. Agents are particularly effective because:",
+      "zh": "软件开发领域展现出了 LLM 功能的巨大潜力，其能力已从代码补全演进到自主解决问题。Agent 在这里格外有效，原因在于："
+    },
+    {
+      "en": "- Code solutions are verifiable through automated tests;",
+      "zh": "- 代码方案可以通过自动化测试来验证；"
+    },
+    {
+      "en": "- Agents can iterate on solutions using test results as feedback;",
+      "zh": "- Agent 可以把测试结果当作反馈，不断迭代改进方案；"
+    },
+    {
+      "en": "- The problem space is well-defined and structured; and",
+      "zh": "- 问题空间定义明确、结构清晰；"
+    },
+    {
+      "en": "- Output quality can be measured objectively.",
+      "zh": "- 输出质量可以被客观衡量。"
+    },
+    {
+      "en": "In our own implementation, agents can now solve real GitHub issues in the SWE-bench Verified benchmark based on the pull request description alone. However, whereas automated testing helps verify functionality, human review remains crucial for ensuring solutions align with broader system requirements.",
+      "zh": "在我们自己的实现中，Agent 如今已能仅凭 pull request 描述，就解决 SWE-bench Verified 基准测试中的真实 GitHub issue。不过，尽管自动化测试有助于验证功能是否正确，人工审查依然不可或缺——它能确保解决方案符合更广泛的系统要求。"
+    },
+    {
+      "en": "## Appendix 2: Prompt engineering your tools",
+      "zh": "## 附录 2：为你的工具做提示工程"
+    },
+    {
+      "en": "No matter which agentic system you're building, tools will likely be an important part of your agent. Tools enable Claude to interact with external services and APIs by specifying their exact structure and definition in our API. When Claude responds, it will include a tool use block in the API response if it plans to invoke a tool. Tool definitions and specifications should be given just as much prompt engineering attention as your overall prompts. In this brief appendix, we describe how to prompt engineer your tools.",
+      "zh": "无论你构建的是哪种 agentic 系统，工具都很可能是 Agent 的重要组成部分。工具让 Claude 得以与外部服务和 API 交互，做法是在我们的 API 中精确指定它们的结构和定义。Claude 回复时，如果打算调用某个工具，就会在 API 响应中包含一个 tool use 块。工具的定义与规范，应当得到与整体提示词同等程度的提示工程打磨。在这篇简短的附录里，我们讲讲如何为工具做提示工程。"
+    },
+    {
+      "en": "There are often several ways to specify the same action. For instance, you can specify a file edit by writing a diff, or by rewriting the entire file. For structured output, you can return code inside markdown or inside JSON. In software engineering, differences like these are cosmetic and can be converted losslessly from one to the other. However, some formats are much more difficult for an LLM to write than others. Writing a diff requires knowing how many lines are changing in the chunk header before the new code is written. Writing code inside JSON (compared to markdown) requires extra escaping of newlines and quotes.",
+      "zh": "同一个动作往往有好几种表达方式。比如，文件编辑既可以写成 diff，也可以重写整个文件；结构化输出既可以把代码放在 markdown 里返回，也可以放在 JSON 里。在软件工程中，这类差异只是形式上的，彼此之间可以无损转换。但对 LLM 来说，有些格式写起来要比另一些困难得多。写 diff 要求在写出新代码之前，就在 chunk header 中知道有多少行发生了变化；把代码写在 JSON 里（相比 markdown）则需要对换行符和引号做额外转义。"
+    },
+    {
+      "en": "Our suggestions for deciding on tool formats are the following:",
+      "zh": "关于如何选定工具格式，我们的建议如下："
+    },
+    {
+      "en": "- Give the model enough tokens to \"think\" before it writes itself into a corner.",
+      "zh": "- 给模型足够的 token 去\"思考\"，别让它一上来就把自己写进死胡同。"
+    },
+    {
+      "en": "- Keep the format close to what the model has seen naturally occurring in text on the internet.",
+      "zh": "- 让格式尽量贴近模型在互联网文本中自然见过的样子。"
+    },
+    {
+      "en": "- Make sure there's no formatting \"overhead\" such as having to keep an accurate count of thousands of lines of code, or string-escaping any code it writes.",
+      "zh": "- 确保没有格式上的\"额外负担\"，比如要精确统计数千行代码的行数，或者对它写出的每段代码做字符串转义。"
+    },
+    {
+      "en": "One rule of thumb is to think about how much effort goes into human-computer interfaces (HCI), and plan to invest just as much effort in creating good agent-computer interfaces (ACI). Here are some thoughts on how to do so:",
+      "zh": "一条经验法则是：想想人们在人机界面（HCI）上投入了多少心力，然后打算在打造优秀的 Agent-计算机接口（ACI）上投入同样多的心力。以下是一些具体思路："
+    },
+    {
+      "en": "- Put yourself in the model's shoes. Is it obvious how to use this tool, based on the description and parameters, or would you need to think carefully about it? If so, then it’s probably also true for the model. A good tool definition often includes example usage, edge cases, input format requirements, and clear boundaries from other tools.",
+      "zh": "- 站在模型的角度想一想。仅凭工具的描述和参数，用法是否一目了然，还是需要仔细琢磨？如果你需要琢磨，模型多半也一样。一份好的工具定义通常会包含使用示例、边界情况、输入格式要求，以及与其他工具之间清晰的界限。"
+    },
+    {
+      "en": "- How can you change parameter names or descriptions to make things more obvious? Think of this as writing a great docstring for a junior developer on your team. This is especially important when using many similar tools.",
+      "zh": "- 怎样修改参数名或描述，才能让用法更显而易见？把这当成是在给团队里的初级开发者写一份出色的 docstring（文档字符串）。当你使用大量相似的工具时，这一点尤其重要。"
+    },
+    {
+      "en": "- Test how the model uses your tools: Run many example inputs in our workbench to see what mistakes the model makes, and iterate.",
+      "zh": "- 测试模型如何使用你的工具：在我们的 workbench（工作台）中跑大量示例输入，看看模型会犯哪些错误，然后不断迭代改进。"
+    },
+    {
+      "en": "- Poka-yoke your tools. Change the arguments so that it is harder to make mistakes.",
+      "zh": "- 给你的工具做防呆设计（poka-yoke）。调整参数，让犯错变得更难。"
+    },
+    {
+      "en": "While building our agent for SWE-bench, we actually spent more time optimizing our tools than the overall prompt. For example, we found that the model would make mistakes with tools using relative filepaths after the agent had moved out of the root directory. To fix this, we changed the tool to always require absolute filepaths—and we found that the model used this method flawlessly.",
+      "zh": "在为 SWE-bench 构建 agent 的过程中，我们花在优化工具上的时间，其实比优化整体 prompt 的时间还多。举个例子，我们发现当 agent 离开根目录之后，模型在使用相对文件路径的工具时会出错。为解决这个问题，我们把工具改成一律要求绝对文件路径——结果发现模型用起这种方式来毫无差错。"
+    },
+    {
+      "en": "## Acknowledgments",
+      "zh": "## 致谢"
+    },
+    {
+      "en": "Written by Erik S. and Barry Zhang. This work draws upon our experiences building agents at Anthropic and the valuable insights shared by our customers, for which we're deeply grateful.",
+      "zh": "本文由 Erik S. 和 Barry Zhang 撰写。这项工作源自我们在 Anthropic 构建 agent 的经验，以及客户们分享的宝贵见解，对此我们深表感谢。"
+    }
+  ]
+}

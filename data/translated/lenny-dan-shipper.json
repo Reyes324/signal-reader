@@ -1,0 +1,1423 @@
+{
+  "id": "lenny-dan-shipper",
+  "title": "Dan Shipper (Every): Running an AI-native company & compound engineering",
+  "author": "Dan Shipper × Lenny Rachitsky",
+  "org": "Every",
+  "category": "AI 工具与编程",
+  "type": "podcast",
+  "url": "https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/dan-shipper/transcript.md",
+  "wordCount": 18945,
+  "zhCharCount": 40214,
+  "audioFile": "/data/audio/lenny-dan-shipper.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:36:42.377Z",
+  "summaryData": {
+    "title_zh": "Dan Shipper（Every）：15人团队、5款产品、七位数营收，代码100%由AI写——一家AI原生公司的「复利工程」",
+    "one_liner": "当没人再手写代码，真正的护城河是把每次经验沉淀成提示词与工作流的复利工程。",
+    "summary": "Every 联合创始人兼 CEO Dan Shipper 做客 Lenny 的播客，展示了一家真正「AI 原生」的公司长什么样：15 人团队同时运营 5 款产品、一份日更 newsletter 和一支 AI 咨询业务，营收达七位数，而产品团队已无人手写一行代码——工程师用一队 agent 澄清需求、生成实现，编辑用 AI 更快产出更好的稿子，公司还专设「AI 运营负责人」，把每个人的重复劳动不断变成提示词与工作流。他的论证脉络很清晰：先用两个反共识判断破题（AI 可能是美国就业回流的最大推力；Claude Code 这类命令行 agent 是被严重低估的非程序员利器），再落到组织层面的「复利工程」——把每一次反馈、纠错与流程固化成可复用资产，让新人两个月走完一年的成长曲线。对产品、技术与设计从业者的启发是：竞争力正从「亲手做」迁移到「会委派、会验收、会沉淀」，界面会从嵌入式聊天框走向纯委托式执行；而组织能否吃到红利，取决于领导者是否亲自下场用 AI。他最后关于「回归写作」的自述也提醒创始人：别照搬硅谷模板，找到属于自己的独特形状。",
+    "key_points": [
+      "AI 原生的组织形态已经跑通：15 人撑起 5 款产品 + 日更 newsletter + AI 咨询，营收七位数，产品团队 100% 由 AI 写代码，并设有专职「AI 运营负责人」持续把全员工作自动化。Dan 直言：像我们这样在边缘试探的组织今天做的事，三年后所有人都会做。",
+      "「复利工程」的核心是让经验不再蒸发：一位新人把每次关于讲故事、起标题的口头指导全部录音、转成提示词，从此不犯第二次同样的错误，两个月完成了一年的进步——这也是他反对「AI 抢走初级岗位」叙事的最强论据。",
+      "被低估的工具是 Claude Code / Gemini CLI 这类本地 agent：它能读写文件系统、自建 to-do 与笔记、并行派生子 agent，连续自主运行二三十分钟逐个处理文件，而非把一切塞进上下文。他用它读完全部会议记录找出自己「 subtly 回避冲突」的时刻，也让它读《战争与和平》提炼托尔斯泰的人物描写法则、比对俄英译本差异。",
+      "交互范式正在从「把聊天框贴进旧界面」（Copilot 补全、Cursor 侧边栏）转向「不看过程、只下达目标」的委托式执行；随着模型足够可靠，大量手动界面会被抹掉——「代码之后是什么？英语。」"
+    ],
+    "quotes": [
+      "我讨厌那种「初级岗位被 AI 抢走」的标题。每次看到一个年轻人用 ChatGPT，我都想：天啊，他会比我共事过的任何人都跑得快。我们有个人两个月走完了一年的进步——因为每次我坐下来教他怎么讲故事、怎么想标题，他都录下来、写成提示词，从此不再犯同一个错误。",
+      "每天做一件你并不那么喜欢、并不那么适合你的事，是要交巨额税的。当你顺从那些隐秘的渴望，你才会找到属于自己的工作与生意的形状——它总是和别人建过的公司押韵，但独一无二。"
+    ],
+    "tags": [
+      "AI原生公司",
+      "复利工程",
+      "Claude Code",
+      "AI Agent",
+      "组织与生产力",
+      "创业方法论"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# The AI-native startup: 5 products, 7-figure revenue, 100% AI-written code. | Dan Shipper (Every)",
+      "zh": "# AI 原生创业公司：5 款产品，七位数营收，100% 由 AI 编写的代码 | Dan Shipper（Every）"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 逐字稿"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:00):\nThe business you're building, the team you're building, the way you're operating is the very bleeding edge of how companies are trying to operate in this AI era.",
+      "zh": "Lenny Rachitsky (00:00:00)：\n你正在打造的业务、组建的团队，以及你们的运作方式，都处在 AI 时代企业运营探索的最前沿。"
+    },
+    {
+      "en": "Dan Shipper (00:00:07):\nWe have a head of AI operations. She's just constantly building prompts and building workflows that I and everyone else on the team are just automating as much as possible.",
+      "zh": "Dan Shipper (00:00:07)：\n我们有一位 AI 运营负责人。她一直在写 prompt、搭工作流，让我和团队里的每个人都尽可能把能自动化的事情自动化。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:16):\nWhat are some things that you believe about AI that most people don't?",
+      "zh": "Lenny Rachitsky (00:00:16)：\n关于 AI，有哪些是你相信、但大多数人不相信的？"
+    },
+    {
+      "en": "Dan Shipper (00:00:20):\nI hate the headlines that are like, \"Entry-level jobs are taken away by AI.\" Whenever I see a kid with ChatGPT, I'm like, \"Holy shit, they're going to go so much faster than any other person that I've worked with.\" We have this guy, he made a year's worth of progress in two months because every time I sat down with him and told him, \"Okay, here's how you tell a story, here's how you think about a headline,\" he recorded all of it, put it into a prompt, and he never made the same mistake twice.",
+      "zh": "Dan Shipper (00:00:20)：\n我特别讨厌那种标题——\"入门级岗位被 AI 抢走了\"。每次看到一个年轻人用 ChatGPT，我心里就想：\"我的天，他们的速度会比我共事过的任何人都快得多。\"我们团队有个小伙子，两个月就走完了别人一年的进步。因为每次我坐下来跟他说\"好，故事应该这么讲，标题应该这么想\"，他都会全程录下来，塞进一个 prompt 里，同一个错误绝不犯第二次。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:40):\nThere's this sense we're getting to a place where you don't have to write any code, you have a product team not writing code at all.",
+      "zh": "Lenny Rachitsky (00:00:40)：\n现在有种感觉，我们正在走向一个不用写任何代码的阶段——一个完全不写代码的产品团队。"
+    },
+    {
+      "en": "Dan Shipper (00:00:46):\nNo one is manually coding anymore. Organizations like ours, people who are playing at the edge, we're doing things that, in three years, everybody else is going to be doing.",
+      "zh": "Dan Shipper (00:00:46)：\n已经没人手写代码了。像我们这样在前沿摸索的组织，现在做的事情，三年后所有人都会这么做。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:55):\nToday, my guest is Dan Shipper. Dan is the co-founder and CEO of Every, which is a company that is at the very bleeding edge of what is possible with AI. Their team of just 15 employees has built and shipped four different products. They publish a daily newsletter, and they have a consulting arm that helps companies adopt the latest AI best practices. On their product team, their engineers don't handwrite a single line of code and instead use an arsenal of agents who help them craft requirements and build their products.",
+      "zh": "Lenny Rachitsky (00:00:55)：\n今天的嘉宾是 Dan Shipper。Dan 是 Every 的联合创始人兼 CEO，这家公司站在 AI 能力边界的最前沿。他们只有 15 名员工，却做出并发布了四款不同的产品。他们还每天发一份 newsletter，另有一块咨询业务，帮助企业落地最新的 AI 最佳实践。在他们的产品团队里，工程师一行代码都不手写，而是靠一整套 Agent 来帮他们梳理需求、构建产品。"
+    },
+    {
+      "en": "(00:01:22):\nTheir editorial arm uses AI to publish better work faster, and they even have a person whose entire job is to help every employee at the company become more efficient using the latest AI workflows. In our conversation, Dan shares a bunch of tactics that they use internally to increase the leverage of their own employees, his personal AI tool stack, the one predictor that he's found for whether a company will successfully find huge productivity gains through AI, how he's building his company in a really unique way, a bunch of predictions for where AI is going, and so much more.",
+      "zh": "(00:01:22)：\n他们的内容团队用 AI 更快地产出更好的作品，甚至还专门有一个人，全部工作就是帮公司每位员工借助最新的 AI 工作流提升效率。在这次对话中，Dan 分享了他们在内部用来放大员工杠杆的一堆方法、他个人的 AI 工具栈、他发现的那个能预判一家公司能否通过 AI 获得巨大生产力提升的关键指标、他如何用一种非常独特的方式经营公司、一系列关于 AI 走向的预测，等等。"
+    },
+    {
+      "en": "(00:01:53):\nIf you enjoy this podcast, don't forget to subscribe and follow it in your favorite podcasting app or YouTube. And also, if you become an annual subscriber of my newsletter, you get a bunch of amazing products for free for one year, including Superhuman, Linear, Notion, Perplexity, Bolt, Granola and more. Check it out at lennysnewsletter.com and click bundle. With that, I bring you Dan Shipper.",
+      "zh": "(00:01:53)：\n如果你喜欢这档播客，别忘了在你常用的播客 App 或 YouTube 上订阅关注。另外，如果你成为我 newsletter 的年度订阅用户，就能免费获得一整年的一批优秀产品，包括 Superhuman、Linear、Notion、Perplexity、Bolt、Granola 等等。访问 lennysnewsletter.com，点击 bundle 了解详情。下面，有请 Dan Shipper。"
+    },
+    {
+      "en": "(00:02:16):\nThis episode is brought to you by CodeRabbit, the AI code review platform transforming how engineering teams ship faster with AI without sacrificing code quality. Code reviews are critical, but time-consuming. CodeRabbit acts as your AI copilot providing instant code review comments and potential impacts of every pull request. Beyond just flagging issues, CodeRabbit provides one-click fix suggestions and lets you define custom code quality rules using ast-grep patterns, catching subtle issues that traditional static analysis tools might miss. CodeRabbit also provides free AI code reviews directly in the IDE. It's available in VS Code, Cursor and Windsurf.",
+      "zh": "(00:02:16)：\n本期节目由 CodeRabbit 赞助。这是一个 AI 代码评审平台，正在改变工程团队借助 AI 加速交付、同时不牺牲代码质量的方式。代码评审很关键，但也很耗时。CodeRabbit 就像你的 AI 副驾驶，为每个 pull request 即时给出评审意见和潜在影响分析。它不只是标出问题，还提供一键修复建议，并允许你用 ast-grep 模式自定义代码质量规则，捕捉传统静态分析工具可能漏掉的细微问题。CodeRabbit 也能直接在 IDE 里提供免费的 AI 代码评审，支持 VS Code、Cursor 和 Windsurf。"
+    },
+    {
+      "en": "(00:02:55):\nCodeRabbit has so far reviewed more than 10 million PRs, installed on one million repositories, and is used by over 70,000 open source projects. Get CodeRabbit for free for an entire year at coderabbit.ai using code Lenny. That's coderabbit.ai. Today's episode is brought to you by DX. If you're an engineering leader or on a platform team, at some point, your CEO will inevitably ask you for productivity metrics.",
+      "zh": "(00:02:55)：\n到目前为止，CodeRabbit 已评审超过 1000 万个 PR，安装在一百万个代码仓库上，被超过 7 万个开源项目使用。访问 coderabbit.ai，使用优惠码 Lenny，即可免费使用整整一年。网址是 coderabbit.ai。本期节目还由 DX 赞助。如果你是工程负责人或在平台团队，总有一天，你的 CEO 一定会来找你要生产力指标。"
+    },
+    {
+      "en": "(00:03:24):\nBut measuring engineering organizations is hard, and we can all agree that simple metrics like the number of PRs or commits doesn't tell the full story. That's where DX comes in. DX is an engineering intelligence solution designed by leading researchers, including those behind the DORA and SPACE frameworks. It combines quantitative data from developer tools with qualitative feedback from developers to give you a complete view of engineering productivity and the factors affecting it.",
+      "zh": "(00:03:24)：\n但衡量工程组织很难，我们都认同，PR 数量或 commit 数量这类简单指标说明不了全貌。这正是 DX 的用武之地。DX 是一套工程智能解决方案，由顶尖研究者设计，其中包括 DORA 和 SPACE 框架背后的那批人。它把开发者工具中的定量数据与开发者的定性反馈结合起来，让你完整看清工程生产力，以及影响它的各种因素。"
+    },
+    {
+      "en": "(00:03:51):\nLearn why some of the world's most iconic companies like Etsy, Dropbox, Twilio, Vercel, and Webflow rely on DX. Visit DX's website at getdx.com/lenny. Dan, thank you so much for being here and welcome to the podcast.",
+      "zh": "(00:03:51)：\n想了解 Etsy、Dropbox、Twilio、Vercel、Webflow 这些全球最具代表性的公司为什么依赖 DX，请访问 getdx.com/lenny。Dan，非常感谢你来参加，欢迎来到这档播客。"
+    },
+    {
+      "en": "Dan Shipper (00:04:11):\nThank you for having me. I've obviously been a huge fan for a long time and so it's an honor to be here.",
+      "zh": "Dan Shipper (00:04:11)：\n谢谢你邀请我。我显然一直是你的忠实粉丝，所以能来这里是我的荣幸。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:04:16):\nIt's my honor, Dan. I feel like this is a podcast that was meant to be. I'm so happy we're finally doing this. There's so damn much that I want to talk about; there's so damn much we can talk about. I thought it'd be fun to start with just some hot takes.",
+      "zh": "Lenny Rachitsky (00:04:16)：\n是我的荣幸，Dan。我觉得这期播客早就该有了。真高兴我们终于聊上了。我想聊的东西实在太多了，我们能聊的也实在太多了。我想不妨先从几个\"暴论\"开始。"
+    },
+    {
+      "en": "(00:04:29):\nAnd the reason I want to start here is I feel like you spend more time thinking about AI, building with AI, using AI, evaluating AI than anyone else I know nearly. And so I really respect your insights and your perspectives on where things are going. So let me just ask you this question and see where this goes. What are some things that you believe about AI using AI tools that most people don't believe?",
+      "zh": "(00:04:29)：\n之所以想从这里开始，是因为在我认识的人里，几乎没有人比你花更多时间去思考 AI、用 AI 做东西、使用 AI、评估 AI。所以我非常看重你对趋势走向的洞察和判断。那我就直接问这个问题，看看会聊到哪儿去：关于 AI、关于使用 AI 工具，有哪些是你相信、而大多数人不相信的？"
+    },
+    {
+      "en": "Dan Shipper (00:04:55):\nI'm going to go with my hottest take, and this is the take that I have the least evidence for. So let's just start with that. I have other more well-reasoned takes to give you, but this is my hottest one, which is I think that AI may be one of the biggest force for reshoring American jobs. And so I think everyone is worried about it unemploying people. And for sure, it will change the skills needed to do the jobs that you're doing, but I think it may actually reshore a lot of jobs, and it'll do that in two ways.",
+      "zh": "Dan Shipper (00:04:55)：\n我先抛出我最激进的一个观点，也是我手上证据最少的一个。就从这儿开始吧。我还有别的论证更充分的观点可以给你，但这个是最激进的：我认为 AI 可能会成为推动美国就业岗位回流的最大力量之一。大家都在担心它让人失业。它确实会改变你做好现有工作所需的技能，但我觉得它实际上可能让大量岗位回流，而且是通过两种方式。"
+    },
+    {
+      "en": "(00:05:27):\nOne is, there are a lot of expensive services that rich people and big companies are paid for right now, so in-house counsel or call center or whatever. And what cheap intelligence does is it makes those kinds of things affordable for small companies and individuals. So it stimulates demand. The other thing that it does is it allows people who are in those jobs to serve more people cheaply. It may not get rid of customer service, for example, but it may allow 10 people in the Midwest, who would normally be working at a call center, to serve hundreds of thousands or millions of people. Maybe that's too much, but a lot more people than they would ordinarily if they were the ones on the phone all the time.",
+      "zh": "(00:05:27)：\n第一，现在有很多昂贵的服务，只有富人和大公司才付得起，比如内部法务、呼叫中心之类。廉价的智能所做的事，是让这类服务变得小公司和个人也用得起，从而刺激需求。第二，它让从事这些工作的人能以更低成本服务更多人。比如客服岗位未必会消失，但它可能让中西部原本在呼叫中心工作的那 10 个人，去服务几十万甚至几百万人。也许这个数字太夸张了，但肯定比他们一直亲自接电话时能服务的人多得多。"
+    },
+    {
+      "en": "(00:06:22):\nAnd so it becomes much more cost-effective for American companies to hire people in the US. And I think the people in the US are going to be better, in a lot of cases, at using these AI tools to do work. So I think it may actually make it more effective to have those jobs in the US run by people sitting in the US who are using it to get work done. And also, the model companies are here too. So there's a lot of American stuff happening, and you can decide whether or not you think that's a good thing, but I think it's quite lost in the conversation over whether AI will get rid of jobs.",
+      "zh": "(00:06:22)：\n这样一来，美国公司在美国本土雇人就划算多了。而且我认为，在很多情况下，美国人会更擅长用这些 AI 工具来干活。所以我觉得，把这些岗位放在美国、由坐在美国的人借助 AI 来完成工作，反而可能更高效。另外，模型公司也都在这里。所以有大量事情发生在美国，你可以自己判断这是不是好事，但在\"AI 会不会消灭岗位\"这场讨论里，这一点几乎被完全忽略了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:06:58):\nI like optimistic takes about AI, so this is great. And to your point, TBD if this is good for other countries, but good for the US. What else? What else you got? What other hot takes?",
+      "zh": "Lenny Rachitsky (00:06:58)：\n我喜欢关于 AI 的乐观论调，这个很棒。而且正如你说的，对其他国家是不是好事还待定，但对美国是好事。还有呢？你还有什么？还有哪些暴论？"
+    },
+    {
+      "en": "Dan Shipper (00:07:10):\nOkay. Another big hot take, and this is less contrarian and more just, I think, people are truly sleeping on it. I think people are truly sleeping on how good Claude Code is for non-coders. And I'll extend this to not just Claude Code, but Google just came out with the Gemini CLI command-line interface. So things like that. And I'll tell you for people who are listening that don't know what Claude Code is. Claude Code is just the command-line interface. It's those black terminals that programmers use. It's a command-line interface that you can boot up. It has access to your file system, it knows how to use any kind of terminal command and it knows how to browse the web, all that kind of stuff.",
+      "zh": "Dan Shipper (00:07:10)：\n好。另一个大暴论，这个没那么反共识，更多是我觉得大家真的低估了它。我认为大家真的低估了 Claude Code 对非程序员有多好用。而且我要说的不只是 Claude Code——Google 刚推出了 Gemini CLI 命令行界面，这类工具都算。先给不了解 Claude Code 的听众解释一下：Claude Code 就是一个命令行界面，就是程序员用的那种黑底终端。它是一个你可以启动的命令行界面，能访问你的文件系统，知道怎么用各种终端命令，也知道怎么浏览网页，诸如此类。"
+    },
+    {
+      "en": "(00:07:47):\nYou can give it something to do and it will go off and it'll run for 20 or 30 minutes and complete a task autonomously, agentically. Especially with Claude Opus 4 that just came out, it's this gigantic leap forward in AI's ability to work by itself. And Claude Code can even spawn multiple sub-agents that do a bunch of tasks in parallel and it's incredibly useful for programmers. Everybody inside of Every is using it all day, every day. Everyone's agent-pilled. They've got 15 agents doing all this kind of stuff. It's crazy.",
+      "zh": "(00:07:47):\n你可以交给它一件事，它就会自己跑起来，连续运行二三十分钟，自主地、以 agent 的方式把任务完成。尤其是刚发布的 Claude Opus 4，让 AI 独立工作的能力实现了一次巨大的飞跃。Claude Code 甚至可以派生出多个子 agent，并行处理一堆任务，对程序员来说极其好用。Every 内部每个人每天都在用它，一整天都在用。所有人都被\"agent 化\"了，手上同时开着 15 个 agent 干各种活儿。太疯狂了。"
+    },
+    {
+      "en": "(00:08:18):\nBut non-programmers don't use it because it's intimidating to use the terminal. But for example, you can download all your meeting notes and put it in a folder and just be like, \"Okay, I want you to read every single one of my meeting notes and tell me...\" Something that I do, for example, is, \"Tell me all the time that I subtly avoided conflict.\"",
+      "zh": "(00:08:18):\n但非程序员不用它，因为终端看着就让人发怵。可举个例子，你可以把所有会议记录下载下来放进一个文件夹，然后直接说：\"好，我要你读完我每一份会议记录，然后告诉我……\"比如我自己会这么用：\"告诉我所有我不动声色地回避冲突的时刻。\""
+    },
+    {
+      "en": "(00:08:38):\nAnd it writes a little to-do list for itself. It can have a little notebook, it can go and read each little thing and then write into its notebook, go down its to-do list and give you a summarized answer over multiple turns. So it's not just stuffing everything into context, which is what you'd be doing with ChatGPT chat or a regular Claude chat. It's actually processing every single file that you give it. And so I think it's incredibly powerful for any kind of task that involves processing a lot of text.",
+      "zh": "(00:08:38):\n它会给自己写一份小小的待办清单。它可以有一个小笔记本，逐条去读每个文件，然后往笔记本里记东西，沿着待办清单往下走，经过多轮之后给你一个汇总的答案。所以它不是把所有东西一股脑塞进上下文——那是你在 ChatGPT 对话或普通 Claude 对话里的做法。它是真的把你给它的每一个文件都处理了一遍。所以我觉得，任何涉及大量文本处理的任务，它都强大得惊人。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:09:06):\nSo as a simple way to think about this, you basically have an agent on your local computer that can read your local files and do your bidding.",
+      "zh": "Lenny Rachitsky (00:09:06):\n那么简单理解就是：你本地电脑上有一个 agent，能读你的本地文件，替你办事。"
+    },
+    {
+      "en": "Dan Shipper (00:09:14):\nYes, exactly. And it can do that for long amounts of time without going off the rails.",
+      "zh": "Dan Shipper (00:09:14):\n对，就是这样。而且它能长时间干下去，不会跑偏。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:09:21):\nInteresting. And so there's a small hurdle that non-technical people have to overcome, which is using their terminal and giving commands, but once they get it running, it's just you talk to it in English and ask it to do stuff.",
+      "zh": "Lenny Rachitsky (00:09:21):\n有意思。所以非技术人群要跨过的门槛很小，就是打开终端、敲命令；一旦跑起来，你就用英语跟它说话，让它干活就行了。"
+    },
+    {
+      "en": "Dan Shipper (00:09:32):\nExactly.",
+      "zh": "Dan Shipper (00:09:32):\n没错。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:09:33):\nSo the hot take here is just Claude Code, which most people think is for engineers, is the most underrated tool for non-technical people.",
+      "zh": "Lenny Rachitsky (00:09:33):\n所以这里的暴论就是：大多数人以为 Claude Code 是给工程师用的，其实它是对非技术人群最被低估的工具。"
+    },
+    {
+      "en": "Dan Shipper (00:09:42):\nYeah, exactly.",
+      "zh": "Dan Shipper (00:09:42):\n对，正是如此。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:09:43):\nWhat are some other ways you imagine people seeing this? This meeting note example is really cool and I could see people using this. What else have you seen or thinking about?",
+      "zh": "Lenny Rachitsky (00:09:43):\n你还能想到哪些用法？会议记录这个例子真的很酷，我能想象大家会这么用。你还见过或者在琢磨别的什么玩法？"
+    },
+    {
+      "en": "Dan Shipper (00:09:52):\nSomething that I've done a lot, so I'm a writer for a lot of my job. And I know you're going to ask me about books I love, so I'm going to give you a sneak peek, which is I love War and Peace. I just read it for the third time.",
+      "zh": "Dan Shipper (00:09:52):\n有件事我做了很多——我工作中很大一部分是写作。我知道你会问我喜欢什么书，所以先给你剧透一下：我特别爱《战争与和平》。我刚读完第三遍。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:10:03):\nWow, that's a long book.",
+      "zh": "Lenny Rachitsky (00:10:03):\n哇，那本书可够长的。"
+    },
+    {
+      "en": "Dan Shipper (00:10:06):\nIt's so long, but it's so good. I think Tolstoy is a brilliant writer. And one thing that I wanted to do is I was like, \"I want to inflect some of my writing with some of Tolstoy's style.\" And the way I did that is I think he's incredible at these little subtle sentences where he shows you what a character is thinking and feeling just by how they behave, how they move their face or the mismatch between the intonation in their voice and the expression in their eyes, all that kind of stuff. He's just an incredible student of human behavior and psychology.",
+      "zh": "Dan Shipper (00:10:06):\n是特别长，但也特别好。我觉得托尔斯泰是个天才作家。我想做的一件事是：\"我想让自己的文字带上一点托尔斯泰的风格。\"我的做法是这样：我觉得他最厉害的地方在于那些细微的句子，仅凭人物的举止、面部动作，或者语气和眼神之间的不匹配，就让你看到这个人心里在想什么、有什么感受，诸如此类。他对人类行为和心理的观察实在惊人。"
+    },
+    {
+      "en": "(00:10:36):\nAnd so I just downloaded War and Peace to my computer, which you can do because it's public domain. And then I had Claude read the first three chapters of War and Peace and pull out all of those descriptions, and then make a guide for itself for how to do character descriptions like Tolstoy. And you could totally do this with a regular Opus command, but you couldn't put all of War and Peace into it. It would take a lot more hand holding to get it to do this. And it just did this by itself without my really intervening.",
+      "zh": "(00:10:36):\n于是我把《战争与和平》下载到电脑上——这可以做到，因为它已进入公有领域。然后我让 Claude 读《战争与和平》的前三章，把所有这类描写摘出来，再给它自己写一份指南，教它怎么像托尔斯泰那样刻画人物。这件事你用普通的 Opus 指令也完全能做，但你没法把整本《战争与和平》塞进去，得花更多功夫手把手带它。而这次它基本没让我插手，自己就做完了。"
+    },
+    {
+      "en": "(00:11:05):\nI had it download a Russian version of War and Peace and the English version, and then start comparing different scenes that I love to tell me about things that I might've missed in the translations, so that you can get as deep and weird and nerdy for whatever subfield you care about as you want to. Same thing for if you've got tons of customer interviews or tons of customer data you want to go through, it's incredibly powerful for going and figuring stuff out from big data sets like that.",
+      "zh": "(00:11:05):\n我还让它下载了俄文版和英文版的《战争与和平》，然后开始对比我喜欢的那些场景，告诉我翻译中可能丢掉了哪些东西。也就是说，无论你关心哪个细分领域，你都可以钻得多深、多怪、多书呆子气都行。同理，如果你有一大堆客户访谈或者大量客户数据要梳理，它在从这类大数据集里挖信息这件事上，强大得惊人。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:11:30):\nYou actually inspired me to use... This is not what you're describing, but it's also something that's very cool. This is going to sound so nerdy. I'm reading Anna Karenina right now.",
+      "zh": "Lenny Rachitsky (00:11:30):\n你其实启发了我去用……这不完全是你说的那种用法，但也很酷。说出来会显得特别书呆子气：我现在正在读《安娜·卡列尼娜》。"
+    },
+    {
+      "en": "Dan Shipper (00:11:40):\nYes.",
+      "zh": "Dan Shipper (00:11:40):\n好啊。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:11:41):\nAlso Tolstoy. And this is recommended by a previous podcast guest. And so I was like, \"All right, I got to read this.\" Also very long. I'm on my Kindle, I'm just like, \"All right, 13% in, I've been reading for months.\"",
+      "zh": "Lenny Rachitsky (00:11:41):\n也是托尔斯泰。这是之前一位播客嘉宾推荐的，我就想：\"行，那我得读一读。\"也特别长。我在 Kindle 上看，心想：\"好吧，读了 13%，我已经读了好几个月了。\""
+    },
+    {
+      "en": "Dan Shipper (00:11:52):\nHot take, I think War and Peace is better than Anna Karenina, especially for a tech person. But they're both good.",
+      "zh": "Dan Shipper (00:11:52):\n暴论一下：我觉得《战争与和平》比《安娜·卡列尼娜》更好，尤其对科技圈的人来说。不过两本都很好。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:11:57):\nOkay, there we go. There's my year. I saw you tweet this use case that I love that I've been using, which is just while I'm reading, having ChatGPT voice sitting around and then just asking it questions. Because you don't actually have to feed it the book, it knows the whole book. And Anthropic just shared this. I don't know if they shared or someone found this in their legal briefings that they actually bought tons of books and scanned them themselves, is how they did fair use.",
+      "zh": "Lenny Rachitsky (00:11:57):\n好，来了。这就是我的一年。我看到你发推分享过一个我特别喜欢、也一直在用的用法：读书的时候把 ChatGPT 语音开着放在旁边，随时问它问题。因为你根本不用把书喂给它，它整本书都知道。Anthropic 刚披露过这件事——我不确定是他们主动说的，还是有人在他们的法律文件里发现的：他们其实买了大量纸质书自己扫描，这就是他们主张合理使用的方式。"
+    },
+    {
+      "en": "(00:12:23):\nAnd so it has all this context. So just sitting there and asking it, \"What the heck is this thing in Russian society?\" is super fun. Okay, so this is awesome. So the tip here is just coming back to your hot take. The tip is you basically can have an agent using local files and doing all kinds of cool stuff on your computer versus having to upload it into projects or into your prompts and things like that. Super cool. So the bet here is that people are going to discover this and start using this just day to day.",
+      "zh": "(00:12:23):\n所以它脑子里有这些内容。就那么坐着问它：\"俄国社会里这玩意儿到底是怎么回事？\"特别好玩。好，这太棒了。回到你的暴论，这里的建议就是：你可以让一个 agent 直接用本地文件，在你电脑上干各种很酷的事，而不必把东西上传到 projects 里、或者塞进 prompt 之类的。太酷了。所以这里的赌注是：人们会发现这一点，并开始在日常里用起来。"
+    },
+    {
+      "en": "Dan Shipper (00:12:53):\nI think they absolutely will. And I also think probably the model companies are going to start making this more accessible. I think one of the things that will just come from Claude Code and other things like it into everything else you use, whether it's on the web or wherever, is all of the original AI apps were pasting a chat box into an existing UI. So you've got Copilot, it's got the auto-complete in the IDE. You've got Cursor, it's got a little sidebar with a little chat. And the difference with Claude Code is you never look at the code. It's not meant for coding, it's not meant for coding by hand.",
+      "zh": "Dan Shipper (00:12:53):\n我觉得绝对会。而且我认为模型公司大概也会开始把这件事做得更易上手。我觉得 Claude Code 以及类似产品会带来一个变化，渗透到你用的所有其他东西里，不管是网页还是别的地方：最早那批 AI 应用，都是把一个聊天框贴到已有的 UI 上。比如 Copilot，是在 IDE 里做自动补全；比如 Cursor，是侧边栏里放一个小聊天窗。而 Claude Code 的不同在于，你根本不看代码。它不是为了写代码，不是为了手写代码。"
+    },
+    {
+      "en": "(00:13:34):\nIt's meant for you to say, \"I want you to get something done,\" and it goes and does it. And I think we're just getting to a point where for pretty much all the usual applications, AI is going to be good enough that we can get rid of the interfaces more or less where you're digging into all the things that it's actually doing and you're interleaved with its execution and you're more just like, \"I'm delegating, it's going to go do it.\"",
+      "zh": "(00:13:34):\n它是为了让你说一句\"我要你把某件事办成\"，然后它就去办。我觉得我们正在走到这样一个节点：对几乎所有常见应用来说，AI 都会好到让我们基本上可以扔掉那些界面——不再需要你钻进它实际在做的每一件事里、跟它的执行过程交织在一起，而是更像\"我在委派任务，它去干就行了\"。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:13:58):\nYeah. I had Cursor's CEO, Michael Truell, on the podcast, and this is his big vision is, \"What comes after code?\"",
+      "zh": "Lenny Rachitsky (00:13:58):\n是的。我请过 Cursor 的 CEO Michael Truell 上播客，他的宏大愿景就是：\"代码之后是什么？\""
+    },
+    {
+      "en": "Dan Shipper (00:14:05):\nEnglish.",
+      "zh": "Dan Shipper (00:14:05):\n英语。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:14:06):\nExactly. Exactly. I also just had the founder of Base44 on the podcast who built this company, sold for 80 million bucks to Wix. And he shared that he's been around for six months, the company. For the last three months, he hasn't touched a single line of front-end code, all Cursor and other tools he's using. So this is happening.",
+      "zh": "Lenny Rachitsky (00:14:06):\n没错，没错。我还刚请了 Base44 的创始人上播客，他做了这家公司，以 8000 万美元卖给了 Wix。他说公司成立才六个月，而最近三个月他一行前端代码都没碰过，全靠 Cursor 和其他工具。所以这事已经在发生了。"
+    },
+    {
+      "en": "Dan Shipper (00:14:27):\nSame thing for people inside of Every, no one is manually coding anymore.",
+      "zh": "Dan Shipper (00:14:27):\nEvery 内部也一样，没人再手写代码了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:14:32):\nOkay. Definitely need to talk about that. Before we do, any other hot takes that you want to throw out there?",
+      "zh": "Lenny Rachitsky (00:14:32):\n好，这个 definitely 得聊。在那之前，你还有别的暴论想抛出来吗？"
+    },
+    {
+      "en": "Dan Shipper (00:14:38):\nI have one other hot take, which is I have a definition for AGI. And so AGI is famously hard to define. What does it mean for it to be artificial general intelligence? The Turing test was one, but we'd pretty much blown past the Turing test in a lot of ways. So we have no good one. And so what I have noticed is that you can tell how much better AI is getting by how long a leash you can give it to do work.",
+      "zh": "Dan Shipper (00:14:38):\n我还有一个暴论：我给 AGI 下了个定义。AGI 是出了名的难定义——\"通用人工智能\"到底意味着什么？图灵测试曾是一个标准，但我们在很多方面早就把图灵测试甩在身后了，所以我们没有一个好定义。而我注意到的是：你能从\"你敢给它多长的绳子让它自己去干活\"，看出 AI 进步了多少。"
+    },
+    {
+      "en": "(00:15:09):\nSo with Copilot, you can tab complete and that was the beginning. With ChatGPT, you ask it a question and it returns a response and that's maybe slightly better than a tab complete. And then now with Claude Opus 4 and Gemini and all that kind of stuff, also with deep research, it can go off and work for 20 or 30 minutes. So that leash is getting longer where you have to intervene.",
+      "zh": "(00:15:09):\n所以用 Copilot 的时候，你可以按 Tab 键补全代码，这是最初的形态。用 ChatGPT，你问它一个问题，它给你一个回答，这大概比 Tab 补全稍微强一点。而现在有了 Claude Opus 4、Gemini 这类模型，再加上 deep research（深度研究），它可以自己跑上二三十分钟。也就是说，在你必须介入之前，这根\"绳子\"正在变长。"
+    },
+    {
+      "en": "(00:15:34):\nAnd I was thinking about this and it reminded me of Winnicott, who was a child psychologist. He wrote this book called Playing & Reality. And his conceptualization for what it means to become an adult, what it means to go from being an infant to a child to an adult is when you're first born, you're effectively fused with usually your mother, your caregiver. There's no difference between you and her or you and whoever your caregiver is.",
+      "zh": "(00:15:34):\n我琢磨这件事的时候，想起了温尼科特（Winnicott），一位儿童心理学家。他写过一本书叫《游戏与现实》（Playing & Reality）。他对\"长大成人意味着什么\"、\"从婴儿到儿童再到成人是怎么一回事\"的理解是这样的：你刚出生时，实际上是与母亲、与照料你的人融为一体的。你和她之间、你和照料者之间，没有分别。"
+    },
+    {
+      "en": "(00:16:02):\nAnd growing up is this process of being gradually let down in certain moments where you can handle being let down. So you learn that there's a separation between you and your caregiver. So for infants, it's instead of being fused at the hip for every hour of every day, you get left alone. Maybe you get left alone to cry it out. Who knows if that's the right thing to do with infants? A lot of consternation there. But that's teaching you that there's a separation between you and your mom or you and your dad. There's not going to always be someone to pick you up.",
+      "zh": "(00:16:02):\n而成长的过程，就是在那些你能承受得住的时刻，一点点让你\"失望\"。于是你逐渐明白，你和照料者之间是有分隔的。对婴儿来说，就是不再一天二十四小时都黏在一起，而是会被单独放一会儿。也许就让你一个人哭到自己停下来——谁知道这样对待婴儿到底对不对呢？这方面争议很大。但这个过程是在教你：你和妈妈、你和爸爸之间是有界限的，不会永远有人来把你抱起来。"
+    },
+    {
+      "en": "(00:16:38):\nAnd raising a child is about knowing when they're ready to be let down a little bit and have to stand up on their own. So I think there's that same leash with human development. You get longer and longer periods of time where you can be on your own. So we're still in the 20 to 30 minutes is maybe... I don't know, you probably can't leave a toddler alone for 20 or 30 minutes, but it's a little bit older than a toddler.",
+      "zh": "(00:16:38):\n养育孩子，关键就在于知道什么时候他已经准备好承受一点失望、必须自己站起来了。所以我觉得人的成长也有同样一根\"绳子\"：你能独自待着的时间越来越长。现在 AI 还处在二三十分钟这个阶段，大概相当于……我也说不好，你多半没法把一个学步期的孩子单独扔下二三十分钟，但它比学步期的孩子稍微大一点。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:17:02):\nMaybe 20, 30 seconds.",
+      "zh": "Lenny Rachitsky (00:17:02):\n可能也就二三十秒吧。"
+    },
+    {
+      "en": "Dan Shipper (00:17:06):\nWith a toddler, you can be in the same room but not interacting with them every single second for 20 minutes sometimes. So it's around there. I think we have that similar leash with AGI. And so I think a good definition of AGI is when does it become economically profitable for people to run agents indefinitely? So it just never turns off. It's a Claude Code that's always running, it's always doing something, you just never turn it off, and you don't need to because you know that it's worthwhile to keep it on.",
+      "zh": "Dan Shipper (00:17:06):\n对学步期的孩子来说，有时候你可以在同一个房间里待上二十分钟，不用每一秒都跟他互动。大概就是那个程度。我觉得 AGI 也有类似的一根绳子。所以我认为 AGI 的一个好定义是：什么时候让人们无限期地运行 agent 在经济上变得划算？也就是它永远不关机。一个一直在跑的 Claude Code，一直在做事，你从来不关它，也不需要关，因为你知道让它开着是值得的。"
+    },
+    {
+      "en": "(00:17:41):\nIt's never waiting for you to be like, \"Okay, next thing.\" It'll always respond to you when you're like, \"Okay, next thing.\" But it's off just essentially living its life like a teenager and that is profitable for you. You'd rather have it do that than just wait for you to tell it what to do next.",
+      "zh": "(00:17:41):\n它绝不会停在那儿等你说\"好，下一件事\"。你说\"好，下一件事\"的时候它当然会回应你，但其余时间它就像一个青少年那样，自己在过自己的日子——而这对你来说是划算的。比起让它干等着你来吩咐下一步做什么，你更愿意让它这么自己转着。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:17:56):\nInteresting.",
+      "zh": "Lenny Rachitsky (00:17:56):\n有意思。"
+    },
+    {
+      "en": "Dan Shipper (00:17:56):\nI think that's a good definition of AGI.",
+      "zh": "Dan Shipper (00:17:56):\n我觉得这是对 AGI 的一个不错的定义。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:17:58):\nThe profitable piece is also just the cost of running that thing and having it.",
+      "zh": "Lenny Rachitsky (00:17:58):\n\"划算\"这一条，其实也包含了运行它、养着它的成本。"
+    },
+    {
+      "en": "Dan Shipper (00:18:02):\nIt's partly the cost and partly the value. And obviously, you can game this a little bit and be like, \"Cool, I'm just going to tell Claude to run in a loop forever.\" But I'm talking about more than that, more widespread adoption of agents that work all the time. And I like the profitable thing, because if it costs a little bit of money and the bar is profitability, it has to actually be doing something useful for you to keep it on.",
+      "zh": "Dan Shipper (00:18:02):\n一部分是成本，一部分是价值。当然，你可以钻点空子，说\"行啊，我就让 Claude 无限循环跑下去呗\"。但我说的不止于此，而是那种一直工作的 agent 被更广泛地采用。我喜欢\"划算\"这个标准，因为如果它要花一点钱，而门槛是能不能盈利，那它就必须真的在为你做有用的事，你才会让它一直开着。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:18:29):\nIt's interesting how the metaphor of a senior employee and autonomy and essentially the more autonomous they are, the less instruction you have to give, the less reviews you have to do, is also just directly correlated with how senior they are.",
+      "zh": "Lenny Rachitsky (00:18:29):\n有意思的是，资深员工这个类比——自主性越强，你要给的指令就越少，要做的审查也越少——恰好和一个人的资历高低直接相关。"
+    },
+    {
+      "en": "Dan Shipper (00:18:44):\nTotally.",
+      "zh": "Dan Shipper (00:18:44):\n完全同意。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:18:45):\nOkay, great. Anything else along these lines?",
+      "zh": "Lenny Rachitsky (00:18:45):\n好，很好。这条线上还有别的吗？"
+    },
+    {
+      "en": "Dan Shipper (00:18:48):\nI have plenty of them. I hate the headlines that are like, \"It's going to replace jobs,\" or \"It's going to unemploy two thirds of the workforce.\" I don't think that's true. I hate headlines that are like, \"You don't use your brain when you use ChatGPT,\" or another good headline is, \"Doctors alone, doctors plus AI, or just AI, which one is better? AI is better, therefore, doctors are going to be outmoded.\"",
+      "zh": "Dan Shipper (00:18:48):\n多的是。我讨厌那种标题，比如\"AI 要取代工作岗位了\"，或者\"三分之二的劳动力要失业了\"。我不认为那是真的。我也讨厌这种标题：\"你用 ChatGPT 的时候就不动脑子了。\"还有一个很典型的标题是：\"医生单独干、医生加 AI、还是纯 AI，哪个更好？答案是 AI 更好，所以医生要被淘汰了。\""
+    },
+    {
+      "en": "(00:19:18):\nAll that stuff is, I think, pretty dumb. So for the doctors plus AI example, I think it's important to recognize that using AI is a skill. And so if you study doctors in a vacuum that don't really have a lot of experience with AI, you could probably create a situation such that it's better to just use an AI. And sometimes it is going to be better. But there's so many contexts that doctors need to make decisions and do things that it's really hard to take one study and make any conclusion about that.",
+      "zh": "(00:19:18):\n我觉得这些说法都挺蠢的。就拿\"医生加 AI\"这个例子来说，重要的是要认识到：使用 AI 本身是一项技能。如果你研究的是一群在真空环境里、几乎没什么 AI 使用经验的医生，你完全可以设计出一种情境，让结论变成\"还不如直接用 AI\"。而且有些情况下确实如此。但医生需要做判断、需要处理事情的场景实在太多了，很难靠一项研究就得出什么结论。"
+    },
+    {
+      "en": "(00:19:52):\nAnd it's especially hard when you're dealing with a technology that's developing so rapidly that doctors can't really be expected to be experts at it yet. But I would guess in five or 10 years, that will be totally and completely different. For the student example or the \"AI turns your brain off\" example, I think it's really important to understand that in the history of technology, it has always been the case that you give up certain skills in order to get other ones. For example, Plato is famously very skeptical of writing because he thought it would harm your memory. And it did. We don't remember things quite as well as they did back in the day because they had to remember long epic poems to entertain each other.",
+      "zh": "(00:19:52):\n尤其当你面对的是一项发展如此之快的技术，根本不能指望医生现在就成为这方面的专家。但我猜再过五年、十年，情况会完全不同。至于学生的那个例子，或者说\"AI 让你的大脑停摆\"的说法，我觉得很重要的一点是：纵观技术史，从来都是你放弃某些技能，换来另一些技能。比如柏拉图就以强烈质疑书写而闻名，因为他认为书写会损害记忆力。事实也确实如此。我们的记性不如古人，因为他们得背下长篇史诗来彼此娱乐。"
+    },
+    {
+      "en": "(00:20:37):\nBut I think writing is a worthwhile trade for having a slightly worse memory. And I think something similar is going on with AI where you may be slightly less engaged in certain tasks, but if you use it right, you're going to be way more engaged in other tasks where you have much more power. And so you can construct a study that says brain connectivity goes down when you use AI in the same way that you could construct a study that says people's memory are worse when they have writing skills. But I don't think anyone would want to go back to a world where no one was literate.",
+      "zh": "(00:20:37):\n但我认为，用记性稍微差一点换来书写，这笔交易是划算的。我觉得 AI 身上正在发生类似的事：你在某些任务上的投入度可能会略微下降，但只要用得对，你在另一些任务上的投入度会高得多，而且在那些任务里你拥有的能力也大得多。所以你完全可以设计出一项研究，证明\"用 AI 时大脑连接度下降\"，就像你也可以设计出一项研究，证明\"人有了书写能力之后记性变差了\"。但我想没人愿意回到一个人人不识字的世界。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:21:10):\nThat is super interesting. There's all these studies that are showing the benefits of AI to students with these studies in Nigeria and just how fast people progress. So I think it's really important, this context you're sharing that you will lose some things, but the hope is the gain is much higher, and so far it seems like it will be.",
+      "zh": "Lenny Rachitsky (00:21:10):\n这太有意思了。有很多研究显示 AI 给学生带来的好处，比如尼日利亚的那些研究，人们进步的速度快得惊人。所以我觉得你分享的这个视角特别重要：你会失去一些东西，但我们希望得到的远多于失去的——目前看来确实如此。"
+    },
+    {
+      "en": "Dan Shipper (00:21:27):\nYeah. I think people always, especially at the beginning of a tech hype cycle or a revolution paradigm shift, it's always easy to underestimate how quickly things are going to change. And the example I always use is, I live in Brooklyn and the tailor down the street from me doesn't accept credit cards. Credit cards have been around for a long time, so it takes a long time for technology like this to be adopted even in the best case.",
+      "zh": "Dan Shipper (00:21:27):\n是的。我觉得人们总是——尤其是在一轮技术炒作周期或者范式革命的初期——很容易低估变化到来的速度。我常举的例子是：我住在布鲁克林，我家街那头有个裁缝，他不收信用卡。信用卡都出现多少年了，可见即便是最顺利的情况，这类技术被普及也要花很长时间。"
+    },
+    {
+      "en": "(00:21:55):\nAnd I think it's really easy to underestimate how complex specific contexts are that humans know how to deal with. And just because you can get a really good score on a test... It's incredible. I love AI, it's so incredible, but it doesn't actually give you an intuition for how difficult it is to actually be replacing specific parts of work or activities that you would do. I think a really good thing to give you maybe a little bit of an intuition for it is I built this thing over a weekend a month ago that was, \"0.3, can it predict what I'm going to say in a meeting?\"",
+      "zh": "(00:21:55):\n而且我觉得人们特别容易低估具体场景的复杂性——那些人类知道该怎么应付的复杂性。你能在一场考试里拿到很高的分数……这确实了不起，我热爱 AI，它太不可思议了，但这并不能让你真正体会到，要替代工作中某个具体环节、某项具体活动，究竟有多难。我觉得有件事也许能给你一点直观感受：一个月前我用一个周末做了个小东西，主题是\"o3 能不能预测出我在会上要说什么？\""
+    },
+    {
+      "en": "(00:22:45):\nThat's a benchmark. It's the CEO benchmark. And the reason I did that is because the gold standard for OpenAI for testing how powerful a model is, is they test it on their internal code base. So they say, \"How good is the new model at predicting what comes next in our internal code base?\" Because that's not anywhere out on the internet. So it's a really good benchmark for that. And so I was like, \"Well, my meeting transcripts aren't anywhere on the internet. A lot of what I say is on the internet and there's some overlap, but it'd be interesting.\"",
+      "zh": "(00:22:45):\n这就是一个 benchmark，我叫它\"CEO benchmark\"。我之所以这么做，是因为 OpenAI 测试模型能力的黄金标准，是拿他们内部的代码库来测。他们会问：\"新模型在预测我们内部代码库的下一段代码时表现如何？\"因为这些代码在互联网上哪儿都找不到，所以是个很好的基准。于是我就想：\"我的会议记录也不在互联网上啊。我说过的很多话确实在网上有，会有一些重叠，但这值得一试。\""
+    },
+    {
+      "en": "(00:23:19):\nAnd so I ran a bunch of the frontier models on this, on just my Granola transcripts, and they're pretty bad. They are pretty bad, and it's not because they're not smart. There's this real push now. Tobi from Spotify coined this term called \"context engineering,\" which is getting the context to the model, the right context at the right time, is at least half the performance.",
+      "zh": "(00:23:19):\n于是我拿一批前沿模型跑了一遍，就用我的 Granola 会议记录，结果相当糟糕。真的很糟糕，而且不是因为它们不聪明。现在有一股很强的势头：Spotify 的 Tobi 提出了\"context engineering\"（上下文工程）这个说法，也就是把上下文——正确的上下文，在正确的时机——喂给模型，这至少决定了性能的一半。"
+    },
+    {
+      "en": "(00:23:43):\nAnd I think that's 100% true. It's something that I've been writing about for three years. At the time, I called it knowledge orchestration. I think context engineering is probably a better term. But it's totally true, and that's a very, very hard problem to solve. It's not just a one- shot problem where it's gigantic context window and we're done. It's going...",
+      "zh": "(00:23:43):\n我觉得这话百分之百正确。这件事我已经写了三年了。当时我把它叫做\"知识编排\"（knowledge orchestration）。我觉得 context engineering 可能是个更好的说法。但这完全没错，而且这是个非常非常难解决的问题。它不是那种一次性就能搞定的问题——不是说上下文窗口足够大就万事大吉了。它会……"
+    },
+    {
+      "en": "Dan Shipper (00:24:00):\n... that problem, where it's like gigantic context window and we're done. I think it's going to get better over time, but the minute it gets good at predicting what I'm going to say next in a meeting, I'm just going to use it as a tool, and that's going to change the entire dynamic of what I say next in a meeting. So it's not as easy as it seems.",
+      "zh": "Dan Shipper (00:24:00):\n……那个问题，就是上下文窗口足够大就万事大吉。我觉得随着时间推移它会变好，但只要它能准确预测我在会议上接下来要说什么，我就会把它当工具用，而这会彻底改变我在会议上接下来要说什么的整个动态。所以这事没看上去那么简单。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:24:18):\nInteresting. I imagine you can build a GPT from that. And then, instead of having a meeting with Dan now, just talk to this thing, and he'll make decisions.",
+      "zh": "Lenny Rachitsky (00:24:18):\n有意思。我想你可以基于这个做一个 GPT。然后就不用跟 Dan 开会了，直接跟这个东西聊，让它来做决策。"
+    },
+    {
+      "en": "Dan Shipper (00:24:26):\nYes, definitely. And I mean we do this a little bit. It's not the same as being able to predict exactly what I'm going to say in a meeting. But I think if you're a CEO, or founder, or manager, it's really stunning how much of your job is just repeating yourself. And that is one of the best things about this AI, particularly AI revolution, is that you don't have to repeat yourself.",
+      "zh": "Dan Shipper (00:24:26):\n对，完全可以。其实我们已经在小规模这么做了。这跟能精确预测我在会议上会说什么不是一回事。但我觉得，如果你是 CEO、创始人或者管理者，你会发现一件很惊人的事：你的工作里有极大一部分就是在重复自己说过的话。而这一轮 AI 革命最棒的地方之一，就是你不用再重复自己了。"
+    },
+    {
+      "en": "(00:24:48):\nAnd so we had it last quarter. I tend to set one or two quarterly goals. And one of my big goals for us last quarter was don't repeat yourself. So I don't want ever say the same thing in a meeting twice, if I can help it. So for us, at Every, one of the big parts of Every is we have a daily newsletter. And I'm spending a lot of time giving feedback on headlines, or giving feedback on, \"How do you write an intro,\" or \"Is this idea any good,\" that kind of stuff.",
+      "zh": "(00:24:48):\n上个季度我们就这么干了。我一般每个季度只定一两个目标。上个季度我的一个大目标就是\"不要重复自己\"。也就是说，只要有可能，同一件事我不想在会议上说第二遍。对我们 Every 来说，业务里很大一块是每日 newsletter。我花了大量时间给标题提反馈，或者反馈\"导语该怎么写\"\"这个选题行不行\"这类事情。"
+    },
+    {
+      "en": "(00:25:15):\nAnd we've started to codify all of that into prompts that basically... It's not the same as mimicking me. It can't exactly say exactly what I'm going to say in a meeting, but it pushes my taste out to the edge so that writers who are not able to talk to me, by the time I see it, they've already talked to some simulation of a simulation of me. And that's incredibly powerful.",
+      "zh": "(00:25:15):\n我们已经开始把这些东西全部固化成 prompt。这跟模仿我不一样，它没法精确说出我在会议上会说什么，但它把我的品味推送到了最前线——那些没机会跟我直接沟通的作者，等稿子到我手上时，他们已经跟\"我的模拟的模拟\"聊过一轮了。这个威力非常大。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:25:41):\nLet's follow this thread. This is exactly where I want it to go. I feel like the business you're building, the team you're building, the way you're operating is the very bleeding edge of how companies will operate and are trying to operate in this AI era. You guys are trying to be super AI-first. And it's super aligned with just so much of your writing. There's just so much reason to study what you guys are doing. So-",
+      "zh": "Lenny Rachitsky (00:25:41):\n我们就顺着这条线聊下去。这正是我想聊的方向。我感觉你在做的这家公司、你搭的这个团队、你们的运作方式，处在 AI 时代公司如何运作、以及正在尝试如何运作的最前沿。你们在努力做到极致的 AI-first。这跟你写的大量内容也高度一致。有太多理由去研究你们在做的事。所以——"
+    },
+    {
+      "en": "Dan Shipper (00:26:04):\nWell, thank you.",
+      "zh": "Dan Shipper (00:26:04):\n嗯，谢谢。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:26:05):\nYes. And this is benefiting all of us, so thank you. So first of all, just tell people what the heck Every is, and then share a few insights into just how you operate. It's funny that you laugh at [inaudible 00:26:20] whatever you say.",
+      "zh": "Lenny Rachitsky (00:26:05):\n是的。而且这让我们所有人都受益，所以谢谢你。那首先，先跟大家讲讲 Every 到底是个什么东西，然后分享几点你们运作方式上的洞察。有意思的是，你一说 [听不清 00:26:20] 什么就笑。"
+    },
+    {
+      "en": "Dan Shipper (00:26:20):\nEveryone asks that because it's a very weird shape of a company. You can actually see other companies that have this shape from earlier eras, but it's less common. It doesn't make as much sense.",
+      "zh": "Dan Shipper (00:26:20):\n每个人都会问这个，因为这家公司的形态很奇怪。其实在更早的时代你能找到同样形态的公司，只是不那么常见，也没那么说得通。"
+    },
+    {
+      "en": "(00:26:33):\nAnd I think it's newly enabled by AI, and we can talk about why. But the way that I typically talk about Every is we do ideas and apps at the edge of AI. So the core of the business is we have a daily newsletter. We've been doing it for about five years. We have about 100,000 subscribers. All of the people from the top AI labs read us. Anyone who's basically interested in or working in AI at the frontier and wants to know what's on reads us.",
+      "zh": "(00:26:33):\n我觉得是 AI 让这种形态重新变得可行，我们可以聊聊为什么。但我通常这样介绍 Every：我们在 AI 的前沿做观点和应用。业务的核心是一份每日 newsletter，已经做了大约五年，有大约 10 万订阅者。所有顶级 AI 实验室的人都在读我们。基本上，只要你对前沿 AI 感兴趣、或者正在做前沿 AI，想知道现在发生了什么，就会读我们。"
+    },
+    {
+      "en": "(00:27:00):\nWe do a lot of... For example, whenever OpenAI or Anthropic drop a new model, we get our hands on it early, and then we get to play with it and write about it, which it's my ideal job. I love it. It's the best.",
+      "zh": "(00:27:00):\n我们做很多……比如说，每次 OpenAI 或 Anthropic 发布新模型，我们都能提前拿到手，然后上手玩、写文章，这就是我理想中的工作。我太爱了。这是最棒的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:27:14):\nIt sounds like it.",
+      "zh": "Lenny Rachitsky (00:27:14):\n听起来确实如此。"
+    },
+    {
+      "en": "Dan Shipper (00:27:14):\nI don't if I can curse on this podcast, but-",
+      "zh": "Dan Shipper (00:27:14):\n我不知道这个播客能不能说脏话，不过——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:27:15):\nYou can.",
+      "zh": "Lenny Rachitsky (00:27:15):\n可以。"
+    },
+    {
+      "en": "Dan Shipper (00:27:15):\n... it's the fucking best.",
+      "zh": "Dan Shipper (00:27:15):\n……那他妈就是最棒的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:27:18):\nPerfect. Excellent use. And you call those \"vibe checks\", is that the-",
+      "zh": "Lenny Rachitsky (00:27:18):\n完美。用得恰到好处。你们把那些叫\"vibe check\"（体感测评），是不是——"
+    },
+    {
+      "en": "Dan Shipper (00:27:22):\nYeah, we call them vibe checks-",
+      "zh": "Dan Shipper (00:27:22):\n对，我们叫 vibe check——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:27:22):\nVibe checks, love those.",
+      "zh": "Lenny Rachitsky (00:27:22):\nvibe check，我很喜欢。"
+    },
+    {
+      "en": "Dan Shipper (00:27:24):\n... which I think is really important because... And this gets to the next part, the apps part of what we do. I think it's really important to do vibe checks and to call them vibe checks because they're about how does it feel to use this thing and how does it feel to use it for work for things that you would normally use it for in your job or in your life. Because I think that captures something that standard benchmarks just don't capture and really can't. And the best people to tell... to write a vibe check are people that are actually at the edge using it for stuff.",
+      "zh": "Dan Shipper (00:27:24):\n……我觉得这非常重要，因为……这也正好接到下一部分，就是我们做的应用那块。我觉得做 vibe check、并且就叫它 vibe check 很重要，因为它关心的是：用这个东西是什么感觉？把它用在你工作或生活里本来就会用到它的那些事情上，是什么感觉？因为我觉得这捕捉到了标准 benchmark 捕捉不到、也确实没法捕捉的东西。而最适合写 vibe check 的人，就是那些真正在前沿、拿它干活的人。"
+    },
+    {
+      "en": "(00:27:57):\nAnd so what we've found over time is we have... We love, we think the best writing and content about technology is from people that are actually using it and building with it. And so we've always had this sort of function, where we're always building little experiments in addition to our writing, and that helps us write great stuff. And that has turned into a suite of apps that we run internally. And the people who are building those apps are also writers, and they're contributing to things like vibe checks.",
+      "zh": "(00:27:57):\n所以我们这些年发现的是：我们认为最好的科技写作和内容，来自那些真正在用它、并且在用它做东西的人。所以我们一直有这么一个机制——除了写作之外，我们总在做各种小实验，这反过来帮我们写出好东西。后来这就演变成了一整套我们自己内部在跑的应用。而做这些应用的人同时也是作者，他们也在贡献 vibe check 之类的内容。"
+    },
+    {
+      "en": "(00:28:27):\nSo you get a really inside look into how is this stuff being built from people who are actually using it every day. And the suite of apps that we have, one's called Cora. We just launched Cora publicly on the day that we're recording this, which is really awesome.",
+      "zh": "(00:28:27):\n所以你能从每天真正在用这些东西的人那里，得到一个非常内部的视角，看到这些东西究竟是怎么被做出来的。我们这套应用里，有一个叫 Cora。就在我们录这期节目的当天，Cora 刚刚公开发布，特别棒。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:28:39):\nCongratulations.",
+      "zh": "Lenny Rachitsky (00:28:39):\n恭喜。"
+    },
+    {
+      "en": "Dan Shipper (00:28:40):\nThank you. You can think of it like a chief of staff, an AI chief of staff for your email. It helps you manage your email with AI. It's very cool. We can go into more of it later. We have another one called Sparkle, which is an AI file cleaner. We have another one called Spiral that does content automation with AI. We originally incubated Lex, which is an AI document writer, which we spun out into its own company, and my Every co-founder runs that.",
+      "zh": "Dan Shipper (00:28:40):\n谢谢。你可以把它理解成一个幕僚长，一个管你邮箱的 AI 幕僚长。它用 AI 帮你管理邮件。非常酷。我们后面可以再细聊。还有一个叫 Sparkle，是 AI 文件清理工具。还有一个叫 Spiral，用 AI 做内容自动化。我们最早还孵化了 Lex，一个 AI 文档写作工具，后来把它拆分成独立公司，由我在 Every 的联合创始人负责。"
+    },
+    {
+      "en": "(00:29:05):\nAnd basically we bundle everything together. So you pay one price, and you get access to all of the software that we make, and we're constantly putting new stuff in the bundle. And I can tell you more about what kinds of things do we like to incubate and how do we like to incubate it because I think there's some really interesting, special things in there.",
+      "zh": "(00:29:05):\n基本上我们把所有东西打包在一起。你付一份钱，就能用上我们做的全部软件，而且我们还在不断往这个套餐里加新东西。我可以再多讲讲我们喜欢孵化什么样的东西、怎么孵化，因为我觉得里面有些挺有意思、挺特别的做法。"
+    },
+    {
+      "en": "(00:29:21):\nBut I've been blabbering for a while, so I'll stop there.",
+      "zh": "(00:29:21):\n不过我已经絮叨半天了，就先说到这儿。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:29:23):\nThere's also a consulting firm, which I want to talk about, but let's hold off on that.",
+      "zh": "Lenny Rachitsky (00:29:23):\n你们还有一块咨询业务，我也想聊，不过先放一放。"
+    },
+    {
+      "en": "Dan Shipper (00:29:25):\nYeah, we have consulting.",
+      "zh": "Dan Shipper (00:29:25):\n对，我们有咨询。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:29:26):\nYeah.",
+      "zh": "Lenny Rachitsky (00:29:26):\n嗯。"
+    },
+    {
+      "en": "Dan Shipper (00:29:27):\nWe also do that, and that's the third leg of the stool in the business. It doesn't fit quite as nicely into my ideas in app streaming, but we spend a lot of time with big companies, where we teach them basically how to be AI-first. We train all the people on how to use AI. And it's very cool, it's really fun, and a very important part of what we do.",
+      "zh": "Dan Shipper (00:29:27):\n我们也做这个，这是业务的第三条腿。它不太能塞进我\"观点 + 应用\"那套叙事里，但我们花很多时间跟大公司合作，教他们怎么做到 AI-first，培训他们所有人怎么用 AI。这很酷，很有意思，也是我们业务里非常重要的一部分。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:29:47):\nThat feels like a billion-dollar business right there. I want to come back to it.",
+      "zh": "Lenny Rachitsky (00:29:47):\n光这一块感觉就是个十亿美元的生意。我想回头再聊。"
+    },
+    {
+      "en": "Dan Shipper (00:29:50):\n[inaudible 00:29:50].",
+      "zh": "Dan Shipper (00:29:50):\n[听不清 00:29:50]。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:29:51):\nBecause everybody wants to learn this.",
+      "zh": "Lenny Rachitsky (00:29:51):\n因为所有人都想学这个。"
+    },
+    {
+      "en": "(00:29:53):\nOkay, so share a few ways that you guys operate. You mentioned that your team doesn't write any code. What are just some ways that allow you to operate this efficiently? I know your team's really small. You have a daily newsletter, you have three, four products, you have a consulting arm. How big is the team at Every?",
+      "zh": "(00:29:53):\n好，那分享几个你们的运作方式吧。你提到你们团队不写任何代码。有哪些做法让你们能这么高效地运转？我知道你们团队很小。你们有一份每日 newsletter，有三四个产品，还有一块咨询业务。Every 的团队到底多大？"
+    },
+    {
+      "en": "Dan Shipper (00:30:10):\nWe have 15 people.",
+      "zh": "Dan Shipper (00:30:10):\n我们有 15 个人。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:30:11):\n15 people? Okay.",
+      "zh": "Lenny Rachitsky (00:30:11):\n15 个人？好吧。"
+    },
+    {
+      "en": "Dan Shipper (00:30:12):\nYeah.",
+      "zh": "Dan Shipper (00:30:12):\n对。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:30:12):\nSo just give us insight into some of the ways you operate that are at the bleeding edge.",
+      "zh": "Lenny Rachitsky (00:30:12):\n那就给我们讲讲你们那些处在最前沿的运作方式。"
+    },
+    {
+      "en": "Dan Shipper (00:30:16):\nOkay, so a couple of things. One, and I think everyone should do this, is we have a head of AI operations. I sit with her once a week. And every time I'm doing something repetitively, we put it in a to-do list. And she's just constantly building prompts, and building workflows, and stuff like that so that I and everyone else on the team are just automating as much as possible. And I think that has been a big unlock because it's really hard to...",
+      "zh": "Dan Shipper (00:30:16):\n好，说几件事。第一件，我觉得每家公司都该这么做：我们有一个 AI 运营负责人。我每周跟她坐下来一次。每当我发现自己在重复做某件事，我们就把它记进待办清单。然后她就不停地写 prompt、搭工作流之类的，让我和团队里其他人尽可能把能自动化的都自动化。我觉得这是个很大的解锁，因为真的很难……"
+    },
+    {
+      "en": "(00:30:44):\nIf you're working in a job all day, you're fighting fires, and you're like, \"Okay, am I going to do this in the way that I know how or am I going to do it in the new way that might not work?\" I don't want to spend a bunch of time [inaudible 00:30:54] you're building some no-code automation. I don't want to do that. And having an AI operations lead lets you basically identify those things and have them solved without people who are doing the work actually having to take time to do it, which I think makes it much more likely it happens.",
+      "zh": "(00:30:44):\n如果你整天都在忙工作、四处救火，你就会面临这样的选择：\"我是用自己熟悉的老办法做，还是用可能行不通的新办法做？\"我不想花一大堆时间[听不清 00:30:54]去搭什么无代码自动化流程。我不想干这个。而有了 AI 运营负责人，你就能把这些事情识别出来并解决掉，不需要真正干活的人自己抽时间去做——我觉得这样一来，事情落地的可能性就大得多。"
+    },
+    {
+      "en": "(00:31:10):\nThere's always a trick with that, where it's like you have to make sure it gets used. So it's basically you're developing little applications internally, but if you're good at making applications people use, it's great. Highly recommend having an AI operations lead.",
+      "zh": "(00:31:10):\n这里总有个诀窍：你得确保做出来的东西真的有人用。所以本质上你是在内部开发一些小应用，但如果你擅长做别人愿意用的应用，那效果就很好。强烈推荐设一个 AI 运营负责人。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:31:23):\nI imagine you saw the [inaudible 00:31:25] Quora tweeted about this, wanting to hire exactly this sort of person.",
+      "zh": "Lenny Rachitsky (00:31:23):\n我猜你应该看到了[听不清 00:31:25]Quora 发推说想招的正是这类人。"
+    },
+    {
+      "en": "Dan Shipper (00:31:29):\nYeah.",
+      "zh": "Dan Shipper (00:31:29):\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:31:29):\nSo clearly this is a trend.",
+      "zh": "Lenny Rachitsky (00:31:29):\n所以这显然是个趋势了。"
+    },
+    {
+      "en": "Dan Shipper (00:31:31):\nYeah.",
+      "zh": "Dan Shipper (00:31:31):\n对。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:31:31):\nSo the idea is your point that this needs to be somebody who's outside of the day-to-day work of the company, and is specifically focused on helping the team be more efficient with AI?",
+      "zh": "Lenny Rachitsky (00:31:31):\n所以按你的说法，关键在于这个人得脱离公司的日常业务，专门专注于帮团队用 AI 提效？"
+    },
+    {
+      "en": "Dan Shipper (00:31:43):\nYeah. Yeah.",
+      "zh": "Dan Shipper (00:31:43):\n对，没错。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:31:44):\nAnd then is this person mostly just you automating you, or can they help other people? Are they helpful-",
+      "zh": "Lenny Rachitsky (00:31:44):\n那这个人是主要帮你把你自己的工作自动化，还是也能帮到其他人？她能不能帮——"
+    },
+    {
+      "en": "Dan Shipper (00:31:49):\nNo, she helps everyone, basically.",
+      "zh": "Dan Shipper (00:31:49):\n不，她基本上帮所有人。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:31:49):\nEveryone? Okay.",
+      "zh": "Lenny Rachitsky (00:31:49):\n所有人？好的。"
+    },
+    {
+      "en": "Dan Shipper (00:31:51):\nWhere we're starting right now is with the editorial operation. So there's so much stuff in the editorial operation, where I or our editor in chief, Kate... Kate, is constantly doing little, small copy edits to make sure everything is in Every style, and it takes hours a day. And so now Opus is at a point where you can give it a style guide and a prompt, and it will go through anything you're writing, and copy edit it, which is amazing.",
+      "zh": "Dan Shipper (00:31:51):\n我们现在是从编辑业务开始做的。编辑流程里有大量琐碎活儿，我或者我们的主编 Kate……Kate 得不停地做各种小的文字修改，确保所有内容都符合 Every 的风格规范，每天要花好几个小时。而现在 Opus 已经做到了这种程度：你给它一份风格指南加一段 prompt，它就能通读你写的任何东西并做文字编辑，太厉害了。"
+    },
+    {
+      "en": "(00:32:24):\nThe trick is it's not just building that. You also have to get Kate to be like, \"Did you put this through the prompt yet,\" anytime someone gives her something. So there's a little bit of behavioral update too that has to happen, which I think is a really interesting organizational challenge.",
+      "zh": "(00:32:24):\n难点在于，光把这个东西做出来还不够。你还得让 Kate 养成习惯，每次有人交东西给她，她第一反应是：\"这个过 prompt 了吗？\"所以还得有一点行为方式上的更新，我觉得这是个特别有意思的组织管理挑战。"
+    },
+    {
+      "en": "(00:32:38):\nAnd I think for us it's a little easier because everybody inside the org is very AI-first and just wants to go do it. We don't have anyone really who's like, \"I don't know. I don't really want to do this.\" And that's a whole different challenge, which I think a lot of organizations face, but there's always a problem of getting people to use it.",
+      "zh": "(00:32:38):\n对我们来说这事儿稍微容易一点，因为组织里每个人都非常 AI-first，本来就想去用。我们这儿基本没有那种\"我不确定，我不太想这么干\"的人。那是完全另一种挑战，我想很多组织都面临这个问题。但无论如何，让人真正用起来始终是个难题。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:32:55):\nThat is super cool. What is her background, this AI operations person?",
+      "zh": "Lenny Rachitsky (00:32:55):\n这太酷了。这位 AI 运营负责人是什么背景？"
+    },
+    {
+      "en": "Dan Shipper (00:32:59):\nHer name is Katie Parrott. She actually does a lot of ghostwriting for us. So she also, when people inside of Every who are builders... Often they just write themselves, but sometimes they want help, and she'll help them write about whatever they're working on. So that's how she started with us. She still does that, but she also spends a lot of time doing the AI operation stuff.",
+      "zh": "Dan Shipper (00:32:59):\n她叫 Katie Parrott。她其实帮我们做了很多代笔写作。Every 内部那些做产品的人……通常他们自己写，但有时候需要帮忙，她就帮他们把手头在做的东西写出来。她最初就是这样加入我们的。这部分她现在还在做，但同时也花大量时间在 AI 运营这块。"
+    },
+    {
+      "en": "(00:33:20):\nAnd then before that, she worked at Animalz, which is a content marketing agency, one of the top content marketing agencies. And they're very process oriented. And I think the reason Katie is so good is because she's incredibly good at that kind of process stuff or thinking about that, but she's also a great writer and she's also just incredibly excited about AI. She just wants to tinker and wants to use it. And that was the thing that got me to be like, \"Okay, you should just come and do that. Instead of just ghostwriting, we should add this to your plate.\" And it's been really fantastic.",
+      "zh": "(00:33:20):\n在那之前，她在 Animalz 工作，那是一家内容营销代理公司，属于业内顶尖的内容营销机构之一。他们非常注重流程。我觉得 Katie 之所以这么合适，是因为她极其擅长这类流程性的工作和思考，同时她又是个很棒的写作者，而且她对 AI 有着极高的热情。她就是想折腾、想用起来。正是这一点让我觉得：\"好吧，你就该来做这个。别只做代笔了，我们把这块也加到你的职责里。\"结果效果非常好。"
+    },
+    {
+      "en": "(00:33:58):\nAt minimum, you really just want someone who's just like, \"I want to tinker. I want to build stuff.\" There's also people who have a little bit more of that process orientation. I think that is important. And to the extent they understand the craft of the thing that they're trying to build for, that also helps a lot.",
+      "zh": "(00:33:58):\n最低要求是，你得找一个满脑子\"我想折腾，我想做点东西\"的人。另外有些人还更偏流程思维一些，我觉得这一点很重要。而且如果他们对所要服务的那门手艺本身有理解，那也会帮上大忙。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:34:14):\nThis is an amazing tip. I feel like everyone's going to start hiring these people.",
+      "zh": "Lenny Rachitsky (00:34:14):\n这个建议太棒了。我感觉所有人都要开始招这种人了。"
+    },
+    {
+      "en": "Dan Shipper (00:34:17):\nI think so. There's a couple other people who talk about this. I heard Rachel Woods, who's another... She thinks a lot of AI stuff. She's talking about it. I think it's becoming a thing, and I think it's really important, and it just bleeds out into every other part of the org.",
+      "zh": "Dan Shipper (00:34:17):\n我也这么觉得。还有几个人在谈这件事。我听说 Rachel Woods，她是另一个……她对 AI 思考很多，她也在讲这个。我觉得这正在变成一种普遍做法，而且真的很重要，它会渗透到组织的每一个部分。"
+    },
+    {
+      "en": "(00:34:33):\nSo we're doing this inside of the editorial org, but there's a lot of copy that goes out on Cora. And by the way, Cora is spelled C-O-R-A, so it's different from Q-U-O-R-A, slightly confusing. There's a lot of copy that goes out on Cora, or Spiral, or Sparkle that we want to have that same Every quality bar for. And so we have engineers sending Kate, like, \"Here's the Figma file. Can you go and do copy edits?\" And that sucks for everybody. And Kate is one person, and it's just really hard to do that.",
+      "zh": "(00:34:33):\n比如我们在编辑团队内部这么做，但 Cora 上也有大量文案要输出。顺便说一句，Cora 拼作 C-O-R-A，跟 Q-U-O-R-A 不一样，有点容易混。Cora、Spiral、Sparkle 上都有大量文案，我们希望它们都达到 Every 同样的质量标准。于是就出现工程师给 Kate 发消息：\"这是 Figma 文件，你能去做一下文字修改吗？\"这对所有人来说都很痛苦。Kate 只有一个人，这么做实在太难了。"
+    },
+    {
+      "en": "(00:35:04):\nSo one thing that we did, Nityesh, who's one of the engineers on Cora, built a Claude Code command that just uses that prompt, and checks through the entire code base for all the copy edits, and then creates a pull request on GitHub, and then sends the pull request to Kate. So she's just looking at the pull request, and being like, \"Does this make sense?\"",
+      "zh": "(00:35:04):\n所以我们做了一件事：Nityesh，Cora 的一位工程师，写了一个 Claude Code 命令，直接调用那段 prompt，扫描整个代码库里所有需要文字修改的地方，然后在 GitHub 上创建一个 pull request，再把这个 pull request 发给 Kate。这样她只需要看 pull request，判断\"这些改动合理吗？\""
+    },
+    {
+      "en": "(00:35:26):\nAnd so you can translate that prompt into, for example, a format that engineers can use. And suddenly your engineering team is writing marketing copy in the style you want. I think that's so cool.",
+      "zh": "(00:35:26):\n也就是说，你可以把那段 prompt 转换成工程师能用的形式。突然之间，你的工程团队写出来的营销文案就是你想要的风格了。我觉得这太酷了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:35:36):\nThat is extremely cool. I'm going to take us on a little tangent. You keep mentioning-",
+      "zh": "Lenny Rachitsky (00:35:36):\n这真是太酷了。我想稍微岔开一下话题。你一直提到——"
+    },
+    {
+      "en": "Dan Shipper (00:35:42):\n[inaudible 00:35:42].",
+      "zh": "Dan Shipper (00:35:42):\n[听不清 00:35:42]。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:35:42):\n... Claude, and I'm curious just what is in the stack of tools that you find yourself using, your team ends up using. It seems like Claude is a core part of it.",
+      "zh": "Lenny Rachitsky (00:35:42):\n……Claude，我很好奇你自己和你团队实际在用的工具栈都有哪些。看起来 Claude 是核心的一部分。"
+    },
+    {
+      "en": "Dan Shipper (00:35:51):\nI do love Claude. I would say I'm generally... My first thing that I open is o3. I'm a ChatGPT boy. And I think o3 is super high quality. I think it's great for writing, it's great for coding, it's great for all that stuff. And what it has that really makes a difference still from Claude is it has memory. And I just love that. I've spent so much time yelling at ChatGPT about, \"I need my writing to be punchy and concise.\" And it just knows that now.",
+      "zh": "Dan Shipper (00:35:51):\n我确实很喜欢 Claude。但总体来说……我第一个打开的是 o3。我是个 ChatGPT 男孩。我觉得 o3 质量非常高，写作好用，写代码好用，什么都好用。而它相比 Claude 真正拉开差距的一点，仍然是它有记忆功能。我太爱这个了。我花了无数时间对着 ChatGPT 喊：\"我的文字要有力度、要简洁。\"现在它自己就记住了。"
+    },
+    {
+      "en": "(00:36:20):\nSo I think when I ask it to write something for me, it's actually better than yours. Or maybe not yours, but your average ChatGPT user. And I also find I use it a lot for self-reflection and personal growth type stuff. So it knows me. So when I send it a meeting transcript, and I'm like, \"How did I do?\" It's like, \"Well, you did that thing that you normally do, but you're way better on this other thing.\" And I like that. I think that's really great. So day-to-day, o3, that's my go-to.",
+      "zh": "(00:36:20):\n所以我觉得，当我让它帮我写东西时，效果其实比你的更好。也许不是比你，但至少比普通 ChatGPT 用户的好。我还发现自己经常用它做自我反思和个人成长这类事。因为它了解我，所以当我把一份会议记录发给它，问\"我表现怎么样？\"，它会说：\"嗯，你又犯了平时那个毛病，但在另一方面你进步多了。\"我很喜欢这样，我觉得这真的很棒。所以日常首选就是 o3。"
+    },
+    {
+      "en": "(00:36:49):\nI think Claude Opus is... First of all, Claude Code, everyone inside Every, that's basically what we use. If you're building something, you're using Claude Code. It's crazy. It's so good.",
+      "zh": "(00:36:49):\n至于 Claude Opus……首先说 Claude Code，Every 内部所有人基本上都用它。只要你在做东西，你就在用 Claude Code。太疯狂了，好用到不行。"
+    },
+    {
+      "en": "(00:37:01):\nGemini just came out with something, so I'm very excited to try that because I think that's the model that we use most for the apps that we build, inside the apps. It's incredibly powerful and it's incredibly cheap, which is great. So I want to try the CLI tool that they came out with.",
+      "zh": "(00:37:01):\nGemini 刚出了个新东西，我特别想试试，因为在我们自己开发的应用内部，Gemini 是我们用得最多的模型。它能力极强，而且极其便宜，这点很棒。所以我想试试他们新出的那个 CLI 工具。"
+    },
+    {
+      "en": "(00:37:17):\nWe also use Codex a bit, which is OpenAI's coding tool. And that's for, like, \"I want a one-off, self-contained... I want to pick off this little feature.\"",
+      "zh": "(00:37:17):\n我们也会用一点 Codex，就是 OpenAI 的编程工具。它适合那种\"我要一个一次性的、自包含的……我想把这个小功能单独摘出来做\"的场景。"
+    },
+    {
+      "en": "(00:37:27):\nWhat else do I use? Going back to Claude, Claude Opus 4 can do something that no other model, except one other model that I can't talk about... can do something that no-",
+      "zh": "(00:37:27):\n我还用什么？回到 Claude，Claude Opus 4 能做到一件其他模型都做不到的事，除了另一个我不能透露的模型……它能做到一件没有其他——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:37:39):\n[inaudible 00:37:39].",
+      "zh": "Lenny Rachitsky (00:37:39):\n[听不清 00:37:39]。"
+    },
+    {
+      "en": "Dan Shipper (00:37:39):\n... other model can do.",
+      "zh": "Dan Shipper (00:37:39):\n……其他模型能做到的事。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:37:40):\nOkay, we won't go there. We don't want to get you in trouble. Okay, go on.",
+      "zh": "Lenny Rachitsky (00:37:40):\n好，那我们就不聊那个了，不想给你惹麻烦。好，继续。"
+    },
+    {
+      "en": "Dan Shipper (00:37:44):\nBut yeah, no other model can do this. Which is earlier versions of Claude, and I think generally versions of other models, when you ask them, \"Is this piece of writing any good,\" Claude, for example, would always give it a B+. And then if you did another turn of the same conversation, you're like, \"I updated this,\" it would always go to A-. And then if you give it another turn, it would go to A.",
+      "zh": "Dan Shipper (00:37:44):\n总之，没有别的模型能做到这一点。早期版本的 Claude，我想其他模型的各版本大体也如此：当你问它\"这段文字写得怎么样\"，比如 Claude，它永远给 B+。然后你在同一轮对话里再说一句\"我改过了\"，它就永远升到 A-。再来一轮，就变成 A。"
+    },
+    {
+      "en": "(00:38:07):\nSo it doesn't have the same kind of gut. It's thinking about what you probably want hear too much. And there's various methods that you can use to prompt engineer around this, like give it a template or whatever. And they sort of worked, but it just still doesn't have that thing where it's like, \"Can it tell if writing is interesting or any good? Does it have that gut sense?\" And Opus 4 has it. It's really wild. And I think that's super important because it opens up all these use cases where you might want to use a language model as a judge. So for us, for example, we're working on a new version of our product Spiral, which does content automation. You've used that in the past. And we're doing essentially Claude Code, but for content style product, where you say, \"I want it to write a tweet,\" you give it all the documents, it has a bunch of memories, it creates a to-do list for itself, and then it goes and writes.",
+      "zh": "(00:38:07):\n所以它没有那种直觉。它太在意你大概想听什么了。你可以用各种提示工程的办法绕开这个问题，比如给它一个模板之类的。这些办法多少有点用，但它还是缺了那样东西——\"它能不能判断一段文字有不有趣、写得好不好？它有没有那种直觉？\"而 Opus 4 有。这真的很惊人。我觉得这一点特别重要，因为它打开了一大堆把语言模型当裁判用的场景。比如我们，我们正在做产品 Spiral 的新版本，它做的是内容自动化。你以前用过。我们现在做的，本质上就是内容版的 Claude Code：你说\"我想让它写一条推文\"，把所有文档给它，它有一堆记忆，自己列一份待办清单，然后就去写了。"
+    },
+    {
+      "en": "(00:39:04):\nAnd one of the things that is so interesting is now, because it can judge things, part of its to-do list is, \"Okay, I wrote three tweets. I'm going to judge whether I think these are any good,\" and then it can improve before it comes back to you.",
+      "zh": "(00:39:04):\n最有意思的一点是，现在因为它能评判东西了，它的待办清单里就有一项是：\"好，我写了三条推文，我来判断一下这几条到底行不行。\"然后它可以在交回给你之前先自己改进一遍。"
+    },
+    {
+      "en": "(00:39:21):\nAnd that's just a huge, huge unlock, that we were struggling for three months to build this crazy system to try to get it to judge writing. And then Opus 4, just one-shotted it, and we're like, \"Great, this product works. Let's start chipping it.\" So yeah, I love it for that.",
+      "zh": "(00:39:21):\n这是个巨大的突破。我们之前折腾了三个月，想搭一套很复杂的系统来让它评判写作。结果 Opus 4 一次就搞定了，我们就说：\"太好了，这产品能跑通了，开始打磨吧。\"所以我特别喜欢它这一点。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:39:37):\nAre there any other AI tools that you just use regularly? You mentioned Granola, even outside of the bottles. So what are some that you think maybe people are sleeping on?",
+      "zh": "Lenny Rachitsky (00:39:37):\n还有哪些 AI 工具是你日常在用的？你提到了 Granola，除了那些之外。有哪些是你觉得大家可能还没注意到的？"
+    },
+    {
+      "en": "Dan Shipper (00:39:46):\nI use Granola. So I used to use Super Whisper and Whisper flow, which I think are fantastic. We have an internal version of that called Monologue that will be shipping in a month or so that I use now, but you can think of them as roughly equivalent. And I think generally speech to text interfaces are the future, and more people should be using them, and more people should be building them as affordances. We use Notion all the time, and I specifically use their meeting recording. I think that's mostly the stack.",
+      "zh": "Dan Shipper (00:40:46):\n我用 Granola。以前我用 Super Whisper 和 Whisper Flow，我觉得这两个都很棒。我们内部有个类似的东西叫 Monologue，大概一个月后会发布，我现在用的是它，不过你可以把它们看作大致等价的产品。我总体上认为语音转文字的交互界面就是未来，应该有更多人在用，也应该有更多人把它作为一种交互能力去做进产品里。我们还一直用 Notion，我个人尤其常用它的会议录音功能。基本上就是这套工具栈了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:40:17):\nOkay. That was really helpful and super interesting.",
+      "zh": "Lenny Rachitsky (00:40:17):\n好的。这些信息很有帮助，也特别有意思。"
+    },
+    {
+      "en": "(00:40:20):\nThis episode is brought to you by PostHog, the product platform your engineers actually want to use. PostHog has all the tools that founders, developers, and product teams need, like product analytics, web analytics, session replays, heat maps, experimentation, surveys, LLM observability, air tracking, and more.",
+      "zh": "(00:40:20):\n本期节目由 PostHog 赞助播出——这是一个你的工程师真正愿意用的产品平台。PostHog 提供了创始人、开发者和产品团队需要的全套工具：产品分析、网站分析、会话回放、热力图、实验、问卷、LLM 可观测性、错误追踪等等。"
+    },
+    {
+      "en": "(00:40:39):\nEverything PostHog offers comes with a generous free tier that resets every month. More than 90% of customers use PostHog for free. You are going to love working with a team this transparent and technical, you'll see engineers landing pull requests for your issues, and their support team provides code-level assistance when things get tricky.",
+      "zh": "(00:40:39):\nPostHog 的所有功能都配有每月重置的慷慨免费额度。超过 90% 的客户都在免费使用 PostHog。你会喜欢上这样一个透明又技术导向的团队：你会看到工程师直接提交 pull request 来解决你提的问题，遇到棘手情况时，他们的支持团队还能提供代码层面的协助。"
+    },
+    {
+      "en": "(00:40:56):\nPostHog lets you have all your data in one place beyond analytics events. Their data warehouse enables you to sync data from your Postgres database, Stripe, HubSpot, S3, and many more sources.",
+      "zh": "(00:40:56):\nPostHog 让你把所有数据集中在一处，不只是分析事件。他们的数据仓库支持从 Postgres 数据库、Stripe、HubSpot、S3 等众多数据源同步数据。"
+    },
+    {
+      "en": "(00:41:07):\nFinally, their new AI product analyst, MaxAI, helps you get further faster. Get help building complex queries and setting up your account with an expert who's always standing by. Sign up today for free at posthog.com/lenny and make sure to tell them Lenny sent you. That's posthog.com/lenny.",
+      "zh": "(00:41:07):\n最后，他们新推出的 AI 产品分析师 MaxAI 能帮你走得更快更远。无论是构建复杂查询，还是配置账号，都有随时待命的专家帮你搞定。今天就去 posthog.com/lenny 免费注册，记得告诉他们是 Lenny 推荐你来的。网址是 posthog.com/lenny。"
+    },
+    {
+      "en": "(00:41:28):\nLet's go back to ways that your team operates. You mentioned having Kate. Was that her name?",
+      "zh": "(00:41:28):\n我们回到你团队的运作方式。你提到有 Kate，是叫这个名字吧？"
+    },
+    {
+      "en": "Dan Shipper (00:41:33):\nYeah.",
+      "zh": "Dan Shipper (00:41:33):\n对。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:41:33):\nOkay. What else? What else do you do that you think other companies should be doing or will eventually start doing?",
+      "zh": "Lenny Rachitsky (00:41:33):\n好。还有别的吗？还有哪些做法是你觉得其他公司也该做、或者最终会开始做的？"
+    },
+    {
+      "en": "Dan Shipper (00:41:39):\nSo the Cora team, which is Kieran and Nityesh, basically-",
+      "zh": "Dan Shipper (00:41:39):\nCora 团队，也就是 Kieran 和 Nityesh，基本上——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:41:43):\n[inaudible 00:41:43] that's the team, two people?",
+      "zh": "Lenny Rachitsky (00:41:43):\n[听不清 00:41:43] 这就是整个团队，两个人？"
+    },
+    {
+      "en": "Dan Shipper (00:41:44):\nThat's the team, yeah. Well, with Cora, it's Kieran, Nityesh, and 15 Claude Code instances, so it's more powerful than you think.",
+      "zh": "Dan Shipper (00:41:44):\n对，就是这个团队。不过 Cora 这边是 Kieran、Nityesh，加上 15 个 Claude Code 实例，所以它比你想的要强。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:41:53):\nI love that. This is just, again, a glimpse into the future.",
+      "zh": "Lenny Rachitsky (00:41:53):\n我太喜欢这个了。这又一次让我们窥见了未来。"
+    },
+    {
+      "en": "Dan Shipper (00:41:58):\nOne of the things that we do that I think is really cool, and they basically invented this, I had nothing to do with this, is they invented the idea of compounding engineering. So basically, for every unit of work, you should make the next unit of work easier to do.",
+      "zh": "Dan Shipper (00:41:58):\n我们做的一件事我觉得特别酷，而且完全是他们发明的，跟我一点关系都没有——他们提出了\"复利工程\"（compounding engineering）这个概念。核心就是：每完成一个单位的工作，你都应该让下一个单位的工作更容易做。"
+    },
+    {
+      "en": "(00:42:16):\nSo an example is, in a Claude Code world, where you're not coding a lot, you end up spending a lot of time essentially typing PRDs. Like, \"Here's a document with exactly the stuff that I need to do,\" right? And so you could just be like, \"Okay, cool. That's my job now. I'm going to just write PRDs.\" And so each successive PRD, it's the same amount of work.",
+      "zh": "(00:42:16):\n举个例子，在 Claude Code 的世界里，你自己不怎么手写代码了，结果大量时间其实花在敲 PRD 上。就是\"这是一份文档，里面写清楚我要做的所有东西\"，对吧？你完全可以接受现状：\"行，那这就是我的工作了，我就一直写 PRD。\"但这样每写一份 PRD，工作量都是一样的。"
+    },
+    {
+      "en": "(00:42:45):\nOr you could spend a little bit of time being like... There's a sort of platonic ideal of a PRD. And what I'm going to do is write a prompt that can take my rambling thoughts and then turn that into a PRD. And so you spend a little bit of work to make all of the next PRDs that you're doing easier to write because you're writing less of them.",
+      "zh": "(00:42:45):\n或者你可以花一点时间想想……PRD 其实存在一种柏拉图式的理想形态。那我要做的，就是写一个 prompt，把我那些零散啰嗦的想法转成一份 PRD。这样你只花一点点功夫，就让之后所有 PRD 都更好写了，因为你要亲手写的部分变少了。"
+    },
+    {
+      "en": "(00:43:08):\nAnd so finding those little speed-ups, where every time you're building something, you're making it easier to do that same thing next time, I think gets you a lot more leverage in your engineering team.",
+      "zh": "(00:43:08):\n所以，找到这些小小的加速点——每次做一件事，都让下次做同样的事更轻松——我认为这会给你的工程团队带来大得多的杠杆。"
+    },
+    {
+      "en": "(00:43:20):\nAnd so, yeah, we have Kieran and Nityesh. And Cora, it just became public. It was in private beta. It had 2,500 active users. And there's millions of emails going through it. And that's one of the products that we do as a 15-person company. It's kind of crazy.",
+      "zh": "(00:43:20):\n总之，我们有 Kieran 和 Nityesh。Cora 刚刚公开上线，之前是私测阶段，有 2,500 名活跃用户，流经它的邮件数以百万计。而这只是我们一家 15 人公司做出来的产品之一。挺疯狂的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:43:37):\nIt is crazy. How do you do the speed-up thing? Is it prompts that they continue to refine [inaudible 00:43:44]?",
+      "zh": "Lenny Rachitsky (00:43:37):\n确实疯狂。这种\"加速\"具体怎么做？是靠他们不断打磨的 prompt 吗 [听不清 00:43:44]？"
+    },
+    {
+      "en": "Dan Shipper (00:43:44):\nA lot of it is prompts, and automations, and stuff like that. Yeah.",
+      "zh": "Dan Shipper (00:43:44):\n很大一部分是 prompt，还有自动化之类的东西。对。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:43:47):\nGot it. For automations, what's the tool? What's the tool you use for automating automations?",
+      "zh": "Lenny Rachitsky (00:43:47):\n明白。说到自动化，用的是什么工具？你们用什么工具来做这些自动化？"
+    },
+    {
+      "en": "Dan Shipper (00:43:52):\nWhat they're using a lot of is Claude Code. So you can do slash commands in Claude Code, which are repeated prompts that you're doing.",
+      "zh": "Dan Shipper (00:43:52):\n他们大量用的是 Claude Code。你可以在 Claude Code 里用斜杠命令（slash commands），也就是把反复要用的 prompt 固定下来。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:44:01):\nGot it. Okay. So basically they're building a library of prompts that make the process, of, \"Here's what I want to build,\" to a good solid PRD that you can feed into Claude Code more correct and more efficient?",
+      "zh": "Lenny Rachitsky (00:44:01):\n明白了。所以基本上他们是在建一个 prompt 库，让\"我想做这个东西\"到\"一份能喂给 Claude Code 的扎实 PRD\"这个过程更准确、更高效？"
+    },
+    {
+      "en": "Dan Shipper (00:44:13):\nExactly.",
+      "zh": "Dan Shipper (00:44:13):\n完全正确。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:44:14):\nSuper interesting. And they just keep a file or they put this into a project? Is that how they store this stuff?",
+      "zh": "Lenny Rachitsky (00:44:14):\n太有意思了。那他们就是存成一个文件，还是放进某个项目里？这些东西是怎么存的？"
+    },
+    {
+      "en": "Dan Shipper (00:44:14):\nIt's a GitHub. It's a GitHub GitHub-",
+      "zh": "Dan Shipper (00:44:14):\n放在 GitHub 上。就是 GitHub，GitHub——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:44:22):\n[inaudible 00:44:22].",
+      "zh": "Lenny Rachitsky (00:44:22):\n[听不清 00:44:22]。"
+    },
+    {
+      "en": "Dan Shipper (00:44:22):\n... where they can share it with each other.",
+      "zh": "Dan Shipper (00:44:22):\n……这样他们就能互相共享。"
+    },
+    {
+      "en": "(00:44:24):\nAnother thing that they do, which I think is very cool, is they use a bunch of Claudes at once, but then they're also using three other agents. There's an agent called Friday that they love.",
+      "zh": "(00:44:24):\n他们做的另一件我觉得很酷的事是：同时开一堆 Claude，但除此之外还用了另外三个 agent。有一个叫 Friday 的 agent，他们特别喜欢。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:44:36):\nThat's an AI Asian product called Friday?",
+      "zh": "Lenny Rachitsky (00:44:36):\n那是一个叫 Friday 的 AI agent 产品？"
+    },
+    {
+      "en": "Dan Shipper (00:44:38):\nYeah, yeah.",
+      "zh": "Dan Shipper (00:44:38):\n对，对。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:44:38):\nHadn't heard of that. Okay, interesting.",
+      "zh": "Lenny Rachitsky (00:44:38):\n我没听说过。挺有意思。"
+    },
+    {
+      "en": "Dan Shipper (00:44:40):\nThere's another one called Charlie that they really love. And in particular, I think the thing they like about Charlie... We have a whole video about this, which I can send to you.",
+      "zh": "Dan Shipper (00:44:40):\n还有一个叫 Charlie 的，他们也特别喜欢。具体来说，我觉得他们喜欢 Charlie 的地方是……我们专门录了一整期视频讲这个，我可以发给你。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:44:47):\nYeah, I'll point to it.",
+      "zh": "Lenny Rachitsky (00:44:47):\n好，我会放个链接。"
+    },
+    {
+      "en": "Dan Shipper (00:44:48):\nThey did an S-tier through F-tier of AI agents, which I think is so funny. And one of the things I really like about Charlie is that it lives in GitHub, so when you get a pull request, you can just be like, at Charlie, \"Can you check this out?\" And that seems to work really well to have different agents that have maybe slightly different perspectives. It's like different people that have different perspectives and have different taste.",
+      "zh": "Dan Shipper (00:44:48):\n他们给 AI agent 做了个从 S 级到 F 级的排名，我觉得特别好笑。我很喜欢 Charlie 的一点是，它就活在 GitHub 里，所以你收到一个 pull request 时，可以直接 @Charlie 说\"你能看一下这个吗？\"让不同的 agent 带着略微不同的视角来看问题，效果似乎相当好。就像不同的人有不同的视角、不同的品味一样。"
+    },
+    {
+      "en": "(00:45:15):\nKieran, he's one of those serious Rails-files, who they just love Rails, and they love the way that Rails feels, and so I think he has a real sensitivity to... Okay, this agent, ChatGPT for example, it feels very terse, and minimal, and professional, and it has a particular kind of style that maybe he likes. Versus, I don't know, Claude is a slightly different style. And I think all of that is so interesting that these things have personalities, and that that changes what you might want to use it for or why you might want to use three of them at once.",
+      "zh": "(00:45:15):\nKieran 就是那种死忠 Rails 派，他们就是爱 Rails，爱 Rails 给人的那种感觉。所以我觉得他对这方面特别敏感……比如 ChatGPT 这个 agent，感觉非常简洁、克制、专业，有一种特定的风格，可能正好是他喜欢的。而 Claude 的风格又略有不同。我觉得这一切都特别有意思：这些东西是有个性的，而个性会影响你想拿它来做什么，或者为什么你会想同时用三个。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:45:49):\nThat is so fascinating. It makes me think about Peter Deng's conversation again, where he talks about his hiring strategy and one of his key lessons. And he ended up hiring the current head of product for ChatGPT, the current head of marketing at ChatGPT, the current head of engineering because he hires these incredible people.",
+      "zh": "Lenny Rachitsky (00:45:49):\n这太有意思了。让我又想起和 Peter Deng 的那次对话，他谈到自己的招聘策略，以及其中一条关键心得。他最后招到了 ChatGPT 现任的产品负责人、ChatGPT 现任的市场负责人、现任的工程负责人——因为他就是会去招这些了不起的人。"
+    },
+    {
+      "en": "(00:46:07):\nAnd his philosophy is to hire a team of Avengers, where everyone is strong at certain things, and together they're the perfect team, versus everyone... versus the best at everything. And it's interesting that you can almost do that with different product, different agents from different companies.",
+      "zh": "(00:46:07):\n他的理念是组建一支\"复仇者联盟\"式的团队：每个人都在某些方面特别强，凑在一起就是完美的团队，而不是要求每个人都样样最强。有意思的是，你几乎可以用不同公司的不同产品、不同 Agent 来做到同样的事。"
+    },
+    {
+      "en": "Dan Shipper (00:46:22):\nYou definitely can.",
+      "zh": "Dan Shipper (00:46:22):\n确实可以。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:46:23):\nAnd it makes me feel like there's a bigger market than people think potentially, where people will want different companies, agents, not just all Devins or not all Codexes.",
+      "zh": "Lenny Rachitsky (00:46:23):\n这让我觉得，市场可能比大家想的更大——人们会想要不同公司的 Agent，而不是清一色的 Devin，或者清一色的 Codex。"
+    },
+    {
+      "en": "Dan Shipper (00:46:30):\nI think there really is. It's definitely not one agent to rule them all at all.",
+      "zh": "Dan Shipper (00:46:30):\n我觉得确实如此。绝对不是\"一个 Agent 统治所有\"的局面。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:46:35):\nSo interesting.",
+      "zh": "Lenny Rachitsky (00:46:35):\n太有意思了。"
+    },
+    {
+      "en": "Dan Shipper (00:46:36):\nYeah.",
+      "zh": "Dan Shipper (00:46:36):\n是啊。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:46:36):\nOh, my God. The two people on the Cora team, what's their background? Are they both engineers or what are they?",
+      "zh": "Lenny Rachitsky (00:46:36):\n天哪。Cora 团队的那两个人，他们是什么背景？都是工程师吗，还是别的？"
+    },
+    {
+      "en": "Dan Shipper (00:46:42):\nThey're both engineers.",
+      "zh": "Dan Shipper (00:46:42):\n都是工程师。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:46:43):\nOkay.",
+      "zh": "Lenny Rachitsky (00:46:43):\n好的。"
+    },
+    {
+      "en": "Dan Shipper (00:46:44):\nKieran's got this crazy background, where... They both have really interesting backgrounds. Kieran's got this crazy background, where he was previously VP Eng at a startup, so was effectively the CTO of a startup, or maybe two startups, and was one of the founders. But before that, he was a composer, a professional composer. And before that, he was a baker. So we did a team retreat in France last year, and he taught us all how to make croissants. My croissant was horrible. His was beautiful.",
+      "zh": "Dan Shipper (00:46:44):\nKieran 的背景特别传奇……其实他们俩的背景都很有意思。Kieran 的经历很传奇：他之前是一家创业公司的工程 VP，实际上就相当于 CTO，可能是两家创业公司，而且他还是创始人之一。但在那之前，他是个作曲家，职业作曲家。再往前，他是个面包师。去年我们在法国做了一次团队团建，他教我们所有人做可颂。我做的可颂惨不忍睹，他做的漂亮极了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:47:14):\nSeems [inaudible 00:47:16].",
+      "zh": "Lenny Rachitsky (00:47:14):\n听起来 [听不清 00:47:16]。"
+    },
+    {
+      "en": "Dan Shipper (00:47:16):\nAnd generally, I think that kind of multidimensional type of talent is the kind of person that I love having at Every. Because we're all generalists. We all want to use AI for all these weird, awesome, creative things. And someone who has that background is going to have a good taste for not only agents, but, \"What should the landing page look like,\" or whatever. Which I think is increasingly important, where you're trying to scale a team of generalists of 15 people to five products. So that's Kieran's background.",
+      "zh": "Dan Shipper (00:47:16):\n总的来说，我觉得这种多维度的人才，正是我喜欢在 Every 拥有的那种人。因为我们都是通才，都想用 AI 去做各种稀奇古怪、又酷又有创造力的事。有这样背景的人，不只对 Agent 有好品味，对\"落地页该长什么样\"之类的事情也有好品味。我觉得这一点越来越重要——你要把一支 15 人的通才团队，铺到五个产品上去。这就是 Kieran 的背景。"
+    },
+    {
+      "en": "(00:47:43):\nNatasha's background is... I'm jealous because he only started learning to code when ChatGPT came out. He had wanted to learn to code forever, and he's only known how to code in an AI era. And I keep telling him, \"Dude, I learned to program in middle school from books.\" I had to go to Barnes & Noble and buy a book. And there was nothing... I couldn't Google any-",
+      "zh": "(00:47:43):\nNatasha 的背景是……我很嫉妒，因为他是 ChatGPT 出来之后才开始学写代码的。他一直想学编程，但他只在 AI 时代里写过代码。我老跟他说：\"兄弟，我上中学的时候是照着书学编程的。\"我得跑去 Barnes & Noble 买本书。而且什么都没有……我没法 Google 任何——"
+    },
+    {
+      "en": "Dan Shipper (00:48:00):\nI had to go to Barnes and Noble and buy a book and there was nothing... I couldn't Google anything about why this function wasn't working.",
+      "zh": "Dan Shipper (00:48:00):\n我得跑去 Barnes & Noble 买本书，而且什么都没有……我没法 Google 任何东西，来搞清楚这个函数为什么不工作。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:48:08):\nNo Stack Overflow even back then.",
+      "zh": "Lenny Rachitsky (00:48:08):\n那时候连 Stack Overflow 都没有。"
+    },
+    {
+      "en": "Dan Shipper (00:48:10):\nYeah, yeah. There wasn't that overflow. There was weird BB net forums and stuff that I was like 12 and I probably shouldn't have been on there or whatever. So he has gone so much faster than any other engineer, I think in a pre AI era. And I see the same thing in the rest of the company. I think there's this huge question about what happens when kids... Entry level jobs are taken away by AI. And my take is like that's worth thinking about and it's possible that that might be a problem at some point. But my take is whenever I see a kid with ChatGPT, I'm like, holy shit, they're going to grow so much faster than any other person that I've worked with. We have this guy Alex Duffy who works with us, he writes for Context Window and he just launched, we taught AIs how to play diplomacy with each other, which is really cool.",
+      "zh": "Dan Shipper (00:48:10):\n对对。没有那个 overflow。有的只是些奇怪的 BB net 论坛之类的东西，我当时才 12 岁， probably 本来就不该上那些地方。所以他的成长速度，比前 AI 时代的任何工程师都快得多。我在公司其他人身上也看到同样的现象。现在有个很大的疑问：当入门级岗位被 AI 拿走之后，孩子们会怎么样？我的看法是，这值得认真想想，某个时点上确实可能成为问题。但我的感受是，每次看到一个年轻人用 ChatGPT，我都会想：天啊，他们的成长速度会比我共事过的任何人都快得多。我们这儿有个叫 Alex Duffy 的人，给 Context Window 写稿，他刚发布了一个项目——我们教 AI 互相玩《外交》（Diplomacy），特别酷。"
+    },
+    {
+      "en": "(00:49:08):\nAnd he did that whole thing and I think he's really, really, really talented. And when he came to us, I guess almost a year ago now, it was one of those classic cases which I've seen over and over at every... Which is, you have great ideas, but you're not a good writer yet and it's really hard for me to do anything with you until you're good enough at it. So I have to give you small little things until you get better and blah, blah, blah, whatever. And what I noticed with him is he was just making a year. He made a year's worth of progress in two months because every time I sat down with him and told him, okay, here's how you tell a story. Here's how you think about a headline. He recorded all of it, put it into a prompt, and he never made the same mistake twice.",
+      "zh": "(00:49:08):\n整件事都是他做的，我觉得他真的非常非常有才华。他大概一年前来我们这儿，那又是我在 Every 反复见到的经典情形：你有很好的想法，但你还不是个好作者，在你写得足够好之前，我很难拿你做什么。所以我只能先给你一些小活儿，等你慢慢变好，诸如此类。而我在他身上注意到的是，他两个月就走完了一年的进步。因为每次我坐下来跟他说，好，故事应该这么讲，标题应该这么想，他就把全程录下来，塞进一个 prompt 里，同一个错误绝不犯第二次。"
+    },
+    {
+      "en": "(00:49:49):\nAnd I think he's so much accelerated from where he would have been because of this stuff, and I see that in lots of other parts of the work. So Natasha is another good example. And so I think generally people are going to figure out that some 20-year-old with ChatGPT subscription is super powerful if you just mentor them. And I think that's great.",
+      "zh": "(00:49:49):\n我觉得正因为这些东西，他的进度远远超出了原本该有的水平，而且我在工作的很多其他环节也看到了同样的事。Natasha 又是一个好例子。所以我认为，大家迟早会发现：一个 20 岁的年轻人，只要有一份 ChatGPT 订阅，再加上有人带，就能爆发出极强的能量。我觉得这是件好事。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:50:11):\nMan, there's so many threads I could follow here. There's all this fear of entry level people will never... The roles are disappearing for entry level people and so how will we ever have senior people if these people can't learn to do things as an entry level person? And what you're saying is ChatGPT and these tools help you accelerate really quickly so you don't really need to be at the bottom rung for a long time.",
+      "zh": "Lenny Rachitsky (00:50:11):\n老兄，这里能展开的线头太多了。大家都在担心入门级的人再也没有机会……入门级岗位正在消失，那如果这些人没法在入门阶段学会做事，我们以后哪儿来的资深人才？而你的意思是，ChatGPT 和这些工具能让人极快地加速，所以你其实不需要在最底层待很久。"
+    },
+    {
+      "en": "Dan Shipper (00:50:33):\nYeah. You're effectively learning how to be one level above the entry level from the beginning and this is sort of my whole allocation economy thesis where when you look at skills are going to be valuable in the AI era, one big group of skills are the skills of managers. Today, they're human managers, tomorrow everyone's a model manager. Right now, AI is not... Right now, management skills are not broadly distributed, because it's very expensive, another expensive thing that... So 8% of the workforce is managers. It's now going to be much cheaper to manage, so more people are going to have to do it. And so that's the thing that kids, 20-year-olds, whatever, I see is now are going to start to have to learn in addition to, it's not like you can just say, okay, go do it and then come back. You have to be able to go into the work that's being done and help make it better. But they're learning both at the same time. They're learning how to manage and how to do the actual work so that they're good at it.",
+      "zh": "Dan Shipper (00:50:33):\n对。你实际上从一开始就在学怎么胜任比入门级高一层的岗位。这也就是我那套\"配置经济\"（allocation economy）的核心论点：当你去看 AI 时代哪些技能会有价值，其中一大类就是管理者的技能。今天他们管的是人，明天人人都成了模型的管理者。现在，管理技能并没有广泛分布，因为它很贵——又是一件昂贵的东西……所以劳动力中只有 8% 是管理者。接下来管理的成本会低得多，于是更多人不得不去做管理。这就是我看到的：现在的孩子、20 岁的年轻人，除了本职之外还得开始学这个。不是说你甩一句\"好，你去干吧，干完回来\"就行，你得能钻进正在做的工作里，帮着把它做得更好。但他们是在同时学两件事：既学怎么管理，也学怎么把实际的活儿干好。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:51:36):\nAnd the managing here is managing agents. Right?",
+      "zh": "Lenny Rachitsky (00:51:36):\n而这里说的管理，是管理 Agent，对吧？"
+    },
+    {
+      "en": "Dan Shipper (00:51:41):\nYeah. You're managing AI.",
+      "zh": "Dan Shipper (00:51:41):\n对，你管理的是 AI。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:51:43):\nAnd so coming back to your point about how this core team, and I guess you said everyone doesn't write code, zero code written, now it's just managing agents that are writing code for you.",
+      "zh": "Lenny Rachitsky (00:51:43):\n那回到你说的核心团队这点——我记得你说 Everyone 里没人写代码，零行代码是人写的，现在就只是管理那些替你写代码的 Agent。"
+    },
+    {
+      "en": "Dan Shipper (00:51:54):\nYeah.",
+      "zh": "Dan Shipper (00:51:54):\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:51:55):\nOkay. I've never heard of a company at this stage, so this is extremely cool. So the workflow is they give it, here's what I want. I refine it using this cool prompts library that they build on and agents build code, write the code. Then basically the time is spent reviewing code and then reviewing the output. What does it look like? What does it feel like? And then continuing to refine, wow. So you guys are at where Michael from Cursor said we will be. So I chatted with him a few months ago. He said in a year, this is where he thinks the thing will be. We're not looking at code anymore. You guys are already there. Although you were looking at code. Okay, you're still looking at code.",
+      "zh": "Lenny Rachitsky (00:51:55):\n好吧。我从没听说过处于这个阶段的公司还能这样，实在太酷了。所以工作流是：他们给出\"我想要什么\"，用自己搭的那套很酷的 prompt 库不断打磨，然后 Agent 去构建、去写代码。接着时间基本花在 review 代码、再 review 产出上：它看起来是什么样？用起来什么感觉？然后继续打磨。哇。所以你们已经走到了 Cursor 的 Michael 说的那个未来。我几个月前跟他聊过，他说一年后他觉得事情会变成那样——我们不再看代码了。你们已经到了。虽然你们还是在看代码。好吧，你们仍然在看代码。"
+    },
+    {
+      "en": "Dan Shipper (00:52:33):\nThey definitely are looking at code. So you're doing a code review before you do anything. And I do think Danny, who runs Spiral, which is the cloud code for content tool I was talking about that we're building, he spent a couple of days digging into the internals of some third party library that we were interested in just because it's helpful to know, it's helpful to understand those things, but then he's not actually writing any code. Once he understands it, he's just off telling cloud code what to do. And I think that's really important.",
+      "zh": "Dan Shipper (00:46:33 → 00:52:33):\n他们确实在看代码。做任何事之前，你都要先做一次 code review。我确实觉得，负责 Spiral 的 Danny——就是我前面提到的、我们正在做的那个内容领域的 Claude Code 工具——他花了几天时间钻研我们感兴趣的某个第三方库的内部实现，纯粹因为了解这些有帮助，理解这些东西是有价值的。但他并不真的写代码。一旦搞明白了，他就转头去指挥 Claude Code 干活。我觉得这一点非常重要。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:53:08):\nThis is an insane milestone we're hitting here. There's this sense we're getting to a place where you don't need to really understand code, you don't have to write any code. We'll get there and you guys are there. I think this is so easy to overlook how wild this is. You have a product team not writing code at all.",
+      "zh": "Lenny Rachitsky (00:53:08):\n这是一个疯狂的分水岭。我们隐约感觉到，正在走向一个不需要真正看懂代码、也不用写任何代码的阶段。我们会走到那一步，而你们已经在那儿了。我觉得这件事有多离谱，太容易被忽略了——你有一整个产品团队，完全不写代码。"
+    },
+    {
+      "en": "Dan Shipper (00:53:26):\nIt is really wild. I think it's really wild in particular, just having a small group of people that have... Everyone has all these different skills. Everyone's a generalist, everyone's AI forward. So what you can do in an environment like that with just still a small team is crazy. And you're kind of inventing all these new principles for how do we work together, how do we do engineering, all that kind of stuff. And I think that's what makes the writing... That's why I like doing that is because the writing that we do from that I think is really good because we can talk about it from a sort of position of experience, but I do want to say something else which is we're not at a point yet where the people that work at every could do what they do if they didn't know how to code.",
+      "zh": "Dan Shipper (00:53:26):\n确实很疯狂。尤其疯狂的是，就这么一小群人……每个人都具备各种不同的技能，每个人都是多面手，每个人都走在 AI 前沿。在这样的环境里，哪怕团队依然很小，能做出来的事情也很惊人。而且你等于是在现场发明一整套新原则：我们怎么协作、工程怎么做，诸如此类。我觉得这也是写作有意思的地方——我之所以喜欢做这件事，是因为由此产出的文章质量很高，我们能站在亲身经验的位置上谈这些。但我想补充一点：我们还没到那个程度，Every 的同事如果不会写代码，是干不了他们现在干的活的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:54:08):\nYeah, this is what I was going to ask.",
+      "zh": "Lenny Rachitsky (00:54:08):\n对，我正想问这个。"
+    },
+    {
+      "en": "Dan Shipper (00:54:10):\nWhich is a different bar, and I think for a long time it's going to be valuable to know how to code for a long time, but this is a progression that is not a new progression. So for example, when I was in middle school learning to code, the new hot thing was scripting languages, which is Python and JavaScript. But if you were a real programmer, you would understand the language underlying Python and JavaScript, which is written in C. and scripting language weren't totally real. And in order to really do anything interesting, you had to be able to learn both parts of the stack. Same thing for C programmers, when I guess in the seventies C was invented, it was like you got to be able to write assembly.",
+      "zh": "Dan Shipper (00:54:10):\n这是另一条门槛。我认为在很长一段时间里，会写代码都仍然很有价值。但这种演进并不是什么新鲜事。举个例子，我上中学学编程的时候，当时的新宠是脚本语言，也就是 Python 和 JavaScript。但你要是个\"真正的程序员\"，就得懂 Python 和 JavaScript 底层的那门语言——它们是用 C 写的——脚本语言不算真正的编程。想做点真正有意思的东西，你必须把技术栈的这两层都学会。C 程序员也一样：我记得 C 是七十年代发明的，那时候的说法是，你得会写汇编才行。"
+    },
+    {
+      "en": "(00:54:59):\nAnd English is just a layer on top of scripting languages. So I think all of those things were right in the sense that there's... Especially during transitions, there's a lot of reasons why it's important to be able to go down a layer in the stack and it gets less and less frequent over time, but that still takes a long time. And there's some times when even if you're a JavaScript or a Python programmer, it's useful to know how that stuff works, how it's written, and see how it's implemented. Today it's much less important than it used to be, but that took 10 or 20 years. And I think that the same thing is going to be true for programming. Having that skill is super important and will accelerate you significantly. It will sort of start to get less important over time, but we're not close to that yet.",
+      "zh": "(00:54:59):\n而英语只是架在脚本语言之上的又一层。所以我觉得那些说法在某种意义上都是对的：尤其在技术过渡期，有很多理由让你必须有能力往技术栈下面钻一层。这种需求会随着时间越来越少，但这个过程仍然很长。有时候即便你是个 JavaScript 或 Python 程序员，了解这些东西怎么运作、怎么写的、看看它的实现，也还是有用的。今天这已经远不如过去重要，但这个变化花了十年二十年。我认为编程也会是这样：具备这项技能极其重要，会让你显著提速；随着时间推移它会慢慢变得没那么重要，但我们离那一天还远。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:55:44):\nOkay. That's a really important point. I'm glad you went there. So do you have a sense of how far we might be from you hiring someone to build another product that isn't an engineer?",
+      "zh": "Lenny Rachitsky (00:55:44):\n好，这一点非常重要，很高兴你谈到了。那你有没有一个大致的判断：距离你招一个不是工程师的人来做另一款产品，还有多远？"
+    },
+    {
+      "en": "Dan Shipper (00:55:54):\nLike a real SaaS product?",
+      "zh": "Dan Shipper (00:55:54):\n你是说一款真正的 SaaS 产品？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:55:57):\nSo hey, we have this idea we want to bring someone on to actually lead it.",
+      "zh": "Lenny Rachitsky (00:55:57):\n就是那种，\"嘿，我们有个想法，想找个人来真正把它带起来\"。"
+    },
+    {
+      "en": "Dan Shipper (00:56:00):\nVery far. Not within sight, but there's a lot of things that could be products that are a level down from that I think that you could do almost now. So an example, we were talking about DIA, the new AI browser from the browser company. DIA has these things called skills, which are effectively little AI apps that you can run in the browser. You can prompt them and they run on the web page and do work for you. A non-technical person can build that, same thing for custom GPTs from ChatGPT. A non-technical person can definitely build that. So I think while I will definitely maintain that we're not anywhere close to anybody being able to build a conventional SaaS app with zero programming knowledge, aside from just a demo, there are going to be other forms of software.",
+      "zh": "Dan Shipper (00:56:00):\n非常远，还看不到影。但比这低一档、同样可以成为产品的东西有很多，我觉得几乎现在就能做。举个例子，我们刚才聊到 DIA，The Browser Company 出的那款新 AI 浏览器。DIA 有个东西叫 skills，本质上就是能在浏览器里运行的小型 AI 应用。你可以给它写提示词，它就在网页上跑起来替你干活。非技术背景的人也能做出这种东西，ChatGPT 的自定义 GPT 也一样，非技术的人完全做得出来。所以我依然坚持：除了做个 demo，零编程知识的人要做出一个传统意义上的 SaaS 应用，还差得很远；但软件会有别的形态出现。"
+    },
+    {
+      "en": "(00:56:55):\nOne of my things is like software is becoming content. There's going to be other forms of software that don't look like the software today, but you can run, start and run as a business, as a non-technical person even if you don't know how to code. And that'll happen very soon. I mean, it's already kind of happening. It doesn't look like the thing that you're asking about. It's sort of like the difference between a Hollywood movie and a YouTube video.",
+      "zh": "(00:56:55):\n我一直有个观点：软件正在变成内容。会出现一些和今天的软件长得不一样的软件形态，即便你不会写代码，作为非技术出身的人也能把它启动起来、当成一门生意来经营。这会很快发生，其实已经在某种程度上发生了，只是它不像你问的那种东西。这就好比好莱坞电影和 YouTube 视频的区别。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:57:17):\nI think that's really reassuring to a lot of people. Basically what you're seeing is AI just supercharges people who have a skill and allows them to do a lot more.",
+      "zh": "Lenny Rachitsky (00:57:17):\n我觉得这对很多人来说是很大的安慰。基本上你看到的是：AI 只是给本来就有一技之长的人加了超级 buff，让他们能做更多事。"
+    },
+    {
+      "en": "Dan Shipper (00:57:25):\nYeah.",
+      "zh": "Dan Shipper (00:57:25):\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:57:26):\nOkay. Is there any other way that you guys operate that is really interesting that might be worth sharing that helps you operate really quickly, helps you do more with less?",
+      "zh": "Lenny Rachitsky (00:57:26):\n好。你们还有哪些特别有意思的运作方式值得分享？就是那种能让你们跑得特别快、用更少的人做更多事的做法。"
+    },
+    {
+      "en": "Dan Shipper (00:57:38):\nI mean, I would love to talk about how we think about building products, what products to build, what do we end up building? Because I think that there's something sort of special about it that probably there's a playbook that is useful for people. So when I think about... This is only sort of snapped into focus recently. So a lot of this was just doing it intuitively without really a thought for it. But when I think about the kind of things that we have ended up incubating, it's basically goes back to something I said at the beginning, which is there are these things that were historically really expensive that only rich people or big companies could buy. So a chief of staff for your email, I think a therapist or a lawyer is another interesting example. Someone to organize your closet or organize your computer is another example. Someone to go straight for you, that are becoming orders of magnitude cheaper so that everyone can use them even if you're at a small startup.",
+      "zh": "Dan Shipper (00:57:38):\n我很想聊聊我们是怎么思考做产品的：做什么产品，最后又做出了什么。因为我觉得这里面有点特别的东西，可能有一套对别人有用的打法。当我回想……这套东西也是最近才清晰起来的，之前很多都是凭直觉在做，没怎么细想。但回头看我们孵化出来的那些东西，基本都能追溯到我在开头说过的一点：有些服务历来极其昂贵，只有有钱人或大公司才买得起。比如帮你打理邮件的幕僚长（chief of staff），心理医生或律师也是很有意思的例子，帮你整理衣橱或整理电脑的人是另一个例子，还有替你跑腿办事的人。这些正在便宜好几个数量级，以至于人人都能用得上，哪怕你只是一家小创业公司。"
+    },
+    {
+      "en": "(00:58:39):\nAnd so basically when you're running, we are sort of this AI first company. You're running into all these little things where you're like, I wish I had a ghost writer right now, but ghost writers are really expensive. Or I wish I had a lawyer but it would cost me like $25,000. Lawyers are really expensive and there's a lot more demand for those services than can be fulfilled because they're so expensive. And what AI does is it allows you to be like, oh, I could just use cloud for that. I can use ChatGPT for that. And so you're able to use the demand that you have that we can afford a lawyer. We have ghost writers, but there's a lot more that we can't do because we can't afford it. So we still have our lawyer and we still have our ghost writers, but we just do a lot more of that stuff.",
+      "zh": "(00:58:39):\n所以基本上，当你在经营——我们算是这样一家 AI 优先的公司——你会不断碰到各种小事，心想：\"我现在真希望有个代笔写手\"，可代笔写手太贵了；或者\"我真希望有个律师\"，但那得花掉两万五千美元。律师非常贵，而且正因为太贵，这类服务的需求远远超过能被满足的量。AI 带来的变化是，你可以说：\"哦，这事我用 Claude 就行了，用 ChatGPT 就行了。\"于是你能把自己真实存在的需求利用起来——我们请得起律师，我们有代笔写手，但还有很多事做不了，因为负担不起。所以我们照样留着律师、照样留着代笔写手，只是这类事情我们做的量大了很多。"
+    },
+    {
+      "en": "(00:59:27):\nAnd so we notice that. We start to then use ChatGPT and cloud first, these general purpose tools to try it and see is this useful? Does this actually work? All that kind of stuff. And then if it does, we will unbundle it into its own separate thing that becomes an app. And I think what's really special about this time is the entire game board has been totally reset in terms of things you can build. Where five years ago it was like you're going to build another Notes app. We've been building notes app for forever, another B2B SAS app. It's all the same stuff in slightly different packaging. And now it's totally new territory. No one knows what's going on. Everyone's inventing it as it happens. All these new workflows are being created in a very similar way to, I don't know, for example, when spreadsheets were first a thing on computers, we were figuring out all these new workflows on spreadsheets.",
+      "zh": "(00:59:27):\n我们注意到了这一点。于是先用 ChatGPT 和 Claude 这些通用工具去试：有用吗？真的行得通吗？诸如此类。如果确实可行，我们就把它从通用工具里拆出来，做成一个独立的东西，变成一个 app。我觉得这个时代真正特别的地方在于，就\"能造什么\"而言，整张棋盘被彻底重置了。五年前，你要做的无非是又一个笔记应用——笔记应用我们都做了多少年了——或者又一个 B2B SaaS 应用，全是同样的东西换个包装。而现在完全是新大陆，没人知道会发生什么，所有人都在边做边发明。所有这些新工作流被创造出来的方式，很像——我不知道该怎么类比——比如电子表格刚出现在电脑上的时候，我们也是围绕电子表格摸索出一整套新工作流。"
+    },
+    {
+      "en": "(01:00:24):\nThey got unbundled in the B2B SAS, same thing for ChatGPT and Claude. And what's really cool is you can be like, cool, I'm using using ChatGPT for this. It's really useful for me. And you might be one of the first people to really notice that. And then because everybody that works at Every is AI first and came to us because they reads Every, they read Every, so we all have the same vibe and we're all kind of doing similar stuff. They become our first users. So we measure the success of the product by is it a banger inside of Every, monologue the app that I was talking to you about, everyone just started using it and we're like, okay, we've got something here.",
+      "zh": "(01:00:24):\n后来它们被拆分成了一个个 B2B SaaS 产品，ChatGPT 和 Claude 也是一样。特别酷的是，你可以说：\"不错，我在用 ChatGPT 干这件事，对我特别有用。\"而你可能是最早真正注意到这一点的人之一。接着，因为 Every 的每个人都是 AI 优先，而且他们当初就是因为读 Every 才加入我们的——他们读 Every，所以大家的调性一致，做的事情也都差不多——他们就成了我们的第一批用户。所以我们衡量产品成不成功的标准是：它在 Every 内部是不是爆款。Monologue，就是我跟你提过的那个 app，所有人都自发开始用它，我们就说：好，这东西有戏。"
+    },
+    {
+      "en": "(01:01:05):\nAnd what's really interesting then is if everyone inside of Every uses it and people read Every, they have a similar vibe to us too, so they become the next set of users. And that's a really, I think, interesting pipeline for building applications or building apps. It's a totally new greenfield so that all the stuff you're thinking about, it's probably new, which is really cool. And over time, what I think is organizations like ours, people who are playing at the edge, we're doing things that in three years everybody else is going to be doing. So it may be kind of niche for now, but it will be a big deal in three years when everyone else has the same needs that we do.",
+      "zh": "(01:01:05):\n真正有意思的地方在于：如果 Every 内部所有人都在用它，而读 Every 的人跟我们气质相近，他们就会成为下一批用户。我觉得这是一条非常有意思的应用开发路径——做产品、做 App 的路径。这是一片全新的空白地带，所以你在琢磨的那些东西，很可能都是新的，这特别酷。而且我觉得，随着时间推移，像我们这样在前沿摸索的组织，正在做的事情，三年后所有人都会去做。所以现在它可能有点小众，但三年后，当所有人都产生和我们一样的需求时，它就会变成一件大事。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:01:45):\nThat is really cool. What I'm hearing is GPT wrappers are a good idea and are worth building.",
+      "zh": "Lenny Rachitsky (01:01:45):\n这真的很酷。我听下来的意思是：GPT wrapper（套壳应用）是个好主意，值得做。"
+    },
+    {
+      "en": "Dan Shipper (01:01:50):\n100% thank you. GPT wrappers are amazing and they've been much maligned for absolutely no reason and people don't understand how absolutely valuable they are.",
+      "zh": "Dan Shipper (01:01:50):\n百分之百同意，谢谢你。GPT wrapper 非常棒，它们被毫无道理地污名化了太久，大家根本不理解它们到底有多有价值。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:02:03):\nI think there's also just you guys raised a sip seed round. This is a good time to maybe talk about that. Just these products don't have to become some mega-billion dollar hits. You kind of have this portfolio of companies, you have the content business. So I think there's a really interesting approach to how big these need to get to be successful. Maybe just talk about that.",
+      "zh": "Lenny Rachitsky (01:02:03):\n我觉得还有一点，你们刚融了一轮 sip seed（小口种子轮）。也许现在正好可以聊聊这个。这些产品并不一定非得做成几十亿美元的爆款。你手上算是一个公司组合，还有内容业务。所以我觉得，关于\"这些产品要做到多大才算成功\"，你们有一套很有意思的思路。要不就聊聊这个吧。"
+    },
+    {
+      "en": "Dan Shipper (01:02:25):\nYeah. I really want Every to be an institution that teaches people how to live a better, more human life with technology, particularly with AI. And both teaches them how to do it with writing and the content we make and then builds tools for them to do that. But I think fundamental to building an institution is, at least for me, the way I would like to do it is I want internally it to feel like this creative playground where we have the opportunity to take risk and do stuff and do weird stuff that just doesn't make any sense. We can't justify anyone, but we just feel like it would be fun. And so I think I'm always playing with that dynamic tension between institution serious, we want this to be lasting and important and it should just be fun. Let's play around. And I think having that tension is really valuable.",
+      "zh": "Dan Shipper (01:02:25):\n好。我真心希望 Every 成为一个机构，教人们如何借助技术、尤其是 AI，过上更好、更有人味的生活。一方面通过写作和我们做的内容教他们怎么做，另一方面为他们打造实现这件事的工具。但我觉得，建立一个机构的根本——至少对我来说，我想采用的方式是——我希望它内部像一个创意游乐场，我们有机会去冒险，去做一些事，做一些完全说不通、没法向任何人解释理由的怪事，纯粹因为我们觉得那样会很好玩。所以我一直在这两种张力之间来回：一边是\"机构\"的严肃感，我们希望它长久、重要；另一边是它就该好玩，我们就随便折腾吧。我觉得保有这种张力非常有价值。"
+    },
+    {
+      "en": "(01:03:16):\nAnd so I've always been sort of hesitant to raise a lot of money because I think it locks you into having to be that serious thing that's totally going for it. And there's lots of companies that figure out that balance. But just for me personally as a founder, I'm like, I want to keep the optionality alive and I want to keep the kind of playful feeling alive. And I think part of that comes from I know I have the control to do what I want more or less. There's probably also some deeper psychological things going on there, which I'm happy to talk about if you want to get into it. But I think there's also just... That's what I want. And so when we started Every, we raised a very small 700K pre-seed round, and this was at the height of the creator economy.",
+      "zh": "(01:03:16):\n所以我一直不太愿意融很多钱，因为我觉得那会把你锁死在\"必须严肃、必须全力冲刺\"的状态里。有很多公司找到了那个平衡点。但就我个人作为创始人而言，我想保留选择权，想保留那种 playful（好玩、随性）的感觉。我觉得这部分来自于：我知道自己大体上掌握着控制权，可以做我想做的事。这里面大概还有一些更深层的心理因素，如果你想深入聊，我很乐意展开。但我觉得也就是……这就是我想要的。所以我们创办 Every 的时候，只融了一笔很小的 70 万美元 pre-seed，而那正是创作者经济最热的时候。"
+    },
+    {
+      "en": "(01:03:59):\nSo we both started our newsletters. He and I started our newsletters around the same time. It was the hypest, craziest thing. People were throwing money around. It was wild. But we raised 700K because it was like, I want to raise enough for us to be able to experiment, have a little cash cushion, but not so much that it locks us into anything. And we sent an email to all of our investors being like, and you're one of our investors, so you've probably got this email.",
+      "zh": "(01:03:59):\n我们俩差不多同时开始写 newsletter。那是最狂热、最疯狂的时期，大家到处撒钱，简直离谱。但我们只融了 70 万，因为我的想法是：我要融到足够让我们做实验、有一点现金缓冲的钱，但又不能多到把我们锁死在某条路上。然后我们给所有投资人发了一封邮件，大意是——你也是我们的投资人之一，所以你大概收到过这封邮件。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:04:22):\nTiny investor. But I'm in there, I'm in there.",
+      "zh": "Lenny Rachitsky (01:04:22):\n小小的一笔投资。不过我在里面，我确实在里面。"
+    },
+    {
+      "en": "Dan Shipper (01:04:26):\nWe sent an email to everyone being like, this is probably not a venture business, so you should not expect us to raise again. And we even raised on this slightly modified safe that gave everyone the option to convert to equity in three years, even if we didn't raise more money. So we did it in a way that allowed us the option to get really big and do the traditional thing and also the option to do it the way we want to do it. Maybe it's not a huge business, but we love it. That's great. And we did the same thing for this recent round where we raised up to 2 million from Reid Hoffman and starting line VC. And we did it as what I've been calling a sip seed round, which is basically they've committed $2 million, but we can pull it down whenever we want and we just do it on a safe at a set cap.",
+      "zh": "Dan Shipper (01:04:26):\n我们给所有人发邮件说：这大概不是一门适合风险投资规模的生意，所以你们不该指望我们再融下一轮。我们甚至用的是一种略作修改的 SAFE，让所有投资人即便在我们不再融资的情况下，也有权在三年后转成股权。所以我们这样做，既保留了\"做得非常大、走传统路线\"的选项，也保留了\"按我们自己的方式来做\"的选项——也许它不是一门巨大的生意，但我们热爱它，那就很好。最近这一轮我们也是同样的做法：从 Reid Hoffman 和 Starting Line VC 那里拿到了最多 200 万美元。我一直把它叫做 sip seed round（小口种子轮），基本上就是他们承诺了 200 万美元，但我们可以随时按需提取，而且是按一个设定好估值上限的 SAFE 来做。"
+    },
+    {
+      "en": "(01:05:12):\nAnd for me, that's really helpful because it allows me psychologically to take a lot more risk. If we go to zero on the bank account, I can get more money. Great. I don't have to think about it. But what's also really helpful is I'm not, and the rest of the team is not staring at a gigantic number in the bank account being like, cool, we can burn this. Let's burn it. And also for our investors, I think Reid very much wants us to succeed, but I don't think he cares what size of business this is. I think he's more philosophically aligned with the thing that we're trying to do. And if it becomes a huge business, he's psyched for it. And I think that kind of alignment is what I was looking for. I think there's this core creative spirit to the thing that I want to maintain and I really care about having a big impact.",
+      "zh": "(01:05:12):\n对我来说这特别有帮助，因为它让我在心理上敢冒更大的风险。如果银行账户见底了，我可以再拿钱，很好，我不用为此操心。但同样有帮助的是：我和团队其他人不会盯着账上一个巨大的数字想\"太好了，我们可以烧这笔钱，烧吧\"。而且对我们的投资人来说，我觉得 Reid 非常希望我们成功，但我不认为他在意这门生意最终有多大。我觉得他更多是在理念层面认同我们想做的事。如果它变成一门大生意，他会很兴奋。我觉得这种契合正是我在寻找的。我想守住这件事内核里的那股创造精神，同时我也非常在意要产生大的影响力。"
+    },
+    {
+      "en": "(01:06:03):\nBut I think there's a lot of ways to have an impact. And one of them is building a $10 billion business. I think another way is really changing how people see the world, see themselves in the world. And I think that's what stories do. And you don't necessarily... Sometimes you do that by building a gigantic company, but you don't necessarily always have to do that. A lot of the stories that we care about most are from people who maybe they weren't rich at all. And so I really like creating this place where we can make a really good business. And I care a lot about that. But also the core of the soul of it is about changing how people see themselves in the world.",
+      "zh": "(01:06:03):\n但我觉得产生影响力的方式有很多种。一种是做成一家 100 亿美元的公司。另一种，我觉得是真正改变人们看待世界、看待自己在世界中位置的方式。而这正是故事所做的事。你不一定非要……有时候你确实是通过建一家巨型公司来做到这一点，但并不总是非得如此。我们最珍视的很多故事，来自那些也许一点都不富有的人。所以我特别喜欢营造这样一个地方：我们能做出一门相当不错的生意——这一点我很在意——但它的灵魂内核，是改变人们看待自己在世界中位置的方式。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:06:40):\nI love that you've kind of innovated a new middle ground way of fundraising, not bootstrap and not just regular VC. It's a seed. And I love that this two... If I raised 50 million, it'd be like, okay, I get it. Let's not put 50 million in our bank account, but you do have 2 million. It's too much for us. We don't want to see that in our account.",
+      "zh": "Lenny Rachitsky (01:06:40):\n我很欣赏你算是开创了一种新的中间路线的融资方式：既不是纯自筹（bootstrap），也不是常规 VC，而是 seed。我也很喜欢这两……如果我融了 5000 万，我会说\"好吧，我懂，我们别把 5000 万都放在银行账户里\"；但你手上是 200 万，你会说\"这对我们太多了，我们不想在账户里看到这笔钱\"。"
+    },
+    {
+      "en": "Dan Shipper (01:07:01):\nThat's another thing. And we'll see how this ages. I might be back here in two years crying the blues because we didn't raise enough money or whatever. Who knows? But that's the other thing is I do think we can get so much further with very small amounts of money. Like Cora, I think all in to build Cora, we've spent maybe 300K, Maybe. That's crazy because-",
+      "zh": "Dan Shipper (01:07:01):\n这也是另一点。至于这个判断经不经得起时间检验，我们再看。说不定两年后我又回到这儿哭诉，说我们当初钱融得太少之类的。谁知道呢？但另一点是，我确实认为用很少的钱，我们能走得远得多。比如 Cora，我觉得把 Cora 做出来，全部投入大概花了 30 万美元，大概吧。这太夸张了，因为——"
+    },
+    {
+      "en": "Lenny Rachitsky (01:07:24):\nAnd that includes salaries?",
+      "zh": "Lenny Rachitsky (01:07:24):\n这还包含工资？"
+    },
+    {
+      "en": "Dan Shipper (01:07:27):\nIncludes salaries. Yeah.",
+      "zh": "Dan Shipper (01:07:27):\n包含工资。是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:07:27):\nWow.",
+      "zh": "Lenny Rachitsky (01:07:27):\n哇。"
+    },
+    {
+      "en": "Dan Shipper (01:07:28):\nThis product was not even technically possible even if you had billions of dollars three years ago. Not possible because you can't do email summarizing and automatic responses and all that kind of stuff without GPT. So not only was it totally impossible, but now we can get with two engineers, we can get the amount done that would've taken a team of 20 people. And I think that means that we need less money. And I don't think that VC has really caught up to that yet. And I think there are other companies that are doing... There's a term called seed strapping, so there are other companies that are starting to wake up to this too. And I'm curious about how it changes the VC model. For sure for us, we have a specific incubation model, which is a bit different from a VC model. And I think there's some differentiation in the stuff that we can do with founders, which is kind of cool. But yeah, I'm just trying to figure out a shape that works for me and that's different from other people and we'll see how this goes.",
+      "zh": "Dan Shipper (01:07:28):\n三年前，就算你有几十亿美元，这个产品在技术上也根本做不出来。做不出来，因为没有 GPT，你就没法做邮件摘要、自动回复这类事情。所以不仅是当时完全不可能，而且现在我们两个工程师就能完成过去需要 20 人团队才能完成的工作量。我觉得这意味着我们需要更少的钱。而我认为 VC 行业还没真正跟上这一点。我觉得也有别的公司在这么做……有个词叫 seed strapping（种子期自筹），所以其他一些公司也开始意识到这件事了。我很好奇这会怎样改变 VC 的模式。至少对我们来说，我们有一套特定的孵化模式，跟 VC 模式有点不一样。我觉得我们在与创始人合作的方式上有一些差异化，这挺酷的。但总之，我只是在摸索一种适合我自己、也不同于别人的形态，接下来会怎样，我们再看。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:08:41):\nWe'll revisit in a couple years. Seems like it's going great from the outside. I'm going to ask about a couple other things before we wrap up. One is around this consulting arm that you have. I think it's really interesting because like I said, I feel like this could be a billion-dollar business. I feel like every company right now is trying to figure out what the hell's everyone else figured out that we're not doing. I've had so many emails from chief product officers at companies being like, can you introduce me to some chief product officers that have done cool things with AI that we should learn from? So many people and I would just introduce them to each other and it's cool because you guys are basically solving that problem for a lot of companies.",
+      "zh": "Lenny Rachitsky (01:08:41):\n过几年我们再回来看。从外部看，这事进展得挺不错。收尾之前我还想问几件事。一个是你们的咨询业务。我觉得这块特别有意思，因为就像我说的，我感觉这能做成一门十亿美元的生意。我觉得现在每家公司都在琢磨：别人到底搞明白了什么，是我们还没做的？我收到过好多公司首席产品官的邮件，都是问：能不能给我介绍几位在 AI 上做出了漂亮成果的首席产品官，让我们学一学？这样的人太多了，我就把他们互相介绍认识。有意思的是，你们基本上就是在替很多公司解决这个问题。"
+    },
+    {
+      "en": "(01:09:18):\nSo one is just maybe share a bit about what that side of the business for folks. And then two, I feel like I imagine you've seen companies that have done this really well, have adopted AI, things have worked really well, they found really good productivity gains, and then you found companies that don't. What do you find is the difference between those two?",
+      "zh": "(01:09:18):\n所以第一，能不能给大家讲讲这块业务是怎么做的。第二，我想你肯定见过两类公司：一类做得很好，真正用起了 AI，效果不错，拿到了实实在在的效率提升；另一类则没有。你觉得这两类的差别在哪儿？"
+    },
+    {
+      "en": "Dan Shipper (01:09:35):\nI love this question and I have a very specific opinion about this. So one, yeah, the consulting arm, basically we spend all of our time playing around with new models, writing about them and building stuff with them. And we have a big audience. So naturally we've gotten companies over time being like, can you just come and teach us how to do this? And so we started to do that. This is pretty nascent. It's probably been over the last six to nine months, but it's a pretty big business now. It'll probably double this year. Last year we did about a million. Maybe it'll be more this year. We'll see. It depends on a couple... We have a couple of big contracts out, so it might be way more than that.",
+      "zh": "Dan Shipper (01:09:35):\n我很喜欢这个问题，而且我有一个非常明确的看法。先说第一点，咨询这块业务。我们 basically 就是把所有时间都花在折腾新模型上，写文章讲它们，用它们做东西。而我们又有很大的读者群。所以慢慢地就有公司找上门来：你们能不能直接过来教教我们怎么做？于是我们就开始做了。这块还很新，大概是过去六到九个月的事，但现在已经是相当大的一块业务了。今年大概会翻倍。去年我们做了大约一百万美元。今年可能更多，看看吧。这取决于几个……我们手上还有几份大合同在谈，所以可能会远远超过这个数。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:10:13):\nA billion. I predict a billion dollars in a few years.",
+      "zh": "Lenny Rachitsky (01:10:13):\n十亿。我预测几年内就能到十亿美元。"
+    },
+    {
+      "en": "Dan Shipper (01:10:17):\nBut yeah, basically people are like, can you come help us learn how to do this? So what we do is we spend some time going and researching your organization. So we go in and try to understand what are all the different teams doing, what are the repetitive tasks, some of the stuff we were talking about earlier. And then what we will do is first we present a little report, tells you here's everything that we found. Here's not only that, but you have a chatbot where you can chat with all the interviews that we did and you can pull out your own insights. We have a whole dashboard where it shows you, here are the teams that are really into this, here are the teams that are not. Here's how much leverage you might be able to get on different teams based on the interviews and based on the AI analysis.",
+      "zh": "Dan Shipper (01:10:17):\n总之，大家来找我们都是同一句话：你们能不能来帮我们学会怎么用？我们的做法是，先花些时间去研究你的组织。我们会进去摸清各个团队都在做什么、有哪些重复性的工作，就是我们前面聊到的那些。然后我们会先出一份小报告，告诉你：这是我们发现的全部情况。不止如此，我们还给你一个聊天机器人，你可以跟它对话，检索我们做过的所有访谈，自己提炼洞察。我们还有一整套仪表盘，上面显示：哪些团队特别投入，哪些团队不感冒；根据访谈和 AI 分析，各个团队分别可能获得多大的效率杠杆。"
+    },
+    {
+      "en": "(01:10:57):\nIt's pretty cool. And that's an app that I coded over a weekend with Devin a year ago. And then Alex runs part of the consulting has helped upgrade it. Then what we do is we have a training curriculum. So we go in and train each team and we customize it based on the interviews that we do. Because one of the interesting things about AI is it's such a general purpose technology, and I think people who work inside companies, 10% of them are like, I'm super curious about this. 10% are like, I will never touch this. And 80% are like, if you tell me how to do it for my job, I'll do it.",
+      "zh": "(01:10:57):\n挺酷的。而这个应用是我一年前用一个周末、借助 Devin 写出来的。后来负责部分咨询业务的 Alex 帮忙做了升级。接下来我们有一套培训课程。我们会进去给每个团队做培训，并根据访谈结果做定制。因为 AI 有个很有意思的特点：它是一种极其通用的技术。我觉得在公司里工作的人，10% 会说\"我对这个超级好奇\"，10% 会说\"我这辈子都不会碰它\"，剩下 80% 会说\"你要是告诉我在我这份工作里具体怎么用，我就用\"。"
+    },
+    {
+      "en": "(01:11:31):\nAnd so we customize the training to be like, here are the exact prompts you're going to use and here's the exact situations you're going to use them. And that really, I think helps drive the adoption. We spend four weeks with each team, an hour a week, that kind of thing. It seems to be really cool. And then we'll often also after this, go and build automations and do some of the AI operations stuff we were talking about earlier. Companies really like it. I think we work with a lot of big hedge funds and PE firms and big companies, all that kind of stuff. To your-",
+      "zh": "(01:11:31):\n所以我们把培训做成定制化：这就是你要用的具体 prompt，这就是你会用到它的具体场景。我觉得这真的能推动落地。我们跟每个团队待四周，每周一小时，差不多这样。效果看起来很不错。之后我们通常还会接着帮他们搭自动化流程，做一些前面提到的 AI 运营方面的事。公司们很喜欢这套。我们合作的有很多大型对冲基金、PE 机构和大公司，诸如此类。至于你的——"
+    },
+    {
+      "en": "Dan Shipper (01:12:00):\nCompanies, all that kind of stuff. To your second question, which is, \"What separates the good companies from the bad, or the companies that end up adopting this?,\" I think the number one predictor is, \"Does the CEO use ChatGPT?,\" or insert your own chatbot. If the CEO is in it all the time, being like, \"This is the coolest thing,\" everybody else is going to start doing it. If the CEO is like, \"I don't know, this is for someone else,\" no one else is going to be able to lead that charge, and they're either going to have ... Either they're going to be negative on it, and so definitely no one's going to do it, or they're going to have way unrealistic expectations because they have no intuition for what's possible, and they're just going to get really disappointed.",
+      "zh": "Dan Shipper (01:12:00):\n大公司，诸如此类。回到你的第二个问题：\"好公司和差公司的区别是什么，或者说，最终能真正用起来的公司有什么特征？\"我觉得头号预测指标是：\"CEO 自己用不用 ChatGPT？\"（或者换成别的聊天机器人）。如果 CEO 天天泡在里面，觉得\"这玩意儿太酷了\"，其他人自然就会跟着用起来。如果 CEO 的态度是\"我不懂，这是别人的事\"，那就没人能牵头推动这件事。结果要么是他们对 AI 持负面态度，那肯定没人会用；要么是他们的预期完全不切实际，因为他们对什么是可行的毫无直觉，最后只会大失所望。"
+    },
+    {
+      "en": "(01:12:47):\nBut the CEOs that are using it all the time are able to both drive the excitement and set reasonable expectations for what can be achieved, and so those things end up working really well, and the people that do this really well ... So, for example, we work with a hedge fund called Walleye, which I had the founder on my podcast, AI and I, a few weeks ago, their gigantic $10 billion hedge fund. One of the things that they do, which I think they're basically the model for how to do this, first thing you did, which a lot of CEOs are doing is send the, \"We're an AI-first company\" email. Everyone's got the memo.",
+      "zh": "(01:12:47):\n而那些自己一直在用的 CEO，既能带动大家的热情，又能对可达成的目标设定合理预期，所以这类公司最后往往做得很好。做得特别好的那些人……举个例子，我们合作的一家对冲基金叫 Walleye，几周前我还请他们的创始人上了我的播客《AI and I》，是一家规模高达 100 亿美元的对冲基金。他们做的一件事，我觉得基本就是这件事的标准范本：第一步，也是很多 CEO 都在做的，就是发那封\"我们是一家 AI-first 公司\"的邮件。所有人都收到了这份备忘录。"
+    },
+    {
+      "en": "(01:13:20):\nYou just got to really do it, and one of the things he said in his memo, which I love, is, \"I wrote this email with ChatGPT, and you should too.\" So you got to like ...",
+      "zh": "(01:13:20):\n但你得真的去做。他在备忘录里写的一句话我特别喜欢：\"这封邮件是我用 ChatGPT 写的，你们也应该这么干。\"所以你得……"
+    },
+    {
+      "en": "Lenny Rachitsky (01:13:30):\nIn the memo.",
+      "zh": "Lenny Rachitsky (01:13:30):\n写在备忘录里。"
+    },
+    {
+      "en": "Dan Shipper (01:13:30):\nYeah. You got to lead from the front in that way. And then, what he does in, I think what a lot of other really cool companies do is they're doing weekly meetings where people share prompts and share use cases. They do a weekly email to their entire company, being like, \"Okay, here are our usage stats for ChatGPT. Here are the people that came up with a new prompt and contributed to it.\"",
+      "zh": "Dan Shipper (01:13:30):\n对。你得用这种方式身先士卒。然后，他做的另一件事——我觉得很多很酷的公司也在做——是每周开会，让大家分享 prompt、分享使用场景。他们每周给全公司发一封邮件，内容是：\"好，这是我们这周 ChatGPT 的使用数据。这些是想出了新 prompt 并贡献出来的同事。\""
+    },
+    {
+      "en": "(01:14:00):\nCreate this sort of awareness and momentum, because going back to the point I made earlier, about 10% of people are early adopters, those are the people inside of a company that you need to find and highlight because they're going to just go spend all this time figuring out what works, and then all you have to do is translate what they learn into the rest of the organization. And so if you create forums for them to be rewarded, you're going to automatically transfer a lot of their learnings to everybody else, and encourage more of it, and I think that's kind of the secret.",
+      "zh": "(01:14:00):\n这样就营造出一种认知度和势能。回到我前面说的那点：大约 10% 的人是早期采用者，这些人就是你必须在公司内部找出来、并且加以表彰的人，因为他们会自己花大量时间去摸索什么方法有效，而你要做的只是把他们的经验翻译给组织里的其他人。所以只要你搭建起让他们获得认可的场合，他们的经验就会自动传递给所有人，还会激励更多人这么做。我觉得这算是秘诀所在。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:14:32):\nThat is awesome. I love this advice. So just to reflect back, what you just shared, a few kind of tactics you find that you encourage within companies, one is just send this memo, the Toby memo. I don't know if that's the right way to describe it, who I think it was first along these lines just, \"We're AI-first.\" It's going to be part of your performance review.",
+      "zh": "Lenny Rachitsky (01:14:32):\n太棒了，我很喜欢这些建议。我把你刚才分享的复述一下，就是你在公司里推荐的那几个具体做法：第一，发那封备忘录，也就是\"Toby 备忘录\"——我不知道这么叫合不合适，我记得他是最早提出这类主张的人——就是宣布\"我们是 AI-first\"，这会纳入绩效考核。"
+    },
+    {
+      "en": "(01:14:50):\nIt's going to be asking, \"Can you do it in AI before you could talk to anyone else?,\" all these things, and then just note, \"I wrote this using ChatGPT's,\" it's a great idea. This idea of a weekly meeting, so it's like a live or Zoom meeting, where people share, \"Here's the thing I've learned about using AI,\" and then this weekly stats email of, \"Here's how much we're using ChatGPT across the org. Here's some people that did some awesome work.\"",
+      "zh": "(01:14:50):\n会要求\"在找别人商量之前，你能不能先用 AI 试试？\"，诸如此类。然后再加一句\"这封邮件是我用 ChatGPT 写的\"，这主意太好了。第二个是每周例会，线下或者 Zoom 都行，大家分享\"这是我这周关于用 AI 学到的东西\"。第三个是每周的数据邮件：\"这是全公司 ChatGPT 的使用量。这几位同事做出了很棒的东西。\""
+    },
+    {
+      "en": "Dan Shipper (01:15:12):\nYeah.",
+      "zh": "Dan Shipper (01:15:12):\n对。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:15:13):\nAmazing. And I especially love this very simple heuristic of, \"If you're a CEO, uses ChatGPT or Claude, or whatever daily, it's going to work out.\"",
+      "zh": "Lenny Rachitsky (01:15:13):\n太赞了。我尤其喜欢那条特别简单的判断法则：\"如果你是 CEO，每天都在用 ChatGPT 或 Claude 之类的工具，那这事就成得了。\""
+    },
+    {
+      "en": "Dan Shipper (01:15:22):\nYeah.",
+      "zh": "Dan Shipper (01:15:22):\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:15:23):\nThat is super cool. I know it's early, but what kind of impact have you seen from a company, kind of leaning into this and adopting AI widely? Anything you've seen either anecdotally or numbers-wise?",
+      "zh": "Lenny Rachitsky (01:15:23):\n真的很酷。我知道现在还早，但一家公司认真投入、大范围采用 AI 之后，你看到过什么样的效果？无论是零散的观察还是具体的数字，有没有？"
+    },
+    {
+      "en": "Dan Shipper (01:15:34):\nIt's early. It's really hard to say other than ... I think generally, people who do this well now feel like they can do way more work than they used to without having to hire more people, and so they're just going further faster at the same budget. I don't see a lot of people being like, \"Cool. We're going to fire a bunch of people.\"",
+      "zh": "Dan Shipper (01:15:34):\n还早，很难下结论，只能说……总体上，那些做得好的公司现在觉得，不用多招人也能干比以前多得多的活，也就是在同样的预算下走得更快更远。我没怎么见到有人说：\"太好了，我们要裁掉一批人。\""
+    },
+    {
+      "en": "(01:15:58):\nAlso, I don't really want to do consulting work like that. That sucks. But we've never had to say no. Mostly, people are like, \"Cool. I'm just going to go further with the people that I have.\"",
+      "zh": "(01:15:58):\n而且我也不太想做那种咨询项目，太糟心了。不过我们从没遇到过需要拒绝的情况。大多数人的反应都是：\"挺好，我就带着现有这批人走得更远。\""
+    },
+    {
+      "en": "(01:16:08):\nI think also, back to kind of the first point I made about reshoring American jobs, I have seen some companies, not the ones that we worked with, but I have seen some companies of people that I'm friends with, where they're like, \"We have a call center somewhere, but I think I can get the same amount done with two employees in the U.S. that use one of these customer service platforms.\" They're still not totally automatic. I think that Klarna CEO thing, that was bullshit. But, yeah, you can have a couple people in the U.S. that maybe you pay a little bit less to than you would for 100 people somewhere else, and obviously, that's the calculus that everyone has to make for themselves, but I've definitely seen that happen, and yeah, I think that's the get more done with the same amount of people.",
+      "zh": "(01:16:08):\n另外，回到我最开始说的把工作岗位迁回美国那一点。我确实见过一些公司——不是跟我们合作的那些，而是我朋友的公司——他们会说：\"我们在某个地方有个呼叫中心，但我觉得用两个美国员工加上一套这类客服平台，就能干完同样多的活。\"这些平台还没做到完全自动化。Klarna CEO 说的那套东西，我觉得是扯淡。但是，你确实可以在美国雇几个人，付给他们的钱可能比在别的地方雇 100 个人还要少一点。当然，这笔账怎么算，每个人得自己权衡。但我确实见过这样的事发生。所以是的，我认为这就是用同样的人手做更多的事。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:17:03):\nMaybe to close out our conversation, I want to come back to this idea that you referenced, but I want to spend a little more time on this, which is this idea of the allocation economy. If I understand it correctly, we've been in this knowledge economy, where people get paid to do a thing, and your thesis is that we're moving to this allocation economy, where the manager skills become more important, and we're going to be spending more of our time managing. And I think what's amazing about this is it also tells you which skills will matter more in the future, which is something I think a lot of people are thinking about. So maybe just answer that question and share whatever you think is important to share to give people a sense of what you're thinking.",
+      "zh": "Lenny Rachitsky (01:17:03):\n在结束这次对话之前，我想回到你提过的那个概念，多花点时间聊聊，就是\"配置经济\"（allocation economy）。如果我理解得没错，我们一直处在知识经济里，人们靠做具体的事情拿报酬；而你的论点是，我们正在走向配置经济，管理者的技能变得更重要，我们会把更多时间花在管理上。我觉得这个观点妙的地方在于，它还告诉你未来哪些技能更重要——这正是很多人都在思考的问题。所以不妨就回答一下这个问题，把你觉得值得分享的东西都讲讲，让大家了解你是怎么想的。"
+    },
+    {
+      "en": "Dan Shipper (01:17:38):\nYeah. So this is based on our article I wrote two, two and a half years ago. So this is back before agents were even thought of as viable. And I was really trying to think about, \"How do I express what ... In my experience, using this every day, what skills are useful for me?,\" because I think that'll be the case for a lot of other people, and I think that's kind of the best method, I think, to do these sorts of predictions, is you have to be doing it all the time yourself, and then that informs your opinion about this stuff.",
+      "zh": "Dan Shipper (01:17:38):\n好。这来自我两年、两年半前写的一篇文章。那时候人们甚至还没觉得 Agent 是可行的。我当时 really 想搞清楚的是：\"我该怎么表达……在我每天使用它的经验里，哪些技能对我有用？\"因为我觉得这对很多其他人也会成立。而且我认为，做这类预测最好的方法就是你自己得一直在做这件事，然后由此形成你对这些东西的判断。"
+    },
+    {
+      "en": "(01:18:14):\nSo what I noticed using, at the time, like GPT-3 or maybe GPT-4, was that I was spending a lot of time, for example, thinking about, \"How do I communicate the problem? How do I gather the right information for the problem? How do I put it in the right way so that the model that I'm working with gets it? How do I pick which model to give it to you, and how do I maybe divide up the task to be like, 'Okay, this model does this, this model does this,' based on what I know to be like, 'What's good and what's bad?'? How do I give them feedback?\"",
+      "zh": "(01:18:14):\n当时我用的是 GPT-3，也可能是 GPT-4。我注意到自己花了大量时间在思考这些问题：\"我怎么把问题讲清楚？我怎么为这个问题收集到对的信息？我怎么组织表述，让我用的那个模型能理解？我该挑哪个模型来做这件事？我要不要根据自己对'什么做得好、什么做得差'的了解，把任务拆开——好，这个模型做这部分，那个模型做那部分？我怎么给它们反馈？\""
+    },
+    {
+      "en": "(01:18:50):\n\"How do I have a vision for what I want and a set of criteria for whether it's good?\" All that stuff is exactly how I found myself using these tools, and I was like, \"Oh, that's just managing.\" And once that clicks for you, I think you'll start to see a lot of other things. So a really good example is there's a big complaint that it's like, \"Well, how can I have AI do this? I can't trust that they're going to do it well, so I just do it myself.\"",
+      "zh": "(01:18:50):\n\"我怎么对自己想要的东西有一个愿景，又怎么定出一套判断好坏的标准？\"这些正是我发现自己在使用这些工具时做的事。然后我就意识到：\"哦，这不就是管理嘛。\"一旦你想通了这一点，我觉得你会开始看到很多别的东西。一个特别典型的例子是，很多人抱怨：\"我怎么可能让 AI 干这个？我不相信它能做好，所以还是我自己来吧。\""
+    },
+    {
+      "en": "(01:19:22):\nAnd I'm just like, \"Yeah, that's exactly what Every first-time manager says.\" You always have this problem, where you're like, \"Okay. Well, if I delegate it, it's not done in the way that I want it to be done. If I do it myself, I get no leverage.\" And so that's how a manager has to learn how to be a manager is like, \"When do I lean in and maybe micromanage a little bit, and when can I delegate, and how can I trust it, and how do I divide up the task and all that kind of stuff?\"",
+      "zh": "(01:19:22):\n我就会说：\"对啊，每一个第一次当 manager 的人都是这么说的。\"你总会遇到这个问题：\"好吧，如果我把它交出去，做出来的就不是我想要的样子；如果我自己做，我又完全没有杠杆。\"所以一个管理者要学会当管理者，就是要搞清楚：\"什么时候我该亲自介入、甚至稍微管细一点，什么时候可以放手交出去，怎么才能信任对方，怎么拆分任务，诸如此类。\""
+    },
+    {
+      "en": "(01:19:45):\nAnd so I think there's a lot of overlap in those skills. And those skills are not broadly distributed right now, but they will be in the future because it will be so much cheaper to be a manager.",
+      "zh": "(01:19:45):\n所以我觉得这两类技能有大量重叠。这些技能目前分布得并不广，但未来会普及，因为当一名管理者的成本会低得多。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:19:57):\nAnd specifically, I was looking at the article you wrote, the skills that you highlight will be more valuable is evaluating talent, vision, taste, and to your point, when to get into the details, when it makes sense to dive in.",
+      "zh": "Lenny Rachitsky (01:19:57):\n具体来说，我看了你写的那篇文章，你强调未来会更值钱的技能是：评估人才、愿景、品味，还有你说的那点——什么时候该深入细节，什么时候值得亲自下场。"
+    },
+    {
+      "en": "Dan Shipper (01:20:11):\nYeah.",
+      "zh": "Dan Shipper (01:20:11):\n对。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:20:12):\nAwesome. And then, there's also kind of a connected point you made that you referenced, which is that generalists will become more and more valuable in the future. You mentioned that everyone at Every is a generalist.",
+      "zh": "Lenny Rachitsky (01:20:12):\n太棒了。另外你还提到一个相关的观点，就是通才在未来会越来越值钱。你说 Every 的每个人都是通才。"
+    },
+    {
+      "en": "Dan Shipper (01:20:20):\nYeah.",
+      "zh": "Dan Shipper (01:20:20):\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:20:21):\nShare a little bit about that.",
+      "zh": "Lenny Rachitsky (01:20:21):\n展开讲讲吧。"
+    },
+    {
+      "en": "Dan Shipper (01:20:22):\nYeah. I find ... I mean, maybe it's because I'm a generalist, so you should take this with a grain of salt.",
+      "zh": "Dan Shipper (01:20:22):\n好。我发现……我是说，可能因为我自己就是个通才，所以这话你得打个折扣听。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:20:27):\nSame, same.",
+      "zh": "Lenny Rachitsky (01:20:27):\n一样，一样。"
+    },
+    {
+      "en": "Dan Shipper (01:20:28):\nBut I think that's one of the things that has made AI so awesome for me, is I love to dabble in different things. So it's like in one day, I can be coding an app, and making a video, and making images, and writing, and all that kind of stuff, and ChatGPT is right there with me. And I think basically what has happened, as civilization has progressed from Ancient Greece to now, is what we've discovered is the more that we specialize, the better we can coordinate across many different people. And so it's like the Adam Smith, like there's a pin factory and someone's making a pin or whatever his thing is, is specialization against our trade. And there have been a lot of really good impacts of that.",
+      "zh": "Dan Shipper (01:20:28):\n但我觉得这正是 AI 对我来说如此美妙的原因之一：我喜欢什么都涉猎一点。所以在一天之内，我可以写代码做一个 app、剪一个视频、生成图片、写文章，各种事情，而 ChatGPT 全程都在旁边陪着我。我觉得基本上，从古希腊一路发展到今天，文明进程让我们发现的一件事是：分工越专业化，我们就越能在大量不同的人之间实现协作。就像亚当·斯密讲的那个别针工厂，有人专门做别针的某一道工序之类的——专业化带来了交换与分工。这确实产生了很多非常好的影响。"
+    },
+    {
+      "en": "(01:21:18):\nOne of my favorite examples of this is back to Ancient Greece, Ancient Athens. Athens was a civilization of generalists, at least for citizens. They have a bad history with women and people who are slaves, but let's just put that to the side for a second. If you're a citizen, generalist. You could be expected to be a fighter, a judge, a juror, maybe a general.",
+      "zh": "(01:21:18):\n我最喜欢举的例子还是回到古希腊、回到古雅典。雅典是一个通才的文明，至少对公民而言是这样。他们在对待女性和奴隶方面有一段糟糕的历史，但我们先把这个放一边。如果你是公民，你就是通才。你可能被要求去当战士、当法官、当陪审员，甚至当将军。"
+    },
+    {
+      "en": "(01:21:46):\nYou could expect it to have many different roles inside of your society in your lifetime. That changed though, because Athens became an empire. And as it became an empire, if you're going to send a general off to go and invade Sicily or whatever, you want that person to be pretty skilled. And so it started to break the general kind of thing into people start to have specific roles, and they coordinate with each other and all that kind of stuff, and I think that pattern has actually been really good for developing civilization, but it's also, in a lot of ways, it is not as fun. It's actually really cool to be a well-rounded person. And I think the interesting thing about AI is that it's a little bit like, you can think of it like having 10,000 PhDs in your pocket.",
+      "zh": "(01:21:46):\n在你的一生中，你可能在社会里扮演许多不同的角色。但后来这变了，因为雅典变成了一个帝国。而当它成为帝国之后，如果你要派一位将军去远征西西里之类的地方，你会希望这个人相当专业。于是那种\"人人都是通才\"的模式开始瓦解，人们开始有了专门的职能，彼此协作，诸如此类。我觉得这个模式对文明的发展其实非常有益，但从很多方面来说，它也没那么有趣。做一个全面发展的人其实特别酷。而 AI 有意思的地方在于，你可以把它想象成口袋里装着一万个博士。"
+    },
+    {
+      "en": "(01:22:36):\nIt knows so much about every little branch of human knowledge and every art form and every way of making things or building things, and you just have access to that, so it's doing a lot of the ... It's good for doing a lot of the specialized tasks that you might've had to spend 10 years getting good at learning about this particular species of cicada, so you know exactly how they reproduce. But now, you've got this thing in your pocket that can tell you all about that in any given context at any given time, and so you're empowered to jump a lot more between all those different domains of skill, and you can get more done as, for example, like a founder, where I think we can stay at 15 people much longer than we would be able to. So the people inside of Every can stay generalists for much longer, and I think that that may sort of ripple out into the rest of the economy, where instead of gigantic, massive corporations, where each person is doing one little button turning, you have many more smaller organizations with more generalists, and I think that would actually be a really good thing.",
+      "zh": "(01:22:36):\n它对人类知识的每一个细小分支、每一种艺术形式、每一种制作或建造的方法都了如指掌，而你随时都能调用这些。所以它替你承担了大量专业化的工作——那些原本你可能要花十年才能精通的事，比如研究某一种蝉，弄清楚它们究竟怎么繁殖。但现在，你口袋里有这么个东西，能在任何情境、任何时刻把这些讲给你听。于是你就有能力在各种不同的技能领域之间频繁跳转，也能做成更多事。比如作为创始人，我觉得我们可以把团队规模维持在 15 人的时间，会比原来长得多。Every 内部的人也因此能在更长的时间里保持通才身份。我认为这种效应可能会扩散到整个经济体：不再是那种庞大的巨型企业、每个人只负责拧一个小按钮，而是出现更多规模更小、通才更多的组织。我觉得那其实会是件很好的事。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:23:44):\nThis reminds me, I was talking to my personal trainer that I'm trying out for a little bit, and she said that she's a very big vision, kind of high-level person, and not good at executing, like we're staying organized, and ChatGPT is such a godsend for her, because she's just like, \"Here's what I want to do roughly. Just help me get it done.\"",
+      "zh": "Lenny Rachitsky (01:23:44):\n这让我想起一件事。我最近在试用一位私人教练，跟她聊天时她说，自己是那种很有愿景、偏宏观的人，不擅长执行，比如把事情安排得井井有条。ChatGPT 对她来说简直是天赐之物，因为她只要说：\"我大概想做这些，你帮我把它们落地就行。\""
+    },
+    {
+      "en": "Dan Shipper (01:24:01):\nThat's great. I love that.",
+      "zh": "Dan Shipper (01:24:01):\n太好了，我很喜欢这个例子。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:24:03):\nAnd so, yeah. And it really made me think about just how much value all this stuff is going to unlock. This was amazing. It was everything I wanted it to be. But with that, we reached our very exciting lightning round. Dan, are you ready?",
+      "zh": "Lenny Rachitsky (01:24:03):\n是啊。这真的让我开始思考，这一切将会释放出多大的价值。这次聊得太棒了，完全是我期待的样子。那么接下来，就进入我们激动人心的快问快答环节。Dan，准备好了吗？"
+    },
+    {
+      "en": "Dan Shipper (01:24:14):\nI'm ready.",
+      "zh": "Dan Shipper (01:24:14):\n准备好了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:24:15):\nHere we go. What are two or three books that you find yourself recommending most to other people?",
+      "zh": "Lenny Rachitsky (01:24:15):\n好，开始。有哪两三本书是你最常推荐给别人的？"
+    },
+    {
+      "en": "Dan Shipper (01:24:21):\nWell, I already recommended one, which is War and Peace. Definitely got to read that. If you want a like Tolstoy primer, I would read The Death of Ivan Ilyich. Another good one is A Swim in a Pond in the Rain, which is by George Saunders, and that's a collection of Russian short stories that is also about writing. And in particular, I really like the Russians because a lot of the Russian novelists are dealing with the effects of technology on the traditional Russian way of life, and they're very kind of in this really interesting middle ground between a sort of romantic outlook on the world and a more rationalist like, \" We're progressing, we're making progress.\"",
+      "zh": "Dan Shipper (01:24:21):\n嗯，我已经推荐过一本了，就是《战争与和平》。那本一定要读。如果你想先入门托尔斯泰，我会推荐《伊凡·伊里奇之死》。另一本好书是乔治·桑德斯的《雨中池塘游泳》，那是一本俄国短篇小说集，同时也是在讲写作。我特别喜欢俄国作家，因为很多俄国小说家都在处理技术对传统俄式生活方式的冲击，他们处在一种非常有意思的中间地带：一边是对世界的浪漫主义看法，一边是更理性主义的\"我们在进步，我们在往前走\"。"
+    },
+    {
+      "en": "(01:25:02):\nAnd that's one of the things you'll find in Anna Karenina, oh, and ... God, what's the guy's ... Levin is out in the fields with the peasants, doing the scythe thing. That's Tolstoy kind of thinking about, \"Oh, what would it be like, instead of being a nobleman who's trying to make farms way more efficient, I was just like with my scythe, that was really happy?\" Anyway, so they're dealing with a lot of similar stuff to, I think AI.",
+      "zh": "(01:25:02):\n这也是你在《安娜·卡列尼娜》里能看到的东西之一。哦，还有……天哪，那个人叫什么来着……列文跑到田里跟农民一起挥镰刀割草。那就是托尔斯泰在想：\"如果我不是一个想方设法把农场效率提上去的贵族，而是就拿着我的镰刀干活，那会不会真的很快乐？\"总之，他们处理的很多问题，我觉得跟 AI 很像。"
+    },
+    {
+      "en": "(01:25:27):\nThe Master and His Emissary is another really good one, and that's about basically how the different hemispheres of the brain view reality. It's really, really good, and I think it relates to a lot of AI stuff too. Yeah, I think those are my three or four. Yeah.",
+      "zh": "(01:25:27):\n《主人与他的使者》（The Master and His Emissary）也是一本非常好的书，讲的 basically 是大脑左右半球如何看待现实。真的非常非常好，我觉得它跟很多 AI 的话题也有关联。对，我想这就是我的三四本推荐了。嗯。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:25:44):\nExcellent list. I think nobody's mentioned any of these, so that's always a good sign. Do you have a favorite recent movie or TV show you've really enjoyed?",
+      "zh": "Lenny Rachitsky (01:25:44):\n很棒的清单。我记得还没人提过这里面的任何一本，这通常是个好兆头。有没有你最近特别喜欢、看得很享受的电影或剧集？"
+    },
+    {
+      "en": "Dan Shipper (01:25:53):\nYes. I really love Deadwood. Have you seen it?",
+      "zh": "Dan Shipper (01:25:53):\n有。我特别喜欢《朽木》（Deadwood）。你看过吗？"
+    },
+    {
+      "en": "Lenny Rachitsky (01:25:58):\nI absolutely love it. I remember when they stopped it for some reason. I think he had to go do something else at HBO. It was so sad.",
+      "zh": "Lenny Rachitsky (01:25:58):\n我太喜欢了。我记得当年不知为什么就停播了。好像是主创得去 HBO 做别的项目。太让人难过了。"
+    },
+    {
+      "en": "Dan Shipper (01:25:59):\nYeah.",
+      "zh": "Dan Shipper (01:25:59):\n是啊。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:26:06):\nIt's amazing, yeah.",
+      "zh": "Lenny Rachitsky (01:26:06):\n那部剧太神了，真的。"
+    },
+    {
+      "en": "Dan Shipper (01:26:06):\nYeah.",
+      "zh": "Dan Shipper (01:26:06):\n嗯。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:26:07):\nYeah.",
+      "zh": "Lenny Rachitsky (01:26:07):\n是啊。"
+    },
+    {
+      "en": "Dan Shipper (01:26:07):\nDavid Milch is incredible, national treasure, incredible writer. But what I really love about it, and I only recently watched it, is he talks about Deadwood being about how order forms out of chaos. So it's this like frontier town, people are going to it, and there's no law, there's no rules. And by season three, there's a mayor, and all the industry has come in, and it's like a real proper town, and I just love that. And I think there's a lot of parallels from the Western frontier to technology frontiers, and so I think that show is a really interesting study in that kind of dynamic.",
+      "zh": "Dan Shipper (01:26:07):\n大卫·米尔奇（David Milch）太厉害了，国宝级人物，了不起的编剧。但我真正喜欢它的地方——我也是最近才看的——是他说过，《朽木》讲的是秩序如何从混沌中生成。那是一个边疆小镇，人们不断涌进来，没有法律，没有规矩。到了第三季，有了镇长，各行各业都进来了，变成了一个像模像样的正经镇子，我特别爱这一点。而且我觉得西部边疆和技术前沿之间有很多相似之处，所以这部剧是对那种动态过程的一次非常有意思的研究。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:26:50):\nI love how everything connects to how tech works and how AI came to be. I love this.",
+      "zh": "Lenny Rachitsky (01:26:50):\n我喜欢你什么都能跟技术怎么运作、AI 怎么诞生联系起来。太喜欢这段了。"
+    },
+    {
+      "en": "Dan Shipper (01:26:57):\nThank you.",
+      "zh": "Dan Shipper (01:26:57):\n谢谢。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:26:58):\nDo you have a favorite product you've recently discovered that you really love?",
+      "zh": "Lenny Rachitsky (01:26:58):\n有没有你最近发现、特别喜欢的产品？"
+    },
+    {
+      "en": "Dan Shipper (01:27:00):\nI don't have a good answer for that because I just spent a lot of time using our internal products, but my stock answer is Granola. So I do really love Granola. My one gripe with them, and I hope they listen to this podcast, is I really want to export all my notes. I want an API, but other than that, I think it's a fantastic product.",
+      "zh": "Dan Shipper (01:27:00):\n这个问题我答不太好，因为我大部分时间都在用我们自己内部的产品。不过我的标准答案是 Granola。我是真的很喜欢 Granola。我对他们唯一的不满——希望他们能听到这期播客——是我特别想把我所有的笔记导出来。我想要一个 API。除此之外，我觉得这是个非常棒的产品。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:27:18):\nThat is definitely the most mentioned product in this segment for the past couple months, so good job, Granola. I can't help but mention, you get a year free of Granola if you become an annual subscriber of my newsletter. Well, what a freaking deal. And not just you, but your whole company gets free Granola for a year. What a deal.",
+      "zh": "Lenny Rachitsky (01:27:18):\n这绝对是过去几个月这个环节里被提到最多的产品，干得漂亮，Granola。我忍不住要提一句：只要你成为我 newsletter 的年度订阅用户，就能免费用一年 Granola。哇，这也太划算了。而且不只是你，你整个公司都能免费用一年 Granola。真是笔好买卖。"
+    },
+    {
+      "en": "Dan Shipper (01:27:34):\nThis is not a paid promotion by me. That's just how I feel. So I'm glad it's part of the bundle.",
+      "zh": "Dan Shipper (01:27:34):\n我这可不是收了钱的推广。我就是真心这么觉得。所以我很高兴它在这个套餐里。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:27:41):\nYeah, incredible. Okay. Do you have a favorite life motto that you often come back to find useful in work or in life?",
+      "zh": "Lenny Rachitsky (01:27:41):\n是啊，太棒了。好，你有没有一句常用的人生格言，在工作或生活里经常拿出来觉得很有用？"
+    },
+    {
+      "en": "Dan Shipper (01:27:47):\nSo basically, I use ChatGPT all the time, and it has memory. So I was like, \"I'm going on Lenny's podcast. What would my life motto be?,\" and it said, \"Your life motto is witness deeply, build bravely. You prize slow, attentive seeing, whether it's reading Tolstoy, tracking meditation themes, or X-raying a David Milch paragraph.\" So it's hitting all the stuff I just mentioned, which is really funny.",
+      "zh": "Dan Shipper (01:27:47):\n是这样，我一直在用 ChatGPT，它有记忆功能。所以我就问它：\"我要上 Lenny 的播客了，我的人生格言会是什么？\"它说：\"你的人生格言是：深刻地见证，勇敢地建造。你珍视缓慢而专注的观看，无论是读托尔斯泰、追踪冥想中的主题，还是像 X 光一样剖析大卫·米尔奇的一段文字。\"它把我刚才提到的东西全串起来了，特别好笑。"
+    },
+    {
+      "en": "(01:28:10):\nAnd then, Build bravely, you turn those insights into concrete things, like Every in Quora and longform essays and all that kind of stuff. So I think there's something about that. Actually, this reminds me, this actually reminds me of the actual motto, which is ... And I didn't come up with this. I think it's like Pliny the Younger said, \"Do things worth writing about, and write things worth reading.\" Seems like a pretty good summation.",
+      "zh": "(01:28:10):\n然后是\"勇敢地建造\"：你把这些洞察变成具体的东西，比如 Every、Quora、长篇文章之类的。我觉得这里面确实有点东西。其实这让我想起了那句真正的格言，也就是……这句不是我想出来的。我记得是小普林尼说的：\"做值得写的事，写值得读的东西。\"感觉是个挺不错的总结。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:28:31):\nDo things worth writing about and read things worth reading.",
+      "zh": "Lenny Rachitsky (01:28:31):\n做值得写的事，读值得读的东西。"
+    },
+    {
+      "en": "Dan Shipper (01:28:34):\nWrite things worth reading.",
+      "zh": "Dan Shipper (01:28:34):\n是写值得读的东西。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:28:36):\nWrite things worth reading. That should be the motto of both of our newsletters.",
+      "zh": "Lenny Rachitsky (01:28:36):\n写值得读的东西。这应该成为我们俩 newsletter 共同的座右铭。"
+    },
+    {
+      "en": "Dan Shipper (01:28:41):\nYeah.",
+      "zh": "Dan Shipper (01:28:41):\n是啊。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:28:41):\nThat is really good. Okay. And by the way, I love that you asked ChatGPT, \"What's my life motto?\"",
+      "zh": "Lenny Rachitsky (01:28:41):\n真的很好。好，顺便说一句，我很喜欢你直接问 ChatGPT\"我的人生格言是什么\"这件事。"
+    },
+    {
+      "en": "Dan Shipper (01:28:48):\nAnd wait, this is interesting. So it didn't give me the answer, but inspired the answer.",
+      "zh": "Dan Shipper (01:28:48):\n等等，这点很有意思。它并没有给我答案，而是启发了那个答案。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:28:51):\nYeah.",
+      "zh": "Lenny Rachitsky (01:28:51):\n是啊。"
+    },
+    {
+      "en": "Dan Shipper (01:28:52):\nAnd I think that's actually exactly how I use it.",
+      "zh": "Dan Shipper (01:28:52):\n我觉得这恰恰就是我使用它的方式。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:28:55):\n[inaudible 01:28:55] Wow. It's an extension of our brains already.",
+      "zh": "Lenny Rachitsky (01:28:55):\n[听不清 01:28:55] 哇。它已经是我们大脑的延伸了。"
+    },
+    {
+      "en": "Dan Shipper (01:28:57):\nYeah.",
+      "zh": "Dan Shipper (01:28:57):\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:28:57):\nLast question. I was reading somewhere, where you wrote that you stopped writing at one point. You were just like, \"I need to do other things, I need to build this company,\" and then you realize, \"I need to get back to writing,\" because things started going sideways. And I feel like this is such an interesting corollary to a lot of the stuff you talked about, of just things that make you happy, stay close to enjoy. Just share what happened there, because I didn't know that.",
+      "zh": "Lenny Rachitsky (01:28:57):\n最后一个问题。我在某个地方读到你写过，你有一段时间停止了写作。你当时想的是\"我得去做别的事，我得把这家公司做起来\"，然后你意识到\"我得回去写作\"，因为事情开始出问题了。我觉得这跟你前面聊的很多东西形成了一个特别有意思的呼应——那些让你快乐的事，要一直贴近你享受的东西。讲讲当时发生了什么吧，因为我之前不知道这段。"
+    },
+    {
+      "en": "Dan Shipper (01:29:23):\nThis is definitely not a lightning round thing, so I'll expound, but I'll try to do it as quickly as possible.",
+      "zh": "Dan Shipper (01:29:23):\n这肯定不是快问快答能答完的，所以我展开讲讲，但尽量说快点。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:29:29):\nPerfect.",
+      "zh": "Lenny Rachitsky (01:29:29):\n太好了。"
+    },
+    {
+      "en": "Dan Shipper (01:29:30):\nI think generally, when you're building a company, even if you do it the way that I do it or did it, which is you don't raise a lot of money and you try to stay in control, there's a big temptation to try to run the company in the way you think you should. And I have this weird thing where I'm like, \"I really love writing, but I also really love business,\" and there were not a lot of models for me of people who had successful businesses that were also writers. It turns out there are, but I didn't know about that for a while. And so early on at Every, it was growing really well, because I was writing a lot, and Nathan was writing a lot. And when I stopped writing, the business didn't work as well because media businesses don't follow the same pattern as tech startups, because if you're a media business and you are a founder who then hires people to make the product, which is right, if you have product market fit before, you lose it, and maybe you hire people that are good writers, but that's hard. It's total opposite pattern for startups. So you build the first version of the product, and then you hire people to build the rest of it, and so that's what I did. And I also really struggled with, \"Okay, what are the implications for that and for my career,\" and I think it was hard for me to admit, like I actually want to write because I just didn't have any examples of someone being the kind of writer that I wanted to be. And what's really interesting is three years into the business ... The business has been pretty flat.",
+      "zh": "Dan Shipper (01:29:30):\n我觉得一般来说，当你在做一家公司时，即便是像我这样、或者说曾经那样做——不融很多钱，尽量保持控制权——你也会面临一个很大的诱惑：按你以为\"应该\"的方式去经营公司。我有个很别扭的地方：我一方面真的很爱写作，另一方面也真的很爱做生意，而我身边几乎找不到既把生意做成功、又是作家的样板。后来发现其实是有的，只是我有段时间不知道。所以在 Every 早期，业务增长得很好，因为我写得多，Nathan 也写得多。而当我停止写作后，生意就没那么顺了，因为媒体业务的规律和科技创业公司不一样。如果你做的是媒体业务，而你作为创始人却雇人来做产品——这就好比，你原本有 product market fit，然后你把它弄丢了；也许你能雇到好的写作者，但那很难。这跟创业公司的模式完全相反：创业公司是你做出产品的第一个版本，然后雇人把剩下的部分做出来。我当时就是那么干的。我也非常纠结：\"好吧，这对公司、对我的职业生涯意味着什么？\"我觉得我很难承认自己其实就是想写作，因为我找不到任何一个我想成为的那种写作者的例子。而特别有意思的是，在公司做到第三年的时候……业务一直相当平淡。"
+    },
+    {
+      "en": "(01:30:57):\nI was pretty miserable because I was not doing the thing that I really wanted to do, and I asked ChatGPT, I was like, \"Are there any examples of writers that have built businesses?\" And it was like, \"Yeah, Joel Spolsky, who built Trello and Stack Overflow. There's Jason Fried who I've known for a long time, and I've always looked up to, but I forgot about in this context. There is Sam Harris who's got a great podcast, and he's got a gigantic meditation app. There is Bill Simmons, who's incredible podcaster and also built The Ringer, sold to Spotify for a couple hundred million bucks.",
+      "zh": "(01:30:57):\n我那阵子挺痛苦的，因为我没在做自己真正想做的事。于是我问 ChatGPT：\"有没有作家把生意做起来的例子？\"它说：\"有啊，Joel Spolsky，他做了 Trello 和 Stack Overflow。还有 Jason Fried，我认识他很久了，一直很敬仰他，但在这个语境下把他给忘了。还有 Sam Harris，他有一档很棒的播客，还有一个体量巨大的冥想 App。还有 Bill Simmons，他是了不起的播客主播，还创办了 The Ringer，最后以几亿美元卖给了 Spotify。\""
+    },
+    {
+      "en": "(01:31:32):\nThere's a lot of these people, and there are patterns that they use to build companies that are pretty well-understood. They're just not typical Silicon Valley patterns. And so I was like, \"Cool. I just want to be a writer. I think it'll be really fun.\"",
+      "zh": "(01:31:32):\n这样的人有很多，他们建立公司时用的套路也有规律可循，而且这些规律已经被研究得相当透彻了。只不过，它们不是典型的硅谷套路。所以我当时就想：\"太好了。我就想当个作家。我觉得这会很有意思。\""
+    },
+    {
+      "en": "(01:31:48):\nAnd so I sort of flipped. I still have the builder, entrepreneur, founder part of my identity, but I sort of flipped it to be like writing is at the center, and I'm unapologetic about it, and that's actually good for the business. It's good for me and it's good for the business. And the more I've leaned into that, doing the thing that ... If you told anyone that you're starting a business, where it's like, \"Well, we're going to be a newsletter, and we're going to incubate all these apps, and we're going to do consulting and whatever,\" they would be like, \"You're nuts.\"",
+      "zh": "(01:31:48):\n于是我算是把重心调了个个儿。我身上依然有建设者、创业者、创始人那部分身份认同，但我把它翻转过来，让写作成为核心，而且我对此毫不掩饰——这其实对生意有好处。对我好，对生意也好。而我越是往这个方向靠，去做那件……如果你跟别人说你要创业，然后说：\"嗯，我们要做一份 newsletter，还要孵化一堆应用，还要做咨询，等等等等。\"他们肯定会说：\"你疯了吧。\""
+    },
+    {
+      "en": "(01:32:14):\n\"Everyone wants to do that. Of course, Every founder wants to do that, but you have to focus. You can't write, whatever.\" But every time I've kind of just leaned into something that feels like the most, the ultimate luxury of my hidden secret desire, it's actually worked a lot better, and I think you end up ... What it really is, is there's a huge tax to doing something every day that you don't quite like that much, or you're not quite a fit for, and by sort of giving into those secret desires, you end up finding a shape for the work that you do and the business that you build that is good for you, and that's always going to be a somewhat unique shape from other businesses that have been built.",
+      "zh": "(01:32:14):\n\"谁都想这么干。每个创始人都想这么干，但你必须聚焦。你不能又写东西又干别的。\"可每一次我顺着自己内心那个最隐秘的渴望走——那种堪称终极奢侈的事——结果反而好得多。我觉得说到底……真正的道理在于：每天去做一件你并不那么喜欢、或者并不那么适合你的事，代价是极其高昂的。而当你顺从那些隐秘的渴望，你最终会为自己的工作和所创办的生意找到一种形态，一种对你而言合适的形态。而这种形态，注定会和别人做出来的生意有所不同。"
+    },
+    {
+      "en": "(01:32:54):\nIt's always going to rhyme with other things, but I think finding that unique shape, instead of just kind of cargo culting, like what you think a company should look like is definitely a much better way to be successful, and it's also a much better way to live.",
+      "zh": "(01:32:54):\n它当然会和别的东西有相似之处，但我觉得，找到那个属于自己的独特形态，而不是照搬你想象中\"一家公司应该长什么样\"去搞货物崇拜式的模仿，绝对是更容易成功的路径，同时也是更好的活法。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:33:08):\nI think this is going to hit hard with a lot of people who are listening, who are maybe founders or want to be founders, and this resonates with a lot of people that have been on this podcast sharing similar lessons. Dan, this was incredible. Two final questions. Where can folks check out Every, find you online, and how can listeners be useful to you?",
+      "zh": "Lenny Rachitsky (01:33:08):\n我觉得这段话会狠狠击中很多正在收听的人——那些已经是创始人、或者想成为创始人的人。这也和很多来过节目的嘉宾分享的感悟相呼应。Dan，这次聊得太棒了。最后两个问题：大家可以在哪里了解 Every、在网上找到你？听众又能怎么帮到你？"
+    },
+    {
+      "en": "Dan Shipper (01:33:24):\nSo you can find us at every.to. I'm also on Twitter at @danshipper. You can go there to check out our products, our newsletter, if you want to stay on top of AI, all that kind of stuff. I also have a podcast. It's called AI and I.",
+      "zh": "Dan Shipper (01:33:24):\n你可以在 every.to 找到我们。我的 Twitter 是 @danshipper。你可以去那儿看看我们的产品、我们的 newsletter——如果你想紧跟 AI 的最新进展，这些都在这儿。我还有一档播客，叫 AI and I。"
+    },
+    {
+      "en": "(01:33:41):\nYou can find it on YouTube and on Spotify. And how can people be useful? Honestly, I think that the most useful thing for someone like me, based on what I want to do, is I want people to find interesting, cool ways to use AI that actually helps make their lives better. So just go do that, and tell me about it, and I think that'll be great, and so-",
+      "zh": "(01:33:41):\n在 YouTube 和 Spotify 上都能找到。至于大家能怎么帮到我？说实话，对我这样的人来说，基于我想做的事，最有帮助的就是：希望大家能找到有意思、够酷的 AI 用法，真正让自己的生活变得更好。所以就去做这件事，然后告诉我，我觉得那就太棒了，所以——"
+    },
+    {
+      "en": "Lenny Rachitsky (01:34:01):\nWhat's the best way to tell you? Is it comments on your YouTube show? Is it emailing you, DM you?",
+      "zh": "Lenny Rachitsky (01:34:01):\n告诉你最好的方式是什么？在你 YouTube 节目下留言？给你发邮件，还是私信？"
+    },
+    {
+      "en": "Dan Shipper (01:34:05):\nI would say tweet me.",
+      "zh": "Dan Shipper (01:34:05):\n我会说，发推 @ 我。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:34:08):\nYeah.",
+      "zh": "Lenny Rachitsky (01:34:08):\n好。"
+    },
+    {
+      "en": "Dan Shipper (01:34:09):\nIf you subscribe to Every, you can also reply to those emails, and they eventually get forwarded to me. So tweet me. Reply to Every. And if you want to comment on YouTube, great. I'm not in the YouTube comments as much as I should be, though.",
+      "zh": "Dan Shipper (01:34:09):\n如果你订阅了 Every，也可以直接回复那些邮件，它们最终都会转到我这儿。所以，发推找我，回复 Every 的邮件。想在 YouTube 上留言也行，不过我在 YouTube 评论区出没的频率，比我本该有的要低。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:34:22):\nDon't do that. Maybe don't do that.",
+      "zh": "Lenny Rachitsky (01:34:22):\n别去那儿。也许还是别去为好。"
+    },
+    {
+      "en": "Dan Shipper (01:34:23):\nYeah.",
+      "zh": "Dan Shipper (01:34:23):\n是啊。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:34:25):\nOkay. Well, Dan, this was incredible. Thank you so much for sharing. Thanks for being here.",
+      "zh": "Lenny Rachitsky (01:34:25):\n好的。Dan，这次真的太精彩了。非常感谢你的分享，谢谢你来做客。"
+    },
+    {
+      "en": "Dan Shipper (01:34:29):\nThanks for having me.",
+      "zh": "Dan Shipper (01:34:29):\n谢谢邀请。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:34:30):\nBye, everyone. Thank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review, as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com. See you in the next episode.",
+      "zh": "Lenny Rachitsky (01:34:30):\n各位再见。非常感谢收听。如果你觉得这期内容有价值，可以在 Apple Podcasts、Spotify 或你常用的播客应用上订阅本节目。也请考虑给我们打个分或留个评论，这真的能帮助更多听众发现这档播客。你可以在 lennyspodcast.com 上找到所有往期节目，或了解更多关于本节目的信息。下期再见。"
+    }
+  ]
+}

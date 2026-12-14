@@ -1,0 +1,1565 @@
+{
+  "id": "lenny-hamel-shreya",
+  "title": "Hamel Husain & Shreya Shankar: Why AI Evals are the highest-leverage skill",
+  "author": "Hamel Husain & Shreya Shankar × Lenny",
+  "org": "AI Evals 权威",
+  "category": "AI 工具与编程",
+  "type": "podcast",
+  "url": "https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/hamel-husain-shreya-shankar/transcript.md",
+  "wordCount": 19296,
+  "zhCharCount": 43787,
+  "audioFile": "/data/audio/lenny-hamel-shreya.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:38:44.947Z",
+  "summaryData": {
+    "title_zh": "AI 评估为何成为产品人最炙手可热的新技能：Hamel Husain 与 Shreya Shankar 的实战拆解",
+    "one_liner": "构建 evals 是打造优秀 AI 产品回报率最高的投入。",
+    "summary": "两年前还鲜有人知的 evals（AI 评估），如今已成为 Anthropic、OpenAI 首席产品官口中「产品构建者最重要的新技能」。本期 Lenny 播客请到推动这一转变的关键人物 Hamel Husain 与 Shreya Shankar——他们在 Maven 上的课程排名第一，已培训来自 500 家公司的 2000 多名产品经理与工程师。两人以物业管理 AI 助手 Nurture Boss 的真实数据为例，完整演示了从错误分析到自动化评估的全流程：先戴上产品的帽子逐条查看 trace、随手写下开放式笔记，只记录最上游的第一个错误，再归纳分类、建立指标。他们反复强调两个反直觉的观点：不要一上来就写测试，而要先做数据分析确定该测什么；也不要指望让 LLM 替你做错误分析，因为它缺少判断产品好坏所需的领域上下文。目标不是把 evals 做得完美无缺，而是切实改进产品——这套流程做一次，之后就能持续迭代。",
+    "key_points": [
+      "evals 的本质是对 LLM 应用做系统化数据分析，单元测试只是这幅大拼图中很小的一块，还包括发现新用户群体、追踪长期指标等。",
+      "第一步是错误分析而非写测试：抽样查看 trace，用开放编码随手记笔记，只记下最上游的第一个错误，然后快速往下走。",
+      "这一步必须由懂领域的人手动完成，LLM 因缺乏产品上下文往往会判定「看起来没问题」；团队可指定一位「仁慈的独裁者」（常是产品经理）来定调，无需组建委员会。",
+      "凭感觉检查在早期有价值，但随应用规模增长会失控；evals 提供可据以迭代的反馈信号，且大多数产品只需搭建一次即可长期复用。"
+    ],
+    "quotes": [
+      "目标不是把 evals 做得完美无缺，而是切实地改进你的产品。",
+      "排第一的误解是：「我们都活在 AI 时代了，让 AI 自己来评估不就行了？」但这行不通。"
+    ],
+    "tags": [
+      "AI 评估",
+      "产品方法论",
+      "LLM 应用",
+      "错误分析"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# Why AI evals are the hottest new skill for product builders | Hamel Husain & Shreya Shankar",
+      "zh": "# 为什么 AI evals 是产品构建者最炙手可热的新技能 | Hamel Husain & Shreya Shankar"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 逐字稿"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:00):\nTo build great AI products, you need to be really good at building evals. It's the highest ROI activity you can engage in.",
+      "zh": "Lenny Rachitsky (00:00:00):\n要做出优秀的 AI 产品，你必须非常擅长构建 evals（评估）。这是你能投入的、回报率最高的一件事。"
+    },
+    {
+      "en": "Hamel Husain (00:00:05):\nThis process is a lot of fun. Everyone that does this immediately gets addicted to it. When you're building an AI application, you just learn a lot.",
+      "zh": "Hamel Husain (00:00:05):\n这个过程特别有意思。凡是做过的人，都会立刻上瘾。在构建 AI 应用的时候，你能学到非常多东西。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:12):\nWhat's cool about this is you don't need to do this many, many times. For most products, you do this process once and then you build on it.",
+      "zh": "Lenny Rachitsky (00:00:12):\n这件事妙就妙在，你不需要反复做很多很多次。对大多数产品来说，这套流程做一次，之后就可以在上面持续迭代了。"
+    },
+    {
+      "en": "Shreya Shankar (00:00:18):\nThe goal is not to do evals perfectly, it's to actionably improve your product.",
+      "zh": "Shreya Shankar (00:00:18):\n目标不是把 evals 做得完美无缺，而是切实地改进你的产品。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:23):\nI did not realize how much controversy and drama there is around evals. There's a lot of people with very strong opinions.",
+      "zh": "Lenny Rachitsky (00:00:23):\n我之前完全没意识到，围绕 evals 有这么多争议和戏码。很多人对此持有非常强烈的观点。"
+    },
+    {
+      "en": "Shreya Shankar (00:00:28):\nPeople have been burned by evals in the past. People have done evals badly, so then they didn't trust it anymore, and then they're like, \"Oh, I'm anti evals.\"",
+      "zh": "Shreya Shankar (00:00:28):\n有些人过去被 evals 坑过。他们把 evals 做得很糟糕，于是就不再信任它，然后就说：\"哦，我是反 evals 派。\""
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:36):\nWhat are a couple of the most common misconceptions people have with evals?",
+      "zh": "Lenny Rachitsky (00:00:36):\n关于 evals，人们最常见的几个误解是什么？"
+    },
+    {
+      "en": "Hamel Husain (00:00:39):\nThe top one is, \"We live in the age of AI. Can't the AI just eval it?\" But it doesn't work.",
+      "zh": "Hamel Husain (00:00:39):\n排第一的是：\"我们都活在 AI 时代了，让 AI 自己来评估不就行了？\"但这行不通。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:45):\nA term that you used in your posts that I love is this idea of a benevolent dictator.",
+      "zh": "Lenny Rachitsky (00:00:45):\n你在文章里用过一个我特别喜欢的说法，叫\"仁慈的独裁者\"（benevolent dictator）。"
+    },
+    {
+      "en": "Hamel Husain (00:00:49):\nWhen you're doing this open coding, a lot of teams get bogged down in having a committee do this. For a lot of situations, that's wholly unnecessary. You don't want to make this process so expensive that you can't do it. You can appoint one person whose taste that you trust. It should be the person with domain expertise. Oftentimes, it is the product manager.",
+      "zh": "Hamel Husain (00:00:49):\n在做开放式编码（open coding）时，很多团队会卡在\"要组个委员会来做这件事\"上。在很多情况下，这完全没必要。你不会希望把这个流程搞得成本高到根本做不起来。你可以指定一个你信得过其品味的人。这个人应该具备领域专业知识。很多时候，就是产品经理。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:01:09):\nToday, my guests are Hamel Husain and Shreya Shankar. One of the most trending topics on this podcast over the past year has been the rise of evals. Both the chief product officers of Anthropic and OpenAI shared that evals are becoming the most important new skill for product builders. And since then, this has been a recurring theme across many of the top AI builders I've had on. Two years ago, I had never heard the term evals. Now it's coming up constantly. When was the last time that a new skill emerged that product builders had to get good at to be successful?",
+      "zh": "Lenny Rachitsky (00:01:09):\n今天我的嘉宾是 Hamel Husain 和 Shreya Shankar。过去一年里，这档播客上最热门的话题之一，就是 evals 的崛起。Anthropic 和 OpenAI 的首席产品官都说过，evals 正在成为产品构建者最重要的新技能。从那以后，这个话题在我请来的众多顶尖 AI 构建者口中反复出现。两年前，我从没听说过 evals 这个词。现在它无处不在。上一次出现一项产品构建者必须掌握才能成功的新技能，是什么时候的事了？"
+    },
+    {
+      "en": "(00:01:41):\nHamel and Shreya have played a major role in shifting evals from being an obscure, mysterious subject to one of the most necessary skills for AI product builders. They teach the definitive online course on evals, which happens to be the number one course on Maven. They've now taught over 2,000 PMs and engineers across 500 companies, including large swaths of the OpenAI and Anthropic teams along with every other major AI lab.",
+      "zh": "(00:01:41):\nHamel 和 Shreya 在推动 evals 从一个小众、神秘的话题，变成 AI 产品构建者最必备的技能之一的过程中，起了很大作用。他们开设的 evals 在线课程堪称权威，也恰好是 Maven 上排名第一的课程。到目前为止，他们已经培训了来自 500 家公司的 2,000 多名产品经理和工程师，其中包括 OpenAI 和 Anthropic 团队的大批成员，以及其他所有主要 AI 实验室的人。"
+    },
+    {
+      "en": "(00:02:07):\nIn this conversation, we do a lot of show versus tell. We walk through the process of developing an effective eval, explain what the heck evals are and what they look like, address many of the major misconceptions with evals, give you the first few steps you can take to start building evals for your product, and also share just a ton of best practices that Hamel and Shreya have developed over the past few years. This episode is the deepest yet most understandable primer you'll find on the world of evals. And honestly, it got me excited to write evals, even though I have nothing to write evals for. I think you'll feel the same way as you watch this.",
+      "zh": "(00:02:07):\n在这次对话中，我们大量采用\"演示而非空谈\"的方式。我们会完整走一遍开发一套有效 eval 的流程，解释 evals 到底是什么、长什么样，回应围绕 evals 的诸多重大误解，给出你可以立刻着手为自己产品构建 evals 的头几步，还会分享 Hamel 和 Shreya 在过去几年里积累的大量最佳实践。这一期是你能找到的、关于 evals 世界最深入却又最好懂的入门内容。说实话，它让我跃跃欲试想去写 evals，尽管我压根没有什么需要写 evals 的东西。我想你看的时候也会有同样的感觉。"
+    },
+    {
+      "en": "(00:02:41):\nIf this conversation gets you excited, definitely check out Hamel and Shreya's course on Maven. We'll link to it in the show notes. If you use the code LENNYSLIST when you purchase the course, you'll get 35% off the price of the course. With that, I bring you Hamel Husain and Shreya Shankar.",
+      "zh": "(00:02:41):\n如果这次对话让你来了兴致，一定要去看看 Hamel 和 Shreya 在 Maven 上的课程。我们会在节目笔记里放上链接。购买课程时使用优惠码 LENNYSLIST，可以享受 35% 的折扣。下面，有请 Hamel Husain 和 Shreya Shankar。"
+    },
+    {
+      "en": "(00:02:58):\nThis episode is brought to you by Fin, the number one AI agent for customer service. If your customer support tickets are piling up, then you need Fin. Fin is the highest-performing AI agent on the market with a 65% average resolution rate. Fin resolves even the most complex customer queries. No other AI agent performs better. In head-head bake-offs with competitors, Fin wins every time. Yes, switching to a new tool can be scary, but Fin works on any help desk with no migration needed, which means you don't have to overhaul your current system or deal with delays in service for your customers.",
+      "zh": "(00:02:58):\n本期节目由 Fin 赞助播出，它是排名第一的客服 AI agent。如果你的客服工单堆积如山，那你需要 Fin。Fin 是市面上表现最好的 AI agent，平均解决率达 65%。哪怕是最复杂的客户问题，Fin 也能解决。没有别的 AI agent 能比它做得更好。在与竞品的正面比拼中，Fin 每次都赢。没错，换一个新工具可能让人心里发怵，但 Fin 可以在任何客服系统上运行，无需迁移，这意味着你不必大改现有系统，也不会让客户服务出现中断延误。"
+    },
+    {
+      "en": "(00:03:31):\nAnd Fin is trusted by over 5,000 customer service leaders and top AI companies like Anthropic and Synthesia. And because Fin is powered by the Fin AI engine, which is a continuously improving system that allows you to analyze, train, test, and deploy with ease, Fin can continuously improve your results too. So if you're ready to transform your customer service and scale your support, give Fin a try for only 99 cents per resolution. Plus, Fin comes with a 90-day money-back guarantee. Find out how Fin can work for your team at fin.ai/lenny. That's fin.ai/lenny.",
+      "zh": "(00:03:31):\nFin 已获得 5,000 多位客服负责人以及 Anthropic、Synthesia 等顶尖 AI 公司的信赖。而且，Fin 由 Fin AI engine 驱动——这是一个持续进化的系统，让你能轻松完成分析、训练、测试和部署——所以 Fin 也能不断提升你的效果。如果你准备好革新自己的客户服务、扩大支持规模，不妨试试 Fin，每次解决只需 99 美分。此外，Fin 还提供 90 天退款保证。想了解 Fin 如何为你的团队服务，请访问 fin.ai/lenny。也就是 fin.ai/lenny。"
+    },
+    {
+      "en": "(00:04:05):\nThis episode is brought to you by Dscout. Design teams today are expected to move fast, but also to get it right. That's where Dscout comes in. Dscout is the all-in-one research platform built for modern product and design teams. Whether you're running usability tests, interviews, surveys, or in-the-wild fieldwork, Dscout makes it easy to connect with real users and get real insights fast. You can even test your Figma prototypes directly inside the platform. No juggling tools, no chasing ghost participants. And with the industry's most trusted panel plus AI-powered analysis, your team gets clarity and confidence to build better without slowing down. So if you're ready to streamline your research, speed up decisions, and design with impact, head to dscout.com to learn more. That's dscout.com. The answers you need to move confidently. Hamel and Shreya, thank you so much for being here, and welcome to the podcast.",
+      "zh": "(00:04:05):\n本期节目由 Dscout 赞助播出。如今的设计团队既要跑得快，又要做得对。这正是 Dscout 的用武之地。Dscout 是为现代产品和设计团队打造的一体化研究平台。无论你是在做可用性测试、访谈、问卷，还是真实场景中的实地调研，Dscout 都能让你轻松触达真实用户，快速获得真实洞察。你甚至可以直接在平台里测试 Figma 原型。不用在多个工具之间来回切换，也不用追着\"放鸽子\"的参与者跑。加上业内最受信赖的样本库和 AI 驱动的分析能力，你的团队既能获得清晰的判断和信心，又不必放慢节奏。如果你准备好精简研究流程、加快决策、做出有影响力的设计，欢迎访问 dscout.com 了解更多。也就是 dscout.com。让你从容前行所需的答案。Hamel、Shreya，非常感谢你们来到这里，欢迎来到这档播客。"
+    },
+    {
+      "en": "Hamel Husain (00:05:04):\nThank you for having us.",
+      "zh": "Hamel Husain (00:05:04):\n谢谢你邀请我们。"
+    },
+    {
+      "en": "Shreya Shankar (00:05:05):\nYeah, super excited.",
+      "zh": "Shreya Shankar (00:05:05):\n是的，超级期待。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:05:07):\nI'm even more excited. Okay, so a couple years ago, I had never heard the term evals. Now it's one of the most trending topics on my podcast, essentially, that to build great AI products, you need to be really good at building evals. Also, it turns out some of the fastest-growing companies in the world are basically building and selling and creating evals for AI labs. I just had the CEO of Mercor on the podcast. So there's something really big happening here. I want to use this conversation to basically help people understand this space deeply, but let's start with the basics. Just what the heck are evals? For folks that have no idea what we're talking about, give us just a quick understanding of what an eval is, and let's start with Hamel.",
+      "zh": "Lenny Rachitsky (00:05:07):\n我更期待。好，几年前我从没听说过 evals 这个词。现在它已经是我播客上最热门的话题之一了，核心观点就是：要做出优秀的 AI 产品，你必须非常擅长构建 evals。另外，事实证明，世界上一些增长最快的公司，基本上就是在为 AI 实验室构建、销售和制作 evals。我刚请了 Mercor 的 CEO 上播客。所以这里正在发生一件很大的事。我想借这次对话，帮大家深入理解这个领域，但我们先从基础说起。evals 到底是个什么东西？对于完全不知道我们在说什么的朋友，先给个快速的理解：什么是一个 eval？我们先从 Hamel 开始。"
+    },
+    {
+      "en": "Hamel Husain (00:05:49):\nSure. Evals is a way to systematically measure and improve an AI application, and it really doesn't have to be scary or unapproachable at all. It really is, at its core, data analytics on your LLM application and a systematic way of looking at that data, and where necessary, creating metrics around things so you can measure what's happening, and then so you can iterate and do experiments and improve.",
+      "zh": "Hamel Husain (00:05:49):\n好的。Evals 是一种系统性地衡量和改进 AI 应用的方法，它其实完全不必让人觉得可怕或难以接近。它的内核，就是对 LLM 应用做数据分析，用一套系统化的方式去看这些数据，并在必要时围绕某些方面建立指标，这样你就能衡量正在发生什么，进而迭代、做实验、持续改进。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:06:22):\nSo that's a really good broad way of thinking about it. If you go one level deeper just to give people a very, even more concrete way of imagining and visualizing what we're talking about, even if you have a example to show would be even better, what's an even deeper way of understanding what an eval is?",
+      "zh": "Lenny Rachitsky (00:06:22):\n这是一个很好的宏观理解方式。如果再往下深入一层，让大家对我们说的东西有一个更具体、更能想象和可视化的认识——要是能举个例子来展示就更好了——那么，更深入地理解什么是一个 eval，该怎么讲？"
+    },
+    {
+      "en": "Hamel Husain (00:06:36):\nLet's say you have a real estate assistant application and it's not working the way you want. It's not writing emails to customers the way you want, or it's not calling the right tools, or any number of errors. And before evals, you would be left with guessing. You would maybe fix a prompt and hope that you're not breaking anything else with that prompt, and you might rely on vibe checks, which is totally fine.",
+      "zh": "Hamel Husain (00:06:36):\n假设你有一个房产助手应用，但它的表现不符合你的预期。它给客户写的邮件不是你想要的样子，或者它没有调用正确的工具，或者出了各种各样的错。在没有 evals 之前，你只能靠猜。你可能会改一改 prompt，然后祈祷这一改不会把别的地方搞坏；你也可能依赖\"凭感觉检查\"（vibe checks），这本身完全没问题。"
+    },
+    {
+      "en": "(00:07:11):\nAnd vibe checks are good and you should do vibe checks initially, but it can become very unmanageable very fast because as your application grows, it's really hard to rely on vibe checks. You just feel lost. And so evals help you create metrics that you can use to measure how your application is doing and kind of give you a way to improve your application with confidence. That you have a feedback signal in which to iterate against.",
+      "zh": "(00:07:11):\n凭感觉检查是有价值的，一开始你就该这么做。但它很快就会变得难以掌控，因为随着应用不断长大，光靠感觉真的很难撑住。你会觉得迷失方向。而 evals 帮你建立起指标，用来衡量应用的表现，让你能有底气地改进应用——因为你有了一个可以据以迭代的反馈信号。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:07:44):\nSo just to make very real, so imagining this real estate agent, maybe they're helping you book a listing or go see an open house. The idea here is you have this agent talking to people, it's answering questions, pointing them to things. As a builder of that agent, how do you know if it's giving them good advice, good answers? Is it telling them things that are completely wrong?",
+      "zh": "Lenny Rachitsky (00:07:44):\n我们把它说得具体一点。想象一下这个房产经纪人 Agent，也许它在帮你预约看房，或者带你去看开放日。这里的情形是：你有这么一个 Agent 在跟人对话，回答问题，给他们指路。作为这个 Agent 的开发者，你怎么知道它给出的建议、给出的答案是不是好的？它会不会告诉用户一些完全错误的信息？"
+    },
+    {
+      "en": "(00:08:04):\nSo the idea of evals, essentially, is to build a set of tests that tell you, how often is this agent doing something wrong that you don't want it to do? And there's a bunch of ways you could define wrong. It could be just making up stuff. It could be just answering in a really strange way. The way I think about evals, and tell me if this is wrong, just simply is like unit tests for code. You're smiling. You're like, \"No, you idiot.\"",
+      "zh": "(00:08:04):\n所以 evals 的核心思路，本质上就是构建一套测试，告诉你：这个 Agent 多久会犯一次你不希望它犯的错？而\"错\"可以有很多种定义方式。可能是凭空编造内容，也可能是用一种非常奇怪的方式回答。我理解 evals 的方式——如果不对你纠正我——很简单，就像代码的单元测试。你在笑。你是不是想说：\"不对，你这个笨蛋。\""
+    },
+    {
+      "en": "Shreya Shankar (00:08:29):\nNo, that's not what I was thinking.",
+      "zh": "Shreya Shankar (00:08:29):\n不，我不是在想这个。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:08:31):\nOkay. Okay, okay, tell me. Tell me, how does that feel as a metaphor?",
+      "zh": "Lenny Rachitsky (00:08:31):\n好吧。好好好，你说。这个比喻你觉得怎么样？"
+    },
+    {
+      "en": "Shreya Shankar (00:08:35):\nOkay. I like what you said first, which is we had a very broad definition. Evals is a big spectrum of ways to measure application quality. Now, unit tests are one way of doing this. Maybe there are some non-negotiable functionalities that you want your AI assistant to have, and unit tests are going to be able to check that. Now, maybe you also, because these AI assistants are doing such open-ended tasks, you kind of also want to measure how good are they at very vague or ambiguous things like responding to new types of user requests or figuring out if there's new distributions of data like new users are coming and using your real estate agent that you didn't even know would use your product. And then all of a sudden, you think, \"Oh, there's a different way you want to kind of accommodate this new group of people.\"",
+      "zh": "Shreya Shankar (00:08:35):\n好。我更喜欢你最开始说的那句，就是我们给了一个非常宽泛的定义。Evals 是一个很大的谱系，涵盖了各种衡量应用质量的方法。单元测试只是其中一种。也许有些功能是你希望 AI 助手必须具备、不容妥协的，单元测试就能检查这些。但同时，因为这些 AI 助手做的是非常开放式的任务，你也想衡量它们处理那些模糊、不明确的事情的能力，比如应对新类型的用户请求，或者识别数据分布是否发生了变化——比如来了一批新用户在使用你的房产经纪人 Agent，而你根本没料到这类人会用你的产品。然后你突然意识到：\"哦，得换个方式来照顾这批新人群。\""
+    },
+    {
+      "en": "(00:09:24):\nSo evals could also be a way of looking at your data regularly to find these new cohorts of people. Evals could also be like metrics that you just want to track over time, like you want to track people saying, \"Yes. Thumbs up. I liked your message.\" You want very, very basic things that are not necessarily AI-related but can go back into this flywheel of improving your product. So I would say, overall, unit tests are a very small part of that very big puzzle.",
+      "zh": "(00:09:24):\n所以 evals 也可以是一种定期查看数据、发现这些新人群的方式。Evals 还可以是你想长期追踪的一些指标，比如你想统计有多少人说\"是的，点赞，我喜欢你的回复\"。这些是非常非常基础的东西，不一定跟 AI 有关，但能回流到改进产品的飞轮里。所以我会说，总体而言，单元测试只是这幅大拼图里很小的一块。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:09:56):\nAwesome. You guys actually brought an example of an eval just to show us exactly what the hell we're talking about. We're talking in these big ideas. So how about let's pull one up and show people, \"Here's what an eval is.\"",
+      "zh": "Lenny Rachitsky (00:09:56):\n太好了。你们其实带了一个 eval 的例子来，就是为了让我们看清楚我们到底在说什么。我们一直在聊这些宏大的概念。不如我们打开一个，给大家看看：\"这就是一个 eval。\""
+    },
+    {
+      "en": "Hamel Husain (00:10:06):\nYeah, let me just set the stage for it a little bit. So to echo what Shreya said, it's really important that we don't think of evals as just tests. There's a common trap that a lot of people fall into because they jump straight to the test like, \"Let me write some tests,\" and usually that's not what you want to do. You should start with some kind of data analysis to ground what you should even test, and that's a little bit different than software engineering where you have a lot more expectations of how the system is going to work. With LLMs, it's a lot more surface area. It's very stochastic, so you kind of have a different flavor here.",
+      "zh": "Hamel Husain (00:10:06):\n好，我先铺垫一下背景。呼应 Shreya 说的，很重要的一点是：不要把 evals 仅仅当成测试。很多人会掉进一个常见的陷阱，一上来就直奔测试：\"我来写点测试吧。\"通常这不是你该做的事。你应该先做某种数据分析，来确定到底该测什么。这跟软件工程有点不一样，在软件工程里你对系统会怎么运行有多得多的预期。而 LLM 的接触面要大得多，随机性很强，所以这里的玩法不太一样。"
+    },
+    {
+      "en": "(00:10:47):\nAnd so the example I'm going to show you today, it's actually a real estate example. It's a different kind of real estate example. It's from a company called Nurture Boss. I can share my screen to show you their website just to help you understand this use case a little bit, so let me share my screen. So this is a company that I worked with. It's called Nurture Boss, and it is a AI assistant for property managers who are managing apartments, and it helps with various tasks such as inbound leads, customer service, booking appointments, so on and so forth. It's like all the different sort of operations you might be doing as a property manager, it helps you with that. And so you can see kind of what they do. It's a very good example because it has a lot of the complexities of a modern AI application.",
+      "zh": "(00:10:47):\n我今天要展示的例子，正好也是房地产领域的，不过是另一类房地产生意。它来自一家叫 Nurture Boss 的公司。我可以共享屏幕给你看他们的网站，帮你理解这个使用场景，我来共享一下屏幕。这是我合作过的一家公司，叫 Nurture Boss，它是一个面向物业管理者的 AI 助手，这些管理者管的是公寓楼。它帮忙处理各种任务，比如入站线索、客服、预约看房等等。作为物业管理者你可能要做的各类运营工作，它都能帮上忙。你可以看到他们大致在做什么。这是个非常好的例子，因为它包含了现代 AI 应用的很多复杂性。"
+    },
+    {
+      "en": "(00:11:40):\nSo there's lots of different channels that you can interact through the AI with like chat, text, voice, but also, there's tool calls, lots of tool calls for booking appointments, getting information about availability, so on and so forth. There's also RAG retrieval, getting information about customers and properties and things like that. So it's pretty fully fleshed in terms of an AI application. And so they have been really generous with me in allowing me to use their data as a teaching example. And so we have anonymized it, but what I'm going to walk through today is, okay, let's do the first part of how we would start to build evals for Nurture Boss. Why would we even want to do that?",
+      "zh": "(00:11:40):\n用户可以通过很多不同渠道跟这个 AI 交互，比如网页聊天、短信、语音；同时还有工具调用，大量的工具调用，用来预约、查询房源可用情况等等。还有 RAG 检索，用来获取客户和房产等信息。所以作为一个 AI 应用，它的功能相当完整。他们对我非常慷慨，允许我把他们的数据用作教学案例。我们做了匿名化处理。我今天要走的流程是：好，我们来做为 Nurture Boss 构建 evals 的第一步。我们为什么要做这件事？"
+    },
+    {
+      "en": "(00:12:36):\nSo let's go through the very beginning stage, what we call error analysis, which is, let's look at the data of their application and first start with what's going wrong. So I'm going to jump to that next, and I'm going to open an observability tool. And you can use whatever you want here. I just happen to have this data loaded in a tool called Braintrust, but you can load it in anything. We don't have a favorite tool or anything in the blog post that we wrote with you. We had the same example but in Phoenix Arize, and I think Aman, on your blog post, used Phoenix Arize as well. And there's also LangSmith. So these are kind of like different tools that you can use.",
+      "zh": "(00:12:36):\n我们从最开始的阶段讲起，也就是我们所说的错误分析（error analysis）：先看他们应用的数据，从\"哪里出了问题\"入手。接下来我就跳到那一步，打开一个可观测性工具。这里你想用什么都行。我只是刚好把这份数据加载在了一个叫 Braintrust 的工具里，但你换成任何工具都可以。我们没有偏爱的工具，在我们和你一起写的那篇博客里也没有。那篇文章里用的是同一个例子，但工具是 Phoenix Arize；我记得 Aman 在你的博客里用的也是 Phoenix Arize。另外还有 LangSmith。这些都是你可以选用的不同工具。"
+    },
+    {
+      "en": "(00:13:29):\nSo what you see here on the screen, this is logs from the application, and let me just show you how it looks. So what you see here is, and let me make it full screen, this is one particular interaction that a customer had with the Nurture Boss application, and what it is is a detailed log of everything that happened. So it's called a trace, and it's just the engineering term for logs of a sequence of events. The concept of a trace has been around for a really long time, but it's especially really important when it comes to AI applications.",
+      "zh": "(00:13:29):\n屏幕上你看到的这些，是这个应用的日志，我给你看看它长什么样。你看到的这个——我把它全屏一下——是一位客户与 Nurture Boss 应用的一次具体交互，内容是这次交互中发生的所有事情的详细日志。这叫一条 trace，就是工程上对\"一系列事件的日志\"的叫法。Trace 这个概念已经存在很久了，但在 AI 应用里它尤其重要。"
+    },
+    {
+      "en": "(00:14:12):\nAnd so we have all the different components and pieces and information that the AI needs to do its job, and we are logged all of it and we're looking at a view of that. And so you see here a system prompt. The system prompt says, \"You are an AI assistant working as a leasing team member at Retreat at Acme Apartments.\" Remember, I said this is anonymized, so that's why the name is Acme Apartments. \"Your primary role is to respond to text messages from both current residents and prospective residents. Your goal is to provide accurate, helpful information,\" yada, yada, yada. And then there's a lot of detail around guidelines of how we want this thing to behave.",
+      "zh": "(00:14:12):\nAI 完成工作所需的各种组件、环节和信息，我们全都记录了下来，现在看到的就是这些记录的视图。这里你能看到一个 system prompt。这个 system prompt 写着：\"你是一名 AI 助手，担任 Retreat at Acme Apartments 的租赁团队成员。\"记住，我说过数据是匿名化的，所以名字才叫 Acme Apartments。\"你的主要职责是回复现有住户和潜在住户发来的短信。你的目标是提供准确、有帮助的信息\"，等等等等。后面还有大量细节，规定我们希望这个东西如何表现。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:14:56):\nIs this their actual system prompt, by the way, for this company?",
+      "zh": "Lenny Rachitsky (00:14:56):\n顺便问一下，这是这家公司真实使用的 system prompt 吗？"
+    },
+    {
+      "en": "Hamel Husain (00:14:58):\nIt is. Yes, it is.",
+      "zh": "Hamel Husain (00:14:58):\n是的，确实是。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:14:58):\nAmazing. That's so cool.",
+      "zh": "Lenny Rachitsky (00:14:58):\n太棒了。这太酷了。"
+    },
+    {
+      "en": "Hamel Husain (00:14:59):\nIt's a real system prompt.",
+      "zh": "Hamel Husain (00:14:59):\n这是一个真实的 system prompt。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:15:01):\nThat's amazing because it's rare you see a actual company product's system prompt. That's like their crown jewels a lot of times, so this is actually very cool on its own.",
+      "zh": "Lenny Rachitsky (00:15:01):\n这真的很难得，因为你很少能看到一家公司实际产品的 system prompt。很多时候那算是他们的皇冠明珠，所以光是这一点本身就非常有意思。"
+    },
+    {
+      "en": "Hamel Husain (00:15:08):\nYeah. Yeah, it's really cool. And you see all of these different sort of features that are different use cases, so things about tour scheduling, handling applications, guidance on how to talk to different personas, so on and so forth. And you can see the user just kind of jumps in here and asks, \"Okay, do you have a one-bedroom with study available? I saw it on virtual tours.\" And then you can see that the LLM calls some tools. It calls this get individual's information tool, and it pulls back that person's information. And then it gets the community's availability. So it's querying a database with the availability for that apartment complex.",
+      "zh": "Hamel Husain (00:15:08):\n是啊，确实很酷。你能看到这里列了各种不同的功能模块，对应不同的使用场景：安排看房、处理申请、针对不同人群该怎么说话的指引，等等。然后你可以看到用户直接进来问：\"好，你们有带书房的一居室吗？我在虚拟看房里看到过。\"接着你能看到 LLM 调用了一些工具。它调用了这个\"获取个人信息\"的工具，把这个人的信息拉了回来。然后它又去查社区的房源可用情况，也就是查询数据库里那个公寓小区的可用房源。"
+    },
+    {
+      "en": "(00:16:01):\nAnd then finally, the AI responds, \"Hey, we have several one-bedroom apartments available, but none specifically listed with a study. Here are a few options.\"",
+      "zh": "(00:16:01):\n最后 AI 回复说：\"嘿，我们有好几套一居室可选，但没有明确标注带书房的。这里有几个选项。\""
+    },
+    {
+      "en": "(00:16:12):\nAnd then it says, \"Can you let me know when one with a study is available?\"",
+      "zh": "(00:16:12):\n然后它说：\"等有带书房的房源时能告诉我一声吗？\""
+    },
+    {
+      "en": "(00:16:16):\nAnd then it says, \"I currently don't have specific information on the availability of a one-bedroom apartment.\"",
+      "zh": "(00:16:16):\n接着它说：\"我目前没有关于一居室房源可用情况的具体信息。\""
+    },
+    {
+      "en": "(00:16:23):\nUser says, \"Thank you.\"",
+      "zh": "(00:16:23):\n用户说：\"谢谢。\""
+    },
+    {
+      "en": "(00:16:25):\nAnd the AI says, \"You're welcome. If you have any more questions, feel free to reach out.\" Now, this is an example of a trace, and we're looking at one specific data point. And so one thing that's really important to do when you're doing data analysis of your LLM application is to look at data. Now, you might wonder, \"There's a lot of these logs. It's kind of messy. There's a lot of things going on here. How in the hell are you supposed to look at this data? Do you want to just drown in this data? How do you even analyze this data?\"",
+      "zh": "(00:16:25):\nAI 回复说：\"不客气。如果还有其他问题，随时联系我们。\"这就是一条 trace（调用轨迹）的例子，我们现在看的是其中一个具体的数据点。在对自己的 LLM 应用做数据分析时，有一件事特别重要：去看数据。你可能会想：\"日志这么多，乱七八糟的，里面发生的事情一大堆。到底该怎么看这些数据？难道要一头扎进去被淹没吗？这数据到底怎么分析？\""
+    },
+    {
+      "en": "(00:17:07):\nSo it turns out there is a way to do it that is completely manageable, and it's not something that we invented. It's been around in machine learning and data science for a really long time, and it's called error analysis. And what you do is, the first step in conquering data like this is just to write notes. Okay? So you got to put your product hat on, which is why we're talking to you, because product people have to be in the room and they have to be involved in sort of doing this. Usually a developer is not suited to do this, especially if it's not a coding application.",
+      "zh": "(00:17:07):\n其实有一套完全可行的做法，而且不是我们发明的。它在机器学习和数据科学领域已经存在很久了，叫做错误分析（error analysis）。具体怎么做呢？搞定这类数据的第一步，就是写笔记。明白吗？你得戴上产品的帽子——这也是我们要跟你聊的原因，因为产品的人必须在场，必须参与进来做这件事。通常开发者并不适合干这个，尤其是当应用本身跟写代码无关的时候。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:17:47):\nAnd just to mirror back, why I think you're saying that is because this is the user experience of your product. People talking to this agent is the entire product essentially, and so it makes sense for the product person to be super involved in this.",
+      "zh": "Lenny Rachitsky (00:17:47):\n我复述一下，确认我理解你为什么这么说：因为这本质上就是你产品的用户体验。用户跟这个 agent 对话，几乎就是产品的全部，所以让产品的人深度参与进来是理所当然的。"
+    },
+    {
+      "en": "Hamel Husain (00:17:59):\nYeah. So let's reflect on this conversation. Okay, a user asked about availability. The AI said, \"Oh, we don't really have that. Have a nice day.\" Now, for a product that is helping you with lead management, is that good? Do you feel like this is the way we want it to go?",
+      "zh": "Hamel Husain (00:17:59):\n对。我们来复盘一下这段对话。用户问有没有空房，AI 说：\"哦，我们没有。祝您愉快。\"对于一个帮你做线索管理（lead management）的产品来说，这样好吗？你觉得这是我们想要的走向吗？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:18:30):\nNot ideal.",
+      "zh": "Lenny Rachitsky (00:18:30):\n不太理想。"
+    },
+    {
+      "en": "Hamel Husain (00:18:32):\nYes, not ideal, and I'm glad you said that. A lot of people would say, \"Oh, it's great. The AI did the right thing. It looked, it said, 'We didn't have available,' and it's not available.\" But with your product hat on, you know that's not correct. And so what you would do is you would just write a quick note here. You would say, \"Okay.\" You might pop in here, and you can write a note. So every observability application has ability to write notes, and you wouldn't try to figure out if something is wrong. In this case, it's kind of not doing the right thing, but you just write a quick note, \"Should have handed off to a human.\"",
+      "zh": "Hamel Husain (00:18:32):\n是的，不理想，我很高兴你这么说。很多人会说：\"挺好的呀，AI 做得没错。它查了，说'没有空房'，而事实上确实没有。\"但你戴上产品的帽子就知道，这是不对的。这时候你要做的，就是在这儿随手写条笔记。你可以点开这里，写一条备注。每个可观测性（observability）工具都支持写笔记。你不用去判断到底哪里出了问题——在这个例子里，它算是没做对——你只要快速写一句：\"本该转给人工。\""
+    },
+    {
+      "en": "Lenny Rachitsky (00:19:19):\nAnd as we watch this happening, it's like you mention this and you'll explain more. You're doing this, this feels very manual and unscalable, but as you said, this is just one step of the process and there's a system to this. That was just the first one.",
+      "zh": "Lenny Rachitsky (00:19:19):\n看着这个过程，就像你提到的、后面还会展开讲的那样：这么做感觉非常手工、没法规模化。但正如你说的，这只是整个流程中的一步，背后是有一套体系的。刚才那只是第一步。"
+    },
+    {
+      "en": "Hamel Husain (00:19:30):\nYeah, and you don't have to do it for all of your data. You sample your data and just take a look, and it's surprising how much you learn when you do this. Everyone that does this immediately gets addicted to it and they say, \"This is the greatest thing that you can do when you're building an AI application.\" You just learn a lot and you're like, \"Hmm, this is not how I want it to work. Okay.\" And so that's just an example.",
+      "zh": "Hamel Husain (00:19:30):\n对，而且你不需要对所有数据都这么做。抽样看一部分就行，你会惊讶于自己能从中学到多少东西。凡是做过这件事的人都会立刻上瘾，他们会说：\"这是构建 AI 应用时你能做的最有价值的事。\"你能学到特别多，然后会想：\"嗯，这不是我想要的效果。好吧。\"这就是个例子。"
+    },
+    {
+      "en": "(00:19:58):\nSo you write this note, and then we can go on to the next trace. So this is the next trace. I just pushed a hot key on my keyboard. Let me go back to looking at it.",
+      "zh": "(00:19:58):\n写完这条笔记，我们就可以看下一条 trace 了。这是下一条。我刚按了键盘上的一个快捷键，让我切回去看看。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:20:09):\nAnd these tools make it easy to go through a bunch and add these notes quickly.",
+      "zh": "Lenny Rachitsky (00:20:09):\n这些工具让你能快速翻过一大批数据、快速加上笔记。"
+    },
+    {
+      "en": "Hamel Husain (00:20:13):\nYes. And so this is another one. Similar system prompt. We don't need to go through all of it again. We'll just jump right into the user question. \"Okay, I've been texting you all day.\" Isn't that funny? And the user says, \"Please.\" Okay, yeah, this one is just like an error in the application where this is a text message application, sorry, the channel through which the customer is communicating is through text message, and you're just getting really garbled. And you can see here that it kind of doesn't make sense. The words are being cut off like, \"In the meantime,\" and then the system doesn't know how to respond, because you know how people text message, they write short phrases. They split their sentence across four or five different turns. So in this case-",
+      "zh": "Hamel Husain (00:20:13):\n是的。这是另一条。系统提示词差不多，我们不用再从头看一遍，直接跳到用户的问题。\"好吧，我已经给你发了一整天的短信了。\"是不是挺有意思？然后用户说：\"拜托。\"好，这一条其实是应用层面的一个错误——这是一个短信应用，抱歉，准确说是客户沟通的渠道是短信，而你收到的内容是乱糟糟的。你能看出来这里有点不通顺，词被截断了，比如\"In the meantime\"，然后系统就不知道该怎么回应了。你知道人们发短信的习惯，都是短句，一句话拆成四五条发出去。所以在这种情况下——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:21:16):\nYeah, so what do you do with something like that?",
+      "zh": "Lenny Rachitsky (00:21:16):\n嗯，那碰到这种情况你怎么办？"
+    },
+    {
+      "en": "Hamel Husain (00:21:18):\nYeah, so this is a different kind of error.",
+      "zh": "Hamel Husain (00:21:18):\n这是另一类错误。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:21:19):\nMm.",
+      "zh": "Lenny Rachitsky (00:21:19):\n嗯。"
+    },
+    {
+      "en": "Hamel Husain (00:21:19):\nThis is more of, \"Hey, we're not handling this interaction correctly. This is more of a technical problem,\" rather than, \"Hey, the AI is not doing exactly what we want.\" So we would write that down too.",
+      "zh": "Hamel Husain (00:21:19):\n这更像是\"我们没有正确处理这种交互，这是个技术问题\"，而不是\"AI 没有完全按我们的预期来做\"。所以我们也会把这一条记下来。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:21:20):\nWhich is still really cool.",
+      "zh": "Lenny Rachitsky (00:21:20):\n这依然很有价值。"
+    },
+    {
+      "en": "Hamel Husain (00:21:20):\nYeah.",
+      "zh": "Hamel Husain (00:21:20):\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:21:31):\nIt's amazing you're catching that, too, here. Otherwise, you'd have no idea this was happening.",
+      "zh": "Lenny Rachitsky (00:21:31):\n厉害的是你连这种问题都能在这里抓出来。不然你根本不知道正在发生这种事。"
+    },
+    {
+      "en": "Hamel Husain (00:21:35):\nYeah, you might not know this is happening, right? And so you would just say, \"Okay.\" You would write a note like, \"Oh, conversation flow is janky because of text message.\"",
+      "zh": "Hamel Husain (00:21:35):\n对，你可能压根不知道有这回事，对吧？所以你就写一句：\"哦，因为是短信，对话流程磕磕绊绊的。\""
+    },
+    {
+      "en": "Lenny Rachitsky (00:21:51):\nAnd I like that, I like that you're using the word janky. It shows you just how informal this can be at this stage.",
+      "zh": "Lenny Rachitsky (00:21:51):\n我喜欢这点，我喜欢你用了 janky（磕磕绊绊、糙）这个词。这说明在这个阶段，笔记可以有多随意。"
+    },
+    {
+      "en": "Hamel Husain (00:21:56):\nYeah, it's supposed to be chill. Just don't overthink it. And there's a way to do this. So the question always comes up, how do you do this? Do you try to find all the different problems in this trace? What do you write a note about? And the answer is, just write down the first thing that you see that's wrong, the most upstream error. Don't worry about all the errors, just capture the first thing that you see that's wrong, and stop, and move on. And you can get really good at this. The first two or three can be very painful, but you can do a bunch of them really fast.",
+      "zh": "Hamel Husain (00:21:56):\n对，本来就该放轻松，别想太多。这件事是有方法的。总有人问：具体怎么做？是要把这条 trace 里所有不同的问题都找出来吗？该记什么？答案是：只记下你看到的第一个出错的地方，也就是最上游的那个错误。别管后面所有的错误，抓住第一个问题，停下，往下走。这件事你能练得很熟。头两三条可能很痛苦，但之后你能飞快地做完一大批。"
+    },
+    {
+      "en": "(00:22:38):\nSo here's another one, and let's skip the system prompt again. And the user asks, \"Hey, I'm looking for a two- to three-bedroom with either one or two baths. Do you provide virtual tours?\"",
+      "zh": "(00:22:38):\n再看一条，系统提示词我们还是跳过。用户问：\"你好，我想找两到三居、一到两个卫生间的房子。你们提供 VR 看房（virtual tour）吗？\""
+    },
+    {
+      "en": "(00:22:51):\nAnd a bunch of tools are called and it says, \"Hi Sarah. Currently, we have three-bedroom, two-and-a-half-bathroom apartment available for $2,175. Unfortunately, we don't have any two-bedroom options at the moment. We do offer virtual tours. You can schedule a tour,\" blah, blah. It just so happens that there is no virtual tour, right?",
+      "zh": "(00:22:51):\n然后调用了一堆工具，AI 说：\"您好 Sarah。目前我们有一套三居、两个半卫生间的公寓可租，月租 2,175 美元。很遗憾，目前没有两居的房源。我们提供线上看房，您可以预约看房……\"等等等等。可实际上根本没有线上看房这回事，对吧？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:23:16):\nMm-hmm. Nice.",
+      "zh": "Lenny Rachitsky (00:23:16):\n嗯哼，漂亮。"
+    },
+    {
+      "en": "Hamel Husain (00:23:16):\nSo it is hallucinating something that doesn't exist. Then you kind of have to bring your context as an engineer, or even product content, and say, \"Hey, this is kind of weird. We shouldn't be telling a person about virtual tour when it's not offered.\"",
+      "zh": "Hamel Husain (00:23:16):\n所以它在幻觉出一个不存在的东西。这时候你就得带入自己作为工程师、或者作为产品人的背景知识，说：\"诶，这有点怪。我们明明不提供线上看房，就不该跟人家说有。\""
+    },
+    {
+      "en": "(00:23:32):\nSo you would say, \"Okay, offered virtual tour,\" and you just write the note. So you can see there's a diversity of different kinds of errors that we're seeing, and we're actually learning a lot about your application in a very short amount of time.",
+      "zh": "(00:23:32):\n于是你写下：\"提供了线上看房\"，就这么记一笔。可以看到，我们遇到的错误类型五花八门，而我们在很短的时间里就对你的应用有了大量了解。"
+    },
+    {
+      "en": "Shreya Shankar (00:23:55):\nOne common question that we get from people at this stage is, \"Okay, I understand what's going on. Can I ask an LLM to do this process for me?\"",
+      "zh": "Shreya Shankar (00:23:55):\n在这个阶段，我们经常被问到一个问题：\"好，我明白怎么回事了。那我能不能让 LLM 替我做这套流程？\""
+    },
+    {
+      "en": "Lenny Rachitsky (00:24:04):\nMm, great question.",
+      "zh": "Lenny Rachitsky (00:24:04):\n嗯，好问题。"
+    },
+    {
+      "en": "Shreya Shankar (00:24:04):\nAnd I loved Hamel's most recent example because what we usually find when we try to ask an LLM to do this error analysis is it just says the trace looks good because it doesn't have the context needed to understand whether something might be bad product smell or not. For example, the hallucination about scheduling the tour, right? I can guarantee you, I would bet money on this, if I put that into chat GPT and asked, \"Is there an error?\" it would say, \"No, did a great job.\"",
+      "zh": "Shreya Shankar (00:24:04):\n我特别喜欢 Hamel 刚才那个例子，因为我们试着让 LLM 做这种错误分析时，通常的结果就是它说这条 trace 看起来没问题——因为它缺少必要的上下文，判断不出某个地方是不是有产品上的坏味道。比如刚才那个关于预约看房的幻觉，对吧？我敢打包票，我敢拿钱打赌：如果我把那段丢进 ChatGPT，问\"这里有错误吗？\"，它一定会说：\"没有，做得很好。\""
+    },
+    {
+      "en": "(00:24:34):\nBut Hamel had the context of knowing, \"Oh, we don't actually have this virtual tour functionality,\" right? So I think, in these cases, it's so important to make sure you are manually doing this yourself. And we can talk a little bit more about when to use LLMs in the process later, but number one pitfall right here is people are like, \"Let me automate this with an LLM.\"",
+      "zh": "(00:24:34):\n但 Hamel 知道内情：\"我们其实根本没有线上看房这个功能。\"所以我认为，在这类情况下，一定要确保是你自己手动在做这件事。稍后我们可以再聊聊在这个流程中什么时候该用 LLM，但眼下最大的坑就是有人说：\"我用 LLM 把这一步自动化了吧。\""
+    },
+    {
+      "en": "Lenny Rachitsky (00:24:55):\nDo you think we'll get to a place where an agent can do this, where it has that context?",
+      "zh": "Lenny Rachitsky (00:24:55):\n你觉得未来有可能做到吗？比如某个 agent 掌握了这些上下文，就能干这件事？"
+    },
+    {
+      "en": "Shreya Shankar (00:24:58):\nOh, no. No, no, no. Sorry. There are parts of error analysis that an LLM is suited for, which we could talk about later in this podcast. But right now, in this stage of free form, note-taking is not the place for an LLM.",
+      "zh": "Shreya Shankar (00:24:58):\n哦，不。不不不，抱歉。错误分析里确实有些环节适合交给 LLM，我们在这期播客后面可以聊。但就现在这个阶段——自由形式地记笔记——不是 LLM 该上场的地方。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:25:13):\nGot it. And this is something you call open coding, this step?",
+      "zh": "Lenny Rachitsky (00:25:13):\n明白了。这一步你们称之为开放编码（open coding），对吧？"
+    },
+    {
+      "en": "Shreya Shankar (00:25:14):\nYes, absolutely.",
+      "zh": "Shreya Shankar (00:25:14):\n对，完全正确。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:25:17):\nCool. Another term that you used in your posts that I love and that fits into this step is this idea of a benevolent dictator. Maybe just talk about what that is, and maybe, Shreya, cover that.",
+      "zh": "Lenny Rachitsky (00:25:17):\n好。你们在文章里还用过另一个词，我很喜欢，也正好属于这一步——\"仁慈的独裁者\"（benevolent dictator）。能讲讲这是什么意思吗？Shreya，要不你来说？"
+    },
+    {
+      "en": "Shreya Shankar (00:25:27):\nYeah, so Hamel actually came up with this term.",
+      "zh": "Shreya Shankar (00:25:27):\n好啊，其实这个词是 Hamel 想出来的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:25:29):\nOkay, maybe Hamel cover that, actually.",
+      "zh": "Lenny Rachitsky (00:25:29):\n好吧，那还是让 Hamel 来讲。"
+    },
+    {
+      "en": "Hamel Husain (00:25:33):\nNo problem. And we'll actually show the LLM automation in this example, because we're going to take this example, we're going to go all the way through.",
+      "zh": "Hamel Husain (00:25:33):\n没问题。我们在这个例子里还会顺带展示怎么用 LLM 做自动化，因为我们会拿这个例子一路走到底。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:25:40):\nAmazing.",
+      "zh": "Lenny Rachitsky (00:25:40):\n太好了。"
+    },
+    {
+      "en": "Hamel Husain (00:25:41):\nAnd so benevolent dictator is just a catchy term for the fact that when you're doing this open coding, a lot of teams get bogged down in having a committee do this. And for a lot of situations, that's wholly unnecessary. People get really uncomfortable with, \"Okay, we want everybody on board. We want everybody involved,\" so on and so forth. You need to cut through the noise. And a lot of organizations, if you look really deeply, especially small, medium-sized companies, you can appoint one person whose tastes that you trust. And you can do this with a small number of people and often one person, and it's really important to make this tractable. You don't want to make this process so expensive that you can't do it. You're going to lose out.",
+      "zh": "Hamel Husain (00:25:41):\n所谓\"仁慈的独裁者\"，其实就是给一个现象起了个朗朗上口的名字：在做开放式编码时，很多团队会卡在\"要组个委员会来做这件事\"上。而在很多情况下，这完全没必要。大家会特别别扭：\"不行，我们得让所有人都认可，得让所有人都参与进来\"，诸如此类。你得把这些噪音砍掉。如果你深入去看，会发现很多组织——尤其是中小型公司——完全可以指定一个人，一个你信得过其品味的人。这件事用很少的人就能做，往往一个人就够了，而让它变得可执行非常重要。你不能把这个流程搞得贵到根本做不下去，那样你就亏了。"
+    },
+    {
+      "en": "(00:26:36):\nSo that's the idea behind benevolent dictator, is, \"Hey, you need to simplify this across as many dimensions as you can.\" Another thing that we'll talk about later is when it goes to building an LLM as a judge, you need a binary score. You don't want to think about, \"Is this like a 1, 2, 3, 4, 5?\" Like, assign a score to it. You can't. That's going to slow it down.",
+      "zh": "(00:26:36):\n这就是\"仁慈的独裁者\"背后的思路：\"嘿，你得在尽可能多的维度上把这件事简化。\"另一件我们后面会聊到的事是，到了构建 LLM as a judge（用 LLM 当裁判）这一步时，你需要的是二元评分。别去想\"这算 1 分、2 分、3 分、4 分还是 5 分？\"——给它打个分数吧。你打不出来，那只会拖慢进度。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:26:59):\nJust to make sure this benevolent dictator point is really clear, basically, this is the person that-",
+      "zh": "Lenny Rachitsky (00:27:00):\n为了把\"仁慈的独裁者\"这一点说清楚，基本上，这个人就是——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:27:00):\nMake sure this benevolent dictator point is really clear. Basically, this is the person that does this note-taking, and ideally they're the expert on the stuff. So if it's law stuff, maybe there's a legal person that owns this, it could be a product manager. Give us advice on who this person should be?",
+      "zh": "Lenny Rachitsky (00:27:00):\n把\"仁慈的独裁者\"这点说清楚。基本上，这个人就是负责做这些笔记的人，而且理想情况下他是相关领域的专家。比如涉及法律，可能就由一位法务来负责；也可能是产品经理。给我们点建议，这个人应该由谁来当？"
+    },
+    {
+      "en": "Hamel Husain (00:27:16):\nYeah. It should be the person with domain expertise. So in this case, it would be the person who understands the business of leasing, apartment leasing, and has context to understand if this makes sense. It's always a domain expert, like you said. Okay. For legal, it would be a law person. For mental health, it would be the mental health expert, whether that's a psychiatrist or someone else.",
+      "zh": "Hamel Husain (00:27:16):\n对，应该是有领域专业知识的人。就这个例子而言，就是懂公寓租赁这门生意、有足够背景判断回答是否合理的那个人。就像你说的，永远是领域专家。法律方面，就是法务；心理健康方面，就是心理健康专家，可能是精神科医生，也可能是别的什么人。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:27:41):\nCool.",
+      "zh": "Lenny Rachitsky (00:27:41):\n好。"
+    },
+    {
+      "en": "Hamel Husain (00:27:42):\nThough oftentimes, it is the product manager.",
+      "zh": "Hamel Husain (00:27:42):\n不过很多时候，这个人就是产品经理。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:27:44):\nCool. So the advice here is pick that person. It may not feel so super fair that they're the one in charge and they're the dictator, but they're benevolent. It's going to be okay.",
+      "zh": "Lenny Rachitsky (00:27:44):\n好。所以这里的建议就是：把这个人挑出来。让他一个人说了算、当那个\"独裁者\"，可能感觉不那么公平，但他是仁慈的，不会有问题的。"
+    },
+    {
+      "en": "Hamel Husain (00:27:52):\nYeah. It's going to be okay. It's not perfection. You're just trying to make progress and get signal quickly so you have an idea of what to work on because it can become infinitely expensive if you're not careful.",
+      "zh": "Hamel Husain (00:27:52):\n对，不会有问题。这不是追求完美，你只是想推进下去、快速拿到信号，好知道该往哪儿使劲——因为如果不小心，这件事的成本可以无限膨胀。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:28:07):\nYeah. Okay, cool. Let's go back to your examples.",
+      "zh": "Lenny Rachitsky (00:28:07):\n嗯，好。我们回到你的例子上。"
+    },
+    {
+      "en": "Hamel Husain (00:28:09):\nYeah, no problem. So this is another example where we have someone saying, \"Okay. Do you have any specials?\" And the assistant or the AI responds, \"Hey, we have a 5% military discount.\" User responds, and it switches the subject, \"Can you tell me how many floors there are? Do you have any one-bedrooms available or one-bedrooms on the first floor?\" And the AI responds, \"Yeah, okay. We have several one-bedroom apartments available.\" And then the user wants to confirm, \"Any of those on the first floor and how much are the one-bedrooms?\" And then also, it's a current resident, so they're also asking, \"I need a maintenance request.\"",
+      "zh": "Hamel Husain (00:28:09):\n好，没问题。这是另一个例子：用户问\"你们有什么优惠吗？\"助手，也就是 AI，回答\"我们有军人 5% 的折扣。\"接着用户回复，话题一转：\"能告诉我这楼有几层吗？你们有一居室空着吗？或者一楼有一居室吗？\"AI 回答：\"有的，我们有好几套一居室公寓可租。\"然后用户想确认一下：\"这些里面有一楼的吗？一居室多少钱？\"另外，这位还是现有住户，所以他同时还提了一句：\"我要报修。\""
+    },
+    {
+      "en": "(00:28:56):\nYou could see the messiness of the real world in here, and the assistant just calls a tool that says transfer call, but it doesn't say anything. It just abruptly does transfer call, so it's pretty jank, I would say. It's just not-",
+      "zh": "(00:28:56):\n你能在这里看到真实世界有多乱。而助手只是调用了一个叫\"转接电话\"的工具，什么话都没说，就这么突兀地转接了。我得说，这挺糙的（jank）。它就是不太——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:29:13):\nAnother jank.",
+      "zh": "Lenny Rachitsky (00:29:13):\n又一个\"糙\"。"
+    },
+    {
+      "en": "Hamel Husain (00:29:14):\nAnother kind of jank, a different kind of jank. So when you write the open note, you don't want to say jank, because what we want to do is we want to understand, and when we look at the notes later on, we want to understand what happened.",
+      "zh": "Hamel Husain (00:29:14):\n另一种糙，跟前面那种不一样的糙。所以在写开放式笔记时，你不会想写\"糙\"，因为我们想要的是理解发生了什么，等之后回头看这些笔记时，还能明白当时到底出了什么问题。"
+    },
+    {
+      "en": "(00:29:24):\nSo you just want to say, \"Did not confirm call transfer with user.\" And it doesn't have to be perfect. You just have to have a general idea of what's going on.",
+      "zh": "(00:29:24):\n所以你只要写：\"未与用户确认转接电话。\"不必写得完美，只要大致说清发生了什么就行。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:29:39):\nCool.",
+      "zh": "Lenny Rachitsky (00:29:39):\n好。"
+    },
+    {
+      "en": "Hamel Husain (00:29:39):\nSo, okay. So let's say we do, and Shreya and I, we recommend doing at least 100 of these. The question is always, \"How many of this do you do?\" And so there's not a magic number. We say 100 just because we know that as soon as you start doing this, once you do 20 of these, you will automatically find it so useful that you will continue doing it.",
+      "zh": "Hamel Husain (00:29:39):\n那么，假设我们真的开始做了——我和 Shreya 建议至少做 100 条。大家总会问：\"这得做多少条？\"其实没有一个魔法数字。我们说 100，是因为我们知道，一旦你开始做，做到第 20 条的时候，你就会自动觉得这事太有用了，然后自己接着做下去。"
+    },
+    {
+      "en": "(00:30:07):\nSo we just say 100 to mentally unblock you, so it's not intimidating. It's like, \"Don't worry, you're only going to do 100.\" And there is a term for that, so the right answer is, \"Keep looking at traces until you feel like you're not learning anything new.\" Maybe Shreya should talk about-",
+      "zh": "(00:30:07):\n所以我们说 100，只是为了帮你破除心理障碍，让它听起来不那么吓人：\"别担心，你只需要做 100 条。\"这件事其实有个专门的术语，正确的答案是：\"一直看 trace，直到你觉得再也学不到新东西为止。\"要不 Shreya 来讲讲——"
+    },
+    {
+      "en": "Shreya Shankar (00:30:30):\nYeah. So there's actually a term-",
+      "zh": "Shreya Shankar (00:30:30):\n好，确实有个术语——"
+    },
+    {
+      "en": "Hamel Husain (00:30:31):\n... that.",
+      "zh": "Hamel Husain (00:30:31):\n……这个。"
+    },
+    {
+      "en": "Shreya Shankar (00:30:31):\n... in data analysis and qualitative analysis called theoretical saturation. So what this means is when you do all of these processes of looking at your data, when do you stop? It's when you are theoretically saturating or you're not uncovering any new types of notes, new types of concepts, or nothing that will materially change the next part of your process.",
+      "zh": "Shreya Shankar (00:30:31):\n……在数据分析和定性分析里，叫\"理论饱和\"（theoretical saturation）。意思是：当你走完这一整套看数据的流程，什么时候可以停？就是当你达到理论饱和的时候——你不再发现新类型的笔记、新类型的概念，也没有任何会实质性改变你下一步流程的东西了。"
+    },
+    {
+      "en": "(00:30:57):\nAnd this kind of takes a little bit of intuition to develop, so typically, people don't really know when they've reached theoretical saturation yet. That's totally fine. When you do two or three examples or rounds of this, you will develop the intuition. A lot of people realize, \"Oh, okay. I only need to do 40, I only need to do 60. Actually, I only need to do 15.\" I don't know. Depends on the application and depends on how savvy you are with error analysis for sure.",
+      "zh": "(00:30:57):\n这需要一点直觉才能判断，所以通常人们一开始并不知道自己是不是已经理论饱和了。这完全没关系。做过两三个例子、两三轮之后，你就会培养出这种直觉。很多人会发现：\"哦，原来我只需要做 40 条，只需要 60 条。其实我只需要做 15 条。\"我也说不准，这取决于具体应用，也确实取决于你在错误分析上有多熟练。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:31:25):\nAnd your point about you're going to want to do a bunch. I imagine it's because you're just like, \"Oh, I'm discovering all these problems. I got to see what else is going on here.\"",
+      "zh": "Lenny Rachitsky (00:31:25):\n你说人会想做上一大堆，我猜是因为你会觉得：\"哇，我发现了这么多问题，我得再看看还有什么别的情况。\""
+    },
+    {
+      "en": "Shreya Shankar (00:31:33):\nExactly.",
+      "zh": "Shreya Shankar (00:31:33):\n正是如此。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:31:34):\nIs that right?",
+      "zh": "Lenny Rachitsky (00:31:34):\n是这样吧？"
+    },
+    {
+      "en": "Shreya Shankar (00:31:34):\nAnd promise, at some point, you're not going to discover new types of problems.",
+      "zh": "Shreya Shankar (00:31:34):\n而且我保证，到某个点上，你就不会再发现新类型的问题了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:31:39):\nYeah. Awesome. So let's say you did 100 of these, what's the next step?",
+      "zh": "Lenny Rachitsky (00:31:39):\n嗯，太好了。那假设你已经做了 100 条，下一步是什么？"
+    },
+    {
+      "en": "Hamel Husain (00:31:42):\nYeah. Okay. So you did 100 of these. Now you have all these notes. So this is where you can start using AI to help you. So the part where you looked at this data is important, like we discussed. You don't want to automate this part too much.",
+      "zh": "Hamel Husain (00:31:42):\n好。你做了 100 条，现在手上有一大堆笔记。这时候就可以开始让 AI 来帮你了。就像我们讨论过的，亲自看数据这一步很重要，你不该把这一步过度自动化。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:31:59):\nHumans will still have jobs. This is the takeaway here. That's great.",
+      "zh": "Lenny Rachitsky (00:31:59):\n人类还是有工作的。这就是本段的要点，挺好。"
+    },
+    {
+      "en": "Hamel Husain (00:32:02):\nYes.",
+      "zh": "Hamel Husain (00:32:02):\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:32:02):\nJust reviewing traces. At least there's one job left for now. Great.",
+      "zh": "Lenny Rachitsky (00:32:02):\n就是看 trace。至少眼下还剩一份工作。不错。"
+    },
+    {
+      "en": "Hamel Husain (00:32:06):\nSo, yeah. Exactly. And so, okay. You have all these notes. Now, to turn this into something useful, you can do basic counting. So basic counting is the most powerful analytical technique in data science because it's so simple and it's kind of undervalued in many cases, and so it's very approachable for people.",
+      "zh": "Hamel Husain (00:32:06):\n对，没错。好，你现在有了这一堆笔记。要把它变成有用的东西，你可以做最基础的计数。基础计数是数据科学里最强大的分析手段，因为它极其简单，而且在很多场合被低估了，同时对所有人来说都很容易上手。"
+    },
+    {
+      "en": "(00:32:33):\nAnd so the first thing you want to do is take these notes, and you can categorize them with an LLM, and so there's a lot of different ways to do that. Right before this podcast, I took three different coding agents or AI tools in how to categorize these notes. So one is, \"Okay, I uploaded into a cloud project, I uploaded a CSV of these notes, and I just exported them directly from this interface.\" There's a lot of different ways to do this, but I'm showing you the simple, stupid way, the most basic way of doing things.",
+      "zh": "(00:32:33):\n所以你要做的第一件事，就是把这些笔记拿过来，用 LLM 给它们分类，做法有很多种。就在录这期播客之前，我用三种不同的 coding agent 或 AI 工具试着给这些笔记分类。其中一种是：\"我把这些笔记的 CSV 上传到了一个 Claude 项目里，这份 CSV 是我直接从这个界面导出的。\"做法有很多，但我给你展示的是最笨、最土的那种，最基础的做法。"
+    },
+    {
+      "en": "(00:33:13):\nAnd so I dumped the CSV in here and I said, \"Please analyze the following CSV file.\" And I told it there's a metadata field that has a note in it, but what I said is I used the word open codes, and I said, \"Hey, I have different open codes,\" and that's a term of art. LLMs know what open codes are and they know what axial codes are because it is a concept that's been around for a really long time, so those words help me shortcut what I'm trying to do.",
+      "zh": "(00:33:13)：\n于是我把 CSV 丢进去，说：\"请分析下面这个 CSV 文件。\"我告诉它里面有个 metadata 字段存着备注。但我用的词是 open codes（开放式编码），我说：\"嘿，我有一堆不同的 open codes。\"这是个专业术语。LLM 知道什么是 open codes，也知道什么是 axial codes（主轴编码），因为这套概念已经存在很久了，所以这些词能帮我省事，直接表达我想干什么。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:33:46):\nThat's awesome. And the end of the prompt is telling it to create axial codes?",
+      "zh": "Lenny Rachitsky (00:33:46)：\n太棒了。提示词的最后是让它生成 axial codes？"
+    },
+    {
+      "en": "Hamel Husain (00:33:50):\nYes. Creating axial codes, so what it does is-",
+      "zh": "Hamel Husain (00:33:50)：\n对。生成 axial codes，它做的事情就是——"
+    },
+    {
+      "en": "Shreya Shankar (00:33:54):\nSo maybe it's worth talking about what are axial codes or what's the point here? You have a mess of open codes, and you don't have 100 distinct problems. Actually, many of them are repeats, but because you phrased them differently, and that you shouldn't have tried to create your taxonomy of failures as you're open coding. You just want to get down what's wrong and then organize, \"Okay, what's the most common failure mode?\"",
+      "zh": "Shreya Shankar (00:33:54)：\n也许值得先说说 axial codes 是什么、这一步的意义在哪。你手上是一堆乱七八糟的 open codes，但并不是真有 100 个各不相同的问题。其实很多是重复的，只是你表述的方式不一样。而且在做开放式编码的时候，你不该急着去搭建自己的失败分类体系。你只要先把哪里出了问题记下来，然后再来梳理：\"好，最常见的失败模式是什么？\""
+    },
+    {
+      "en": "(00:34:19):\nSo the purpose, axial code basically is just a failure mode. It's the label or category. And what our goal is, is to get to this clusters of failure modes and figure out what is the most prevalent, so then you can go and run and attack that problem.",
+      "zh": "(00:34:19)：\n所以 axial code 的目的，本质上就是一种失败模式，是一个标签或类别。我们的目标是把这些失败模式聚成一簇一簇，找出哪个最普遍，然后就可以动手去解决那个问题。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:34:36):\nThat is really helpful. Basically, just synthesizing all these-",
+      "zh": "Lenny Rachitsky (00:34:36)：\n这很有帮助。基本上就是把所有这些——"
+    },
+    {
+      "en": "Shreya Shankar (00:34:36):\nAbsolutely.",
+      "zh": "Shreya Shankar (00:34:36)：\n没错。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:34:39):\n... into categories and themes. Super cool. And we'll include this prompt in our show notes for folks so they don't have to sit there and screenshot it and try to type it up themselves.",
+      "zh": "Lenny Rachitsky (00:34:39)：\n……归纳成类别和主题。太酷了。我们会把这段提示词放进节目笔记里，这样大家就不用坐在那儿截图、再自己一个字一个字敲出来了。"
+    },
+    {
+      "en": "Hamel Husain (00:34:49):\nYeah. Great idea. And so Claude went ahead and analyzed the CSV file and decided how to parse it, blah, blah, blah. We don't need to worry about all that stuff, but it came up with a bunch of axial codes. Basically, axial codes are categories, like Shreya said. So one is, okay, capability limitations, misrepresentation, process and protocol violations, human handoff issues, communication, quality. It created these categories.",
+      "zh": "Hamel Husain (00:34:49)：\n对，好主意。Claude 接着就分析了这个 CSV 文件，决定怎么解析它，等等等等。这些我们不用操心，重点是它给出了一批 axial codes。就像 Shreya 说的，axial codes 基本就是类别。比如：能力局限、虚假陈述、流程与协议违规、人工转接问题、沟通、质量。它建出了这些类别。"
+    },
+    {
+      "en": "(00:35:18):\nNow, do I like all the categories? Not really. I like some of them. It's a good first stab at it. I would probably rename it a little bit because some of them are a bit too generic. Like what is capability limitation? That's a little bit too broad. It's not actionable. I want to get a little bit more actionable with it so that if I do decide it's a problem, I know what to do with it, but we'll discuss that in a little bit. So you can do this with anything, and this is the dumbest way to do it, but dumb sometimes is a good way to get started, so-",
+      "zh": "(00:35:18)：\n那我喜欢所有这些类别吗？并不。有些我挺喜欢。作为第一次尝试还不错。我大概会改改名字，因为有些太笼统了。比如\"能力局限\"是什么意思？这就有点太宽泛，没法落地行动。我希望它更能指导行动，这样一旦我认定这是个问题，我就知道该怎么处理。不过这个我们稍后再聊。总之，你可以用任何工具来做这件事，这是最笨的做法，但有时候笨办法恰恰是个好的起点，所以——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:35:49):\nAnd this is what LLMS are really good at, taking a bunch of information and synthesizing it.",
+      "zh": "Lenny Rachitsky (00:35:49)：\n而这正是 LLM 特别擅长的：拿一大堆信息，把它归纳出来。"
+    },
+    {
+      "en": "Shreya Shankar (00:35:53):\nAbsolutely. Synthesizing for us to make sense of, right? Note that it's not automatically proposing fixes or anything, that's our job, but now, we can wade through this mess of open codes a lot easier.",
+      "zh": "Shreya Shankar (00:35:53)：\n完全正确。归纳出来让我们能看懂，对吧？注意，它并没有自动提出修复方案之类的，那是我们的活儿。但现在，我们要在这堆乱糟糟的 open codes 里理出头绪，就容易多了。"
+    },
+    {
+      "en": "(00:36:05):\nAnother thing that's interesting here in this prompt to generate the axial codes is you can be very detailed if you want, right? You can say, \"I want each axial code to actually be some actionable failure mode,\" and maybe the LLM will understand that and propose it, or, \"I want you to group these open codes by what stage of the user story that it's in.\" So this is where you can be creative or do what's best for you as a product manager or engineer working on this, and that will help you do the improvement later.",
+      "zh": "(00:36:05)：\n这段生成 axial codes 的提示词里还有个有意思的地方：你想写多细都可以，对吧？你可以说：\"我希望每个 axial code 都是一个可落地行动的失败模式。\"也许 LLM 就能理解并照着提出来。或者说：\"我希望你按这些 open codes 处在用户故事的哪个阶段来分组。\"这就是你可以发挥创意的地方，或者按你作为产品经理、工程师的实际需要来定，这会帮你后面做改进。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:36:40):\nSo there's no definitive prompt of, \"Here's the one way to do it\"?",
+      "zh": "Lenny Rachitsky (00:36:40)：\n所以并不存在一个标准提示词，说\"就该这么做\"？"
+    },
+    {
+      "en": "Shreya Shankar (00:36:42):\nAbsolutely.",
+      "zh": "Shreya Shankar (00:36:42)：\n完全没有。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:36:43):\nYou're saying you can iterate, see what works for you?",
+      "zh": "Lenny Rachitsky (00:36:43)：\n你是说可以不断迭代，看什么对自己管用？"
+    },
+    {
+      "en": "Shreya Shankar (00:36:46):\nAbsolutely.",
+      "zh": "Shreya Shankar (00:36:46)：\n完全正确。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:36:46):\nIt's interesting the tools don't do this, or do they try and they just don't do a great job?",
+      "zh": "Lenny Rachitsky (00:36:46)：\n有意思的是，那些工具不做这件事，还是说它们试过、只是做得不够好？"
+    },
+    {
+      "en": "Shreya Shankar (00:36:50):\nNo, I don't think they do it. We've been screaming from the rooftops, \"Please, please-\"",
+      "zh": "Shreya Shankar (00:36:50)：\n不，我觉得它们没做。我们一直在扯着嗓子喊：\"求你们了，求你们了——\""
+    },
+    {
+      "en": "Lenny Rachitsky (00:36:54):\nOh, wow.",
+      "zh": "Lenny Rachitsky (00:36:54)：\n哦，哇。"
+    },
+    {
+      "en": "Shreya Shankar (00:36:55):\n\"... do this.\" I do think it's a little bit hard, right? Part of this whole experience with the eval scores Hamel and I are teaching are a lot of people don't actually know this, so maybe it's that people don't know this and they don't know how to build tools for it. And hopefully, we can demystify some of this magic.",
+      "zh": "Shreya Shankar (00:36:55)：\n\"——做这件事吧。\"我确实觉得这有点难，对吧？我和 Hamel 教的这整套 eval 方法，其中一部分很多人其实并不知道。所以可能就是因为大家不知道，也就不知道该怎么为此做工具。希望我们能把这里头的一些\"魔法\"讲明白，去掉神秘感。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:37:13):\nAnd just to double-click on this point, this is not a thing everyone does or knows. This is something you two developed based on your experience doing data analysis and data science at other companies?",
+      "zh": "Lenny Rachitsky (00:37:13)：\n再深挖一下这一点：这不是人人都在做、人人都知道的事。这是你们俩基于在其他公司做数据分析、数据科学的经验发展出来的？"
+    },
+    {
+      "en": "Shreya Shankar (00:37:23):\nWell, I want to caveat that we didn't invent error analysis. We don't actually want to invent things. That's bad signal. If somebody is coming to you with a way to do something that's entirely new and not grounded in hundreds of years of theory and literature, then you should, I don't know, be a little bit wary of that.",
+      "zh": "Shreya Shankar (00:37:23)：\n这里我得先声明一句：错误分析不是我们发明的。我们其实并不想发明什么东西，那是个不好的信号。如果有人拿着一套全新的做法来找你，而它完全没有几百年理论和文献的根基，那你应该……怎么说呢，稍微警惕一点。"
+    },
+    {
+      "en": "(00:37:42):\nBut what we tried to do was distill, \"Okay, what are the new tools and techniques that you need to make sense of the LLM error-out analysis?\" And then we created a curriculum or structured way of doing this. So this is all very tailored to LLMs, but the terms open coding, axial coding, are grounded in social science.",
+      "zh": "(00:37:42)：\n我们想做的是提炼：\"好，要搞懂 LLM 的错误分析，你需要哪些新工具和新技巧？\"然后我们把它做成了一套课程，或者说一套结构化的做法。所以这些内容都是针对 LLM 量身定制的，但 open coding、axial coding 这些术语，根子在社会科学里。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:38:04):\nAmazing. Okay. What's funny about you guys doing this is I just want to go do this somewhere. I don't have any AI product to do this on, but it's just like, \"Oh, this would be so fun.\" Just sit there and find all the problems I'm running into and categorize them and then try to fix them.",
+      "zh": "Lenny Rachitsky (00:38:04)：\n太赞了。好，你们做这件事有个好玩的地方：我现在就想找个地方去试试。我手上没有任何 AI 产品可以拿来做，但我就是觉得：\"哦，这肯定特别有意思。\"就坐在那儿，把我遇到的所有问题都找出来、分好类，然后试着一个个修掉。"
+    },
+    {
+      "en": "Shreya Shankar (00:38:18):\nI love that.",
+      "zh": "Shreya Shankar (00:38:18)：\n我很喜欢这个想法。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:38:19):\nHamel pulled up a video. What do you got going on here?",
+      "zh": "Lenny Rachitsky (00:38:19)：\nHamel 打开了一个视频。你这儿放的是什么？"
+    },
+    {
+      "en": "Hamel Husain (00:38:22):\nYeah. So I pulled up a video just to drive home Shreya's point. We are not inventing anything, so what you see on the screen here is Andrew Ng, one of the famous machine learning researchers in the world who have taught a lot of people, frankly, machine learning. And you can see this is an eight-year-old video, and he's talking about error analysis.",
+      "zh": "Hamel Husain (00:38:22)：\n对，我打开一个视频，就是为了印证 Shreya 的观点：我们没有发明任何东西。屏幕上这位是 Andrew Ng（吴恩达），世界上最著名的机器学习研究者之一，说实话，他教会了很多人机器学习。你可以看到这是一个八年前的视频，而他在讲的正是错误分析。"
+    },
+    {
+      "en": "(00:38:45):\nAnd so this is a technique that's been used to analyze stochastic systems for ages, and it's something that it was just using the same machine learning ideas and principles, just bringing them into here, because again, these are stochastic systems.",
+      "zh": "(00:38:45)：\n所以这是一项用来分析随机系统的技术，已经用了很久很久了。我们只是把同样的机器学习思想和原则搬到这里来，因为说到底，这些也是随机系统。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:39:01):\nAwesome. Well, one thing, we're working on getting Andrew on the podcast, we're chatting, so that will-",
+      "zh": "Lenny Rachitsky (00:39:01)：\n太好了。对了，第一，我们正在争取请 Andrew 上播客，已经在聊了，所以那会——"
+    },
+    {
+      "en": "Shreya Shankar (00:39:01):\nNice.",
+      "zh": "Shreya Shankar (00:39:01)：\n不错。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:39:05):\n... be really fun. Two, I love that my podcast episode just came out today is in your feed there, and it's standing out really well in that feed, so I'm really happy about that [inaudible 00:39:13].",
+      "zh": "Lenny Rachitsky (00:39:05)：\n……非常有意思。第二，我很喜欢看到我今天刚发布的那期播客就在你的推荐流里，而且在那个流里特别显眼，我很开心 [听不清 00:39:13]。"
+    },
+    {
+      "en": "Hamel Husain (00:39:13):\nVery nice. Yeah. The recommendation algorithm is quite good.",
+      "zh": "Hamel Husain (00:39:13)：\n很好。是啊，推荐算法相当不错。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:39:15):\nYes. Here we go. Hope you click on that. Don't screw my algorithm. Okay, cool. So we've done some synthesis. I know we're not going to go through the entire step. This is you have a whole course that takes many days to learn this whole process. What else do you want to share about how to go about this process?",
+      "zh": "Lenny Rachitsky (00:39:15)：\n是的。来吧，希望你点进去。别把我的算法搞坏了。好，酷。我们已经做了一些归纳。我知道我们不可能把整个流程走完——你们有一门要花好几天才能学完整套流程的课程。关于怎么做这件事，你还想分享些什么？"
+    },
+    {
+      "en": "Hamel Husain (00:39:31):\nOkay. So you can do this through anything, and the same thing works just fine in ChatGPT, the same exact prompt. You can see it made axial codes. I really like using Julius AI. It's one of my favorite tools.",
+      "zh": "Hamel Husain (00:39:31)：\n好。你用任何工具都能做，同样一段提示词在 ChatGPT 里也照样管用。你看，它也生成了 axial codes。我特别喜欢用 Julius AI，它是我最喜欢的工具之一。"
+    },
+    {
+      "en": "(00:39:45):\nJulius is kind of this third-party tool that uses notebooks. I personally like Jupiter notebooks a lot, and so it's more of a data science thing, but a lot of product managers that are kind of learning notebooks nowadays, and it's kind of cool. It's like a fun playground where you can write code and look at data. But we don't have to go deeply into that. Just wanted to mention, you can use a lot. AI is really good at this.",
+      "zh": "(00:39:45)：\nJulius 算是个第三方工具，用的是 notebook。我个人非常喜欢 Jupyter notebook，所以这更偏数据科学一点，不过现在也有不少产品经理在学 notebook，挺酷的。它就像一个好玩的游乐场，你可以在里面写代码、看数据。但我们不必深入讲这个。只是想提一句：可用的工具很多，AI 真的很擅长这件事。"
+    },
+    {
+      "en": "(00:40:10):\nSo let's go to the fun part. Here we go. So now we have these axial codes. So the first thing I like to do, I have these open codes, and I have the axial codes, let's say, that we assigned from the cloud project or the ChatGPT. And so what I do is I collect them first and I take a look, like, \"Does these axial codes make sense?\" And I look at the correspondence between the different axial codes and the open codes, and I go through an exercise and I say, \"Hmm. Do I like these codes? Can I make them better? Can I refine them? Can I make them more specific?\" Instead of being generic, I make them very specific and actionable.",
+      "zh": "(00:40:10):\n好，我们进入有意思的部分。开始吧。现在我们有了这些主轴编码（axial codes）。我喜欢做的第一件事是：我手上有开放式编码（open codes），也有主轴编码——比如说是 Claude 项目或者 ChatGPT 帮我们归纳出来的。我会先把它们收集起来看一遍，问自己：\"这些主轴编码合理吗？\"然后我会看不同主轴编码和开放式编码之间的对应关系，做一轮这样的练习，问自己：\"嗯，我满意这些编码吗？能不能做得更好？能不能再精炼一点？能不能更具体一点？\"不要笼统，要非常具体、可执行。"
+    },
+    {
+      "en": "(00:40:59):\nSo you see the ones that I came up with here are tour scheduling, rescheduling issues, human handoff or transfer issue, formatting error with an output, conversational flow. We saw the conversational flow issue with the text messages. Making follow-up promises not kept.",
+      "zh": "(00:40:59):\n你看我这里归纳出来的有：行程预约、改期问题、转人工或转接问题、输出格式错误、对话流程。对话流程的问题我们在那些短信里就见过。还有承诺了后续跟进却没兑现。"
+    },
+    {
+      "en": "(00:41:18):\nAnd so basically, what I can do, what you can do now is you have these axial codes, and so I just collect them into a list, so this is an Excel formula. Just collect these codes into a list, and now we have a comma-separated list of these codes. And then what you can simply do is you could take your notes that you have, those open codes, and you can tell an AI, and this is using Gemini and AI just for simplicity, this is, again, we're trying to keep it simple, categorize the following note into one of the following categories as always.",
+      "zh": "(00:41:18):\n基本上，你现在能做的是：手上有了这些主轴编码，我就把它们收进一个列表里——这是一个 Excel 公式，把这些编码收成一个列表，于是我们就得到了一个用逗号分隔的编码清单。接下来很简单，你把之前记的那些笔记，也就是开放式编码，交给 AI——这里为了简单起见用的是 Gemini 和 AI，还是那句话，我们尽量保持简单——让它\"把下面这条笔记归入以下类别之一\"，一如既往。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:41:56):\nFor folks watching, I like all these different prompts and formulas you're sharing. This is the Google Sheets AI prompt.",
+      "zh": "Lenny Rachitsky (00:41:56):\n对正在看的观众说一句，我很喜欢你分享的这些提示词和公式。这是 Google Sheets 的 AI 提示词。"
+    },
+    {
+      "en": "Shreya Shankar (00:42:04):\nHuge fan.",
+      "zh": "Shreya Shankar (00:42:04):\n超级好用。"
+    },
+    {
+      "en": "Hamel Husain (00:42:07):\nAnd so basically, what you could do is you can categorize your traces into one of the buckets, and that's what we have here. We have categorized all those problems that we encountered into one of these things.",
+      "zh": "Hamel Husain (00:42:07):\n基本上，你可以把自己的 trace 归到某一个桶里，这就是我们现在做的。我们把遇到的所有问题都归到了这些类别中的某一类。"
+    },
+    {
+      "en": "Shreya Shankar (00:42:22):\nAnd this is automatic, which is very exciting. I mean, the AI is doing it. So this also drives home the point that your open codes have to be detailed, right? You can't just say janky because if the AI is reading janky, it's not going to be able to categorize it. Even a human wouldn't, right? It would have to go and remember why you said janky, so it's important to be somewhat detailed in your open code.",
+      "zh": "Shreya Shankar (00:42:22):\n而且这是自动完成的，特别令人兴奋。我是说，是 AI 在做这件事。这也再次说明了一点：你的开放式编码必须写得足够详细，对吧？你不能只写\"怪怪的\"（janky），因为 AI 读到\"怪怪的\"，它没法归类。换成人也一样，对吧？人还得回去回忆你当初为什么说\"怪怪的\"。所以开放式编码写得稍微详细一些很重要。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:42:45):\nOkay. So avoid the word janky. It's a good rule of thumb.",
+      "zh": "Lenny Rachitsky (00:42:45):\n好，所以别用\"怪怪的\"这个词。这是个不错的经验法则。"
+    },
+    {
+      "en": "Shreya Shankar (00:42:48):\nYeah. Or have it with 10 other words.",
+      "zh": "Shreya Shankar (00:42:48):\n是的。或者你在它旁边再加十个词。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:42:48):\nOh, okay. What is-",
+      "zh": "Lenny Rachitsky (00:42:48):\n哦，好吧。什么是——"
+    },
+    {
+      "en": "Hamel Husain (00:42:48):\nYeah. I was being funny.",
+      "zh": "Hamel Husain (00:42:48):\n对，我刚才是开玩笑的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:42:52):\nYeah, okay. What are some of those other words that people often use that you think are not good?",
+      "zh": "Lenny Rachitsky (00:42:52):\n好，明白。那还有哪些人们常用、但你觉得不太好的词？"
+    },
+    {
+      "en": "Shreya Shankar (00:42:57):\nI don't think it's specific words. I think it's just people are not detailed enough in the open code, so it's hard to do the categorization.",
+      "zh": "Shreya Shankar (00:42:57):\n我觉得不是某几个具体的词的问题，而是人们在开放式编码里写得不够详细，导致很难做归类。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:43:04):\nGreat. And by the way, the reason you have to map them back is because, say, Claude or ChatGPT gave you suggestions and you change them and iterated on them, so you can't just go back and say, \"Cool, whatever,\" in each bucket?",
+      "zh": "Lenny Rachitsky (00:43:04):\n很好。顺便问一下，之所以要把它们映射回去，是因为比如说 Claude 或 ChatGPT 给了你建议，而你做了修改、做了迭代，所以你不能直接回头对每个桶说一句\"行，就这样吧\"？"
+    },
+    {
+      "en": "Hamel Husain (00:43:16):\nYeah, yeah.",
+      "zh": "Hamel Husain (00:43:16):\n对，对。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:43:17):\nGreat.",
+      "zh": "Lenny Rachitsky (00:43:17):\n很好。"
+    },
+    {
+      "en": "Hamel Husain (00:43:17):\nThat's a really good question, actually. It's good to iterate and think about it a little bit like, \"Do I like these open codes? Do these actually make sense to me?\" Just like anything that AI does, it's really good to kind of put yourself in the middle just a little bit.",
+      "zh": "Hamel Husain (00:43:17):\n这其实是个非常好的问题。值得迭代一下，稍微想一想：\"我满意这些开放式编码吗？它们对我来说真的说得通吗？\"就像 AI 做的任何事情一样，让自己稍微介入其中一点，是很有好处的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:43:32):\nIt's in the loop. Still space for us. Great.",
+      "zh": "Lenny Rachitsky (00:43:32):\n人在回路中（in the loop）。还是有我们的位置的。很好。"
+    },
+    {
+      "en": "Shreya Shankar (00:43:34):\nOne of the things that I like to do with this step if I'm trying to use AI to do this labeling, is also have a new category called none of the above. So an AI can actually say, \"None of the above,\" in the axial code, and that informs me, \"Okay, my axial codes are not complete. Let's go look at those open codes, let's figure out what some new categories are or figure out how to reword my other axial codes.\"",
+      "zh": "Shreya Shankar (00:43:34):\n在这一步，如果我想用 AI 来做打标，我喜欢做的一件事是再加一个新类别，叫\"以上都不是\"。这样 AI 就可以在主轴编码里给出\"以上都不是\"，这会告诉我：\"好吧，我的主轴编码还不完整。我们回去看看那些开放式编码，弄清楚该新增哪些类别，或者该怎么重新措辞我现有的主轴编码。\""
+    },
+    {
+      "en": "Lenny Rachitsky (00:44:00):\nAwesome. And what's cool about this is you don't need to do this many, many times.",
+      "zh": "Lenny Rachitsky (00:44:00):\n太棒了。而且这套做法很酷的一点是，你不需要做很多很多次。"
+    },
+    {
+      "en": "Shreya Shankar (00:44:03):\nNo.",
+      "zh": "Shreya Shankar (00:44:03):\n不需要。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:44:04):\nFor most products, you do this process once, and then you build on it, I imagine, and you just tweak it over time?",
+      "zh": "Lenny Rachitsky (00:44:04):\n我猜对大多数产品来说，这个流程你做一次，然后在它的基础上继续搭建，随时间微调就行了？"
+    },
+    {
+      "en": "Shreya Shankar (00:44:09):\nAbsolutely. And it gets so fast. People do this once a week, and you can do all of this in 30 minutes, and suddenly your product is so much better than if you were never aware of any of these problems.",
+      "zh": "Shreya Shankar (00:44:09):\n完全正确。而且会变得非常快。有人每周做一次，整套流程 30 分钟就能搞定，然后你的产品一下子就比那些完全不知道这些问题存在的情况好太多了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:44:23):\nYeah. It's absurd to feel like you wouldn't know this is happening. Watching this happening, I'm like, \"How could you not do this to your product?\"",
+      "zh": "Lenny Rachitsky (00:44:23):\n是啊。居然会不知道自己的产品在发生这些事，这太离谱了。看着这个过程，我心里想的是：\"你怎么能不对自己的产品做这件事？\""
+    },
+    {
+      "en": "Shreya Shankar (00:44:31):\nA lot of people have no idea.",
+      "zh": "Shreya Shankar (00:44:31):\n很多人根本毫无概念。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:44:31):\nMost people. Yeah. We'll talk about that. There's a whole debate around this stuff that we want to talk about. Okay, cool. So you have the sheet. What comes next?",
+      "zh": "Lenny Rachitsky (00:44:31):\n大多数人都是。是的，我们后面会聊到这个。围绕这件事有一整场争论，我们想聊聊。好，那么表格有了，接下来是什么？"
+    },
+    {
+      "en": "Hamel Husain (00:44:40):\nOkay. So here's sort of the big unveil. This is the magic moment right now. So we have all these codes that we applied, the ones that we like on our traces. Now, you can do the ta-da, you can count them.",
+      "zh": "Hamel Husain (00:44:40):\n好，接下来算是揭晓大幕的时刻，这就是见证魔法的瞬间。我们已经把所有认可的编码打到了 trace 上。现在，你可以来一个\"当当当当\"——你可以数它们了。"
+    },
+    {
+      "en": "(00:44:56):\nSo here's a pivot table, and we just can do pivot table on those, and we can count how many times those different things occurred. So what do we find? Find on these traces that we categorized? We found 17 conversational flow issues. And I really like pivot tables because you can do cool things. You can double-click on these. You can say, \"Oh, okay. Let me take a look at those,\" but that's going into an aside about pivot tables, how cool they are.",
+      "zh": "(00:44:56):\n这是一个数据透视表，我们直接对这些数据做个透视表，就能数出各类问题分别出现了多少次。那我们发现了什么？在这些归好类的 trace 里，我们发现了 17 个对话流程问题。我特别喜欢数据透视表，因为你能玩出很多花样。你可以双击这些数字，然后说：\"哦，好，让我看看具体是哪些。\"不过那就扯到数据透视表有多好用的题外话上去了。"
+    },
+    {
+      "en": "(00:45:25):\nBut now, we have just a nice, rough cut of what are our problems? And now, we have gone from chaos to some kind of thinking around, \"Oh, you know what? These are my biggest problems. I need to fix conversational issues, maybe these human handoff issues.\" It's not necessarily the count is the most important thing. It might be something that's just really bad and you want to fix that, but okay. Now, you have some way of looking at your problem, and now you can think about whether you need evals for some of these.",
+      "zh": "(00:45:25):\n但现在，我们对\"我们的问题是什么\"已经有了一个不错的粗略切分。我们从一团混乱走到了某种思考：\"哦，你知道吗？这些就是我最大的问题。我得修对话流程的问题，也许还有这些转人工的问题。\"数量本身不一定是最重要的。可能某个问题就是特别严重，你想先把它修掉。但总之，现在你有了一种审视自己问题的方式，接下来就可以考虑，其中哪些需要写 eval。"
+    },
+    {
+      "en": "(00:46:07):\nSo there might be some of these things that might be just dumb engineering errors that you don't need to write an eval for because it's very obvious on how to fix them. Maybe the formatting error with output, maybe you just forgot to tell the LLM how you want it to be formatted, and you didn't even say that in the prompt. So just go ahead and fix the prompt maybe, and we can decide, \"Okay, do you want to write an eval for that?\" You might still want to write an eval for that because you might be able to test that with just code. You could just test the string, does it have the right formatting potentially? Without running an LLM.",
+      "zh": "(00:46:07):\n这里面有些可能只是低级的工程错误，根本不需要为它写 eval，因为怎么修一目了然。比如输出格式错误，也许你只是忘了告诉 LLM 你想要什么格式，提示词里压根没提。那就直接去改提示词好了，然后我们再判断：\"好，你要不要为这个写一个 eval？\"你可能仍然想写一个，因为这件事也许光用代码就能测。你完全可以只测那个字符串，看它的格式对不对，不用跑 LLM。"
+    },
+    {
+      "en": "(00:46:53):\nSo there's a cost-benefit trade-off to evals. You don't want to get carried away with it, but you want to usually ground yourself in your actual errors. You don't want to skip this step. And so the reason I'm kind of spending so much time on this is this is where people get lost. They go straight into evals like, \"Let me just write some tests,\" and that is where things go off the rails.",
+      "zh": "(00:46:53):\n所以 eval 是有成本收益权衡的。你不希望在这上面走火入魔，但通常你希望把自己锚定在真实发生的错误上。这一步不能跳过。我之所以在这上面花这么多时间，就是因为人们最容易在这里迷失方向。他们直接一头扎进 eval，\"我来写点测试吧\"，事情就是从那里开始脱轨的。"
+    },
+    {
+      "en": "(00:47:24):\nOkay. So let's say we want to tackle one of these things. So for example, let's say we want to tackle this human handoff issue, and we're like, \"Hmm, I'm not really sure how to fix this. That's a kind of subjective sort of judgment call on should we be handing off to a human? And I don't know immediately how to fix it. It's not super obvious per se. Yeah. I can change my prompt, but I'm not sure. I'm not 100% sure.\"",
+      "zh": "(00:47:24):\n好，假设我们想解决其中一个问题。比如说，我们想解决这个转人工的问题，然后心里想：\"嗯，我不太确定该怎么修。要不要转给人工，这是个偏主观的判断。我一下子也不知道怎么修，本身并不那么显而易见。是的，我可以改提示词，但我不确定，我不是百分之百有把握。\""
+    },
+    {
+      "en": "(00:47:56):\nWell, that might be sort of an interesting thing for an LLM as a judge, for example. So there's different kinds of evals. One is code-based, which you should try to do if you can because they're cheaper. LLM as a judge is something, it's like a meta eval. You have to eval that eval to make sure the LLM that's judging is doing the right thing, which we'll talk about in a second.",
+      "zh": "(00:47:56):\n那这可能就是个适合用 LLM as a judge（让 LLM 当裁判）的场景。eval 有不同的种类。一种是基于代码的，只要能用你就应该优先用，因为更便宜。LLM as a judge 则有点像是一种元 eval（meta eval）：你必须对这个 eval 本身再做评估，确保充当裁判的那个 LLM 判断得对，这个我们马上会讲。"
+    },
+    {
+      "en": "(00:48:25):\nSo, okay. LLM as a judge, that's one thing. Okay. How do you build an LLM as a judge?",
+      "zh": "(00:48:25):\n好，LLM as a judge，这是一种。那么，怎么构建一个 LLM as a judge？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:48:31):\nBefore we get into that actually, just to make sure people know exactly what you're describing there, these two types of evals. One is you said it's code-based and one is LLM as judge. Maybe Shreya, just help us understand what code-based eval even is? It's essentially a unit test? Is that a simple way to think about it?",
+      "zh": "Lenny Rachitsky (00:48:31):\n在讲这个之前，为了确保大家清楚你说的到底是什么——这两类 eval，一类你说是基于代码的，一类是 LLM as a judge。要不 Shreya 你来帮我们理解一下，基于代码的 eval 究竟是什么？它本质上就是一个单元测试吗？这么理解是不是最简单的方式？"
+    },
+    {
+      "en": "Shreya Shankar (00:48:46):\nYeah. Maybe eval is not the right term here, but think automated evaluator. So when we find these failure modes, one of the things we want is, \"Okay. Can we now go check the prevalence of that failure mode in an automated way without me manually labeling and doing all the coding and the grouping, and I want to run it on thousands and thousands of traces, I want to run it every week.\" That is, okay. You should probably build an automated evaluator to check for that failure mode.",
+      "zh": "Shreya Shankar (00:48:46):\n对。这里用\"eval\"这个词可能不太准确，你就把它想成一个自动化的评估器。当我们发现这些失败模式之后，我们想要的一件事就是：\"好，现在能不能用自动化的方式去检查这个失败模式出现的频率，不用我手动打标签、做所有的编码和归类？我想在成千上万条 trace 上跑，我想每周都跑一遍。\"这时候你就应该构建一个自动化评估器，专门检查那个失败模式。"
+    },
+    {
+      "en": "(00:49:12):\nNow, when we're saying code-based versus LLM-based, we're saying, \"Okay. So maybe I could write a Python function or a piece of code to check whether that failure mode is present in a trace or not.\" And that's possible to do for certain things like checking the output is JSON, or checking that it's markdown, or checking that it's short. These are all things you can capture in code or you could approximately capture in code.",
+      "zh": "(00:49:12):\n所谓基于代码的和基于 LLM 的，意思是：\"好，也许我可以写一个 Python 函数或者一段代码，来检查某条 trace 里有没有出现那个失败模式。\"有些事情是可以这么做的，比如检查输出是不是 JSON、是不是 markdown、是不是够短。这些都能用代码捕捉，或者至少近似地捕捉到。"
+    },
+    {
+      "en": "(00:49:38):\nWhen we're talking about LLM judge here, we're saying that this is a complex failure mode and we don't know how to evaluate in an automated way. So maybe we will try to use an LLM to evaluate this very, very narrow, specific failure mode of handoffs.",
+      "zh": "(00:49:38):\n而当我们说到 LLM judge（LLM 充当评判者）时，意思是这是一个复杂的失败模式，我们不知道怎么用自动化的方式去评估它。所以也许我们会试着用一个 LLM 来评估这个非常非常窄、非常具体的失败模式——交接（handoff）。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:49:56):\nSo just to try to mirror back what you're describing, you want to test what your, say, agent or AI product is doing. You ask it a question, it gets back with something.",
+      "zh": "Lenny Rachitsky (00:49:56):\n我试着把你说的复述一遍：你想测试你的 agent 或者 AI 产品在做什么。你问它一个问题，它返回一些东西。"
+    },
+    {
+      "en": "(00:50:05):\nOne way to test if it's giving you the right answer is if it's consistently doing the same thing, that you could write a code to tell you this is true or false. For example, will it ever say there's a virtual tour? So you could ask it.",
+      "zh": "(00:50:05):\n判断它给的答案对不对，有一种方式是看它是否始终如一地做同一件事，这样你就能写段代码告诉你结果是 true 还是 false。比如说，它会不会提到有虚拟看房？你可以直接问它。"
+    },
+    {
+      "en": "Shreya Shankar (00:50:18):\nYes.",
+      "zh": "Shreya Shankar (00:50:18):\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:50:18):\n\"Do you provide virtual tours?\" It says yes or no, and then you could write code to tell you if it's correct based on that specific answer.",
+      "zh": "Lenny Rachitsky (00:50:18):\n\"你们提供虚拟看房吗？\"它回答是或否，然后你就可以根据这个具体答案写代码来判断它对不对。"
+    },
+    {
+      "en": "(00:50:27):\nBut if you're asking about something more complicated and it's not binary, in one world, you need a human to tell you this is correct. The solution to avoid humans having to review all this every time automatically is LLMs replacing human judgment, and you'd call it an LLM as judge. The LLM as being the judge if this is correct or not.",
+      "zh": "(00:50:27):\n但如果你问的是更复杂的东西，答案不是二元的，那在某种情况下你就需要一个人来告诉你这是对的。要避免每次都得让人来审一遍，解决办法就是用 LLM 替代人的判断，你会把它叫做 LLM as judge——由 LLM 来当裁判，判断这个到底对不对。"
+    },
+    {
+      "en": "Shreya Shankar (00:50:47):\nAbsolutely. You nailed it.",
+      "zh": "Shreya Shankar (00:50:47):\n完全正确。你说到点子上了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:50:48):\nGreat.",
+      "zh": "Lenny Rachitsky (00:50:48):\n太好了。"
+    },
+    {
+      "en": "Shreya Shankar (00:50:49):\nSo people always think, \"Oh, this is at least as hard as my problem of creating the original agent.\" And it's not, because you're asking the judge to do one thing, evaluate one failure mode, so the scope of the problem is very small and the output of this LLM judge is pass or fail. So it is a very, very tightly scoped thing that LLM judges are very capable of doing very reliably.",
+      "zh": "Shreya Shankar (00:50:49):\n大家总会觉得：\"哦，这至少跟我从零搭那个 agent 一样难吧。\"其实不是，因为你只要求这个裁判做一件事：评估一个失败模式。所以问题的范围非常小，而这个 LLM judge 的输出就是通过或不通过。这是一件范围收得极紧的事，LLM judge 完全有能力做得非常可靠。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:51:18):\nAnd the goal here is just to have a suite of tests that run before you ship to production that tell you things are going the way you want them to? The way your agent is interacting is correct?",
+      "zh": "Lenny Rachitsky (00:51:18):\n那这里的目标就是有一套测试，在上线到生产环境之前跑一遍，告诉你一切都在按你期望的方向走？你的 agent 的交互方式是对的？"
+    },
+    {
+      "en": "Shreya Shankar (00:51:28):\nThe beautiful thing about LLM judges, you can use them in unit tests or CI, sure, but you could also use it online for monitoring, right? I can sample 1000 traces every day, run my LLM judge, real production traces, and see what the failure rate is there. This is not a unit test, but still now we get an extremely specific measure of application quality.",
+      "zh": "Shreya Shankar (00:51:28):\nLLM judge 美妙的地方在于，你当然可以把它用在单元测试或者 CI 里，但你也可以把它用在线上做监控，对吧？我可以每天采样 1000 条 trace，跑我的 LLM judge，都是真实的生产 trace，看看那里的失败率是多少。这不是单元测试，但我们照样得到了一个极其具体的应用质量度量。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:51:53):\nCool. That's a really great point because a lot of people just see evals for being this not-real-life thing. It's a thing that you test before it's actually in the real world. And what's actually happening in the real world, you're saying you should actually do exactly that?",
+      "zh": "Lenny Rachitsky (00:51:53):\n酷。这一点说得真好，因为很多人只把 eval 看成一种脱离真实场景的东西——在产品真正进入现实世界之前测一测。而真实世界里实际发生了什么，你是说也应该照这么测？"
+    },
+    {
+      "en": "Shreya Shankar (00:52:04):\nYeah.",
+      "zh": "Shreya Shankar (00:52:04):\n对。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:52:04):\nTest your real thing running in production? And it's a daily, hourly sort of thing you could be running?",
+      "zh": "Lenny Rachitsky (00:52:04):\n测你在生产环境里跑着的真实产品？而且可以每天、每小时地跑？"
+    },
+    {
+      "en": "Shreya Shankar (00:52:09):\nTotally.",
+      "zh": "Shreya Shankar (00:52:09):\n完全可以。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:52:10):\nAwesome. Okay. Hamel's got an example of an actual LLM as a judge eval here, so let's take a look.",
+      "zh": "Lenny Rachitsky (00:52:10):\n太棒了。好，Hamel 这儿有一个真实的 LLM as judge eval 的例子，我们来看看。"
+    },
+    {
+      "en": "Hamel Husain (00:52:16):\nI love how Shreya really teed it up for me, so thank you so much. So what we have is a LLM as a judge prompt for this one specific failure. Like Shreya said, you would want to do one specific failure and you want to make it binary because we want to simplify things. We don't want, \"Hey, score this on a rating of one to five. How good is it?\" That's just in most cases, that's a weasel way of not making a decision. Like, \"No, you need to make a decision. Is this good enough or not? Yes or no?\"",
+      "zh": "Hamel Husain (00:52:16):\n我很喜欢 Shreya 给我铺垫得这么好，太感谢了。我们这里有的是一段针对某一个具体失败的 LLM as judge 提示词。就像 Shreya 说的，你要针对一个具体的失败，而且要把它做成二元的，因为我们想把事情简化。我们不想要\"嘿，给这个打个一到五分，它有多好？\"大多数情况下，那只是一种逃避做决定的滑头做法。应该是：\"不行，你得做个决定。这个够不够好？是还是不是？\""
+    },
+    {
+      "en": "(00:52:50):\nIt can be painful to think about what that is, but you should absolutely do it. Otherwise, this thing becomes very untractable, and then when you report these metrics, no one knows what 3.2 versus 3.7 means, so.",
+      "zh": "(00:52:50):\n想清楚这个标准可能挺痛苦，但你绝对应该去做。否则这件事会变得根本没法处理，而且等你汇报这些指标的时候，没人知道 3.2 和 3.7 有什么区别。"
+    },
+    {
+      "en": "Shreya Shankar (00:53:03):\nYeah. We see this all the time also, and even with expert-curated content on the internet where it's like, \"Oh, here's your LLM judge evaluator prompt. Here's a one-to-seven scale.\"",
+      "zh": "Shreya Shankar (00:53:03):\n是啊。我们也老是看到这种情况，甚至是网上那些专家精心整理的内容，写着：\"喏，这是你的 LLM judge 评估器提示词，这是一个一到七分的量表。\""
+    },
+    {
+      "en": "(00:53:15):\nAnd I always text Hamel like, \"Oh, no. Now, we have to fight the misinformation again because we know somebody is going to try it out and then come back to us and say, 'Oh, I have 4.2 average,'\" and we're going to be like, \"Okay.\"",
+      "zh": "(00:53:15):\n我每次都发消息给 Hamel：\"完了，我们又得去跟这些错误信息作斗争了，因为我们知道肯定有人拿去试，然后回来跟我们说'哦，我的平均分是 4.2'\"，而我们只能说：\"好吧。\""
+    },
+    {
+      "en": "Lenny Rachitsky (00:53:31):\nIt's wild how much drama there is in the evals space. We're going to get to that. Oh, man.",
+      "zh": "Lenny Rachitsky (00:53:31):\neval 这个圈子里居然有这么多戏，真是离谱。我们待会儿会聊到。天哪。"
+    },
+    {
+      "en": "(00:53:37):\nThis episode is brought to you by Mercury. I've been banking with Mercury for years, and honestly, I can't imagine banking any other way at this point. I switched from Chase, and holy moly, what a difference. Sending wires, tracking spend, giving people on my team access to move money around, so freaking easy. Where most traditional banking websites and apps are clunky and hard to use, Mercury is meticulously designed to be an intuitive and simple experience.",
+      "zh": "(00:53:37):\n本期节目由 Mercury 赞助。我用 Mercury 做银行业务已经好几年了，说实话，到现在我已经无法想象还能用别的方式。我是从 Chase 换过来的，天哪，差别太大了。汇款、追踪支出、给团队成员开通转账权限，简单得要命。大多数传统银行的网站和 App 又笨重又难用，而 Mercury 经过精心设计，体验直观又简洁。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:54:00):\nMeticulously designed to be an intuitive and simple experience, and Mercury brings all the ways that you use money into a single product, including credit cards, invoicing, bill pay, reimbursements for your teammates and capital. Whether you're a funded tech startup looking for ways to pay contractors and earn yield on your idle cash, or an agency that needs to invoice customers and keep them current, or an e-commerce brand that needs to stay on top of cash flow and access capital, Mercury can be tailored to help your business perform at its highest level. See what over 200,000 entrepreneurs love about Mercury. Visit mercury.com to apply online in 10 minutes. Mercury is a fintech, not a bank. Banking services provided through Mercury's FDIC insured partner banks. For more details, check out the show notes.",
+      "zh": "Lenny Rachitsky (00:54:00):\n精心设计，带来直观简洁的体验。Mercury 把你所有跟钱有关的操作整合进一个产品里，包括信用卡、开发票、账单支付、给队友报销以及资金。无论你是一家已获融资、需要给外包付款并让闲置现金生息的科技创业公司，还是需要给客户开票、及时跟进回款的代理机构，还是需要盯紧现金流、随时拿到资金的电商品牌，Mercury 都能量身定制，帮你的业务发挥到最佳水平。看看超过 20 万创业者喜欢 Mercury 的哪些地方。访问 mercury.com，10 分钟在线申请。Mercury 是一家金融科技公司，不是银行。银行服务由 Mercury 的 FDIC 承保合作银行提供。更多细节请查看节目笔记。"
+    },
+    {
+      "en": "Hamel Husain (00:54:45):\nOkay, so this is your judge prompt. There's no one way to do it. It's okay to use an LLM to help you create it, but again, put yourself in the loop. Don't just blindly accept what the LLM does, and in all of these cases, that's what we did. With the axial codes, we iterated on this. You can use an LLM to help you create this prompt, but make sure you read it, make sure you edit it, whatever. This is not necessarily the perfect prompt. This is just the stupid, keeping it very simple just to show you the idea. It's like, \"Okay, for this handoff failure,\" I said, \"Okay, I want you to output true or false,\" it's a binary judge. That's what we recommend. Then I just go through and say, \"Okay, when should you be doing a handoff?\" And I just list them out.",
+      "zh": "Hamel Husain (00:54:45):\n好，这就是你的 judge 提示词。写法没有唯一正解。用 LLM 帮你生成它是可以的，但同样，要把你自己放进这个环节里。别盲目接受 LLM 给出的东西——在所有这些例子里我们都是这么做的。拿那些主轴编码来说，我们是在这上面反复迭代过的。你可以用 LLM 帮你写这段提示词，但一定要读一遍，一定要改一改，诸如此类。这不一定是完美的提示词，它就是个很笨、刻意保持极简的版本，只是为了让你明白思路。就像：\"好，针对这个交接失败\"，我说：\"好，我要你输出 true 或 false\"，这是个二元判断。这就是我们推荐的做法。然后我就往下逐条写：\"好，什么情况下应该做交接？\"我把它们一条条列出来。"
+    },
+    {
+      "en": "(00:55:33):\nOkay, explicit human requests ignored or looped, some policy-mandated transfer, sensitive resident issues, tool data, unavailability, same day walk-in or tour requests. You need to talk to a human for that, so on and so forth. The idea is, now that I know that this is a failure from my data, I'm interested in iterating on it, because I know this is actually happening all the time. Like Shreya said, it would be nice to have a way not only to evaluate this on the data I have, but also on production data, just to get a sense of, what scales is this happening? Let me find more traces, let me have a way to iterate on this. We can take this prompt and I'm going to use the spreadsheet again. The first step is, okay, when I'm doing this judge... I wrote the prompt.",
+      "zh": "(00:55:33):\n好，明确要求转人工却被忽略或陷入循环、政策规定必须转接的情形、敏感的住户问题、工具数据不可用、当天的临时上门或看房请求。这些情况你都得跟人对话，等等等等。思路是：既然我从数据里知道了这是一个失败，我就有兴趣在它上面迭代，因为我知道这事实际上一直在发生。就像 Shreya 说的，最好有一种办法，不仅能在我手上的数据上评估它，还能在生产数据上评估，就为了搞清楚：这事发生的规模有多大？让我找到更多 trace，让我有办法在这上面迭代。我们可以拿这段提示词，我还是会用那个电子表格。第一步是，好，当我跑这个 judge 的时候……提示词我已经写好了。"
+    },
+    {
+      "en": "(00:56:28):\nNow, a lot of people stop there and they say, \"Okay, I have my judge prompt. We're done. Good, let's just ship it,\" and the prompt says... If the judge says it's wrong, it's wrong. They just accept it as the gospel, be like, \"Okay, the LLM says it's wrong, it must be wrong. Don't do that, because that's the fastest way that you can have evals that don't match what's going on, and when people lose trust in your evals, they lose trust in you. It's really important that you don't do that, so before you release your LLM as a judge, you want to make sure it's aligned to the human. How do you do that? You have those axial codes and you want to measure your judge against the axial code, and say like, \"Hey, does it agree with me? My own judge, does it agree with me?\" Just measure it.",
+      "zh": "(00:56:28):\n很多人做到这一步就停了，说：\"好了，我的评判 prompt 有了，搞定，直接上线吧。\"prompt 说什么就是什么——评判模型说它错了，那它就是错的。他们把这当成圣经，觉得\"LLM 说错了，那肯定就是错了\"。千万别这么干，因为这是让你的 evals 与实际情况脱节的最快途径。而当人们不再信任你的 evals，他们也就不再信任你。所以这一点非常重要：在你把 LLM as a judge 放出去之前，一定要确认它和人的判断是对齐的。怎么做？你手上已经有那些主轴编码（axial codes），你要拿评判模型去对照这些编码，问一句：\"它跟我一致吗？我自己的判断，它认同吗？\"就去测一测。"
+    },
+    {
+      "en": "(00:57:18):\nWhat we have here is, okay, I say, \"Assess this LLM trace.\" Again, I'm using just spreadsheets here, \"Assess this LM trace according to these rules,\" and the rules are just the prompt that I just showed you. I ask it, \"Okay, is there a handoff error, true or false?\" Then this column, let me just zoom in a bit. Column H, I have, \"Okay, did this error occur?\" Column G is whether I thought the error occurred or not. You can see-",
+      "zh": "(00:57:18):\n我们这里做的是：我说\"评估这条 LLM trace\"。还是用电子表格，\"按照这些规则来评估这条 LLM trace\"，而规则就是我刚才给你看的那个 prompt。我问它：\"有没有 handoff 错误，true 还是 false？\"然后这一列——我放大一点——H 列是\"这个错误发生了吗？\"G 列是我自己认为错误有没有发生。你可以看到——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:57:53):\nYou're going through manually, you do that.",
+      "zh": "Lenny Rachitsky (00:57:53):\n你是手动一条条过的，你自己来做这件事。"
+    },
+    {
+      "en": "Hamel Husain (00:57:55):\nYeah, yeah, which we already did. We already went through it manually. It's not like we have to do it again, because we have that cheat code from the axial coding, we already did it. You might have to go through it again if you need more data, and there's a lot of details to this on how to do this correctly. You want to split your data and do all these things, so that you're not cheating, but I just want to show you the concept. Basically, what you can do is measure the agreement. Now, one thing you should know, as a product manager, is a lot of people go straight to this agreement. They say, \"Okay, my judge agrees with the human some percentage of the time.\"",
+      "zh": "Hamel Husain (00:57:55):\n对，而这个我们已经做过了。我们已经手动过了一遍，不需要重来一次，因为主轴编码给了我们一个\"作弊码\"，那一步已经完成了。如果你需要更多数据，可能得再过一遍。这里面有很多细节，讲究怎么做才正确：你要划分数据集，做各种处理，避免自己作弊。但我这里只是想展示这个概念。基本上，你能做的就是测量一致性。有一点作为产品经理你应该知道：很多人一上来就直接看这个一致性指标，说\"我的评判模型有百分之多少的时候和人一致\"。"
+    },
+    {
+      "en": "(00:58:41):\nNow that sounds appealing, but it's a very dangerous metric to use, because a lot of times, errors, they only happen on the long tail and they don't happen as frequently, so if you only have the error 10% of the time, then you can easily have 90% agreement by just having a judge say it passes all the time. Does that make sense? 90% agreement look good on paper, but it might be misleading.",
+      "zh": "(00:58:41):\n这听起来很诱人，但它是个非常危险的指标。因为很多时候错误只出现在长尾里，发生频率并不高。如果错误只在 10% 的情况下出现，那你让评判模型永远输出\"通过\"，就能轻松拿到 90% 的一致率。明白我的意思吗？90% 的一致率写在报告上很好看，但可能是误导性的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:59:15):\nIt's rare, it's a rare error. Yeah.",
+      "zh": "Lenny Rachitsky (00:59:15):\n它很罕见，是个罕见的错误。是的。"
+    },
+    {
+      "en": "Hamel Husain (00:59:18):\nAs a product manager or someone, even if you're not doing this calculation yourself, if someone ever reports to you agreement, you should immediately ask, \"Okay, tell me more.\" You need to look into it. They give you more intuition, here is like a matrix of this specific judge in the Google sheet, and this is, again, a pivot table, just keeping it dumb and simple. \"Okay, on the rows I have, what did the human think? What did I think? Did it have an error, true or false? Then did my judge have an error, true or false?\"",
+      "zh": "Hamel Husain (00:59:18):\n作为产品经理，或者任何角色，哪怕这个计算不是你自己做的，只要有人向你汇报\"一致率\"，你就应该立刻追问：\"展开讲讲。\"你得深入去看。为了给你更直观的感觉，这里是 Google 表格里针对这个具体评判模型的一个矩阵，同样是个数据透视表，保持最笨最简单的做法。\"行上放的是：人怎么判断的？我怎么判断的？有没有错误，true 还是 false？然后是：我的评判模型判定有没有错误，true 还是 false？\""
+    },
+    {
+      "en": "Shreya Shankar (00:59:56):\nThe intuition here is exactly what Hamel said, where you need to look at each type of error. When the human said false, but the judge said true, or vice versa, so those non-green diagonals here, and if they're too large, then go iterate on your prompt, make it more clear to the LLM judge, so that you can reduce that misalignment. You want to get to a point where most... You're going to have some misalignment, that's okay. We talk about in our course, also how to code correct that misalignment, but in this stage, if you're a product manager and the person who's building the LLM judge eval has not done this, they're saying like, \"It agrees 75% of the time, we're good.\" They don't have this matrix and they haven't iterated to make sure that these two types of errors have gone down to zero, then it's a bad smell. Go and ask them to go fix that.",
+      "zh": "Shreya Shankar (01:00:56):\n这里的直觉正是 Hamel 说的那样：你需要分别看每一类错误。人说 false 但评判模型说 true，或者反过来——也就是这里对角线上那些非绿色的格子。如果这些数字太大，就回去迭代你的 prompt，把规则对 LLM 评判模型讲得更清楚，从而减少这种不对齐。你要做到大部分……总会有一些不一致，这没关系。我们在课程里也讲了如何校正这种不对齐。但在这个阶段，如果你是产品经理，而负责搭 LLM 评判 eval 的人没做这一步，只是说\"它有 75% 的时候一致，够用了\"，他们没有这个矩阵，也没有迭代到把这两类错误降到零，那就是个危险信号。去让他们把这个问题修好。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:00:52):\nAwesome. That's a really good tip, what to look for when someone's doing this wrong.",
+      "zh": "Lenny Rachitsky (01:00:52):\n太棒了。这是个特别好的提示——当有人做错的时候，该看哪些地方。"
+    },
+    {
+      "en": "Shreya Shankar (01:00:56):\nYeah.",
+      "zh": "Shreya Shankar (01:00:56):\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:00:56):\nActually, can you take us back to the LLM as judge prompt? I just want to highlight something really interesting here. I've had some guests on the podcast recently who've been saying, \"Evals are the new PRDs,\" and if you look at this, this is exactly what this is. Product managers, product teams, here's what the product should be, here's all the requirements, here's the how it should work. They built a thing and then they test it. Manually, often. What's cool about this is this is exactly that same thing, and it's running constantly. It's telling you, \"Here's how this agent should respond,\" and it's very specific ways. \"If it's this, this, this, do that. If it's this, this, that, do that.\" It's exactly what I've been hearing again and again, you could see right here. This is the purest sense of what a product requirements document should be, is this eval judge that's telling you exactly what it should be, and it's automatic and running constantly.",
+      "zh": "Lenny Rachitsky (01:00:56):\n其实，能带我们回到那个 LLM as judge 的 prompt 吗？我想强调一个特别有意思的点。最近播客上有几位嘉宾说：\"Evals 就是新时代的 PRD。\"你看这个东西，它就完全是那么回事。产品经理、产品团队会说：产品应该是什么样，这是全部需求，这是它该怎么运作。然后他们做出东西，再去测试，往往还是手动测。而这里妙的地方在于，它做的是同一件事，只不过在持续不断地运行。它在告诉你：\"这个 agent 应该怎么回应\"，而且是非常具体的方式：\"如果是这样这样这样，就那样做；如果是这样这样那样，就那样做。\"这正是我反复听到的说法，在这儿就能直接看到。这是产品需求文档最纯粹的形态——就是这个 eval 评判器，明确告诉你产品应该是什么样，而且是自动的、持续运行的。"
+    },
+    {
+      "en": "Shreya Shankar (01:01:45):\nYeah, absolutely. It's derived from our own data, so of course, it's a product manager's expectations. What I find that a lot of people miss is they just put in what their expectations are before looking at their data, but as we look at our data, we uncover more expectations that we couldn't have dreamed up in the first place, and that ends up going into this prompt.",
+      "zh": "Shreya Shankar (01:01:45):\n对，完全同意。它是从我们自己的数据里推导出来的，所以当然体现了产品经理的预期。我发现很多人漏掉的一点是：他们在看数据之前，就先把自己的预期写进去了。但随着我们看数据，会挖掘出更多一开始根本想不到的预期，而这些最终都会进到 prompt 里。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:02:05):\nThat is interesting. Your advice is not skip straight to evals and LLM as judge prompts before you build the product, still write traditional one-pagers PRDs to tell your team what we're doing, why we're doing it, what success looks like. But then at the end, you could probably pull from that and even improve that original PRD if you're evolving the product using this process.",
+      "zh": "Lenny Rachitsky (01:02:05):\n这很有意思。所以你的建议不是在做产品之前就跳过一切、直奔 evals 和 LLM as judge 的 prompt；还是要写传统的一页纸 PRD，告诉团队我们在做什么、为什么做、成功是什么样子。但到最后，你可以从中提取内容，甚至如果你在用这套流程演进产品，还能反过来改进最初那份 PRD。"
+    },
+    {
+      "en": "Shreya Shankar (01:02:28):\nI would go even further to say you're going to improve... It's going to change. You're never going to know what the failure modes are going to be upfront, and you're always going to uncover new vibes that you think that your product should have. You don't really know what you want until you see it with these LLMs, so you got to be flexible, have to look at your data, have to... PRDs are a great abstraction for thinking about this. It's not the end all, be all. It's going to change.",
+      "zh": "Shreya Shankar (01:02:28):\n我会说得更进一步：你一定会改进它……它一定会变。你永远不会在一开始就知道失败模式是什么，你也总会发现一些新的\"感觉\"，觉得产品应该具备。在看到 LLM 的实际表现之前，你并不真正知道自己想要什么。所以你必须灵活，必须去看数据，必须……PRD 是思考这件事的一个很好的抽象，但它不是终极答案。它是会变的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:02:58):\nI love that, and Hamel's pulling up some cool research report. What's this about?",
+      "zh": "Lenny Rachitsky (01:02:58):\n我很喜欢这个说法。Hamel 正在调出一份很酷的研究报告，这是关于什么的？"
+    },
+    {
+      "en": "Hamel Husain (01:03:04):\nThis is one of the coolest research reports you can possibly read if you want to know about evals. It was authored by someone named Shreya Shankar.",
+      "zh": "Hamel Husain (01:03:04):\n如果你想了解 evals，这大概是你能读到的最酷的研究报告之一。作者是一位叫 Shreya Shankar 的人。"
+    },
+    {
+      "en": "Shreya Shankar (01:03:13):\nOh, my God.",
+      "zh": "Shreya Shankar (01:03:13):\n天哪。"
+    },
+    {
+      "en": "Hamel Husain (01:03:15):\nAnd her collaborators. It's called \"Who Validates the Validated?\"",
+      "zh": "Hamel Husain (01:03:15):\n以及她的合作者们。标题叫《Who Validates the Validators?》（谁来验证验证者？）"
+    },
+    {
+      "en": "Lenny Rachitsky (01:03:20):\nThat's the best name for a researcher.",
+      "zh": "Lenny Rachitsky (01:03:20):\n这是我听过最棒的研究论文名字。"
+    },
+    {
+      "en": "Shreya Shankar (01:03:21):\nThank you, thank you.",
+      "zh": "Shreya Shankar (01:03:21):\n谢谢，谢谢。"
+    },
+    {
+      "en": "Hamel Husain (01:03:24):\nI should let Shreya talk about this. I think one of the most important things to pay attention in this paper are the criteria drift, and what she found.",
+      "zh": "Hamel Husain (01:03:24):\n我应该让 Shreya 来讲这个。我觉得这篇论文里最值得关注的东西之一，是\"标准漂移\"（criteria drift），以及她的发现。"
+    },
+    {
+      "en": "Shreya Shankar (01:03:35):\nWe did this super fun study when we were doing user studies with people who were trying to write LLM judges or just validate their own LLM outputs. I think this was before evals was extremely popular, I feel like, on the internet. We did this project late 2023 was when we started it. But then the thing that really was burning in my mind as a researcher is like, \"Why is this problem so hard? We've been having machine learning and AI for so long, it's not new, but suddenly, this time around, everything is really difficult.\" We just did this user study with a bunch of developers and we realized, \"Okay, what's new here is that you can't figure out your rubrics upfront. People's opinions of good and bad change as they review more outputs, they think of failure modes only after seeing 10 outputs they would never have dreamed of in the first place,\" and these are experts. These are people who have built many LLM pipelines and now agents before, and you can't ever dream up everything in the first place. I think that's so key in today's world of AI development.",
+      "zh": "Shreya Shankar (01:03:35):\n我们做了一个特别有趣的研究，对象是那些尝试编写 LLM 评判器、或者只是想验证自己 LLM 输出的人。我记得那时候 evals 在网上还没那么火。这个项目我们是 2023 年底启动的。但作为研究者，真正在我脑子里烧着的问题是：\"为什么这个问题这么难？机器学习和 AI 我们已经搞了这么久，又不是新东西，可偏偏这一轮，一切都变得特别困难。\"我们就找了一批开发者做用户研究，然后意识到：\"这里的新变化在于，你没法提前定好评判标准。随着人们审阅更多输出，他们对好坏的看法会变；他们往往是在看了 10 条输出之后，才想到那些一开始压根想不到的失败模式。\"而且这些人都是专家，是搭建过很多 LLM pipeline、如今又在做 agent 的人，可他们依然不可能一开始就把所有情况想全。我觉得这在今天的 AI 开发世界里，是极其关键的一点。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:04:50):\nThat is a really good point. That's very much reinforcing what we were just talking about and that's why I'll pull this up, is just... Okay-",
+      "zh": "Lenny Rachitsky (01:04:50):\n这个观点非常好。它极大地印证了我们刚才聊的内容，这也是我把它调出来的原因，就是……好吧——"
+    },
+    {
+      "en": "Shreya Shankar (01:04:56):\nThe research behind it.",
+      "zh": "Shreya Shankar (01:04:56):\n背后的研究支撑。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:04:58):\nYeah, okay, great. You still got to do product the same way, but now you have this really powerful tool that helps you make sure what you've built is correct. It's not going to replace the PRD process. Cool. How many, say, I don't know, LLM as judge prompts, do you end up with usually say... I don't know. I know, obviously, depends complexity to the product, but what's a number in your experience?",
+      "zh": "Lenny Rachitsky (01:04:58):\n嗯，好，很好。做产品的方式还是老样子，只不过现在你多了一个非常强大的工具，帮你确认做出来的东西是对的。它不会取代写 PRD 的流程。挺好。那通常来说，你会做出多少个——比如说 LLM as judge（用大模型当裁判）的 prompt？我也说不好，显然这取决于产品的复杂度，但按你的经验，大概是个什么数量级？"
+    },
+    {
+      "en": "Shreya Shankar (01:05:19):\nFor me, between four and seven.",
+      "zh": "Shreya Shankar (01:05:19):\n对我来说，四到七个。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:05:22):\nThat's it.",
+      "zh": "Lenny Rachitsky (01:05:22):\n就这么多？"
+    },
+    {
+      "en": "Shreya Shankar (01:05:23):\nIt's not that many, because a lot of the failure modes, as Hamel said earlier, can be fixed by just fixing your prompt. You just didn't think to put it in your prompts, so now you put it in your... You shouldn't do an eval like this for everything, just the pesky ones that you've described your ideal behavior in your agent prompt, but it's still failing.",
+      "zh": "Shreya Shankar (01:05:23):\n没那么多，因为很多失败模式，就像 Hamel 前面说的，改一下 prompt 就能修好。只是你之前没想到要把它写进 prompt 里，现在写进去就行了……不该对所有问题都这么做 eval，只针对那些棘手的：你已经在 agent 的 prompt 里描述清楚了理想行为，但它还是出错。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:05:43):\nGot it. Say you found a problem, you fixed it. In traditional software development, you'd write a unit test to make sure it doesn't happen again. Is your insight here is, \"Don't even bother writing an eval around that if it's just gone\"?",
+      "zh": "Lenny Rachitsky (01:05:43):\n明白了。假设你发现了一个问题，也修好了。在传统软件开发里，你会写一个单元测试，确保它不再复发。你的意思是：\"如果问题已经没了，就别费劲为它写 eval 了\"？"
+    },
+    {
+      "en": "Shreya Shankar (01:05:54):\nI think you can if you want to, but the whole game here is about prioritizing. You have finite resources and finite time, you can't write an eval for everything, so prioritize the ones that are the more pesky areas.",
+      "zh": "Shreya Shankar (01:05:54):\n想写当然也可以写，但这件事的核心在于排优先级。你的资源和时间都是有限的，不可能给每件事都写 eval，所以要优先照顾那些更棘手的地方。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:06:07):\nProbably the ones that are most risky to your business if they say something like Mecha Hitler, Grok.",
+      "zh": "Lenny Rachitsky (01:06:07):\n大概就是那些一旦出问题、对业务风险最大的地方——比如像 Grok 那样说出\"机械希特勒\"（Mecha Hitler）这种话。"
+    },
+    {
+      "en": "Shreya Shankar (01:06:07):\nYikes.",
+      "zh": "Shreya Shankar (01:06:07):\n太可怕了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:06:15):\nCool. Okay, so that's very relieving, because this prompt was a lot of work to really think through all these details.",
+      "zh": "Lenny Rachitsky (01:06:15):\n好。这么一说我就放心多了，因为要把这些细节全都想清楚，写这个 prompt 真是费了不少功夫。"
+    },
+    {
+      "en": "Shreya Shankar (01:06:21):\nBut it's a lot of one-time cost. Right now, forever, you can run this on your application.",
+      "zh": "Shreya Shankar (01:06:21):\n但这笔成本大部分是一次性的。写好之后，你就可以永远在你的应用上跑它。"
+    },
+    {
+      "en": "Hamel Husain (01:06:30):\nOkay, data analysis is super powerful, is going to drive lots of improvements very quickly to your application. We showed the most basic kind of data analysis, which is counting, which is accessible to everyone. You can get more sophisticated with the data analysis. There's lots of different ways to sample, look at data. We made it look easy in a sense, but there's a lot of skills here to do to it well. Building an intuition and a nose for how to sort through this data. For example, let's say I find conversational issues, this conversational flow issues. Maybe if I was trying to chase down this problem further, I would think about ways to find other conversational flow issues that I didn't code. I would maybe dig through the data in several ways, and there's different ways to go about this. It's very similar, if not almost exactly similar as traditional analytics techniques that you would do on any product.",
+      "zh": "Hamel Husain (01:06:30):\n好，数据分析的威力非常大，能很快推动你的应用做出大量改进。我们刚才展示的是最基础的一种数据分析——计数，人人都能上手。数据分析还可以做得更精细，抽样和查看数据的方式有很多种。我们把它演示得好像很简单，但要真正做好，背后需要不少技能：你得培养出一种直觉和嗅觉，知道该怎么梳理这些数据。举个例子，假设我发现了对话层面的问题，也就是对话流程上的问题。如果我想进一步追查，我会想办法找出那些我还没标注出来的其他对话流程问题。我可能会从好几个角度去翻数据，方法不止一种。这跟你在任何产品上做的传统数据分析非常相似，几乎可以说是一模一样。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:07:41):\nGive us just a quick sense of what comes next and then let's talk about the debate around evals and a couple more things.",
+      "zh": "Lenny Rachitsky (01:07:41):\n简单说说接下来该做什么，然后我们聊聊围绕 evals 的那场争论，还有另外几个话题。"
+    },
+    {
+      "en": "Shreya Shankar (01:07:48):\nWhat comes next after you've built your LLM judge? Well, we find that people just try to use that everywhere they can, so they'll put the LLM judge in unit tests and they will build, \"Here are some example traces where we saw that failure, because we labeled it. Now we're going to make those part of unit tests and make sure that, every time we push a change to our code, these tests are going to pass.\" They also use it for online monitoring. People are making dashboards on this, and I think that's incredible. I think the products that are doing this, they have a very sharp sense of how well their application is performing, and people don't talk about it, because this is their moat. People are not going to go and share all of these things, because it makes sense. If you are an email-writing assistant, and you're doing this and you're doing it well, you don't want somebody else to go and build an email-writing assistant and then get you out of business.",
+      "zh": "Shreya Shankar (01:07:48):\n建好 LLM judge 之后呢？我们发现，大家会尽可能把它用到所有能用的地方。他们会把 LLM judge 放进单元测试里，会这样构建：\"这里有一些我们观察到失败的 trace 样例，因为我们已经标注过了。现在把它们变成单元测试的一部分，确保每次提交代码改动时，这些测试都能通过。\"他们也会用它做线上监控。有人基于这个搭了 dashboard，我觉得这非常了不起。做到这一步的产品，对自己应用的表现有着极其敏锐的感知，而且他们不会对外讲，因为这就是他们的护城河。没人会把这些东西全盘分享出来，这也说得通：如果你做的是一个邮件写作助手，你把这套做得很好，你肯定不希望别人也照着做一个邮件写作助手，把你挤出市场。"
+    },
+    {
+      "en": "(01:08:41):\nI really want to stress the point that it's try to use these artifacts that you're building wherever possible online, repeatedly use them to drive improvements to your product. Oftentimes, Hamel and I will tell people how to do this up to this very point, and it clicks for people and then they never come back again. Either they have, I don't know, quit their jobs, they're not doing AI development anymore, or they know what to do from here on out. I think it's the latter, but I think it's very powerful.",
+      "zh": "(01:08:41):\n我特别想强调一点：尽量把你构建出来的这些产物用到线上各处，反复用它们来推动产品改进。很多时候，Hamel 和我把方法讲到这一步，人们就开窍了，然后再也不来找我们了。要么是他们——我也说不好——辞职了，不再做 AI 开发了；要么就是他们知道往后该怎么做了。我觉得是后者，而这恰恰说明这套方法很有力量。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:09:15):\nJust watching you do this really opened my eyes to what this is and how systematic the process is. I always imagine you just sit on a computer, \"Okay, what are the things I need to make sure work correctly?\" What you're showing us here is it's a very simple step-by-step based on real things that are happening in your product, how to catch them, identify them, prioritize them, and then catch them if they happen again and fix them.",
+      "zh": "Lenny Rachitsky (01:09:15):\n看你实际操作一遍，真的让我大开眼界，明白了这到底是怎么回事，以及整个流程有多系统化。我以前一直以为，你就是坐在电脑前想：\"好吧，哪些东西我得确保它正常工作？\"而你展示给我们的是：这是一套非常清晰的、一步一步的流程，基于产品中真实发生的事情——怎么捕捉它们、识别它们、排优先级，然后在它们再次出现时抓住并修复。"
+    },
+    {
+      "en": "Shreya Shankar (01:09:38):\nYeah, it's not magic. Anyone can do this, you're going to have to practice the skill, like any new skill, you have to practice, but you can do it. I think what's very empowering now is that product managers are doing this and can do this, and can really build very, very profitable products with this skill set.",
+      "zh": "Shreya Shankar (01:09:38):\n对，这不是什么魔法。谁都能做，只是你得练——学任何新技能都得练——但你确实做得到。我觉得现在特别令人振奋的一点是，产品经理正在做这件事，也能做这件事，并且靠这套技能真的能做出非常非常赚钱的产品。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:09:57):\nOkay, great segue to a debate that we got pulled into that was happening on X the other day. I did not realize how much controversy and drama there is around evals. There's a lot of people with very strong opinions. How about Shreya? Give us just a sense of the two sides of the debate around the importance and value of evals, and then give us your perspective.",
+      "zh": "Lenny Rachitsky (01:09:57):\n好，正好顺势聊到前几天 X 上那场把我们卷进去的争论。我之前真没意识到，围绕 evals 有这么多争议和戏码，很多人的观点都极其强烈。Shreya，先给我们讲讲这场关于 evals 重要性和价值的争论，双方各自的立场是什么，然后再说说你的看法。"
+    },
+    {
+      "en": "Shreya Shankar (01:10:19):\nYeah. All right, I'll be a little bit placating and I say I think everyone is on the same side. I think the misconception is that people have very rigid definitions of what evals is. For example, they might think that evals is just unit tests or they might think that evals is just the data analysis part and no online monitoring or no monitoring of product-specific metrics, like actually number of chats engaged in or whatnot. I think everyone has a different mindset of evals going in, and the other thing I will say is that people have been burned by evals in the past. I think people have done evals badly. One concrete example of this is they've tried to do an LLM judge, but it has not aligned with their expectations. They only uncovered this later on and then they didn't trust it anymore, and then they're like, \"I'm anti evals.\"",
+      "zh": "Shreya Shankar (01:10:19):\n好。我先说句和稀泥的话：我觉得大家其实站在同一边。误解在于，很多人对 evals 的定义非常死板。比如，有人觉得 evals 就是单元测试；也有人觉得 evals 只是数据分析那部分，不包括线上监控，也不包括对产品特有指标的监测，比如实际的对话参与量之类的。我觉得每个人入场时对 evals 的理解都不一样。还有一点我要说：有些人过去被 evals 坑过。我认为那是因为他们 eval 做得不好。一个具体的例子是，他们试着做了个 LLM judge，但它跟自己的预期对不上，而且是后来才发现的，于是就不再信任它了，然后就说：\"我反对 evals。\""
+    },
+    {
+      "en": "(01:11:14):\nI 100% empathize with that, because you should be anti Likert scale LLM judge. I absolutely agree with you, we are anti that as well. A lot of the misconception stems from two things, like people having a narrow definition of evals and then people not doing it well and then getting burned and then wanting to avoid other people making that mistake. Then, unfortunately, X or Twitter is a medium where people are misinterpreting what everybody is saying all the time, and you just get all these strong opinions of, \"Don't do evals, it's bad. We tried it, it doesn't work. We're Claude Code,\" or whatever other famous product, \"And we don't do evals.\" There's just so much nuance behind all of it, because a lot of these applications are standing on the shoulders of evals. Coding agents is a great example of that, Claude Code. They're standing on the shoulders of Claude base model... Not base, but the fine-tuned Claude models have been evaluated on many coding benchmarks. Can't argue against that.",
+      "zh": "(01:11:14):\n这一点我百分之百能共情，因为你确实应该反对用李克特量表（Likert scale）打分的 LLM judge。我完全同意，我们也反对那种做法。很多误解来自两件事：一是人们对 evals 的定义太窄，二是没做好、被坑了，于是不想让别人重蹈覆辙。而不幸的是，X（也就是 Twitter）这个媒介上，人们时时刻刻都在误读彼此的意思，于是你就看到一堆激烈的言论：\"别做 evals，那玩意儿不好，我们试过，没用。我们是 Claude Code\"——或者别的什么知名产品——\"我们不做 evals。\"这背后其实有太多细微之处，因为很多这类应用本身就是站在 evals 的肩膀上的。编程 agent 就是个绝佳的例子，比如 Claude Code。它们站在 Claude 基础模型的肩膀上……不是 base 模型，而是经过微调的 Claude 模型，这些模型在很多编程 benchmark 上做过评测。这一点没法反驳。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:12:24):\nJust to make clear exactly what you're talking about there, one of the heads, I think maybe the head engineer of Claude Code, went on a podcast and he's like, \"We don't do evals, we just vibe. We just look at vibes,\" and vibes meaning they just use it and feel if it's right or wrong.",
+      "zh": "Lenny Rachitsky (01:12:24):\n为了把你说的这件事讲清楚：Claude Code 的一位负责人，我记得可能是首席工程师，上了一档播客，说\"我们不做 evals，我们就凭感觉（vibe），我们只看 vibes\"——所谓 vibes，就是他们自己用一用，凭感觉判断对不对。"
+    },
+    {
+      "en": "Shreya Shankar (01:12:37):\nI think that works. There's two things to that, right? One is they're standing on the shoulders of the evals that their colleagues are doing for coding.",
+      "zh": "Shreya Shankar (01:12:37):\n我觉得这样也行。这里有两层意思，对吧？第一，他们是站在同事们为编程能力所做的那些 evals 的肩膀上。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:12:45):\nOf the Claude foundational model.",
+      "zh": "Lenny Rachitsky (01:12:45):\n也就是 Claude 基础模型的 evals。"
+    },
+    {
+      "en": "Shreya Shankar (01:12:47):\nAbsolutely, right? We know that they report those numbers, because we see the benchmarks, we know who's doing well on those. The other thing is they are actually probably very systematic about the error analysis to some extent. I bet you that they're monitoring who is using Claude, how many people are using Claude, how many traps are being created, how long these chats are. They're also probably monitoring in their internal team, they're dogfooding. Anytime something is off, they maybe have a cue or they send it to the person developing Claude Code, and this person is implicitly doing some form of hair error analysis that Hamel talked about. All of this is evals, right? There's no world in which they're just being like, \"I made Claude Code, I'm never looking at anything,\" and unfortunately, when you don't think about that or talk about that, I think that the community...",
+      "zh": "Shreya Shankar (01:12:47):\n没错吧？我们知道他们会公布那些数字，因为我们看得到 benchmark，也知道谁在上面表现好。另一点是，他们在错误分析上其实很可能相当系统化。我敢打赌，他们一定在监控谁在用 Claude、有多少人在用、创建了多少条对话轨迹（traps）、这些对话有多长。他们内部团队大概也在监控，自己在 dogfooding（吃自家狗粮）。一旦发现哪里不对劲，可能就有个提示信号，或者直接把问题转给开发 Claude Code 的人，而这个人其实在隐性地做 Hamel 说的那种错误分析。这些全都是 evals，对吧？不可能存在这样一种情况：他们说\"我做出了 Claude Code，之后什么都不看了\"。可惜的是，当你不去思考、也不去谈论这件事时，我觉得整个社区……"
+    },
+    {
+      "en": "(01:13:39):\nMost of the community is beginners or people who don't know about evals and want to learn about it, and it sends the wrong message there. Now, I don't know what Claude Code is doing, obviously, but I would be willing to bet money that they're doing something in the form of evals.",
+      "zh": "(01:13:39):\n社区里大多数人是新手，或者还不了解 evals、想学的人，这就传递了错误的信号。当然，我不知道 Claude Code 具体在做什么，但我愿意拿钱打赌，他们一定在做某种形式的 evals。"
+    },
+    {
+      "en": "Hamel Husain (01:13:53):\nWe'll also say that coding agents are fundamentally very different than other AI products, because the developer is the domain expert, so you can short circuit a lot of things, and also, the developer is using it all day long, so there's a type of dogfooding and type of domain expertise that is... You can collapse the activities, you don't need as much data, you don't need as much feedback or exploration, because you know, so your eval process should look different.",
+      "zh": "Hamel Husain (01:13:53):\n我们还要补充一点：编程 Agent 和其他 AI 产品有本质区别，因为开发者本身就是领域专家，所以很多环节可以直接短路跳过；而且开发者一整天都在用它，这本身就构成了一种 dogfooding 和一种领域专业度……你可以把这些活动合并起来，不需要那么多数据，也不需要那么多反馈或探索，因为你自己就懂。所以你的 eval 流程本来就应该不一样。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:14:31):\nBecause you're seeing the code, you see the code it's generating. You can tell, \"This is great, this is terrible.\"",
+      "zh": "Lenny Rachitsky (01:14:31):\n因为你能看到代码，能看到它生成的代码。你可以判断：\"这段很棒，这段糟透了。\""
+    },
+    {
+      "en": "Hamel Husain (01:14:35):\nYeah, yeah. I think a lot of people had generalized coding agents, because coding agents are the first AI product released into the wild, and I think it's a mistake to try to generalize that at large.",
+      "zh": "Hamel Husain (01:14:35):\n对，对。我觉得很多人把编程 Agent 的经验过度泛化了，因为编程 Agent 是第一个真正投放到大众市场的 AI 产品，而想把这套经验大范围推广，我认为是个错误。"
+    },
+    {
+      "en": "Shreya Shankar (01:14:51):\nThe other thing is, yeah, engineers have a dogfooding personality. There are plenty of applications where people are trying to build AI in certain domains and they don't have dogfooding for doctors, for example, or not out there trying to get all the most incorrect advice from AI and be tolerant and receptive to that. It's very important to keep, I think these nuanced things in mind.",
+      "zh": "Shreya Shankar (01:14:51):\n还有一点，是的，工程师天生就有 dogfooding 的性格。有很多应用场景，人们想在某些领域里做 AI，但他们没法让医生来 dogfooding——医生不会主动跑去从 AI 那里获取一堆最离谱的建议，还能对此保持宽容和接纳。我觉得把这些细微差别记在心里非常重要。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:15:16):\nWhat I'm hearing from you, Shreya, interestingly, is that if humans on the team are doing very close data analysis, error analysis, dogfooding like crazy, and essentially, they're the human evals and you're describing that as that's within the umbrella of evals. You could do it that way if you have time and motivation to do that, or you could set these things up to be automatic.",
+      "zh": "Lenny Rachitsky (01:15:16):\nShreya，我从你这里听到的一个有意思的点是：如果团队里的人在做非常细致的数据分析、错误分析，疯狂地 dogfooding，那本质上他们就是\"人肉 evals\"，而你把这个也算在 evals 的范畴之内。只要你有时间、有动力，就可以这么做；或者你也可以把这些环节做成自动化的。"
+    },
+    {
+      "en": "Shreya Shankar (01:15:40):\nAbsolutely, it's also about the skills. People who work at Anthropic are very, very highly skilled. They've been trained in data analysis or software engineering or AI, and whatnot. You can get there, anyone can get there, of course, by learning the concepts, but most people don't have that skill right now.",
+      "zh": "Shreya Shankar (01:15:40):\n完全正确，这还关乎技能。在 Anthropic 工作的人技能水平非常非常高，他们受过数据分析、软件工程或 AI 等方面的训练。当然，任何人都可以通过学习这些概念达到那个水平，但大多数人现在还不具备这种能力。"
+    },
+    {
+      "en": "Hamel Husain (01:16:02):\nDogfooding is a dangerous one, only because a lot of people will say they're dogfooding. They're like, \"Yeah, we dogfooded,\" but are they, really? A lot of people aren't really dogfooding it at that visceral level that you would need to close that feedback loop. That's the only caveat I would add.",
+      "zh": "Hamel Husain (01:16:02):\nDogfooding 是个危险的说法，只因为很多人会声称自己在 dogfooding。他们会说\"对，我们 dogfood 过了\"，但真的做到了吗？很多人并没有真正深入到那种切身的程度，而只有到那个程度才能闭合反馈回路。这是我唯一想加的提醒。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:16:24):\nThere's also this, feels like, straw man argument of evals versus A-B tests. Talk about your thoughts there, because that feels like a big part of this debate. People are having like, \"Do you need evals if you have A-B tests that are testing production level metrics?\"",
+      "zh": "Lenny Rachitsky (01:16:24):\n还有一个感觉像是稻草人式的争论：evals 对 A/B 测试。聊聊你们怎么看，因为这似乎是这场辩论的一大部分。大家在争：\"如果你已经有 A/B 测试在测生产环境的指标了，还需要 evals 吗？\""
+    },
+    {
+      "en": "Shreya Shankar (01:16:38):\nA-B tests are, again, another form of evals ,I imagine, right? When you're doing an A-B test, you have two different experimental conditions and then you have a metric that quantifies the success of something, and you're comparing the metric. Again, an eval in our mind is systematic measurement of quality, some metric. You can't really do an A-B test without the eval to compare, so maybe we just have a different weird take on it.",
+      "zh": "Shreya Shankar (01:16:38):\n在我看来，A/B 测试同样是 evals 的另一种形式，对吧？做 A/B 测试时，你有两个不同的实验条件，然后有一个量化成败的指标，你在比较这个指标。再说一次，在我们心里，eval 就是对质量、对某个指标的系统化度量。没有用来比较的 eval，你根本做不了 A/B 测试。所以也许只是我们对它的理解有点不一样、有点奇怪。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:17:06):\nYeah, okay. What I'm hearing is you consider A-B tests as part of the suite of evals that you do. I think when people think A-B tests, it's like we're changing something in the product, we're going to see if this improves some metric we care about. Is that enough? Why do we need to test every little feature? If it's impacting a metric we care about as a business, we have a bunch of A-B tests that are just constantly running.",
+      "zh": "Lenny Rachitsky (01:17:06):\n嗯，好吧。我听到的是，你们把 A/B 测试看作整套 evals 中的一部分。我想人们提到 A/B 测试时，想的是：我们在产品里改了点东西，看看它能不能改善我们关心的某个指标。这够不够？为什么还要测每一个小功能？如果它影响的是我们作为企业关心的指标，我们有一堆 A/B 测试一直在跑着。"
+    },
+    {
+      "en": "Shreya Shankar (01:17:27):\nThis is now a great point. I think a lot of people prematurely do A-B tests, because they've never done any error analysis in the first place. They just have hypothetically come up with their product requirements and they believe that, \"We should test these things,\" but it turns out, when you get into the data, as Hamel showed, that the errors that you're seeing are not what you thought what the errors might be. They were these weird handoff issues or, I don't know, the text message thing was strange. I would say that, if you're going to do A-B tests and they're powered by actual error analysis as we've shown today, then that's great, go do it. But if you're just going to do them, which we find that people try to do, just want to do them based on what you hypothetically think is what is important, then I would encourage people to go and rethink that and ground your hypotheses.",
+      "zh": "Shreya Shankar (01:17:27):\n这一点提得很好。我觉得很多人过早地做 A/B 测试，因为他们压根没做过任何错误分析。他们只是凭假设拟出产品需求，然后认为\"我们应该测这些东西\"。但正如 Hamel 展示的，一旦你钻进数据里，会发现实际出现的错误跟你以为的错误完全不是一回事——可能是些奇怪的交接（handoff）问题，或者，我也说不好，那个短信的例子就很怪。我想说的是：如果你要做 A/B 测试，而且它是由我们今天演示的那种真实错误分析驱动的，那太好了，去做吧。但如果你只是想做就做——我们发现很多人就是这样——只凭自己假设什么重要就去测，那我会建议大家回头重新想想，把你的假设立在真实依据上。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:18:23):\nDo you have thoughts on what Statsig is going to do at OpenAI? Is there anything there that's interesting? That was a big deal, a huge acquisition. A- B test company people are like, \"A-B test, the future.\" Thoughts?",
+      "zh": "Lenny Rachitsky (01:18:23):\n你们怎么看 Statsig 到了 OpenAI 之后会做什么？这里面有什么值得关注的吗？那可是件大事，一笔巨额收购。一家 A/B 测试公司，大家就说\"A/B 测试就是未来\"。有什么想法？"
+    },
+    {
+      "en": "Hamel Husain (01:18:34):\nJust to add to the previous question a little bit, why is there this debate, A-B testing versus evals? I think, fundamentally, evals is... People are trying to wrap their head around how to improve their applications and fundamentally need to do... Data science is useful in products. Looking at data, doing data analytics. There's many different suite of tools, and you don't need to invent anything new. Sure, you don't need necessarily the whole breadth of data science, and it looks slightly different, just slightly, with LLMs. Your tactics might be different, so really what it is is using analytic tools to understand your product. Now, people say the word \"Evals,\" trying to carve out this new thing, and saying evals and then A-B testing, but if you zoom out, it's the same data science as before, and I think that's what's causing the confusion is, \"Hey, we need data science thinking,\" and AI product is helpful to have that thinking in AI products like it is in any product is my take on that.",
+      "zh": "Hamel Husain (01:18:34):\n先稍微补充一下上一个问题：为什么会有 A/B 测试 vs. evals 这场争论？我觉得根本上，evals 是……人们在努力搞清楚怎么改进自己的应用，而本质上需要做的就是——数据科学在产品里是有用的。看数据、做数据分析。可用的工具套件有很多种，你不需要发明什么新东西。当然，你未必需要用到数据科学的全部广度，而且在 LLM 上它看起来略有不同，只是略有不同。你的具体手法可能不一样，但归根结底就是用分析工具去理解你的产品。现在人们说出\"Evals\"这个词，试图划出一个新事物，一边说 evals，一边说 A/B 测试；但你把视角拉远，它还是从前那套数据科学。我认为造成困惑的原因就在这里：\"嘿，我们需要数据科学的思维方式\"——而这种思维在 AI 产品里有用，就像在任何产品里一样有用。这是我的看法。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:19:50):\nThat's a really good take, I think just the word \"Evals\" triggers people now.",
+      "zh": "Lenny Rachitsky (01:19:50):\n这个看法很好。我觉得现在光是\"Evals\"这个词就会刺激到人。"
+    },
+    {
+      "en": "Shreya Shankar (01:19:53):\nYeah.",
+      "zh": "Shreya Shankar (01:19:53):\n是啊。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:19:53):\nIf you just call it, \"We're just doing error analysis, doing data science to understand where our product breaks and just setting up tests to make sure we know-\"",
+      "zh": "Lenny Rachitsky (01:19:53):\n如果你换个说法：\"我们只是在做错误分析、做数据科学，搞清楚产品在哪儿出问题，再搭一些测试确保我们能知道——\""
+    },
+    {
+      "en": "Shreya Shankar (01:20:00):\nThat's boring, sounds boring. No, no, no. We need a mysterious term, like \"Evals,\" to really get the momentum going. Your question about Statsig, I think it's very exciting. To be honest, I don't know much about it, because I just imagine that they're this company that... There's a tool that many people use, and maybe it just so happened that OpenAI acquired them. I'm sure they've been using them in the past, I'm sure OpenAI's competitors are using Statsig as well, so maybe there is something strategic in that acquisition. I have no idea, I don't know anything there, but I think those are really the bigger questions for me than, \"Is this fundamentally changing A-B testing or making evals more of a priority?\" I think they've always been a priority, I think OpenAI has always been doing some form of them, and OpenAI has gone so far, historically speaking, as to go and look at all the Twitter sentiment and try to do some retrospective on that, and then tie that back to their products. Certainly, they're doing-",
+      "zh": "Shreya Shankar (01:20:00):\n那太无聊了，听起来很无聊。不不不，我们需要一个像\"Evals\"这样神秘的术语，才能真正把势头带起来。你问的 Statsig，我觉得非常令人兴奋。老实说，我了解得不多，因为我只是把它想象成这么一家公司……有个工具很多人在用，也许恰好就被 OpenAI 收购了。我相信他们过去一直在用它，也相信 OpenAI 的竞争对手同样在用 Statsig，所以这笔收购里或许有些战略考量。我不清楚，这方面我一无所知。但对我来说，这些才是更大的问题，而不是\"这是否从根本上改变了 A/B 测试，或者让 evals 变得更优先\"。我认为它们一直都是优先事项，OpenAI 一直在做某种形式的评估。而且从历史上看，OpenAI 甚至做到过跑去把所有 Twitter 上的舆情看一遍，试着做些回溯复盘，再把它关联回自己的产品。他们肯定在做——"
+    },
+    {
+      "en": "Shreya Shankar (01:21:00):\nThen, tie that back to their products. Certainly, they're doing some amount of evals before they ship their new foundation models, but they're going so much beyond and being like, \"Okay, let's find all the tweets that are complaining about it, all the Reddit threads that are complaining about it, and go try to figure out what's going on.\" It goes to show that evals are very, very important. No one has really figured it out yet. People are using all the available sources signal that they can to improve their products.",
+      "zh": "Shreya Shankar (01:21:00):\n然后再把这些反馈关联回他们的产品。当然，他们在发布新的基础模型之前肯定会做一定程度的 eval，但他们做的远不止于此，而是会说：\"好，我们把所有抱怨它的推文、所有抱怨它的 Reddit 帖子都找出来，去搞清楚到底发生了什么。\"这恰恰说明 eval 非常非常重要。目前还没有谁真正把这件事想明白。大家都在用一切能拿到的信号来源来改进自己的产品。"
+    },
+    {
+      "en": "Hamel Husain (01:21:26):\nWhat I'll say is I'm really hopeful that it might shift or create a focus within OpenAI, hopefully. Up until now, a lot of the big labs understandably focused on general benchmarks like MMLU score, human eval, things like that, which are very important for foundation models. Those not very related to product specific evals, like the ones we talked about today, but handoff and stuff like that, they tend not to correlate.",
+      "zh": "Hamel Husain (01:21:26):\n我想说的是，我真心希望这能在 OpenAI 内部带来某种转变，或者形成一种新的关注重点。到目前为止，很多大实验室理所当然地把精力放在通用基准上，比如 MMLU 分数、HumanEval 之类的，这些对基础模型来说确实很重要。但它们跟针对具体产品的 eval——比如我们今天聊的那些，还有交接（handoff）之类的——关系不大，两者往往并不相关。"
+    },
+    {
+      "en": "Shreya Shankar (01:22:01):\nYeah, they don't correlate with math problem-solving, sorry to say.",
+      "zh": "Shreya Shankar (01:22:01):\n是啊，很遗憾，它们跟解数学题的能力并不相关。"
+    },
+    {
+      "en": "Hamel Husain (01:22:06):\nExactly. If you look at the eval products, let's say the ones up until recently that some of the big labs have, they don't have error analysis. They have a suite of generic tools, cosine similarity, hallucination score, whatever, and that doesn't work. It's a good first stab at it. It's okay. At least you're doing something, getting people, maybe it's like getting people look at data. But eventually, what we hope to see is, okay, a bit more data science thinking in this eval process. That's hopefully the tools we'll get to.",
+      "zh": "Hamel Husain (01:22:06):\n没错。你看看那些 eval 产品，就说不久之前几家大实验室推出的那些吧，它们没有错误分析。它们提供的是一套通用工具：余弦相似度、幻觉分数，诸如此类，而这些是不管用的。作为第一次尝试还算不错，也还行，至少你在做点什么，至少在让人去看数据。但我们最终希望看到的是，在这个 eval 流程里多一些数据科学的思维方式。希望未来的工具能走到那一步。"
+    },
+    {
+      "en": "Shreya Shankar (01:22:44):\nYeah, Pamela and I should not be the only two people on the planet that are promoting a structured way of thinking about application specific evals. It's mind-boggling to me. Why are we the only two people doing this the whole world? What's wrong? I hope that we're not the only people and that more people catch on.",
+      "zh": "Shreya Shankar (01:22:44):\n是啊，推广\"用结构化的方式思考面向具体应用的 eval\"这件事，不该全世界只有我和 Hamel 两个人在做。这让我百思不得其解。为什么全世界只有我们俩在干这个？到底哪里出了问题？我希望不是只有我们，希望更多人能跟上。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:23:04):\nThe fact that your course on Maven is the number one highest grossing course in Maven, clearly there's demand and interest, and there's more people I think on your side. Interestingly, just as an example you've been sharing on Twitter that I think is informative, everyone's been saying how cloud code doesn't care about evals. They're all about vibes, and everyone's like, and they're the best coding agent out there, so clearly, this is right. More recently, there's all this talk about Codex, OpenAI Codex being better and everyone's switching and they're so pro evals.",
+      "zh": "Lenny Rachitsky (01:23:04):\n你们在 Maven 上的课程是 Maven 收入排名第一的课程，这说明需求和兴趣显然存在，我觉得站在你们这边的人比想象中多。有意思的是，你最近在 Twitter 上分享的一个例子就很说明问题：之前大家都说 Claude Code 根本不在乎 eval，他们全靠 vibe，然后大家就说，人家是最强的编程 Agent，所以这么做显然是对的。而最近，又到处都在说 Codex——OpenAI 的 Codex——更好，大家纷纷转投过去，而他们可是极其重视 eval 的。"
+    },
+    {
+      "en": "Shreya Shankar (01:23:33):\nI know.",
+      "zh": "Shreya Shankar (01:23:33):\n我知道。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:23:34):\nYeah.",
+      "zh": "Lenny Rachitsky (01:23:34):\n是啊。"
+    },
+    {
+      "en": "Shreya Shankar (01:23:38):\nIt gets me every time. The Internet's so inconsistent. My favorite thing was yesterday, I believe, a couple of lab mates and I were out getting dessert or something, and somebody said like, \"Oh, do you like Codex or Claude better or whatever?\" The other person said, \"Oh, I like Claude.\" Then, someone else said, \"But the new version of Codex is better.\" Then, the first person said, \"Oh, but the last I checked was two days ago, so maybe my thoughts, maybe I'm not up-to-date.\" I was like, \"Oh, my God.\"",
+      "zh": "Shreya Shankar (01:23:38):\n每次都让我无语。互联网太前后矛盾了。我最喜欢的一件事发生在昨天，我记得是我和几个实验室的同学出去吃甜点还是干嘛，有人问：\"哎，你更喜欢 Codex 还是 Claude？\"另一个人说：\"哦，我喜欢 Claude。\"接着又有人说：\"但新版 Codex 更好啊。\"然后第一个人说：\"哦，不过我上次试是两天前了，所以我的看法可能不是最新的。\"我当时就想：\"我的天哪。\""
+    },
+    {
+      "en": "Lenny Rachitsky (01:24:14):\nSo true, so true. This is the world we live in. Oh, my God. Okay. I want to ask about just top misconceptions people have with evals and top tips and tricks for being successful. Maybe just share one or two each of each. Let me just start with misconceptions, and maybe I'll go to the Hamel first. Just what are a couple of the most common misconceptions people have with eval still?",
+      "zh": "Lenny Rachitsky (01:24:14):\n太真实了，太真实了。这就是我们生活的世界。天哪。好，我想问问大家对 eval 最常见的误解，以及做好 eval 最实用的技巧和窍门。每一类各分享一两条就行。先从误解开始吧，也许先请 Hamel 来。人们对 eval 最常见的误解有哪些？"
+    },
+    {
+      "en": "Hamel Husain (01:24:31):\nThe top one is, \"Hey, I can just buy a tool, plug it in, and it'll do the eval for you. Why do I have to worry about this? We live in the age of AI. Can't the AI just eval it?\" That's the most common misconception, and people want that so much that people do sell it, but it doesn't work. That's the first one.",
+      "zh": "Hamel Husain (01:24:31):\n排第一的是：\"嘿，我买个工具接上去，它就能帮我做 eval 了。我干嘛还要操心这个？我们都活在 AI 时代了，AI 不能自己做 eval 吗？\"这是最常见的误解，而且大家太想要这种东西了，以至于真有人在卖，但它不管用。这是第一条。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:24:55):\nShoot, many humans are still great. I think that's great news.",
+      "zh": "Lenny Rachitsky (01:24:55):\n太好了，看来很多人还是很有价值的。我觉得这是个好消息。"
+    },
+    {
+      "en": "Hamel Husain (01:25:00):\nThe second one that I see a lot is, \"Hey, just not looking at the data.\" In my consulting, people come to me with problems all the time, and the first thing I'll say is, \"Let's go look at your traces.\" You can see their eyes pop open and be like, \"What do you mean?\" I'm like, \"Yeah, let's look at it right now.\" They're surprised that I am going to go look at individual traces, and it always 100% of the time learn a lot and figure out what the problem is. I think people just don't know how powerful looking at the data is like we showed on this podcast.",
+      "zh": "Hamel Husain (01:25:00):\n我看到的第二个常见误解是：\"就是不去看数据。\"我做咨询时，人们总是带着问题来找我，我说的第一句话往往是：\"我们去看看你的 trace。\"你能看到他们眼睛一下瞪大：\"什么意思？\"我说：\"对，我们现在就看。\"他们很惊讶我居然要一条条去看具体的 trace，而每一次、百分之百地，都能从中学到很多，并找出问题所在。我觉得大家只是不知道看数据有多强大——就像我们在这期播客里演示的那样。"
+    },
+    {
+      "en": "Shreya Shankar (01:25:48):\nI would agree with that.",
+      "zh": "Shreya Shankar (01:25:48):\n我同意。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:25:50):\nThose are the top two? Okay.",
+      "zh": "Lenny Rachitsky (01:25:50):\n这就是最主要的两条？好。"
+    },
+    {
+      "en": "Shreya Shankar (01:25:51):\nYes.",
+      "zh": "Shreya Shankar (01:25:51):\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:25:51):\nIs there anything else or those are the ones solve those problems.",
+      "zh": "Lenny Rachitsky (01:25:51):\n还有别的吗，还是说解决这两个问题就够了？"
+    },
+    {
+      "en": "Shreya Shankar (01:25:55):\nOh, those are definitely... Then, I guess the third one I would add is, there's no one correct way to do evals. There are many incorrect ways of doing evals, but there are also many correct ways of doing it. You got to think about where you are at with your product, how much resources you have, and figure out the plan that works best for you. It'll always involve some form of error analysis as we showed today, but how you operationalize those metrics is going to change based on where you're at.",
+      "zh": "Shreya Shankar (01:25:55):\n哦，这两条绝对是……那我想再加第三条：做 eval 没有唯一正确的方法。错误的做法有很多种，但正确的做法也有很多种。你得考虑自己的产品处在什么阶段、手上有多少资源，然后找出最适合自己的方案。它一定会包含某种形式的错误分析，就像我们今天展示的那样，但你如何把这些指标落地运转起来，会随你所处的阶段而变化。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:26:28):\nAmazing. Okay. What are a couple of just tips and tricks you want to leave people with as they start on their eval journey or just try to get better at something they're already doing?",
+      "zh": "Lenny Rachitsky (01:26:28):\n太棒了。好，对于那些刚要踏上 eval 之路，或者想把已经在做的事情做得更好的人，你们有什么技巧和窍门想留给他们？"
+    },
+    {
+      "en": "Shreya Shankar (01:26:37):\nTip number one is just don't be alarmed or don't be scared of looking at your data. The process, we try to make it as structured as possible. There are inevitably questions that are going to come up. That's totally fine. You might feel like you're not doing it perfectly. That's also fine. The goal is not to do evals perfectly, it's to actionably improve your product. We guarantee you, no matter what you do, if you're doing parts of these process, you're going to find ways of actionable improvement, and then you're going to iterate on your own process from there.",
+      "zh": "Shreya Shankar (01:26:37):\n第一条建议是：别对\"看自己的数据\"这件事感到惊慌或害怕。我们尽量把这个流程做得足够结构化。过程中难免会冒出各种疑问，这完全没问题。你可能觉得自己做得不够完美，这也没问题。目标不是把 eval 做到完美，而是切实地改进你的产品。我们向你保证，无论你做什么，只要你在执行这个流程中的某些环节，你就一定能找到可落地的改进方向，然后在此基础上不断迭代你自己的流程。"
+    },
+    {
+      "en": "(01:27:14):\nThe other tip that I would say is, we are very pro-AI. Use LLMs to help you organize any thoughts that you have throughout this entire process. This could be everything ranging from initial product requirements. Figure out how to organize them for yourself. Figure out how to improve on that product requirements doc based on the open codes that you've created. Don't be afraid to use AI in ways that present information better for you.",
+      "zh": "(01:27:14):\n另一条建议是：我们非常支持用 AI。在整个过程中，用 LLM 来帮你梳理任何想法。这可以涵盖从最初的产品需求开始的一切：想办法帮自己把它们组织清楚，想办法基于你做出的开放编码（open codes）去完善那份产品需求文档。别害怕用 AI 来把信息更好地呈现给你自己。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:27:44):\nSweet, so don't be scared. Use LLMs as much as you can throughout the process.",
+      "zh": "Lenny Rachitsky (01:27:44):\n很好，所以就是别害怕，在整个过程中尽可能多地用 LLM。"
+    },
+    {
+      "en": "Shreya Shankar (01:27:48):\nBut not to replace yourself.",
+      "zh": "Shreya Shankar (01:27:48):\n但不是用它来取代你自己。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:27:51):\nRight. Okay, great. There's still jobs. It's great. Hamel.",
+      "zh": "Lenny Rachitsky (01:27:51):\n对。好，太好了。饭碗还在，真好。Hamel。"
+    },
+    {
+      "en": "Hamel Husain (01:27:55):\nYeah. Let me actually share my screen, because I want to show something. To piggyback of what Shreya said is, if you heard any phrase in this podcast, you've probably heard look at your data more than anything else. It's so important that we teach that you should create your own tools to make it as easy as possible. I showed you some tools when we're going through the live example of how to annotate data. Most of the people I work with, they realize how important this is and they vibe code their own tools, or we shouldn't say vibe code. They make their own tools, and it's cheaper than ever before because you have AI that can help you.",
+      "zh": "Hamel Husain (01:27:55):\n好。我来共享一下屏幕吧，因为我想展示点东西。接着 Shreya 刚才说的：如果这期播客里有哪句话你听得最多，那大概就是\"去看你的数据\"。这件事重要到我们会教你自己动手做工具，让看数据尽可能轻松。刚才在演示怎么标注数据的实操例子里，我给你们看过一些工具。我合作过的大多数人，在意识到这件事有多重要之后，都会自己 vibe code 出工具——或者说，我们不该叫 vibe code，应该说他们自己做出了工具。而且现在做这件事的成本比以往任何时候都低，因为有 AI 可以帮你。"
+    },
+    {
+      "en": "(01:28:40):\nAI is really good at creating simple web applications that can show you data, that can write to a database. It's very simple. For the Nurture Boss use case, we wanted to remove all the friction of looking at data. What you see here is just some screenshots of what the application that they created looks like. It's just, \"Okay, they have the different channels, voice, email, text. They have the different threads, they hid the system prompt by default.\" Little quality of life improvements. Then, they actually have this axial coding part here where you can see in red the count of different errors. They automated that part in a nice way and they created this within a few hours. It's really hard to have a one size fits all thing for looking at your data. You don't have to go here immediately, but something to think about is make it as easy as possible because, again, it's the most powerful activity that you can engage in. It's the highest ROI activity you can engage in. With AI, yeah, just remove all the friction.",
+      "zh": "(01:28:40):\nAI 特别擅长做那种简单的 Web 应用——能把数据展示出来，能往数据库里写东西。这很简单。拿 Nurture Boss 这个案例来说，我们想把查看数据的所有阻力都去掉。你现在看到的，就是他们做出来的那个应用的几张截图。无非就是：\"好，这里有不同的渠道，语音、邮件、短信；有不同的会话线程；系统提示词默认是折叠隐藏的。\"都是一些提升使用体验的小改进。然后这里还有主轴编码（axial coding）的部分，红色标出了各类错误的数量。他们把这一块自动化得很漂亮，整个东西几个小时就做出来了。查看数据这件事，很难有一个放之四海而皆准的方案。你不必一上来就做到这一步，但值得想一想的是：尽可能把它做得省事，因为再说一遍，这是你能做的最有价值的事，是投入产出比最高的事。有了 AI，就把所有阻力都清掉。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:29:56):\nThat's amazing. Again, I think that ROI piece is so important. We haven't even touched on this enough. The goal here is to make your product better, which will make your business more successful. This isn't just a little exercise to catch bugs and things like that. This is the way to make AI products better because the experience is how users interact with your AI.",
+      "zh": "Lenny Rachitsky (01:29:56):\n太棒了。我还是觉得投入产出比这一点特别重要，我们聊得还不够。这里的目的是让你的产品更好，从而让你的生意更成功。这不是一个抓抓 bug 之类的小练习，而是把 AI 产品做好的正道——因为所谓体验，就是用户跟你的 AI 打交道的方式。"
+    },
+    {
+      "en": "Hamel Husain (01:30:16):\nAbsolutely. If any, we teach our students, \"Hey, when you're doing these evals, if you see something that's wrong, just go fix it.\" The whole point is not to have evals, a beautiful eval suite, where you can point at it, edit it and say, Oh, look at my evals.\" No, just fix your application, make it better. If it's obvious, do it. Totally agree with you.",
+      "zh": "Hamel Husain (01:30:16):\n完全同意。我们甚至会跟学员说：\"做这些 eval 的时候，看到哪里不对，就直接去修。\"整件事的重点不是拥有一套漂亮的 eval 套件，让你可以指着它、改着它说\"看，我的 eval 多好看\"。不是的，是去修你的应用，让它变好。问题很明显，那就动手改。我跟你看法完全一致。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:30:38):\nAmazing. A question I didn't ask, but this is I think something people are thinking about. How long do you spend on this? How long does it usually take to do? The first time",
+      "zh": "Lenny Rachitsky (01:30:38):\n太好了。有个问题我还没问，但我想大家心里都在琢磨：这件事要花多长时间？通常要做多久？第一次的时候。"
+    },
+    {
+      "en": "Shreya Shankar (01:30:45):\nI can answer for myself for applications that I work with. Usually, I'll spend three to four days really working with whoever to do initial rounds of error analysis. A lot of labeling, feel like we're in a good place to create the spreadsheet that Hamel had and everyone's on-board and convinced, and even a few LLM judge evaluators. But this is one-time cost. Once I figured out how to integrate that in unit tests, or I have a script that automatically runs it on samples and I'll create a Cron Job to just do this every week. I would say it's like, I don't know, I find myself probably spending more time looking at data because I'm just data hungry like that. I'm so curious.",
+      "zh": "Shreya Shankar (01:30:45):\n我可以讲讲我自己参与的那些应用。一般来说，我会花三到四天，跟相关的人一起扎扎实实地做几轮初始的错误分析。大量的标注，直到觉得可以着手做 Hamel 那样的表格了，所有人都认同、都被说服了，甚至还搭出了几个 LLM judge 评估器。但这是一次性成本。一旦我想清楚怎么把它接进单元测试，或者写好一个脚本自动在样本上跑，再建个 Cron Job 每周执行一次，后面就轻松了。要我说，我也说不准，我发现自己花在查看数据上的时间可能还更多，因为我就是那种对数据上瘾的人，好奇心太强了。"
+    },
+    {
+      "en": "(01:31:23):\nI'm like, I've gained so much from this process and it's put me above and beyond in any of my collaborations with folks, so I want to keep doing it, but I don't have to. I would say maybe 30 minutes a week after that.",
+      "zh": "(01:31:23):\n我会想：这个过程让我收获太大了，在任何一次跟别人的合作里，它都让我远远超出预期，所以我想一直做下去——但这不是必须的。之后大概每周 30 分钟吧。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:31:41):\nIt's a week essentially, a week essentially upfront, and then 30 minutes to keep improving on adding to your suite?",
+      "zh": "Lenny Rachitsky (01:31:41):\n所以基本上前期一周，之后每周 30 分钟，持续改进、往套件里加东西？"
+    },
+    {
+      "en": "Shreya Shankar (01:31:47):\nYeah, it's really not that much time. I think people just get overwhelmed by how much time they spend up front and then thinking that they have to keep doing this all the time.",
+      "zh": "Shreya Shankar (01:31:47):\n对，真的花不了多少时间。我觉得大家只是被前期投入的时间吓到了，然后以为这件事得一直这么干下去。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:31:56):\nAmazing. Is there anything else that you wanted to share or leave listeners with? Anything else you wanted to double down as a point before we get to a very exciting lightning round?",
+      "zh": "Lenny Rachitsky (01:31:56):\n太好了。在进入非常精彩的闪电问答环节之前，还有什么想分享、想留给听众的吗？还有什么观点想再强调一下的？"
+    },
+    {
+      "en": "Hamel Husain (01:32:06):\nI would say this process is a lot of fun, actually. It's like, okay, you're looking at data. Oh, it sounds like you're annotating things. Okay. Actually, I was just looking at a client's data yesterday, the same exact process. It's a application that sends emails, recruiting emails to try to get candidates to apply for a job. We decided to start looking at traces. We jumped right into it. \"Hey, let's look at your traces.\" We looked at a trace, the first thing I saw was this email that is worded, \"Given your background, blah, blah, blah, blah, blah.\" I asked the person right away, and this is where putting your product hat on and just being critical, and this is where the fun part is.",
+      "zh": "Hamel Husain (01:32:06):\n我想说，这个过程其实特别有意思。你会觉得：好吧，就是在查看数据，听起来像是在给东西打标注，行吧。其实我昨天刚在看一个客户的数据，一模一样的流程。那是个发邮件的应用，发招聘邮件，想吸引候选人来投递职位。我们决定开始看 trace，直接就上手的：\"来，看看你们的 trace。\"我们打开一条 trace，我第一眼看到的就是那封邮件，措辞是\"鉴于您的背景， blah blah blah blah blah\"。我当场就问对方——这就是戴上产品经理的帽子、用挑剔的眼光去看的地方，也是好玩的地方。"
+    },
+    {
+      "en": "(01:32:55):\nI said, \"You know what? I hate this email. Do you like the email, given your background?\" When I receive a message given your background, comma, I just delete that. I'm like, \"What is this, given your background with machine learning and blah blah?\" I'm like, \"This is a generic thing.\" I asked the person like, \"Hey, can we do better than this? This sounds like generic recruiting.\" They're like, \"Oh, yeah, maybe.\" Because they were proud of it, they're like, \"The AI is doing the right thing, it's sending this email with the right information, with the right link, with the right name, everything.\" That's where the fun part is, is put your product hat on and get into, is this really good?",
+      "zh": "(01:32:55):\n我说：\"你知道吗？我讨厌这封邮件。你喜欢'鉴于您的背景'这种开头吗？\"我收到一封信，开头是\"鉴于您的背景，\"，我直接就删了。我心里想：\"这算什么，'鉴于您在机器学习方面的背景以及 blah blah'？这就是套话。\"我就问对方：\"我们能写得比这个好吗？这听起来就是那种千篇一律的招聘话术。\"他们说：\"哦，也许吧。\"因为他们本来还挺自豪的，觉得\"AI 做得没错啊，邮件发出去了，信息是对的，链接是对的，名字也是对的，全都对\"。而这正是有意思的地方：戴上产品经理的帽子，去追问一句——这真的够好吗？"
+    },
+    {
+      "en": "Lenny Rachitsky (01:33:38):\nSomething I want to make sure we cover before we get to a very exciting lightning round is, this is just scratching the surface of all the things you need to know to do this well. I think this is the best primer I've ever seen on how to do this well.",
+      "zh": "Lenny Rachitsky (01:33:38):\n在进入非常精彩的闪电问答环节之前，有件事我一定要说清楚：要把这件事做好，需要知道的东西远不止今天聊的这些，我们今天只是触及皮毛。我觉得这是我见过的关于如何做好这件事的最佳入门讲解。"
+    },
+    {
+      "en": "Shreya Shankar (01:33:51):\nNice.",
+      "zh": "Shreya Shankar (01:33:51):\n谢谢。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:33:51):\nBut I think we did it. But you guys teach a course that goes much, much deeper for people that really want to get good at this and take this really seriously. Share what else you teach in the course that we didn't cover, and what else you get as a student being part of the course you teach at Maven.",
+      "zh": "Lenny Rachitsky (01:33:51):\n不过我想我们已经做到了。你们在 Maven 上开的那门课会讲得深得多，面向那些真正想把这件事学精、认真投入的人。说说课上还教了哪些我们今天没覆盖的内容，以及作为学员，参加你们这门课还能得到什么。"
+    },
+    {
+      "en": "Shreya Shankar (01:34:07):\nYeah, I can talk about the syllabus a little bit, and then Hamel can talk about all the perks. We go through a lifecycle of error analysis, then automated evaluators, then how to improve your application, how do you create that flywheel for yourself? We also have a few special topics that we find pretty much no one has ever heard of or taught before, which is exciting. One is, how do you build your own interfaces for error analysis? We go through actual interfaces that we've built and we also live code them on the spot for new data. We show how we use Claude code cursor, whatever we're feeling in the moment that day to build these interfaces.",
+      "zh": "Shreya Shankar (01:34:07):\n好，我先讲讲课程大纲，然后 Hamel 来讲各种福利。我们会走完一遍错误分析的完整生命周期，然后是自动化评估器，接着是怎么改进你的应用、怎么给自己搭起那个飞轮。我们还有几个专题，基本上没人听说过、也没人教过，这点挺让人兴奋的。其中一个是：怎么自己动手搭建做错误分析的界面？我们会带大家看我们真实做过的界面，还会针对新数据现场写代码把它们做出来。我们会演示怎么用 Claude Code、Cursor，或者当天顺手想用的任何工具，把这些界面搭起来。"
+    },
+    {
+      "en": "(01:34:49):\nWe also talk about broadly cost-optimization as well. A couple of people that I've worked with, they get to a point where their evals are very good, their product is very good, but it's all very expensive because they're using state-of-the-art models. How can we replace certain uses of the most expensive GPT-5, with 5-nano, 4-mini whatnot and save a lot of money, but still maintain the same quality? We also give some tips for that. Hamel, you're on. We also have many perks.",
+      "zh": "(01:34:49):\n我们也会 broadly 讲讲成本优化。我合作过的几个人会遇到这种情况：eval 做得很好，产品也很好，但整体贵得离谱，因为用的都是最先进的模型。怎么把某些原本用最贵的 GPT-5 的场景，换成 5-nano、4-mini 之类的，省下一大笔钱，同时质量还不打折？这方面我们也会给一些建议。Hamel，交给你了。我们的福利还有很多。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:35:23):\nYeah. Talk about the perks.",
+      "zh": "Lenny Rachitsky (01:35:23):\n好，说说福利吧。"
+    },
+    {
+      "en": "Hamel Husain (01:35:24):\nOkay, the perks. My favorite perk is there's 160 page book that's meticulously written, that we've created, that walks through the entire process in detail of how to do evals that supplement the course. You don't have to sit there and take all these notes. We've done all the hard work for you and we have documented it in detail and organize things. That is really useful. Another really interesting thing, and something that I got the idea from you, Lenny, is, okay, this is an AI course. Education shouldn't be this thing where you are only watching lectures and doing homework assignments. Students should have access to an AI that also helps them. What we have done is we've, just like there's the LennyBot that you have.",
+      "zh": "Hamel Husain (01:35:24):\n好，说福利。我最喜欢的一项，是我们精心写了一本 160 页的书，把做 eval 的整个流程详细走了一遍，作为课程的补充材料。你不用坐在那儿狂记笔记，苦活我们都替你干了，全部详细记录下来、整理好了。这真的很有用。还有一件很有意思的事，这个想法是从你身上得到的，Lenny：这是一门 AI 课，教育不该只是看讲座、做作业，学员应该也能用上帮他们的 AI。所以我们做的事情，就像你有 LennyBot 一样——"
+    },
+    {
+      "en": "Lenny Rachitsky (01:36:19):\nDot com.",
+      "zh": "Lenny Rachitsky (01:36:19):\n.com。"
+    },
+    {
+      "en": "Hamel Husain (01:36:20):\nYeah, lennybot.com, we have made the same thing with the same software that you're using, and we have put everything we've ever said about evals into that. Every single lesson, every office hours, every Discord chat, any blogs, papers, anything that we've ever said publicly and within our course, we've put it in there. We've tested it with a bunch of students and they've said it's helpful. We're giving all students 10 months free unlimited access to that alongside the course.",
+      "zh": "Hamel Husain (01:36:20):\n对，lennybot.com。我们用你在用的同一套软件做了同样的东西，把我们关于 eval 说过的所有话都灌了进去。每一节课、每一次 office hours、每一条 Discord 聊天、所有博客、论文，凡是我们公开说过、以及在课程里讲过的，全放进去了。我们找了一批学员测试，他们反馈说很有帮助。所有学员都能随课程获得 10 个月免费、不限量的使用权限。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:36:56):\nAmazing. Then, you'll charge for that later down the road?",
+      "zh": "Lenny Rachitsky (01:36:56):\n太棒了。那之后你们会开始收费吗？"
+    },
+    {
+      "en": "Hamel Husain (01:37:01):\nI have no idea. I just take one month at a time. I don't know where we're going with that.",
+      "zh": "Hamel Husain (01:37:01):\n我完全不知道。我就是走一步看一步，一个月一个月地来。这事往后怎么走，我也说不好。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:37:04):\nEight months and then we'll have to figure it out. I was thinking this whole interview should have just been our bots talking to each other.",
+      "zh": "Lenny Rachitsky (01:37:04):\n八个月之后再说吧。我刚才还在想，这整场访谈干脆让我们俩的 bot 互相聊算了。"
+    },
+    {
+      "en": "Shreya Shankar (01:37:09):\nThat's amazing. I would watch that, only for 10 minutes then I don't know what they're talking about.",
+      "zh": "Shreya Shankar (01:37:09):\n太棒了。我会看的，不过只能看十分钟，之后就不知道它们在聊什么了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:37:14):\nYeah, maybe 30 seconds. Do you guys train it on the voice mode, by the way? That's my favorite feature of Delphi's product. If not, you should do that.",
+      "zh": "Lenny Rachitsky (01:37:14):\n是啊，可能三十秒吧。对了，你们有没有用语音模式训练它？那是 Delphi 这个产品里我最喜欢的功能。如果还没做，真该试试。"
+    },
+    {
+      "en": "Hamel Husain (01:37:22):\nOh, I think, I can't remember, I should look at it.",
+      "zh": "Hamel Husain (01:37:22):\n哦，我想……我记不清了，得去看一下。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:37:26):\nYou definitely should. Now that we have this podcast episode, you could use this content to train it. It's 11Labs powered. It's so good. Okay, so how do they get to... I guess that's okay. They get to that once they become, enter your course.",
+      "zh": "Lenny Rachitsky (01:37:26):\n你真该试试。现在有了这期播客，你完全可以拿这些内容去训练它。它用的是 11Labs 的技术，效果特别好。好，那他们要怎么才能……算了，这样也行。等他们报名、进了你们的课程，自然就用上了。"
+    },
+    {
+      "en": "Shreya Shankar (01:37:38):\nYeah, sign up for the course and then you'll get a bunch of emails. Everything will be clear, hopefully.",
+      "zh": "Shreya Shankar (01:37:38):\n对，报名课程之后会收到一堆邮件。希望到时候一切都写得清清楚楚。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:37:43):\nAmazing. Okay.",
+      "zh": "Lenny Rachitsky (01:37:43):\n太好了。好的。"
+    },
+    {
+      "en": "Shreya Shankar (01:37:44):\nWe also have a Discord of all the students who have ever taken the class. That Discord is so active. I can't go on vacation without getting notified on the plane.",
+      "zh": "Shreya Shankar (01:37:44):\n我们还有一个 Discord，把所有上过这门课的学员都聚在里面。那个群活跃到什么程度呢——我去度假，在飞机上都还在被消息轰炸。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:37:55):\nBittersweet, bittersweet. Incredible. Okay. With that, we've reached our very exciting lightning round. I've got five questions for you. Are you ready?",
+      "zh": "Lenny Rachitsky (01:37:55):\n痛并快乐着，痛并快乐着。太厉害了。好，说到这里，我们就进入激动人心的快问快答环节了。我准备了五个问题。准备好了吗？"
+    },
+    {
+      "en": "Shreya Shankar (01:38:04):\nYes. Let's go.",
+      "zh": "Shreya Shankar (01:38:04):\n准备好了，来吧。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:38:05):\nLet's do it. Okay. I'm going to bounce between you two. Share something if you want. You can pass if you want. First question, Shreya, what are two or three books that you find yourself recommending most to other people?",
+      "zh": "Lenny Rachitsky (01:38:05):\n开始。我会在你们两位之间来回切换，想补充就补充，想跳过也可以。第一个问题给 Shreya：有哪两三本书是你最常推荐给别人的？"
+    },
+    {
+      "en": "Shreya Shankar (01:38:17):\nI like to recommend a fiction book because life is about more than evals. Recently, I read Pachinko by Min Jin Lee. A really great book. Then, I also am currently reading Apple in China, which the name of the author is slipping my mind, but this is more of an exposition, written by a journalist on how Apple did a lot of manufacturing processes in Asia over the last couple, several decades. Very eye-opening.",
+      "zh": "Shreya Shankar (01:38:17):\n我喜欢推荐一本小说，因为生活不只有 evals。最近我读了李珉贞（Min Jin Lee）的《柏青哥》（Pachinko），非常好的一本书。另外我现在正在读《Apple in China》，作者名字一时想不起来了。这本更像是一部纪实作品，出自一位记者之手，讲的是过去这几十年里苹果如何把大量制造环节放在亚洲。非常开眼界。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:38:49):\nAmazing. Hamel.",
+      "zh": "Lenny Rachitsky (01:38:49):\n太棒了。Hamel，你呢？"
+    },
+    {
+      "en": "Hamel Husain (01:38:52):\nYeah, I have them right here. I'm a nerd. Okay, so I'm not as cool as Shreya is. I actually have textbooks, which are my favorite. This one is a very classic one, Machine Learning by Mitchell. Now, it's theoretical, but the thing I like about it is it really drives home the fact that Occam's razor is prevalent not only in science, but also in machine learning and AI. A lot of times the simplest, and also engineering, so a lot of times the simpler approach generalizes better. That's the thing I internalize deeply from that book. I also really like this one. Another textbook. I told you I'm a nerd. This is also a very old one, and this is Norvig algorithms. I really like it because it's just human ingenuity and it's lots of clever useful things in computing.",
+      "zh": "Hamel Husain (01:38:52):\n我书就在手边。我是个书呆子。好吧，我没 Shreya 那么酷，我最喜欢的其实是教科书。这本是非常经典的一本，Mitchell 的《机器学习》。它偏理论，但我喜欢它的地方在于，它把一件事讲透了：奥卡姆剃刀不只适用于科学，在机器学习和 AI 里同样成立，工程上也一样——很多时候，越简单的方法泛化能力越好。这是我从这本书里真正内化的东西。我还特别喜欢这一本，也是教科书，我说了我是书呆子。这本也很老了，是 Norvig 讲算法的那本。我喜欢它，是因为里面全是人类的巧思，是计算领域里各种聪明又实用的东西。"
+    },
+    {
+      "en": "Shreya Shankar (01:39:49):\nThey're down the street, him and Berkeley.",
+      "zh": "Shreya Shankar (01:39:49):\n他们就在隔壁，他和伯克利。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:39:54):\nThe people that did that research?",
+      "zh": "Lenny Rachitsky (01:39:54):\n你是说做那些研究的人？"
+    },
+    {
+      "en": "Shreya Shankar (01:39:57):\nYeah, textbook authors.",
+      "zh": "Shreya Shankar (01:39:57):\n对，教科书的作者们。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:39:58):\nSuper cool. Oh, man, nerds, I love it. Okay, next question. Favorite recent movie or TV show? I'll jump to Hamel first.",
+      "zh": "Lenny Rachitsky (01:39:58):\n太酷了。天哪，书呆子，我爱死了。好，下一个问题：最近最喜欢的电影或电视剧？先问 Hamel。"
+    },
+    {
+      "en": "Hamel Husain (01:40:06):\nOkay, so I'm a dad of two parents. I have two parents. Sorry, two kids. Yeah, I'm a dad of two kids, and I don't really get the time to watch any TV or movies, so I watch whatever my kids are watching. I've watched Frozen three times in the last week.",
+      "zh": "Hamel Husain (01:40:06):\n好，我是两个家长的老爸。我有两个家长。抱歉，是两个孩子。对，我是两个孩子的爸爸，基本没时间看电视或电影，所以孩子看什么我就看什么。上周我看了三遍《冰雪奇缘》。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:40:25):\nOnly three? Oh, okay. In the last week. Okay.",
+      "zh": "Lenny Rachitsky (01:40:25):\n才三遍？哦，好吧，一周之内。行。"
+    },
+    {
+      "en": "Hamel Husain (01:40:30):\nThat's my life.",
+      "zh": "Hamel Husain (01:40:30):\n这就是我的生活。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:40:30):\nGreat, Hamel. Frozen. I love it. Okay, Shreya.",
+      "zh": "Lenny Rachitsky (01:40:30):\n很好，Hamel，《冰雪奇缘》，我喜欢。好，Shreya。"
+    },
+    {
+      "en": "Shreya Shankar (01:40:32):\nYeah, I don't have kids, so I can give all these amazing answers. Actually, so my husband and I have been watching The Wire recently. We never actually saw it growing up, so we started watching it and it's great.",
+      "zh": "Shreya Shankar (01:40:32):\n我没孩子，所以我能给出各种精彩的答案。其实我和我丈夫最近在看《火线》（The Wire）。我们成长过程中一直没看过，现在开始补，真的很好看。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:40:46):\nI feel like everyone goes through that. Eventually in their life they decide, I will watch The Wire.",
+      "zh": "Lenny Rachitsky (01:40:46):\n我觉得每个人都会经历这一步。人生到了某个阶段就会决定：我要看《火线》了。"
+    },
+    {
+      "en": "Shreya Shankar (01:40:51):\nI know, so we are in that right now.",
+      "zh": "Shreya Shankar (01:40:51):\n可不是嘛，我们现在就处在这个阶段。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:40:51):\nIt's like a year of your life. It's great. It's such a great show. Oh, man. But it's so many episodes and everyone's an hour long.",
+      "zh": "Lenny Rachitsky (01:40:51):\n那得花掉你一年的人生。很棒，真的是部神剧。天哪，但集数太多了，而且每集都一个小时。"
+    },
+    {
+      "en": "Shreya Shankar (01:40:58):\nI know. I know.",
+      "zh": "Shreya Shankar (01:40:58):\n我知道，我知道。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:40:58):\nIt's such a commitment.",
+      "zh": "Lenny Rachitsky (01:40:58):\n真是个不小的投入。"
+    },
+    {
+      "en": "Shreya Shankar (01:40:59):\nWe get through two or three a week, so we're very slow.",
+      "zh": "Shreya Shankar (01:40:59):\n我们一周看两三集，进度非常慢。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:41:03):\nWorth it. Okay, next question. Do you have a favorite product you've recently discovered that you really love? We'll start with Shreya.",
+      "zh": "Lenny Rachitsky (01:41:03):\n值得。好，下一个问题：最近有没有发现什么让你特别喜欢的产品？先从 Shreya 开始。"
+    },
+    {
+      "en": "Shreya Shankar (01:41:10):\nYeah. I really like using Cursor, honestly. Now, Claude Code. I'll say why. I'm a researcher more so than anything else. I write papers, I write code, I build systems, everything, and I find that a tool... I'm so bullish on AI assisted coding because I have to wear a lot of hats all the time. Now, I can be more ambitious with the things that I build and write papers about, so I'm super excited about those. Cursor was my entry point into this, but I'm starting to find myself always trying to keep up with all these AI assisted coding tools.",
+      "zh": "Shreya Shankar (01:41:10):\n有。说实话我很喜欢用 Cursor，现在是 Claude Code。我说说原因。我首先是个研究者，写论文、写代码、搭系统，什么都干。我发现这类工具……我特别看好 AI 辅助编程，因为我随时都得身兼数职。有了它，我在构建东西、写论文时可以更有野心，所以我对这些工具超级兴奋。Cursor 是我的入门工具，但现在我发现自己一直在追各种 AI 辅助编程工具的最新进展。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:41:48):\nHamel?",
+      "zh": "Lenny Rachitsky (01:41:48):\nHamel 呢？"
+    },
+    {
+      "en": "Hamel Husain (01:41:49):\nYeah, I really like Claude Code and I like it because I feel like the UX is outstanding. There's a lot of love that went into that. It's just really impressive as a terminal application that is that nice.",
+      "zh": "Hamel Husain (01:41:49):\n我也很喜欢 Claude Code，喜欢它是因为我觉得它的用户体验做得非常出色，能看出背后倾注了很多心血。作为一个终端应用能做到这么好用，实在令人印象深刻。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:42:04):\nIronic that you two both love Claude Code when it's just built on vibes.",
+      "zh": "Lenny Rachitsky (01:42:04):\n有意思的是，你们俩都爱 Claude Code，而它可是纯靠 vibes 做出来的。"
+    },
+    {
+      "en": "Shreya Shankar (01:42:09):\nI think it's false. It's not just built on vibes.",
+      "zh": "Shreya Shankar (01:42:09):\n我觉得这话不对。它不是纯靠 vibes 做出来的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:42:13):\nThere we go. Okay, two more questions. Hamel, do you have a favorite life motto that you find yourself using in coming back to in work or in life?",
+      "zh": "Lenny Rachitsky (01:42:13):\n这就对了。好，还剩两个问题。Hamel，有没有哪句人生格言，是你在工作或生活中反复用到、反复回味的？"
+    },
+    {
+      "en": "Hamel Husain (01:42:21):\nKeep learning in. Think like a beginner.",
+      "zh": "Hamel Husain (01:42:21):\n保持学习。像初学者一样思考。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:42:26):\nBeautiful. Shreya?",
+      "zh": "Lenny Rachitsky (01:42:26):\n说得真好。Shreya 呢？"
+    },
+    {
+      "en": "Shreya Shankar (01:42:27):\nI like that. For me, it's to always try to think about the other side's argument. I find myself sometimes just encountering arguments on the internet, like this race to eval debates and really think, \"Okay, put myself in their shoes. There's probably a generous take, generous interpretation.\" I think we're all much stronger together than if we start picking fights. My vision for evals is not that Hamel and I become billionaires. It is that everyone can build AI products, and we're all on the same page",
+      "zh": "Shreya Shankar (01:42:27):\n我很喜欢这句。对我来说，是要始终试着去想对方的论点。我有时会在网上碰到一些争论，比如这场关于 evals 的口水战，我就会认真想一想：“好，把自己放到他们的位置上，多半存在一种善意的解读。”我觉得大家团结在一起，远比互相挑事要强大得多。我对 evals 的愿景，不是让 Hamel 和我成为亿万富翁，而是让每个人都能做出 AI 产品，让大家达成共识——"
+    },
+    {
+      "en": "Lenny Rachitsky (01:42:59):\nSlash everyone becomes billionaires.",
+      "zh": "Lenny Rachitsky (01:42:59):\n或者说，让每个人都成为亿万富翁。"
+    },
+    {
+      "en": "Shreya Shankar (01:43:02):\nYes.",
+      "zh": "Shreya Shankar (01:43:02):\n对。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:43:04):\nAmazing. Final question. When I have two guests on, I always like to ask this question and I'll start with Hamel. What's something about Shreya that you like most? What do you like most about Shreya? I'm going to ask her the same question in reverse.",
+      "zh": "Lenny Rachitsky (01:43:04):\n太好了。最后一个问题。每次请到两位嘉宾，我都喜欢问这个问题，先从 Hamel 开始：Shreya 身上你最喜欢的一点是什么？你最欣赏她什么？之后我会反过来问她同样的问题。"
+    },
+    {
+      "en": "Hamel Husain (01:43:18):\nYeah. Shreya is one of the wisest people that I know, especially for being so young relative to me. I feel like she's much wiser than I am, honestly, seriously. She's very grounded and has a very even perspective on things. I'm just really impressed by that all the time.",
+      "zh": "Hamel Husain (01:43:18):\nShreya 是我认识的最有智慧的人之一，尤其考虑到她比我年轻这么多。说真的，我觉得她比我睿智得多，我是认真的。她非常踏实，看待事情的心态特别平和、平衡。这一点一直让我很佩服。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:43:18):\nShreya?",
+      "zh": "Lenny Rachitsky (01:43:18):\nShreya 呢？"
+    },
+    {
+      "en": "Shreya Shankar (01:43:43):\nYeah. My favorite thing about Hamel is his energy. I don't know anybody who consistently maintains momentum and energy like Hamel does. I often think that I would start carrying much less about evals, if not for Hamel. Everyone needs a Hamel in their life, for sure.",
+      "zh": "Shreya Shankar (01:43:43):\n我最喜欢 Hamel 的一点是他的能量。我不认识还有谁能像他那样，持续保持这种势头和干劲。我常想，要不是有 Hamel，我对 evals 的在意程度恐怕会低得多。每个人的人生里都需要一个 Hamel，真的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:44:06):\nWell, we all have a Hamel in our life now. This was incredible. This was everything I'd hoped it'd be. I feel like this is the most interesting in-depth consumable primer on evals that I've ever seen. I'm really thankful you two made time for this. Two final questions. Where can folks find you? Where can they find the course and how can listeners be useful to you? I'll start with Shreya.",
+      "zh": "Lenny Rachitsky (01:44:06):\n现在每个人的人生里都有一个 Hamel 了。这期太精彩了，完全达到了我的期待。我觉得这是我见过的关于 evals 最有意思、最深入、同时又最好消化的一份入门指南。非常感谢你们两位抽出时间。最后两个问题：大家可以在哪里找到你们？在哪里能找到这门课？听众又能怎么帮到你们？先从 Shreya 开始。"
+    },
+    {
+      "en": "Shreya Shankar (01:44:29):\nYeah, you can reach me via email. It's on my website. If you Google my name, that is the easiest way to get to my website. You can find the course if you Google AI Evals for engineers and product managers, or just AI Evals course, you'll find it. We'll send some links hopefully after this, so it's easy. How to be helpful? Two things always for me. One is ask me questions when you have them. I'll try to get to the respond as soon as I can. The other one is tell us your successes. One of the things that keeps us going is somebody tells us what they implemented or what they did, a real case study. Hamel and I gets so excited from these and it really keeps us going, so please share.",
+      "zh": "Shreya Shankar (01:44:29):\n可以通过邮件联系我，邮箱在我个人网站上。Google 我的名字，是找到我网站最简单的方式。课程的话，搜“AI Evals for engineers and product managers”，或者直接搜“AI Evals course”，就能找到。我们希望这期之后会附上一些链接，这样就方便了。至于怎么帮到我们？对我来说一直是两件事。第一，有问题就来问我，我会尽量尽快回复。第二，把你的成功案例告诉我们。让我们坚持下去的动力之一，就是有人来告诉我们他们落地了什么、做了什么，一个真实的案例。Hamel 和我看到这些都会特别兴奋，这真的能支撑我们继续做下去，所以请一定分享。"
+    },
+    {
+      "en": "Hamel Husain (01:45:16):\nYeah, it's pretty easy to find me. My website is Hamel.dev. I'll give you the link. You can find me on social media, LinkedIn, Twitter. The thing that's most helpful is to echo what Shreya said, we would be delighted if we are not the only people teaching evals. We would love other people teach evals. Any kind of blog posts, writing, especially that as you go through this and learn this that you want to share, we would be delighted to help re-share that or amplify that.",
+      "zh": "Hamel Husain (01:45:16):\n是的，找到我很容易。我的网站是 Hamel.dev，我会把链接给你。你也可以在社交媒体上找到我，LinkedIn、Twitter 都行。最有帮助的一点，我想呼应 Shreya 刚才说的：如果教 evals（AI 评估）的不只有我们两个人，我们会非常高兴。我们很希望有其他人也来教 evals。任何博客文章、写作，尤其是你在学习和实践过程中想要分享的内容，我们都很乐意帮忙转发、扩大传播。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:45:54):\nAmazing. Very generous. Thank you two, so much for being here. I really appreciate it, and you guys have a lot going on, so thank you.",
+      "zh": "Lenny Rachitsky (01:45:54):\n太棒了，非常慷慨。谢谢你们两位来做客，我真的很感激。你们手头事情那么多，还抽时间过来，谢谢。"
+    },
+    {
+      "en": "Shreya Shankar (01:46:01):\nThanks, Lenny, for having us and for all the compliments.",
+      "zh": "Shreya Shankar (01:46:01):\n谢谢你邀请我们，Lenny，也谢谢你的那些夸奖。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:46:05):\nMy pleasure. Bye everyone. Thank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at Lennyspodcast.com. See you in the next episode.",
+      "zh": "Lenny Rachitsky (01:46:05):\n我的荣幸。各位再见。非常感谢收听。如果你觉得这期内容有价值，可以在 Apple Podcasts、Spotify 或你常用的播客应用上订阅本节目。也请考虑给我们打个分或留个评论，这真的能帮助更多听众发现这个播客。你可以在 Lennyspodcast.com 找到所有往期节目，或了解更多关于本节目的信息。下期再见。"
+    }
+  ]
+}

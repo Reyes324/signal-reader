@@ -1,0 +1,811 @@
+{
+  "id": "lenny-ivan-zhao",
+  "title": "Ivan Zhao (Notion CEO): Craft, tools for thought & AI workspace",
+  "author": "Ivan Zhao × Lenny Rachitsky",
+  "org": "Notion / Lenny Podcast",
+  "category": "Figma & 产品设计",
+  "type": "podcast",
+  "url": "https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/ivan-zhao/transcript.md",
+  "wordCount": 12796,
+  "zhCharCount": 27629,
+  "audioFile": "/data/audio/lenny-ivan-zhao.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:24:11.441Z",
+  "summaryData": {
+    "title_zh": "Notion CEO 赵伊：迷失的四年、糖衣西兰花，与「让人人创造软件」的工具哲学",
+    "one_liner": "把「人人可造软件」的理想藏进生产力工具的糖衣里——Notion用四年迷路换来一个横向平台。",
+    "summary": "在这期 Lenny's Podcast 中，极少公开露面的 Notion 联合创始人兼 CEO 赵伊（Ivan Zhao）复盘了这家估值百亿美元公司少有人知的前史：2013 年起步后的三四年被他称为「迷失的岁月」——最初做的是让普通人写软件的开发者工具，结果发现「大多数人根本不在乎」；随后押注 Google 的 Web Component 技术栈失败，不得不推倒代码、重启公司。真正的转折是把愿景藏进用户每天都在用的生产力软件里，他称之为「糖衣西兰花」。访谈的另一条主线是思想源头：Engelbart《增强人类智能》、Alan Kay 的 Smalltalk 与 Xerox Alto，以及他对乔布斯「只看见图形界面、没看见可塑环境」的犀利批评——这解释了 Notion 为何坚持做横向的「软件乐高」，而非又一个 SaaS 应用。对产品、技术与设计从业者，启发在于：愿景要藏在用户已有的习惯里；在自我表达与商业需求之间保持张力；从复杂系统、历史与跨领域「偷」好点子；以及把产品当手艺来打磨。",
+    "key_points": [
+      "「迷失的四年」不是弯路而是学费：前两年做人人可编程的开发者工具无人问津，又因押注不成熟的 Web Component 而推翻整个代码库、重启公司，才换来后来的 React 技术底座与生产力工具形态。",
+      "「糖衣西兰花」是核心产品方法论：用户不想吃西兰花（自己造软件），但喜欢糖（每天要用的生产力工具），于是把 no-code 的可编程能力藏进文档、表格与数据库里，让用户在使用中逐步发现。",
+      "思想谱系决定产品形态：Engelbart 的《增强人类智能》让他认定「会写代码或设计的人，能为他人做的最高杠杆的事就是赋予其计算能力」；他直言乔布斯参观 Xerox PARC 时只看到 GUI，错过了 Smalltalk「一切皆可塑」的环境，从而把行业带上了应用与 SaaS 的路径。",
+      "横向产品的复利来自涌现与生态：少量原语像乐高一样组合出远大于部分之和的整体；非程序员创作者靠卖 Notion 模板与咨询赚到数百万美元，正是「人人创造软件」这一初心落地的证据。他还建议从业者跳出科技圈，从复杂系统、老纪录片与历史中「偷」模式。"
+    ],
+    "quotes": [
+      "我们管它叫糖衣西兰花。人们不想吃西兰花，但人们喜欢糖——那就先给他们糖，再把西兰花藏在里面。",
+      "工具是我们的延伸；而一旦我们塑造了它们、把它们带到世界上，它们就会反过来塑造我们。"
+    ],
+    "tags": [
+      "Notion",
+      "产品方法论",
+      "工具与人类潜能",
+      "创始人访谈",
+      "横向平台",
+      "AI 工作空间"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# Notion's lost years, near collapse during COVID, staying small to move fast, building horizontal",
+      "zh": "# Notion 的迷失岁月、疫情期间濒临崩溃、保持小团队以快速行动、打造横向产品"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 访谈逐字稿"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:00):\nThe way you described the early years of Notion, you described the first three to four years as the lost years.",
+      "zh": "Lenny Rachitsky (00:00:00)：\n你描述 Notion 早期那几年时，把最初三到四年称为\"迷失的岁月\"。"
+    },
+    {
+      "en": "Ivan Zhao (00:00:05):\nWe try many different versions. The first version, okay, everybody can make and create their software, so let's just build a developer tool that's so easy that more people can do that. We tried that a couple of years and learned that actually most people just don't care. Our realization is actually let's hide our vision, which is everybody can create their software in the form factor that people do care. So what kind of tool do people use every day? Productivity software. It took us two years to realize we need to build a productivity tool. We called it sugar-coated broccoli. People don't want to eat the broccoli but people like sugar, so it gave them the sugar then hide your broccoli inside of it.",
+      "zh": "Ivan Zhao (00:00:05)：\n我们试过很多不同的版本。第一个版本的想法是：好，既然每个人都能自己制作和创造软件，那我们就做一个极其易用的开发者工具，让更多人能做到这件事。我们试了两年左右，结果发现大多数人其实根本不在乎。后来我们意识到，应该把我们的愿景——人人都能创造自己的软件——藏进一个人们真正在乎的产品形态里。那人们每天都在用什么工具？生产力软件。我们花了两年才想明白，得做一款生产力工具。我们管这叫\"糖衣西兰花\"。人们不想吃西兰花，但喜欢糖，那就先给他们糖，再把西兰花藏在里面。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:40):\nWhat other elements do you think are key to you finding something that actually ended up working?",
+      "zh": "Lenny Rachitsky (00:00:40)：\n你觉得还有哪些关键因素，让你最终找到了真正行得通的东西？"
+    },
+    {
+      "en": "Ivan Zhao (00:00:44):\nWhat is the building a product or business. You want user. You want revenue. That's the product business. And building for something you want the world to have is building for your value. You have some taste. You have some aesthetic. There are different energy. You need to create a balance. Too much of yourself. Then there's no users. Then you're just doing our project. And too much for business, you're building a commodity.",
+      "zh": "Ivan Zhao (00:00:44)：\n做产品或做生意，你要的是用户，要的是收入，这是产品和生意的逻辑。而做一件你希望这个世界拥有的东西，是在为你自己的价值观而做。你有你的品味，有你的审美。这是两种不同的能量，你得在两者之间找到平衡。自我太多，就没有用户，那你只是在做自己的个人项目；商业太多，你做出来的就是一件大路货。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:01:03):\nThe way you think about Notion, it's almost like a philosophy of how to work and be versus just a productivity tool. And so I'm just curious how you think about the relationship between tools and human potential.",
+      "zh": "Lenny Rachitsky (00:01:03)：\n你对 Notion 的思考方式，几乎像是一套关于如何工作、如何存在的哲学，而不只是一个生产力工具。所以我很好奇，你怎么看工具与人的潜能之间的关系。"
+    },
+    {
+      "en": "Ivan Zhao (00:01:15):\nTools are extensions of us. And once they extend us, once we shape them, once we bring them to world, they can come back to shape us.",
+      "zh": "Ivan Zhao (00:01:15)：\n工具是我们的延伸。而当它们延伸了我们，当我们塑造了它们、把它们带到这个世界上之后，它们又会反过来塑造我们。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:01:28):\nToday, my guest is Ivan Zhao. Ivan is the co-founder and CEO of Notion. Ivan is a really unique and also a deeply philosophical founder who doesn't do a lot of podcasts, so I'm really excited to share a glimpse into how he built one of the most beloved and most popular products in the world.",
+      "zh": "Lenny Rachitsky (00:01:28)：\n今天我的嘉宾是 Ivan Zhao。Ivan 是 Notion 的联合创始人兼 CEO。他是一位非常独特、也极具哲学气质的创始人，平时很少上播客，所以我特别兴奋，能带大家一窥他是如何打造出世界上最受喜爱、也最流行的产品之一的。"
+    },
+    {
+      "en": "(00:01:45):\nWe talk about the first three to four years of Notion that he describes as the lost years, how he was able to get into a great school in China by winning a programming contest, the joy and suffering of building a successful horizontal product, plus his approach to staying lean and craft and making trade-offs and also leadership. Also, a wild story about how Notion almost died during COVID because the one database that everything lived in almost ran out of space.",
+      "zh": "(00:01:45)：\n我们会聊到他称之为\"迷失岁月\"的 Notion 头三到四年，他如何靠赢得一场编程竞赛考进中国的好学校，打造一款成功的横向产品的快乐与痛苦，还有他在保持精简、打磨手艺、做取舍以及领导力方面的做法。另外还有一个疯狂的故事：Notion 在疫情期间差点死掉，因为承载所有数据的那一个数据库快要撑爆空间了。"
+    },
+    {
+      "en": "(00:02:10):\nIf you enjoy this podcast, don't forget to subscribe and follow it in your favorite podcasting app or YouTube. Also, if you become a paid annual subscriber of my newsletter, you now get a year free of Notion Pro and Perplexity Pro and Superhuman and Linear and Granola. Check it out at lennysnewsletter.com. With that, I bring you Ivan Zhao.",
+      "zh": "(00:02:10)：\n如果你喜欢这档播客，别忘了在你常用的播客应用或 YouTube 上订阅关注。另外，如果你成为我 newsletter 的年度付费订阅者，现在可以免费获得一年的 Notion Pro、Perplexity Pro、Superhuman、Linear 和 Granola。详情见 lennysnewsletter.com。下面，有请 Ivan Zhao。"
+    },
+    {
+      "en": "(00:02:32):\nThis episode is brought to you by Eppo. Eppo is a next generation A-B testing and feature management platform built by alums of Airbnb and Snowflake for modern growth teams, companies like Twitch, Miro, ClickUp, and DraftKings rely on Eppo to power their experiments. Experimentation is increasingly essential for driving growth and for understanding the performance of new features, and Eppo helps you increase experimentation velocity while unlocking rigorous deep analysis in a way that no other commercial tool does.",
+      "zh": "(00:02:32)：\n本期节目由 Eppo 赞助播出。Eppo 是新一代 A/B 测试与功能管理平台，由 Airbnb 和 Snowflake 的前员工打造，专为现代增长团队而生。Twitch、Miro、ClickUp 和 DraftKings 等公司都依靠 Eppo 来驱动实验。实验对于推动增长、理解新功能的表现越来越不可或缺，而 Eppo 能帮你提升实验速度，同时提供其他商业工具无法做到的严谨深度分析。"
+    },
+    {
+      "en": "(00:03:02):\nWhen I was at Airbnb, one of the things that I loved most was our experimentation platform where I could set up experiments easily, troubleshoot issues, and analyze performance all on my own. Eppo does all that and more With advanced statistical methods that can help you shave weeks off experiment time, and accessible UI for diving deeper into performance, and out-of-the-box reporting that helps you avoid annoying prolonged analytic cycles. Eppo also makes it easy for you to share experiment insights with your team, sparking new ideas for the A-B testing flywheel. Eppo powers experimentation across every use case, including product, growth, machine learning, monetization and email marketing. Check out Eppo at geteppo.com/lenny and 10X your experiment velocity. That's geteppo.com/lenny.",
+      "zh": "(00:03:02)：\n我在 Airbnb 的时候，最喜欢的东西之一就是我们的实验平台，我可以自己轻松搭建实验、排查问题、分析表现。Eppo 不仅能做到这些，还有更多：先进的统计方法能帮你把实验周期缩短数周，易用的 UI 让你深入挖掘表现数据，开箱即用的报表帮你摆脱冗长烦人的分析流程。Eppo 还让你能轻松地把实验洞察分享给团队，为 A/B 测试飞轮激发新想法。Eppo 支持各类场景的实验，包括产品、增长、机器学习、变现和邮件营销。访问 geteppo.com/lenny 了解 Eppo，让你的实验速度提升十倍。网址是 geteppo.com/lenny。"
+    },
+    {
+      "en": "(00:03:50):\nThis episode is brought to you by Airtable ProductCentral, the unified system that brings your entire product org together in one place. No more scattered tools. No more misaligned teams. If you're like most product leaders, you're tired of constant context switching between tools. That's why Airtable built ProductCentral after decades of working with world-class product companies. Think of it as mission control for your entire product organization. Unlike rigid point solutions, ProductCentral powers everything, from resourcing to voice of customer, to roadmapping, to launch execution. And because it's built on Airtable's no-code platform, you can customize every workflow to match exactly how your team works. No limitations, no compromises. Ready to see it in action? Head to airtable.com/lenny to book a demo. That's airtable.com/lenny.",
+      "zh": "(00:03:50)：\n本期节目由 Airtable ProductCentral 赞助播出，这是一套统一的系统，把你整个产品组织聚到一处。不再有零散的工具，不再有步调不一致的团队。如果你和大多数产品负责人一样，早就厌倦了在各种工具之间不停切换上下文——这正是 Airtable 在与世界级产品公司合作数十年后打造 ProductCentral 的原因。你可以把它看作整个产品组织的指挥中心。不同于僵化的单点解决方案，ProductCentral 覆盖一切：从资源调配到客户之声，从路线图规划到发布执行。而且因为它建立在 Airtable 的无代码平台之上，你可以定制每一个工作流，完全贴合团队的实际工作方式。没有限制，无需妥协。想看实际效果？前往 airtable.com/lenny 预约演示。网址是 airtable.com/lenny。"
+    },
+    {
+      "en": "(00:04:44):\nIvan, thank you so much for being here, and welcome to the podcast.",
+      "zh": "(00:04:44)：\nIvan，非常感谢你来这里，欢迎来到这档播客。"
+    },
+    {
+      "en": "Ivan Zhao (00:04:47):\nThank you for having me.",
+      "zh": "Ivan Zhao (00:04:47)：\n谢谢你邀请我。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:04:48):\nI know you don't do a lot of podcasts, and so I'm very honored that you're here. I want to start with the story of Ivan. Your background is quite unique for a founder of a $10 billion plus tech company, and I don't think a lot of people know it. For example, you grew up in a small town in China. And the way you got out of there, the way you got into tech is pretty interesting. Can you just walk us through that early years of Ivan and how you got out there?",
+      "zh": "Lenny Rachitsky (00:04:48)：\n我知道你很少上播客，所以你能来我深感荣幸。我想先从 Ivan 这个人的故事讲起。作为一家估值超过 100 亿美元的科技公司的创始人，你的背景相当独特，我觉得很多人并不了解。比如，你在中国的一个小镇长大，而你走出那里、进入科技行业的方式挺有意思。能带我们回顾一下你早年的经历，以及你是怎么走出去的吗？"
+    },
+    {
+      "en": "Ivan Zhao (00:05:16):\nYeah. I think a small town in China, the definition, it's actually 4 million people. It is called Urumqi. It's in the northwest desert part of China. So I grew up there and then I moved into... My mom took me to Beijing, the capital of China. And that's actually how I got into programming, coding, because I'm from somewhere else and in order to go into good school in the capital, you need to win some kind of competition. And there's different paths. You can get at math or you can get at programming like Information Olympiad. I was really into computer games at the time so of course I picked the programming one so I can play computers all day long. And I win some competition and got me to a good school. So that's how I got into programming.",
+      "zh": "Ivan Zhao (00:05:16)：\n好。我觉得中国所谓的\"小镇\"，按定义其实有四百万人口。它叫乌鲁木齐，在中国西北的沙漠地带。我在那里长大，后来我妈带我去了北京，中国的首都。也正是这样我才接触了编程、写代码——因为我是外地人，想进首都的好学校，就得赢下某种竞赛。路径有好几种，你可以走数学，也可以走编程，比如信息学奥赛。我当时特别迷电脑游戏，所以当然选了编程这条路，这样就能整天玩电脑了。后来我赢了比赛，进了一所好学校。我就是这样开始编程的。"
+    },
+    {
+      "en": "(00:06:05):\nLater then, I moved to Canada. When I moved to Canada, got into college, did not study computer science since I already knew how to code, but a lot of video games. Did a lot of art actually, art and science. By the time I graduated college, I realized most of my friends are artists. They need to make their websites, get web portfolio made. And I'm the only nerd in my art friend circle so I made three or four websites and realized, \"Oh, actually people don't know how to create with the software media, computing media.\" So that got me into want to create a product like Notion today which it allow more people to create tools, create software for their daily work and life.",
+      "zh": "(00:06:05)：\n再后来，我搬到了加拿大。到加拿大上大学时，我没读计算机科学，因为我已经会写代码了，倒是打了很多电子游戏。其实我做了很多艺术相关的事，艺术和科学都有。大学毕业时我发现，我大部分朋友都是艺术家，他们需要做自己的网站、做作品集网页。而我是那群艺术朋友圈子里唯一的书呆子，于是我做了三四个网站，然后意识到：\"哦，原来人们并不知道如何用软件这种媒介、计算这种媒介去创作。\"这就让我萌生了做一个像今天的 Notion 这样的产品的念头——让更多人能为自己的日常工作和生活创造工具、创造软件。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:06:49):\nOkay. So going back to get into a great school and to leave the small town, not so small, you had to enter a programming contest. And you placed first or second or how well did you actually do in this one?",
+      "zh": "Lenny Rachitsky (00:06:49)：\n好。回到为了进好学校、离开那个小镇——其实也不算小——你得参加一场编程竞赛这件事。你当时拿了第一还是第二？具体成绩怎么样？"
+    },
+    {
+      "en": "Ivan Zhao (00:07:05):\nSecond in Beijing.",
+      "zh": "Ivan Zhao (00:07:05)：\n北京市第二名。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:07:07):\nIn Beijing, okay.",
+      "zh": "Lenny Rachitsky (00:07:07)：\n在北京，好的。"
+    },
+    {
+      "en": "Ivan Zhao (00:07:08):\nPretty big. Beijing is a big city.",
+      "zh": "Ivan Zhao (00:07:08)：\n规模挺大的。北京是座大城市。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:07:11):\nOkay. Incredible. Another stat or a story I heard is that you learned English by watching SpongeBob SquarePants. Is that real?",
+      "zh": "Lenny Rachitsky (00:07:11)：\n好，太厉害了。我还听说过另一个说法或者说故事：你是靠看《海绵宝宝》学的英语。这是真的吗？"
+    },
+    {
+      "en": "Ivan Zhao (00:07:18):\nYeah, it's real. I moved to Canada pretty late, 16 years old, and what I learned is in China you can learn English but it's typically just grammar and doing exams. What you're missing is the context, the culture. So you have to watch SpongeBob or Simpsons to get a sense of humor essentially. You can understand jokes. Watching cartoons, it's probably the easiest way to do that.",
+      "zh": "Ivan Zhao (00:07:18)：\n是真的。我去加拿大挺晚的，16 岁才去。我的体会是，在中国你也能学英语，但通常只是学语法、应付考试，缺的是语境和文化。所以你得看《海绵宝宝》或者《辛普森一家》，才能get到那种幽默感，才能听懂笑话。看动画片大概是做到这一点最简单的方式。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:07:45):\nThat's amazing. And there's another seminal moment in your path. I don't know if it was this point or later, but the Douglas Engelbart paper ended up being a very meaningful moment for you.",
+      "zh": "Lenny Rachitsky (00:07:45):\n太有意思了。你的经历里还有另一个关键时刻。我不确定是在这个阶段还是更晚一些，但 Douglas Engelbart 的那篇论文对你来说意义非凡。"
+    },
+    {
+      "en": "Ivan Zhao (00:07:57):\nSo while I was in Canada in last year of school working on trying to building website from our friends and building a creative tool for them, and then you just look into the history of a creative tool for software, for computing. Eventually arrived at 1960 and '70s. So you realize the first generation of computing pioneers, which is around San Francisco, Stanford areas, South Bay, they actually had the best ideas. For them, people like Douglas Engelbart, Alan Kay, Ted Nelson, those first generation pioneers, for them computing, there shouldn't be a separation between builders and users. It's the same medium. Engelbart's original paper called Augmenting Human Intellect, when I read that paper, it's like holy shit. If you are making software, if you know how to code or design, this is the highest leverage thing you can do for other people. So giving them the ability to use computing to augment their problem-solving ability or their intellect, that just got me obsessed with this problem and I want to start a company like Notion.",
+      "zh": "Ivan Zhao (00:07:57):\n当时我在加拿大读最后一年，一边帮朋友做网站，一边给他们做一款创作工具。顺着这条路，我开始去翻软件、计算领域创作工具的历史，一路追溯到上世纪六七十年代。你会发现，第一代计算机先驱——他们大多集中在旧金山、斯坦福一带，也就是南湾——其实提出了最好的想法。对 Douglas Engelbart、Alan Kay、Ted Nelson 这些第一代先驱来说，计算这件事里，构建者和使用者之间本不该有分隔，它们是同一种媒介。Engelbart 最初那篇论文叫《增强人类智力》（Augmenting Human Intellect），我读到它的时候，感觉就是\"我的天\"。如果你在做软件，如果你会写代码或者做设计，这就是你能为别人做的杠杆率最高的事——让他们有能力用计算来增强自己解决问题的能力、增强自己的智力。这件事让我彻底着迷，也让我想创办一家像 Notion 这样的公司。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:09:05):\nIt makes me think of Steve Jobs's famous line of how the computer is a bicycle for the mind.",
+      "zh": "Lenny Rachitsky (00:09:05):\n这让我想到 Steve Jobs 那句名言：计算机是心灵的自行车。"
+    },
+    {
+      "en": "Ivan Zhao (00:09:10):\nYou know what? Steve Jobs is actually at fault of this in some strange ways. So the story is... Actually, the fact. It's not a story. Xerox PARC has working on the first-generation personal computers called Xerox Alto. Alan Kay was one of the main persons behind it. Alto runs down the system called Smalltalk, which is there's no separation between users and users' app. There's no thing called application. Everything is malleable. You can change the tools. So when Steve Jobs, the famous story is when he went to Xerox PARC to in demo with Alto, he does not... It's the first time he see graphic user interface, one of the first time, and it's also they present them with this Alto system that everything could change. But he did not see the power of it. Even when people would demonstrate like, \"Hey,\" Steve Jobs say, \"I don't like this direction of scroll bar direction. When you scroll up and down, it shouldn't scroll the opposite reverse direction.\" Then people just instantly change the scroll bar direction for him.",
+      "zh": "Ivan Zhao (00:09:10):\n你知道吗？从某种奇怪的意义上说，Steve Jobs 恰恰要为今天这个局面负责。事情是这样的……其实这不是故事，是事实。当年 Xerox PARC 在做第一代个人电脑 Xerox Alto，Alan Kay 是背后的核心人物之一。Alto 上跑的系统叫 Smalltalk，在这个系统里，用户和用户的应用之间没有分隔，压根不存在\"应用程序\"这个东西，一切都是可塑的，你可以改动工具本身。有个著名的故事：Steve Jobs 去 Xerox PARC 看 Alto 的演示，那是他第一次、或者说最早几次见到图形用户界面。同时他们也向他展示了 Alto 这套一切都可以改动的系统，但他没看出其中的威力。演示的人刚要展示，Steve Jobs 就说：\"我不喜欢这个滚动条的方向，上下滚动的时候不该反过来。\"于是对方当场就把滚动条方向给他改了。"
+    },
+    {
+      "en": "(00:10:16):\nThat's the power of the original Smalltalk Alto system. He only saw the graphic user interface. He did not see the underlying object or the environment power. As the generation of Steve Jobs and Bill Gates made PC, personal computing, popular and they stuck with this an application framework rather than the Smalltalk object framework. Then that has all the apps we have today and has the SaaS route we have today.",
+      "zh": "(00:10:16):\n这就是最初的 Smalltalk / Alto 系统的威力所在。他只看到了图形用户界面，没看到底层的对象模型和整个环境的威力。后来 Steve Jobs 和 Bill Gates 那一代人把 PC、把个人计算普及开来，他们沿用应用框架，而不是 Smalltalk 的对象框架。于是就有了我们今天所有的 app，也有了今天的 SaaS 路线。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:10:43):\nThat vision of how products should be sounds very familiar and we'll talk about that later of how you think about Notion, but let's assume to the beginning of Notion, when we were chatting earlier, the way you described the early years of Notion, you started Notion in 2013 and some over 10 years ago at this point, you described the first three to four years is the lost years of Notion. And I think this is actually a really big deal for founders to hear about because there's all these companies these days, you hear these stats, they had 100 million ARR in two years, in under two years now. And you don't hear a lot of stories of companies of your scale and success that took three to four years to find product market fit essentially. What went on during these lost years as you described them and just how did you stick with it? That's a long time to stick with something that isn't working.",
+      "zh": "Lenny Rachitsky (00:10:43):\n这种关于产品应该是什么样子的构想听起来很熟悉，后面我们会聊到你怎么看待 Notion。不过先回到 Notion 的起点。之前聊天时，你描述过 Notion 早年的经历：你在 2013 年创办 Notion，到现在已经十多年了，而你把最初那三四年称为 Notion 的\"迷失岁月\"。我觉得这件事对创业者来说特别值得听，因为现在到处是这样的公司，你会听到各种数据——两年、甚至不到两年就做到 1 亿美元 ARR。但你很少听到像你们这样规模、这样成功的公司，花了三四年才找到 PMF（产品市场契合）的故事。你所说的那段迷失岁月里到底发生了什么？你又是怎么坚持下来的？在一件行不通的事情上耗那么久，真的很难。"
+    },
+    {
+      "en": "Ivan Zhao (00:11:32):\nBecause the goal is always building a computing tool. It's like what product is this? It's really hard to shape the product. The vision is, the dream is there, but the product is very... There's so many paths. We'll try many different versions. The first version to take, okay, everybody can make and create their software. So let's just build a developer tool that's so easy that more people can do that. We tried that a couple of years and learned that actually most people just don't care. The majority of people, they wake up, they have report due, they need to get their job done, they don't care creating software to optimize whatever they're doing. They don't care. So we give to our friends, give to investors. It did not resonate with people.",
+      "zh": "Ivan Zhao (00:11:32):\n因为目标始终是做一个计算工具。但它到底该是什么产品？产品的形态非常难拿捏。愿景在那儿，梦想在那儿，可产品……可能的路径太多了。我们试过很多不同的版本。第一版的思路是：好，既然每个人都能做出自己的软件，那我们就做一个足够简单的开发者工具，让更多人能做到这件事。我们试了两年，结果发现大多数人根本不在乎。绝大多数人早上醒来，手头有报告要交，有活要干完，他们不关心通过创造软件来优化自己正在做的事。他们不在乎。我们把东西给朋友用、给投资人用，都没能引起共鸣。"
+    },
+    {
+      "en": "(00:12:22):\nBut we really want to build that tool so we just keep going and our realization is actually, let's hide our vision, which is everybody can create their software, in the form factor that people do care. So what kind of tool do people use every day? Productivity software. So that's why it came to Notion today. If you use Notion, Notion are more understood as the productivity suite, but our intent, and if you use Notion, more you discover intent, which is that it has a no-code developer power into it and you can create almost any kind of productivity software using Notion itself. That took us two plus year to realize. So actually the world is not like you. The world are not developer, designer mind. That the world is they only care what's in front of them and they're so noisy.",
+      "zh": "(00:12:22):\n但我们真的很想做那个工具，所以就一直做下去。后来我们意识到：不如把我们的愿景——每个人都能创造自己的软件——藏进一个人们真正在意的产品形态里。那人们每天都在用什么工具？生产力软件。这就是今天的 Notion 的由来。如果你用 Notion，多数人把它理解为一套生产力套件；但我们的本意是——你用得越深，就越能发现这个本意——它内部藏着 no-code 的开发者能力，你几乎可以用 Notion 本身搭出任何一种生产力软件。这个认知我们花了两年多才想明白。所以说，这个世界并不像你一样，世界上的人不是开发者思维、设计师思维，他们只关心眼前的东西，而且周围充满了噪音。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:13:16):\nThere's a quote that this makes me think about where you said, \"The first version of Notion was more about what I wanted than what people wanted.\"",
+      "zh": "Lenny Rachitsky (00:13:16):\n这让我想起你说过的一句话：\"Notion 的第一个版本，更多是我想要的，而不是人们想要的。\""
+    },
+    {
+      "en": "Ivan Zhao (00:13:23):\nIt's very much so because sense of maturation is you don't see the world just from your perspective but from outside your perspective. At tech, we were young. Took us multiple years. It hit your head straight into the wall to realize that. People just don't care.",
+      "zh": "Ivan Zhao (00:13:23):\n确实如此。所谓成熟，就是你不再只从自己的视角看世界，而是能从自己的视角之外去看。在科技圈，我们当时太年轻了，花了好几年，一头撞在墙上才明白这一点：人们根本不在乎。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:13:40):\nI love the way you phrased that, that you have to hide your vision behind something that people understand and know how to use and...",
+      "zh": "Lenny Rachitsky (00:13:40):\n我很喜欢你那个说法——你得把愿景藏在人们能理解、也知道怎么用的东西背后……"
+    },
+    {
+      "en": "Ivan Zhao (00:13:47):\nWe call it sugar-coated broccoli. People don't want to eat the broccoli but people like sugar, so give them the sugar then hide the broccoli inside of it.",
+      "zh": "Ivan Zhao (00:13:47):\n我们管这叫\"糖衣西兰花\"。人们不想吃西兰花，但喜欢糖，那就先给他们糖，把西兰花藏在里面。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:13:55):\nWow. The other thing I've heard is that you threw away your code every time, so you rebuilt it many times. You threw away the code each time.",
+      "zh": "Lenny Rachitsky (00:13:55):\n哇。我还听说，你们每次都把代码推倒重来，重写了很多遍，每一版都把之前的代码扔掉。"
+    },
+    {
+      "en": "Ivan Zhao (00:14:03):\nThat's true. Actually, it took us four year to get somewhere. First two year is that you build too much like developer product. Nobody cares. It took us two year to realize we need to build a productivity tool. Then it took another year to realize to build this out, but in the middle of that I realized we built on the wrong technical foundation. So eight, 10 years ago, there's computing before. Right now, all the web app runs on React. Before React wins, there's a competing technology called Web Component from Google. And it makes sense. Web Component feels like a Lego-like, the building block-like, and we're betting on that technology. And then we realize because it's so new, it's just so unstable. It don't know where the bug come from. It's from your source code or from the underlying libraries? Then we have to restart the company, rebuild the whole thing. Otherwise, we're going to run out of time. So we set a code base. We set a company so we can build on our own more orthodox technology foundation.",
+      "zh": "Ivan Zhao (00:14:03):\n是真的。我们其实花了四年才走上正轨。头两年，做出来的东西太像开发者产品，没人关心。花了两年我们才意识到得做一个生产力工具，又花了一年才把它做出来。但在这中间我发现，我们的技术底座选错了。八到十年前，计算环境和现在不一样。现在所有 web 应用都跑在 React 上，而在 React 胜出之前，有一个竞争技术叫 Google 的 Web Component。它听起来很合理：Web Component 给人的感觉就像乐高积木、像一个个构建块，我们就押注了这项技术。后来才发现，因为它太新，实在太不稳定，出了 bug 你都不知道是从哪儿来的——是你自己的源码，还是底层库？于是我们只能重启公司，把整套东西重写一遍，否则时间就不够用了。所以我们重置了代码库，也重置了公司，这样才能在一个更正统的技术底座上继续构建。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:15:10):\nHow did you actually stay solvent all this time? A lot of people want to keep working at an idea. Oftentimes they need to pay the bills. How practically were you able to keep working for three to four years? I know there's a story of your mom loaning you some money during that time.",
+      "zh": "Lenny Rachitsky (00:15:10):\n这段时间你们究竟是怎么撑住现金流的？很多人都想在一个想法上坚持下去，但往往还得付账单。实际上你是怎么做到连续三四年一直做下去的？我知道有个故事，是那段时间你妈妈借了你一笔钱。"
+    },
+    {
+      "en": "Ivan Zhao (00:15:25):\nWell, Chinese mom always can help, and I'm a single child. Yeah, actually my mom helped me kickstart the company because I'm Canadian. In order to move to US, you need to register a company. So my mom helped me with the initial and raised the money. I returned the money to her. Then we run out of the money so, \"Hey mom, can I borrow that just to bridge us?\" Which she did. I'm really grateful for that. How we bridged? How do you last here so long? Because the thing you want to create does not exist, which what is called Notions. It's a Lego for software. It doesn't quite exist. There's a Lego for Lego. You can see that in furniture exist, but Lego for software at the usable mass market adoption level doesn't quite exist. And you just want that thing to exist. And I grew up with Legos. It's the only toy I ever wanted, and I want the same feeling of creativity and playfulness to the toy that people can use every day. And my co-founder, Simon, feels the same way. Lego is the only thing he wanted for every Christmas.",
+      "zh": "Ivan Zhao (00:15:25):\n中国妈妈总能帮上忙，而且我是独生子。是的，其实是我妈帮我启动了公司，因为我是加拿大人。要搬到美国，你得先注册一家公司。所以我妈帮我做了最初的启动，把钱凑了出来。后来我把钱还给了她。再后来我们又没钱了，就说：\"妈，能不能再借我一点，先让我们撑过去？\"她借了。我真的很感激。我们是怎么撑过来的？怎么能在这里坚持这么久？因为你想创造的那个东西还不存在——也就是所谓的 Notion。它是软件界的乐高。这东西并不真的存在。乐高有乐高式的家具，你能看到那种东西存在，但\"软件界的乐高\"，在真正可用、能被大众市场广泛采用的层面上，并不存在。而你就是希望它存在。我是玩乐高长大的，那是我唯一想要的玩具。我希望人们每天使用的工具，也能带来同样的创造感和玩心。我的联合创始人 Simon 也一样，乐高是他每年圣诞节唯一想要的东西。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:16:36):\nHave you guys seen Magna-Tiles though? I have a one-and-a-half-year-old and Magna-Tiles are quite delightful. I think it's like a pre-Lego. The children can play them.",
+      "zh": "Lenny Rachitsky (00:16:36):\n不过你们见过 Magna-Tiles（磁力片）吗？我有个一岁半的孩子，Magna-Tiles 特别好玩。我觉得它像是乐高的前置版本，小孩子就能玩。"
+    },
+    {
+      "en": "Ivan Zhao (00:16:45):\nMagna-Tile?",
+      "zh": "Ivan Zhao (00:16:45):\nMagna-Tile？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:16:46):\nYeah. It's like they're little magnetic plastic planes and then you can build much bigger things really quickly. It's more for babies, but I'm having a blast.",
+      "zh": "Lenny Rachitsky (00:16:46):\n对。就是一些带磁性的小塑料片，你可以很快搭出更大的东西。更适合小宝宝，但我玩得特别开心。"
+    },
+    {
+      "en": "Ivan Zhao (00:17:01):\nOh, I see it. It's like... Uh-huh.",
+      "zh": "Ivan Zhao (00:17:01):\n哦，我看到了。就像是……嗯哼。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:17:02):\nIt's a different version of Legos. I like that you're in real-time looking it up. You're like, \"Okay, our new vision Magna-Tiles for software.\"",
+      "zh": "Lenny Rachitsky (00:17:02):\n它是乐高的另一个版本。我喜欢你现在实时查它的样子。你就像是在说：\"好，我们的新愿景是——软件界的 Magna-Tiles。\""
+    },
+    {
+      "en": "Ivan Zhao (00:17:08):\nNow, most people know, \"Oh, Magna-Tile.\" Idea is the same. Modular, right?",
+      "zh": "Ivan Zhao (00:17:08):\n现在大多数人都知道了，\"哦，Magna-Tile。\"想法是一样的。模块化，对吧？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:17:13):\nYeah, creativity. Okay, back to your story. So there's also a moment where you moved to Japan. Just what was that about? Is that just escape and disconnect?",
+      "zh": "Lenny Rachitsky (00:17:13):\n对，创造力。好，回到你的故事。中间还有一个节点是你搬去了日本。那是怎么回事？纯粹是想逃离、断开一下吗？"
+    },
+    {
+      "en": "Ivan Zhao (00:17:20):\nYeah, that was during one of the rebuild phases. During the... We know what the product should look like. It should be a productivity software with a Lego power hiding inside of it. We build on the wrong technical foundation. And if we continue to build on the wrong ones, we're going to run out of money. Company won't exist. So we decided to lay off everybody. At that time, the Notion was five people. The layout I brought back to me and Simon, two people. And morale obviously there was really low. You have to say goodbye to your teammates. And so we have the idea, \"Let's just go somewhere that we've never been to change the scenery a little bit.\" And Japan is always top on our list.",
+      "zh": "Ivan Zhao (00:17:20):\n是的，那是在其中一次重建的阶段。当时……我们已经知道产品该是什么样子：它应该是一款生产力软件，里面藏着乐高的能力。但我们建在了错误的技术地基上。如果继续在错误的地基上盖下去，钱就会烧光，公司就不存在了。所以我们决定把所有人都裁掉。那时 Notion 有五个人，裁完就只剩我和 Simon 两个人。士气显然非常低落，你得跟自己的队友告别。于是我们有了一个念头：\"干脆去一个我们从没去过的地方，换换环境吧。\"而日本一直在我们清单的最前面。"
+    },
+    {
+      "en": "(00:18:00):\nSo the funny thing is if we... And we subleased our apartment and office. We're actually making money living in Japan and then San Francisco. So we did that for a while. We actually travel around the world for a while just to change it up, me and Sam just coding every day and design every day. That's some of the happiest moments. Birthday every day.",
+      "zh": "(00:18:00):\n有意思的是，如果我们……我们把公寓和办公室都转租了出去。住在日本其实比住在旧金山还赚钱。我们就这样过了一段时间。我们还在世界各地待了一阵子，就是为了换换环境，我和 Sam 每天写代码、每天做设计。那是最快乐的一段时光。每天都在过生日。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:18:27):\nI saw a stat you're coding 18 hours a day. Here's the quote I heard, :We just code, code, code. Then hey, let's go for food. Then we go eat, go back to work, and do it again.\"",
+      "zh": "Lenny Rachitsky (00:18:27):\n我看到一个数据，说你一天写 18 个小时代码。我听到的原话是：\"我们就是写代码、写代码、写代码。然后说，嘿，去吃点东西吧。吃完回来接着干，然后再来一遍。\""
+    },
+    {
+      "en": "Ivan Zhao (00:18:35):\nBecause me and him working so well now. Even back then, it's like you know what each other other people are thinking and you can just cross through the problem space really quickly. The technical product space, design space, and just non-stop of shaping stuff.",
+      "zh": "Ivan Zhao (00:18:35):\n因为我和他现在配合得特别好。哪怕在当时也是这样，你知道对方在想什么，可以非常快地穿过整个问题空间——技术问题、产品问题、设计问题，然后不停地打磨东西。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:18:55):\nSo maybe just to close out this thread, for people, for founders that are either struggling and just can't find a thing that's working, \"I've been working on something for a long time,\" I'm curious what advice you'd share for sticking with it. And I'll share things I've heard you say so far and I'm curious if there's something you'd add. One is you just believe this needs to exist in the world and you need to really feel this, \"I need this to be a thing.\" I think there's an element of staying lean, like you've let everyone go and it's just you and Simon again. There's also this element of disconnecting almost and just going to a different location and just like, \"Let's just reset.\" What other elements do you think are key to you finding something that actually ended up working?",
+      "zh": "Lenny Rachitsky (00:18:55):\n那我们就把这个话题收个尾。对于那些正在挣扎、始终找不到能跑通的东西的创始人——\"我已经在一件事上做了很久\"——我很好奇你会给出什么建议，让他们坚持下去。我先说说我到目前为止听你说过的几点，看看你还有没有要补充的。第一，你就是相信这东西必须在世界上存在，你得真切地感受到\"我需要它成为一个真实存在的东西\"。第二，我觉得还有保持精简这一层，比如你把所有人都放走了，又只剩你和 Simon。第三，还有一种近乎\"断开连接\"的做法，换个地方，\"我们就重置一下吧\"。你觉得还有哪些关键因素，让你最终找到了真正跑得通的东西？"
+    },
+    {
+      "en": "Ivan Zhao (00:19:36):\nI'm lucky and Simon lucky that high is never too high, low is never too low for us, so somehow it wasn't feeling too down. Whenever I feel down, I just go to sleep and next day I'm just reset. So that's lucky for me. Definitely don't be afraid to reset. I think courage is quite important because oftentimes you're working on things don't matter, but momentum just took you there. Your first point of building something you want the world to have. What is the building a product or business? You want user. You want revenue. That's a product business. It's almost like a sports. The market is the arena. Then you'd want to optimize the scorecard where it's building for winning. And I grew up playing sports. I like to compete so I like that.",
+      "zh": "Ivan Zhao (00:19:36):\n我和 Simon 都挺幸运，对我们来说， highs 不会太高，lows 也不会太低，所以 somehow 并没有觉得特别沮丧。每当我情绪低落，我就去睡觉，第二天就重置了。这对我来说很幸运。一定不要害怕重置。我觉得勇气相当重要，因为很多时候你在做的事情并不重要，只是惯性把你带到了那里。你说的第一点，是做一个你希望世界拥有的东西。那做产品或做生意是什么？你想要用户，你想要收入，那就是产品和生意。这几乎像是一项运动，市场就是竞技场。然后你会想去优化记分牌，也就是为了赢而构建。我从小打球，我喜欢竞争，所以我喜欢那种感觉。"
+    },
+    {
+      "en": "(00:20:34):\nAnd building for something you want the world to have is building for your value. You have some taste. You have some aesthetic. You have some values. You want the world to have more of that. They are different energy. I realize actually fairly recently, they're really different. Depends on which day I wake up, I might be in different mood for things, but building for value it's more lasting and more fulfilling. Looking in the thing we're building today and looking back, I find most proud of thing I create something authentic to myself and happen to be also useful for others, and that just keeps you going. And that feels like a more durable energy source for all those dark years, loss years during Notion, and still every day for me.",
+      "zh": "(00:20:34):\n而做一个你希望世界拥有的东西，是为你的价值观而构建。你有某种品味，有某种审美，有某种价值观，你希望世界上多一些这样的东西。这是两种不同的能量。我其实是最近才意识到，它们真的很不一样。取决于我哪天醒来、当天是什么心情，我可能会偏向不同的方向，但为价值观而构建更持久，也更有满足感。回看我们今天在做的东西，再回头看过去，我发现最让我自豪的，是我创造了对自己而言真实的东西，而它恰好对别人也有用——正是这一点让你能一直走下去。在 Notion 那些黑暗的年份、迷失的年份里，直到今天的每一天，对我来说这都是一种更耐用的能量来源。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:21:24):\nIt's interesting you say that because also there's this aspect of it wasn't working initially because you're building it for yourself and not for people, but what I'm hearing is it's still important to build a thing that you are still excited about but also have you go back and forth. Here's what the business needs and here's the thing I'm excited about.",
+      "zh": "Lenny Rachitsky (00:21:24):\n你这么说很有意思，因为还有另一面：一开始之所以跑不通，是因为你在为自己而不是为用户做东西。但我现在听到的是，做一件你自己仍然为之兴奋的东西依然重要，同时你得来回切换——这边是业务需要什么，那边是让我兴奋的是什么。"
+    },
+    {
+      "en": "Ivan Zhao (00:21:42):\nYeah, really a cue. Almost like a therapist, right? It's true. You're building too much for your own self and value without realizing at the end of the day, if you're building a product and tool has to be used by others, you need to create a balance. Too much of yourself, then there's no users. Then you're just doing our project. You're just doing a research project. And too much for a business, you're building a commodity. So where's the spectrum? Yeah, it's never ending spectrum. It's interesting.",
+      "zh": "Ivan Zhao (00:21:42):\n对，确实是个提醒。几乎像个心理治疗师，对吧？是真的。你太多地在为自己和自己的价值观构建，却没意识到：说到底，如果你做的是一个产品和工具，它必须被别人使用，你需要建立一种平衡。太多自我，就没有用户，那你只是在做一个自己的项目，一个研究项目。而太多地为生意考虑，你做出来的就是一个同质化的商品。那这个光谱上的位置在哪里？是的，这是一条没有尽头的光谱。很有意思。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:22:17):\nYeah, okay. So I'll summarize some of those things you shared of just how to stick with it and stay with an idea and not give up. So I love that you said just get sleep, very Brian Johnson of you, just like, \"Get some sleep when it's a real down day. There'll be another day tomorrow.\" Really simple but...",
+      "zh": "Lenny Rachitsky (00:22:17):\n好。那我来总结一下你分享的这些——怎么坚持下去、守住一个想法、不放弃。我很喜欢你说的\"去睡觉\"，非常 Bryan Johnson 的风格，就是\"真正低落的那天，先去睡一觉，明天还有新的一天\"。特别简单，但……"
+    },
+    {
+      "en": "Ivan Zhao (00:22:32):\nIt's like a daily personal physical reset. You can reset your code base. You can reset your mental model.",
+      "zh": "Ivan Zhao (00:22:32):\n这就像每天给身体做一次个人重置。你可以重置你的代码库，也可以重置你的心智模型。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:22:39):\nOkay. And then there's also, I love these points. Don't be afraid to reset, as you just said. Tobi Lutke was on the podcast. He said the same thing. \"Just be comfortable with some cost. I have done all this already and I will throw it away and start again and that's okay.\"",
+      "zh": "Lenny Rachitsky (00:22:39):\n好。还有——我很喜欢这几点——不要害怕重置，就像你刚才说的。Tobi Lütke 上过这个播客，他说过同样的话：\"要能接受沉没成本。我已经做了这么多，但我愿意把它扔掉重新开始，这没关系。\""
+    },
+    {
+      "en": "Ivan Zhao (00:22:53):\nYeah. I think it's not just a self-help way to say don't be afraid to reset. That's like, that's okay, that's fine. I think the more interesting point here, it's like you can create progress through better abstractions. And that thing compounds faster, can catch up to all the things you build much quicker than you ever thought. Or humans are not thinking, not good at thinking in terms of abstraction or exponentials. We're thinking in terms of linearly. If you just reset it and you find a better way to do it, you can get all the thing you have to some cost recovered really quickly.",
+      "zh": "Ivan Zhao (00:22:53):\n是的。我觉得\"不要害怕重置\"不只是一句自助式的鸡汤，不只是\"没关系，挺好的\"。这里更有意思的一点是：你可以通过更好的抽象来创造进展。而那种东西的复利更快，它能以远超你想象的速度，追上你之前建的所有东西。人类不擅长用抽象或指数的方式思考，我们习惯线性思考。如果你重置一下，找到一条更好的路径，你可以非常快地把之前投入的成本重新赚回来。"
+    },
+    {
+      "en": "(00:23:29):\nSo actually going back to the computing pioneers part, small talk, one of the first system and a huge influence for Notion was really tiny code base and inspired by Lisp, which is another programming languages and probably a hundred lines of code or something. The kernel of things could be really small, but just like math. It can compound. It can have complex behavior that unlocks so much value and things for you. But if you just find those right, you can catch up to all the things you did. You are free to lose really quickly. So I think that's the kernel of why reset is so powerful.",
+      "zh": "(00:23:29)：\n其实回到计算机先驱那部分，Smalltalk 是最早的系统之一，对 Notion 影响巨大，它的代码库极小，灵感来自 Lisp——另一种编程语言——大概也就一百行代码左右。一个东西的内核可以非常小，但就像数学一样，它能不断复合叠加，能产生复杂的行为，为你释放出巨大的价值和可能性。只要你找对了那个内核，就能很快追上你之前做的所有东西，也能很快把之前的沉没成本放下。所以我觉得，这就是\"重置\"之所以如此强大的内核所在。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:24:10):\nAnd we're seeing exactly what you're describing in LLM advancements these days. All these companies have been working on this for so long and then they've cracked an abstraction of how to think about scaling these systems. And now just people launch them and are immediately where the companies that have been working this for decades are today because they are building off these abstractions as you described in these.",
+      "zh": "Lenny Rachitsky (00:24:10)：\n我们在如今的 LLM 进展中看到的，正是你描述的这种情况。所有这些公司在这件事上做了很久，然后有人破解了\"如何思考这类系统的扩展（scaling）\"这一层抽象。于是现在只要有人发布模型，立刻就能达到那些做了几十年的公司今天的水平，因为他们就是站在你说的这些抽象之上继续构建的。"
+    },
+    {
+      "en": "Ivan Zhao (00:24:34):\nTrying to caught up the US really quickly.",
+      "zh": "Ivan Zhao (00:24:34)：\n很快就追上了美国。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:24:36):\nWith DeepSeek, yeah. The point you also made about momentum, be weary of momentum taking you in direction and moving in a different... not being stuck to that direction is exactly the way I think the chain of thought models network actually where generally LLMs are like, next word, next word, next word, next word. And if they ever make a wrong turn, they're stuck. They keep going from that path. And these chain of thought models are now good at just like, wait, let me rethink. Is this actually the right path or should I start again? So I feel like AI has almost figured out exactly what you're describing.",
+      "zh": "Lenny Rachitsky (00:24:36)：\nDeepSeek 就是这样，没错。你还提到动量（momentum）这一点——要警惕动量把你带向某个方向，而你要往另一个方向走……不要被那个方向绑住。这恰恰就是我认为思维链（chain of thought）模型的工作方式。一般来说 LLM 就是：下一个词、下一个词、下一个词、下一个词。一旦拐错了弯，它就卡住了，只能沿着那条路一直走下去。而这些思维链模型现在很擅长：\"等等，让我重新想想。这条路真的对吗？还是我该重新开始？\"所以我感觉 AI 几乎已经想明白了你说的这件事。"
+    },
+    {
+      "en": "Ivan Zhao (00:25:06):\nInteresting.",
+      "zh": "Ivan Zhao (00:25:06)：\n有意思。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:25:07):\nOh, man. Okay, last question about the early years. Everyone's always wondering what does product market fit feel like? You worked on it for three to four years. What was the moment? What would it look like? What was different when you're like, \"Okay, this is going to work\"?",
+      "zh": "Lenny Rachitsky (00:25:07)：\n天哪。好，关于早期岁月最后一个问题。所有人都一直在好奇：产品市场契合（product market fit）到底是什么感觉？你们做了三到四年。那个时刻是什么？它看起来是什么样？当你觉得\"好了，这次能成了\"的时候，有什么不一样？"
+    },
+    {
+      "en": "Ivan Zhao (00:25:20):\nI think going back to me and Simon, high is never that high, low is never that low, it never hit us as a binary state. Just like, \"Oh, good. We have people who care about this thing we make now. Oh, good. People reach out to us who are paying us.\" And it's a very gradual ramp. Maybe that's why early days when it's really the lost eras, it doesn't feel too low because it just... Even for Notion today, it feels like it's so small in terms of where it could be. It just they keep going, right? It's a less of a milestone way to thinking about things. It's more just like, \"Can we do the same that's in our head and better than we did last week?\" way of thinking about things. So there's a such movement that product market, boom, milestone achieved. Didn't feel that way.",
+      "zh": "Ivan Zhao (00:25:20)：\n我想回到我和 Simon 那句话：高点从来没那么高，低点也从来没那么低。它对我们来说从来不是一个非黑即白的状态。只是像：\"哦，不错，现在有人在乎我们做的这个东西了。哦，不错，有人主动联系我们，还愿意付钱。\"这是一个非常平缓的爬坡。也许正因如此，早期那段真正迷失的岁月里，我们也没觉得特别低谷，因为它就是……哪怕对今天的 Notion 来说，跟它本可以到达的位置相比，仍然感觉很小。就是一直往前走，对吧？这不太是一种\"里程碑式\"的思考方式，更像是：\"我们能不能把脑子里想的那个东西做出来，并且比上周做得更好？\"这样一种思考方式。所以并不存在那种\"产品市场契合，砰，里程碑达成\"的时刻。感觉不是那样的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:26:13):\nI've heard that from a lot of founders actually. Was there a moment in that point of just like, \"Oh, this is different,\" or, \"Maybe it's going to work this time\"?",
+      "zh": "Lenny Rachitsky (00:26:13)：\n其实我从很多创始人那里都听到过类似的说法。那在那个过程中，有没有某个瞬间让你觉得\"哦，这次不一样了\"，或者\"也许这次真能成\"？"
+    },
+    {
+      "en": "Ivan Zhao (00:26:23):\nI think for a while, okay, once we start revenue, product grows faster now. Investors start knocking on the door was like, I remember one day it's like there's a dog food, dog treats sent to our entire office. So first of all, office wasn't public, the address. And the dog treats, why do people want this so much? So that was a moment I paused a little bit and I guess there's enough attraction for investors.",
+      "zh": "Ivan Zhao (00:26:23)：\n我想有那么一段时间吧——好，我们开始有收入了，产品增长变快了，投资人开始上门敲门。我记得有一天，有人给我们整个办公室寄来了狗粮、狗零食。首先，我们办公室地址是不公开的。其次是狗零食——为什么有人这么想要（见我们）？那一刻我稍微停顿了一下，我想，看来我们对投资人的吸引力已经足够大了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:26:55):\nAnd the dog treats were trying to... It was like a gift to be like, \"Hey, you should talk to us. We're sending this fun gift.\"",
+      "zh": "Lenny Rachitsky (00:26:55)：\n那些狗零食是想……就像一份礼物，意思是：\"嘿，你该跟我们聊聊，我们给你寄个有趣的小礼物。\""
+    },
+    {
+      "en": "Ivan Zhao (00:26:59):\nYeah, because of the way how we just hire someone in the office as a dog. Then I think we post on Twitter or something. And I said, \"Why did this show up to our office?\" Someone really hustled into where we are in our office address and follow us on Twitter.",
+      "zh": "Ivan Zhao (00:26:59)：\n对，因为我们当时招人的方式就是把一只狗招进办公室当员工。然后我想我们在 Twitter 上发了帖子之类的。我就说：\"这东西怎么会出现在我们办公室？\"有人真的很拼，挖出了我们办公室的地址，还关注了我们的 Twitter。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:27:17):\nDid you end up taking their money?",
+      "zh": "Lenny Rachitsky (00:27:17)：\n你们最后拿他们的钱了吗？"
+    },
+    {
+      "en": "Ivan Zhao (00:27:19):\nNot the first time, yeah.",
+      "zh": "Ivan Zhao (00:27:19)：\n第一次没拿，是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:27:20):\nOkay, later. Okay, it's long game.",
+      "zh": "Lenny Rachitsky (00:27:20)：\n好吧，是后来。懂了，放长线。"
+    },
+    {
+      "en": "Ivan Zhao (00:27:24):\nNo.",
+      "zh": "Ivan Zhao (00:27:24)：\n没有。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:27:25):\nAwesome. So I've never heard that before. Sign product market fit as VCs are starting to... You start getting a lot more messaging and cold outreach from VCs.",
+      "zh": "Lenny Rachitsky (00:27:25)：\n太棒了。这个说法我以前从没听过：产品市场契合的信号，就是 VC 开始……你开始收到大量来自 VC 的消息和陌生拜访。"
+    },
+    {
+      "en": "Ivan Zhao (00:27:33):\nActually, I had one of our investor, it's really helpful because all those years you just like there's no feedback loop. You just go for it. Then the feedback loop gradually show up. Then for a while it's, oh, VCs start knocking on doors. So I should talk to those people. The people like what we're doing. I did some meetings, quite a few of meetings. Maybe it doesn't... I realize and one of the members is saying, \"Ivan, what are you doing? You clearly don't need money. You're just trying to feel good to do external validation about this.\" And I said, \"Oh, that's so true.\" It doesn't help us make a better product and the truth is with what customer tell us. Then we just went back to building. I went back to hardcore building, no meeting modes. That's where the dog food story came about and realized, \"Oh.\" It's interesting.",
+      "zh": "Ivan Zhao (00:27:33)：\n其实我们有一位投资人帮了大忙。因为那些年根本没有反馈回路，你就是一头往前冲。后来反馈回路慢慢出现了。有一阵子就是：哦，VC 开始敲门了，那我应该跟这些人聊聊，说明他们喜欢我们做的事。我见了一些人，见了挺多场。后来我意识到——是我们的一位成员说的：\"Ivan，你在干什么？你显然不缺钱。你只是想通过外部认可让自己感觉良好而已。\"我说：\"哦，太对了。\"这并不能帮我们做出更好的产品，真正的反馈来自客户告诉我们什么。于是我们就回去继续做产品了。我回到了硬核开发、不开会的模式。狗零食那个故事就是那时候发生的，然后我意识到：\"哦。\"挺有意思的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:28:30):\nYou mentioned this investor, they said it was really helpful. Is you want to give them some credit or do you want to keep-",
+      "zh": "Lenny Rachitsky (00:28:30)：\n你提到这位投资人，说他们帮了大忙。你想点名感谢一下，还是想保留——"
+    },
+    {
+      "en": "Ivan Zhao (00:28:35):\nOh, Shana Fisher. She's in New York.",
+      "zh": "Ivan Zhao (00:28:35)：\n哦，Shana Fisher。她在纽约。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:28:38):\nOkay, cool.",
+      "zh": "Lenny Rachitsky (00:28:38)：\n好，酷。"
+    },
+    {
+      "en": "Ivan Zhao (00:28:39):\nYeah, she's like another therapist, right?",
+      "zh": "Ivan Zhao (00:28:39)：\n是啊，她就像另一位心理治疗师，对吧？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:28:43):\nThis episode is brought to you by Sinch, the customer communications cloud. Here's the thing about digital customer communications. Whether you're sending marketing campaigns, verification codes or account alerts, you need them to reach users reliably. That's where Sinch comes in. Over 150,000 businesses, including eight of the top 10 largest tech companies globally, use Sinch's API to build messaging, email, and calling into their products.",
+      "zh": "Lenny Rachitsky (00:28:43)：\n本期节目由客户通信云平台 Sinch 赞助播出。关于数字化客户通信，有一点很关键：无论你发送的是营销活动、验证码还是账户提醒，都需要它们可靠地送达用户。这正是 Sinch 的用武之地。超过 15 万家企业——包括全球十大科技公司中的八家——都在用 Sinch 的 API，把消息、邮件和通话能力集成进自己的产品。"
+    },
+    {
+      "en": "(00:29:09):\nAnd there's something big happening in messaging that product teams need to know about, Rich Communication Services or RCS. Think of RCS as SMS 2.0. Instead of getting texts from a random number, your users will see your verified company name and logo without needing to download anything new. It's a more secure and branded experience, plus you get features like interactive carousels and suggested replies. And here's why this matters. US carriers are starting to adopt RCS. Sinch is already helping major brands send RCS around the world, and they're helping Lenny's podcast listeners get registered first before the rush hits the US market. Learn more and get started at sinch.com/lenny. That's S-I-N-C-H.com/lenny.",
+      "zh": "(00:29:09)：\n消息领域正在发生一件大事，产品团队需要知道：富通信服务（Rich Communication Services，简称 RCS）。你可以把 RCS 理解为 SMS 2.0。用户收到的不再是一个陌生号码发来的短信，而是经过验证的公司名称和 logo，而且不需要下载任何新应用。这是一种更安全、更有品牌感的体验，还能用上交互式轮播卡片、推荐回复等功能。这件事之所以重要，是因为美国的运营商已经开始采用 RCS。Sinch 已经在帮助各大品牌在全球发送 RCS 消息，也在帮 Lenny 播客的听众抢在美国市场爆发之前率先完成注册。了解更多并开始使用，请访问 sinch.com/lenny。也就是 S-I-N-C-H.com/lenny。"
+    },
+    {
+      "en": "(00:29:57):\nI want to shift to talking about Notion today and the way you've approached it and a good segue is what you've been talking about right now is how lean and efficient you've been and how that's been a big priority for you. So a few stats I've seen. One is that you guys are profitable. You've been profitable for a couple of years now. I don't know if you've spent even the money you've raised. I think most of it is still in the...",
+      "zh": "(00:29:57)：\n我想把话题转到今天的 Notion，以及你们的做法。一个很好的过渡就是你刚才聊到的：你们一直多么精简、高效，而这对你来说是个很重要的优先事项。我看到几个数据。一是你们已经盈利了，而且盈利了好几年。我都不知道你们有没有花掉融来的钱，我想大部分还在……"
+    },
+    {
+      "en": "Ivan Zhao (00:30:20):\nYeah.",
+      "zh": "Ivan Zhao (00:30:20)：\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:30:20):\nIt's still in the bank. You're nodding, if you're on YouTube. You didn't have a salesperson until you hit over 10 million ARR. You hired your first PM at 50 people. You've always kept the team generally really small. Why is that been important to you? It's very cool now. Everyone's like, \"Of course, that's how it should be.\" But for the past decade, that has not been the case. You've always been that way. Why has that been so important?",
+      "zh": "Lenny Rachitsky (00:30:20)：\n还在银行里躺着。如果你在 YouTube 上看，他正在点头。你们直到 ARR 超过 1000 万美元才招第一个销售。团队到 50 人时才招第一位 PM。你们始终把团队保持得很小。为什么这件事对你这么重要？现在这看起来很酷，大家都说：\"当然，本来就该这样。\"但在过去十年里，情况并非如此。而你们一直都是这样。为什么这如此重要？"
+    },
+    {
+      "en": "Ivan Zhao (00:30:44):\nI think going back to the abstraction system way of problem solving, I think we're lucky that me and Simon and Akshay, we have the skillset you probably can run a whole company, which is a couple of us, I can design, I can do marketing, storytelling, close sales deals. So you realize you don't need a lot. But when you can do a lot at the same time or hire people who can do that, naturally keep the company small. And you all know you're doing product management. The overhead is actually more from internal communication. It's really hard to get people's mind to be aligned on things, to see the world in the same way. And the part that you do need people, maybe you can solve better through systems, through better tools.",
+      "zh": "Ivan Zhao (00:30:44)：\n我想还是要回到用抽象和系统来解决问题的思路。我们很幸运，我、Simon 和 Akshay，我们几个人具备的技能组合，基本上足以撑起一整家公司——就我们这几个人。我能做设计，能做营销、讲故事，也能谈下销售单子。所以你会意识到，你并不需要很多人。当你能同时做很多事，或者招进来的人也能一人多能时，公司自然就会保持小规模。而且你也知道，做产品管理时，真正的开销其实来自内部沟通。要让大家的想法对齐、以同样的方式看待世界，是非常难的。而那些确实需要人手的地方，也许可以通过系统、通过更好的工具来解决得更好。"
+    },
+    {
+      "en": "(00:31:39):\nNotion itself is a meta tool to build other tools. So we pretty much run everything on Notion. We use the same mindset to build our company. And accidentally, that keep our headcount low, keep our company profitable, which then puts you on a positive treadmill of you don't have to go for the next 18, 24 months to find money. You can just focus on building.",
+      "zh": "(00:31:39)：\nNotion 本身就是一个用来构建其他工具的元工具（meta tool）。所以我们几乎所有事情都在 Notion 上运转。我们用同样的思路来打造公司。而这恰好让我们的人数保持在很低的水平，让公司保持盈利，于是你就进入了一个良性循环：不必每隔 18 个月、24 个月就去找钱，可以专心做产品。"
+    },
+    {
+      "en": "(00:32:03):\nAnd also because your team's small, we have this internal Notion called talent density. We don't try to track number of people but we try to track how talent-dense, revenue per employee we are. And people want to work with either more talented people. So it's a positive company group.",
+      "zh": "(00:32:03)：\n另外，因为团队小，我们内部有一个说法叫\"人才密度\"。我们不盯着人数，而是盯着人才有多密集、人均创收有多高。而且大家都愿意和更有才华的人共事。所以这是一个正向的公司循环。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:32:27):\nI wonder how much of this is actually from being around for so many years without success of, \"We just have to stay very lean and save our cash because otherwise, we'll die.\" Do you think that was a formative experience to inform how you want to operate or is that always something?",
+      "zh": "Lenny Rachitsky (00:32:27)：\n我很好奇，这里面有多少其实来自你们那么多年都没做成、只能\"必须极度精简、省着花钱，不然就死定了\"的经历。你觉得那是一段塑造了你经营方式的经历，还是说你一直就是这样？"
+    },
+    {
+      "en": "Ivan Zhao (00:32:42):\nNo, I wouldn't say we're, Notion, is a cost saving-first company. I like fancy chairs. I like furniture. But we're not wasting money. I think it's more just from a taste or approach to problem solving. I just believe better system is much better than brute force through people.",
+      "zh": "Ivan Zhao (00:32:42)：\n不，我不会说 Notion 是一家\"省钱优先\"的公司。我喜欢好看的椅子，我喜欢家具。但我们不浪费钱。我觉得这更多是出于品味，或者说是一种解决问题的方式。我就是相信，更好的系统远胜过靠堆人硬扛。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:33:05):\nWhen people hear this idea of staying lean and staying small, it sounds great or we're going to be super efficient and lean and smart with our money and down dense. It's very hard to do and it's very hard not to hire more engineers, more designers. What advice do you have for folks that want to operate this way? What has allowed you to actually be successful while staying lean and not having as many engineers as competitors, many designers as competitors?",
+      "zh": "Lenny Rachitsky (00:33:05)：\n当人们听到\"保持精简、保持小规模\"这个想法时，听起来很棒——我们要超级高效、精简，把钱花得聪明，人才密度还高。但这非常难做到，很难忍住不多招工程师、不多招设计师。对于想这样运作的人，你有什么建议？是什么让你们真的能在保持精简、工程师和设计师都不如竞争对手多的情况下取得成功？"
+    },
+    {
+      "en": "Ivan Zhao (00:33:29):\nI think just understand abstraction or system is a better curve than pecan curve, right? Linear. We internally help other people and understand this. Internally we use the metaphor that Notion's a small bus. The bus, the smaller the bus, it's easier to turn corners, easier to accelerate, easier to maneuver. The bigger the bus it is, bigger the boat or bigger the bus, slow down. And as a leader in the company, you decide who sit around you on the bus seats. That dictates how fast our overall bus moves, dictate your work and life experience at this company because you pick your roommate, you pick your seat mates. That metaphor clicks with people inside a company and overall help us optimize to make the bus link.",
+      "zh": "Ivan Zhao (00:33:29)：\n我觉得就是要理解：抽象或者说系统，是一条比线性增长更好的曲线，对吧？线性的那条。我们在内部会帮大家理解这一点。内部我们用一个比喻：Notion 是一辆小巴。车越小，越容易转弯，越容易加速，越容易操控。车越大——不管是船还是巴士——就越慢。而作为公司的领导者，你决定谁坐在你周围的座位上。这决定了整辆车跑多快，也决定了你在这家公司的工作和生活体验，因为你是在挑室友、挑邻座。这个比喻在公司内部很容易让人共鸣，整体上帮我们不断优化，把这辆车做得更精简。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:34:18):\nI've never heard of that metaphor before.",
+      "zh": "Lenny Rachitsky (00:34:18)：\n我以前从没听过这个比喻。"
+    },
+    {
+      "en": "Ivan Zhao (00:34:22):\nIt probably came up somewhere but... Or it does not.",
+      "zh": "Ivan Zhao (00:34:22)：\n可能哪儿有人说过吧，不过……也可能没有。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:34:25):\nSmall bus. So along these lines actually, so I visited the office recently and I noticed that it's just a very cozy vibe. And I learned that you had a rule of no shoes in the office for a long time until the last office, that you all ate around one table for a long time, that you try 30 different shades of warm white on the walls before you chose. Why is that important to you? Why is it so important to be so thoughtful about the office experience?",
+      "zh": "Lenny Rachitsky (00:34:25)：\n小巴。说到这个，我最近去了你们办公室，注意到那里氛围特别温馨。我还了解到，你们很长时间都有\"办公室里不穿鞋\"的规矩，一直到上一个办公室才改；大家很长一段时间都围着一张桌子吃饭；墙上的暖白色，你们试了 30 种不同的色号才定下来。为什么这些对你重要？为什么把办公体验琢磨得这么细，对你来说这么重要？"
+    },
+    {
+      "en": "Ivan Zhao (00:34:53):\nMaybe there are two dimension part of it. One is the pragmatic part. You just want office to be a pleasant experience to be at. Therefore, most office, the top light feels like hospital. You're just like, \"Oh, man.\" And the white is so pale and the floor is so dark. Why use some kind of cream, make floors more friendly colors? And don't use top light. Top light is evil. So just the office feels cozy so people spend more time. You feel more creative, more at ease in the office space.So the vision work we have is should feels like artist studio or should feel like your home. And that's why most our office furniture are home furnitures. It just feels cozy. That's more so people spend more time, feels more creative, juices flow better.",
+      "zh": "Ivan Zhao (00:34:53)：\n大概有两个层面。一个是实用层面。你就是希望待在办公室是件舒服的事。大多数办公室的顶灯让人感觉像在医院，你会想\"天哪\"。白墙白得发惨，地板又那么暗。为什么不用点奶油色，让地板的颜色更友好一些？还有别用顶灯，顶灯是邪恶的。办公室感觉温馨，人们才会待得更久，在办公空间里更有创造力、更放松。所以我们对办公空间的设想是：它应该像艺术家的工作室，或者像你的家。这也是为什么我们大部分办公家具都是家用家具，就是让人觉得舒服。这样大家待得更久，更有创造力，灵感也更顺畅。"
+    },
+    {
+      "en": "(00:35:42):\nThe other world just like at least personally for me, it hurts the eyes if you just see ugly things. It's more from a value aesthetic front. It's like we talk about ergonomic chairs. Does it hurt your back when you sit on bad chairs? But you have more visual improve from, at least for me from the eyes. If the chair looks ugly, the wall looks ugly, it hurts. So it's better to not have thing that hurts.",
+      "zh": "(00:35:42)：\n另一个层面，至少对我个人来说，看到丑的东西是真的伤眼睛。这更多是审美价值观层面的事。就像我们说人体工学椅——坐在糟糕的椅子上会伤背吧？但对我来说，视觉上的伤害更大。椅子难看、墙难看，看着就难受。所以最好别有让人难受的东西。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:36:05):\nYou also have a really interesting naming convention for your conference rooms.",
+      "zh": "Lenny Rachitsky (00:36:05)：\n你们会议室的命名方式也很有意思。"
+    },
+    {
+      "en": "Ivan Zhao (00:36:08):\nYeah, that's true. Yeah. We name our conference room after timeless tools in history. So there, I'll give you an example. iPhone's obvious one, original Macintosh, various different form of chairs, Lamy's 2000 pens, Toshiba rice cookers, and other ones because they're inspirations. They're just like at the end of the day, we're creating a tool. We're creating a meta tool. A lot of people to create tools, software tools. And Toshiba rice cooker changed how people eat rice in Asia for a hundred million, tens of a hundred million people. The Sony transistor radio is the first one to shrink something small and useful for people. And those things change people's life and last for decades. What it's like to create a software product like that? I want to inspire my team to think that way. Because software, and especially tech, it's every six months, every 12 months cycle. We don't think enough about creating something that lasts. I care creating something that at least the form factor lasts longer than 18 month.",
+      "zh": "Ivan Zhao (00:36:08)：\n对，是这样。我们用历史上那些经久不衰的工具来给会议室命名。举几个例子：iPhone 是最 obvious 的一个，还有初代 Macintosh、各种形态的椅子、Lamy 2000 钢笔、东芝电饭煲，等等，因为它们都是灵感来源。说到底，我们是在造一个工具，一个元工具，让很多人用它去创造工具、创造软件工具。东芝电饭煲改变了亚洲人吃米饭的方式，影响了一亿人、几亿人。索尼的晶体管收音机是第一个把东西做小、做到对人真正有用的产品。这些东西改变了人们的生活，而且延续了几十年。能不能做出这样的软件产品？我想激励团队这样去思考。因为软件，尤其是科技行业，都是六个月、十二个月一个周期。我们很少认真去想怎么做出能长久留存的东西。我在意的是，做出来的东西至少在形态上能活过 18 个月。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:37:21):\nThere's a quote that you tweeted once that I think of as you talk about this from Steve Jobs. \"The problem is that there's just a tremendous amount of craftsmanship between a great idea and a great product.\" I don't know if you remember tweeting that, but just what do you think of when you hear that?",
+      "zh": "Lenny Rachitsky (00:37:21)：\n你曾经发过一条推，引用了乔布斯的一句话，我听你讲这些的时候就会想起它：\"问题在于，从一个好想法到一个好产品之间，隔着大量的手艺功夫。\"我不知道你还记不记得发过那条推，但你听到这句话时会想到什么？"
+    },
+    {
+      "en": "Ivan Zhao (00:37:36):\nYeah, I think the key word here is craft. Internally, our company philosophy called crafts and values. Craft is your skill set, your taste. Value is your personal value and how do you see the world. Craft is interesting word. It's like about apply your value to some technical know-how and to make more clever trade-offs to create something new and useful and just keep doing that.",
+      "zh": "Ivan Zhao (00:37:36)：\n嗯，我觉得这里的关键词是 craft，手艺。我们内部的公司理念叫\"手艺与价值观\"（craft and values）。手艺是你的技能和品味，价值观是你个人的价值取向、你怎么看这个世界。craft 是个有意思的词。它讲的是把你的价值观施加到某种技术know-how之上，做出更聪明的取舍，创造出新的、有用的东西，然后一直这么做下去。"
+    },
+    {
+      "en": "(00:38:09):\nMy wife often refer me as a wood cabinet builder. That's how at least my mindset training towards building Notion is like, \"Oh, can I make this wood cabinet more beautiful and more useful and feels nicer on your hand?\" And that's like you have aesthetic direction towards it and you have your technical know-how to actually make things happen. Then you need to do permutation and trade-off in your head where on paper and to get there. That to me, that's craft. And building product, to me at least, to me feels that way. Building business feels that way. Building company feels that way.",
+      "zh": "(00:38:09)：\n我太太常说我像个做木柜的匠人。至少我打造 Notion 时的心态训练就是这样的：\"我能不能把这个木柜做得更美、更好用、手感更好？\"你对它有审美上的方向，也有让它真正成形的技术功底。然后你得在脑子里、在纸上做各种排列组合和取舍，才能走到那一步。对我来说，这就是手艺。做产品，至少对我而言，是这种感觉。做生意是这种感觉，做公司也是这种感觉。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:38:44):\nIt's interesting that so much of this conversation is this and the way you think about building this company is this balance between practical, useful things people need and business and practical stuff, and then the value of building something you're proud of and craft. And there's always this trade-off almost of speed and quality, and I know that's an important element for you. Just thinking about trade-offs between decisions, so talk about just trade-offs, just how you think about making a trade-off.",
+      "zh": "Lenny Rachitsky (00:38:44)：\n有意思的是，这次对话里有很大一部分，以及你思考如何打造这家公司的方式，都是在平衡两端：一端是人们需要的、实用有用的东西，是商业和现实层面的考量；另一端是做出让自己自豪的东西的价值，也就是手艺。而速度和质量之间几乎总存在取舍，我知道这对你来说是很重要的一环。既然聊到了决策之间的取舍，那就说说取舍吧，你是怎么思考做取舍这件事的。"
+    },
+    {
+      "en": "Ivan Zhao (00:39:13):\nYeah, I think this is quite relevant especially for product makers and business makers is there's no free lunch. You don't get something for free. You have to give up something. Then what do you give up? It's essentially you give up the right thing that market or your user wants at that given space and time. It's just the craft of building a business or building a product. And that the market is so dynamic, especially now with AI. The optimized function for the market changes so then you need to make new trade-off and new technology emerges. I always feels like AI language model feels like a new type of wood. It feels like aluminum. It's a new type of material. So you can make... Mass air travel wasn't available until aluminum become cheap enough that people can make airplanes that support this at cost. And it's like computer wasn't there until semiconductor becomes... It's like require new technology to unlock new way to making trade-offs, and then you need to balance the technology trade-off with human behavior trade-off.",
+      "zh": "Ivan Zhao (00:39:13)：\n嗯，我觉得这一点对做产品的人和做生意的人尤其相关：天下没有免费的午餐。你不可能白得什么，总要放弃点什么。那放弃什么？本质上，你要放弃的，是在那个特定的时空里，市场或用户不那么想要的东西。这就是做生意、做产品的手艺。而市场是高度动态的，尤其现在有了 AI。市场的最优化目标一直在变，所以你得做新的取舍；同时新技术也在涌现。我总觉得 AI 语言模型像一种新的木材，像铝，是一种新材料。于是你就能做出……大规模航空旅行之所以成为可能，是因为铝便宜到了人们能造出成本可承受的飞机。计算机也是一样，半导体不到位就没有它。就是说，需要新技术来解锁新的取舍方式，然后你还得把技术上的取舍和人的行为上的取舍平衡起来。"
+    },
+    {
+      "en": "(00:40:35):\nAs a human, ever since we got out of Africa, we're set, right? That's a constraint. It's invariable. And every generation pick up some new things but after you're 16 years old you don't want to learn new things. So those are there are the people trade-off, technology trade-off. There's some macro. There's a different dimension of things just cooking together that come together as a product more as a business than what is that? And I think a product maker, business maker's job is to find that sweet spot of all the multiple dimensions, then create something has a right to exist. At least it's more durable to exist.",
+      "zh": "(00:40:35)：\n作为人类，自从我们走出非洲，我们的基本设定就没变过，对吧？这是一个约束条件，恒定不变。每一代人都会接受一些新东西，但过了16岁，你就不太想学新东西了。所以这些就是人的权衡、技术的权衡。还有一些宏观层面的因素。不同维度的东西在一起慢慢炖煮，最终汇聚成一个产品，或者说一门生意——那到底是什么？我觉得做产品的人、做生意的人，工作就是在所有这些维度中找到那个最佳平衡点，然后创造出一个有理由存在的东西。至少是一个能更持久存在的东西。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:41:16):\nAnd I'm hearing there's this thread of just like with new technologies, what is now possible. And I know you guys are doing some cool stuff with AI that I'm going to get to that is unlocking some cool new ideas. But before I get there, I want to talk about just you as a leader. At this point, you've been at this for 12 years, something like that.",
+      "zh": "Lenny Rachitsky (00:41:16)：\n我听下来，有一条线索贯穿始终：面对新技术，现在什么是可能的。我知道你们在 AI 上做了些很酷的事情，解锁了一些很有意思的新想法，我一会儿会聊到。但在那之前，我想先聊聊作为领导者的你。到现在，你已经做了12年了，差不多吧。"
+    },
+    {
+      "en": "Ivan Zhao (00:41:31):\nLike that, yeah.",
+      "zh": "Ivan Zhao (00:41:31)：\n差不多，是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:41:32):\nAnd if you don't mind me saying, you're a soft-spoken leader, which is you're not like the archetype of what people imagine is like the CEO of a 10 billion... And I'm sure you guys are valued much more now. I don't even know. That was probably an old valuation. I think it's great for people to see leaders like you that are not necessarily the classic archetype of CO, and I imagine there are things you've had to work on and build and lean into that aren't natural to you to step into this role of this increasingly growing, high-scale business. What are some of the areas you've had to most build and learn to do that didn't come naturally to you?",
+      "zh": "Lenny Rachitsky (00:41:32)：\n恕我直言，你是那种说话温和的领导者，不太符合人们想象中一家百亿美元公司 CEO 的典型形象……而且我相信你们现在的估值远不止这个数，我都不清楚了，那大概是个老估值了。我觉得让大家看到像你这样的领导者挺好的，不一定是那种经典的 CEO 原型。我想在这个过程中，一定有些东西是你必须去打磨、去构建、去主动适应的，因为它们对你来说并不天然，而你要撑起这门规模越来越大的生意。有哪些方面是你最需要下功夫去建设、去学习，而不是天生就擅长的？"
+    },
+    {
+      "en": "Ivan Zhao (00:42:10):\nI guess you've never been in a business meeting or brainstorm session with me. You're not there.",
+      "zh": "Ivan Zhao (00:42:10)：\n我猜你没跟我一起开过业务会或者头脑风暴。你不在场。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:42:15):\nHaven't seen that side of Ivan Zhao.",
+      "zh": "Lenny Rachitsky (00:42:15)：\n没见过 Ivan Zhao 的那一面。"
+    },
+    {
+      "en": "Ivan Zhao (00:42:18):\nYeah, I wouldn't say I'm the most soft interaction person at work. It's actually the reverse is true because I grew up in China. People way more direct. People just say what they want, say what they think. And you move to California, you move to US, you move to the West, you felt wow, everybody says everything's wonderful, everything's nice, but that's not true. I would say Notion's ethos probably more like a East Coast rather than West Coast, so somewhere in between. It's more direct.",
+      "zh": "Ivan Zhao (00:42:18)：\n是啊，我不会说自己在工作中是最温和的那种人。其实恰恰相反，因为我在中国长大。那边的人直接得多，想要什么就说什么，怎么想就怎么说。等你搬到加州、搬到美国、搬到西方，你会发现，哇，每个人都说一切都很好、一切都很棒，但那不是真的。我会说 Notion 的气质更接近东海岸而不是西海岸，介于两者之间，更直接一些。"
+    },
+    {
+      "en": "(00:42:51):\nWhat do you want to learn? A bunch of things. I think the early days is we talk about that the world's not like you. The world don't care about you so you have to shave off the idealistic part of you to go something that's like the world actually cares, the sugar coat of broccoli. You have to hide the broccoli within something, the sugar pills. So that's one. That's more self. That's more myself.",
+      "zh": "(00:42:51)：\n要学的东西？一大堆。早期我们聊过，世界不是你想象的那样，世界并不在乎你，所以你得把自己身上理想主义的部分削掉一些，去做世界真正在乎的东西——给西兰花裹一层糖衣。你得把西兰花藏在什么东西里面，藏进糖丸里。这是一点。这更多是关于我自己。"
+    },
+    {
+      "en": "(00:43:20):\nAs company grows, you realize... I'm pretty good at storytelling. So that's a one-to-one influence. But as a company grows, you realize you need to be one-to-many storytellers. That's a skill. The one reason I try not to do podcasts and all those things, oh, it's actually it drains energy in a different ways. I prefer just building product and brainstorm sessions. Then you realize it's a necessary craft for me to pick up in order to change the shape of the company, the business I'm building. I treat it like a craft. There's some things skill that's in the video game. You need to pick up something to unlock something else and to make new demand, you trade off with yourself and the business. That's fun though. Every 12, 18 month, Notion's like a new company or at least they require different skill set coming from me. So I need to pick up new things. And it's an infinite game and infinite games are more fun.",
+      "zh": "(00:43:20)：\n随着公司变大，你会意识到……我挺擅长讲故事的，但那是一对一的影响力。公司变大之后，你发现你需要成为一对多的讲故事的人。这是一项技能。我之前尽量不做播客这类事情的原因之一，就是它其实会以另一种方式消耗你的精力。我更喜欢做产品、开头脑风暴。但后来你意识到，这是我必须掌握的一门手艺，才能改变这家公司、这门生意的形态。我把它当作一门手艺来对待。就像电子游戏里的技能树，你得先学会某样东西，才能解锁另一样东西，才能创造新的需求——你在自己和生意之间做权衡。不过这挺有意思的。每隔12到18个月，Notion 就像一家新公司，至少它需要我拿出不同的技能组合。所以我得不断学新东西。这是一场无限游戏，而无限游戏更好玩。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:44:19):\nI love this idea. I love that you keep coming back to this idea of there's the ideals and the values and the vision and what you're trying to do, and then you have to find the way to frame it and package it so that people actually understand and want it. And that's how you get in.",
+      "zh": "Lenny Rachitsky (00:44:19)：\n我很喜欢这个说法。我喜欢你反复回到这一点：你有理想、价值观、愿景，有你想做的事，然后你得找到一种方式去表述它、包装它，让人们真正理解并且想要它。这才是你切进去的方式。"
+    },
+    {
+      "en": "Ivan Zhao (00:44:35):\nYeah. It's like human minds are resistant to change, and how do you land in people's head? Through my best word marketing and positioning are for. So you need to find the sweet spot to get in. And you also be truthful. It's not just deceiving. So deceiving is not truthful. You can fool other people once or twice, then there's no future. It has to be actually tied back to something genuinely the value creating or the exchange with the other person. So yeah, it's a craft. Storytelling is the vast dimension of making trade-offs.",
+      "zh": "Ivan Zhao (00:44:35)：\n对。人的心智是抗拒改变的，那你怎么进入别人的脑子？我能想到最贴切的词就是营销和定位，它们就是干这个的。所以你得找到那个最佳切入点。同时你还得诚实，不能只是欺骗。欺骗就是不诚实。你可以骗别人一两次，然后就没有然后了。它必须真正落回到某种实实在在的价值创造，或者与对方的价值交换上。所以是的，这是一门手艺。讲故事是一个巨大的权衡维度。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:45:15):\nI love this word, trade-offs. Comes up again and again too. It's so interesting that there's these threads that have come up again and again in our chat. Along that journey of becoming this leader that you've become, what would you say has maybe the biggest surprise or most unexpected part of the journey of something you've had to learn to do or something that didn't turn out the way you expected? Just as a personal growth story.",
+      "zh": "Lenny Rachitsky (00:45:15)：\n我很喜欢\"权衡\"这个词，它也一再出现。有意思的是，我们聊天中总有一些线索反复浮现。在你成长为今天这样的领导者的过程中，你觉得最大的意外，或者最出乎意料的部分是什么？某件你不得不学着去做的事，或者某件结果跟你预想不一样的事？就当作一个个人成长的故事来讲。"
+    },
+    {
+      "en": "Ivan Zhao (00:45:36):\nIf you use the product in the past three years, you realize Notion product, you realize, \"Hey, we actually ship bunch of things not so great.\" Two years ago. Actually last year, 2024, is the year that I can say we ship good stuff at good velocity and good quality and align with our values. We get lost there for a year, a year and a half shipping something not according to our value, not according to my value. Notion, we call Notion is Lego for software. We ship non-Lego pieces into our product. We're still there. We're still cleaning up part of it. That's a realization. It's like going back to the value part, it's like if you create this thing called a product or business, you attract people are value aligned to it. Then if you're trying to optimize too much on this competition revenue side of things, forced to introducing something anti-your-value, then the system, it's like there's organ rejection with your employees, with your customers.",
+      "zh": "Ivan Zhao (00:45:36)：\n如果你在过去三年用过我们的产品，你会发现，\"嘿，我们其实发布了不少不那么好的东西。\"两年前……其实是去年，2024年，才是我可以说我们以不错的速度、不错的质量交付了好东西，并且符合我们价值观的一年。中间有一年到一年半我们迷失了，交付的东西不符合我们的价值观，不符合我的价值观。我们把 Notion 称为\"软件界的乐高\"。但我们往产品里塞了非乐高的零件。到现在还有一部分遗留，我们还在清理。这是一个醒悟。回到价值观这件事上：如果你创造了产品或生意这样一个东西，你就会吸引价值观与它一致的人。然后如果你过度优化竞争、营收这一侧，被迫引入一些违背自己价值观的东西，整个系统就会出现排异反应——员工身上的排异，客户身上的排异。"
+    },
+    {
+      "en": "(00:46:42):\nI'll give you a concrete example. For a while and still is, project management is one of the most important use cases for Notion. And you can get a better project management tool just by hard coding things like sprints, milestones, all those things into your product, or you can do it in the way the Notion are being, through Lego pieces. What are the sprint? Sprints are clusters of a task that group together. So it's a new Lego. So introducing Lego is much harder, slower. You can instead we hard-code a sprint concept into the product. And this doesn't quite fit. And took me at least a year, a year and a half to realize that's not the way we should continue building Notion. We should go back the original Lego way of building the product. So we changed quite a bit internally. Now, it feels good now. Building according to your values is the meta point, at least for me.",
+      "zh": "(00:46:42)：\n举个具体例子。有一段时间，直到现在也是，项目管理是 Notion 最重要的使用场景之一。你可以把 sprint（迭代周期）、里程碑这些东西硬编码进产品，这样就能得到一个更好的项目管理工具；也可以按 Notion 一贯的方式，用乐高积木来做。sprint 是什么？sprint 就是一组聚在一起的任务。所以它是一块新的乐高。引入新乐高要难得多、慢得多。相比之下，你可以直接把 sprint 这个概念硬编码进产品。但这就不太合拍了。我花了至少一年到一年半才意识到，这不是我们继续构建 Notion 应该走的路。我们应该回到最初那种乐高式的造产品方式。所以我们内部做了不少调整。现在感觉对了。按照自己的价值观去构建，这是那个更根本的点，至少对我来说是这样。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:47:43):\nOkay, I got to follow this thread. What is it that you changed that allowed you to come back to your first principles? Was it like you step... Is it founder mode was the answer? Is it people, personnel shift? What allowed you to change the way things were going?",
+      "zh": "Lenny Rachitsky (00:47:43)：\n好，我得顺着这条线追问一下。你到底改变了什么，才让自己回到第一性原理？是你重新介入……所谓\"创始人模式\"是答案吗？还是人事上的调整？是什么让你扭转了当时的走向？"
+    },
+    {
+      "en": "Ivan Zhao (00:47:58):\nI would say all of that above, but especially just release the sprint product through our community and customers. Then it's like what is this? It's like underpowered compared to other competitor products to doing product management and it doesn't work well with the rest of Notion like I said. And if you talk with engineers, they'll say, \"Okay, there's this part of Notion you have to touch the code base. That's just weird. That's your hardcore too much into it. From all the dimension technical front, calling a customer. And when you use the thing it just doesn't feel right.\" So there's another saying that if you build in a Lego way inside Notion in the code base or product, the system work for you. If you're building non-Lego way, the system work against you. So in some sense, we're creating a tool that has emergent behavior, inter-channeling that emergent behavior to unlock more values.",
+      "zh": "Ivan Zhao (00:47:58)：\n我会说上面这些都有，但最关键的是把那个 sprint 产品通过社区和客户放出去。然后大家的反应就是：这是什么？跟其他做项目管理的竞品比，功能太弱了，而且像我说的，它跟 Notion 的其他部分配合得也不好。你去跟工程师聊，他们会说：\"好吧，Notion 里有这么一块，你只要碰这部分代码就觉得别扭，那是硬编码塞进去太多了。\"从技术层面、从客户反馈、从你自己使用的感受，各个维度看，用起来就是不对劲。所以还有另一种说法：如果你在 Notion 的代码库或产品里用乐高的方式构建，整个系统会帮你；如果你用非乐高的方式构建，系统就会跟你作对。所以在某种意义上，我们是在创造一个具有涌现行为的工具，再引导这种涌现行为去释放更多价值。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:48:52):\nSo I'm hearing as you launched it, it just didn't go well. Everyone's just like, \"What is this? This isn't feeling good.\" And there's a moment of realization of I see. Here's what we did wrong here and we should come back to this original abstraction vision of what we're trying to build.",
+      "zh": "Lenny Rachitsky (00:48:52)：\n所以我听到的是，你们发布之后，效果就是不好。所有人都在说：\"这是什么？感觉不对。\"然后有那么一个醒悟的时刻：我明白了，我们这里做错了，应该回到最初那个关于我们想构建什么的抽象愿景上去。"
+    },
+    {
+      "en": "Ivan Zhao (00:49:04):\nThat took nine months, a year to realize sometime.",
+      "zh": "Ivan Zhao (00:49:04):\n有时候，意识到这一点要花上九个月、一年。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:49:11):\nAlong those lines actually, people come on this podcast and they share all these stories of things are going awesome all the time. And this was a great example of it didn't. I'm curious if there's another story of let's say a crisis that you all went through when things were looking pretty bleak for Notion along the journey of building Notion.",
+      "zh": "Lenny Rachitsky (00:49:11):\n说到这个，来上我这档播客的人，讲的都是各种一路顺风顺水的故事。而这就是一个很好的反例——事情并不总是那么顺利。我很好奇，在打造 Notion 的过程中，你们有没有经历过别的什么危机时刻，那种 Notion 前景看起来相当黯淡的时刻？"
+    },
+    {
+      "en": "Ivan Zhao (00:49:31):\nYeah, one of the bleakest one, it's when we... During COVID, we just couldn't scale up our infrastructure. For the longest time, Simon's really good at don't do premature optimization, so for the longest time, we Notion runs on one instance of Postgres database. And then we find the beefiest machine. We keep scrolling, find a beefier future machine to scale our user base, but then we're running off even the largest instance there is for Postgres. So there's a doomsday clock that when we're going to truly run out of this space to store everything in Notion and Notion got a complete shutdown. So we stopped building any new features, all hands on deck, almost every engineer in the company trying to solve that problem. Eventually we did, but it was a close call.",
+      "zh": "Ivan Zhao (00:49:31):\n有，最黯淡的一次是……疫情期间，我们的基础设施根本扩不上去。很长一段时间里，Simon 特别信奉\"不要过早优化\"，所以 Notion 一直跑在一个 Postgres 数据库实例上。我们就去找性能最强的机器，不断往上找更强的机器来支撑用户增长，但最后连 Postgres 能用的最大规格实例都被我们跑满了。于是就有了一个末日倒计时：什么时候我们会彻底用完存储 Notion 所有内容的空间，Notion 就会完全宕机。所以我们停掉了所有新功能的开发，全员上阵，公司几乎每一个工程师都在解决这个问题。最后我们解决了，但真的是千钧一发。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:50:21):\nHow close are we talking about?",
+      "zh": "Lenny Rachitsky (00:50:21):\n有多千钧一发？"
+    },
+    {
+      "en": "Ivan Zhao (00:50:23):\nIf I recall correctly, probably in weeks running out of the time. And then as you approach the limit of what Postgres can do, behavior becomes sporadic. You really don't know which day going to hit you. But we just need to go as fast as you can to become sharding problem.",
+      "zh": "Ivan Zhao (00:50:23):\n如果我没记错，大概只剩几周时间了。而且当你逼近 Postgres 的能力上限时，系统的表现会变得不稳定，你根本不知道哪一天就会出事。所以我们只能拼命往前赶，把分片（sharding）这件事做出来。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:50:39):\nYeah, I was going to ask, so the solution is sharding the database?",
+      "zh": "Lenny Rachitsky (00:50:39):\n嗯，我正想问，所以解决方案是给数据库做分片？"
+    },
+    {
+      "en": "Ivan Zhao (00:50:39):\nYeah, sharding.",
+      "zh": "Ivan Zhao (00:50:39):\n对，分片。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:50:40):\nOkay, cool.",
+      "zh": "Lenny Rachitsky (00:50:40):\n好，明白了。"
+    },
+    {
+      "en": "Ivan Zhao (00:50:43):\nDon't do as late. Yes. Don't do premature optimization but plan ahead a little bit. Don't go late.",
+      "zh": "Ivan Zhao (00:50:43):\n别拖到那么晚。是的，不要过早优化，但要稍微提前规划一点，别拖太晚。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:50:49):\nHow long did you have from when you launched this doomsday clock to time running out? Was that a few months?",
+      "zh": "Lenny Rachitsky (00:50:49):\n从你们启动这个\"末日倒计时\"到时间耗尽，中间有多久？几个月吗？"
+    },
+    {
+      "en": "Ivan Zhao (00:50:54):\nMaybe a bit longer. Yeah, in the month, less than six but more than three, something like that.",
+      "zh": "Ivan Zhao (00:50:54):\n可能稍微长一点。按月算的话，不到六个月，但超过三个月，大概这样。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:50:59):\nThe bittersweetness of COVID just ramping up certain businesses.",
+      "zh": "Lenny Rachitsky (00:50:59):\n疫情让某些业务猛涨，真是苦乐参半。"
+    },
+    {
+      "en": "Ivan Zhao (00:51:03):\nPeople just run like they have to use online productivity software, collaboration tools.",
+      "zh": "Ivan Zhao (00:51:03):\n大家一下子就必须用在线生产力软件、协作工具了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:51:08):\nYeah, blessing and a curse. Speaking of a blessing and curse, this is a great segue to where I wanted to go in the final area I want to spend time on which is building horizontal software and building software that bundles together a bunch of different stuff. Notoriously hard to build a horizontal platform that does a lot of things when there are often point solutions that are very, very good at that one thing. And it's interesting. If you look at the timelines of companies that have built horizontal products, they all take a long time to build and finally find product market fits. It's actually a really common pattern. And when we were talking about what would be fun to talk about, the way you described it is the joy and pain of building horizontal products. So let me just ask broadly just what have you learned about what it takes to successfully build a horizontal platform type of product?",
+      "zh": "Lenny Rachitsky (00:51:08):\n是啊，福祸相依。说到福祸相依，这正好可以过渡到我想聊的最后一个话题：做横向软件，做那种把一堆不同功能打包在一起的软件。众所周知，做一个什么都能干的横向平台很难，因为市面上往往已经有把某一件事做得非常非常好的单点解决方案。有意思的是，如果你去看那些做横向产品的公司的时间线，它们都花了很长时间才最终找到 PMF（产品市场契合）。这其实是个非常普遍的模式。之前我们讨论聊什么会有意思的时候，你的说法是\"做横向产品的快乐与痛苦\"。那我就宽泛地问一句：关于怎样才能成功做出一个横向平台型产品，你都学到了什么？"
+    },
+    {
+      "en": "Ivan Zhao (00:51:56):\nFirst of all, no regret. And second, I wouldn't want to build anything else because going back to the value, Lego for software doesn't exist and Lego is a horizontal thing. So that's the thing we want to build. We always want to do that. So we did not start to optimize for business but we're optimized for that vision.",
+      "zh": "Ivan Zhao (00:51:56):\n首先，不后悔。其次，我也不想做别的任何东西。回到价值观这件事上：软件领域的乐高还不存在，而乐高本身就是个横向的东西。那就是我们想做的，我们一直想做这个。所以我们一开始并不是为商业最优去做优化，而是为那个愿景做优化。"
+    },
+    {
+      "en": "(00:52:19):\nLearning-wise, I think segmentation is quite important because people can use a Lego for different things. Only hardcore Lego fans care about Lego bricks. Most people care about Lego boxes. And they actually want the Lego box to be ready-made. When you unpack the box, the set is there for you, right? That's what we're learning a lot, especially move up market. There's this term that took me a while to learn. It's called solutions. You need to be a solution for enterprise customer, you need to sit somewhere on a P&L to optimize for their business where due third risk. That's Lego box. It's not a Lego brick. Segmentation related to that. So you need to shift your mindset as you more towards B2B, more towards move out market. I wish we have done earlier. For the longest time, I've stalled too much in the Lego brick mindset, now in the solution Lego box mindset.",
+      "zh": "(00:52:19):\n要说学到的东西，我觉得分层（segmentation）相当重要，因为人们拿乐高可以做不同的事。只有硬核乐高粉丝才在意乐高积木本身，大多数人在意的是乐高套装盒子。而且他们其实希望这个盒子是现成的——拆开包装，整套东西就摆在那儿了，对吧？这是我们学到很多的一点，尤其是在往高端市场走的时候。有个词我花了好一阵子才理解，叫\"解决方案\"（solutions）。要服务企业客户，你得是一个解决方案，你得落在他们损益表（P&L）上的某个位置，去为他们的业务做优化、降低风险。那是乐高盒子，不是乐高积木。分层跟这个是相关的。所以当你越来越偏 B2B、越来越往高端市场走的时候，你得转换思维方式。我真希望我们能早点这么做。有很长一段时间，我都太停留在\"乐高积木\"的思维里，而不是\"解决方案、乐高盒子\"的思维。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:53:14):\nThat's such a good metaphor. I feel like even if you're not building Legos for business, just this idea of what is the box that you are selling to people, how's it being positioned? How do you picture it? What are the value? Props such a good metaphor.",
+      "zh": "Lenny Rachitsky (00:53:14):\n这个比喻太好了。我觉得就算你不是在做商业版的乐高，光是\"你卖给用户的那个盒子是什么、它怎么定位、你怎么描绘它、价值主张是什么\"这个思路，就已经是个特别好的比喻了。"
+    },
+    {
+      "en": "Ivan Zhao (00:53:29):\nIf you're building vertical software and naturally your vertical is the box, right? So you know you have 1 or 2% of your selling to. Pretty straightforward that your market constrains you and no judgment. People like you, you can go that way, but then you just hit the wall off the market. The advantage of building horizontal, there's no wall, at least for in our space. We, Notion, go after entire software market, but then you need to create a wall yourself. So to make your go-to-market distribution, to create the spot in people's mind, your customer's mind more clearly for them and for your go-to-market teams. That's why where solutions is one of my favorite word internally to rally the sales team or the product team. You think that way, but then you need to hold in your head, make sure you're still building bricks behind the scene. Otherwise, you pigeonhole yourself into the best spot, like what we did with project management sprints features.",
+      "zh": "Ivan Zhao (00:53:29):\n如果你做的是垂直软件，那你所在的垂直领域天然就是那个盒子，对吧？你很清楚自己卖给的是那 1% 或 2% 的人。很直接：市场约束了你。这没什么可评判的，你喜欢的话完全可以走这条路，只是你会撞上市场的天花板。做横向的好处是没有天花板，至少在我们这个领域没有。Notion 瞄准的是整个软件市场。但这样一来，你就得自己造一堵墙出来——让你的 go-to-market（市场进入）和分发更聚焦，在用户心智中占据一个更清晰的位置，既方便客户理解，也方便你的 GTM 团队。这就是为什么\"解决方案\"是我在公司内部最喜欢的词之一，用来把销售团队或产品团队凝聚到一起。你可以那样去思考，但脑子里必须同时绷着一根弦：确保你在幕后仍然是在造积木。否则你就会把自己框死在某个细分定位里，就像我们当初做项目管理、冲刺（sprints）功能时那样。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:54:25):\nSo speaking of that, so I don't know if you know this. I ran a survey recently where I asked my readers what tools they use most, what tools they love most. And it went out to my entire subscriber base. We've got 6,500 people filling out the survey. And Notion more than any other company placed very highly in many categories. For example, I have the notes here, it was the second most popular project management tool after Jira. It was the fourth most popular docs. Which is interesting because you think Notion would... Notion is known for docs and it's interesting, that was the lowest one actually. And then it was third in CRM, just behind Salesforce and HubSpot.",
+      "zh": "Lenny Rachitsky (00:54:25):\n说到这个——不知道你了不了解，我最近做了个调查，问我的读者最常用哪些工具、最喜欢哪些工具，发给了我全部的订阅用户。最后有 6,500 人填了问卷。而 Notion 比任何其他公司都更突出，在很多品类里排名都很靠前。比如我这儿有笔记：它是第二受欢迎的项目管理工具，仅次于 Jira；文档类排第四。这挺有意思的，因为你以为 Notion 会……Notion 是以文档出名的，结果文档反而是排名最低的一项。然后 CRM 排第三，仅次于 Salesforce 和 HubSpot。"
+    },
+    {
+      "en": "Ivan Zhao (00:55:02):\nYeah, we did not intend to build CRM, but what is a CRM is relational database. That's why we give people that brick. That's a relational database and they can build CRM themselves. I think the good advantage is if a customer use Notion, they can address those three, four use cases in one place. Especially for our startup mid-market companies, their need for each of the vertical use case is not as complex so they can have all the information in one place, good for their teams, good for AI actually. That's a huge market change that's like we did not expect until recently. And save their costs, which is more and more people care about the bundling purchase nowadays. And our approach for that is, yes, we're number two in project management, number what? Number four in CRM, but we're interested in more bricks to make us number... Move up the categories in ranking. So it just takes time, but that's our approach.",
+      "zh": "Ivan Zhao (00:55:02):\n是啊，我们本来没打算做 CRM，但 CRM 本质上是什么？是关系型数据库。所以我们给人们提供了那块积木——关系型数据库，他们就能自己搭出 CRM。我觉得好处在于，客户如果用 Notion，就能在一个地方搞定这三四个用例。尤其是对我们的初创和中型企业客户来说，他们对每个垂直用例的需求没那么复杂，所以能把所有信息放在一个地方，对团队好，其实对 AI 也好。这是个巨大的市场变化，我们直到最近才意识到。而且还能省钱——现在越来越多的人在意打包采购。我们的做法是：没错，我们项目管理排第二，CRM 排第几来着？第四，但我们感兴趣的是提供更多积木，让我们在这些品类的排名继续往上走。这需要时间，但这就是我们的路径。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:56:05):\nYeah. Well, it's working whatever you're doing there. So say someone is trying to build a horizontal tool like yours. There's a lot of founders that are trying to build something that can do a lot of things really well. Do you have any advice for that first use case? Just figuring out something that initially works like you're talking about segmentation, is there something there of like, \"Do this if you want to find any success with a horizontal tool\"?",
+      "zh": "Lenny Rachitsky (00:56:05):\n嗯，不管你们在做什么，反正效果不错。那假设有人想做一个像你们这样的横向工具——有很多创始人都想做那种能把很多事情都做得很好的东西。对于第一个用例，你有什么建议吗？就是先找到一个能跑通的切入点。你刚才讲到分层，这里面有没有什么\"如果你想让横向工具做成，就得这么干\"的经验？"
+    },
+    {
+      "en": "Ivan Zhao (00:56:28):\nFirst, I wouldn't recommend it.",
+      "zh": "Ivan Zhao (00:56:28):\n首先，我不建议这么做。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:56:30):\nBut you wouldn't do it differently?",
+      "zh": "Lenny Rachitsky (00:56:30):\n但你自己不会换个做法？"
+    },
+    {
+      "en": "Ivan Zhao (00:56:32):\nI wouldn't do it differently myself, but I wouldn't recommend it. It's a problem. The problem space too large to have best practice, but I can share something that's relevant for us. Notion, we always want to build a meta tool, a tool to build the lack of our software. We somehow stand up upon document notes as one use case. And that just gave us a large top of the funnel that there's a 1 billion plus people use this use case every day. So that fuels our growth. We call our internal strategy called B2C2B. All those consumers, personal user use Notion for the most simple way you can use a computer or your phone, which is note-taking or document-sharing. And then they realize, \"Oh, Notion can do more of that.\" There's relational database power, you can do tasks, you can manage track other things. Then they bring Notion to work.",
+      "zh": "Ivan Zhao (00:56:32):\n我自己不会换个做法，但我也不推荐别人这么干。这是个难题——问题空间太大，根本谈不上什么最佳实践。不过我可以分享一点跟我们相关的经验。在 Notion，我们一直想做的是一个\"元工具\"（meta tool），一个用来构建其他软件的工具。我们算是误打误撞，把文档和笔记做成了一个用例。而这恰好给了我们一个巨大的漏斗顶端：每天有超过 10 亿人在用这个场景。这就是我们增长的燃料。我们内部把这个策略叫做 B2C2B。所有这些消费者、个人用户，用最简单的方式使用电脑或手机上的 Notion——记笔记、共享文档。然后他们会发现：\"哦，Notion 还能干更多事。\"它有关系型数据库的能力，可以做任务管理，可以追踪各种事情。于是他们把 Notion 带进了工作。"
+    },
+    {
+      "en": "(00:57:24):\nHalf our B2B customers coming from prior personal users, and most of them are using Notion for notes and talk in the first place. So pick. Well, at least we stumble upon a use case, a horizontal use case to give us a large top of funnel that help us grow our more verticalized enterprise use cases, and that's the reason where we ship a calendar product last year because which other category of software has 1 billion plus users? There's document notes, there's calendar, there's email, right? That's why we're also working on the email product right now.",
+      "zh": "(00:57:24):\n我们的 B2B 客户里有一半来自原先的个人用户，而他们最初大多也是拿 Notion 来记笔记、写文档的。所以，至少我们是碰上了这么一个横向用例，给我们带来了巨大的漏斗顶端，帮助我们发展更垂直的企业级用例。这也是我们去年推出日历产品的原因——还有哪些软件品类拥有 10 亿以上的用户？文档笔记、日历、邮件，对吧？所以我们现在也在做邮件产品。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:58:01):\nYeah, man. Watch out, everyone. And then you mentioned AI and it's such a good point that AI is best when it has data. And the fact that you have all of this stuff already in there gives you a lot of really interesting opportunities to leverage AI.",
+      "zh": "Lenny Rachitsky (00:58:01):\n是啊，各位小心了。你刚才提到 AI，这一点说得特别好：AI 在有数据的时候才最能发挥威力。而你们已经把这些东西都装在里面了，这就给了你们很多非常有意思的机会去利用 AI。"
+    },
+    {
+      "en": "Ivan Zhao (00:58:17):\nWe definitely did not expect language model. It's such a gift for everybody building tools, right? Complete change the material you can work with. One realization, it's you have a surface area that people spend daily work with, especially during writing and managing your tasks and project. It's really easy to slice the language model writing AI capability into it. So that's the first part we built. That realization is AI is so good at reasoning and understanding and searching things, and we can do a much better job of finding and searching things if all the information are together. That's what we realized. AI is really good with bundled offerings. AI is really good with horizontal tools. So that's the second phase, we call it. The first product was our AI writer product. Second product is AI Q&A or connectors. Please look at all the information in Notion and give your answer.",
+      "zh": "Ivan Zhao (00:58:17):\n我们完全没预料到语言模型的出现。对所有做工具的人来说，这简直是天上掉下来的礼物，对吧？它彻底改变了你能加工的材料。第一个体会是：如果你有一个人们每天工作都要用的界面，尤其是写作、管理任务和项目的界面，那就很容易把语言模型的写作能力、AI 能力切进去。这是我们做的第一部分。第二个体会是：AI 特别擅长推理、理解和检索，而如果所有信息都放在一起，我们在查找和搜索上就能做得好得多。我们由此意识到，AI 特别适合打包式的产品组合，特别适合横向工具。这就是我们说的第二阶段。第一个产品是 AI 写作产品，第二个产品是 AI 问答，或者说连接器——请查阅 Notion 里的所有信息，然后给出答案。"
+    },
+    {
+      "en": "(00:59:18):\nAnd then we also need to work with the external connector because there's things that are living in Jira, living in Zendesk that other customers still rely on. So we need to build AI connectors. But more and more information coming back to the Notion core. I would say the third one, which is even more fascinating, it's for the longest time and it's still is one of the biggest weaknesses of building for Legos, it's hard to piece together. It's not everybody can put together a Lego set from scratch. There's always the builders and user with the Legos. But guess who is really good at piecing things together, assemble things? Especially things like since Sona 3.5. AI is so bad at writing code. Coding is just assembling things together. So now we're looking at holy shit, we spent the last five, six year building all those Lego blocks for knowledge work. If we're just putting AI coding agent on top of it, you can create any kind of knowledge, customer software, customer agent for whatever your vertical use cases you need. So that's the most fascinating approach for me, and we did not expect this at all.",
+      "zh": "(00:59:18):\n接着我们还得做外部连接器，因为有些东西存在 Jira 里、存在 Zendesk 里，客户仍然依赖它们。所以我们需要做 AI 连接器。但越来越多的信息正在回流到 Notion 这个核心。我会说第三件事更有意思。长期以来，直到现在，\"用乐高积木来搭建\"最大的短板之一就是：拼装很难。不是每个人都能从零开始拼出一套乐高。乐高的搭建者和使用者总是两拨人。但你猜谁特别擅长把东西拼起来、组装起来？尤其是像 Sonnet 3.5 这样的模型之后。AI 写代码可太厉害了。而编程本质上就是把东西组装到一起。所以我们现在的反应是：天哪，过去五六年我们一直在为知识工作打造这些乐高积木块。如果我们在上面加一层 AI 编程 Agent，你就能造出任何你想要的知识工作软件、定制软件、定制 Agent，服务于你需要的任何垂直用例。对我来说这是最让人兴奋的路径，而我们事先完全没想到。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:00:33):\nThank you, AI. Is there anything else along the lines of building horizontal products and bundling that you think is interesting to share or important? Otherwise, I have one last question I want to ask you.",
+      "zh": "Lenny Rachitsky (01:00:33):\n感谢 AI。关于做横向产品和打包这件事，你还有什么觉得有意思或者重要、想分享的吗？如果没有的话，我还有最后一个问题想问你。"
+    },
+    {
+      "en": "Ivan Zhao (01:00:43):\nI think market is like waves. There's... Who said this? There's two-way to build business, bundling and bundling, right? There's too much of a zig and the zag. Actually, my favorite version of this is there's a classic Chinese literature called Romance of Three Kingdoms. It's great novel. It talked about the three kingdom era of China and the opening sentence of this novel, it's, \"Empires long united must divide, long divided must unite.\" That has always been bundling, unbundling. It's one of my favorite book to read when I was a kid, but business works same way. When there's too much, you can see this.",
+      "zh": "Ivan Zhao (01:00:43):\n我觉得市场就像波浪。有……这话是谁说的来着？做生意有两种方式：打包和拆包，对吧？总是一会儿向左偏，一会儿向右偏。其实我最喜欢的版本来自中国的一部古典文学《三国演义》。那是本很棒的小说，讲的是中国的三国时代。它的开篇第一句是：\"话说天下大势，分久必合，合久必分。\"这不就是打包与拆包嘛。这是我小时候最爱读的书之一，而商业的运行方式也是一样的。当某一头过头了，你就能看到这个转向。"
+    },
+    {
+      "en": "(01:01:29):\nIt's like before computers, everything works on paper. Our knowledge work are done through papers is fully democratized medium. Then PC happens during the '80s. The first era is a piece there actually are so many applications. There's early database software, dBASE, it's quite famous. It started dBASE 2 because it gives them credibility. Oh, they have been stick around for some time. So that's the first unbundling phase of software computing. Then Microsoft bundled everything back into one suite in the '90s. Then the SaaS unbundled it. Now, we're at the tail end of SaaS. There's so many verticalized SaaS average company to use almost a hundred tools. It's madness. So there's more the market shifting towards more a bundling approach. And with AI and with the macro, so there's more value to be created through bundling, at least for now. The market could shift again. So understand this trend, I think, helpful to see should you build a vertical solution or should you build horizontal solution because it does different things.",
+      "zh": "(01:01:29):\n比如在计算机出现之前，一切都靠纸。我们的知识工作是通过纸完成的，那是一种彻底大众化的媒介。然后 80 年代 PC 出现了。第一个阶段其实是拆包，涌现出了大量应用。有个早期的数据库软件叫 dBASE，相当有名。它是从 dBASE II 开始的，因为这样显得可信——哦，他们已经存在一段时间了。那就是软件和计算的第一个拆包阶段。到了 90 年代，微软把所有东西重新打包成一个套件。然后 SaaS 又把它拆开了。现在我们处在 SaaS 的尾声，垂直化的 SaaS 太多了，一家普通公司要用将近一百个工具。这太疯狂了。所以市场正在往打包的方向转。加上 AI，加上宏观环境，通过打包能创造的价值更多，至少目前是这样。市场以后还可能再转向。理解这个趋势，我觉得有助于判断你该做垂直方案还是横向方案，因为两者做的事不一样。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:02:40):\nI love that story. Okay, so last question. Something that one of your early investors, Finn Barnes, suggested to ask you. I'm curious where this goes. There's this, and you've touched on this a number of times, just the way you think about Notion, it's almost like a philosophy of how to work and be versus just a productivity tool. And so I'm just curious how you think about the relationship between tools and human potential and humans and how we live in the world.",
+      "zh": "Lenny Rachitsky (01:02:40):\n我很喜欢这个故事。好，最后一个问题。这是你的一位早期投资人 Finn Barnes 建议我问你的。我很好奇这会聊到哪儿去。你已经好几次触及这一点了：你思考 Notion 的方式，几乎更像是一套关于如何工作、如何存在的哲学，而不只是一个生产力工具。所以我很好奇，你怎么看工具与人的潜能之间的关系，以及人、和我们在这个世界上的生活方式之间的关系。"
+    },
+    {
+      "en": "Ivan Zhao (01:03:08):\nThe tools are extensions of us. That's why our office room named as timeless tools. They extend us a little bit. And once they extend us, once we shape them, once we bring them to world, they can come back to shape us.",
+      "zh": "Ivan Zhao (01:03:08):\n工具是我们的延伸。这也是为什么我们的会议室都以那些历久弥新的工具命名。它们把我们延伸了一点点。而一旦它们延伸了我们，一旦我们塑造了它们、把它们带到这个世界上，它们就会反过来塑造我们。"
+    },
+    {
+      "en": "(01:03:29):\nOne of my favorite quotes like the Marshall MacLean quotes, \"We shape our tools. Then after, our tools shape us.\" I think that's probably too philosophical for building product or business, but there is a sense thinking what are you bringing to the world that will come back to bite you or shape you? And are you extending the part, the so-called good part of human nature, or are you extending the part that might be more zero-sum, might be more negative, right?",
+      "zh": "(01:03:29):\n我最喜欢的一句话之一是麦克卢汉（Marshall McLuhan）说的：\"我们塑造工具，此后工具塑造我们。\"我觉得这对做产品或做生意来说可能太哲学了，但确实值得想一想：你带到这个世界上的东西，会怎样反过来咬你一口、或者塑造你？你延伸的是人性中所谓好的那一部分，还是那些更零和、更负面的部分？"
+    },
+    {
+      "en": "(01:04:05):\nFor me, what is Legos? Lego is creativity. Lego is beauty. Software to me feels like lacking both. It's definitely lacking a lot of creativity. It's so rigid. So I believe both are human nature that worth amplifying. You can build another business that amplifies a different part of human nature. There was Sequoia famously invests in seven sins or seven human natures of human because they're so powerful if you just latch onto them, you can create a business, you can create a product. But at least I prefer to amplify creativity and beauty in the domain of software. To me, that's aligned with my values and I think can at least shape the market, shape our user of our product towards the better part of themself.",
+      "zh": "(01:04:05):\n对我来说，乐高是什么？乐高是创造力，乐高是美。而软件在我看来这两样都缺。它显然极度缺乏创造力，太僵硬了。所以我相信这两者都是值得放大的人性。你当然也可以做另一门生意，去放大人性中别的部分。红杉有个著名的说法，说他们投的是\"七宗罪\"，或者说人性的七个面向，因为只要你抓住它们，就能做成一门生意、做出一个产品，它们的力量太强大了。但至少我更愿意在软件这个领域放大创造力和美。对我而言，这与我的价值观一致，而且我认为它至少能塑造市场、塑造我们产品的用户，让他们朝向自己更好的那一面。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:04:58):\nIt must feel so good to have a product that is so aligned with the way you want to see the world and actually working and growing at this rate and scaling and becoming this, I don't know, part of the ether of the world.",
+      "zh": "Lenny Rachitsky (01:04:58):\n有一款产品与你希望看到的世界如此契合，而且它真的跑起来了，以这样的速度增长、扩张，变成了某种……我不知道该怎么说，像是弥漫在世界空气里的一部分。这种感觉一定特别好吧。"
+    },
+    {
+      "en": "Ivan Zhao (01:05:11):\nIt feels good. Yeah, it feels good that some of the most heartwarming thing is still it never gets old when you walk by coffee shop and see people using Notion. Oh, it feels good. And it feels good that we see people in our community can create a living selling Notion template, Notion apps, that they're not a software engineer. And going back to the original mission of when people create software, I think that's one of the most fulfilling thing, at least as a maker of tools can experience.",
+      "zh": "Ivan Zhao (01:05:11):\n感觉很好。是的，感觉很好。最暖心的事情之一是：走过一家咖啡馆，看到有人在用 Notion——这种感觉永远不会腻。哦，真好。同样让我开心的是，看到社区里有人靠卖 Notion 模板、Notion 应用谋生，而他们并不是软件工程师。回到最初那个使命——让人人都能创造软件——我觉得这至少是作为一个工具制造者所能体验到的、最有成就感的事情之一。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:05:39):\nThat last point, I think people don't realize, so people are making millions of dollars selling Notion templates on the internet like at Etsy and other places.",
+      "zh": "Lenny Rachitsky (01:05:39):\n最后这一点，我觉得很多人还没意识到——有人靠在网上卖 Notion 模板赚到了几百万美元，比如在 Etsy 之类的平台上。"
+    },
+    {
+      "en": "Ivan Zhao (01:05:48):\nConsulting templates, yeah, and they're not programmers. I think I would say that's the heart of that because their domain expertise, they're YouTubers or creators. They have lifestyle brand. They know certain things but they're not makers of software. Then they can use Notion, package their workflows and expertise into Notion and templates and make limit with it. It's awesome, all that.",
+      "zh": "Ivan Zhao (01:05:48):\n咨询、模板，对，而且他们并不是程序员。我觉得这才是最动人的地方：他们的专长在别的领域，他们是 YouTuber、是创作者，有自己的生活方式品牌。他们懂某些东西，但他们不是软件的制造者。有了 Notion，他们就能把自己的工作流和专业知识打包成 Notion 页面和模板，靠这个谋生。这一切都很棒。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:06:13):\nYeah, millions of dollars is it's crazy. Ivan, before we get to an abridged lightning round, I'm curious if there's anything else that you wanted to touch on think might be useful for folks to hear before we get to a very exciting lightning round.",
+      "zh": "Lenny Rachitsky (01:06:13):\n是啊，几百万美元，太疯狂了。Ivan，在进入精简版快问快答之前，我很好奇，还有没有什么你想聊的、觉得大家听了会有用的内容？然后我们就进入非常令人期待的快问快答环节。"
+    },
+    {
+      "en": "Ivan Zhao (01:06:27):\nI think people in tech, I wish more people look beyond tech to steal good ideas. It's like Tech Hacker News Twitter are so focused on the now and what's in front of it, what happened six months ago, versus humanity. If you just read books in other industry, you can look sideways. If you go back to history, there's a massive amount of patterns and shapes and trade-offs you can steal from and you can make what's in front of you much more interesting. You could give you... People figure out clever patterns in whatever domain in the past. You can just take in front of you. And I wish more people do that. I think it would be a very interesting way for product makers, business maker to solve the problem in front of them by stealing outside of from the domain of tech and business. So at least it's very inspiring, very useful for me personally.",
+      "zh": "Ivan Zhao (01:06:27):\n我希望科技圈里能有更多人把目光投向科技之外，去\"偷\"好点子。科技圈、Hacker News、Twitter 都太关注当下、关注眼前的事、关注六个月前发生了什么，而不是放在人类整体的尺度上看。你只要读读其他行业的书，就能横向借鉴；你要是回溯历史，那里有大量的模式、形态和取舍可供你偷师，能让你眼前的东西变得有意思得多。过去的人在各个领域里琢磨出的巧妙模式，你直接拿来用在眼前就好。我真希望更多人这么做。我觉得对产品创造者、生意创造者来说，这是一种非常有意思的解题方式：从科技和商业之外的领域偷点子来解决眼前的问题。至少对我个人而言，这非常启发人，也非常有用。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:07:26):\nIt makes me think of the quote, \"Good artist copy. Great artists steal.\"",
+      "zh": "Lenny Rachitsky (01:07:26):\n这让我想起那句话：\"优秀的艺术家模仿，伟大的艺术家偷窃。\""
+    },
+    {
+      "en": "Ivan Zhao (01:07:30):\nGreat artists steal, yeah. Well, Steve Jobs stole that from Picasso or something who stole from former artist probably.",
+      "zh": "Ivan Zhao (01:07:30):\n伟大的艺术家偷窃，对。不过 Steve Jobs 这句话也是从毕加索那儿偷来的吧，而毕加索大概又是从更早的艺术家那里偷来的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:07:37):\nWell, this is actually an amazing segue to our very abridged lightning round. And the first question is... And by the way, welcome to the lightning round.",
+      "zh": "Lenny Rachitsky (01:07:37):\n这其实是个绝妙的过渡，正好接上我们极度精简版的快问快答。第一个问题是……顺便说一句，欢迎来到快问快答环节。"
+    },
+    {
+      "en": "Ivan Zhao (01:07:43):\nOh, okay.",
+      "zh": "Ivan Zhao (01:07:43):\n哦，好的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:07:45):\nThe first question is just what are a couple of books that you find yourself recommending most to other people? Could be along the lines of what you just described or could just be generally.",
+      "zh": "Lenny Rachitsky (01:07:45):\n第一个问题很简单：有哪几本书是你最常推荐给别人的？可以跟你刚才说的那些相关，也可以是泛泛的推荐。"
+    },
+    {
+      "en": "Ivan Zhao (01:07:53):\nI think the domain that are interesting the most is the complex system domain. You can look up the term. I think more and more people talk about this, but thinking a system, complex system when all the different things merge together, it creates emergent properties. Talking about ants, talk about beads, talk about life itself. It's just so fascinating how do with few primitives, few Lego bricks, you can create a thing called life. That thing just, it's sugar for me. So I love reading in that domain. And this is really helpful for create product, at least a horizontal product because you're trying to channel the energy, smaller parts to create something that the sum is much larger than its parts.",
+      "zh": "Ivan Zhao (01:07:53):\n我觉得最有意思的领域是复杂系统。你可以去搜这个词。谈这个的人越来越多——用系统的方式思考，复杂系统里各种不同的东西汇聚在一起，会涌现出新的属性。讲蚂蚁的、讲蜜蜂的、讲生命本身的。 few 个基本单元、几块乐高积木，就能造出\"生命\"这样的东西，这实在太迷人了。对我来说这就是精神食糖。所以我特别爱读这个领域的书。这对做产品也很有帮助，至少做横向产品是这样，因为你要做的是引导那些小部件的能量，让整体远大于部分之和。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:08:43):\nIs there a specific book that comes to mind or is it just generally that's a cool area?",
+      "zh": "Lenny Rachitsky (01:08:43):\n有没有具体某本书浮现在你脑海里？还是说你只是觉得这是个很酷的领域？"
+    },
+    {
+      "en": "Ivan Zhao (01:08:48):\nThat's a cool area to your attention to.",
+      "zh": "Ivan Zhao (01:08:48):\n这是个值得你关注的酷领域。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:08:50):\nNext question. Do you have a favorite recent movie or TV show you've really enjoyed?",
+      "zh": "Lenny Rachitsky (01:08:50):\n下一个问题。最近有没有你特别喜欢的电影或电视剧？"
+    },
+    {
+      "en": "Ivan Zhao (01:08:55):\nI like to watch old documentaries. Maybe this is another area or category too. There's quite a few on YouTube. People make really good documentary in the '80s, in the '70s. That's like all the old BBC ones, they're just excellent and they have a strong opinion in them. It's no longer just general education thing. They have a direction. They have a taste. Go look it up. Oh, yeah. One is a really good one to get started called Connections. I think it's called but the gentleman's name is Burke. It's about how different things from different domains inspire other domains, and usually he used 30 minutes or 60 minutes to chain together a bunch of connection of stories. It's really good for technologists to watch. Highly recommend.",
+      "zh": "Ivan Zhao (01:08:55):\n我喜欢看老纪录片。也许这也算另一个门类吧。YouTube 上有不少。七八十年代人们拍过非常好的纪录片，比如 BBC 那些老片子，真的很出色，而且里面有鲜明的观点。它不再是那种泛泛的科普，它有立场，有品味。你可以去找找看。哦对，有一部很适合入门，叫《Connections》（《联系》），我记得是这个名字，主持的那位先生姓 Burke。它讲的是不同领域的东西如何启发别的领域，他通常用三十分钟或六十分钟，把一连串有关联的故事串起来。非常适合技术人看，强烈推荐。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:09:49):\nI feel a very consistent pattern throughout all of these answers and your entire conversation of just emerging properties, connections, Legos, building abstractions.",
+      "zh": "Lenny Rachitsky (01:09:49):\n我感觉你所有的回答，乃至我们整场对话，都有一条非常一致的线索：涌现属性、连接、乐高、搭建抽象层。"
+    },
+    {
+      "en": "Ivan Zhao (01:10:00):\nYeah, I think I did Enneagram. My Enneagram, it's 7 and 7. 7 is, it is actually perfect with what we just talking about. 7 is creative, finding connection, see the forest and tree. 8 is they call Challenger. It's like competitive AR optimizing. So true energy accessing me.",
+      "zh": "Ivan Zhao (01:10:00):\n是啊，我做过九型人格测试，我是 7 号和 7 号。7 号其实跟我们刚聊的完全吻合：有创造力、善于发现联系、既见森林也见树木。8 号被称为\"挑战者\"，好胜、追求最优。真是把我的能量说透了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:10:23):\nOh, wow. It's all makes sense. I got to take this Enneagram. This comes up a bunch on this podcast.",
+      "zh": "Lenny Rachitsky (01:10:23):\n哇，全都对上了。我也得去做做这个九型人格测试。这个播客里已经提到过好多次了。"
+    },
+    {
+      "en": "Ivan Zhao (01:10:27):\nRight, yeah.",
+      "zh": "Ivan Zhao (01:10:27):\n对，是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:10:29):\nFinal question. Do you have a life motto that you often think back to, that you often repeat in your head of just like when times are hard or just to keep going with something you're working on that you find useful?",
+      "zh": "Lenny Rachitsky (01:10:29):\n最后一个问题。你有没有一句人生格言，是你常常回想、常常在心里默念的？比如遇到困难的时候，或者想让自己在手上的事情上坚持下去的时候，觉得很有用的那种。"
+    },
+    {
+      "en": "Ivan Zhao (01:10:41):\nI like to think things as a craft. You just make it better. Make for yourself. If it's unique enough for yourself and useful for others, things will follow.",
+      "zh": "Ivan Zhao (01:10:41):\n我喜欢把事情当作一门手艺来看。你只管把它做得更好。为自己而做。如果它对你自己足够独特，同时对别人也有用，其他的东西自然会随之而来。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:10:51):\nIvan, thank you so much for being here. Two final questions, working folks find you online if they want to follow-up on anything, and then how can listeners be useful to you?",
+      "zh": "Lenny Rachitsky (01:10:51):\nIvan，非常感谢你来参加节目。最后两个问题：如果大家想跟进你说的这些内容，可以在网上哪里找到你？以及，听众能怎么帮到你？"
+    },
+    {
+      "en": "Ivan Zhao (01:11:00):\nProbably find on me on Twitter, Ivan Z-H-A-O. It's helpful give us feedback about Notion, about our product. That's the best help.",
+      "zh": "Ivan Zhao (01:11:00):\n大概在 Twitter 上找我吧，Ivan Z-H-A-O。给我们关于 Notion、关于我们产品的反馈，就是最大的帮助。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:11:12):\nWhat's the best way to do that? Is it like DM, Ivan, or is it-",
+      "zh": "Lenny Rachitsky (01:11:12):\n最好的方式是什么？是私信你，还是——"
+    },
+    {
+      "en": "Ivan Zhao (01:11:14):\nYeah, just DM me.",
+      "zh": "Ivan Zhao (01:11:14):\n对，直接私信我就行。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:11:15):\nOkay.",
+      "zh": "Lenny Rachitsky (01:11:15):\n好的。"
+    },
+    {
+      "en": "Ivan Zhao (01:11:15):\nDM me. Yeah, that's probably the best way.",
+      "zh": "Ivan Zhao (01:11:15):\n私信我。对，那大概是最好的方式。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:11:19):\nOkay. Oh boy, here you go. And then you guys are hiring. Anything specific you're looking for? Anything people should know if they're like, \"Oh shit, I want to go work here\"?",
+      "zh": "Lenny Rachitsky (01:11:19):\n好。哎呀，这就来了。另外你们在招人，有什么具体想找的人吗？如果有人心想\"我去，我想去这儿工作\"，有什么是他们该知道的？"
+    },
+    {
+      "en": "Ivan Zhao (01:11:29):\nWe're trying to hire misfits. So if you think you're a misfit, if you're exceptional at many things especially, you want to build Lego for software, you want to take interesting spin on AI with Lego for software, then DM me.",
+      "zh": "Ivan Zhao (01:11:29):\n我们想招的是\"异类\"。如果你觉得自己是个异类，如果你在很多事情上都格外出色，尤其是你想为软件造乐高积木，想用软件的乐高积木给 AI 带来有意思的新玩法，那就私信我。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:11:45):\nAmazing. Ivan, thank you so much for being here.",
+      "zh": "Lenny Rachitsky (01:11:45):\n太棒了。Ivan，非常感谢你的到来。"
+    },
+    {
+      "en": "Ivan Zhao (01:11:47):\nThank you for having me.",
+      "zh": "Ivan Zhao (01:11:47):\n谢谢你邀请我。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:11:49):\nBye, everyone.",
+      "zh": "Lenny Rachitsky (01:11:49):\n各位再见。"
+    },
+    {
+      "en": "Ivan Zhao (01:11:50):\nBye.",
+      "zh": "Ivan Zhao (01:11:50):\n再见。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:11:53):\nThank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com. See you in the next episode.",
+      "zh": "Lenny Rachitsky (01:11:53):\n非常感谢你的收听。如果你觉得这期内容有价值，可以在 Apple Podcasts、Spotify 或你常用的播客应用上订阅本节目。也请考虑给我们打分或留下评论，这真的能帮助更多听众发现这个播客。你可以在 lennyspodcast.com 找到所有往期节目，或了解更多关于本节目的信息。下期再见。"
+    }
+  ]
+}

@@ -1,0 +1,706 @@
+{
+  "id": "lenny-teresa-torres",
+  "title": "Teresa Torres: Continuous discovery habits & interviewing users right",
+  "author": "Teresa Torres × Lenny Rachitsky",
+  "org": "《持续发现》作者",
+  "category": "Figma & 产品设计",
+  "type": "podcast",
+  "url": "https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/teresa-torres/transcript.md",
+  "wordCount": 9489,
+  "zhCharCount": 19022,
+  "audioFile": "/data/audio/lenny-teresa-torres.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:33:43.576Z",
+  "summaryData": {
+    "title_zh": "Teresa Torres：持续发现的习惯，以及如何真正问对用户",
+    "one_liner": "好产品不是被指派的功能清单，而是每周与用户对话、拆解机会、小步验证假设的持续习惯。",
+    "summary": "《持续发现习惯》作者 Teresa Torres 做客 Lenny 的播客。她已通过 Product Talk Academy 影响约 1.1 万名学员、累计触及上万名产品经理，这本书也是 Lenny 社群中被推荐次数最多的作品。访谈聚焦两件事：机会解决方案树（Opportunity Solution Tree）与可持续的用户访谈体系。Torres 指出，行业正从「交付产出」转向「驱动结果」，但多数团队并不知道如何从一个 outcome 出发决定该做什么——这是一个开放、混乱的难题，需要脚手架。机会解决方案树以结果为根、以体验地图组织机会空间、再向下拆解为可解决的细小机会与假设测试；她坦言 98% 的人写下的「机会」其实是解决方案，问题空间与方案空间的混淆是产品工作的核心病灶。她还回应了大公司常见的质疑：一次访谈能否支撑决策？她的反问是——你上周的决策又用了多少数据？关键不在样本量，而在于我们做的是改变行为、拥有快速反馈闭环的生意。对从业者而言，真正的门槛不是框架，而是把每周访谈与一周十余次的小假设测试变成团队习惯。",
+    "key_points": [
+      "机会解决方案树看似简单却极难落地：以 outcome 为根，用体验地图（如流媒体的「触发—选片—评估—观看—观后」）组织机会空间，顶层保持 3~7 个分支以符合认知负荷；越往下机会越小，才可能形成持续交付的节奏。",
+      "Torres 直言 98% 的人写出的「机会」其实是解决方案。她以 Netflix 为例说明：无论 Netflix 还是 Hulu，人类的核心需求与痛点高度相似，差别只在于选择攻哪个机会、如何解决——好产品的功夫在于忍住不跳到方案。",
+      "面对「一次访谈怎能做决策」的质疑，她反问：你上周做的决策谈了几个客户、用了什么数据？商业世界里几乎人人都在零数据下决策，1 总比 0 好；产品做的是改变行为而非追求新知识，靠小而快的实验与后续放大反馈来纠偏。",
+      "她把发现工作简化为两类活动：定性访谈（探索机会空间，观察其实更好但难以每周持续）与假设测试（评估方案）。困在项目式研究的团队几周才测一个想法，而改变习惯的团队一周能跑 6~12 个假设测试、同时推进三个想法并在周末横向比较。"
+    ],
+    "quotes": [
+      "商业世界里的每个人都在零数据的情况下做决策。所以我选 1，因为 1 比 0 好。这答案有点耍嘴皮子，但它是真的。",
+      "我可以告诉你机会就是未被满足的需求、痛点和渴望，这很好。但我也可以告诉你，98% 写下机会的人，写的其实是解决方案。"
+    ],
+    "tags": [
+      "产品发现",
+      "用户访谈",
+      "机会解决方案树",
+      "产品管理",
+      "假设测试"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# Build better products with continuous product discovery | Teresa Torres",
+      "zh": "# 用持续产品探索打造更好的产品 | Teresa Torres"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 访谈逐字稿"
+    },
+    {
+      "en": "Lenny (00:02):\nTeresa Torres is a speaker, a teacher, a consultant, a product coach, and also the author of Continuous Discovery Habits, which is the number one most recommended book in my newsletter Slack community.",
+      "zh": "Lenny (00:02):\nTeresa Torres 是演讲者、讲师、顾问、产品教练，也是《Continuous Discovery Habits》（持续探索习惯）一书的作者。这本书是我 newsletter 的 Slack 社群里被推荐次数最多的第一名。"
+    },
+    {
+      "en": "(00:13):\nI'm also pretty sure Teresa is in the top five people in the world when it comes to the number of product managers that she's worked with, taught, and impacted. In our chat, we get deep into two topics: the opportunity solution tree framework, which is a really simple but incredibly powerful framework once it, and, two, we go deep into how to create a system within your team where you're talking to customers regularly.",
+      "zh": "(00:13):\n我还挺确信，如果按合作过、教过、影响过的产品经理数量来排，Teresa 应该能进全球前五。这次聊天我们深入了两个话题：一是机会解决方案树（opportunity solution tree）框架，它看起来极其简单，但一旦上手就会发现威力惊人；二是如何在团队内部建立一套机制，让你能定期和客户对话。"
+    },
+    {
+      "en": "(00:34):\nWe talk about ways to make a case for spending more time talking to customers and doing news research, the most common mistakes people make with interviewing and generally how to interview customers better, how to automate this process so that you don't spend a bunch of time, and so many other ways to bring you and your organization closer to your customers. Teresa's amazing, and I can't wait for you to learn from her.",
+      "zh": "(00:34):\n我们聊了怎么说服别人相信\"多花时间跟客户交流、做用户研究\"是值得的，聊了大家做访谈时最常犯的错误、以及总体上怎样把客户访谈做得更好，还聊了怎么把这个流程自动化，免得你花掉一大堆时间——以及其他各种让你和你的组织更贴近客户的方法。Teresa 太厉害了，我迫不及待想让你从她身上学到东西。"
+    },
+    {
+      "en": "(00:55):\nThis episode is brought to you by Persona. Persona helps founders, product managers, and engineers easily solve any identity-related problem, including handling KYC, AML, and basically all manner of identity fraud. You can integrate Persona in an afternoon and personalize your flows using their SDK to meet your users on any device.",
+      "zh": "(00:55):\n本期节目由 Persona 赞助。Persona 帮助创始人、产品经理和工程师轻松解决任何与身份相关的问题，包括处理 KYC、AML，基本上涵盖各类身份欺诈。你一个下午就能接入 Persona，并用他们的 SDK 定制自己的流程，在任何设备上触达用户。"
+    },
+    {
+      "en": "(01:16):\nPersona's identity building blocks allow you to manage your entire end-to-end onboarding flow, verifying that each new user and their data are legitimate. Persona is trusted by both startups and the world's largest companies, including Square, BlockFi, Gusto, and Udemy.",
+      "zh": "(01:16):\nPersona 的身份验证组件让你能管理整个端到端的注册引导流程，核实每一位新用户及其数据是否真实合法。初创公司和全球最大的企业都信任 Persona，包括 Square、BlockFi、Gusto 和 Udemy。"
+    },
+    {
+      "en": "(01:32):\nFor a limited time, persona is offering listeners of this podcast a free end-to-end KYC and AML solution where you can collect users' government ID and/or they're selfie and automatically verify that those two pieces of data are legitimate. You can also enrich that information to automatically see if the person exists on various watch lists. Just go to withpersona.com/lenny to get started.",
+      "zh": "(01:32):\n限时优惠：Persona 为本播客的听众提供一套免费的端到端 KYC 与 AML 方案，你可以采集用户的政府签发身份证件和/或自拍，并自动核验这两项数据是否真实。你还可以对这些信息做增强补全，自动查看此人是否出现在各类监控名单上。访问 withpersona.com/lenny 即可开始。"
+    },
+    {
+      "en": "(01:59):\nSo many product managers are basically treated like project managers. You get hired thinking that you'll be deep in product strategy and vision and getting to know your customers, only to wind up organizing other people's work and refining backlogs and optimizing tiny, tiny features. If this sounds familiar, you need Dovetail, because Dovetail gets that the true heart of product management is understanding what customers want, why they want it, and how to give it to them.",
+      "zh": "(01:59):\n太多产品经理实际上被当成项目经理在用。你入职时以为自己要深耕产品战略与愿景、去了解客户，结果却在给别人安排工作、梳理需求池、优化那些小得不能再小的功能。如果这听着耳熟，你需要 Dovetail——因为 Dovetail 明白，产品管理的真正核心是搞清楚客户想要什么、为什么想要，以及怎么给他们。"
+    },
+    {
+      "en": "(02:25):\nThat's why Dovetail built a suite of user research products that help you get to the core of what your customers really want and why they want it. Dovetail offers a suite of powerful analysis tools to help you identify themes, patterns, and insights in your customer interviews, allowing you to make better data-informed decisions about what solutions you should build next.",
+      "zh": "(02:25):\n正因如此，Dovetail 打造了一整套用户研究产品，帮你触及客户真正想要什么、以及为什么想要的核心。Dovetail 提供一系列强大的分析工具，帮你从客户访谈中识别主题、模式和洞察，让你在\"接下来该做什么解决方案\"这件事上做出更有数据支撑的决策。"
+    },
+    {
+      "en": "(02:45):\nOrganizations all over the world like Atlassian, Canva, Datadog, GitLab, Sketch, Nielsen Norman Group, and Deloitte use Dovetail to get a better understanding of their customers and build better products. Try Dovetail's products free for as long as you need. You can sign up right now and dive right in at dovetailapp.com/lenny.",
+      "zh": "(02:45):\n全球各地的组织，比如 Atlassian、Canva、Datadog、GitLab、Sketch、Nielsen Norman Group 和 Deloitte，都在用 Dovetail 更深入地理解客户、打造更好的产品。Dovetail 的产品可以免费试用，想用多久就用多久。现在就可以注册，直接上手：dovetailapp.com/lenny。"
+    },
+    {
+      "en": "(03:11):\nTeresa, thank you so much for being here. I don't know if this, but your book is consistently the number one most recommended book in my Slack community. Also, I've personally learned so much from you from your writing and just your tweets and all the ways that you share your lessons. And so, I'm really excited to delve into continuous discovery and all the things that you teach. And so, again, thank you for being here and welcome.",
+      "zh": "(03:11):\nTeresa，非常感谢你来。不知道你有没有听说，你的书一直是我 Slack 社群里被推荐次数最多的第一名。而且我个人从你身上学到了特别多——你的文章、你的推文，还有你分享经验的各种方式。所以我真的很期待深入聊聊持续探索，以及你教的所有这些东西。再次感谢你的到来，欢迎。"
+    },
+    {
+      "en": "Teresa Torres (03:36):\nThanks, Lenny. I'm excited to be here.",
+      "zh": "Teresa Torres (03:36):\n谢谢你，Lenny。我很高兴能来。"
+    },
+    {
+      "en": "Lenny (03:38):\nHow many PMs would you say that you've worked with through your consulting and through your courses? Just to give us a ballpark.",
+      "zh": "Lenny (03:38):\n通过咨询和课程，你大概接触过多少产品经理？给个大致数字就行。"
+    },
+    {
+      "en": "Teresa Torres (03:45):\nThat's a good question. I know through Product Talk Academy, we're just at about 11,000 students. I'm not very good at updating the number on our homepage. I think it still says something like 8,500. But officially I think we're just about to cross the 11,000 mark, which is a little bit mind-blowing to me and a ton of fun. Then on the coaching side, it's in the hundreds, not in the thousands, obviously because coaching is a little bit of a different beast. So, yeah, I'd probably say maybe 12,000.",
+      "zh": "Teresa Torres (03:45):\n好问题。我知道 Product Talk Academy 那边，学员数刚到大约 11,000 人。我不太擅长更新官网首页上的数字，我记得上面还写着 8,500 左右。但正式统计的话，我觉得我们马上就要突破 11,000 大关了，这对我来说有点难以置信，也特别有意思。至于教练辅导这块，是几百人的量级，不是几千，毕竟一对一辅导完全是另一回事。所以，嗯，我大概会说 12,000 吧。"
+    },
+    {
+      "en": "Lenny (04:13):\nThat's incredible. Would you say that that maybe puts you in the top five PM teacher/influencer types that have worked with maybe the most PMs, just roughly? Just to give people a little context.",
+      "zh": "Lenny (04:13):\n太惊人了。粗略地说，这是不是能让你排进\"接触过最多产品经理\"的前五名 PM 导师/影响力人物？就是想给大家一点参照。"
+    },
+    {
+      "en": "Teresa Torres (04:24):\nI don't even know how to evaluate that. I still think about some of the really early people that had an influence on me and to see that some of them now recommend my book, it's just mind-boggling. It's pretty cool.",
+      "zh": "Teresa Torres (04:24):\n我都不知道该怎么评估这个。我至今还会想起早年对我影响很深的那些人，看到他们中有些人现在会推荐我的书，简直不可思议。真的挺酷的。"
+    },
+    {
+      "en": "Lenny (04:37):\nYeah, I feel the same way sometimes with my newsletter. I'm like, oh, hey, this person that I always looked up to as a legend is now sharing my stuff. It's crazy.",
+      "zh": "Lenny (04:37):\n是啊，我有时候对自己的 newsletter 也有同样的感觉。我会想，哇，这位我一直当作传奇来仰视的人，现在居然在转发我的东西。太不真实了。"
+    },
+    {
+      "en": "Teresa Torres (04:44):\nYeah.",
+      "zh": "Teresa Torres (04:44):\n是的。"
+    },
+    {
+      "en": "Lenny (04:44):\nBefore we get into the meat of the chat, just real quick, to plug your site and where to discover all the things that you do, what's the site people can check out while we chat?",
+      "zh": "Lenny (04:44):\n在进入正题之前，先快速给你的网站做个宣传——大家想了解你做的所有事情，可以去哪个网站？边聊边看。"
+    },
+    {
+      "en": "Teresa Torres (04:52):\nYeah. So my site is producttalk.org. Then there's a few things like my blog at producttalk.org/blog. We put out two articles a month. Then we have a whole bunch of courses related to discovery at learn.producttalk.org.",
+      "zh": "Teresa Torres (04:52):\n好。我的网站是 producttalk.org。然后还有几个地方，比如我的博客 producttalk.org/blog，我们每月发两篇文章。另外我们还有一大堆和探索相关的课程，在 learn.producttalk.org。"
+    },
+    {
+      "en": "Lenny (05:05):\nAwesome. We'll chat a bit more about that at the end. So in our chat, I was hoping we'd cover two main topics, things that I've maybe learned most from you over the years. One is the opportunity solution tree framework. Then two is just the general idea of continuous discovery and all the ways to approach that. Does that sound good?",
+      "zh": "Lenny (05:05):\n太好了。结尾我们再聊聊这些。这次对话我希望覆盖两个主要话题，也是这些年我从你身上学到最多的东西。一个是机会解决方案树框架，另一个就是持续探索这个总体理念，以及实现它的各种方法。这样安排可以吗？"
+    },
+    {
+      "en": "Teresa Torres (05:24):\nYeah, that sounds great.",
+      "zh": "Teresa Torres (05:24):\n可以，听起来很棒。"
+    },
+    {
+      "en": "Lenny (05:25):\nOkay. So starting with the opportunity solution tree framework, it's such a simple but such a powerful way to visualize your strategy, your levers, how to prioritize, get buy-in from people, get everyone on the same page. It's probably the thing I share most of what you've put out with people. So I'd love to maybe start with just like what is this framework, what problem does it solve for people, and how can people apply it to their product problems?",
+      "zh": "Lenny (05:25):\n好。那就从机会解决方案树框架开始。它是一种极其简单却又极其有力的方式，把你的战略、你的抓手、如何排优先级、如何争取他人认同、如何让所有人达成共识都可视化出来。在你产出的所有内容里，这可能是我跟别人分享得最多的一个。所以我想先从最基础的问起：这个框架是什么？它帮人们解决什么问题？大家又该怎么把它用到自己的产品问题上？"
+    },
+    {
+      "en": "Teresa Torres (05:51):\nYeah, really good question. So first of all, it's just a really simple visual. It's funny how simple it looks, because using it in practice is really complex. I definitely have a new appreciation for that, trying to teach it over and over again and seeing where people struggle.",
+      "zh": "Teresa Torres (05:51):\n嗯，非常好的问题。首先，它就是一个非常简单的图示。有意思的是它看起来那么简单，可实际用起来却相当复杂。一遍遍地教它、看着大家在哪些地方卡住，让我对这一点有了全新的体会。"
+    },
+    {
+      "en": "(06:06):\nSo it's a tree visual. So it's just like a decision tree. It starts with an outcome at the root of the tree, and then it branches into the opportunity space and then it branches into solutions, and maybe even assumption tests from there.",
+      "zh": "(06:06):\n它是一棵树的图示，就像决策树一样。树根是一个 outcome（结果目标），然后分叉进入机会空间，再分叉到解决方案，甚至可能再往下延伸到假设验证。"
+    },
+    {
+      "en": "(06:19):\nThe purpose of it is I recognize that while as an industry, some companies are moving from this output focus to an outcome focus, most product teams don't really know how to manage this really complex problem of how do I start from an outcome and figure out what to build? It's a really unstructured, wide open, hard problem.",
+      "zh": "(06:19):\n它的用意在于：我意识到，虽然整个行业里有些公司正在从关注产出（output）转向关注结果（outcome），但大多数产品团队其实并不知道该怎么处理这个极其复杂的问题——我怎么从一个 outcome 出发，弄清楚该做什么？这是个高度非结构化、完全开放、很难的问题。"
+    },
+    {
+      "en": "(06:41):\nA lot of teams, they learn how to do their jobs building products by being told, \"Build these features.\" That's a really structured, okay, I just turn out some work problem. And so, we're asking teams to fundamentally do a really different type of job and I think teams needed some scaffolding for how do you make that shift. And so, that was the purpose of the opportunity solution tree is how do I add some structure to this wide open, messy problem.",
+      "zh": "(06:41):\n很多团队是通过被人告知\"把这些功能做出来\"，才学会怎么做产品这份工作的。那是个非常结构化的问题：好，我只要交付一些活儿就行。而现在我们要求团队去做一份本质上完全不同的工作，我认为团队需要一些脚手架来完成这个转变。这就是机会解决方案树的用意：我怎么给这个开放的、一团乱麻的问题加上一点结构。"
+    },
+    {
+      "en": "(07:08):\nNow the reason why it looks simple but it's really hard in practice is like, well, what's an opportunity and how do I structure the opportunity space? I can tell you that opportunity is an unmet need pain point or desire, and that's great. But I can tell you that 98% of people that write opportunities write them as solutions.",
+      "zh": "(07:08):\n至于为什么它看起来简单、实践中却很难——比如，什么才算一个\"机会\"？我又该怎么组织机会空间？我可以告诉你，机会就是未被满足的需求、痛点或渴望，这话说得没错。但我也可以告诉你，写机会的人里有 98% 写出来的其实是解决方案。"
+    },
+    {
+      "en": "(07:26):\nSo we tend to just really struggle with this distinction between the problem space and the solution space. I think that the heart of good product is really getting comfortable in the problem space or the opportunity space, really taking the time to frame a problem well, and to really get into what's needed before we jump to solutions.",
+      "zh": "(07:26):\n所以我们往往很难分清问题空间和解决方案空间。我认为做好产品的核心，就是真正在问题空间、也就是机会空间里待得住，愿意花时间把问题界定清楚，在跳到解决方案之前先搞明白到底需要什么。"
+    },
+    {
+      "en": "(07:48):\nBut it's the opposite of how our brains are wired. And so, teaching people to be comfortable with that discomfort of staying there is hard. I mean I see blog posts written about how they're using the opportunity solution tree, and I cry a little bit because their opportunity space is all solutions. I don't want to knock down somebody's blog post, but I also don't want this bad example out there in the world when I'm trying to teach how do we do this well. So I haven't found the right line there yet other than I'm going to blog about good examples.",
+      "zh": "(07:48):\n但这跟我们大脑的运作方式正好相反。所以，要教会人们忍受\"停留在问题里\"的那种不适感，是很难的。我看到有人写博客讲自己怎么用机会解决方案树，看着会有点想哭，因为他们的机会空间里全是解决方案。我不想打击别人写的博客，但我也不希望这种糟糕的示范流传在外——毕竟我正在教大家怎么把这件事做好。这个分寸我还没找到，目前能做的就是自己去写一些好例子的博客。"
+    },
+    {
+      "en": "Lenny (08:20):\nIs there an example of a tree that, just to make it even more concrete, like for a company or product that you've worked with or that you think about?",
+      "zh": "Lenny (08:20):\n有没有具体的树的例子？为了让它更落地一点，比如你合作过的某家公司或某个产品，或者你自己琢磨过的？"
+    },
+    {
+      "en": "Teresa Torres (08:26):\nYeah. So I like to use streaming entertainment as my examples, because literally everybody in the world is familiar with Netflix. If I think about their opportunity space, I recommend teams structure the opportunity space using an experience map, like if you take your outcome.",
+      "zh": "Teresa Torres (08:26):\n有。我喜欢拿流媒体娱乐来举例，因为这世界上基本上人人都熟悉 Netflix。如果我来梳理他们的机会空间，我会建议团队用一张体验地图（experience map）来搭建机会空间的结构，也就是从你的目标结果出发。"
+    },
+    {
+      "en": "(08:41):\nSo if we start with Netflix, if you think about the experience of you're trying to get me to engage with Netflix more, I want to understand what's the experience of somebody using streaming entertainment to entertain themselves. Maybe even broader than Netflix. If you watch YouTube TV, that's probably still relevant for me to learn about and understand.",
+      "zh": "(08:41):\n就拿 Netflix 来说，假设你想让我更多地使用 Netflix，那我就得先搞清楚：一个人用流媒体娱乐来打发时间，整个过程是什么样的体验。这个范围甚至可以比 Netflix 更宽。如果你看的是 YouTube TV，那对我来说可能同样值得了解和研究。"
+    },
+    {
+      "en": "(09:02):\nAnd so, the way that I'm going to structure my opportunity space is I'm going to look at what's the overall experience of trying to entertain yourself a streaming entertainment. That might look like, well, first there's this trigger of I need to decide to watch something. Then there's this experience of how am I deciding what to watch? Usually wrapped up in that is what platform am I watching it on? Those are sometimes inner mixed, because maybe you're deciding, \"I want to watch Game of Thrones ,\" and that's right away sending you to HBO Max, or maybe you're like, \"Well, I want to watch a movie,\" and I could be on any platform.",
+      "zh": "(09:02):\n所以我搭建机会空间的方式，是先看\"用流媒体娱乐给自己找乐子\"这件事的整体体验是怎样的。大概会是这样：首先有个触发点——我得决定要看点什么；接着是\"我怎么决定看什么\"这段体验，通常还夹杂着\"我在哪个平台上看\"。这两件事有时是交织在一起的，因为你可能想的是\"我要看《权力的游戏》\"，那就直接把你导向 HBO Max 了；也可能你想的是\"我想看部电影\"，那在哪个平台上看都行。"
+    },
+    {
+      "en": "(09:34):\nThen there's the evaluation process of is this movie good or not? Does it look like something I want to watch? Then I want to get into, okay, I'm ready to watch. Is it a good viewing experience? Then for a lot of these platforms, there's also this post-viewing experience of like am I going to encourage you to keep watching, things like that?",
+      "zh": "(09:34):\n然后是评估环节：这部电影好不好？看起来是不是我想看的那类？再往后就是，好，我准备开始看了，观看体验好不好？而对很多这类平台来说，还有一个看完之后的体验，比如我要不要鼓励你继续看下去，诸如此类。"
+    },
+    {
+      "en": "(09:52):\nSo that's how I would structure that opportunity space is just there's these distinct moments in time. Then what I'm capturing is, below each of those, what are the needs and pain points and desires that arise? So if we just focus on that one around how do I decide what to watch, there's all sorts of needs that come up. Some are really tactical, like I have a movie title in mind and I just don't know how to find it. That's a pain point. Or, hey, I was watching a show. How do I get back to it? It's also a pain point. But then there's also these big media opportunities, like I can't tell if this show is good or not.",
+      "zh": "(09:52):\n这就是我搭建机会空间的方式：先找出这些彼此区分的时间节点，然后在每个节点下面记录浮现出来的需求、痛点和渴望。就拿\"我怎么决定看什么\"这一个节点来说，会冒出各种各样的需求。有些非常具体，比如我心里已经有一部片名了，就是不知道去哪儿找——这是个痛点；或者，我之前在追一部剧，怎么找回它？这也是个痛点。但还有一些更大的机会，比如我判断不了这部剧到底好不好看。"
+    },
+    {
+      "en": "(10:27):\nAnd so, everything that I just said, there was no solutions in there. In fact, whether I work at Netflix or I work at Hulu, our opportunity spaces probably look pretty similar. Now the ones we choose to go after and how we solve them might look really different. But the core human needs of what's your experience as we go about our lives entertaining ourselves is pretty similar.",
+      "zh": "(10:27):\n我刚才说的这些里面，一个解决方案都没有。事实上，不管我是在 Netflix 还是在 Hulu 工作，我们的机会空间大概率长得差不多。我们选择去攻哪些机会、用什么方式解决，可能会很不一样。但人在生活中给自己找乐子时的核心需求，是相当相似的。"
+    },
+    {
+      "en": "(10:51):\nI think the companies that build really good products, they either intuitively or explicitly take the time to really understand what does that journey look like and what are those needs and pain points and how do we create a really seamless experience?",
+      "zh": "(10:51):\n我觉得那些能做出真正好产品的公司，无论是凭直觉还是有意识地，都会花时间去真正理解：这段旅程是什么样的？其中有哪些需求和痛点？我们怎么才能打造一段无缝的体验？"
+    },
+    {
+      "en": "Lenny (11:04):\nWe're going to link to the blog post and a few examples in the show notes so people can look at this visually, because I know we're trying to describe it through words. A quick follow-up question. So you have this tree with the outcome, say, get people to watch more Netflix. I imagine you recommend, max, three to five levers below that. Is that right? Then the rest just sits somewhere else?",
+      "zh": "Lenny (11:04):\n我们会在节目笔记里放上那篇博客和几个示例的链接，方便大家直观地看，因为我知道我们现在是在用语言描述它。快速追问一个问题：你这棵树顶上是一个目标结果，比如\"让人们多看 Netflix\"。我猜你会建议在它下面最多放三到五个杠杆，对吗？剩下的就放到别的地方去？"
+    },
+    {
+      "en": "Teresa Torres (11:25):\nYeah, that's a really good question. So at the top level, I tend to map those opportunities to steps in that experience map. So in that Netflix example, it'd be the trigger of I want to watch something, deciding what to watch, the viewing experience. I do find that, oh, is it Miller's magic number? The plus or minus seven rule is pretty good. I would say nine is probably a lot. So I would say maybe in that three to seven range. That's just because you could cognitively process your tree.",
+      "zh": "Teresa Torres (11:25):\n对，这个问题问得很好。在最顶层，我倾向于把这些机会对应到体验地图里的各个步骤。所以在 Netflix 那个例子里，就是\"我想看点什么\"这个触发点、决定看什么、观看体验。我确实发现，那个……是米勒的神奇数字吧？\"七加减二\"这条规律挺好用的。我觉得九个可能就太多了，所以大概在三到七个之间比较合适。这纯粹是为了让你的大脑能处理得了这棵树。"
+    },
+    {
+      "en": "(11:57):\nSo the other thing that I get into is as you move vertically down the tree, your opportunities are getting smaller and smaller, which is really key to helping us unlock a continuous cadence. So if I start with that example of I can't decide what to watch, it's a really big hard evergreen problem. As long as Netflix is in business, they're probably going to have people focused on that problem.",
+      "zh": "(11:57):\n另一点是，沿着树往下走，机会会越来越小，这对我们建立起持续迭代的节奏非常关键。比如我从\"我决定不了看什么\"这个例子出发，它是一个很大、很难、永远存在的问题。只要 Netflix 还在营业，他们大概率就得一直有人盯着这个问题。"
+    },
+    {
+      "en": "(12:16):\nBut we can deconstruct it. Maybe I can't find something to watch because I don't know if this show's any good. Then we can learn about how do people evaluate shows. Maybe there's a small opportunity in there of who's the cast? It's one of the ways I evaluate a show. Now we're getting into an opportunity that we can actually solve.",
+      "zh": "(12:16):\n但我们可以把它拆解。也许我找不到想看的东西，是因为我不知道这部剧好不好。那我们就可以去了解：人们是怎么评价一部剧的？也许里面藏着一个小机会——演员阵容是谁？这是我评估一部剧的方式之一。这样我们就落到了一个真正能解决的机会上。"
+    },
+    {
+      "en": "(12:33):\nSo that's one of the other benefits. As we work our way down the tree, we get to smaller and smaller opportunities. We get to things that we can actually address. We're still contributing to that bigger, harder problem. And so, what it's allowing us to do is get this big picture view of where we could play, and then we can make more strategic decisions about where do we actually want to play. Then it's very customer-focused because it's really all about what's your need in this moment? How can I help satisfy that?",
+      "zh": "(12:33):\n这就是另一个好处。顺着树往下走，机会越来越小，小到我们能真正动手处理。而我们依然是在为那个更大、更难的问题做贡献。它让我们既能看到全局——我们可以在哪些地方发力，又能在此基础上更有策略地决定：我们究竟要在哪里发力。而且它非常以客户为中心，因为它归根结底就是在问：你此刻的需求是什么？我能怎么帮你满足它？"
+    },
+    {
+      "en": "Lenny (12:59):\nIf you want to reduce friction in your onboarding flow, then let me tell you about Stytch. That's Stytch with a Y. Stytch is on a mission to eliminate friction from the internet. They're starting by making user authentication and onboarding more seamless and more secure. They offer super flexible, out-of-the-box authentication solutions for companies of all size. From email magic links to SMS passcodes, one-tap social logins, to even biometrics Stytch is your all-in-one platform for authentication.",
+      "zh": "Lenny (12:59):\n如果你想减少新用户引导流程中的摩擦，那我得跟你聊聊 Stytch——注意是带 Y 的那个 Stytch。Stytch 的使命是消除互联网上的摩擦，他们的第一步是让用户认证和新手引导更顺畅、更安全。他们为各种规模的公司提供极其灵活、开箱即用的认证方案。从邮箱魔法链接到短信验证码，从一键社交登录到生物识别，Stytch 是你的一站式认证平台。"
+    },
+    {
+      "en": "(13:30):\nStytch customers have been able to increase conversion by over 60% after spending just one day integrating. With their API and SDKs you can improve user conversion and retention and security all while saving valuable engineering time. Your engineers will come and thank you for using Stytch because Stytch keeps you from having to build authentication in-house, and the integration process is super fast and super smooth. To get $1,000 in free credits, just go to stytch.com, and that's Stytch with a Y, and sign up. Just mention that I sent you.",
+      "zh": "(13:30):\nStytch 的客户只花一天时间做集成，转化率就提升了超过 60%。借助他们的 API 和 SDK，你可以同时提升用户转化、留存和安全性，还能省下宝贵的工程时间。你的工程师会跑来感谢你用了 Stytch，因为它让你不必自己从头搭一套认证系统，而且集成过程又快又顺。想拿到 1000 美元的免费额度，就去 stytch.com（记住是带 Y 的 Stytch）注册，提一句是我推荐你来的就行。"
+    },
+    {
+      "en": "(14:03):\nFor PMs and just maybe founders that are listening and they're like, \"This sounds really useful. I want to create my own little opportunity solution tree,\" I know this a big question, but how do you go about figuring out what goes into each of these steps, however briefly, you can give people some guidance?",
+      "zh": "(14:03):\n对于正在收听的产品经理，或许还有创业者，如果他们觉得\"这听起来很有用，我也想画一棵自己的机会解决方案树\"——我知道这是个大问题，但你能不能简单讲讲，怎么弄清楚每一步里该填什么？给大家一点指引。"
+    },
+    {
+      "en": "Teresa Torres (14:17):\nYeah. So the reason why this is so hard is that ... I mean it sounds really simple, but here's why it's hard. Opportunities emerge from our customers' stories. I don't think most people, when they're interviewing, they collect stories. So if, Lenny, I was going to interview you about your Netflix experience, the vast majority of product teams are saying things like, \"Hey, Lenny, what do you like to watch on Netflix? How do you decide what to watch?\" We're asking these direct questions out of context.",
+      "zh": "Teresa Torres (14:17):\n好。这件事之所以这么难，是因为……听起来确实很简单，但难点在这儿：机会是从客户的故事里浮现出来的。而我觉得大多数人做访谈时，并没有在收集故事。比如说，Lenny，如果我要访谈你的 Netflix 使用体验，绝大多数产品团队会问的是：\"Lenny，你喜欢在 Netflix 上看什么？你怎么决定看什么？\"我们问的都是脱离情境的直接提问。"
+    },
+    {
+      "en": "(14:43):\nThe challenge with that is we know from human psychology and cognitive psychology that we're not very good at answering those questions out of context. Actually, that sounds weird. We're very good at answering them. Your brain will come up with a fast answer, but that answer doesn't necessarily reflect your behavior, and it misses context and nuance.",
+      "zh": "(14:43):\n问题在于，人类心理学和认知心理学的研究告诉我们：脱离情境时，我们并不擅长回答这类问题。其实这么说有点怪——我们很\"擅长\"回答，你的大脑会飞快地给出一个答案，但那个答案未必反映你真实的行为，而且丢掉了情境和细微之处。"
+    },
+    {
+      "en": "(15:01):\nYou can tell me, \"I just like action movies. I always look for action movies.\" I can't visualize your experience. I don't know what your experience is watching action movies. I just collected a fact about you. But if I ask you, like, \"Tell me about the last time you watched a movie,\" now I can collect things like where were you and who were you with and set the scene for me, and what happened first and how did you choose that? I'm going to get answers to all those direct questions, but it's grounded in this specific instance. It's going to be a lot more reliable. And I'm going to start to hear unmet needs, pain points, and desires.",
+      "zh": "(15:01):\n你可以告诉我：\"我就是喜欢动作片，我每次都找动作片看。\"但我没法在脑子里还原你的体验。我不知道你看动作片时到底经历了什么，我只是收集到了一条关于你的事实。可如果我问你：\"跟我说说你上一次看电影的情形。\"这时候我就能收集到你当时在哪儿、和谁在一起，帮我把场景搭起来；先发生了什么，你是怎么挑中那部片子的。那些直接的问题我照样能得到答案，但它们都锚定在一个具体的实例上，可靠性会高得多。而且我会开始听到未被满足的需求、痛点和渴望。"
+    },
+    {
+      "en": "(15:36):\nThe really powerful thing is I might hear needs that you're not even aware of. We're so used to everything being mediocre, we're not even aware of a lot of these needs that we have. But when we tell our stories, especially if you start to train your ear for this, you start to hear those needs.",
+      "zh": "(15:36):\n真正厉害的地方在于，我可能会听到连你自己都没意识到的需求。我们太习惯一切都马马虎虎了，以至于很多需求我们自己都察觉不到。但当我们讲出自己的故事时——尤其是当你开始训练自己的耳朵去捕捉这些——你就能听见那些需求。"
+    },
+    {
+      "en": "(15:54):\nSo the first thing that makes this hard is you have to interview well. I think interviewing is a grossly underestimated skill. Grossly underestimated skill. So that's the first thing is that if you're not collecting rich stories in your interviews, it's going to be really hard to identify opportunities.",
+      "zh": "(15:54):\n所以，第一个难点是你得访谈做得好。我觉得访谈是一项被严重低估的技能。严重低估。这是第一点：如果你在访谈中收集不到丰富的故事，那就很难识别出机会点。"
+    },
+    {
+      "en": "(16:12):\nThen the second thing is that you have to be able to hear those opportunities. If you're still stuck with what's an opportunity versus what's a solution, it's tough. Then the third thing is this opportunity framing. I believe opportunity should be really specific.",
+      "zh": "(16:12):\n第二个难点是，你得能听出那些机会点。如果你还卡在\"什么是机会点、什么是解决方案\"这个问题上，那就麻烦了。第三个难点是机会点的表述方式。我认为机会点应该非常具体。"
+    },
+    {
+      "en": "(16:27):\nA really great opportunity in the streaming space is it's hard to enter my password, select specific letters on the screen with the Apple TV remote. If anybody has had an Apple TV, especially the old remote, it's not a very precision device. Selecting those letters on the stupid onscreen keyboard is a horrible pain point. It comes up when we're entering our passwords, it comes up when we're searching for movie titles. That's a really specific opportunity.",
+      "zh": "(16:27):\n流媒体领域有个特别好的机会点：用 Apple TV 遥控器输密码、在屏幕上选特定字母，实在太难了。用过 Apple TV 的人都知道，尤其是老款遥控器，那玩意儿精度很差。在那个蠢透了屏幕键盘上一个个选字母，是个极其难受的痛点。输密码时会碰到，搜片名时也会碰到。这就是一个非常具体的机会点。"
+    },
+    {
+      "en": "(16:53):\nThe value of that is we can solve it. Whereas teams tend to want to frame opportunities as like, \"I wish this was easier to use.\" Okay, well, we can spend our lives making this product easier to use. What are you solving for who? And so, we're skill stacking. Then we've got to interview well. We've got to be able to hear opportunities. We've got to be able to frame them well. Then in order to structure the opportunity space, we have to be able to come pull out this common experience map, structure across seemingly unique stories.",
+      "zh": "(16:53):\n它的价值在于，我们能解决它。而团队往往倾向于把机会点表述成：\"我希望这个产品更好用一点。\"好吧，那我们可以花一辈子让这个产品更好用。你到底在为谁解决什么问题？所以，这是一层层技能的叠加：我们得把访谈做好，得能听出机会点，得能把它们表述清楚。然后，为了把机会空间结构化，我们还得能从看似各不相同的故事里，提炼出一张共通的体验地图、一套共通的结构。"
+    },
+    {
+      "en": "(17:21):\nSo there's a lot of skill involved. I wish I could just say, \"Hey, Lenny. It's super easy. Everybody should do it. I think it's really powerful, and I've seen it be a game-changer for teams. It's hard.",
+      "zh": "(17:21):\n所以这里面涉及很多技能。我真希望我能直接说：\"嘿，Lenny，这事儿超简单，人人都该做。\"我觉得它威力巨大，我见过它彻底改变一个团队。但它确实很难。"
+    },
+    {
+      "en": "(17:32):\nI tell my teams when I teach it in class, I say, \"Look, we're going to focus on structuring an opportunity space, and I'm probably going to make you think harder than you've ever had to think in your job,\" because we don't think that much at work. We go from meeting to meeting, we stay surface level a lot, and here I am coming in with this really hard critical thinking exercise.",
+      "zh": "(17:32):\n我在课上教这套方法时会跟学员说：\"听着，我们接下来要专注于把机会空间结构化，而我大概会让你思考得比你这辈子在工作里思考过的任何时候都更费劲。\"因为我们在工作中其实不怎么思考。我们从一个会议赶往下一个会议，很多时候都停留在表面，而我却带着这么一个极难的批判性思维练习闯了进来。"
+    },
+    {
+      "en": "(17:53):\nBut I've just seen from teams that are willing to put in that work, it really is a game-changer. You have a deeper understanding of what your customers need and you build better products.",
+      "zh": "(17:53):\n但从那些愿意下这份功夫的团队身上，我看到它确实能带来质变。你会对客户需要什么有更深的理解，也能做出更好的产品。"
+    },
+    {
+      "en": "Lenny (18:02):\nMan, thinking deeply.",
+      "zh": "Lenny (18:02):\n天哪，深度思考。"
+    },
+    {
+      "en": "Teresa Torres (18:03):\nYeah.",
+      "zh": "Teresa Torres (18:03):\n是啊。"
+    },
+    {
+      "en": "Lenny (18:03):\nNo fun, but it's so important. I want to chat about interviewing and all the advice you have about just how to interview. But before we get to that, one last question around the opportunity solution work. So the whole idea is to think outcome-oriented. To your point, a lot of companies have product teams that are just like, \"Build these things for us. Don't worry about why we're doing these.\"",
+      "zh": "Lenny (18:03):\n不好玩，但太重要了。我想聊聊访谈，以及你关于\"到底该怎么访谈\"的所有建议。不过在那之前，关于机会点—解决方案这套工作，还有最后一个问题。整套思路的核心是以结果为导向地思考。就像你说的，很多公司的产品团队就是：\"把这些东西给我们做出来，别管我们为什么要做。\""
+    },
+    {
+      "en": "(18:24):\nIf your company is of that ladder sort, more of a feature factory, can you use this framework to push the team and the company in a direction of thinking outcome-oriented, or is there a more direct approach to address that problem?",
+      "zh": "(18:24):\n如果你所在的公司就是那种类型，更像一个功能工厂（feature factory），你能用这套框架把团队和公司往以结果为导向的方向推吗？还是说有更直接的办法来解决这个问题？"
+    },
+    {
+      "en": "Teresa Torres (18:37):\nYeah. Okay. Let's talk about this based on the role. If you're an individual contributor and you're not at a 10-person company, I would say don't try to force the organizational change. Organizational change is such a hard and messy problem. I feel like what I would do in that situation is I would just change the way that I individually worked.",
+      "zh": "Teresa Torres (18:37):\n嗯，好。我们按角色来聊这件事。如果你是一线执行者（individual contributor），而且不在一家只有十个人的公司，我会说：别试图强行推动组织变革。组织变革是个又难又乱的问题。我觉得在这种情况下，我会做的只是改变我自己个人的工作方式。"
+    },
+    {
+      "en": "(18:56):\nThis is what I always did in every job. I mean I made a lot of mistakes trying to change the organization, but I also just carved out a way for me to work this way. I think we underestimate how much ability we have to do that. So even if you're being prescribed a fixed roadmap, you still can find customers to talk to.",
+      "zh": "(18:56):\n这也是我在每份工作里一贯的做法。我是说，我尝试改变组织时犯过不少错，但我也给自己开辟出了一条按这种方式工作的路子。我觉得我们低估了自己在这件事上的能力。所以，哪怕别人给你规定了一份固定的路线图，你依然可以去找客户聊。"
+    },
+    {
+      "en": "(19:14):\nI hear from people all the time say, \"I'm not allowed to talk to customers.\" I go, \"Okay, well, your company doesn't own you when you're not at work. I bet you know people like your customers. Why don't you just start there?\"",
+      "zh": "(19:14):\n我总听到有人说：\"公司不允许我跟客户交流。\"我就说：\"好吧，可你下班之后，公司并不拥有你。我敢打赌你认识一些跟你客户很像的人。为什么不从那儿开始呢？\""
+    },
+    {
+      "en": "(19:24):\nSo we overthink it. We think we have to go through these proper channels and we have to get permission from sales. A lot of us, especially if we work on a consumer product, just go find somebody that's like your user. But I've also seen instances in B2B environments, where like I worked with that team that worked on badges for healthcare, the badges that nurses and doctors use to unlock a workstation that they chart in. This team, for weeks, ran into problems finding a customer to talk to.",
+      "zh": "(19:24):\n所以我们把事情想复杂了。我们觉得必须走正规渠道，必须先拿到销售部门的许可。我们中的很多人，尤其是做消费级产品的，直接去找一个像你的用户的人就行了。不过我在 B2B 环境里也见过这样的情况：我曾合作过一个做医疗行业胸牌的团队，就是护士和医生用来解锁工作站、在上面记录病历的那种胸牌。这个团队连着好几周都找不到客户可聊。"
+    },
+    {
+      "en": "(19:52):\nI just said, \"Hey, do any of you know doctors or nurses in your personal network?\" The product manager was like, \"Yeah, I have two uncles that are doctors.\" \"Huh. Maybe we could just start there.\" Go talk to somebody.",
+      "zh": "(19:52):\n我就问：\"你们谁的私人关系里有认识的医生或护士吗？\"那位产品经理说：\"有啊，我有两个叔叔是医生。\"\"哦，那我们也许可以从这儿开始。\"去找个人聊聊嘛。"
+    },
+    {
+      "en": "(20:05):\nI think that even if you aren't being tasked with an outcome, if you do the work to understand these are the outcomes that matter to your business for your product, it's probably going to start with your business model, and then work to understand how the work that you're doing contributes to that. All those little teeny tiny decisions we make every day, even if you're being prescribed solutions, you'll make better decisions, because you have a fuller context of what your business needs. You have a fuller context of what your customer needs.",
+      "zh": "(20:05):\n我觉得，即便没人给你指派一个结果目标，只要你下功夫搞清楚\"对我的业务、我的产品而言，哪些结果才是重要的\"——这大概要从你的商业模式入手——然后再去理解你手上的工作是如何为这些结果做贡献的。我们每天做的那些细碎的小决定，哪怕解决方案是别人替你定好的，你也会做得更好，因为你对业务需要什么有了更完整的上下文，对客户需要什么也有了更完整的上下文。"
+    },
+    {
+      "en": "(20:36):\nSo I think for most of us, if you're in an individual contributor role, just focus on developing the habits yourself. I'm always amazed, I was always amazed at how much I could do by just ignoring everybody around me and how they were working and finding a way to do it.",
+      "zh": "(20:36):\n所以我觉得，对我们大多数人来说，如果你是一线执行者，就专注于自己把这些习惯养成。我一直很惊讶——过去也总是很惊讶——只要无视周围所有人、无视他们的工作方式，自己找出一条路来，我居然能做成那么多事。"
+    },
+    {
+      "en": "Lenny (20:51):\nI love that because it lets you empower yourself and not wait for permission for excuses. This is always such a recipe for success for any role, especially PMs that are annoyed by how maybe their company works.",
+      "zh": "Lenny (20:51):\n我很喜欢这一点，因为它让你自己掌握主动权，而不是等着别人批准、或者给自己找借口。对任何岗位来说，这都是成功的秘诀，尤其是对那些看不惯公司运作方式的产品经理。"
+    },
+    {
+      "en": "(21:02):\nThis is a really good segue to our second topic around continuous discovery. We've been touching on a lot of the elements of it, interviewing and understanding pain points and all that. And so, maybe just to set a little bit of foundation, what is continuous discovery? Your book is named after it. You, of course, is on this, which the general idea of continuous discovery.",
+      "zh": "(21:02):\n这正好顺畅地过渡到我们的第二个话题：持续探索（continuous discovery）。前面我们已经触及了它的很多要素——访谈、理解痛点等等。那么，先打个基础：什么是持续探索？你的书就是以它命名的。你当然一直在做这件事，也就是持续探索这个大理念。"
+    },
+    {
+      "en": "Teresa Torres (21:22):\nYeah, let's just start at the beginning. So we often talk about discovery and contrast with delivery. Discovery is just used to describe the work we're doing to decide what to build. So everybody, every company is doing discovery. Everybody is making decisions about what to build.",
+      "zh": "Teresa Torres (21:22):\n好，我们就从头说起。我们经常把探索（discovery）和交付（delivery）对照着讲。探索这个词，就是用来描述我们为了决定\"做什么\"而做的那些工作。所以每个人、每家公司都在做探索。每个人都在决定要做什么。"
+    },
+    {
+      "en": "(21:37):\nWe have a few trends that have been evolving very slowly over the last 20 years. One of which is we're recognizing that if we want to make good decisions about what to build, we probably should include the customer somewhere in that process.",
+      "zh": "(21:37):\n过去二十年里，有几个趋势一直在缓慢演进。其中之一是，我们逐渐意识到：如果想在\"做什么\"上做出好的决策，那这个过程里大概应该在某个环节把客户纳入进来。"
+    },
+    {
+      "en": "(21:49):\nSo I teach a customer-centric view of discovery. Let's build in some feedback loops of are we making the right decisions, or are we making good decisions? Because there probably aren't right decisions here.",
+      "zh": "(21:49):\n所以我教的是一种以客户为中心的探索观。让我们建立一些反馈回路，来看看我们是不是在做正确的决策，或者说，是不是在做好的决策——因为这里恐怕并不存在所谓\"正确\"的决策。"
+    },
+    {
+      "en": "(22:00):\nSo then there's a second trend that we're seeing across the board, which is we're recognizing that digital products are never done. It's not like the Netflix team is going to show up to work one day and be like, \"Hey, our product's good enough.\" We're always iterating, we're always improving. Customer needs are always evolving. There's always more we could do.",
+      "zh": "(22:00):\n还有第二个我们到处都能看到的趋势：我们逐渐认识到，数字产品永远没有\"做完\"的那一天。Netflix 团队不可能某天来上班，然后说：\"嘿，我们的产品已经够好了。\"我们永远在迭代，永远在改进。客户的需求一直在演变，总有更多事情可以做。"
+    },
+    {
+      "en": "(22:18):\nAnd so, we're seeing a shift from this project mindset that worked in a world where we were just trying to get products on a store shelf. We designed them, we built them, we manufactured them, we put them on the store shelf, we were done. We moved on to the next thing.",
+      "zh": "(22:18):\n所以我们看到，大家正在摆脱那种\"项目式思维\"。这种思维在过去是行得通的——那时候我们只是想把产品摆上货架：设计、开发、生产、上架，然后就结束了，接着去做下一件事。"
+    },
+    {
+      "en": "(22:32):\nBut with digital products, there's no done. So we're seeing this shift to more of a continuous mindset. We're continuously evolving our products, which means we're continuously making decisions about what to build and, therefore, I think we need to continuously include the customer in that process. So for me, I define continuous discovery as building in those continuous feedback loops.",
+      "zh": "(22:32):\n但数字产品没有\"结束\"这回事。所以我们看到大家转向一种更持续的心态：我们在不断演进自己的产品，这意味着我们要不断决定该做什么，因此我认为，我们需要让客户持续参与到这个过程中来。所以对我来说，我把持续探索（continuous discovery）定义为：把这些持续的反馈循环建立起来。"
+    },
+    {
+      "en": "Lenny (22:55):\nAwesome. That's such a simple, clear way of thinking about this because, yeah, broadly it's like a new term people have to get used to. I think you saw I made a call on Twitter for people to ask me to ask you questions about continuous discovery. And so, I'm going to try to get as many of those in there in this chat as I can. One actually was around what do you do when your leaders tell you there's no time for discovery?",
+      "zh": "Lenny (22:55):\n太棒了。这个思路特别简单清晰，因为说白了，这就是个大家需要慢慢习惯的新说法。你应该看到了，我在 Twitter 上征集过问题，让大家把想问你的关于持续探索的问题发给我。所以这次聊天我会尽量多塞几个进去。其中有一个问题是：当你的领导告诉你\"没时间做探索\"时，你该怎么办？"
+    },
+    {
+      "en": "Teresa Torres (23:18):\nYeah, this is a tough one. I think this comes from old project-based research methods. So we don't most of the time have time to stop what we're doing and go do some research. I'm not pooh-poohing research. I mean I've worked as a user researcher. Research is critical. If we had the luxury of doing long longitudinal studies, we would probably build better products.",
+      "zh": "Teresa Torres (23:18):\n是啊，这个问题挺棘手。我觉得它源自过去那种项目式的研究方法。大多数时候，我们确实没时间停下手上的活儿，专门去做一轮研究。我不是在贬低研究——我自己就做过用户研究员，研究非常关键。如果我们有条件做长期的纵向研究，我们大概能做出更好的产品。"
+    },
+    {
+      "en": "(23:40):\nThat's not our business environment. Our businesses are expecting us to deliver continuous value, so we need to look at how do we match that cadence. What I think is really nice about continuous discovery, you can do it in as little as an interview a week, on the interviewing side, on the discovering opportunity side.",
+      "zh": "(23:40):\n但那不是我们所处的商业环境。公司期待我们持续交付价值，所以我们得想办法跟上这个节奏。我觉得持续探索特别好的一点是：在访谈这一侧、在发现机会这一侧，你每周只要做一次访谈就够了。"
+    },
+    {
+      "en": "(23:58):\nAssumption testing. People always ask me, \"How much time should I be spending on an assumption testing?\" I don't know how to answer that question because for me, assumption testing and delivery are the same work. Assumption testing is the start of your delivery. I don't know where one starts and one ends, which is a little bit hard to conceptually work through, but maybe we can talk through an example.",
+      "zh": "(23:58):\n再说假设验证。总有人问我：\"我该在假设验证上花多少时间？\"我不知道怎么回答这个问题，因为对我来说，假设验证和交付就是同一件事。假设验证是交付的起点，我分不清一个从哪儿开始、另一个在哪儿结束。这在概念上有点难消化，不过我们可以拿个例子来讲讲。"
+    },
+    {
+      "en": "(24:20):\nSo when somebody says, \"I don't have time for discovery,\" I think what they're really saying is, \"I don't have time for project-based research,\" and I agree with that. We don't have time for project-based research. So if I'm getting that pushback, I want to look for, okay, I definitely don't ...",
+      "zh": "(24:20):\n所以当有人说\"我没时间做探索\"时，我觉得他们真正想说的是\"我没时间做项目式的研究\"——这一点我同意。我们确实没时间做项目式的研究。所以如果我遇到这种抵触，我会去找……好吧，我肯定不会……"
+    },
+    {
+      "en": "(24:33):\nLike people make this mistake of we shouldn't put something in our backlog that hasn't been properly discovered. It's not true. Everything in our backlog is a bet, everything. Whether we do discovery or not, everything is a bet. Discovery is helping us make a better bet.",
+      "zh": "(24:33):\n比如人们常犯这样一个错误：认为没经过充分探索的东西就不该放进待办列表（backlog）。这不是真的。我们 backlog 里的每一项都是一次押注，每一项都是。不管做不做探索，一切都是押注。探索的作用是帮我们把注押得更准。"
+    },
+    {
+      "en": "(24:52):\nNow sometimes in our organizations, we need to do a lot of discovery and make as good of a bet as we can. But there's other times we can make a risky bet. There's times in business where it makes sense to make a risky bet. If you work somewhere where all of your bets have been risky because you're doing zero discovery, the best way to kill any appetite for discovery is to say, \"Let's stop making bets until we discover.\" No, don't do that. Keep making bets. In parallel, start doing some discovery so that eventually those bets get better.",
+      "zh": "(24:52):\n当然，在组织里有时候我们需要做大量探索，把注押得尽可能准。但也有时候我们可以冒点险。做生意就是会有值得冒险下注的时刻。如果你所在的地方所有的注都很冒险，因为你完全不做探索，那么最能扼杀大家对探索的热情的说法就是：\"我们先别下注了，等探索完再说。\"不，别这么干。继续下注，同时并行地开始做一些探索，这样那些注 eventually 会越押越准。"
+    },
+    {
+      "en": "(25:29):\nI think the reason why people make this mistake is they think about it as phases. First I discover and then I deliver. No, you're always delivering and you're always discovering. The more you build this discovery habit, the better those bets are going to get with time.",
+      "zh": "(25:29):\n我觉得人们之所以犯这个错，是因为他们把它想成了阶段：先探索，再交付。不对，你是始终在交付，也始终在探索。你越是把探索养成习惯，随着时间推移，那些注就会押得越准。"
+    },
+    {
+      "en": "(25:44):\nSo it's not that you do one first and then the other. It's you're always doing both. The benefit of always doing both is with time you make better bets.",
+      "zh": "(25:44):\n所以不是先做一件、再做另一件，而是两件一直都在做。两件一直一起做的好处是：时间久了，你的判断会更准。"
+    },
+    {
+      "en": "Lenny (25:51):\nYou said that you could do this with one meeting like an hour a week. I know you have a system that you recommend for people to make this automated so you're not just constantly pinging your customers, \"Hey, can I chat with you this week?\" Can you just share that?",
+      "zh": "Lenny (25:51):\n你说每周一小时、一次会议就能做到。我知道你有一套推荐的机制，能把这件事自动化，这样你就不用老是去骚扰客户：\"嘿，这周能跟你聊聊吗？\"能分享一下吗？"
+    },
+    {
+      "en": "Teresa Torres (26:04):\nYeah. So my book, Continuous Discovery Habits, I do share some of the most common ways to automate the recruiting process. So this idea came from ... I had just read Nudge by Thaler and Sunstein, when it came out a few years ago. They had this idea of when you're designing a choice architecture, how do you make it easier to adopt the behavior you want to see than to not adopt the behavior?",
+      "zh": "Teresa Torres (26:04):\n可以。在我的书《Continuous Discovery Habits》里，我确实介绍了几种最常见的自动化招募方式。这个想法来自……几年前《Nudge》（Thaler 和 Sunstein 著）刚出版时我刚读完。他们提出一个观点：当你在设计\"选择架构\"时，怎样让你希望看到的行为，比不做这个行为更容易发生？"
+    },
+    {
+      "en": "(26:26):\nSo I started thinking about this in the context of interviewing. I want to see product teams interview every week. So how do I make it easier for them to do that than to not do that?",
+      "zh": "(26:26):\n于是我开始把这个思路放到访谈的场景里。我希望产品团队每周都做访谈，那我怎么让\"做\"比\"不做\"更容易？"
+    },
+    {
+      "en": "(26:35):\nOkay, well a lot of us have recurring meetings that we go to every week because they're on our calendar. So I just started to think about how do I make an interview a recurring meeting? Can I make it so that when you wake up on Monday morning, there's an interview on your calendar and you literally did nothing to get it there?",
+      "zh": "(26:35):\n好，我们很多人每周都有固定的例会，因为它们就在日历上。所以我就开始想：怎么把访谈也变成一个固定例会？能不能做到——你周一早上醒来，日历上已经有一场访谈，而你为此什么都没做？"
+    },
+    {
+      "en": "(26:50):\nAnd so, there's a few ways to think about this. The most common strategy is to allow your customers to opt in while they're using your product or service. So just almost everybody's seen an NPS survey embedded in a product. That's pretty prevalent now. Same idea, but instead of saying, \"Would you recommend our product or service to a friend or colleague?\" it says, \"Do you have 20 minutes to talk to us?\" If they say yes, you send them some scheduling software, they pick a time on your calendar, and voila. You've got an interview scheduled.",
+      "zh": "(26:50):\n实现方式有好几种思路。最常见的策略是：让客户在使用你的产品或服务的过程中主动报名。几乎所有人都见过嵌在产品里的 NPS 调研，现在这已经很普遍了。同样的思路，只不过问的不是\"你会向朋友或同事推荐我们的产品或服务吗？\"，而是\"你有 20 分钟跟我们聊聊吗？\"如果对方说愿意，你就发给他一个预约工具的链接，他在你的日历上挑个时间，搞定，一场访谈就排上了。"
+    },
+    {
+      "en": "(27:18):\nYou obviously can get more advanced. Where do you show it? Who do you show it to? How much do you tailor it? How do you position it? But the core idea is to let people opt in while you already have their attention. That works really well for consumers and B2B end users.",
+      "zh": "(27:18):\n当然你还可以做得更精细：在哪儿展示？展示给谁？个性化到什么程度？话术怎么措辞？但核心思路是：趁用户的注意力已经在你这儿的时候，让他们主动报名。这对 C 端用户和 B2B 的终端用户都很有效。"
+    },
+    {
+      "en": "(27:34):\nIf you're trying to get in touch with buyers and decision-makers, same idea but use your internal teams that are already on the phone with those folks. So that salespeople, account managers, maybe support folks, they're literally on the phone with those people all day every day. So instead of using your product to recruit, you can use those teams to recruit.",
+      "zh": "(27:34):\n如果你想接触的是采购方和决策者，思路一样，只不过要借助那些已经在跟这些人通话的内部团队——销售、客户经理，也许还有客服，他们每天整天都在跟这些人打电话。所以不用靠产品来招募，你可以靠这些团队来招募。"
+    },
+    {
+      "en": "(27:54):\nWhat I do is I just have teams define a trigger every week, like, \"Hey, this week we're looking to talk to somebody who's experiencing this need or pain point. If you happen to be on the phone with someone who's experiencing that, again, just go ahead and use scheduling software, put it on our calendar.\" The goal is for the product team to not be involved at all. They literally just have to show up and connect the interview.",
+      "zh": "(27:54):\n我的做法是，让团队每周定一个触发条件，比如：\"这周我们想找正在经历某个需求或痛点的人聊。如果你正好在跟这样的人通话，同样，直接用预约工具把访谈排到我们日历上就行。\"目标是让产品团队完全不参与招募，他们只需要按时出现、把访谈做完。"
+    },
+    {
+      "en": "Lenny (28:15):\nThat's amazing. Are there tools that you recommend that are just plug and play that make this easy? I know Calendly is probably a part of this.",
+      "zh": "Lenny (28:15):\n太妙了。有没有你推荐的、开箱即用的工具，能让这件事变简单？我知道 Calendly 大概是其中一环。"
+    },
+    {
+      "en": "Teresa Torres (28:21):\nThere are so many. So even on the scheduling side, I think Calendly innovated in that space, but there's so many fast followers. I think Outlook does this now. I think Google has a tool that does this now. I think even Salesforce has a tool that does this now. So if you're sales team is scheduling through Salesforce. Then on the intercept side, like how are you asking those? We have survey tools.",
+      "zh": "Teresa Torres (28:21):\n太多了。就说预约这块，我觉得是 Calendly 在这个领域做了创新，但后面跟进的产品一大堆。我记得 Outlook 现在也有这功能，Google 好像也有工具能做，甚至 Salesforce 都有。所以如果你的销售团队是用 Salesforce 排会议的，那就直接用它。再说拦截（intercept）这一侧，也就是你怎么发出邀请——我们有很多调研工具。"
+    },
+    {
+      "en": "(28:45):\nQualaroo, I think, innovated in this space. Then I think Ethnio is a fast follower. But Intercom does this, Usabilla does this, Chameleon does this. Hotjar might even do this. We have so many user research tools that they're all now enabling this type of thing.",
+      "zh": "(28:45):\n我觉得 Qualaroo 是这个领域的开创者，Ethnio 算是快速跟进者。但 Intercom 也能做，Usabilla 能做，Chameleon 能做，Hotjar 说不定也能。市面上用户研究工具太多了，它们现在都支持这类玩法。"
+    },
+    {
+      "en": "Lenny (29:03):\nAwesome. For when you're actually doing the interviewing, we had a couple of questions from some Teresa fans. One is when you know what the solution should be, how do you stay disciplined and keep an open mind and keep searching for maybe something even better?",
+      "zh": "Lenny (29:03):\n太好了。说到真正做访谈的时候，我们收到了几个 Teresa 粉丝的提问。其中一个是：当你已经知道解决方案应该是什么样时，你怎么保持自律、保持开放心态，继续去寻找可能更好的方案？"
+    },
+    {
+      "en": "Teresa Torres (29:17):\nYeah. First of all, you don't always have to do that. Not all solutions need a lot of discovery. That's a common misunderstanding, I think. I think we need to do really robust, good discovery on the things that are part of our core product experience or going to be differentiators. We don't really have to do really amazing core discovery on the forgot password flow if it's working fine and you're not hearing about it as a pain point.",
+      "zh": "Teresa Torres (29:17):\n嗯，首先，你并不总是需要这么做。不是所有方案都需要大量探索，我觉得这是个常见的误解。我认为，对于构成核心产品体验、或者将成为差异化优势的东西，我们需要做扎实、高质量的探索。但像\"忘记密码\"流程这种，如果它运行良好，你也没听到有人把它当成痛点，那就没必要为它做多么了不起的深度探索。"
+    },
+    {
+      "en": "(29:42):\nNow to be fair, Slack with their magic link, did a cool thing with the forgot password flow. That was a nice innovative thing that I think moved the industry forward. So if you want to do discovery on that, great, but you probably don't have to. So I think the first thing to assess is we're making a bet. How much risk is involved in this bet and how much of that risk do we need to mitigate?",
+      "zh": "(29:42):\n不过说句公道话，Slack 用魔法链接（magic link）在忘记密码流程上做了件很酷的事。那是个不错的创新，我觉得它推动了整个行业往前走。所以如果你想在这上面做探索，很好，但多半没必要。所以我认为首先要评估的是：我们正在下一个赌注。这个赌注涉及多少风险，其中又有多少风险是我们必须去化解的？"
+    },
+    {
+      "en": "(30:06):\nNow most companies think there's no risk in any bets and they do zero discovery. If you're not instrumenting your product and actually measuring the impact of those solutions, you may not be catching that there actually was a lot of risk. So I think you do need to instrument your product. You do need to measure the impact of everything that you release so you can start honing your judgment on where is there risk in ideas.",
+      "zh": "(30:06):\n而大多数公司认为任何赌注都没有风险，于是完全不做探索。如果你没有给产品埋点、没有真正衡量这些方案带来的影响，你可能根本察觉不到其中其实存在很大风险。所以我认为你确实需要给产品埋点，确实需要衡量每一次发布的影响，这样你才能慢慢磨练自己的判断力，知道哪些想法里藏着风险。"
+    },
+    {
+      "en": "(30:29):\nWhen you're new to discovery, I recommend you overindex on doing a little too much discovery so that you start honing your judgment of that risk. But if you're working on an opportunity that's really core to your product functionality, it is a differentiator, it's where you want to make sure you have a really robust, good solution, I think the best way to guard against what you think is the obvious solution is to work with multiple solutions for the same opportunity.",
+      "zh": "(30:29):\n刚接触探索时，我建议你宁可多做一点、稍微过头一些，好让自己逐渐磨出对风险的判断力。但如果你正在处理的机会点关系到产品的核心功能，是你的差异化所在，是你希望确保拿出一个足够扎实、足够好的方案的地方，那么我认为，要防止自己一头扎进那个\"看起来显而易见\"的方案，最好的办法就是针对同一个机会点同时推进多个方案。"
+    },
+    {
+      "en": "(30:53):\nCompare and contrast. We already know this intuitively. When you're looking for a place to live, you don't look at one apartment or house. You look at multiple, you compare and contrast. When you're looking for a job, you don't talk to one company. We know if we want to make good decisions, we need options and we need to evaluate the pros and cons of each. The same is true in the product world.",
+      "zh": "(30:53):\n比较、对照。这一点我们凭直觉就懂。找住处的时候，你不会只看一套公寓或一栋房子，你会看好几处，然后比较、对照。找工作的时候，你也不会只跟一家公司聊。我们知道，想做出好决策，就得有选项，就得权衡每个选项的利弊。产品世界里也是一样。"
+    },
+    {
+      "en": "(31:13):\nSo if you're feeling like this needs to be a really good solution and we're having some challenges, we're overcommitting to one, that's when you need to increase your options.",
+      "zh": "(31:13):\n所以，如果你觉得这件事必须拿出一个特别好的方案，而现在遇到了些困难、在一个方案上押得太重，那就是你该增加选项的时候了。"
+    },
+    {
+      "en": "Lenny (31:23):\nI'd love your insight on, as a PM, how much ... In theory, you should be a little bit unbiased and giving people a chance to change your mind and come up with ideas that maybe you disagree with. On the other hand, as a PM, you always have opinions about what the right answer is. Just like in the PM function, do you have a perspective on how much more, say, a PM should have maybe over what ends up being decided?",
+      "zh": "Lenny (31:23):\n我很想听听你的看法：作为产品经理，应该……理论上，你得保持一定的中立，给别人机会来改变你的想法，提出一些你可能并不认同的主意。可另一方面，作为产品经理，你对什么是正确答案总是有自己的判断。就像产品经理这个职能本身一样，对于产品经理应该在最终决策上拥有多大的话语权，你有什么看法？"
+    },
+    {
+      "en": "Teresa Torres (31:47):\nYeah, this is a tough question. I mean there's such strong opinions about this. I mean I see analogies of the product manager is the decider and they're the CEO of the product. I think this is coming from toxic business culture personally. Business has taught us we all play a role. We have our functional silos. I have territory, you have territory, and we're going to play the internal office politics game. I need to defend my territory and you need to defend your territory.",
+      "zh": "Teresa Torres (31:47):\n嗯，这是个很难回答的问题。大家对此的看法都特别强烈。我看到有人把产品经理类比成拍板的人，说他们是产品的 CEO。我个人认为，这来自有毒的商业文化。商业世界教会我们：每个人都扮演一个角色，我们有各自的职能竖井。我有我的地盘，你有你的地盘，然后我们就开始玩办公室政治那一套。我得守住我的地盘，你也得守住你的地盘。"
+    },
+    {
+      "en": "(32:13):\nThe outcome is that we don't really collaborate. When we don't collaborate, I don't think we build very good products. So if we just go back to real life and when you're hanging out with friends and you're trying to accomplish something, the example I gave is when you're a little kid and you're playing, you don't like to first stop and say, \"What's my role? What's your role?\" I guess it's just not how humans interact. We all collaborate and we all do it intuitively. Business has taught us otherwise.",
+      "zh": "(32:13):\n结果就是我们并没有真正协作。而没有真正的协作，我不认为我们能做出多好的产品。回到现实生活里想想：当你和朋友一起出去玩、想一起完成某件事时——我举过的例子是小时候一起玩耍——你不会先停下来说：\"我的角色是什么？你的角色是什么？\"我想那根本不是人类互动的方式。我们自然而然地就协作起来了。是商业世界把我们教成了另一个样子。"
+    },
+    {
+      "en": "(32:40):\nI'm going to forget the researcher, but there's a really cool ... The marshmallow test experiment. Are you familiar with this? Where teams are given spaghetti sticks and some tape and some string and a marshmallow. They're told to build a structure to get the marshmallow as high as possible.",
+      "zh": "(32:40):\n研究者的名字我一时想不起来了，但有个特别有意思的实验……棉花糖实验。你听说过吗？给每个团队一些意大利面条、一些胶带、一些绳子和一颗棉花糖，让他们搭一个结构，把棉花糖顶得尽可能高。"
+    },
+    {
+      "en": "(32:56):\nA study's been done so many times. It's been replicated a million times with lots of different groups. It's a really cool story because kindergartners outperform almost every adult group, including MBA students. It's really telling. Why is this?",
+      "zh": "(32:56):\n这个研究做过太多次了，在各种不同群体身上重复了上百万次。这个故事特别有意思，因为幼儿园小朋友的表现几乎超过了所有成年人组，包括 MBA 学生。这很说明问题。为什么会这样？"
+    },
+    {
+      "en": "(33:10):\nKindergartners just start doing. They don't worry about their rules. They don't worry about who's in charge. They just brute force trial and error. What do MBA students do? There's posturing, like who has power and who's the decision-maker and who's right? We need a plan and we need to have a strategy. They spend the whole time negotiating this political social space instead of just doing. I really think we've got to learn how to get back to just doing.",
+      "zh": "(33:10):\n幼儿园小朋友直接上手就干。他们不操心规则，不操心谁说了算，就是靠蛮力不断试错。MBA 学生在干什么？他们在摆姿态：谁有权力、谁是决策者、谁是对的？我们得有个计划，得有个战略。他们把全部时间都花在这种政治性的社交博弈上，而不是动手去做。我真心觉得，我们得学会回到\"直接动手做\"的状态。"
+    },
+    {
+      "en": "(33:37):\nAnd so, people think that I'm like Pollyanna naive about this, but I've worked on teams that work this way and I've coached teams that work this way where the trio really does decide. So the trio is the product manager, the designer, and the software engineer. If you've never worked in a well-functioning trio, this breaks people's brains, because they say, \"Well, what are we going to do when we disagree?\" You're going to find an option where you don't disagree.",
+      "zh": "(33:37):\n所以，有人觉得我在这件事上像波莉安娜（Pollyanna）那样天真乐观，但我确实在这样运作的团队里待过，也辅导过这样运作的团队——真的是由三人小组来做决定。所谓三人小组，就是产品经理、设计师和软件工程师。如果你从没在一个运转良好的三人小组里工作过，这套说法会让你脑子转不过来，因为你会问：\"那我们意见不一致的时候怎么办？\"答案是：去找一个你们不会有分歧的选项。"
+    },
+    {
+      "en": "(34:00):\nThe thing is if you only worked on a siloed dysfunctional team, that sounds like a nightmare. But if you've worked on a well-functioning team that's doing discovery well together, you're working from a shared understanding. So your disagreements right away are going to go way down because you're working from a shared understanding, and when you disagree, you recognize, okay, we don't agree, we don't have the best option yet. You keep looking for that better option.",
+      "zh": "(34:00):\n关键在于，如果你只在割裂、失灵的团队里待过，这听起来简直像噩梦。但如果你在一个运转良好、一起把探索做扎实的团队里待过，你们是基于共同理解在工作的。所以分歧一开始就会大幅减少，因为你们有共同的理解基础；而一旦出现分歧，你们会意识到：好吧，我们没达成一致，说明我们还没找到最好的选项。那就继续去找那个更好的选项。"
+    },
+    {
+      "en": "(34:26):\nWhat's hard about talking about this is I fully understand probably 98% of the industry has never worked on a well-functioning product trio, and this idea sounds crazy. But I've also seen it in practice over and over again on really good teams, and there's something magical about it. So I'm going to keep promoting it and I'm going to hope that eventually we get from 2% to 3%. That'll be my little debt I put in the universe.",
+      "zh": "(34:26):\n谈这件事最难的地方在于，我完全清楚，这个行业里大概 98% 的人从没在一个运转良好的产品三人小组里工作过，所以这个想法听起来很疯狂。但我也在真正优秀的团队里一次又一次亲眼见到它奏效，其中有某种魔力。所以我会继续推广它，也希望有一天我们能从 2% 变成 3%。那就算是我给这个世界贡献的一点微薄之力吧。"
+    },
+    {
+      "en": "Lenny (34:49):\nYeah. I was just going to say that you're helping make that change and I'm excited for that to be the way that people operate. And so, maybe one takeaway is if that's something that you're spending a lot of time on and it's causing you a lot of stress, it probably means you're working at a company or on a team that maybe isn't optimal.",
+      "zh": "Lenny (34:49):\n是的。我正想说，你在推动这个改变，我很期待有一天大家都这么工作。所以也许可以总结出一条：如果这件事占用了你大量时间、让你压力很大，那很可能说明你所在的公司或团队并不是最理想的状态。"
+    },
+    {
+      "en": "Teresa Torres (35:05):\nI don't mean that to say there's something wrong with you or your teammates. This is a symptom of business culture. It's how we've been taught to work. So we have to unlearn that. We have to learn new ways of working. We do this in our courses. We force people to work in teams in our courses, and some people really hate it. But I think learning to work well in a team, especially when there's different perspectives and you disagree and how do you reconcile that, is a really important part of product work.",
+      "zh": "Teresa Torres (35:05):\n我不是说你或者你的队友有什么问题。这是商业文化的症状，是我们被教导的工作方式。所以我们得把它忘掉、重新学，学习新的工作方式。我们在课程里就是这么做的：强制要求学员以团队形式协作，有些人非常讨厌这一点。但我认为，学会在团队里好好合作——尤其是当大家视角不同、意见相左时该如何调和——是产品工作中非常重要的一部分。"
+    },
+    {
+      "en": "Lenny (35:32):\nAwesome. Going back to discovery and interviewing, I definitely wanted to ask you what are, I don't know, two or three tips and best practices for interviewing/what are two or three things people usually do wrong that they should try to avoid?",
+      "zh": "Lenny (35:32):\n太棒了。回到探索和用户访谈，我一定想问问你：能不能给出两三条访谈的技巧和最佳实践？或者说，人们常犯的两三个错误是什么，应该怎么避免？"
+    },
+    {
+      "en": "Teresa Torres (35:47):\nYeah. The first one is the questions they're asking. So many people write these who why, how, 50-question long interview protocols. It leads to a cadence of the interview that is not a natural conversation. So I think the first thing to remember is that you're just talking to a human.",
+      "zh": "Teresa Torres (35:47):\n好。第一个是他们问的问题。太多人写出那种\"是谁、为什么、怎么样\"式的、长达 50 个问题的访谈提纲。这会让整场访谈的节奏不像一次自然的对话。所以我觉得第一件要记住的事是：你只是在跟一个人聊天。"
+    },
+    {
+      "en": "(36:06):\nI actually tell people if your interview feels like you're having a beer with a buddy, that's a good sign. It should be that casual and that conversational. But we're not going to get there if I pepper you with 50 questions. We're going to get there by I'm going to collect your story. I'm going to be really curious. I might still have to pepper you with 50 questions to get your story, because there's this conversational norm of I say something, you say something. So I've got to teach you that I want your whole story and help you open up.",
+      "zh": "(36:06):\n我常跟大家说，如果你的访谈感觉像是跟哥们儿喝着啤酒闲聊，那是个好信号。就该那么随意、那么像聊天。但如果我一口气拿 50 个问题轰炸你，是达不到那种状态的。要达到那种状态，我得去收集你的故事，我得真的充满好奇。为了把你的故事挖出来，我可能还是得问你 50 个问题，因为对话有一种默认规范：我说一句，你说一句。所以我得让你明白，我想要的是你完整的故事，并帮你打开话匣子。"
+    },
+    {
+      "en": "(36:36):\nSo that's one piece of it. It's just the cadence of the conversation really should feel like a natural conversation. Then the second piece of it is how do we do that? What's the skill? How do we elicit that story?",
+      "zh": "(36:36):\n这是其中一部分：对话的节奏真的应该像一次自然的交谈。第二部分是：具体怎么做到？靠什么技巧？我们怎么把那个故事引出来？"
+    },
+    {
+      "en": "(36:46):\nI teach in our interviewing class, you really don't have to think about what to ask. You could run an entire interview by asking them one question. In fact, let's role play this a little bit. Lenny, tell me about the last time you watched something on a streaming entertainment service.",
+      "zh": "(36:46):\n我在我们的访谈课上讲过，你其实根本不用费心想该问什么。你完全可以只靠一个问题撑起一整场访谈。不如我们来小小地角色扮演一下。Lenny，跟我说说你上一次在流媒体娱乐服务上看东西是什么时候。"
+    },
+    {
+      "en": "Lenny (37:00):\nJust last night I was watching Obi-Wan Kenobi on Disney+.",
+      "zh": "Lenny (37:00):\n就在昨晚，我在 Disney+ 上看《欧比旺·克诺比》。"
+    },
+    {
+      "en": "Teresa Torres (37:04):\nOkay. Yeah. Great. Okay, so it was last night. Set the scene for me. Where were you?",
+      "zh": "Teresa Torres (37:04):\n好，很好。那就是昨晚。给我描述一下当时的场景，你在哪儿？"
+    },
+    {
+      "en": "Lenny (37:09):\nI was at home on my couch, just lounging.",
+      "zh": "Lenny (37:09):\n我在家，就窝在沙发上闲着。"
+    },
+    {
+      "en": "Teresa Torres (37:11):\nOkay. Tell me about the moment where you decided you wanted to watch something.",
+      "zh": "Teresa Torres (37:11):\n好。跟我说说，你是在哪一刻决定要看点什么的？"
+    },
+    {
+      "en": "Lenny (37:15):\nIt was 8:00 and I'm like, \"It's time to watch something.\"",
+      "zh": "Lenny (37:15):\n当时是八点，我心想：\"该看点东西了。\""
+    },
+    {
+      "en": "Teresa Torres (37:18):\nOkay. Is that part of your normal routine?",
+      "zh": "Teresa Torres (37:18):\n好。这是你平时的固定习惯吗？"
+    },
+    {
+      "en": "Lenny (37:21):\nYeah, in the evenings. It's a good way to unwind and let my brain relax a little bit. Okay,",
+      "zh": "Lenny (37:21):\n是的，晚上都这样。这是个不错的放松方式，能让脑子稍微歇一歇。好，"
+    },
+    {
+      "en": "Teresa Torres (37:25):\nOkay. So you're sitting on the couch, you decided it's time to watch something. What did you do next?",
+      "zh": "Teresa Torres (37:25):\n好。那你坐在沙发上，决定该看点什么了。接下来你做了什么？"
+    },
+    {
+      "en": "Lenny (37:30):\nTurned on the TV, went to Netflix, didn't find anything. Went to Prime, didn't find anything. I'm like, \"Oh yeah, Obi-Wan. Let's check that out.\"",
+      "zh": "Lenny (37:30):\n打开电视，进 Netflix，没找到想看的。又去 Prime，也没找到。然后我想：\"哦对，《欧比旺》。看看那个吧。\""
+    },
+    {
+      "en": "Teresa Torres (37:39):\nOkay. So I literally could continue this entire interview by just saying, \"Oh, you opened Netflix. What happened next? Oh, you didn't find anything. How come?\" All I have to do is just be curious about your experience. What I'm doing with my questions is just helping you tell the timeline.",
+      "zh": "Teresa Torres (37:39):\n好。所以我完全可以把整场访谈就这么继续下去，只需要说：\"哦，你打开了 Netflix。然后呢？哦，你没找到想看的。为什么？\"我要做的只是对你的经历保持好奇。我这些问题起的作用，就是帮你把时间线讲出来。"
+    },
+    {
+      "en": "(37:59):\nSet the scene. I'm situating you back in that moment. Let's remember what you actually did. It was after dinner. You were sitting on the couch. What happened next? I can do that over and over again.",
+      "zh": "(37:59):\n先把场景铺出来。我把你带回那个时刻。我们回忆一下你当时到底做了什么。那是晚饭之后，你坐在沙发上。接下来发生了什么？我可以一遍又一遍地这么做。"
+    },
+    {
+      "en": "(38:09):\nAnd so, one of the reasons why we get bad at interviewing, we're so worried about asking the next question, we stop listening to the interviewee. We just missed everything we were told. We missed those moments of like, \"Oh, there is some friction. You couldn't find something to watch. Tell me about that. What did you consider on Netflix? Let's dig into that.\"",
+      "zh": "(38:09):\n所以，我们访谈做得不好的原因之一，就是太着急想下一个问题问什么，结果不再听受访者说话了。对方告诉我们的东西全被我们漏掉了。我们错过了那些关键节点，比如：\"哦，这里有摩擦。你没找到想看的东西。跟我讲讲这段。你在 Netflix 上都看了些什么？我们深挖一下。\""
+    },
+    {
+      "en": "(38:27):\nIf I work on a team that's trying to help you find something to watch, that's a gold mine. You just told me you went on Netflix, you went on Prime. What were you looking at and what didn't resonate? Is it because you'd watched everything? Is it because it just didn't match your profile? There's so much to explore there.",
+      "zh": "(38:27):\n如果我所在的团队要解决的问题正是帮用户找到想看的内容，那这就是一座金矿。你刚告诉我你上了 Netflix，又上了 Prime。你当时在看什么？哪些没打动你？是因为该看的都看过了？还是因为推荐跟你的画像不匹配？这里面有太多可以挖的东西。"
+    },
+    {
+      "en": "(38:44):\nBut what I see most teams do is they stay really shallow. \"Oh, okay. So you watched Obi-Wan on Prime. Great. Tell me another story.\" We just lost all the value.",
+      "zh": "(38:44):\n但我看到大多数团队的做法都停在很浅的层面。\"哦，好，你在 Prime 上看了《欧比旺》。不错。再讲一个故事吧。\"价值就这么全丢了。"
+    },
+    {
+      "en": "(38:57):\nAnd so, some of it is just slowing down and almost being a five-year-old. You really, instead of saying, \"Why? Why? Why?\" you can say, \"What happened next? What happened next?\"",
+      "zh": "(38:57):\n所以，有一部分功课就是慢下来，几乎像个五岁小孩那样。只不过你不是追问\"为什么？为什么？为什么？\"，而是问\"接下来发生了什么？接下来发生了什么？\""
+    },
+    {
+      "en": "(39:08):\nNow there's this technique of summarize what you heard, show that you're listening to them, bring them back to the moment where you want a little more detail. But, yeah, it's a game-changer. What happens when you collect stories is you hear about things you would've never thought to ask about.",
+      "zh": "(39:08):\n这里有个技巧：把你听到的内容总结一下，让对方知道你在认真听，然后把他带回到你想了解更多细节的那个时刻。这真的能带来质变。当你开始收集故事，你会听到那些你压根想不到要去问的事情。"
+    },
+    {
+      "en": "Lenny (39:23):\nIt's also really fun to share because I'm like, \"Oh, this is fun,\" just talking about what I do.",
+      "zh": "Lenny (39:23):\n而且分享起来还挺有意思的，我会觉得\"哦，这挺好玩\"，就是聊聊自己平时干了什么。"
+    },
+    {
+      "en": "Teresa Torres (39:27):\nI love that you just said that, because people worry. How many times have you heard somebody say, like ... You asked the sales rep, \"Hey, can I talk to your customer?\" and they're like, \"I don't want to ask them a favor.\" It turns out if you collect stories in your interviews, customers love it. Most of the time, in fact the sign that you ran a good interview, is your customer is going to say, \"Wow. When can we do this again?\"",
+      "zh": "Teresa Torres (39:27):\n我特别喜欢你这句话，因为很多人会担心。你听过多少次这种话——你去问销售：\"嘿，我能跟你的客户聊聊吗？\"对方说：\"我不想麻烦他们。\"事实是，如果你在访谈中收集故事，客户是很喜欢的。大多数时候，一场访谈做得好的标志，恰恰是客户会说：\"哇，我们什么时候再来一次？\""
+    },
+    {
+      "en": "Lenny (39:49):\nWow. I love that. The other piece of this that you haven't mentioned is there's a lot of focus on what you've done, not on what you would do or you could do. I imagine that's an important part of this.",
+      "zh": "Lenny (39:49):\n哇，我太喜欢这一点了。还有一层你还没提到：整个过程非常聚焦于你实际做过什么，而不是你会做什么、你能做什么。我猜这也是其中很重要的一环。"
+    },
+    {
+      "en": "Teresa Torres (39:57):\nProduct people are in the business of changing behavior, understanding and changing behavior. I think that's a really big mistake that teams make is, both in their prototype tests and in their interviews, they focus on what people would do, on what people think, on why they think they do something. It's all really unreliable. It's a garbage in, garbage out situation. The real measure is tell me about your behavior. What did you actually do? We have to help people do that.",
+      "zh": "Teresa Torres (39:57):\n做产品的人干的就是改变行为这件事——理解行为，然后改变行为。我觉得团队犯的一个很大的错误是，无论在原型测试还是访谈里，他们都盯着人们\"会怎么做\"、人们怎么想、以及人们认为自己为什么这么做。这些都非常不可靠。垃圾进，垃圾出。真正的衡量标准是：跟我讲讲你的行为。你实际做了什么？我们得帮人们做到这一点。"
+    },
+    {
+      "en": "Lenny (40:25):\nSomething else someone asked that I really wanted to cover is how does this process change as your company grows from early stage to later stage?",
+      "zh": "Lenny (40:25):\n还有人问了个问题，我很想聊一下：随着公司从早期走向后期，这套流程会有什么变化？"
+    },
+    {
+      "en": "Teresa Torres (40:33):\nYeah. In an ideal world, it doesn't change because here's why. If I have a trio and they have an outcome and they're empowered to reach that outcome, and they're interviewing every week and their assumption testing to evaluate solutions, and they're finding things to build and they're driving their outcome, that's a really successful team. They could do that in a three-person company or they could do that in a hundred thousand-person company.",
+      "zh": "Teresa Torres (40:33):\n嗯。理想情况下，它不变。原因是这样：如果我有一个三人小组（trio），他们有一个明确的目标成果（outcome），被授权去达成这个成果，每周都做访谈，通过假设测试来评估方案，不断找到值得做的东西，并且推动成果指标往前走——这就是一个非常成功的团队。他们在三个人的公司里能这么干，在十万人的公司里也能这么干。"
+    },
+    {
+      "en": "(40:58):\nThe primary difference is in a three-person company, there's no adjacent teams. In a hundred thousand-person company, there's a lot of adjacent teams. And so, you probably have some dependencies to manage. But you still should start with an outcome, be empowered to go after it, be empowered to come up with your own solutions.",
+      "zh": "(40:58):\n主要区别在于，三个人的公司里没有相邻团队；十万人的公司里有很多相邻团队。所以你大概会有一些依赖关系需要管理。但你依然应该从一个目标成果出发，被授权去追这个成果，被授权自己想出解决方案。"
+    },
+    {
+      "en": "(41:17):\nWhat's going to be different in that a hundred thousand-person company is you probably have design patterns and libraries you got to rely on for a coherent user experience. You probably have another team that's working adjacent to you that you need to share your discovery work and be aware of what they're working on, because you do need to build a coherent product.",
+      "zh": "(41:17):\n在十万人的公司里，不同之处在于：你可能必须依托既有的设计模式和组件库，才能保证用户体验的一致性；你旁边可能还有另一个团队在做相关的事，你需要把自己的探索工作同步给他们，也要了解他们在做什么，因为你们确实需要做出一个连贯一致的产品。"
+    },
+    {
+      "en": "(41:34):\nAnd so, as our companies get bigger, we have a lot of that lateral collaboration we have to do to make sure we're still building a coherent product. But I think the fundamental base unit stays the same.",
+      "zh": "(41:34):\n所以，随着公司变大，我们要做很多这类横向协作，确保做出来的仍然是一个连贯的产品。但我认为最基本的单元是不变的。"
+    },
+    {
+      "en": "Lenny (41:47):\nSomething that I've seen happen with larger companies, especially as companies grow, is a little bit of cynicism of user research, specifically how few people you talk to and how that leads to you making a decision. How do you respond to those kinds of concerns?",
+      "zh": "Lenny (41:47):\n我在大公司里见过一种情况，尤其是随着公司规模变大：大家对用户研究会有点不以为然，具体就是质疑你只访谈了这么几个人，凭什么据此做决策。你怎么回应这类质疑？"
+    },
+    {
+      "en": "Teresa Torres (42:02):\nI love this. I don't know why product teams suddenly are held to a standard that nobody else is held to. When somebody says something like, \"Why is it reliable to make a decision based on one interview?\" I just flip the question around. Tell me about the decisions you made last week. How many customers did you talk to? What data did you use?",
+      "zh": "Teresa Torres (42:02):\n我很喜欢这个问题。我不明白为什么产品团队突然要被一套别人都不必遵守的标准要求。当有人说\"凭一次访谈就做决策，这靠谱吗？\"我就把问题反过来问：跟我说说你上周做的那些决策。你跟几个客户聊过？你用了什么数据？"
+    },
+    {
+      "en": "(42:20):\nEvery human in business is making decisions with zero data. So I'm going to go with one is better than zero. That's a little bit of a flippant answer, but it's true.",
+      "zh": "(42:20):\n商业世界里每个人都在零数据的情况下做决策。所以我选\"一个总比零个好\"。这个回答有点耍嘴皮子，但它是事实。"
+    },
+    {
+      "en": "(42:32):\nHere's what's happening when that question comes up. I have an opinion that's different than yours. I don't like your conclusion so I'm going to nitpick it. In the product world, unfortunately, everybody in business has an opinion about what we should be building. And so, that's how we face that and we get held to this standard.",
+      "zh": "(42:32):\n这类问题冒出来的时候，真实情况是这样的：我的观点跟你不一样，我不喜欢你的结论，所以我要挑刺。不幸的是，在产品这个领域，公司里每个人都对\"我们该做什么\"有自己的看法。这就是我们面对的处境，也是为什么我们会被这套标准绑住。"
+    },
+    {
+      "en": "(42:52):\nI have a real reason why we can make decisions based on small data. We're in the business of changing behavior, not seeking new knowledge. We have really good feedback loops. And so, we can make decisions based on small experiments because we're going to continue to get bigger feedback loops and more reliable data over time. Especially as we deliver and we do live production prototyping, we actually can get large-scale data. I don't want to start there because we're never going to ship anything.",
+      "zh": "(42:52):\n我们能基于小数据做决策，是有实打实的理由的。我们干的是改变行为的活儿，不是追求新知识。我们有很好的反馈回路。所以我们可以基于小实验做决策，因为随着时间推移，我们会持续拿到更大的反馈回路和更可靠的数据。尤其是当我们交付上线、做线上生产环境的原型验证时，我们其实能拿到大规模数据。我不想一开始就从那里起步，因为那样我们永远发不出任何东西。"
+    },
+    {
+      "en": "(43:17):\nSo there is legitimately a valid reason why we can work on small data, but it's an unfair question, because we're not holding anybody else in business to that standard.",
+      "zh": "(43:17):\n所以，我们能用小数据推进工作，确实有站得住脚的理由。但这个问题本身不公平，因为我们并没有拿同样的标准去要求公司里的其他任何人。"
+    },
+    {
+      "en": "Lenny (43:26):\nAlong those lines, when does it make sense to run an experiment versus rely on user research? Do you have a mental model for how you think about that?",
+      "zh": "Lenny (43:26):\n顺着这个话题：什么时候该跑实验，什么时候该依靠用户研究？你有没有一套思考这个问题的心智模型？"
+    },
+    {
+      "en": "Teresa Torres (43:34):\nOur language around this is terrible. It's so ambiguous. What's an experiment? What's user research? I would say experiments are user research. I'm trying to just dramatically simplify this.",
+      "zh": "Teresa Torres (43:34):\n我们在这件事上的用词糟透了，太含糊。什么叫实验？什么叫用户研究？我会说，实验就是用户研究。我想把这件事大幅简化。"
+    },
+    {
+      "en": "(43:43):\nI think from a discovery standpoint, we have two core activities: qualitative interviewing and assumption testing. And so, with qualitative interviewing, we're trying to learn about the opportunity space. Where do we see unmet needs, pain points, and desires? Interviewing is not the only way to identify opportunities. Observations are actually a better way. I focus on interviewing because it's something we can do sustainably week over week. Most teams don't have the ability to observe their customers every week.",
+      "zh": "(43:43):\n我认为从探索（discovery）的角度看，我们有两项核心活动：定性访谈和假设测试。定性访谈是为了了解机会空间：哪里存在未被满足的需求、痛点和渴望？访谈并不是识别机会的唯一方式，观察其实是更好的方式。我之所以聚焦访谈，是因为它是我们能一周接一周持续做下去的事。大多数团队没有条件每周都去观察自己的客户。"
+    },
+    {
+      "en": "(44:11):\nOn the assumption testing side, for me, anything that helps us evaluate a solution where we're starting with a very specific assumption is an assumption test. So we have experiments that I actually don't even think we should be running, because they're testing the whole idea before we have any idea if that idea has a strong foundation. They're taking too long. They cost too much money. They're taking too much time. So how do I break this down?",
+      "zh": "(44:11)：\n再说假设测试这一侧。对我来说，只要是从一个非常具体的假设出发、帮助我们评估某个解决方案的方法，都算假设测试。所以我们会做各种实验——有些实验我甚至认为根本不该做，因为它们在还没搞清楚这个想法有没有扎实基础之前，就把整个想法拿去验证了。周期太长，花钱太多，耗时太久。那我该怎么把它拆解开来？"
+    },
+    {
+      "en": "(44:37):\nThe first thing is we have to learn how to take an idea and break it into its underlying assumptions. We have to learn how to prioritize those assumptions. Then we have to learn how to run tests that are small enough that they're just testing that assumption.",
+      "zh": "(44:37)：\n第一步，我们得学会把一个想法拆成它背后的那些假设。第二步，学会给这些假设排优先级。然后，学会设计足够小的测试，小到只验证那一个假设。"
+    },
+    {
+      "en": "(44:51):\nThis is all critical because it's what makes continuous discovery sustainable. I tell people to work with three ideas at once, and teams are struggling to test even a single idea. So how's that sustainable? Well, that team that's struggling to test a single idea is still stuck in project-based research world. They're running experiments that take weeks to get results.",
+      "zh": "(44:51)：\n这些都至关重要，因为这正是持续探索能够可持续的关键。我建议大家同时推进三个想法，可很多团队连验证一个想法都很吃力。那怎么可能可持续呢？问题在于，那个连一个想法都测不动的团队，还困在项目式研究的世界里。他们做的实验，要等好几周才能拿到结果。"
+    },
+    {
+      "en": "(45:13):\nWhereas when I talk about assumption testing, I'm working with a team that's running half a dozen to a dozen assumption tests in one week, and those assumptions span three ideas. At the end of the week, they can start to compare and contrast those solutions. So we've got to shift our methods. Continuous discovery is sustainable if we change our behavior, if we change our habits.",
+      "zh": "(45:13)：\n而我讲假设测试时，合作的团队一周能跑六到十二个假设测试，这些假设分布在三个想法上。一周结束时，他们就能开始横向比较这些方案。所以我们必须换方法。只要改变行为、改变习惯，持续探索就是可持续的。"
+    },
+    {
+      "en": "Lenny (45:36):\nFor folks that want to learn more about assumption testing, continuous discovery, all the things that you've been chatting about, where can they find you online and find these courses online?",
+      "zh": "Lenny (45:36)：\n如果有人想进一步了解假设测试、持续探索，以及你刚才聊的这些内容，他们可以在网上哪里找到你、找到这些课程？"
+    },
+    {
+      "en": "Teresa Torres (45:44):\nYeah. So first I'll mention the book, Continuous Discovery Habits. It's available at bookstores around the world. It's in EPUB, paperback, and Audible. Then I do blog about all of this at producttalk.org and our courses are at learn.producttalk.org.",
+      "zh": "Teresa Torres (45:44)：\n好。先说书，《Continuous Discovery Habits》（持续探索的习惯），全球各大书店都能买到，有 EPUB 版、平装版和 Audible 有声版。另外，我在 producttalk.org 上写博客，聊的都是这些话题；我们的课程在 learn.producttalk.org。"
+    },
+    {
+      "en": "Lenny (45:57):\nAwesome. I also love to ask guests, how can listeners be useful to you?",
+      "zh": "Lenny (45:57)：\n太好了。我还喜欢问嘉宾一个问题：听众能为你做点什么？"
+    },
+    {
+      "en": "Teresa Torres (46:01):\nSince the book has come out, the reaction has been unbelievably amazing and a lot of fun. And I'm a little bit overwhelmed by people in the industry who have never been exposed to this way of working having a lot of skepticism that it's possible.",
+      "zh": "Teresa Torres (46:01)：\n书出版之后，反响好得难以置信，也很有意思。但有一点让我有点招架不住：行业里有些人从没接触过这种工作方式，就非常怀疑它到底可不可行。"
+    },
+    {
+      "en": "(46:17):\nSo here's how listeners can be helpful. I didn't make up this way of working. This way of working evolved from teams figuring this out. I see it as I'm looking at how do I collect sustainable practices, making it as easy as possible for other teams to work this way?",
+      "zh": "(46:17)：\n所以听众可以这样帮我。这套工作方式不是我凭空编出来的，它是各个团队在实践中摸索出来的。我把自己看作是在收集那些可持续的做法，让其他团队尽可能容易地照着做。"
+    },
+    {
+      "en": "(46:34):\nSo I think the way listeners can help me is if you've never been exposed to this and you have healthy skepticism, that's awesome. And just ask yourself, imagine if this worked, imagine if this was possible, because I get really tired having to explain to people there really are teams that work this way. I'm sorry that you've never been exposed to it, but there really are teams that have worked this way. If you've never been exposed to that, go look for it. There's lots of evidence of it on the internet.",
+      "zh": "(46:34)：\n所以我觉得听众能帮我的方式是：如果你从没接触过这套方法，抱有合理的怀疑，那很好。但请你也问问自己：假如它真的有效呢？假如它真的可行呢？因为我实在很厌倦一遍遍向人解释，真的有团队是这样工作的。很遗憾你没见过，但确实有团队一直这么干。如果你没见过，就去找找看，网上有大量证据。"
+    },
+    {
+      "en": "Lenny (47:03):\nAmazing. I'm hoping our chat helps fight the fight for that changing of minds. Teresa, thank you so much for being here. I had a blast. I learned a lot. Thank you.",
+      "zh": "Lenny (47:03)：\n太棒了。希望我们这次对话能为改变这些人的观念出一份力。Teresa，非常感谢你来参加节目。我聊得很开心，也学到很多。谢谢你。"
+    },
+    {
+      "en": "Teresa Torres (47:11):\nLenny, thanks so much for having me. This has been fun.",
+      "zh": "Teresa Torres (47:11)：\nLenny，非常感谢你邀请我。这次很愉快。"
+    },
+    {
+      "en": "Lenny (47:15):\nThat was awesome. Thank you for listening. If you enjoyed the chat, don't forget to subscribe to the podcast. You could also learn more at lennyspodcast.com. I'll see you in the next episode.",
+      "zh": "Lenny (47:15)：\n真是精彩。感谢收听。如果你喜欢这次对话，别忘了订阅播客。你也可以在 lennyspodcast.com 了解更多。下期再见。"
+    }
+  ]
+}

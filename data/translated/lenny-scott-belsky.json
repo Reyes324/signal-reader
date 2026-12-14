@@ -1,0 +1,783 @@
+{
+  "id": "lenny-scott-belsky",
+  "title": "Scott Belsky (Adobe / Behance): Taste, creativity & product craft with AI",
+  "author": "Scott Belsky × Lenny Rachitsky",
+  "org": "Adobe / Behance",
+  "category": "Figma & 产品设计",
+  "type": "podcast",
+  "url": "https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/scott-belsky/transcript.md",
+  "wordCount": 11800,
+  "zhCharCount": 24174,
+  "audioFile": "/data/audio/lenny-scott-belsky.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:30:54.268Z",
+  "summaryData": {
+    "title_zh": "Scott Belsky（Adobe/Behance）：AI时代的产品直觉、第一英里体验与混乱中段",
+    "one_liner": "产品靠共情而非执念取胜，AI是资源而非约束，信念决定你该坚持还是转身。",
+    "summary": "Scott Belsky 是 Behance 创始人，公司被 Adobe 收购后一路做到首席产品官，如今转任首席战略官兼设计与新兴产品执行副总裁，同时是 Pinterest、Uber、Airtable 的天使投资人，也是《The Messy Middle》的作者。在这场与 Lenny Rachitsky 的对谈中，他把产品直觉拆解为一门心理学：团队最大的错误是爱上自己的解决方案，而不是对用户的痛苦建立共情——共情往往会直接给出答案，而执念可能偏离真实解法三十度。他反复强调「第一英里」：用户接触新产品的前30秒是懒惰、虚荣且自私的，多数团队却把最后的时间才用来考虑这段体验；而且随着 Photoshop 从数百美元降到每月10美元，用户群从宽容的早期爱好者变成挑剔的实用主义者，onboarding 必须不断重做。关于 AI，他认为应用终将「在我们所在之处迎接我们」，实现个性化引导；AI 更像一个实习生，是回答「如果……会怎样」的资源，而非替代真正独立思考的约束。面对 Vinod Khosla「80%的工作中80%将被 AI 取代」的预测，他把答案落在热情上：热情与主动是可迁移的肌肉记忆。对创业者，他只问一个问题——知道今天所知的一切后，你的信念是更强还是更弱。",
+    "key_points": [
+      "产品直觉的核心是共情而非激情：团队常沉迷于自己构想的解决方案，而对客户痛苦的真实共情才能给出正确解法，否则可能「偏离三十度」。最有效的方法是与客户肩并肩观察他们的一整天，而不只是看他们如何用你的产品，从而补上数据缺失的上下文。",
+      "「第一英里」是被严重低估的增长杠杆：用户在新产品的前30秒是懒惰、虚荣、自私的，不想看引导也不想读文档；多数团队却在开发的最后一英里才考虑用户的第一英里。第一英里包括 onboarding、方向感与默认设置。",
+      "产品市场匹配是动态的：早期用户宽容，后期实用主义者挑剔且不容忍摩擦。Photoshop 从数百美元降到每月10美元后，涌入大量有创意欲望但缺乏技能与耐心的用户，onboarding 必须彻底重构——即使在 Adobe 这样的成熟公司，第一英里仍有巨大机会。",
+      "AI 的角色是让应用「在我们所在之处迎接我们」，把过去只能通用化的引导变成因人而异的体验；但 AI 目前更像实习生（如他投资的 Tome 能瞬间生成演示初稿），应视为回答「如果……会怎样」的资源，而非真正的独立思考本身。",
+      "坚持还是放弃只取决于信念的方向：若历经失败后你对问题与方案的信念比当初更强，那你只是身处「混乱中段」，应当坚持；若「早知道现在这些，我根本不会做」，那就果断退出或转型——人生短暂，失去信念就不该继续创业。"
+    ],
+    "quotes": [
+      "在最初的30秒里，你是懒惰的、虚荣的、自私的。你想极快地搞定事情，想在同事或朋友面前显得体面，想立刻感到成功——你不想看导览，不想读任何东西，不想忍受任何学习曲线。",
+      "大多数团队把打造产品的最后一英里时间，用来思考客户使用产品的第一英里体验。如果你能让更多客户穿过漏斗顶端，你就是世界级的产品团队。",
+      "如果你已经失去了信念，在创业的世界里，你就不该继续做你正在做的事。",
+      "我不知道未来会怎样，但我相信有热情的人总会有一条路。"
+    ],
+    "tags": [
+      "产品直觉",
+      "第一英里体验",
+      "AI与创造力",
+      "Adobe",
+      "Scott Belsky",
+      "混乱中段",
+      "用户共情"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# Lessons on product sense, AI, the first mile experience, and the messy middle | Scott Belsky (Adobe)",
+      "zh": "# 关于产品感、AI、第一英里体验与混乱中段的经验之谈 | Scott Belsky（Adobe）"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 访谈逐字稿"
+    },
+    {
+      "en": "Scott Belsky (00:00:00):\nYeah. I've had this conversation quite a few times over the years with founders and friends who were running a company going sideways or worse and have had this question, \"Should I continue or not?\" I always have the same answer. I basically say, \"How much conviction do you have in the solution you're building?\" I know in the beginning, before you knew all you know now, you had tons of conviction. That's what caused you to leave your job. Now knowing all you know, do you have more or less conviction in the problem and the solution you're building?",
+      "zh": "Scott Belsky (00:00:00):\n是的。这些年我跟不少创始人和朋友聊过这个话题——他们的公司要么停滞不前，要么更糟，于是都会问同一个问题：\"我该不该继续下去？\"我的回答始终如一。我基本上会问：\"你对自己正在打造的解决方案有多少信念？\"我知道，在最初的时候，在你还没掌握现在这些信息之前，你有十足的信念。正是这份信念让你辞掉了工作。那么现在，知道了这一切之后，你对这个问题和你正在打造的解决方案，是更有信念了，还是更没信念了？"
+    },
+    {
+      "en": "(00:00:31):\nAnd I'll tell you, I get different answers. Some people are like, \"Oh, Scott, I mean, I have more conviction. All that I've learned, all the validation I've received from customers, we just haven't figured it out yet. It's driving me crazy. We've tried three times, and it's still like each product fails. But I have more conviction than ever before.\" And for those people, I'm like, \"You know what? You're just in the messy middle. Stick with it. This is par for the course.\" But oftentimes, I'll hear, \"Honestly, if I knew then what I know now, I would not have done this. Holy shit.\"",
+      "zh": "(00:00:31):\n我告诉你，我得到的答案各不相同。有些人会说：\"哦，Scott，我更有信念了。我学到的所有东西、从客户那里得到的所有验证——我们只是还没把它做出来而已。这快把我逼疯了。我们试了三次，每个产品都还是失败。但我的信念比以往任何时候都强。\"对这些人，我会说：\"你知道吗？你只是处在混乱的中段。坚持下去。这是必经之路。\"但很多时候，我听到的是：\"说实话，如果当初我就知道现在这些，我根本不会做这件事。天哪。\""
+    },
+    {
+      "en": "(00:01:01):\nI'm like, \"Then, quit. Your life is short. You have a great team. Pivot. Do something completely different.\" If you've lost conviction, you should not be doing what you're doing in the world of entrepreneurship.",
+      "zh": "(00:01:01):\n我就会说：\"那就退出吧。人生苦短。你有一支很棒的团队。转型吧。去做点完全不同的事。\"如果你已经失去了信念，在创业这个世界里，你就不该继续做手头这件事。"
+    },
+    {
+      "en": "Lenny (00:01:15):\nWelcome to Lenny's Podcast where I interview world-class product leaders and growth experts to learn from their hard one experiences building and growing today's most successful products. Today, my guest is Scott Belsky. Scott is an absolute product legend. He's a former founder, starting a company called Behance that he sold to Adobe where he worked up the ranks to chief product officer, and more recently, to chief strategy officer and executive vice president of design and emerging products. He's also an author of the beloved book, The Messy Middle. He's also an angel investor in companies like Pinterest, Uber, Airtable, Flexport, Warby Parker, and many more.",
+      "zh": "Lenny (00:01:15):\n欢迎来到 Lenny's Podcast。在这里，我会采访世界级的产品负责人和增长专家，从他们打造和壮大当今最成功产品的艰辛经历中学习。今天的嘉宾是 Scott Belsky。Scott 是绝对的产品传奇人物。他曾是一位创始人，创办了 Behance 并将其卖给了 Adobe，之后在 Adobe 一路晋升至首席产品官，最近又出任首席战略官兼设计与新兴产品执行副总裁。他还是备受喜爱的《The Messy Middle》（混乱的中段）一书的作者，同时也是 Pinterest、Uber、Airtable、Flexport、Warby Parker 等众多公司的天使投资人。"
+    },
+    {
+      "en": "(00:01:53):\nIn our wide-ranging conversation, Scott shares his advice on how to build product sense, why you should only build half the features that you want, what it takes to build a successful consumer product. And we spend a lot of time on how AI is likely to change the world of product and the world broadly. Scott is such an insightful and articulate thinker, and I learned a lot from this conversation. With that, I bring you Scott Belsky after a short word from our sponsors.",
+      "zh": "(00:01:53):\n在这场话题广泛的对话中，Scott 分享了他关于如何培养产品感的建议、为什么你应该只做你想做的功能中的一半，以及打造一款成功的消费级产品需要什么。我们还花了大量时间探讨 AI 可能如何改变产品世界乃至整个世界。Scott 是一位极具洞察力、表达清晰的思想者，我从这次对话中学到了很多。接下来，在简短的赞助商介绍之后，就为你带来 Scott Belsky。"
+    },
+    {
+      "en": "(00:02:21):\nThis episode is brought to you by Braintrust, where the world's most innovative companies go to find talent fast so that they can innovate faster. Let's be honest, it's a lot of work to build a company. And if you want to stay ahead of the game, you need to be able to hire the right talent quickly and confidently. Braintrust is the first decentralized talent network where you can find, hire and manage high quality contractors in engineering, design, and product for a fraction of the cost of agencies.",
+      "zh": "(00:02:21):\n本期节目由 Braintrust 赞助播出。全球最具创新力的公司都在 Braintrust 上快速找到人才，从而更快地创新。说实话，打造一家公司要做的事太多了。如果你想保持领先，就需要能够快速且有把握地招到合适的人才。Braintrust 是首个去中心化人才网络，你可以在上面寻找、雇用和管理工程、设计和产品领域的高质量合同工，成本只是外包代理机构的一小部分。"
+    },
+    {
+      "en": "(00:02:48):\nBraintrust charges a flat rate of only 10%, unlike agency fees of up to 70% so you can make your budget go four times further. Plus, they're the only network that takes 0% of what the talent makes, so they're able to attract and retain the world's best tech talent. Take it from DoorDash, Airbnb, Plaid, and hundreds of other high growth startups that have shaved their hiring process from months to weeks at less than a quarter of the cost by hiring through Braintrust network of 20,000 high quality vetted candidates ready to work.",
+      "zh": "(00:02:48):\nBraintrust 只收取 10% 的固定费率，而代理机构的费用高达 70%，这意味着你的预算能发挥出四倍的效果。此外，他们是唯一一家对人才收入抽成 0% 的网络平台，因此能够吸引并留住全球顶尖的技术人才。DoorDash、Airbnb、Plaid 以及数百家其他高速增长的初创公司都可以作证：通过 Braintrust 这个拥有 20,000 名经过严格筛选、随时可以开工的优质候选人的网络招聘，他们把招聘周期从几个月缩短到了几周，成本还不到原来的四分之一。"
+    },
+    {
+      "en": "(00:03:18):\nWhether you're looking to fill in gaps, upskill your staff, or build a team for that dream project that finally got funded, contact Braintrust, and you'll get matched with three candidates in just 48 hours. Visit usebraintrust.com/lenny, or find them in my show notes for today's episode. That's usebraintrust.com/lenny for when you need talent yesterday. This episode is brought to you by Eppo. Eppo is a next generation AB testing platform built by Airbnb alums from modern growth teams. Companies like DraftKings, Zapier, ClickUp, Twitch and Cameo rely on Eppo to power their experiments.",
+      "zh": "(00:03:18):\n无论你是想填补人手空缺、提升团队技能，还是为那个终于拿到融资的梦想项目组建团队，联系 Braintrust，你会在短短 48 小时内匹配到三位候选人。访问 usebraintrust.com/lenny，或者在今天这期节目的 show notes 里找到链接。就是 usebraintrust.com/lenny——当你昨天就需要人才的时候。本期节目还由 Eppo 赞助播出。Eppo 是新一代 A/B 测试平台，由来自现代增长团队的 Airbnb 前员工打造。DraftKings、Zapier、ClickUp、Twitch 和 Cameo 等公司都依靠 Eppo 来驱动他们的实验。"
+    },
+    {
+      "en": "(00:03:54):\nWherever you work, running experiments is increasingly essential. But there are no commercial tools that integrate with a modern growth team stack. This leads to waste of time building internal tools or trying to run your own experiments through a clunky marketing tool. When I was at Airbnb, one of the things that I loved most about working there was our experimentation platform where I was able to slice and dice data by device types, country, user stage. Eppo does all that and more, delivering results quickly, avoiding annoying prolonged analytics cycles, and helping you easily get to the root cause of any issue you discover.",
+      "zh": "(00:03:54):\n无论你在哪里工作，跑实验都变得越来越不可或缺。但市面上没有能与现代增长团队技术栈打通的商业工具。这就导致要么浪费时间自建内部工具，要么勉强用一个笨重的营销工具来跑自己的实验。我在 Airbnb 的时候，最喜欢那里的其中一点就是我们的实验平台——我可以按设备类型、国家、用户阶段等各种维度切分数据。Eppo 不仅能做到这些，还能做得更多：快速给出结果，避免烦人的漫长分析周期，帮你轻松定位所发现问题的根本原因。"
+    },
+    {
+      "en": "(00:04:25):\nEppo lets you go beyond basically through metrics and instead use your north star metrics like activation, retention, subscription and payments. Eppo supports test on the front end, on the back end, email marketing, even machine learning plans. Check out Eppo at getE-P-P-O.com. That's geteppo.com, and 10X your experiment velocity. Scott, welcome to the podcast.",
+      "zh": "(00:04:25):\nEppo 让你不再局限于基础指标，而是可以使用激活、留存、订阅和付费这样的北极星指标。Eppo 支持前端测试、后端测试、邮件营销，甚至机器学习方案。欢迎访问 getE-P-P-O.com 了解 Eppo。就是 geteppo.com，让你的实验速度提升 10 倍。Scott，欢迎来到播客。"
+    },
+    {
+      "en": "Scott Belsky (00:04:52):\nHey, Lenny. And it's great to be here.",
+      "zh": "Scott Belsky (00:04:52):\n嗨，Lenny。很高兴来到这里。"
+    },
+    {
+      "en": "Lenny (00:04:55):\nI don't know if you know this, but it's been a big goal of mine to get you on this podcast since the day I launched it. And so, I'm really excited that you're here. I wanted to start with your role at Adobe. So for the longest time, you're a chief product officer at Adobe. And then recently, I noticed you shifted to this very complicated sounding role. I'm curious what this new role is and then why you made that shift.",
+      "zh": "Lenny (00:04:55):\n不知道你是否知道，从我开播那天起，把你请到这个播客就是我的一大目标。所以你今天能来，我真的很兴奋。我想先聊聊你在 Adobe 的角色。很长一段时间里，你都是 Adobe 的首席产品官。最近我注意到你换到了一个听起来非常复杂的职位。我很好奇这个新角色是什么，以及你为什么做了这个转变。"
+    },
+    {
+      "en": "Scott Belsky (00:05:18):\nWell, in this new role, I'm overseeing strategy and corporate development, all of design across the company and emerging products for the business. If you look back at the last five years or so, it really has been about getting our core products to the cloud, making them collaborative, making some critical and interesting opportunistic acquisitions over the years, ensuring that we have connectivity between the products that we launched, new web apps that meet new types of creatives.",
+      "zh": "Scott Belsky (00:05:18):\n在这个新角色里，我负责战略与企业发展、全公司的设计业务，以及公司的新兴产品。回顾过去五年左右，工作的重心其实是把我们的核心产品搬上云端、让它们具备协作能力，这些年做一些关键而有意思的机会型收购，确保我们推出的产品之间彼此连通，以及推出面向新型创作者的新 Web 应用。"
+    },
+    {
+      "en": "(00:05:49):\nAnd that was a incredible five-year-old chapter. Now with the advent of AI and new and emerging fast-growing businesses we have like the 3D and immersive space, the stock business and how that whole space is being changed by new technology, the idea of bringing that into an organization and being able to focus on that full-time was really exciting to me.",
+      "zh": "(00:05:49):\n那是了不起的五年篇章。如今随着 AI 的到来，以及我们手上那些新兴且快速增长的业务——比如 3D 与沉浸式领域、素材（stock）业务，还有整个领域正如何被新技术改变——把这些整合进一个组织、并能全职专注于此，对我来说真的非常令人兴奋。"
+    },
+    {
+      "en": "Lenny (00:06:13):\nSo what is it that you're doing day-to-day now, just even get it even more concrete? I'm curious what your days are looking like.",
+      "zh": "Lenny (00:06:13):\n那你现在每天具体在做些什么？说得再具体一点。我很好奇你的一天是什么样的。"
+    },
+    {
+      "en": "Scott Belsky (00:06:19):\nWell, I think that it's the strategy of a company always needs to be iterated. And so being tasked with developing the strategy across the entire company, there's no shortage of opportunities and people to meet and things to think about there. Corporate development, certainly like new M&A stuff and integration, all that sort of stuff falls under me as well. And I have a lot of feelings about that having been an entrepreneur that went through integration myself. So it's kind of fun to be on the other side and try to improve it from that vantage point.",
+      "zh": "Scott Belsky (00:06:19):\n我觉得，一家公司的战略永远需要不断迭代。所以当我被赋予制定全公司战略的任务时，机会、要见的人、要思考的事情从来不缺。企业发展方面，新的并购、整合之类的事情也都归我管。作为一个亲身经历过被整合的创业者，我对此有很多感触。所以站在另一边、试着从这个视角去改进它，还挺有意思的。"
+    },
+    {
+      "en": "(00:06:51):\nOn the design side, I spend a ton of time reviewing the design across every product and really trying to raise the bar for the experiences we're shipping. And that's a hard thing to do in a company that has a lot of legacy products and a lot of baggage that comes with them. And on the emerging products side, it's really about the new products we're bringing into the market and how to make them win.",
+      "zh": "(00:06:51):\n在设计这块，我花大量时间评审每一个产品的设计，努力抬高我们交付体验的标准。在一家有大量历史遗留产品、随之而来又有大量包袱的公司里，这件事很难做。而在新兴产品这块，核心就是我们推向市场的新产品，以及如何让它们赢。"
+    },
+    {
+      "en": "Lenny (00:07:12):\nSomething that comes up on this podcast a number of times is how CPOs rarely last at a company. They stay. Like Casey mentioned this and a few other people, they stay around for a couple years, and the best they can do is just take a few swings at how things work, improve a few things and then, the CEO's like, \"No, this isn't great,\" and then find someone else. What do you think has contributed to you surviving and lasting and thriving and taking on more and more responsibility at Adobe?",
+      "zh": "Lenny (00:07:12):\n这个播客里多次提到过一个现象：CPO 在一家公司往往待不长。就像 Casey 和其他几个人提到的，他们通常待个几年，能做的也就是对公司的运作方式挥上几棒、改进几件事，然后 CEO 就说：\"不行，这不太理想\"，接着再去找别人。你觉得是什么让你能在 Adobe 存活下来、长久立足、越做越好，还承担起越来越多的责任？"
+    },
+    {
+      "en": "Scott Belsky (00:07:38):\nWell, in the chief product officer role, I oversaw design, product, and engineering. And I think part of the reason I was even interested in coming into the company and taking this role is that I felt like these boundaries between these functions are at best artificial, at worst really constraining. And I always have felt like a lot of products win not because of the technology but the user's experience of the technology.",
+      "zh": "Scott Belsky (00:07:38):\n在首席产品官这个位置上，我同时管设计、产品和工程。我之所以愿意加入公司、接下这个角色，一部分原因就在于：我觉得这几个职能之间的边界，往好了说是人为划出来的，往坏了说就是实实在在的束缚。我一直觉得，很多产品能赢，靠的不是技术本身，而是用户使用这项技术时的体验。"
+    },
+    {
+      "en": "(00:08:08):\nAnd so, if you have an aligned team that gets that and makes decisions accordingly, I think you can ship better experiences. So a lot of the work I had to do was breaking some of these boundaries down over the years. And I think that a lot of chief product officer roles traditionally don't oversee engineering and sometimes don't even oversee design. And for me, that wouldn't be interesting.",
+      "zh": "(00:08:08):\n所以，如果你有一支认同这一点、并据此做决策的团队，你就能交付更好的体验。这些年我做的很多工作，就是把其中一些边界拆掉。传统上，很多首席产品官并不管工程，有时甚至连设计都不管。对我来说，那样就没意思了。"
+    },
+    {
+      "en": "Lenny (00:08:29):\nZooming into product, if there's a Mount Rushmore of insightful product thinkers, I feel like you'd be on it. And part of the reason is that you have this incredible product sense, whatever that means. It's clear that you have strong product sense. And PMs often talk about the importance of product sense and how to build product sense. And I'm curious, how do you feel like you built your product sense. And what advice would you give to younger PMs looking to build product sense?",
+      "zh": "Lenny (00:08:29):\n具体聊到产品。如果要给最有洞察力的产品思考者立一座\"总统山\"（Mount Rushmore），我觉得你肯定在上面。部分原因是你有极强的产品感——不管这个词到底怎么定义，但很明显你的产品感很强。产品经理们经常讨论产品感有多重要、该怎么培养产品感。我很好奇，你觉得自己是怎么建立起产品感的？对那些想培养产品感的年轻 PM，你会给什么建议？"
+    },
+    {
+      "en": "Scott Belsky (00:08:56):\nFirst of all, I think the biggest mistakes that teams make is they become very passionate about a solution to a problem they're trying to solve as opposed to do everything they can to develop empathy for the customer that's suffering the problem. And oftentimes, the empathy gives you the solution, whereas the passion you have for whatever you think the solution is might be 30 degrees off with the solution actually is.",
+      "zh": "Scott Belsky (00:08:56):\n首先，我觉得团队最大的错误，是对自己想出的某个解决方案变得极其狂热，而不是竭尽全力去共情那个正在被问题折磨的用户。很多时候，共情本身就会给你答案；而你对自己认定的那个方案的一腔热情，可能跟真正的解法偏了 30 度。"
+    },
+    {
+      "en": "(00:09:20):\nAnd so, this development of empathy is a key part of it. And of course, as I think about the discipline of crafting product experiences, to me, it's all about psychology. It's about understanding the natural human tendencies that people have in their most primal moments. I talk a lot about the first mile experiences that we have across any product we use, whether we're a consumer or an enterprise user. In the first 30 seconds of using a new product, you are lazy, vain, and selfish.",
+      "zh": "(00:09:20):\n所以，培养共情是关键的一环。当然，在我看来，打磨产品体验这门手艺，说到底全是心理学——是理解人在最本能的那些时刻会有的天然倾向。我经常讲\"第一英里\"（first mile）体验，也就是我们使用任何一款产品时最初的那段经历，无论你是消费者还是企业用户。在使用一个新产品的头 30 秒里，你是懒惰的、虚荣的、自私的。"
+    },
+    {
+      "en": "(00:09:51):\nYou want to get it done super quickly. You want to look good to your colleagues or to your friends. You want to feel successful very quickly by engaging in this product. You don't want to have to watch a tour or read anything, really endure any learning curve whatsoever.",
+      "zh": "(00:09:51):\n你想飞快地把事办完。你想在同事或朋友面前显得体面。你想一上手就立刻获得成就感。你不想看什么引导教程，不想读任何说明，压根不想忍受任何学习曲线。"
+    },
+    {
+      "en": "(00:10:06):\nOf course, if you can get people through the first 30 seconds, you have so much opportunity to build a more lasting relationship with that customer and have them understand your mission and the full potential of your product. But we need to ground ourselves with the fact that that's really hard to do. It's fascinating to me that most teams spend the final mile of their time building the product, considering the first mile of the customer's experience using the product. If you can just get more customers through that top of funnel, you are a world-class product team. Let's anchor ourselves on just doing that, and let's use psychology to do so.",
+      "zh": "(00:10:06):\n当然，只要你能让用户熬过头 30 秒，你就有大量的机会去和他建立更长久的关系，让他理解你的使命、看到产品的全部潜力。但我们必须清醒地认识到：这件事真的很难。让我觉得很有意思的是，大多数团队在产品开发的最后一英里花的时间，恰恰是在琢磨用户使用产品的第一英里。只要你能让更多用户跨过漏斗最上面那一层，你就是世界级的产品团队。我们就锚定在这一件事上，并且用心理学来做到它。"
+    },
+    {
+      "en": "Lenny (00:10:43):\nAnd just to make sure people understand, when you talk about the first mile, essentially that's the onboarding flow maybe to the activation moment.",
+      "zh": "Lenny (00:10:43):\n为了确保大家理解：你说的\"第一英里\"，本质上就是新手引导流程，一直到激活时刻那一段。"
+    },
+    {
+      "en": "Scott Belsky (00:10:50):\nI think that's right. It's the onboarding flow. It's the initial experience. It's the defaults that you see. It's the orientation of where you are. So many products you actually don't exactly know how you got to where you are and how to get home and where to get help. So I would say it's the onboarding. It's the orientation, and it's the defaults.",
+      "zh": "Scott Belsky (00:10:50):\n我觉得没错。它是新手引导流程，是最初的那段体验，是你看到的默认设置，也是你对\"我现在在哪儿\"的方向感。很多产品里，你其实根本不清楚自己是怎么走到这一步的、怎么回到首页、去哪儿找帮助。所以我会说，它就是引导、方向感和默认设置这三件事。"
+    },
+    {
+      "en": "Lenny (00:11:10):\nYou've been a constant and early advocate of investing in that part of the funnel. And it's interesting how often that comes up on this podcast when people think about how do we improve retention, how do we improve growth. Often, the biggest wins from stories that we get on this podcast are in that part of the flow. And so, another data point to spend more time there. And I wanted to ask you, are you finding even at the stage of Adobe, there's still lots of opportunity in the first mile or do you find that it becomes less and less and less, and then it's less important?",
+      "zh": "Lenny (00:11:10):\n你一直都在很早就倡导要在漏斗的这一环投入。有意思的是，这个话题在本播客里出现的频率非常高——每当大家思考怎么提升留存、怎么提升增长时，我们听到的那些最大收益的故事，往往就发生在流程的这一段。所以这又是一个证据，说明该在这儿多花时间。我想问你：即便到了 Adobe 这个体量，你觉得第一英里里是不是仍然有大量机会？还是说机会越来越少、越来越不重要了？"
+    },
+    {
+      "en": "Scott Belsky (00:11:41):\nThe answer is lots of opportunity. The reason is because the customers change. Every new cohort of new customers is different. The new customers you have in the early stages of your product are typically more willing and forgiving customers. And you might nail the onboarding process for them, and then suddenly realize that, \"Wait, it's not being as effective anymore.\"",
+      "zh": "Scott Belsky (00:11:41):\n答案是：机会依然很多。原因在于用户在变。每一批新用户都不一样。产品早期阶段吸引来的用户，通常更愿意尝试、也更宽容。你可能为他们把新手引导做得很到位，然后突然发现：\"等等，它好像没那么有效了。\""
+    },
+    {
+      "en": "(00:12:02):\nAnd the reason is because now you're engaging more of those pragmatist customers, those later stage customers who are initially more skeptical, less forgiving, less willing to deal with your friction. And so, you have to reimagine the onboarding process all over again. I mean when you look at a product like Photoshop, for example, it used to cost hundreds and hundreds of dollars. Now, ow you can get Photoshop for as little as 10 bucks a month. And so of course, the funnel's a lot larger. A Lot more people come in with creative desires without the skills or the tolerance to develop them. And so, that dictates an entire change in the onboarding experience for a product like Photoshop.",
+      "zh": "(00:12:02):\n原因是，你现在触达的更多是那些务实型用户，是更后期才进来的那批人——他们一开始更怀疑、更不宽容、更不愿意忍受你的摩擦。于是你得把整个新手引导重新构想一遍。就拿 Photoshop 来说，它过去要卖好几百美元，现在最低每月 10 美元就能用上。漏斗自然大了很多，涌进来一大批有创作欲望、但没有相应技能、也没耐心去练出这些技能的人。这就意味着，像 Photoshop 这样的产品，整个新手引导体验都得改。"
+    },
+    {
+      "en": "Lenny (00:12:38):\nIt makes me think of something Shishir, the CEO of Coda, shared about how he's like, \"I don't really buy this idea of product market fit because you have product market fit with your existing users that love it and know about it, and you always don't have product market fit with the people you want to be used the product.\" And it's related to what you're talking about. The newest people joining have no idea what you're doing.",
+      "zh": "Lenny (00:12:38):\n这让我想起 Coda 的 CEO Shishir 分享过的一个观点，他说：\"我其实不太买账 product market fit（产品市场匹配）这个说法。因为你和那些已经爱上你、了解你的现有用户之间是匹配的，但和你希望来用产品的那些人之间，往往并不匹配。\"这跟你说的是一回事——最新加入的那批人，根本不知道你在做什么。"
+    },
+    {
+      "en": "Scott Belsky (00:12:57):\nI agree with that, and I actually think that the role of AI going forward will be to have applications increasingly meet us where we are. To this day, we've always had to generalize onboarding experiences for the most part for everyone. And I'm really excited about the day when kind of products meet us where we are based on what type of user we are.",
+      "zh": "Scott Belsky (00:12:57):\n我同意。而且我认为，AI 未来的作用，就是让应用越来越能\"在我们所在的地方接住我们\"。直到今天，我们的新手引导在很大程度上还是面向所有人做通用化处理。我特别期待有一天，产品能根据我们是什么类型的用户，在我们所在的位置上与我们相遇。"
+    },
+    {
+      "en": "Lenny (00:13:17):\nI have a billion AI-related questions for you. So I'm going to hold off just-",
+      "zh": "Lenny (00:13:17):\n我有十亿个跟 AI 有关的问题想问你，所以先忍一忍——"
+    },
+    {
+      "en": "Scott Belsky (00:13:22):\nNo problem.",
+      "zh": "Scott Belsky (00:13:22):\n没问题。"
+    },
+    {
+      "en": "Lenny (00:13:24):\n... a bit. And I wanted to double click on the empathy piece. So you talk about how to become better at product sense. Empathy and understanding the user's problems is really important. Do you have any advice for someone that wants to build that? What can they actually do to become more empathetic and build that part of their skillset?",
+      "zh": "Lenny (00:13:24):\n……再憋一会儿。我想在\"共情\"这块再深挖一下。你讲到怎么提升产品感，说共情、理解用户的问题非常重要。对于想培养这种能力的人，你有什么建议吗？他们具体能做点什么，让自己更有共情力、把这部分技能建起来？"
+    },
+    {
+      "en": "Scott Belsky (00:13:41):\nWell, the most humbling moments for me as a product leader have always been shoulder to shoulder to customers. Watching them actually go about their day, not just use my product but go about their day because what you end up getting is context for a lot of data that you're missing.",
+      "zh": "Scott Belsky (00:13:41):\n作为产品负责人，最让我感到谦卑的时刻，永远是和用户肩并肩坐在一起的时候。看他们真实地过一天——不只是看他们用我的产品，而是看他们怎么过这一天。因为这样你才能拿到大量缺失数据背后的上下文。"
+    },
+    {
+      "en": "(00:13:56):\nWhen customers are using your product, they're using it amidst everything else around them. In the enterprise, it's all their other meetings and other products and pings that they're getting throughout the day. And as a consumer, it's between dealing with their kids or their loved ones or watching Netflix or whatever the case might be.",
+      "zh": "(00:13:56):\n用户在使用你的产品时，是在周围一大堆事情的夹缝里用的。在企业场景里，那是他们一天中的各种会议、其他各种软件、不断弹出的消息提醒；在消费者场景里，那是在带孩子、陪家人、看 Netflix 之类的事情之间挤出来的时间。"
+    },
+    {
+      "en": "(00:14:14):\nAnd in order to really understand where the customer is and where their mentality is, you have to understand the context in which they're using your product. So part of developing empathy is being shoulder to shoulder and just encountering that reality alongside your customer. And that time, it just gives you better intuition. It helps you understand more. And with empathy, we can then better create quote-unquote, \"for ourselves\" because by developing empathy for others, we're feeling what they're feeling. We can then be the customer. And, of course, we all know some of the best product customers, some of the best products in the world are made when we are the makers are the customer.",
+      "zh": "(00:14:14):\n要真正理解用户处在什么状态、心里在想什么，你就得理解他们使用你产品时所处的上下文。所以培养共情的一部分，就是肩并肩地待着，和用户一起身处那个真实场景。这些时间会给你更好的直觉，让你理解得更多。有了共情，我们就能更好地所谓\"为自己\"做产品——因为当你对别人产生共情，你就在感受他们的感受，你就能成为那个用户。当然，我们都知道，世界上一些最好的产品，恰恰是在\"做产品的人自己就是用户\"的时候诞生的。"
+    },
+    {
+      "en": "Lenny (00:14:51):\nIt makes me think of Marc Andreessen as this awesome code that I always come back to that everyone's time is already allocated. They don't have time for your product. They're not-",
+      "zh": "Lenny (00:14:51):\n这让我想起 Marc Andreessen 的一句话，我总会反复引用：每个人的时间都已经被分配完了。他们没有时间留给你的产品。他们不会——"
+    },
+    {
+      "en": "Scott Belsky (00:14:59):\nThat's right.",
+      "zh": "Scott Belsky (00:14:59):\n没错。"
+    },
+    {
+      "en": "Lenny (00:14:59):\nHow do I find a new app to [inaudible 00:15:01]",
+      "zh": "Lenny (00:14:59):\n我哪有空去找一个新 App 来 [听不清 00:15:01]"
+    },
+    {
+      "en": "Scott Belsky (00:15:01):\nAnd by the way, as a related note, since I know Lenny, you talk to a lot of guests around product-led growth. And sorry, if I'm skipping around here. But-",
+      "zh": "Scott Belsky (00:15:01):\n顺便说一句，还有个相关的话题——我知道 Lenny 你访谈过很多做产品驱动增长（product-led growth）的嘉宾。抱歉，我这儿话题跳来跳去的。不过——"
+    },
+    {
+      "en": "Lenny (00:15:08):\nPlease.",
+      "zh": "Lenny (00:15:08):\n没关系，请讲。"
+    },
+    {
+      "en": "Scott Belsky (00:15:09):\n... I think it's also relevant because everyone's trying to get their products to grow. And the other thing that perplexes me is that product leaders expect people to talk about a product being great. And people don't talk about a product doing exactly what they expected it to do. They talk about a product doing what they didn't expect.",
+      "zh": "Scott Belsky (00:15:09):\n……我觉得这也挺相关的，因为每个人都在想办法让自己的产品增长。另一件让我困惑的事是：产品负责人总指望用户会去夸自己的产品有多好。但人们不会去谈论一个产品\"完全按预期做到了它该做的事\"，他们谈论的是产品做了他们没预料到的事。"
+    },
+    {
+      "en": "(00:15:29):\nAnd you look at a product like Tesla. People are not going and talking about how they had a great drive today, but they're talking about the Easter egg they discovered on the dashboard or the cool new feature that they discovered that is associated with Christmas or whatever.",
+      "zh": "(00:15:29):\n就拿特斯拉这样的产品来说。人们不会到处说\"我今天开车开得真爽\"，他们会说的是自己在中控屏上发现的某个彩蛋，或者跟圣诞节之类的节日相关的某个酷炫新功能。"
+    },
+    {
+      "en": "(00:15:47):\nAnd so, it always is interesting to me. In consumer and even enterprise products maybe especially so, why aren't we optimizing for those things that people wouldn't expect the product to do as a way to get that surprise and delight to talk about it, to develop a relationship with our products? I think that's another piece of the puzzle.",
+      "zh": "(00:15:47):\n所以这件事一直让我觉得很有意思。在消费级产品里，甚至在企业级产品里——可能尤其如此——我们为什么不去专门优化那些用户意料之外的功能？用这种惊喜和愉悦，让他们愿意谈论产品，进而和产品建立起一种关系。我觉得这是拼图里的另一块。"
+    },
+    {
+      "en": "Lenny (00:16:08):\nThat is really interesting, and reminds me of something I just talked about with Gustav from Spotify whose episode might come out before this or after this about how every great consumer product pulls some kind of magic trick and feels like magic to you, like Spotify as an example. And-",
+      "zh": "Lenny (00:16:08):\n这个观点真的很有意思，让我想起我刚跟 Spotify 的 Gustav 聊过的一个话题——他那期节目可能在这期之前发，也可能在之后。他说的是，每一个伟大的消费级产品都会变某种魔术，让你感觉像魔法一样，Spotify 就是个例子。而且——"
+    },
+    {
+      "en": "Scott Belsky (00:16:23):\nI like that, magic, sort of a little mystery, a little intrigue, a little surprise. It's a classic trick that Hollywood uses all the time. Why don't we use it in our own products?",
+      "zh": "Scott Belsky (00:16:23):\n我喜欢这个说法：魔法，一点神秘感，一点悬念，一点惊喜。这是好莱坞一直在用的经典手法。我们为什么不用在自己的产品里呢？"
+    },
+    {
+      "en": "Lenny (00:16:34):\nSo let me pull on that thread a little bit about just consumer products in general. You spent a lot of your career, maybe most of your career in consumer, imagine Adobe. There's a lot of B2B elements now as well. And you also angel invest and you help a lot of consumer companies. And tell me if you agree, but it feels like new consumer products basically never work.",
+      "zh": "Lenny (00:16:34):\n那我顺着这条线再往下聊聊消费级产品这个大话题。你职业生涯的很大一部分，甚至可能是大部分时间，都在做消费级产品——想想 Adobe，当然它现在也有很多 B2B 的成分。你还做天使投资，帮助过很多消费级公司。你看我说得对不对：新的消费级产品基本上就没成过。"
+    },
+    {
+      "en": "(00:16:55):\nAnd if they do work, there's a period where they work, be real, is going through this now clubhouse. Paparazzi went through this. And then, they fail or fade away. Maybe, they come back and then fade away again. I guess, first of all, do you generally agree that consumer is just so rarely successful in consumer products?",
+      "zh": "(00:16:55):\n就算成了，也只是火一阵子。BeReal 现在正在经历这个阶段，Clubhouse 经历过，Paparazzi 也经历过。然后它们就失败了，或者慢慢淡出。也许还会回来一下，然后再淡出一次。所以首先我想问，你大体上同意吗——消费级产品成功的情况实在太少了？"
+    },
+    {
+      "en": "Scott Belsky (00:17:14):\nUber was a consumer product, but it built a network effect that was never there before. It leveraged excess capacity that was always there, but never tapped. It did something under the hood that gave it lasting power. I think of Pinterest, and I was Ben's first seed angel and product advisor.",
+      "zh": "Scott Belsky (00:17:14):\nUber 是个消费级产品，但它建立起了此前从未存在过的网络效应。它利用了一直存在、却从未被调动的闲置运力。它在底层做了某件事，让它有了持久的生命力。我也会想到 Pinterest——我是 Ben 的第一位种子轮天使投资人，也是产品顾问。"
+    },
+    {
+      "en": "(00:17:36):\nAnd with that product, he had this unique insight into the consumer psychology where it was not as much about getting likes and portraying yourself through pictures of you and seeing pictures of friends and all of this sort of anxiety that is induced by that, but rather helping people collect and represent themselves with their interests.",
+      "zh": "(00:17:36):\n在那个产品上，他对消费者心理有一个独特的洞察：重点并不在于获得点赞、用自己的照片塑造形象、看朋友的照片，以及由此引发的种种焦虑；而在于帮助人们收集内容，用自己的兴趣来表达自己。"
+    },
+    {
+      "en": "(00:18:03):\nAnd so again, that was kind of a new insight that I also think developed its own network effect that enabled it to be lasting. And there was a fascinating business component which was it drove a crapload of traffic to every source of every pin, which then got those sites to then put pin buttons themselves because they wanted more traffic.",
+      "zh": "(00:18:03):\n所以这同样算是一个新洞察，我也认为它由此形成了自己的网络效应，让产品得以长久存活。还有一个很有意思的商业环节：它给每一个 pin 的来源网站带去了海量流量，于是那些网站自己也主动加上了 Pin 按钮，因为它们想要更多流量。"
+    },
+    {
+      "en": "(00:18:23):\nSo there were underlying things under the hood again that it's sort of tilting the market in his favor. I think that a lot of these other more recent consumer products are just kind of clever momentary interfaces. And they are in effect at the expense of venture capitalists, R&D for the platforms that already have the network effects and already have the distribution channels and the ad sales and everything else.",
+      "zh": "(00:18:23):\n所以说到底，还是底层的那些东西在起作用，把市场往对他有利的方向撬动。我觉得最近这些消费级产品，很多只是一时的巧妙界面而已。它们实际上是在花风险投资人的钱，替那些已经拥有网络效应、已经拥有分发渠道、广告销售体系和其他一切的平台做研发。"
+    },
+    {
+      "en": "(00:18:50):\nAnd so, I think that's why we're seeing B-reels capabilities now also in TikTok, and you're seeing a lot of flashes in the pan, especially in these creative consumer apps, which I've been paying very close attention to. They're fun and novel. But if they really work, those features are then brought into the native Apple camera, for instance.",
+      "zh": "(00:18:50):\n所以我觉得，这就是为什么我们现在在 TikTok 里也能看到 Reels 那样的功能，也会看到大量昙花一现的产品，尤其是在创意类消费应用这个领域——我一直在非常密切地关注它们。它们有趣、新奇。但如果真的做成了，那些功能随后就会被搬进比如苹果原生相机里。"
+    },
+    {
+      "en": "Lenny (00:19:09):\nSo let's double click on that. I know this is a big question, but just what have you found is important for a new consumer product to work? You mentioned surprise would be great, network effects, maybe a new insight. What else do you find is important for a durable new consumer product to work?",
+      "zh": "Lenny (00:19:09):\n那我们在这儿深入挖一下。我知道这是个很大的问题：你觉得一款新的消费级产品要成功，什么最重要？你提到了惊喜会很好，还有网络效应，也许还有一个新洞察。除此之外，你觉得一款能长久活下去的新消费级产品，还需要什么？"
+    },
+    {
+      "en": "Scott Belsky (00:19:30):\nYeah. And it's interesting because I think my answer 10 years ago would probably be different than my answer today. I think that there is a nimbleness. And maybe, it started in China with these super apps that were able to do everything. And that changed the idea away from the atomized experiences of a decade plus ago where you wanted a specialized product that did exactly what you wanted in a very reduced way.",
+      "zh": "Scott Belsky (00:19:30):\n嗯。有意思的是，我十年前的答案大概会和今天不一样。我觉得现在有一种\"灵活性\"。也许这股趋势是从中国开始的，那些超级应用什么都能干。这就改变了十多年前那种\"原子化体验\"的思路——那时候你想要的是一个专门的产品，用极简的方式精准做好你想做的那一件事。"
+    },
+    {
+      "en": "(00:20:00):\nI think Snapchat emerged under that world. I think Instagram became valuable to Facebook because of that phenomenon. Fast forward to today where all of us are far more technologically literate and we are able to manage a lot more cognitive load in our everyday technology lifestyles. And so suddenly, we don't mind five tabs. We don't mind features hidden and tucked away in menus because we're sort of used to that now.",
+      "zh": "(00:20:00):\n我觉得 Snapchat 就是在那样的世界里冒出来的。我觉得 Instagram 之所以对 Facebook 有价值，也是因为那个现象。再看今天，我们所有人的技术素养都高多了，在日常的数字生活里能承受的认知负荷也大得多。所以突然之间，我们不介意开五个标签页了，也不介意功能藏在菜单深处，因为我们已经习惯了。"
+    },
+    {
+      "en": "(00:20:28):\nAnd so, maybe that's one of the reasons why these established platforms get away with basically copying any novel new capability as opposed to those becoming apps in and of themselves.",
+      "zh": "(00:20:28):\n所以，这也许就是原因之一：那些已经站稳脚跟的平台，可以堂而皇之地把任何新颖的功能抄过去，而这些功能本来是有机会自己长成一款独立应用的。"
+    },
+    {
+      "en": "Lenny (00:20:42):\nSo let me shift a little bit and talk about a tweet that you tweeted about one thing you've learned. You have this amazing thread of just things you have learned over the many years you've been thinking about products and consumer products. And one of them was about how you've learned that, you should do half the things that you want to do, half the features you plan to do, do half the features, offer half the options you want to offer, focus on half the market versus the market you're trying to go after.",
+      "zh": "Lenny (00:20:42):\n那我换个角度，聊聊你发过的一条推文，关于你学到的一件事。你有一个特别棒的推文串，讲你这些年思考产品、思考消费级产品学到的东西。其中一条是说，你学到了：想做的事只做一半，计划做的功能只做一半，想提供的选项只给一半，想覆盖的市场只聚焦一半。"
+    },
+    {
+      "en": "(00:21:12):\nCan you just talk about maybe how you came upon that learning and then also just how do you actually do that? It's like, \"Sure, great. We're going to do half.\" But then, which half? And oh, but someone wants this feature so badly, shoot. We can't do them all.\" So do you have any advice in just how to actually execute that sort of approach?",
+      "zh": "(00:21:12):\n你能讲讲你是怎么悟到这一点的吗？另外，具体该怎么执行？就好像说：\"行，很好，我们只做一半。\"可到底是哪一半？哎呀，但有用户特别想要这个功能，糟糕，我们没法全都做。所以关于怎么真正落地这种做法，你有什么建议吗？"
+    },
+    {
+      "en": "Scott Belsky (00:21:29):\nI mean one of the first comments I'll just make is whenever I'm asked by teams, what features need to be part of their MVP, how do they decide which features they need to ship first and whatever, I always tell them to optimize for the problems they want to have. You want the problem of customers getting through your funnel, feeling successful, using your product and getting value and then saying to you, \"Oh, but I need it on this platform, or I need this capability, or I want to be able to share this.\" I mean you want those problems. So don't do those features now.",
+      "zh": "Scott Belsky (00:21:29):\n我先说一点：每当有团队问我，MVP 里该包含哪些功能、怎么决定先上哪些功能之类的问题，我总是告诉他们——为你想要拥有的问题去做优化。你希望遇到的问题是：客户走完了你的转化漏斗，觉得自己成功了，用上了你的产品、获得了价值，然后跑来跟你说：\"但我需要它支持这个平台\"，或者\"我需要这个能力\"，或者\"我希望能把这个分享出去\"。你想要的是这类问题。所以那些功能现在别做。"
+    },
+    {
+      "en": "(00:22:03):\nOnly do the things that prevent people from getting to the point where they care enough to ask you for anything. Make sure they can get through the signup flow. Make sure they can connect their account. Make sure they can use Google login if they need to, or whatever the case may be.",
+      "zh": "(00:22:03):\n只做那些不做就会卡住用户的事情——卡在他们还没到\"在乎到愿意向你提要求\"的那一步之前。确保他们能走完注册流程，确保他们能关联自己的账号，确保他们在需要时能用 Google 登录，诸如此类。"
+    },
+    {
+      "en": "(00:22:16):\nSo I always remind the teams, optimize for the problems you want to have, and make sure that you eliminate all the brick walls, the major catastrophe-type things that can happen. But in terms of the half, the half-half, I learned this the hard way.",
+      "zh": "(00:22:16):\n所以我总是提醒团队：为你想要拥有的问题做优化，同时确保你清掉了所有的\"砖墙\"，也就是那些可能发生的灾难级问题。至于说\"一半\"，这个\"减半\"的道理，我是吃了苦头才学到的。"
+    },
+    {
+      "en": "(00:22:31):\nWhen Behance was launching back in 2008, I was always trying to hedge us with product features. I wasn't sure if people would be coming to join groups or if people would be coming for the tip exchange where creatives share best practices with one another, or if people were coming to build their portfolios or just share work in progress.",
+      "zh": "(00:22:31):\n2008 年 Behance 上线的时候，我总想用产品功能来给自己上保险。我不确定人们是来加入小组的，还是来\"技巧交流区\"的——创意人在那里互相分享最佳实践；也不确定他们是来搭建作品集的，还是只想分享进行中的作品。"
+    },
+    {
+      "en": "(00:22:54):\nMaybe, it's too much to build a whole project of your work. Maybe, we can allow people just to share snapshots of their work. And so, we actually launched with pretty much all of these features. And then, it was the most complicated form of Behance, was ironically at the beginning.",
+      "zh": "(00:22:54):\n也许把整个作品做成一个完整项目太重了，也许我们可以让大家只发作品的快照。结果我们上线时，几乎把这些功能全都做了。讽刺的是，Behance 最复杂的那个版本，恰恰是最初的版本。"
+    },
+    {
+      "en": "(00:23:10):\nAnd then, what we realized is that some things were taking off, and some things weren't. So I remember when we decided to kill the Tip Exchange. And suddenly, the publishing of projects in the portfolio went up. And we're like, \"Oh my gosh. Projects being published is the core metric and it's what drives the traffic back to Behance. Let's do this again. I don't know, let's kill groups.\"",
+      "zh": "(00:23:10):\n后来我们发现，有些功能火起来了，有些没有。我记得我们决定砍掉 Tip Exchange（技巧交流）板块的时候，作品集里项目的发布量突然就上去了。我们当时就想：\"天哪，项目发布量才是核心指标，是它把流量带回 Behance 的。再来一次吧。要不……把 groups（小组）也砍了？\""
+    },
+    {
+      "en": "(00:23:33):\nAnd so, we killed groups. And lo and behold, more people published more projects. And it was like, \"Wow.\" So actually if you make the whole product about one thing, everyone does that. That core crank operates at 10X the velocity and if that's the most important metric for the business, that's gold. And so, we basically went on a killing spree. And we just started killing things. And over the years, we have actually tried to have this sort of, and I pushed this on many products, things I worked with now whenever you're adding things, consider what you can replace. Consider what you can also remove.",
+      "zh": "(00:23:33):\n于是我们砍掉了小组。你猜怎么着，更多人发布了更多项目。当时的感觉就是：\"哇。\"所以说，如果你让整个产品只围绕一件事，所有人就都会去做那件事。那个核心曲柄的转速会快上十倍，而如果这恰好是对业务最重要的指标，那就是金子。于是我们基本上开启了一场\"屠杀 spree\"，见什么砍什么。这些年我一直想坚持这种做法，也在很多产品上推动过——现在不管我参与哪个产品，只要有人要加东西，我都会说：先想想你能替换掉什么，再想想你能顺手删掉什么。"
+    },
+    {
+      "en": "(00:24:11):\nWhen we updated the portfolio on Behance, I remember we used to have this ability to change the colors of your portfolio in Behance. When people clicked on your profile and saw all your projects, you could control that and add your brand element to it.",
+      "zh": "(00:24:11):\n我们更新 Behance 作品集的时候，我记得以前有个功能，可以改自己作品集的配色。别人点进你的主页、看到你所有项目时，那个页面的颜色是你能控制的，可以把自己的品牌元素加进去。"
+    },
+    {
+      "en": "(00:24:24):\nAnd so, we know. We were like, \"You know what? What would happen if we just took this away? Would people again focus more on projects?\" And so, we took it away. For 24 hours, we had people reaching out to us being like, \"Damn you. How could you take away these controls for color of portfolio?\" After that 24 hours, we basically never heard about it again. All the portfolios look cleaner and more consistent. And people did the core metric more. And so, I just took from that, try to kill things and everything you think you need to do, you probably only need to do half of it.",
+      "zh": "(00:24:24):\n于是我们就琢磨：\"要不干脆把这个功能拿掉？大家会不会更专注于项目本身？\"然后我们就拿掉了。头 24 小时里，一堆人跑来骂我们：\"你们搞什么鬼，凭什么把作品集配色的控制权拿走？\"过了那 24 小时，这事基本就再没人提了。所有作品集看起来都更干净、更统一，而核心指标的完成度也更高。我从这件事里学到的就是：多试着砍东西；凡是你觉得自己必须做的事，大概只需要做一半。"
+    },
+    {
+      "en": "Lenny (00:24:57):\nI wonder if in reality most of the time, you only realize this afterwards versus ahead of time. And that's just the way it is. And then, it's just the seal of sunset, things that aren't actually important.",
+      "zh": "Lenny (00:24:57):\n我在想，现实中大多数时候，你是不是只有事后才意识到这一点，而不是事前就能看清。事情就是这样。然后就只剩下把那些其实并不重要的东西下线掉。"
+    },
+    {
+      "en": "Scott Belsky (00:25:08):\nI do have to say though, Lenny, some of the best product leaders that I've worked with, I do feel like they have this great reductionist or minimalistic tendency by default. They're just very much... They anchor themselves on the one thing they want people to do and do well. And they just are pretty ruthless about everything else, being like, \"Okay, but only if we have a problem with doing this core thing. Okay, put on the back burner.\" And so, it's something I've tried to get better at over the years.",
+      "zh": "Scott Belsky (00:25:08):\n不过 Lenny，我得说一句，我合作过的一些最优秀的产品负责人，我感觉他们天生就有一种很强的\"做减法\"或者说极简主义的倾向。他们非常……他们会把自己锚定在唯一一件希望用户去做、并且做好的事情上。对其他所有东西都相当无情，态度就是：\"行，但只有在这件核心的事出了问题时才考虑。否则先放一边。\"这也是我这些年一直努力想做得更好的地方。"
+    },
+    {
+      "en": "Lenny (00:25:40):\nWhat's really interesting is this is exactly like Matt Mochary who is actually the number one most popular podcast episode talks about when you let people go. And he's helped a lot of CEOs let people go that 100% of the time everything just starts moving faster as soon as you have fewer people. And so, it's the same exact model in people and products.",
+      "zh": "Lenny (00:25:40):\n特别有意思的是，这跟 Matt Mochary 讲裁员的逻辑一模一样——他那期其实是收听量最高的播客节目。他帮很多 CEO 做过裁员，百分之百的情况是，人一变少，所有事情立刻就跑得更快了。所以在人和产品上，完全是同一个模型。"
+    },
+    {
+      "en": "Scott Belsky (00:26:02):\nI think that's right. And that's why I always feel like tough decisions almost always afterwards feel like a relief. And that's true for the product. That's true for people on a team as well.",
+      "zh": "Scott Belsky (00:26:02):\n我觉得没错。这也是为什么我总觉得，艰难的决定做完之后，几乎总会带来一种如释重负的感觉。产品上是这样，团队里的人也一样。"
+    },
+    {
+      "en": "Lenny (00:26:15):\nLet's shift to talking about AI, which I'm really excited about because I know you've been spending a lot of time talking with people about AI, building AI products. You all launched Firefly, which a lot of people are really excited about. You also have this newsletter where you kind of just share your implications on how AI and technology is going to impact the world.",
+      "zh": "Lenny (00:26:15):\n我们来聊聊 AI 吧，这个话题我特别期待，因为我知道你花了大量时间跟人聊 AI、做 AI 产品。你们推出了 Firefly，很多人对此都很兴奋。你还有一份 newsletter，专门分享你对 AI 和技术将如何影响这个世界的思考。"
+    },
+    {
+      "en": "(00:26:33):\nSo I have a lot of questions I'm excited to ask you around this. And I'll just start really broad and maybe this is too big of a question, but just how different do you expect the world to be in, say, five years as a result of AI, both for product builders and then just people in general?",
+      "zh": "(00:26:33):\n所以关于这块我有一堆问题想问你。我先从一个特别宽泛的问题开始，也许这个问题太大了：你觉得比如说五年之后，因为 AI，这个世界会有多大的不同？既包括做产品的人，也包括普通人。"
+    },
+    {
+      "en": "Scott Belsky (00:26:51):\nListen, I'm an optimist. And I feel like our human potential has always been held back by the laws of physics essentially. The mundane, repetitive labor you need to do to get anything done is what holds back our ingenuity. It's the friction. It's the work in workflows that wouldn't it be great if we could just have flow and no work?",
+      "zh": "Scott Belsky (00:26:51):\n这么说吧，我是个乐观主义者。我一直觉得，人类的潜能本质上一直被物理定律卡着。你要做成任何一件事，都得先干一堆枯燥重复的活儿，正是这些活儿拖住了我们的创造力。这就是摩擦力。这就是 workflow（工作流）里的那个 work——要是我们能只有 flow（心流）、没有 work，那该多好？"
+    },
+    {
+      "en": "(00:27:15):\nAnd I think that that's what AI kind of does, is it gets us from workflow to flow. It gets us into this flow state where any idea in your mind's eye, you can start to develop it. I was having this discussion with Howie who runs Airtable actually just earlier today where we were talking about the leader at IBM who announced that he's not going to hire 8,000 people that he would've hired because AI is going to be able to do that work.",
+      "zh": "(00:27:15):\n我觉得 AI 干的就是这件事：把我们从 workflow 带到 flow。它让我们进入那种心流状态，脑子里想到的任何点子，你都可以马上开始把它做出来。就在今天早些时候，我还跟 Airtable 的负责人 Howie 聊到这个，我们谈到 IBM 那位高管宣布，本来要招的 8,000 个人他不招了，因为 AI 能干这些活儿。"
+    },
+    {
+      "en": "(00:27:46):\nAnd what we were talking about was, and how he made the point, as engineers have become much more productive over the years, that doesn't mean that companies have wanted fewer engineers. It actually just means that they demand more of their engineers. And engineers have more possibility to do more.",
+      "zh": "(00:27:46):\n我们当时讨论的是——他也提出了这个观点——这些年工程师的生产力大幅提升，但这并不意味着公司想要更少的工程师。恰恰相反，这意味着公司对工程师的要求更高了，而工程师也有了做更多事情的可能性。"
+    },
+    {
+      "en": "(00:28:02):\nAnd so, if human ingenuity goes up, maybe we actually want to hire more people because if you have more ingenuity per human being, maybe you can actually do more as a company. And maybe, companies that used to have three products will have five products or seven products or 30 products. And maybe, that's actually the trend that we're forgetting is that humans bring this level of ingenuity to every problem and every opportunity. Whereas computers remember like ChatGPT is basically just giving you what it would look like if, right? It's not truly finding edges that will become the center.",
+      "zh": "(00:28:02):\n所以，如果人类的创造力提升了，也许我们反而想招更多人。因为如果每个人身上的创造力更强，一家公司也许就能做更多的事。原来只做三个产品的公司，可能会做五个、七个，甚至三十个产品。也许这才是我们忽略掉的趋势：人类会把这种创造力带到每一个问题、每一个机会上。而计算机呢——你想想，ChatGPT 基本上只是在告诉你\"如果这样，结果大概会长什么样\"，对吧？它并不是真的在寻找那些将来会成为中心的边缘地带。"
+    },
+    {
+      "en": "(00:28:38):\nIt's actually just mining the center. And it's trying to regurgitate the center, which is also very helpful by the way. So I'm optimistic. I think that there will be far more people engaged in delivering experiences. I'm very long the experience economy because I think that there will be some people liberated to focus more on the non-scalable things that really move the needle for experiences for customers. And then, I also am excited about humans having less grudge work to do.",
+      "zh": "(00:28:38):\n它其实是在挖掘中心，然后试图把中心的东西再吐出来——顺便说一句，这也非常有用。所以我是乐观的。我认为会有远远更多的人投身于交付体验这件事。我非常看好体验经济，因为我觉得会有一部分人被解放出来，去专注那些不可规模化、但真正能撬动客户体验的事情。另外，我也很高兴人类要干的苦差事会变少。"
+    },
+    {
+      "en": "Lenny (00:29:09):\nI'm also excited for that. It reminds me it might have a TikTok account, and I have this team that helps with the TikTok and we haven't shared this, but a few of the TikToks are my voice generated with AI. And they just-",
+      "zh": "Lenny (00:29:09):\n这点我也很期待。这让我想起来——我可能有个 TikTok 账号，还有个团队帮我做 TikTok。这事我们没公开说过：其中有几条 TikTok 里的声音是 AI 生成的我的声音。他们就只是——"
+    },
+    {
+      "en": "Scott Belsky (00:29:20):\nWow.",
+      "zh": "Scott Belsky (00:29:20):\n哇。"
+    },
+    {
+      "en": "Lenny (00:29:20):\n... read script. And it's me reading this story. And it sounds sort of like me. And I showed it to a friend. And I was like, \"Do you see anything? You feel weird about this video?\" And he is like, \"No, you sound great. You sound really a great speaker.\" I'm like, \"Okay. Say hi.\"",
+      "zh": "Lenny (00:29:20):\n……念稿子。听起来就是我在讲这个故事，声音也挺像我。我拿给一个朋友看，问他：\"你看这条视频有没有觉得哪里怪怪的？\"他说：\"没有啊，你声音挺好的，讲得真不错。\"我心想：\"行吧。\""
+    },
+    {
+      "en": "Scott Belsky (00:29:35):\nWhile you were reading, instead of reading a script, you can be plotting the course of the next episode.",
+      "zh": "Scott Belsky (00:29:35):\n在你\"念稿\"的那段时间里，你其实可以去规划下一期节目的方向，而不是真的坐在那儿读稿子。"
+    },
+    {
+      "en": "Lenny (00:29:40):\nYeah, exactly. So I totally see what you're talking about there. In the product team, which function do you think will be the most disrupted and/or the most, I don't know, optimized through AI?",
+      "zh": "Lenny (00:29:40):\n对，就是这样。所以我完全明白你在说什么。在产品团队里，你觉得哪个职能会被 AI 冲击得最厉害，或者说——我也不知道该怎么讲——被优化得最彻底？"
+    },
+    {
+      "en": "Scott Belsky (00:29:52):\nWe're entering the era where we collapse the stack in every organization where instead of having to go to someone for anything, you can kind of do more things yourself. It's very empowering to get the answer from data as opposed to having to go to a data scientist or a data analyst in the middle.",
+      "zh": "Scott Belsky (00:29:52):\n我们正在进入一个时代：每个组织内部的\"技术栈\"都会被压缩。以前什么事都得去找某个人，现在你自己就能搞定更多事。直接从数据里拿到答案，而不用中间再去找数据科学家或数据分析师，这是一种很大的赋能。"
+    },
+    {
+      "en": "(00:30:12):\nSo there's going to be far less game of operator across the organization and far more empowerment for people to dig their own rabbit holes, answer their own questions and get things done.",
+      "zh": "(00:30:12):\n所以整个组织里那种传话接力的游戏会少得多，取而代之的是每个人都被赋能，自己去钻自己的兔子洞、回答自己的问题、把事情推进下去。"
+    },
+    {
+      "en": "(00:30:24):\nI happen to believe that that's the advantage typically of small teams, is that they're flat. The stack is collapsed. People all can hear each other in an audible across the room, and that's how they run circles around big stodgy old companies that are dispersed around the world. So maybe, this technology allows cross-functional work and to happen. And I'm excited about that.",
+      "zh": "(00:30:24):\n我一直认为，这恰恰是小团队通常的优势所在：它们是扁平的，栈是被压缩过的。所有人都能听见彼此在房间另一头喊的话，正因如此，它们才能把那些分散在全球各地、臃肿迟钝的老牌大公司甩得团团转。所以也许这项技术能让跨职能协作真正发生。这一点让我很兴奋。"
+    },
+    {
+      "en": "Lenny (00:30:51):\nThat is really interesting. So essentially, what you're saying is a PM will be able to do more design, more engineering, more data potentially. And maybe, one day, it'll be just as good as having a data scientist in your team. But essentially, everyone becomes kind of this unicorn cross-functional mini-team,",
+      "zh": "Lenny (00:30:51):\n这真的很有意思。所以你 basically 是在说，一个 PM 将能做更多设计、更多工程，可能还有更多数据方面的工作。也许有一天，效果会跟团队里配一个数据科学家一样好。但本质上，每个人都变成了那种独角兽式的跨职能迷你团队，"
+    },
+    {
+      "en": "Scott Belsky (00:31:08):\nWhich sort of suggests this idea of meritocracy. It's almost like what if people get promoted an opportunity based on how creative and how much ingenuity they have as opposed to how many reports or bug things they've gone through or whatever else. So there's something about what you're saying that I do think, yes, it's disruptive to the degree that, well, you need a data analyst in the loop. But I also would suggest that again, that data analyst doesn't have to answer redundant requests all day. She can spend time on thinking of other things without the boundaries of functions like we just discussed.",
+      "zh": "Scott Belsky (00:31:08):\n这其实指向了一种\"任人唯才\"的想法。几乎就像是在问：如果人们获得晋升和机会，靠的是他们有多强的创造力和巧思，而不是处理过多少份报告、多少个 bug 之类的东西，会怎么样？所以你说的这些里面有一点我确实认同——是的，它带来的颠覆在于，好吧，你需要一个数据分析师参与进来。但我还是想说，那位数据分析师不必整天应付重复的请求。她可以把时间花在思考别的事情上，不受我们刚才聊到的那些职能边界的限制。"
+    },
+    {
+      "en": "Lenny (00:31:43):\nThis episode is brought to you by rows.com. The world runs on spreadsheets. You probably have a tab open with a spreadsheet right now. But the spreadsheet product you're using today was designed decades ago. And it shows, they live in silos away from your business data. They weren't made to be used on a phone. And if you want to do even the simplest automation, you have to figure out complex scripts that are nightmare to maintain.",
+      "zh": "Lenny (00:31:43):\n本期节目由 rows.com 赞助播出。整个世界都跑在电子表格上。你现在很可能就开着一个表格标签页。但你今天用的这款表格产品，是几十年前设计出来的。这一点看得出来：它们各自孤立，与你的业务数据隔绝；它们不是为手机使用而生的；哪怕你想做最简单的自动化，也得去琢磨复杂的脚本，维护起来简直是噩梦。"
+    },
+    {
+      "en": "(00:32:05):\nRows is different. It combines a modern spreadsheet editor, data integrations with APIs and your business tools and a slick sharing experience that turns any spreadsheet into a beautiful interactive website that you'll be proud to share. If you're writing a report on a growth experiment, you can use Rows to do your analysis on data straight from BigQuery or Snowflake. If you're deep diving on marketing, you can import reports straight from Google Analytics, Facebook Ads, or Twitter, or if you're working with sales, you can natively plug Stripe, Salesforce or HubSpot directly into Rows.",
+      "zh": "(00:32:05):\nRows 不一样。它把现代化的表格编辑器、通过 API 与你的业务工具打通的数据集成，以及流畅的分享体验结合在一起，能把任何一张表格变成一个漂亮的交互式网页，让你乐于分享出去。如果你在写一份增长实验的报告，可以用 Rows 直接分析来自 BigQuery 或 Snowflake 的数据；如果你在深挖营销，可以直接从 Google Analytics、Facebook Ads 或 Twitter 导入报表；如果你在做销售相关的工作，可以把 Stripe、Salesforce 或 HubSpot 原生接入 Rows。"
+    },
+    {
+      "en": "(00:32:36):\nAnd when you're done, you can share your work as a beautiful spreadsheet that's easy to read and embed charts, tables and calculators into Notion Confluence or anywhere on the web. I've already moved some of my favorite spreadsheet templates to Rows. Go to rows.com/lenny to check them out. That's rows.com/lenny. A lot of listeners are product managers. And so just going a little bit further, even within the product management function, how do you see the PM role changing in the next five years as a result of AI?",
+      "zh": "(00:32:36):\n做完之后，你可以把成果作为一张美观易读的表格分享出去，还能把图表、表格和计算器嵌入 Notion、Confluence 或者网上的任何地方。我已经把自己最喜欢的几个表格模板搬到了 Rows 上。去 rows.com/lenny 看看吧。就是 rows.com/lenny。听众里有不少产品经理，所以我们再往下聊一点：即便只在产品管理这个职能内部，你觉得未来五年 PM 这个角色会因为 AI 发生什么变化？"
+    },
+    {
+      "en": "Scott Belsky (00:33:05):\nWell, let me start by saying that I think that the greatest performers I've ever worked with, whether they're designers or product leaders, basically preserve the time to explore lots of possibilities. They call those possibilities down to fewer set. They get feedback on those. They refine them even further.",
+      "zh": "Scott Belsky (00:33:05):\n我先说一点：我共事过的最优秀的人，不管是设计师还是产品负责人，基本上都会留出时间去探索大量可能性。他们把这些可能性收敛到更小的集合，就此获取反馈，再进一步打磨。"
+    },
+    {
+      "en": "(00:33:24):\nAnd then, they present to the team. These are the two or three things I think we should do. And that's the way a great designer works, for example. That is a function of time. If you have the skills and the capabilities, it's just how much time. How much time do you have to explore the full surface area of possibility and find the best possible option.",
+      "zh": "(00:33:24):\n然后他们才向团队汇报：这是我认为我们应该做的两三件事。举个例子，优秀的设计师就是这么工作的。这取决于时间。如果你具备相应的技能和能力，剩下的就只是时间问题——你有多少时间去探索可能性的全部疆域，从中找到最优解。"
+    },
+    {
+      "en": "(00:33:43):\nIn my world, in my mind, generative AI and AI for all, when it talks to me about just product leaders exploring possibilities, this should expand the surface area. I was talking to a pretty well known director in Hollywood world, and he was telling me that he uses ChatGPT. I was like, \"No. Are you serious? You do?\"",
+      "zh": "(00:33:43):\n在我的世界里、在我看来，生成式 AI 和人人可用的 AI，就产品负责人探索可能性这件事而言，应该会把这片疆域扩大。我跟好莱坞一位相当知名的导演聊过，他告诉我他在用 ChatGPT。我当时说：\"不会吧，你是认真的？你也用？\""
+    },
+    {
+      "en": "(00:34:04):\nAnd he was like, \"Yeah, I don't use it to write any scripts.\" But sometimes when I'm developing something with a writing partner, I will ask ChatGPT, \"What would you do?\" And I'll explain the full instance, the full situation in extreme detail. And it will spit out five scenarios. And I actually don't use any of them, but it just gives me more surface area. It tells me the things that I wouldn't want to do, which is also good data. And I just thought that response is so interesting. And so when you ask about product leaders, I think that's what we're going to have, is we're going to have the superpower of exploring far more surface area in far less time.",
+      "zh": "(00:34:04):\n他说：\"是啊，不过我不用它写剧本。但有时候我和编剧搭档一起开发一个东西时，我会问 ChatGPT：'你会怎么做？'我会把整个情境、整个状况极其详细地讲给它听，然后它吐出五个方案。其实我一个都不会用，但它给了我更大的探索面。它告诉我哪些是我不想做的，这也是有用的信息。\"我觉得这个回答特别有意思。所以你问到产品负责人，我认为我们将拥有的正是这种超能力：用少得多的时间，探索大得多的疆域。"
+    },
+    {
+      "en": "Lenny (00:34:41):\nIt reminds me of something I always share about why do you need a PM? Why do you need a designer? Why do you need a researcher? It's not necessarily that they're just very good at these specific skills. It's that they just have time to do this one thing that needs to be done. You can have engineers do the PM role, but they don't have time. They want to code and they'd rather do that. And so, this is really interesting that it connects to. It'll give everyone a little more time to get better at the thing they want to be doing.",
+      "zh": "Lenny (00:34:41):\n这让我想起我经常讲的一个话题：为什么你需要 PM？为什么需要设计师？为什么需要用户研究员？未必是因为他们特别擅长这些具体技能，而是因为他们有时间去做这件必须有人做的事。你完全可以让工程师来干 PM 的活，但他们没时间。他们想写代码，也更愿意写代码。所以这一点联系起来真的很有意思：AI 会给每个人多出一点时间，让他们在自己真正想做的事情上做得更好。"
+    },
+    {
+      "en": "Scott Belsky (00:35:08):\nThat's true.",
+      "zh": "Scott Belsky (00:35:08):\n确实如此。"
+    },
+    {
+      "en": "Lenny (00:35:09):\nIs there anything you're doing with PMs at Adobe at this point that help them leverage these tools and just the ways of working that you're actually using today?",
+      "zh": "Lenny (00:35:09):\n在 Adobe，你们现在有没有做什么事情，帮助 PM 用好这些工具？有哪些你们今天实际在用的工作方式？"
+    },
+    {
+      "en": "Scott Belsky (00:35:18):\nOne of my obsessions has been bringing design earlier into the process of product development. So it's not necessarily AI yet. But it's the idea of designers, first of all, being in the room, even being in the room with some of the customer research and some of the debates around even the value proposition to the customer and some of the things that traditionally happen only with the PMs. I just find that, again, collapsing the stack, if you will. Having the designer hear these things and contribute gives them a golden gut as they are then sitting down later and going through possible interfaces to solve the problem.",
+      "zh": "Scott Belsky (00:35:18):\n我一直执着的一件事，是把设计更早地带进产品开发流程。所以这还不一定是 AI，而是这样一个想法：首先，让设计师在场——甚至参与到一些客户调研中，参与到关于\"给客户提供的价值主张究竟是什么\"这类讨论中，而这些 traditionally 只有 PM 参与。我就是发现，这又回到了所谓的\"压缩层级\"。让设计师听到这些、参与贡献，会让他们养成一种\"黄金直觉\"（golden gut）；等他们后来坐下来推敲各种可能的界面方案来解决问题时，这种直觉就派上用场了。"
+    },
+    {
+      "en": "(00:35:57):\nSo I love bringing design upstream. In fact, that's probably been the cheat code of my career as a product leader, has just been disproportionately empowering design throughout the process. I think what we're going to start seeing is generative AI augmenting the designer's work in real time.",
+      "zh": "(00:35:57):\n所以我特别喜欢把设计往上游拉。事实上，这大概是我作为产品负责人职业生涯里的\"作弊码\"——在整个流程中不成比例地给设计赋能。我认为我们接下来会看到的是，生成式 AI 实时增强设计师的工作。"
+    },
+    {
+      "en": "(00:36:15):\nSo right now, I mean in Photoshop, we're experimenting with instead of just reducing an image and cropping, you can also extend an image. And that's, of course, using generative AI for out painting. And so, you can imagine as you're doing edits in that as well as in other forms of design, getting kind of thumbnails of what you might be trying to accomplish and then touching them, almost like predictive text to go to the next step, to the next step, to the next step and take leaps in the creative process as opposed to incremental steps.",
+      "zh": "(00:36:15):\n比如现在，在 Photoshop 里我们正在试验：除了缩小和裁剪图像，你还可以扩展图像。这当然就是用生成式 AI 做外扩绘制（outpainting）。你可以想象，当你在做这类编辑，以及其他形式的设计时，会看到一些缩略图，展示你可能想达成的效果，然后点一下它们——几乎就像预测输入一样——进入下一步、再下一步、再下一步，在创作过程中实现跳跃式前进，而不是一小步一小步地挪。"
+    },
+    {
+      "en": "(00:36:47):\nI think that that's going to happen far more. And hopefully, product designers, product managers will be involved to some extent in some of these decision points as designers have more options to choose from.",
+      "zh": "(00:36:47):\n我认为这种情况会越来越多。也希望当设计师有了更多选项可选时，产品设计师、产品经理能在某种程度上参与到其中一些决策节点里。"
+    },
+    {
+      "en": "Lenny (00:36:59):\nYou threw out this term golden gut. What is that about?",
+      "zh": "Lenny (00:36:59):\n你刚才抛出了一个词——\"黄金直觉\"。这是什么意思？"
+    },
+    {
+      "en": "Scott Belsky (00:37:02):\nThe golden gut is when you're designing an experience and a flow. You are playing around with all kinds of options. You're moving things around. You're saying, \"Actually, that's too complicated. Maybe I'll separate this one page into three steps as opposed to one page with three steps in a row. How do I break this down? How do I simplify?\"",
+      "zh": "Scott Belsky (00:37:02):\n所谓黄金直觉，就是当你在设计一段体验和流程时，你会摆弄各种各样的方案，把东西挪来挪去。你会说：\"其实这太复杂了。也许我该把这一页拆成三步，而不是在一页里连着放三步。我怎么拆解？怎么简化？\""
+    },
+    {
+      "en": "(00:37:26):\nYou sometimes have instincts like, \"Well wait, what if I just remove this all together? What if you didn't even have this whole series of steps? What if I just had a presumptuous default instead and customers could change it if they think they need to?\"",
+      "zh": "(00:37:26):\n有时候你会冒出这样的直觉：\"等等，如果我干脆把这整块去掉呢？如果压根就不需要这一整套步骤呢？如果我直接给一个大胆的默认设置，客户觉得有必要再自己改呢？\""
+    },
+    {
+      "en": "(00:37:39):\nAnd in some of those sorts of, I wonder if, I wonder if, I wonder if, to me is the difference between a very junior product thinker and a very experienced product thinker? I think experienced product thinkers with that golden gut of, \"Oh my gosh. Wait, reduction of cognitive load.\" Maybe even if 10% of people get confused to get 90% of people far faster through this process is a big win and a great opportunity cost trade off. I think those sorts of little micro-decisions that we make in the process of building products, that's the golden gut.",
+      "zh": "(00:37:39):\n在我看来，正是这些\"我在想能不能……我在想能不能……我在想能不能……\"，区分了非常初级的产品思考者和非常资深的产品思考者。我觉得资深产品思考者带着那种黄金直觉会说：\"天哪，等等，降低认知负荷。\"哪怕有 10% 的人会困惑，但能让 90% 的人更快地走完这个流程，这就是一次巨大的胜利，是很划算的机会成本取舍。我认为我们在打造产品过程中做的这类微小决策，就是黄金直觉。"
+    },
+    {
+      "en": "Lenny (00:38:13):\nI love it. I have not heard that term before. For PMs listening and they're like, \"Okay, AI's happening. I don't know what to do,\" what would be your advice for them to stay ahead and be aware of where things are going and not be left behind?",
+      "zh": "Lenny (00:38:13):\n我很喜欢这个说法，之前没听过这个词。对于那些正在收听、心里想着\"好吧，AI 来了，我不知道该干什么\"的 PM，你会给他们什么建议，让他们保持领先、看清趋势走向、不被落下？"
+    },
+    {
+      "en": "Scott Belsky (00:38:28):\nQuite simply in one word, play. We all have to be playing with this technology. We have to find ways. The risk of becoming more experienced in your career is you get stuck in your ways. And you're like, \"Ah, no. I don't need to have that automatic draft in my email and get ChatGPT to suggest what I want to respond with. I'm fine without that.\" Make sure you try it. Make sure you play with it. Write poems for your friends. Try a lot of these various generative AI tools out there just to see what's possible and pursue every curiosity.",
+      "zh": "Scott Belsky (00:38:28):\n很简单，一个词：玩。我们都必须去玩这些技术，必须想办法去玩。职业生涯越资深，风险就在于你越容易固守自己的老习惯。你会想：\"啊，不用了，我不需要邮件里那个自动草稿，也不需要 ChatGPT 来建议我该怎么回复。没有它我也挺好。\"一定要去试试，一定要去玩一玩。给朋友写写诗。把市面上各种生成式 AI 工具都试一遍，就为了看看有什么可能，然后追着每一个好奇心走下去。"
+    },
+    {
+      "en": "(00:39:06):\nThe reason I started the Implications newsletters is because I was seeing this high velocity of new stuff every day. And I'm like, \"I have to force myself to make sure I understand all of this and think about how these implications will change my business as well as the world that I operate in.\" And there was no better way to do that than to have to write about it, and promise my readers I'll get a monthly thing out there. So I just think we all have to do some version of that.",
+      "zh": "(00:39:06)：\n我之所以开始写 Implications 这份 newsletter，是因为我每天都看到大量新东西以极高的速度涌现。我就想：\"我必须逼自己把这些都搞明白，并且思考这些变化会如何影响我的业务，以及我所处的这个世界。\"而要做到这一点，没有比写作更好的办法了——把它写出来，并向读者承诺每月出一期。所以我觉得，我们每个人都得用某种方式做类似的事。"
+    },
+    {
+      "en": "Lenny (00:39:33):\nLet's plug Implications while we're at it. How do people go subscribe or do they find it?",
+      "zh": "Lenny (00:39:33)：\n既然聊到了，就顺便给 Implications 打个广告吧。大家怎么订阅，或者说去哪儿能找到它？"
+    },
+    {
+      "en": "Scott Belsky (00:39:38):\nYeah. No. It's implications.com. So it's easy to find, but it's a monthly exercise where throughout the month, I try to capture a few things I think are important. And I really try to go deep down the rabbit hole of what the implications are for various parts of our work and life. And it's been a fun exercise. And also, I get some good polarizing feedback in the process.",
+      "zh": "Scott Belsky (00:39:38)：\n好，没问题。网址是 implications.com，很好找。它是一个每月一次的练习：整个月里，我会试着捕捉几件我认为重要的事，然后真正深入地钻进去，探究它们对我们工作和生活的各个方面意味着什么。这个过程挺有意思的，而且我还收到了一些相当两极分化的反馈。"
+    },
+    {
+      "en": "Lenny (00:40:02):\nOh you do? Interesting. You should share that. That'd be interesting, is here's what I'm getting in response to the stuff I'm writing. This also touches on a thread that comes up a lot on this podcast, is the power of just writing to help you think through stuff. A lot of people think my newsletters, I'm just sharing all these things I know. I'm just like, \"I know it in my head. I'm just going to share it in the thing.\" But it's more. The writing helps me figure it out and gives me an excuse. And like you said, it's a forcing function to spend the time crystallizing it. And so, that's another reminder for that.",
+      "zh": "Lenny (00:40:02)：\n哦，真的吗？有意思。你应该分享一下，那会很有意思——\"这是我写的东西收到的回应\"。这也触及了这个播客里经常出现的一条线索：写作本身的力量，它能帮你把事情想清楚。很多人以为我写 newsletter，只是把我已经知道的东西分享出来，好像\"我脑子里已经想明白了，只是把它写出来而已\"。但其实不止如此。写作帮我 figuring out——帮我把事情想通，也给了我一个动手的理由。就像你说的，它是一种强制机制（forcing function），逼你花时间去把想法结晶成形。所以这也是又一次提醒。"
+    },
+    {
+      "en": "Scott Belsky (00:40:29):\nAnd capturing those things, I think, the thing I've kind of learned over the years with writing and also with product development is sometimes you capture these little glimpses and things or sketches, and they become relevant years later. So don't always capture and write because of a foreseeable need for that content. Consider it almost like a back burner that you're constantly tending to. And imagine that three years from now, the stars will align, and this will become invaluable content or some crucial idea for a problem you're facing at the moment.",
+      "zh": "Scott Belsky (00:40:29)：\n还有把这些东西记录下来这件事。我想，这些年无论是写作还是做产品，我学到的一点是：有时候你捕捉到的那些一闪而过的片段、随手画的草图，会在几年之后才变得有用。所以不要总是因为预见到某个内容需求才去记录、去写。你可以把它当成一个一直在小火慢炖的后灶。想象一下，三年之后，各种条件恰好凑齐，这些内容会变得无比宝贵，或者成为你当时正面临的某个问题的关键想法。"
+    },
+    {
+      "en": "Lenny (00:41:03):\nThere's a lot of people actually in your shoes that want to write more and put content out, but that also have a full-time job with a lot of things on your plate. Any advice for actually getting it done the way you've been getting it done?",
+      "zh": "Lenny (00:41:03)：\n其实有很多人和你的处境一样：想多写点东西、多输出内容，但同时又有一份全职工作，手上一堆事。对于怎么像你这样真正把它做成，你有什么建议？"
+    },
+    {
+      "en": "Scott Belsky (00:41:15):\nListen, there's no hack to it other than ruthlessness of time and prioritization saying no to most things. This morning, I went for a run and I was like, \"I have 40 minutes exactly until I have to get in the shower and I have to be somewhere in 30 minutes from that moment.\" I'm going to take those 40 minutes or at least 35 of them, and I'm going to write. I don't care if I write five words or five pages. And it's just a great... Without that discipline though, as you said, it's super hard to get it in the seams of the schedule.",
+      "zh": "Scott Belsky (00:41:15)：\n说实话，这事没什么捷径，唯一的办法就是对时间狠一点、把优先级排清楚，对绝大多数事情说不。今天早上我去跑步，心里想的是：\"我正好有 40 分钟，然后就得去洗澡，洗完澡再过 30 分钟我就得到某个地方。\"那我就用这 40 分钟，至少其中 35 分钟来写作。我不在乎自己写出五个词还是五页纸。这就是一个很好的……但话说回来，正如你所说，如果没有这种自律，想在日程的缝隙里挤出时间写作，真的非常难。"
+    },
+    {
+      "en": "Lenny (00:41:49):\nSpeaking of discipline, you wrote a book called The Messy Middle. And without even talking about what it is, title's pretty... I think people feel like, \"I get it.\" And imagine many people listening are founders or PMs that are feeling like they're in this messy middle. What is one piece of advice for people in this period that you think might help them through the messy middle?",
+      "zh": "Lenny (00:41:49)：\n说到自律，你写过一本书叫《The Messy Middle》（混乱的中间阶段）。都不用讲它具体是什么，光看书名……我觉得大家就会觉得\"我懂了\"。我想很多听众是创始人或产品经理，正感觉自己身处这个\"混乱的中间阶段\"。对于处在这个时期的人，你觉得有哪一条建议能帮他们熬过去？"
+    },
+    {
+      "en": "Scott Belsky (00:42:12):\nThe bottom line is that these years in the middle of whether it's a venture, [inaudible 00:42:19] new startup, old turnaround within a big company, they are messy because they are full of lows. It's very volatile. When you're in those lows, you need to find a way to endure them. You need to endure the anonymity and uncertainty and anxiety.",
+      "zh": "Scott Belsky (00:42:12)：\n归根结底，无论是一个项目、[听不清 00:42:19]、一家新创业公司，还是大公司里的一次老业务转型，中间这几年之所以混乱，是因为它们充满了低谷。波动非常大。当你身处低谷时，你得找到办法撑过去。你得忍受那种无人知晓、充满不确定和焦虑的状态。"
+    },
+    {
+      "en": "(00:42:32):\nI'm sure a lot of listeners, whether they're in big companies or starting their own company, it's hard to be doing something that no one knows or cares about. And I always like to remind myself that the life expectancy of humans a hundred plus years ago was 25 years old. So the idea of spending three to five years of your life on something, especially if it might fail, was a bad decision. And I think biologically, we feel the need for constant rewards and affirmation to stick with something long enough.",
+      "zh": "(00:42:32)：\n我相信很多听众，不管是在大公司还是在自己创业，都体会过：做一件没人知道、也没人在乎的事，是很难的。我总喜欢提醒自己，一百多年前人类的预期寿命只有 25 岁。所以，把生命中三到五年花在一件事上，尤其是它还可能失败，在当时是个糟糕的决定。我觉得从生物本能上说，我们需要持续的奖励和肯定，才能在一件事上坚持足够久。"
+    },
+    {
+      "en": "(00:43:01):\nAnd in fact, most of your listeners were all building things that take many, many years to defy the odds. And we have to overcome our natural human tendencies in this instance by sticking together long enough to figure it out. So how do you do that?",
+      "zh": "(00:43:01)：\n而事实上，你的大多数听众正在做的，都是需要很多很多年才有可能逆转过概率的事。在这种情况下，我们必须克服人类的天性，靠彼此抱团坚持足够长的时间，直到把问题弄明白。那具体怎么做呢？"
+    },
+    {
+      "en": "(00:43:16):\nI mean, obviously, part of it is culture, wanting to serve the customers you serve and working with the team you are working with and that being enough to kind of stick it long enough. I think part of it is short-circuiting the reward system, finding micro goals and milestones that are mutually agreed upon. We're going to celebrate these even though in the greater scheme of things, they don't matter much.",
+      "zh": "(00:43:16)：\n显然，一部分靠文化——你愿意服务你所服务的客户，愿意和现在这个团队共事，光是这些就足以让你撑下去。另一部分，我觉得是给奖励系统\"短路\"一下：找到大家共同认可的小目标和里程碑，然后为它们庆祝，哪怕放在更大的格局里看，它们其实无关紧要。"
+    },
+    {
+      "en": "(00:43:39):\nI think that's a key part of keeping the team and keeping the dream alive. I always like to use the analogy of we're driving our teams across country as product leaders with the windows blacked out in the backseat and everyone's sitting in the backseat. And so, if they don't know what we're doing that we're making progress, this traffic is clearing, we just cross state lines. If they don't receive the narrative, they will go stir-crazy. And so there's a lot of research around progress, be getting progress and how progress is a source of motivation. And so as product leaders, we have to merchandise progress. We have to be the steward of this narrative.",
+      "zh": "(00:43:39)：\n我认为这是留住团队、让梦想不死的关键一环。我常打这样一个比方：作为产品负责人，我们开车带着团队横穿整个国家，但后座的车窗全被涂黑了，所有人都坐在后座。如果他们不知道我们在干什么、不知道我们正在取得进展——这段堵车疏通了、我们刚跨过了州界——如果他们接收不到这套叙事，他们就会憋得发疯。关于\"进展\"有很多研究，讲的是取得进展、以及进展如何成为动力的来源。所以作为产品负责人，我们必须把进展\"陈列\"出来，必须当好这套叙事的管家。"
+    },
+    {
+      "en": "Lenny (00:44:19):\nAnd you touched on this a bit as you were just talking, but there's also this moment where it makes sense to quit like you shouldn't stay with things endlessly. And I guess any advice on just when something is like, \"Okay, you should probably move on from this.\" Makes me think a little bit about there's all these companies that just keep going that maybe shouldn't keep going because they have enough money or they're just like, \"No, founders never quit.\" Any advice or thoughts that you share there?",
+      "zh": "Lenny (00:44:19)：\n你刚才其实稍微提到了一点，但还有另一个时刻：放弃是合理的，你不该无限期地耗在一件事上。我想问的是，什么时候可以判断\"好吧，你大概该往前走了\"？这让我想到有些公司明明不该继续了却还在硬撑，可能因为它们钱还够，或者就是抱着\"创始人永不放弃\"的信条。这方面你有什么建议或想法可以分享？"
+    },
+    {
+      "en": "Scott Belsky (00:44:46):\nYeah. I've had this conversation quite a few times over the years with founders and friends who were running a company going sideways or worse and have had this question, \"Should I continue or not?\" I always have the same answer. I basically say, and I really ask, \"How much conviction do you have in the solution you're building?\"",
+      "zh": "Scott Belsky (00:44:46)：\n有。这些年我和不少创始人、朋友聊过这个话题，他们的公司要么在原地打转，要么更糟，然后问我：\"我该不该继续？\"我的回答永远是同一个。我基本上会说——而且我是真心在问：\"你对你正在做的这个解决方案，还有多少信念？\""
+    },
+    {
+      "en": "(00:45:12):\nI know in the beginning before you knew all know, you had tons of conviction. That's what caused you to leave your job. That's what caused you to take all this risk and hire people and raise money and all this stuff. Now, knowing all you know, do you have more or less conviction in the problem and the solution you're building? And I'll tell you, I get different answers. So some people are like, \"Oh, Scott, I mean I have more conviction. All that I've learned, all the validation I've received from customers, we just haven't figured it out yet. It's driving me crazy. We've tried three times, and it's still like each product fails, but I have more conviction than ever before.\"",
+      "zh": "(00:45:12)：\n我知道，在最开始、你还什么都不知道的时候，你有满满的信念。正是它让你辞掉工作，让你承担所有这些风险、招人、融资，等等。那么现在，你已经知道了这么多，你对这个问题和你正在做的解决方案，信念是更强了还是更弱了？我告诉你，我得到的答案是不一样的。有些人会说：\"Scott，我的信念更强了。我学到的这一切、从客户那里得到的所有验证——我们只是还没搞定而已。这快把我逼疯了。我们试了三次，每个产品都还是失败，但我的信念比以往任何时候都强。\""
+    },
+    {
+      "en": "(00:45:49):\nAnd for those people, I'm like, \"You know what? You're just in the messy middle. Stick with it. This is par for the course.\" But oftentimes, I'll hear, \"Honestly, if I knew then what I know now, I would not have done this. Holy shit. \" I'm like, \"Then quit.\" Your life is short. You have a great team. Pivot. Do something completely different. If you've lost conviction, you should not be doing what you're doing in the world of entrepreneurship.",
+      "zh": "(00:45:49)：\n对这些人，我会说：\"你知道吗？你只是处在混乱的中间阶段。坚持下去，这本来就是必经之路。\"但更多时候我听到的是：\"说实话，如果当初我就知道现在知道的这些，我根本不会做这件事。我的天。\"那我就说：\"那就退出吧。\"人生很短。你有一支很棒的团队。转型，去做点完全不同的事。如果你已经失去了信念，在创业这个世界里，你就不该继续做你正在做的事。"
+    },
+    {
+      "en": "Lenny (00:46:19):\nSometimes, there are moments of that, I imagine. And so, there's probably some spectrum of just how little conviction and how long you felt that, right?",
+      "zh": "Lenny (00:46:19)：\n我想，有时候确实会有那样的时刻。所以这里大概有个程度问题：信念弱到什么程度、这种感觉持续了多久，对吧？"
+    },
+    {
+      "en": "Scott Belsky (00:46:27):\nI think so. But at the same time, listen, we all have ups and downs. We all have good days and bad days. However, I do think that great founders are just... They absolutely know in their core that something needs to exist, and they will just be ruthless and relentless until it does. But if you lose that, I actually don't know if you have the fuel to continue. So listen, you're right. Don't make a bold decision on a bad day. But if the conviction generally dissipates, be open-minded about other options.",
+      "zh": "Scott Belsky (00:46:27)：\n我觉得是这样。但同时，听着，我们都有起有落，都有状态好的日子和糟糕的日子。不过我确实认为，优秀的创始人就是……他们从骨子里确信某个东西必须存在，然后会不顾一切、不达目的不罢休，直到它真的存在。但如果你连这个都丢了，我真不知道你是否还有继续下去的燃料。所以，你说得对：别在糟糕的一天做重大决定。但如果信念总体上在不断消散，那就对其他选项保持开放心态。"
+    },
+    {
+      "en": "Lenny (00:47:03):\nYou do a lot of angel investing, talked to a lot of founders. What is it that you look for? What do you think is important for a startup to show you for it to feel like a good bet that it'll likely work out? What are some of the important attributes that you look for?",
+      "zh": "Lenny (00:47:03):\n你做了很多天使投资，也和大量创始人聊过。你看重的是什么？一家创业公司要向你展示什么，才会让你觉得这是个大概率能成的好标的？你会关注哪些重要特质？"
+    },
+    {
+      "en": "Scott Belsky (00:47:18):\nI'll talk for a few things on team and then a few things on product.",
+      "zh": "Scott Belsky (00:47:18):\n我分两块讲，先说团队的几点，再说产品的几点。"
+    },
+    {
+      "en": "Lenny (00:47:21):\nPerfect.",
+      "zh": "Lenny (00:47:21):\n太好了。"
+    },
+    {
+      "en": "Scott Belsky (00:47:22):\nOn team, I really value founders who listen, who really learn, who long to shake shit up a bit, and also value the mission that they're on more than the money that it yields because I do think that especially during a period of time where you don't have revenue, you're going to need to be motivated by something grander and bolder than revenue.",
+      "zh": "Scott Belsky (00:47:22):\n团队方面，我特别看重这样的创始人：愿意倾听、真正在学习、渴望把现状搅动一下，同时把自己肩负的使命看得比它带来的钱更重要。因为我认为，尤其是在还没有收入的那段时间里，你需要被某种比收入更宏大、更有野心的东西驱动。"
+    },
+    {
+      "en": "(00:47:47):\nI also have an allergic reaction to founders that are real promoters who are constantly trying to sugarcoat the truth, who like to gloss over the hard parts. I've always admired leaders that are optimistic about the future but very pragmatic and somewhat pessimistic about the present. So the founders that I have a great sort of chemistry with are people who are like, \"This is how big the market is. This is how amazing this is. I know this needs to exist.\"",
+      "zh": "(00:47:47):\n我也对那种\"推销型\"创始人过敏——他们总在粉饰真相，喜欢把难的部分一笔带过。我一直欣赏的领导者，是对未来乐观、但对当下非常务实、甚至有点悲观的人。所以真正和我合得来的创始人是这种：\"市场有这么大。这件事有多了不起。我知道它必须存在。\""
+    },
+    {
+      "en": "(00:48:15):\nBut we've got a lot to figure out. There are things that are not working. We don't have these data sets. These are the major obstacles we're struggling with. These are the things that keep me up at night. Those are real people. And you know that in that volatile messy middle that they're going to inevitably go through that their team, their investors are going to have the real truth and they're going to be able to engage and find solutions.",
+      "zh": "(00:48:15):\n但我们还有一堆问题要搞清楚。有些地方跑不通。我们没有这些数据。这些是我们正在硬扛的主要障碍。这些是让我夜里睡不着的事。这才是真实的人。而且你知道，在他们必然要经历的那段动荡混乱的中间阶段里，他们的团队、他们的投资人能拿到真实情况，也就能一起参与进来、找到解法。"
+    },
+    {
+      "en": "(00:48:37):\nSo I really love finding those types of founders, and I'm very wary of the name-dropping overly promoting folks who are unlikely to be able to partner in that way. On the product side, I'm looking for an object model way of thinking about a product that I am confident the will scale and as they solve their problem. And when I say object model, what I mean is it clear whenever you're seeing the product, how it works, where you came from, where you're going?",
+      "zh": "(00:48:37):\n所以我特别喜欢找到这类创始人，而对那些爱搬名人名字、过度推销的人非常警惕，他们不太可能以这种方式和你并肩作战。产品方面，我看的是一种\"对象模型\"（object model）式的产品思考方式——我有信心它能随着问题的解决而扩展。我说的对象模型是指：你在看这个产品的任何时候，是否清楚它是怎么运作的、你从哪儿来、你要去哪儿？"
+    },
+    {
+      "en": "(00:49:11):\nThose are the three questions I always ask when I'm doing product reviews. It's like, \"How did I get here? What do I do now? And what do I do next?\" And I feel like every screen and every product experience, you should be able to answer those three questions. Sometimes, I'll be talking to a team that says they're design driven, says that they're building a incredible product, and they'll show me a demo and I'm like, \"This is all over the place.\" There's no clean clear breadcrumbs and object model for how this thing works. How are they ever going to get people through their funnel? Clearly, they don't value this as a core principle, and that's also always a red flag. And then finally, I just obviously have to believe in the problem they're solving. So those are some of the things I think about.",
+      "zh": "(00:49:11):\n这是我做产品评审时必问的三个问题：\"我是怎么到这儿的？我现在该做什么？接下来我该做什么？\"我觉得每一个界面、每一段产品体验，都应该能回答这三个问题。有时我会碰到一个团队，说自己设计驱动、说自己在做一个了不起的产品，然后给我演示一遍，我心里想的是：\"这也太乱了。\"没有干净清晰的路径指引，也没有一套说明这东西如何运作的对象模型。他们怎么可能让用户走完转化漏斗？显然他们没把这当成核心原则，这同样是个危险信号。最后，我当然还得相信他们要解决的那个问题。这些就是我平时会考虑的一些点。"
+    },
+    {
+      "en": "Lenny (00:49:53):\nAnd you focus primarily on consumer or do you invest all over the place? And I'm asking in case people want to reach out and maybe, \"Hey Scott, you want to [inaudible 00:49:59].\"",
+      "zh": "Lenny (00:49:53):\n你主要投消费级产品，还是什么都投？我问这个是因为可能有人想联系你，说一句\"嘿 Scott，你要不要[听不清 00:49:59]\"。"
+    },
+    {
+      "en": "Scott Belsky (00:49:58):\nYeah. No. I'm pretty agnostic. I look for product design-oriented teams making things that need to exist. Beyond that, I try not to be too prescriptive.",
+      "zh": "Scott Belsky (00:49:58):\n嗯，不，我基本不设限。我找的是以产品设计为导向、在做那些\"必须存在\"的东西的团队。除此之外，我尽量不给自己设太多条条框框。"
+    },
+    {
+      "en": "Lenny (00:50:06):\nOkay. Excellent. Any last words of wisdom that you think impact the way people build product in the world that tens of thousands, hundreds of thousands of listeners listening? Is there anything else you want to share before we get to our very exciting lightning round?",
+      "zh": "Lenny (00:50:06):\n好，非常好。在进入我们非常精彩的快问快答环节之前，还有没有什么最后的智慧之言，是你觉得会影响大家做产品的方式、想分享给正在收听的几万乃至几十万听众的？"
+    },
+    {
+      "en": "Scott Belsky (00:50:20):\nTwo quick things. One, for the moment that we're in, and then one for why we do what we do. For the moment that we're in, we're in a resource-constrained environment. Let's face it. We're all going to have less money, fewer headcount, all that kind of stuff.",
+      "zh": "Scott Belsky (00:50:20):\n快速说两点。一点关于我们当下所处的时刻，另一点关于我们为什么要做这些事。先说当下：我们正处在一个资源受限的环境里。面对现实吧，我们的钱会更少、人头会更少，诸如此类。"
+    },
+    {
+      "en": "(00:50:35):\nAnd I've always found that resourcefulness brings you further than resources despite the fact that over the last seven to 10 years, we've basically thrown resources at every problem. Oh my gosh, this is not scaling. Throw more money at servers. Oh my goodness, we need more people on the social media team. Throw more money at headcounts. We've had a resources way of solving our problems as opposed to a, well, let's refactor how we run that database, or let's refactor how that team answers customer service requests. Let's bring a new technology to make it more efficient. Let's leverage and play with AI to see if that can help us.",
+      "zh": "(00:50:35):\n而我一直发现，\"想办法的能力\"（resourcefulness）比\"资源\"（resources）更能带你走远——尽管过去七到十年，我们基本上是拿资源去砸每一个问题。天哪，这撑不住了，那就多花钱买服务器。天哪，社媒团队人不够，那就多花钱招人。我们一直用\"堆资源\"的方式解决问题，而不是说：我们重构一下那个数据库的运行方式吧，或者重构一下那个团队回应客服请求的流程吧，引入一项新技术让它更高效吧，试试用 AI、玩玩看它能不能帮上忙。"
+    },
+    {
+      "en": "(00:51:11):\nWe are in this era now where we're being forced to be resourceful and to refactor as opposed to hire and throw resources at problems. I think that's a great opportunity. I feel like this is where the best teams are going to build that muscle, that are going to go the distance. That's why all these VCs say it's so cliche that the best companies are always built in errors like these.",
+      "zh": "(00:51:11):\n我们现在进入的这个时代，逼着你去想办法、去重构，而不是靠招人、靠往问题上砸资源。我觉得这是个绝佳的机会。我感觉最好的团队正是在这里练出那块肌肉，也正是他们能走得最远。这就是为什么所有 VC 都说——虽然这话已经很俗套了——最好的公司总是在这样的时代里诞生的。"
+    },
+    {
+      "en": "(00:51:33):\nSo my point number one is capitalize on the crisis, everyone. If resources are carbs, resourcefulness is like muscle. It stays with you. It makes you stronger, and it helps you have a better intuition and better performance over time. And then, I guess taking a step back, I would just encourage folks to recognize that anything amazing in the venture world is ultimately an exception.",
+      "zh": "(00:51:33):\n所以我的第一点是：各位，把危机变成资本。如果资源是碳水化合物，那\"想办法的能力\"就是肌肉。它会留在你身上，让你更强，让你随时间积累出更好的直觉和更好的表现。然后，退一步看，我想鼓励大家意识到：风险投资世界里任何了不起的东西，归根结底都是个例外。"
+    },
+    {
+      "en": "(00:52:05):\nAnd with all of the best practices, Lenny, that you and I just discussed and all the stuff that we read and books and whatever else, I always try to remind myself that at the end of the day, sometimes, exceptions are the rule when it comes to doing something truly transformative and that nothing extraordinary is ever achieved through ordinary means. And so, while we should always take these best practices and, sure, listen to some of the lessons I learned the hard way and whatever else, but at the same time if everyone says you're crazy, you're either crazy or you're really onto something. So take that with a grain of salt.",
+      "zh": "(00:52:05):\nLenny，我们刚才聊的所有最佳实践，还有我们读的那些书和其他东西——我总提醒自己，说到底，当你想做真正具有变革性的事情时，有时候例外才是规则，没有任何非凡之事是靠寻常手段达成的。所以，这些最佳实践当然该吸收，我用惨痛代价换来的那些教训你也当然可以听，但同时，如果所有人都说你疯了，那你要么是真疯了，要么是真摸到了什么了不得的东西。所以这话你也别全信，自己权衡。"
+    },
+    {
+      "en": "Lenny (00:52:41):\nLove that. Speaking of extraordinary, I thought it'd be cool to just give you a chance to talk about what you're doing at Adobe. What are some of the products that you're working on? What should folks know about potentially what's happening in Adobe they may not be aware of?",
+      "zh": "Lenny (00:52:41):\n我很喜欢这段。说到\"非凡\"，我觉得正好给你个机会聊聊你在 Adobe 做的事。你在推进哪些产品？Adobe 内部有哪些大家可能还不知道的进展，值得让大家了解一下？"
+    },
+    {
+      "en": "Scott Belsky (00:52:53):\nYeah. No. Thanks for asking. For us, I would say there's really three trends that are driving or three waves of transformation, I would say, that are driving the strategy right now for us. One is just that people are becoming more creatively confident. It's kind of wild that we're like most confident as five-year-olds creatively when we're drawing and our parents are like, \"Oh my God, that's beautiful. That's amazing. Let's put it on the fridge.\" And then creative confidence kind of goes down from there for most adults, and that's really sad.",
+      "zh": "Scott Belsky (00:52:53):\n嗯，谢谢你问。对我们来说，我会说眼下有三股趋势、或者说三波变革，在驱动我们的战略。第一波是人们变得更有创作自信。说来挺荒诞：我们在创作上最自信的时候大概是五岁——那时我们画画，父母会说\"天哪，太美了，太棒了，贴冰箱上去\"。然后对大多数成年人来说，创作自信就从那儿一路往下掉，这真的很可惜。"
+    },
+    {
+      "en": "(00:53:22):\nAnd with generative AI and tools, we have something called the Adobe Express in market, and our generative AI offering is called Firefly. These types of tools make people feel more creatively confident right away. It's pretty amazing to see people that would never pick up a pen and draw or suddenly feeling confident. So I would say that's like wave number one.",
+      "zh": "(00:53:22):\n借助生成式 AI 和相关工具——我们市面上有一款叫 Adobe Express 的产品，我们的生成式 AI 产品叫 Firefly——这类工具能让人立刻更有创作自信。看到那些原本绝不会拿起笔画画的人突然有了信心，真的挺震撼的。所以这算是第一波。"
+    },
+    {
+      "en": "(00:53:42):\nWave number two that we talked about a little earlier is the fact that creative professionals can now explore 10X the surface area of possibility. These tools are making them so much more efficient. And some people are like, \"Oh my gosh, creative pros are going to be replaced.\" No. No, no, no. They're not. They're just going to find 10X better solutions. They're going to have that capability to explore more possibilities. And that's what makes design great, is finding, exploring more surface area.",
+      "zh": "(00:53:42):\n第二波我们前面稍微聊过：创意专业人士现在能探索的可能性面积是原来的十倍。这些工具让他们的效率大幅提升。有些人会说：\"天哪，创意专业人士要被取代了。\"不，不不不，不会。他们只会找到好十倍的方案，他们会拥有探索更多可能性的能力。而这恰恰是让设计变伟大的原因——去探索更大的可能性面积。"
+    },
+    {
+      "en": "(00:54:10):\nAnd then, I would say the third wave that's fascinating to me is personalization. I think we talked about this a little bit, our apps will meet us where we are. I think that every marketing experience will be increasingly personalized for each of us. Every commerce experience, they'll know who we are. They'll just show us our shoe size and no one else's.",
+      "zh": "(00:54:10):\n第三波让我着迷的是个性化。我们前面也稍微提过：应用会在我们所处的位置与我们相遇。我认为每一次营销体验都会越来越针对我们每个人做个性化。每一次购物体验，它们都会知道我们是谁，只给我们看我们自己的鞋码，而不是别人的。"
+    },
+    {
+      "en": "(00:54:28):\nThese sorts of transformations will really change the entire world of commerce, and content, and media, and everything else. And Adobe has a big digital marketing business that is focused on enabling some of that. So those are factors of strategy that I would say are driving some of the new products we have under development. And now, it's all about let's talk more shit.",
+      "zh": "(00:54:28):\n这类变革会真正改变整个商业、内容、媒体以及其他一切领域。Adobe 有一块很大的数字营销业务，就是在为其中一些变化提供支撑。所以我认为，这些战略层面的因素正在推动我们开发中的一些新产品。好了，现在该聊点更带劲的了。"
+    },
+    {
+      "en": "Lenny (00:54:50):\nI love that. You need a banner of that. It's been amazing to watch Adobe's rise over the last decade. It just felt like it was going nowhere. And all of a sudden, it's a juggernaut. And so, great work, Scott and everyone else involved. But with that, we've reached our very exciting lightning round. I've got six questions for you. We'll try to go through it pretty fast. Sound good?",
+      "zh": "Lenny (00:54:50):\n我喜欢这句话。你得把它做成一条横幅挂起来。过去十年看着 Adobe 一路崛起，真的很精彩。之前感觉它一直停滞不前，突然之间就成了巨头。干得漂亮，Scott，还有所有参与其中的人。说到这里，我们就进入非常令人期待的快问快答环节了。我有六个问题要问你，咱们尽量快速过一遍。可以吗？"
+    },
+    {
+      "en": "Scott Belsky (00:54:50):\nOkay.",
+      "zh": "Scott Belsky (00:54:50):\n好。"
+    },
+    {
+      "en": "Lenny (00:55:09):\nOkay. Sound excited. Here we go.",
+      "zh": "Lenny (00:55:09):\n行。听起来还挺兴奋。开始吧。"
+    },
+    {
+      "en": "Scott Belsky (00:55:12):\nSounds good. Let's do it.",
+      "zh": "Scott Belsky (00:55:12):\n没问题，来吧。"
+    },
+    {
+      "en": "Lenny (00:55:12):\nLet's do it. What are two or three books that you've recommended most to other people?",
+      "zh": "Lenny (00:55:12):\n开始。你最常推荐给别人的两三本书是什么？"
+    },
+    {
+      "en": "Scott Belsky (00:55:19):\nFirst is Build by Tony Fadell. Tony is just an amazing, charismatic, deeply pragmatic, product builder. He's been brave enough to do both Adams and Bits as he says. And his book is just chock-full of wisdom. I do appreciate some of these kind of laws of nature, laws of power type books. I love psychology books.",
+      "zh": "Scott Belsky (00:55:19):\n第一本是 Tony Fadell 的《Build》。Tony 是个了不起的人，有魅力、极其务实，是个真正的产品打造者。用他自己的话说，他既有勇气做 Atoms（硬件实体），也有勇气做 Bits（软件比特）。他这本书里满是智慧。我确实很欣赏这类讲\"自然法则\"\"权力法则\"的书。我很喜欢心理学书籍。"
+    },
+    {
+      "en": "(00:55:47):\nI'm trying to think of some offhand that have really struck me. But understanding the natural human tendencies of people, I think the laws of power talks about tons of wars over centuries and what sorts of natural human tendencies or inequalities drove massive rebellions and revolutions. These sorts of insights, believe it or not, parlay into decisions we make in products and making people feel successful and productive. So I don't know. I love those books just because I think that they remind us of the limitations and opportunities or possibilities of humanity.",
+      "zh": "(00:55:47):\n我一时想不起具体哪几本特别打动我。但理解人类的天性倾向这件事——我觉得《权力的法则》讲了几个世纪以来大量的战争，以及是哪些人性倾向或不平等引发了大规模的叛乱和革命。信不信由你，这类洞察可以转化到我们做产品时的决策上，转化到如何让人感到成功、感到高效上。所以我说不清，我就是喜欢这类书，因为它们提醒我们人性的局限，以及其中的机会与可能性。"
+    },
+    {
+      "en": "Lenny (00:56:27):\nWhat is a favorite recent movie or TV show?",
+      "zh": "Lenny (00:56:27):\n最近有什么喜欢的电影或电视剧？"
+    },
+    {
+      "en": "Scott Belsky (00:56:29):\nWhat I love is these documentaries about the cosmos and about the edge of our understanding of black holes and what happens out there in space. So I don't remember. I know one is called Cosmos on Netflix. There are a few of them. But in my downtime, I get lost in some series like that.",
+      "zh": "Scott Belsky (00:56:29):\n我特别喜欢那些关于宇宙的纪录片，讲我们对黑洞认知的边界，讲太空深处到底发生了什么。具体名字我记不清了，我知道有一部叫《Cosmos》，在 Netflix 上。这类片子有好几部。空闲的时候，我就会沉浸在这种系列片里。"
+    },
+    {
+      "en": "Lenny (00:56:49):\nYou have kids, one or more kids.",
+      "zh": "Lenny (00:56:49):\n你有孩子，一个或者不止一个。"
+    },
+    {
+      "en": "Scott Belsky (00:56:51):\nYes.",
+      "zh": "Scott Belsky (00:56:51):\n是的。"
+    },
+    {
+      "en": "Lenny (00:56:52):\nWhat are you doing to help them plan for this future?",
+      "zh": "Lenny (00:56:52):\n你在做些什么，帮他们为这样的未来做准备？"
+    },
+    {
+      "en": "Scott Belsky (00:56:54):\nI think about this all the time. What are our children going to do in a world where if you believe Vinod Khosla's prediction that 80% of the work, of 80% of jobs will be replaced by AI, what will people do? As we talked about their ingenuity will be unleashed, that's great. But ultimately, I always revert back to this one belief that if people are passionate, they become successful in something.",
+      "zh": "Scott Belsky (00:56:54):\n我一直在想这个问题。如果你相信 Vinod Khosla 的预测——80% 的工作中 80% 的部分会被 AI 取代——那我们的孩子将来要做什么？人们还能做什么？就像我们前面聊的，他们的创造力会被释放出来，这很好。但归根结底，我总是回到一个信念：只要一个人有热情，他就能在某件事上做出成就。"
+    },
+    {
+      "en": "(00:57:21):\nSo I've always just been focused on trying to make sure that they find something they're super passionate about. And it doesn't even matter if the thing they find now is the thing they do later because I do believe that passion in itself and taking initiative on your passion is a muscle memory that once you develop it... I have a daughter who loves horseback riding. I don't know if she's going to do horseback riding forever or whatever. But I think that the passion that she has for it, and this desire to be better and to constantly learn more and do more, that in itself is like a replicable muscle memory. So I don't know what the future holds, but I believe that passionate people will always have a path.",
+      "zh": "(00:57:21):\n所以我一直专注于确保他们能找到自己真正热爱的东西。哪怕他们现在找到的这件事，跟以后要做的事不一样，也没关系。因为我相信，热情本身，以及为热情主动付诸行动，是一种肌肉记忆，一旦养成……我有个女儿特别爱骑马。我不知道她会不会一辈子骑马还是怎样。但我觉得，她对这件事的热情，那种想变得更好、不断学更多、做更多的渴望，本身就是一种可复制的肌肉记忆。所以我不知道未来会怎样，但我相信，有热情的人永远会有路可走。"
+    },
+    {
+      "en": "Lenny (00:58:01):\nLove that. What's a favorite interview question you like to ask when you're interviewing people?",
+      "zh": "Lenny (00:58:01):\n说得好。面试时你最喜欢问的一个问题是什么？"
+    },
+    {
+      "en": "Scott Belsky (00:58:05):\nThere's a real one, and there's a snarky one. So I do love trying to understand if people are introspective. And so, I like asking about something people have learned about themselves that reveal the limitation in how they work. It's a way to test introspection. And once this person hits their limits or struggles, can they be open and introspective or are they going to blame and point fingers? So I do ask that. I also like the question, like, \"Do you consider yourself lucky?\" I think it's a fascinating question because also some people who are super insecure about where they are and how they got there and might decline admitting luck, those who are comfortable should admit that they were lucky, I mean, I think the truth is we're all very lucky and certainly privileged. And I just think that that's always an interesting conversation.",
+      "zh": "Scott Belsky (00:58:05):\n有一个正经的，还有一个略带调侃的。我很想知道一个人是否善于自省。所以我喜欢问：你对自己有什么样的认识，揭示了你在做事方式上的局限？这是检验自省能力的一种方式。当这个人碰到自己的极限或者陷入困境时，他能坦诚地反思自己，还是会去怪罪别人、指责他人？所以我确实会问这个。我还喜欢问：\"你觉得自己幸运吗？\"我觉得这是个很有意思的问题，因为有些人对自己所处的位置、以及自己是怎么走到这一步的极度不自信，可能不愿承认运气的作用；而内心笃定的人应该愿意承认自己是幸运的。我的意思是，事实是我们所有人都非常幸运，也确实享有各种优势。我总觉得这是个很有意思的话题。"
+    },
+    {
+      "en": "Lenny (00:59:05):\nWhat's a favorite reason product you've discovered, app or physical product? Anything that comes to mind?",
+      "zh": "Lenny (00:59:05):\n你最近发现的、最喜欢的产品是什么？App 或者实物都行，想到什么说什么。"
+    },
+    {
+      "en": "Scott Belsky (00:59:10):\nI've been playing with a product called Queue. And it's Q-U-E-U-E, I think. And it's basically a way to keep a queue of all of this content you want to watch across every streaming platform because there's so much content across so many streaming platforms and to make your own queue and then to see your friends queues and to see what content is in most of the people you know queues, it's actually an incredible graph of kind of stuff that people want to watch or have liked that I think we're going to need in this world where there is just a billion sources of content.",
+      "zh": "Scott Belsky (00:59:10):\n我一直在玩一个叫 Queue 的产品，拼写应该是 Q-U-E-U-E。它 basically 就是帮你把各个流媒体平台上所有想看的内容排成一个队列。因为现在流媒体平台太多、内容也太多，你可以建自己的队列，然后看朋友的队列，看看你认识的大多数人的队列里都有什么内容。这实际上形成了一张非常棒的图谱，反映出大家想看什么、喜欢什么。我觉得在这个内容有十亿个来源的世界里，我们会需要这样的东西。"
+    },
+    {
+      "en": "Lenny (00:59:44):\nI'm definitely going to check that out. I've been looking for an app like that of I'm sitting in the evening, \"What the hell should I watch?\" I've seen everything that exists on the internet. So that's awesome. What's a favorite AI tool that you've recently discovered or find useful that isn't something Adobe has made?",
+      "zh": "Lenny (00:59:44):\n我一定要去试试。我一直在找这样的 App——晚上坐在那儿想\"到底该看点啥？\"互联网上有的我全看过了。所以这个太棒了。你最近发现的、或者觉得好用的 AI 工具里，有没有不是 Adobe 出品的？"
+    },
+    {
+      "en": "Scott Belsky (00:59:59):\nOkay. Well, I will mention if it's okay a product that I did invest in.",
+      "zh": "Scott Belsky (00:59:59):\n好。如果不介意的话，我想提一个我自己投资过的产品。"
+    },
+    {
+      "en": "Lenny (01:00:05):\nAbsolutely.",
+      "zh": "Lenny (01:00:05):\n当然可以。"
+    },
+    {
+      "en": "Scott Belsky (01:00:05):\nBut it's a product called Tome. And they can take a narrative that you want to put into a presentation, and with AI basically create just a draft of this presentation with imagery and compelling points. And it's almost as if you handed this off to an intern and said, \"Come back to me with something I can work with.\" And suddenly, it's instantly there. So that's been like a fun one to play with.",
+      "zh": "Scott Belsky (01:00:05):\n这个产品叫 Tome。你把想放进演示文稿里的叙述给它，它就能用 AI 生成一份演示初稿，配上图像和有说服力的要点。感觉就像你把活儿交给一个实习生，说：\"弄点我能接着改的东西回来。\"结果它瞬间就给你了。所以这是个玩起来挺有意思的产品。"
+    },
+    {
+      "en": "Lenny (01:00:34):\nI will check that out. We'll link to that. Also reminds me Kevin Kelly on Tim Ferriss was talking about how AI and ChatGPT is basically an intern. That's like the level of their skill right now. They're just this intern that's helping out with stuff.",
+      "zh": "Lenny (01:00:34):\n我会去看看的，我们会在节目里放上链接。这也让我想起 Kevin Kelly 在 Tim Ferriss 的节目上说，AI 和 ChatGPT 基本上就是个实习生。它们现在的水平大概就是这样，就是个帮你打杂的实习生。"
+    },
+    {
+      "en": "Scott Belsky (01:00:46):\nI think that's right. And that's why we have to see it as a resource but not a constraint because, again, it's answering that question like what would it look like if as opposed to doing true distinct thinking per se.",
+      "zh": "Scott Belsky (01:00:46):\n我觉得说得对。这也是为什么我们必须把它看作一种资源，而不是一种约束。因为它回答的还是\"如果……会是什么样\"这类问题，而不是真正独立、原创的思考本身。"
+    },
+    {
+      "en": "Lenny (01:01:00):\nScott, this is the first time we've ever chatted. But I feel like I know you. You are wonderful. Thank you so much for being here. Two final questions, where can folks find you online if they want to reach out, learn more? And how can listeners be useful to you?",
+      "zh": "Lenny (01:01:00):\nScott，这是我们第一次聊天，但我感觉早就认识你了。你太棒了，非常感谢你来参加节目。最后两个问题：大家如果想联系你、了解更多，可以在网上哪里找到你？以及听众能怎么帮到你？"
+    },
+    {
+      "en": "Scott Belsky (01:01:13):\nYeah. No. Awesome. Listen, thanks, Lenny. And your podcasts and your emails are probably among my more forwarded pieces of nuggets and resources that I send to product teams I work with. So thank you for elevating the field for all of us, I should say. And it's an honor to be on this podcast. I'm easy to find, just scottbelsky.com or @scottbelsky on your favorite social network of choice. And implications.com is where I'm writing these days.",
+      "zh": "Scott Belsky (01:01:13):\n嗯，好的，太好了。听着，谢谢你，Lenny。你的播客和邮件，大概是我转发给合作产品团队最多的那些干货和资源之一。所以谢谢你为我们所有人提升了这个行业的水平，我得这么说。能上这个播客是我的荣幸。我很好找，scottbelsky.com，或者在你常用的社交平台上搜 @scottbelsky。另外，implications.com 是我最近写东西的地方。"
+    },
+    {
+      "en": "(01:01:45):\nAnd then, you know what? I welcome folks to share what they're working on. I just love taking as much data points as possible. I love connecting dots for people and making introductions. I feel like that can be a contribution to this whole world of better and better products, and I welcome you to reach out.",
+      "zh": "(01:01:45):\n还有，你知道吗？我很欢迎大家分享自己正在做的事。我就是喜欢尽可能多地收集数据点。我喜欢帮人把线索连起来，喜欢牵线搭桥。我觉得这能为\"产品越来越好\"这件事贡献一点力量，欢迎大家来找我。"
+    },
+    {
+      "en": "Lenny (01:02:04):\nAwesome. Scott, again, thank you for being here.",
+      "zh": "Lenny (01:02:04):\n太好了。Scott，再次感谢你的到来。"
+    },
+    {
+      "en": "Scott Belsky (01:02:06):\nThanks, Lenny.",
+      "zh": "Scott Belsky (01:02:06):\n谢谢你，Lenny。"
+    },
+    {
+      "en": "Lenny (01:02:07):\nBye, everyone.",
+      "zh": "Lenny (01:02:07):\n各位，再见。"
+    },
+    {
+      "en": "(01:02:10):\nThank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcast, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com. See you in the next episode.",
+      "zh": "(01:02:10):\n非常感谢你的收听。如果你觉得这期节目有价值，可以在 Apple Podcast、Spotify 或你常用的播客 App 上订阅本节目。也请考虑给我们打分或留下评论，这能帮助更多听众发现这个播客。你可以在 lennyspodcast.com 找到往期所有节目，或了解更多节目信息。下期见。"
+    }
+  ]
+}

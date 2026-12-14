@@ -1,0 +1,90 @@
+{
+  "id": "mollick-the-twilight-of-the-chatbots",
+  "title": "The twilight of the chatbots",
+  "author": "Ethan Mollick",
+  "org": "沃顿商学院 / One Useful Thing",
+  "category": "AI 使用与未来",
+  "type": "essay",
+  "url": "https://www.oneusefulthing.org/p/the-twilight-of-the-chatbots",
+  "wordCount": 1259,
+  "zhCharCount": 2678,
+  "audioFile": "/data/audio/mollick-the-twilight-of-the-chatbots.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:48:58.906Z",
+  "summaryData": {
+    "title_zh": "The twilight of the chatbots",
+    "one_liner": "",
+    "summary": "{\"title_zh\":\"聊天机器人的黄昏：当AI从对话伙伴变成可管理的员工\",\"one_liner\":\"AI能力正以超指数速度跃升，工作范式从与聊天机器人协作转向像管理者一样调度智能体。\",\"summary\":\"沃顿商学院教授Ethan Mollick指出，AI的加速不只体现在发布节奏上，更体现在真实工作能力的超指数增长：METR、英国AI安全研究所与GDPval等评测一致显示，单次提示所能替代的人类工时持续翻倍。Epoch测得Opus 4.7自主运行14小时，完成了相当于人类2至17周的软件工程，token成本仅251美元；他自己的实验中Fable连续自主工作9小时。与此同时，中国的开放权重模型沿着落后6至12个月的另一条指数曲线追赶。能力变长带来用法之变：过去是人不断提示、检查、再提示的\"共智\"模式，如今是长时间运行、自我纠错的智能体，配上工具环境与Claude Code、Codex这类专用外壳。OpenAI内部四分之一员工每周同时运行至少四个智能体，法务、HR等非技术岗采纳率几乎与程序员持平；而决定成败的不是职业身份，而是领域专长。对产品与设计从业者的启示是：把界面从对话框转向",
+    "key_points": [],
+    "quotes": [],
+    "tags": [
+      "AI 使用与未来"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "If you feel like things are accelerating in AI, you are probably right. Better AI models from the leading American AI labs have been releasing more quickly than ever (though government interventions stopped access temporarily to two of the most powerful models, Claude Fable and GPT-5.6).",
+      "zh": "如果你觉得 AI 领域的一切都在加速，你的感觉大概没错。美国头部 AI 实验室推出更强模型的速度比以往任何时候都快（不过政府干预曾一度让外界无法使用其中两个最强的模型：Claude Fable 和 GPT-5.6）。"
+    },
+    {
+      "en": "But it isn't just release timing. The evidence points to accelerating capability gains as well (though the frontier stays jagged, and AIs remain weak in many places). This is especially obvious when we look at the ability of AIs to do real work. There are a few good assessments that try to measure how much human work AIs can do. Two of the most famous, from METR and the UK’s official government AI Security Institute, estimate the amount of human programmer hours’ worth of effort the AI can do with a single prompt. GDPval compares human experts in many fields to AI performance using professional judges. They are all increasing at a better than exponential rate.",
+      "zh": "但加速的不只是发布节奏。种种证据表明，能力的提升也在加快（尽管前沿依然参差不齐，AI 在很多方面仍然很弱）。当我们观察 AI 做实际工作的能力时，这一点尤其明显。目前有几项不错的评估，试图衡量 AI 能承担多少人类工作。其中最著名的两项来自 METR 和英国官方的 AI Security Institute（AI 安全研究所），它们估算的是：一条 prompt 能让 AI 完成相当于多少小时人类程序员工作量的任务。GDPval 则请专业评审来打分，把多个领域的人类专家与 AI 的表现作对比。这几项指标的增长速度都超过了指数级。"
+    },
+    {
+      "en": "Another organization doing similar experiments, Epoch, recently found Opus 4.7, working on its own for 14 hours, was able to build a software package that would take 2-17 weeks of human engineering work (it cost $251 in tokens). Again, AI systems cannot pass every test, nor are they always cheap to run, but they are definitely improving at a very rapid rate. In my own experiments, I found Fable was able to work autonomously for 9 hours to execute on very complex software projects that would have taken a team well over a week to do.",
+      "zh": "另一家做类似实验的机构 Epoch 最近发现，Opus 4.7 独立工作 14 小时，就能构建出一个需要人类工程师花 2 到 17 周才能完成的软件包（token 成本为 251 美元）。同样地，AI 系统并非能通过所有测试，运行起来也不总是便宜，但它们确实在以极快的速度进步。在我自己的实验中，Fable 能够自主工作 9 小时，完成极其复杂的软件项目——换成一个团队来做，得花上一周多的时间。"
+    },
+    {
+      "en": "So far, I have focused on the frontier models, those with the highest &#8220;intelligence.&#8221; They are made by three American companies &#8212; Anthropic, OpenAI, and Google (though it has been a while since Google has released a new model). But there is a second set of near-frontier AI models that typically lag 6-12 months behind the frontier, all of which are from China. These are open weights models, which means that anyone can use or modify them after release (as opposed to the frontier models which are proprietary). That makes them quite cheap to operate. They, too, are climbing up an exponential improvement curve, though lagging the American closed models. You can see this in my graph of AI performance in a test called AA-Briefcase, which simulates a complex multi-week consulting engagement where AI has to do many kinds of analysis. The open-weights Chinese models (other countries produce open weights models, but none are near the frontier) are on their own exponential curve, behind closed US models",
+      "zh": "到目前为止，我谈的都是前沿模型，也就是\"智力\"最高的那一批。它们出自三家美国公司——Anthropic、OpenAI 和 Google（不过 Google 已经有一阵子没发布新模型了）。但还有第二梯队、接近前沿的 AI 模型，通常落后前沿 6 到 12 个月，而且全部来自中国。它们是开放权重（open weights）模型，意味着发布之后任何人都可以使用或修改（与之相对，前沿模型都是闭源专有的）。这让它们的运行成本相当低。它们同样沿着一条指数级的改进曲线往上爬，只是落后于美国的闭源模型。你可以从我那张 AI 在 AA-Briefcase 测试中的表现图上看到这一点：该测试模拟一个持续数周的复杂咨询项目，AI 需要完成多种类型的分析。中国的开放权重模型（其他国家也做开放权重模型，但没有一个接近前沿）处在自己的那条指数曲线上，位置在美国闭源模型之后。"
+    },
+    {
+      "en": "But abstract graphs only get you so far, and they can hide how jagged the frontier is (and also the fact that the open weights models, while very impressive, do not always perform as well as their benchmarks would indicate). To get real insight, you need to try using AI for different use cases and rigorously assess how good they are in the areas that matter to you. As a fun example, I created a test where AIs have to build an interactive simulation of a harbor evolving over time. You can play with all the result here. I think it gives an interesting perspective on how much models can differ from each other in areas like design, stylistic approach, and even judgement. As systems do ever longer tasks, these hard-to-benchmark factors become more important.",
+      "zh": "但抽象的图表能告诉你的东西有限，它们会掩盖前沿有多参差不齐（也会掩盖另一个事实：开放权重模型虽然令人印象深刻，实际表现却未必有跑分显示的那么好）。要获得真正的洞察，你得亲自把 AI 用在不同场景里，并严格评估它在你在意的领域究竟表现如何。举个有趣的例子：我设计了一项测试，让 AI 构建一个港口随时间演变的交互式模拟。你可以在这里试玩所有结果。我觉得它提供了一个有意思的视角，让你看到不同模型在设计、风格取向乃至判断力上的差异有多大。随着系统承担的任务越来越长，这些难以用基准测试衡量的因素就变得越来越重要。"
+    },
+    {
+      "en": "# The way we use AI is changing",
+      "zh": "# 我们使用 AI 的方式正在改变"
+    },
+    {
+      "en": "As AIs can do longer and longer tasks, the way people are using AI is changing. Until recently, the dominant way to use AI was as a co-intelligence. You would ask the AI to do something, check the results, and then ask for it to do the next step of your job. By careful prompting and human attention, you could guide AIs to do complex and long-term tasks.",
+      "zh": "随着 AI 能处理的任务越来越长，人们使用 AI 的方式也在变化。直到不久前，主流用法还是把 AI 当作\"协同智能\"（co-intelligence）：你让 AI 做一件事，检查结果，然后再让它做你工作中的下一步。通过精心的 prompt 和人的持续关注，你可以引导 AI 完成复杂的长期任务。"
+    },
+    {
+      "en": "This approach to using AI is still common and useful, but, increasingly, it is not the way AI is being used for valuable work. Long-running, smart, and self-correcting AI systems do not need constant human intervention, and they require a different way of working (this is also the subject of my upcoming book, Co-Existence, which you might want to pre-order here). And, as opposed to chatbots, agents come with extra machinery: harnesses that give the AI access to tools and an environment to act in, and apps built for agents like Claude Code or OpenAI's Codex. As a result, the already increasing ability of AI models can be improved still further by a good harness or app.",
+      "zh": "这种用法依然常见、依然有用，但在有价值的工作中，它正越来越不是主流。长时间运行、聪明且能自我纠错的 AI 系统不需要人不断介入，它们要求的是一种不同的工作方式（这也是我即将出版的新书《Co-Existence》的主题，你可以在这里预购）。而且，与聊天机器人不同，Agent 还附带额外的配套机制：让 AI 能够调用工具、并在某个环境中行动的 harness（执行框架），以及专为 Agent 打造的应用，比如 Claude Code 或 OpenAI 的 Codex。因此，本就在不断提升的模型能力，还能靠一套好的 harness 或应用再上一个台阶。"
+    },
+    {
+      "en": "So work is increasingly about assigning work to agents, rather than working together with chatbots. A joint study by OpenAI and academic economists shows how quickly this is happening inside their own organization. Critically, it isn’t just coders who are using agents. Legal, HR, and other non-tech functions have adopted agents at nearly the same rate. OpenAI may be a sort of canary in the coal mine for what will happen elsewhere in work.",
+      "zh": "于是，工作越来越多地变成给 Agent 派活，而不是和聊天机器人协作。OpenAI 与几位学术经济学家合作的一项研究，展示了这种转变在他们自己组织内部发生得有多快。关键在于，用 Agent 的不只是程序员。法务、人力资源等非技术职能采用 Agent 的比例几乎同样高。对于其他行业的工作将会发生什么，OpenAI 或许算是矿井里的那只金丝雀。"
+    },
+    {
+      "en": "Increasingly, work at OpenAI looks like managing AI. A quarter of OpenAI workers have at least four agents running at one time every week. And, as coding is done by AIs in specialized harnesses and apps, other roles start to become coders of a sort. And they are good at it. A separate study of Claude Code users found that software engineers had a similar success rate to other professions when actually using Claude code on coding tasks.",
+      "zh": "在 OpenAI，工作越来越像是在管理 AI。四分之一的 OpenAI 员工每周都会同时运行至少四个 Agent。而且，随着编码由 AI 在专门的 harness 和应用中完成，其他岗位也开始变成某种意义上的程序员。他们还干得不错。另一项针对 Claude Code 用户的研究发现，在实际用 Claude Code 完成编码任务时，软件工程师的成功率与其他职业相差无几。"
+    },
+    {
+      "en": "What actually mattered was not the profession of the user, but their expertise. The more domain experience someone had, the more successful they were in using Claude Code in that domain. And, even more interestingly, the more useful output they got from Claude from each prompt.",
+      "zh": "真正起作用的不是用户的职业，而是他们的专业程度。一个人在某个领域的经验越丰富，在该领域使用 Claude Code 就越成功。更有意思的是，他们每条 prompt 从 Claude 那里获得的有用产出也越多。"
+    },
+    {
+      "en": "We are moving from a world where non-experts use chatbots to fill in gaps to one in which experts use agents to get work done. And the best way to use agents is to think of yourself as a manager.",
+      "zh": "我们正在从一个\"非专家用聊天机器人补短板\"的世界，走向一个\"专家用 Agent 把工作做完\"的世界。而用好 Agent 的最佳方式，就是把自己当成一名管理者。"
+    },
+    {
+      "en": "# A moment in time",
+      "zh": "# 时间中的一个瞬间"
+    },
+    {
+      "en": "Being on an exponential means each change over a fixed window is larger than the one before it. If your organization wrote an AI plan any time before the winter of 2025, it described a system that could do a couple of hours of work with a fairly high error rate. A few months later, you can get sixteen hours or more of work from a single prompt. This is why AI keeps feeling like it is making leaps, even though it is a curve on a graph, we keep experiencing a steady doubling of capability as a series of shocks. We are very bad at feeling exponentials from the inside, and we are currently inside one.",
+      "zh": "身处指数曲线意味着：每一个固定时间窗口内的变化，都比上一个窗口更大。如果你的组织是在 2025 年冬天之前的任何时候写的 AI 规划，那份规划描述的系统只能干几个小时的活，出错率还相当高。几个月后，一条 prompt 就能换来十六个小时甚至更多的工作量。这就是为什么 AI 总让人觉得是在跳跃式前进——尽管它在图上只是一条曲线，我们却在把能力的稳步翻倍体验成一连串的冲击。我们非常不擅长从内部感知指数增长，而此刻我们正身处其中。"
+    },
+    {
+      "en": "I think this also explains the turbulence around AI better than the usual stories about hype. AI is not capable of being a real cybersecurity threat until suddenly it is, causing sudden and improvised policy changes at the highest level of government. Markets discount whether AI might threaten to undermine a business model until suddenly it can, leading to massive swings in stocks. These lurches these get read as signs of an immature field that will eventually settle into something stable. I don’t think it is going to settle anytime soon. The instability is what happens when institutions that move at the speed of people (or worse, committees) try to track a capability curve that is very much not human in nature. And as long as we are on some sort of exponential, and for as long as it lasts, the gap only widens.",
+      "zh": "我认为，这比那些老生常谈的\"炒作\"叙事更能解释围绕 AI 的动荡。AI 本来还不具备构成真正网络安全威胁的能力，然后突然就具备了，于是政府最高层仓促出台临时的政策调整。市场一直在折价评估 AI 是否可能颠覆某种商业模式，直到它突然真的可以了，于是股价剧烈震荡。这些颠簸被解读为一个不成熟领域的征兆，认为它最终会稳定下来。我不认为它会很快稳定。当以人的速度（或者更糟，以委员会的速度）运转的机构，试图跟上一条本质上完全不属于人类尺度的能力曲线时，不稳定就是必然结果。只要我们还在某条指数曲线上，只要它还在延续，这道鸿沟就只会越拉越大。"
+    },
+    {
+      "en": "Subscribe now",
+      "zh": "立即订阅"
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "id": "pg-earn",
+  "title": "How to Earn a Billion Dollars",
+  "author": "Paul Graham",
+  "org": "Y Combinator",
+  "category": "Paul Graham",
+  "type": "essay",
+  "url": "https://paulgraham.com/earn.html",
+  "wordCount": 2362,
+  "zhCharCount": 4231,
+  "audioFile": "/data/audio/pg-earn.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:16:00.785Z",
+  "summaryData": {
+    "title_zh": "如何赚到十亿美元：指数增长的数学，与同理心的力量",
+    "one_liner": "成为亿万富翁不需要作弊，只需要两个数字：增长率和它持续的时间。",
+    "summary": "这是 Paul Graham 在牛津辩论社的演讲整理稿。起因是一位美国政客断言「不可能靠正当手段赚到十亿美元」——在资助过约 6500 家公司、亲手培养出约 30 位亿万富翁的 YC 创始人看来，这就像花样滑冰教练听到有人说三周半跳不可能完成。他的反驳不是道德辩护，而是一道算术题：从 200 万美元起步，按每月 93% 增长，只需约 9.45 个月就能到十亿；即便用毫不稀奇的每月 15%，五年后收入也是今天的 4384 倍。整个公式里只有两个变量——增长率和持续时间，前者靠把产品做到用户主动口口相传，后者取决于市场规模，而作弊无法让市场变大。接着他给出更反直觉的建议：最好的创业点子不是「找」出来的，而是和朋友做酷炫项目时自然长出来的；年轻时你自己的需求就是未来需求的预测器。对产品、技术与设计从业者而言，真正的启示是：增长的引擎不是剥削，而是对用户的深度共情。",
+    "key_points": [
+      "YC 自 2005 年起资助约 6500 家公司，已诞生约 30 位亿万富翁。Graham 认为「不使坏就赚不到十亿」的说法，等于否认三周半跳的存在——难，但完全可能。",
+      "算术拆解：log(500, 1.93)≈9.45，即从 200 万美元按每月 93% 增长，九个半月即可到十亿；退一步用常见的每月 15%，1.15^60≈4384，月入一万美元五年后变成月入约 4400 万、年入 5.26 亿。",
+      "公式里只有两个数：增长率与持续时间。前者来自「好到让用户告诉朋友」的产品，后者由市场规模决定——而作弊根本无法扩大市场需求，所以致富不必依赖剥削。",
+      "最好的点子往往起初听起来很烂：Airbnb 被 YC 看中只是因为喜欢创始人，Justin.TV（一个人头顶摄像机直播生活）后来变成了 Twitch。刻意「寻找创业想法」会让你过于保守，砍掉真正有价值的异常值。"
+    ],
+    "quotes": [
+      "几百万美元加上每月 93% 的增长，与十亿美元之间并非天壤之别——它们只相隔九个半月。",
+      "如果你想创办一家成功的公司，关键不是剥削，而是同理心：用户真正想要什么？你能为他们做什么，让他们的生活显著变好？"
+    ],
+    "tags": [
+      "Paul Graham",
+      "Y Combinator",
+      "指数增长",
+      "创业方法论",
+      "产品与用户洞察"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "June 2026",
+      "zh": "2026年6月"
+    },
+    {
+      "en": "(This is based on a talk I gave at the Oxford Union.)",
+      "zh": "（本文基于我在牛津辩论社的一次演讲。）"
+    },
+    {
+      "en": "Since this is apparently the future prime ministers' club, I'm going\nto tell you about something it would be good if more politicians\nunderstood: I'm going to tell you how people become billionaires.\nI hope this will be useful to you even if you don't plan to go into\npolitics. Those of you who don't become prime minister can become\nbillionaires instead.",
+      "zh": "既然这里显然是未来首相们的俱乐部，那我就讲一件多些政治家能理解就好了的事：我要告诉你们，人是怎么成为亿万富翁的。就算你不打算从政，我希望这对你也有用。你们中没能当上首相的人，可以改行去当亿万富翁。"
+    },
+    {
+      "en": "The reason I know about this topic is that 21 years ago Jessica and\nI started something called Y Combinator. If you haven't heard of Y\nCombinator, it's a cross between an investment firm and a school\nfor startup founders. Since we started it in 2005 we've funded about\n6500 companies.",
+      "zh": "我之所以懂这个话题，是因为21年前我和Jessica创办了一个叫Y Combinator的东西。如果你没听说过Y Combinator，它介于一家投资机构和一所面向创业者的学校之间。从2005年创办至今，我们已经投资了大约6500家公司。"
+    },
+    {
+      "en": "Starting a successful startup is the most \ncommon way to become a\nbillionaire, so in effect I've spent the last 21 years training\npeople to become billionaires. So far about 30 of them have, but\nthere are many more in the pipeline.",
+      "zh": "创办一家成功的创业公司，是成为亿万富翁最常见的途径，所以实际上，过去21年我一直在训练人们成为亿万富翁。到目前为止，其中大约30人做到了，而后面还有很多人正在路上。"
+    },
+    {
+      "en": "So you can imagine how astonished I was last month when an American\npolitician said that it was impossible to earn a billion dollars.\nI felt like a skating coach hearing someone say that it's impossible\nto do a triple axel. Of course it's possible. It's hard, but it's\npossible.",
+      "zh": "所以你可以想象，上个月听到一位美国政治家说赚到十亿美元是不可能的事时，我有多震惊。那感觉就像一位滑冰教练听人说三周半跳根本不可能完成。当然可能。很难，但可能。"
+    },
+    {
+      "en": "She wasn't saying, of course, that it's impossible to become a\nbillionaire. Obviously that's possible. Nor was she talking about\nthe distinction between income and capital gains. She wasn't making\na point about accounting. What she meant was that it's impossible\nto get that rich without doing something bad — without cheating\nin some way.",
+      "zh": "当然，她并不是说成为亿万富翁不可能。那显然是可能的。她说的也不是收入与资本利得之间的区别。她不是在讨论会计问题。她的意思是，不做坏事——不以某种方式作弊——是不可能富到那个程度的。"
+    },
+    {
+      "en": "A couple days later I was talking to the founder of a startup I'd\nfunded. I began by asking, as I usually do when I meet a founder,\nwhat her growth rate was. 93% last month, she said. I pointed out\nthat this meant her net worth was also growing at 93% a month. She\nwas getting richer at a stupendously rapid rate. And yet she hadn't\nbeen doing anything bad. The reason her startup was growing so fast\nwas simply that users loved what she'd built. So she could feel\nfrom her own experience how wrong that politician was. She wasn't\nexploiting anyone. Exactly the opposite in fact. The reason her\nstartup was growing so fast was that she and her cofounder had been\nworking their asses off to make their users happy, and as a result\nthe users had been telling their friends. And that gets you exponential\ngrowth.",
+      "zh": "几天后，我和一家我们投过的创业公司的创始人聊天。像每次见创始人时一样，我一开口就问她的增长率是多少。她说，上个月93%。我指出，这意味着她的个人净资产也在以每月93%的速度增长。她变富的速度快得惊人。然而她并没有做任何坏事。她的公司增长这么快，原因很简单：用户喜欢她做出来的东西。所以她能从自己的亲身经历中体会到，那位政治家错得多么离谱。她没有剥削任何人。事实恰恰相反。她的公司增长如此之快，是因为她和联合创始人拼了命地让用户满意，结果用户又把它告诉了朋友。而这会带来指数级增长。"
+    },
+    {
+      "en": "Later that day I was talking about her case online, and someone\nreplied that having a few million and growing at 93% a month was\nradically different from being a billionaire.",
+      "zh": "那天晚些时候，我在网上谈起她的例子，有人回复说，手里只有几百万、每月增长93%，和身为亿万富翁是根本不同的两回事。"
+    },
+    {
+      "en": "I suspect many people would agree with this statement. But it turns\nout not merely to be false, but false in a very illuminating way.",
+      "zh": "我猜很多人会同意这个说法。但事实证明，它不仅是错的，而且错得非常有启发性。"
+    },
+    {
+      "en": "So I would like you all to do me a favor please. I would like you\nto take out your phones and calculate a number. I know this may\nseem contrived, but I promise it will be useful for you. I'm going\nto have you do the most common kind of calculation I do as an\ninvestor, and the experience will bring home to you what startups\nare all about.",
+      "zh": "所以我想请各位帮我一个忙。请你们拿出手机，算一个数。我知道这看起来有点刻意，但我保证它对你有用。我要让你们做一遍我作为投资人最常做的那类计算，这个过程会让你们真切理解创业公司到底是怎么回事。"
+    },
+    {
+      "en": "If we interpret his statement in the most conservative way and\nassume that a few means 2, her company has to grow 500x for her to\nbecome a billionaire. So we are going to calculate how many months\nof 93% growth it takes for something to grow 500x.",
+      "zh": "如果我们用最保守的方式来理解他那句话，假设\"几百万\"是指200万，那么她的公司需要增长500倍，她才能成为亿万富翁。所以我们来算一算，按每月93%的速度增长，需要多少个月才能增长500倍。"
+    },
+    {
+      "en": "To do this we want to calculate the log base 1.93 of 500. The easiest\nway to do that is to go to Google search, which lets you do\ncalculations right in the search box. So go to Google search and\ntype log(500, 1.93). If you typed that right, the answer you get\nis about 9.45.",
+      "zh": "要算这个，我们需要求以1.93为底、500的对数。最简单的办法是打开Google搜索，它允许你直接在搜索框里做计算。所以打开Google搜索，输入log(500, 1.93)。如果输入正确，你得到的答案大约是9.45。"
+    },
+    {
+      "en": "That is how many months of 93% growth it takes to become a billionaire,\nstarting from 2 million. A couple million and 93% growth are not,\nin fact, radically different from a billion. They're nine and a\nhalf months apart.",
+      "zh": "这就是从200万起步、按每月93%增长，成为亿万富翁所需的月数。所以说，几百万加上93%的增长，和十亿其实并没有本质区别。它们之间只隔着九个半月。"
+    },
+    {
+      "en": "Now you see why, when I meet a founder, the first thing I ask about\nis their growth rate.",
+      "zh": "现在你明白了，为什么我见到创始人时，第一个问的就是他们的增长率。"
+    },
+    {
+      "en": "But I don't want anyone to accuse me of using unrealistic numbers,\nso let's take a more conservative growth rate. Let's see what happens\nat 15% a month. That's not rare at all. I constantly encounter\nstartups growing at 15% a month.",
+      "zh": "但我不希望有人指责我用了不切实际的数字，所以我们换一个更保守的增长率。来看看每月15%会怎样。这一点也不罕见。我经常遇到每月增长15%的创业公司。"
+    },
+    {
+      "en": "If your revenues grow at 15% a month, how much more will you be\nmaking 5 years from now? To calculate that, we need to find 1.15\nto the 60th power (since 5 years is 60 months). So go to Google\nagain and this time type 1.15^60. The answer should be about 4384.\nMeaning in 5 years your startup will be making 4384 times as much.\nIf you're currently making ten thousand a month, in five years\nyou'll be making about 44 million a month, or 526 million a year.\nAnd at that point, if you own as much of the company as founders\ntypically do, you will be a billionaire.",
+      "zh": "如果你的收入每月增长15%，5年后你的收入会是现在的多少倍？要算这个，我们需要求1.15的60次方（因为5年是60个月）。再打开Google，这次输入1.15^60。答案应该大约是4384。也就是说，5年后你的公司收入会是现在的4384倍。如果你现在每月挣一万美元，五年后你每月会挣大约4400万美元，也就是每年5.26亿美元。到那时，如果你持有的公司股份和一般创始人相当，你就是亿万富翁了。"
+    },
+    {
+      "en": "In the real world, growth rates tend to slow down a bit. A very\nsuccessful startup will probably be growing faster than 15% a month\nin year 1 and slower than 15% a month in year 5. But you end up in\nabout the same place. If you start a startup in your early twenties,\nit's definitely possible to be a billionaire by the time you're\nthirty. Hard, but possible.",
+      "zh": "在现实世界里，增长率往往会逐渐放缓。一家非常成功的创业公司，第一年的月增长率大概会高于15%，第五年则会低于15%。但最终结果差不多。如果你在二十出头时创业，三十岁前成为亿万富翁完全有可能。很难，但可能。"
+    },
+    {
+      "en": "I wanted you to feel this by doing the calculation yourselves,\nbecause now you understand one of the reasons people start startups.\nExponential growth is like magic. It generates outcomes that seem\nimpossible. And that's why some politicians distrust it. They don't\nunderstand the math of exponential growth, so when they see people\nbecoming what seems to them impossibly rich, they assume they must\nhave cheated.",
+      "zh": "我希望你们通过亲手计算来体会这一点，因为这样你就理解了人们创业的原因之一。指数级增长就像魔法。它能产生看似不可能的结果。这也正是某些政治家不信任它的原因。他们不理解指数增长的数学，所以当他们看到有人富到在他们看来不可能的程度时，就认定这些人一定作弊了。"
+    },
+    {
+      "en": "But now you at least understand, from having done the math yourselves,\nthat you don't have to cheat to become a billionaire. You've seen\nfor yourselves that there are only two numbers in the calculation,\nthe growth rate and how long it continues. If it's impossible to\nmake a billion dollars without cheating, which of those two numbers\nis impossible? It's certainly not impossible to grow at 15% a month\nwithout cheating. Startups do that all the time. And how long you\ncan continue to grow at that rate depends on the size of the market.\nObviously for you to grow 4000x, there has to be at least 4000x\nmore demand. But that's all you need. And how could you possibly\ncheat to increase the market size?",
+      "zh": "但现在，通过亲手算过这些数字，你至少明白了一件事：成为亿万富翁并不非得作弊。你们已经亲眼看到，这个计算里只有两个数字：增长率，以及它能持续多久。如果说不作弊就不可能赚到十亿美元，那么这两个数字中哪一个是不可能的？不作弊而保持每月15%的增长，显然不是不可能。创业公司经常做到。而这个增速能持续多久，取决于市场规模。显然，要增长4000倍，就得有至少4000倍的潜在需求。但你需要的仅此而已。那么，你又怎么可能靠作弊来扩大市场规模呢？"
+    },
+    {
+      "en": "If you're only planning to become prime minister, you can stop\npaying attention now. We've proved that it is in fact possible to\nearn a billion dollars, because it only depends on two numbers, one\nof which startups routinely hit without cheating, and another that\ncheating couldn't possibly affect.",
+      "zh": "如果你只打算当首相，那你现在可以不用听了。我们已经证明，赚到十亿美元确实是可能的，因为它只取决于两个数字：其中一个，创业公司不作弊也常常达到；另一个，作弊根本影响不了。"
+    },
+    {
+      "en": "But if you actually want to become a billionaire, we should go into\nmore detail. Especially about that first number, the growth rate.\nTo grow at a consistent rate every month, you have to make something\nso good that people tell their friends about it. And in fact that's\nthe other reason I always begin by asking founders their growth\nrate. It shows whether they've built the right thing.",
+      "zh": "但如果你真的想成为亿万富翁，我们就该讲得更细一些。尤其是第一个数字——增长率。要每个月都保持稳定的增长率，你必须做出好到让人们主动告诉朋友的东西。事实上，这也是我总是先问创始人增长率的另一个原因：它能说明他们有没有做对东西。"
+    },
+    {
+      "en": "So how, exactly, do you make something people like so much that\nthey tell their friends about it? The problem with market economies,\nand also the great thing about market economies, is that it's hard\nto make something customers want that they don't already have. As\nsoon as a new, satisfiable need is discovered, people rush to satisfy\nit. So you're going to have to discover a need that no one else\nknows about yet.",
+      "zh": "那么，具体来说，你要怎么做出让人们喜欢到愿意告诉朋友的东西？市场经济的问题所在，同时也是它的伟大之处，在于很难做出客户想要而又尚未拥有的东西。一旦一个新的、可被满足的需求被发现，人们就会争先恐后地去满足它。所以你必须发现一个还没人知道的需求。"
+    },
+    {
+      "en": "How do you do that? By feeling the need yourself.",
+      "zh": "怎么发现？靠你自己亲身感受到这个需求。"
+    },
+    {
+      "en": "You're young, and usually young founders should make something that\nthey themselves want. You don't have enough experience yet to know\nwhat other people need. But at the same time your own needs are\nuniquely valuable, because your needs predict future demand. You're\nthe age when people start using new things. Whatever you and your\nfriends start using now, everyone is going to be using in ten years.\nSince your intuitions about other people's needs are usually a crap\nsignal, and your own needs are an especially valuable one, you\nshould usually listen to the second signal; you should make something\nyou and your friends want.",
+      "zh": "你们很年轻，而年轻的创始人通常应该做他们自己想要的东西。你的经验还不够多，不足以了解别人需要什么。但与此同时，你自己的需求具有独特的价值，因为你的需求预示着未来的需求。你正处在人们开始使用新事物的年纪。今天你和朋友开始用的东西，十年后所有人都会在用。既然你对别人需求的直觉通常是很差的信号，而你自己的需求是格外有价值的信号，那你通常就该听后者：你应该做你和你的朋友们想要的东西。"
+    },
+    {
+      "en": "Making something you and your friends want doesn't mean you have\nto build a consumer product. Maybe you and your friends are molecular\nbiologists, and there's something cool that could be done now to\nDNA that everyone else has overlooked. Maybe you and your friends\nare into drones. The idea doesn't have to have a wide appeal. It\nliterally just has to appeal to you and your friends.",
+      "zh": "做你和朋友们想要的东西，并不意味着你必须做消费级产品。也许你和朋友们都是分子生物学家，而现在有某件对DNA能做的很酷的事，被其他所有人忽略了。也许你和朋友们都迷无人机。这个想法不必有广泛的吸引力。它真的只需要吸引你和你的朋友们。"
+    },
+    {
+      "en": "Don't worry about the second number, the market size. Since you\npredict future demand, the market will grow. And it's always possible\nto expand into adjacent markets. All you need is a beachhead in the\nterritory of unsatisfied need that you can expand from.",
+      "zh": "不用担心第二个数字，也就是市场规模。既然你能预判未来的需求，市场就会增长。而且你总有可能向相邻市场扩张。你需要的只是在未被满足的需求版图上占据一个滩头阵地，然后从那里向外扩展。"
+    },
+    {
+      "en": "How do you get an idea like that? The answer is one of the most\ncounterintuitive things about startups — which is saying something,\nbecause there are a lot of counterintuitive things about startups.\nBut the way to get the very best startup ideas is not to look for\nstartup ideas. If you're consciously looking for startup ideas, it\nwill make you too conservative. You'll lop off the outliers. Because\nthe very best startup ideas tend to sound so lame, at first, that\nyou'd reject them if you were consciously looking for startup ideas.\nThat's what has prevented them from being discovered.",
+      "zh": "怎样才能得到这样的想法？答案涉及创业中最反直觉的事情之一——这可不是一句轻描淡写的话，因为创业中反直觉的事情实在太多了。但获得最好的创业想法的方法，恰恰不是去寻找创业想法。如果你有意识地寻找创业想法，会让你变得过于保守。你会把那些离群的想法砍掉。因为最好的创业想法往往一开始听起来太蹩脚了，如果你是在有意识地寻找创业想法，你会直接否掉它们。这正是它们一直没被发现的原因。"
+    },
+    {
+      "en": "Imagine what a bad idea Apple or Facebook or Airbnb seemed at first.\nHow many people are going to want their own computers? How is a\ncompany going to make money from undergrads stalking one another\nonline? Who's going to pay to sleep on an airbed on someone's floor?\nWe know how these ideas turned out, so it's easy to rewrite history,\nbut I remember very well how bad Facebook and Airbnb sounded at\nfirst. We funded Airbnb, and we thought the idea was bad. The\nreason we funded them was just that we liked the \nfounders.",
+      "zh": "想想 Apple、Facebook 或 Airbnb 最初看起来是多么糟糕的主意。有多少人会想要自己的电脑？一家公司怎么可能靠本科生在网上互相窥探来赚钱？谁会付钱去睡在别人家地板上的充气床垫上？我们知道这些想法后来的结果，所以很容易改写历史，但我清楚地记得 Facebook 和 Airbnb 最初听起来有多糟。我们投了 Airbnb，而我们当时觉得这个想法很差。我们投他们的原因仅仅是我们喜欢这几位创始人。"
+    },
+    {
+      "en": "So how do you find startup ideas without looking for them? By working\non projects with your friends. That's where the very best startups\ncome from. Initially they're not even meant to be companies. They're\njust something people built because they thought it would be cool.\nThat's how Apple and Google and Facebook all started. None of them\nwere meant to be companies at first.",
+      "zh": "那么，不去找创业想法，又怎么找到它们呢？答案是和朋友一起做些项目。最好的创业公司就是这么来的。它们起初甚至根本不是打算做成公司的，只是有人觉得做出来会很酷，于是就做了。Apple、Google 和 Facebook 都是这样起步的。它们一开始都不是为了成为公司而存在的。"
+    },
+    {
+      "en": "The reason this works is what I told you earlier: you predict future\ndemand. So if you just build random stuff you think would be cool,\nthe things you build will actually be far from random.",
+      "zh": "之所以行得通，原因就是我前面说过的：你能预判未来的需求。所以，哪怕你只是随手做些自己觉得很酷的东西，你做出来的东西其实一点也不随机。"
+    },
+    {
+      "en": "This is one of those cases where your unconscious mind knows more\nthan your conscious mind does. Anything that genuinely seems to you\nlike it would be a cool thing to build has a high probability of\nleading to a good startup idea, no matter how preposterous it sounds.\nWhatever you build couldn't possibly sound more preposterous than\na startup we funded in 2006 called Justin.TV. It consisted of one\nguy, Justin Kan, walking around with a camera on the side of his\nhead, live streaming everything that happened to him. But this\ncompany ended up doing quite well. In fact you've probably heard\nof it, but under its new name, Twitch.",
+      "zh": "这属于潜意识比意识知道得更多的情形之一。任何你真心觉得做出来会很酷的东西，都有很高的概率通向一个好的创业想法，不管它听起来多荒唐。你做的任何东西，都不可能比我们 2006 年投的一家叫 Justin.TV 的公司听起来更荒唐。它的全部内容就是一个人——Justin Kan——头侧绑着一台摄像机四处走动，把发生在自己身上的一切直播出去。但这家公司最后做得相当不错。事实上你大概听说过它，只不过用的是它的新名字：Twitch。"
+    },
+    {
+      "en": "The key to starting a successful startup is to understand some group\nof users so well that you can make exactly what they want. If you're\nyoung you can, and should, use the hack of making something for\nyourself. You understand yourself. But this is just an instance of\nthe more general rule. Only by understanding users very deeply can\nyou make something they love so much that they tell their friends\nabout it, and only that can get you the exponential growth you need\nto make a startup really successful.",
+      "zh": "创办一家成功创业公司的关键，是把某一群用户理解得足够深，以至于你能做出他们恰好想要的东西。如果你年轻，你可以、也应该用\"为自己做东西\"这个取巧的办法。你了解你自己。但这只是那条更普适规律的一个特例。只有非常深入地理解用户，你才能做出让他们爱到会主动告诉朋友的东西；也只有这样，你才能获得让创业真正成功所需的指数级增长。"
+    },
+    {
+      "en": "There are other ways to get rich than by starting startups. Some\nof those do require you to exploit people. But startups are the\nmost common way to become really rich, and if you want to start a\nsuccessful startup, the key is not exploitation but empathy. What\ndo users really want? What could you do for them that would make\ntheir lives dramatically better? That kind of empathy is what we\nlook for in founders, and what we cultivate in the ones we accept.",
+      "zh": "除了创业，还有别的致富途径。其中有些确实需要你剥削他人。但创业是真正变富最常见的路径，而如果你想创办一家成功的创业公司，关键不是剥削，而是共情。用户真正想要什么？你能为他们做什么，让他们的生活显著变好？我们在创始人身上寻找的正是这种共情能力，也是我们录取之后会着力培养的东西。"
+    },
+    {
+      "en": "How people become rich in your society is one of the most important\nthings to understand about it. You can't let your beliefs about\nthis be determined by ideology, or movies, or historical examples that are\ncenturies old. You must look at the world around you and see how\nit's actually done. If you want to do it yourself, obviously you'll\nbe forced to understand how it's done. So I don't worry too much\nabout you. The ones I worry about are the future prime ministers.\nYou need to remember this talk. So for you I'm going to summarize\nthe key ideas.",
+      "zh": "人们在你所处的社会里如何致富，是理解这个社会最重要的事情之一。你不能让自己在这个问题上的信念被意识形态、电影，或者几百年前的历史案例所决定。你必须观察身边的世界，看看这件事实际上是怎么发生的。如果你自己想做成这件事，显然你会被迫去弄清它是怎么发生的。所以我不太为你担心。我担心的是未来的首相们。你们需要记住这次演讲。所以我要为你们总结一下核心观点。"
+    },
+    {
+      "en": "There are two numbers that determine how big a startup gets, and\nthus how rich its founders become: the growth rate and how long it\ncontinues. You get the first by making something users like so much\nthey tell their friends. You get the second by being in a big market.\nIf you grow exponentially into a big market, your startup will\nbecome valuable, and you, as a shareholder, will become rich. You\nnot only don't have to cheat to make this happen, it will happen\nautomatically if you just keep making customers happy.",
+      "zh": "有两个数字决定一家创业公司能长到多大，也就决定了它的创始人能变得多富：增长率，以及这个增长率能持续多久。第一个数字来自做出用户喜欢到会告诉朋友的东西。第二个数字来自身处一个大市场。如果你在一个大市场里实现指数级增长，你的创业公司就会变得很值钱，而你作为股东也会变富。要做到这一点，你不仅不需要作弊，而且只要你持续让客户满意，它就会自动发生。"
+    },
+    {
+      "en": "Thanks to Trevor Blackwell, Jared Friedman, \nJessica Livingston, and\nGarry Tan for reading drafts of this, and to Arwa Elrayess and the\nOxford Union for hosting me.",
+      "zh": "感谢 Trevor Blackwell、Jared Friedman、Jessica Livingston 和 Garry Tan 阅读本文草稿，感谢 Arwa Elrayess 和牛津辩论社（Oxford Union）邀请并接待我。"
+    }
+  ]
+}

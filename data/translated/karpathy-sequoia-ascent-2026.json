@@ -1,0 +1,970 @@
+{
+  "id": "karpathy-sequoia-ascent-2026",
+  "title": "Sequoia Ascent 2026 summary",
+  "author": "Andrej Karpathy",
+  "org": "Eureka Labs / 前 OpenAI 联创",
+  "category": "OpenAI / GPT",
+  "type": "essay",
+  "url": "https://karpathy.bearblog.dev/sequoia-ascent-2026/",
+  "wordCount": 6116,
+  "zhCharCount": 13959,
+  "audioFile": "/data/audio/karpathy-sequoia-ascent-2026.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:19:43.793Z",
+  "summaryData": {
+    "title_zh": "Karpathy 红杉 Ascent 2026 对谈：Software 3.0、智能体工程与「锯齿状智能」",
+    "one_liner": "AI 不只是让旧工作更快，而是围绕智能体重构工作本身——理解力成为最后的稀缺品。",
+    "summary": "这是 Andrej Karpathy 在红杉 Ascent 2026 与 Stephanie Zhan 炉边对谈的整理稿（他坦言用 Codex 5.5 生成摘要与清洗转录，本身就是一次 Software 3.0 实践）。核心判断是：2025 年 12 月出现了智能体拐点，编程的基本单位从敲代码变成委派「宏动作」，程序员正被重构为智能体的编排者。他给出三层演进框架——Software 1.0 写代码、2.0 学权重、3.0 用上下文窗口编程；并用 MenuGen 说明更激进的一步：有些应用应当直接消失，融进模型的端到端变换。解释能力分布的关键是「可验证性 × 训练关注度」，由此产生锯齿状智能，创业者的问题是「你是否踩在模型的轨道上」。他区分 vibe coding（抬高地板）与 agentic engineering（抬高天花板），主张招聘改为「用智能体建大项目并抗住十个 Codex 的攻击」，呼吁文档与基础设施转向 agent-native 的传感器与执行器。对产品与技术从业者的启发：把稀缺资源押在理解、品味、评测设计与系统边界上——你可以外包思考，但无法外包理解。",
+    "key_points": [
+      "2025 年 12 月是智能体拐点：生成代码块变大、变连贯、变可靠，Karpathy 开始把「实现功能／重构子系统／跑测试并修复」这类宏动作整体委派出去，自称「作为程序员从未如此感到落后」。",
+      "Software 3.0 把上下文窗口当作新程序：安装复杂工具不再靠脆弱的 shell 脚本，而是一段贴给智能体的指令；MenuGen 案例更进一步——前端、API、鉴权、部署等脚手架可被多模态模型的一次媒体到媒体变换取代，「有些应用不该继续以应用形式存在」。",
+      "能力尖峰 ≈ 可验证性 × 训练关注度 × 数据覆盖 × 经济价值。传统软件自动化「可指定的」，LLM 与 RL 自动化「可验证的」，这解释了编码与数学为何进步最快；创业楔子在于寻找有价值、可验证但被前沿实验室训练不足的领域，自建奖励环境与评测。",
+      "vibe coding 抬高地板，agentic engineering 抬高天花板：MenuGen 中智能体用邮箱匹配 Stripe 与 Google 账号（应坚持持久化用户 ID）暴露了系统设计判断的不可替代；招聘应改为「用智能体构建并部署大型项目，再让十个 Codex 智能体尝试攻破它」，掌握智能体工作流的人可能远超 10x。"
+    ],
+    "quotes": [
+      "你可以外包你的思考，但你无法外包你的理解。",
+      "我们不是在建造动物，而是在召唤幽灵——它们是参差不齐、异质的工具，不是平滑的人类心智。"
+    ],
+    "tags": [
+      "Software 3.0",
+      "智能体工程",
+      "Karpathy",
+      "可验证性",
+      "agent-native 基础设施"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# Sequoia Ascent 2026 summary",
+      "zh": "# Sequoia Ascent 2026 总结"
+    },
+    {
+      "en": "30 Apr, 2026",
+      "zh": "2026 年 4 月 30 日"
+    },
+    {
+      "en": "I did a fireside chat at Sequoia Ascent 2026. The YouTube video is here:",
+      "zh": "我在 Sequoia Ascent 2026 上做了一场炉边对谈。YouTube 视频在这里："
+    },
+    {
+      "en": "YouTube Video Link",
+      "zh": "YouTube 视频链接"
+    },
+    {
+      "en": "As an experiment, I fed an LLM all of my recent blog posts and tweets, then I had it read this video's transcript and produce 1) a summary and 2) a cleaned up transcript (correcting all transcription mistakes, getting rid of fill words, etc). I am posting both of these below. These can be useful for both people who may want to just read the summary in text format, but also for LLMs so that my content is legible and available to them.",
+      "zh": "作为一个实验，我把自己近期的所有博客文章和推文喂给一个 LLM，然后让它读这场视频的转录稿，产出两样东西：1）一份摘要；2）一份清理过的逐字稿（纠正所有转录错误、去掉口头填充词等）。下面我把这两份都贴出来。它们既方便只想读文字版摘要的人，也方便 LLM——让我的内容对它们而言是可读、可获取的。"
+    },
+    {
+      "en": "AI generated content below for this talk follows. I used a top capability model (in this case Codex 5.5) and read the content and it reads ok without glaring mistakes.",
+      "zh": "以下是这场演讲的 AI 生成内容。我用了一个能力顶尖的模型（这次是 Codex 5.5），并且通读了内容，读起来没什么明显错误。"
+    },
+    {
+      "en": "# Sequoia Ascent 2026: Software 3.0, Agentic Engineering, and Jagged Intelligence",
+      "zh": "# Sequoia Ascent 2026：Software 3.0、Agentic Engineering 与参差的智能"
+    },
+    {
+      "en": "I recently joined Stephanie Zhan for a fireside chat at Sequoia Ascent 2026, speaking with founders about the recent shift in AI agents, what it means for software, and how I think about the next wave of AI-native companies.",
+      "zh": "最近我和 Stephanie Zhan 在 Sequoia Ascent 2026 上做了一场炉边对谈，跟在场的创业者聊了聊 AI agent 近期的转变、它对软件意味着什么，以及我如何看待下一波 AI 原生公司。"
+    },
+    {
+      "en": "The transcript from the event is a bit noisy, so I wanted to write up the main intellectual content in a cleaner form. The short version is that I think we have crossed a new threshold. LLMs are no longer just chatbots or autocomplete. They are becoming a new programmable layer for digital work.",
+      "zh": "活动现场的转录稿有点嘈杂，所以我想把其中主要的思想内容用更干净的形式写下来。简短版本是：我认为我们已经跨过了一道新的门槛。LLM 不再只是聊天机器人或自动补全，它们正在成为数字工作的一个新的可编程层。"
+    },
+    {
+      "en": "This is the compact version of the conversation.",
+      "zh": "这是那场对话的精简版。"
+    },
+    {
+      "en": "## 1. December 2025 Was an Agentic Inflection Point",
+      "zh": "## 1. 2025 年 12 月是一个 agentic 拐点"
+    },
+    {
+      "en": "I said recently that I have never felt more behind as a programmer.",
+      "zh": "我最近说过，作为程序员，我从未如此强烈地感到自己落后。"
+    },
+    {
+      "en": "The reason is not that programming became harder in the old sense. It is that the default workflow changed. For much of 2025, tools like Claude Code, Codex, and Cursor-like agents were useful but still required frequent correction. Around December 2025, I felt a step change: the generated chunks got larger, more coherent, and more reliable. I started trusting the agents with more of the work.",
+      "zh": "原因不是编程在过去那种意义上变难了，而是默认的工作流变了。2025 年的大部分时间里，Claude Code、Codex 以及类似 Cursor 的 agent 这类工具虽然有用，但仍需要频繁纠正。大约在 2025 年 12 月，我感受到了一次阶跃式的变化：生成的代码块更大、更连贯、更可靠。我开始把更多工作放心交给 agent。"
+    },
+    {
+      "en": "The unit of programming changed from typing lines of code to delegating larger \"macro actions\":",
+      "zh": "编程的基本单位从敲一行行代码，变成了委派更大的\"宏动作\"："
+    },
+    {
+      "en": "- Implement this feature.",
+      "zh": "- 实现这个功能。"
+    },
+    {
+      "en": "- Refactor this subsystem.",
+      "zh": "- 重构这个子系统。"
+    },
+    {
+      "en": "- Research this library.",
+      "zh": "- 调研这个库。"
+    },
+    {
+      "en": "- Set up this service.",
+      "zh": "- 搭起这个服务。"
+    },
+    {
+      "en": "- Write tests, run them, and fix failures.",
+      "zh": "- 写测试、跑测试、修复失败。"
+    },
+    {
+      "en": "- Compare approaches and propose a plan.",
+      "zh": "- 比较不同方案并提出计划。"
+    },
+    {
+      "en": "This is why I think the profession is being refactored. The programmer is increasingly not just a code writer, but an orchestrator of agents.",
+      "zh": "这就是为什么我认为这个职业正在被重构。程序员越来越不只是写代码的人，而是 agent 的编排者。"
+    },
+    {
+      "en": "## 2. Software 3.0: The Context Window as the New Program",
+      "zh": "## 2. Software 3.0：上下文窗口就是新的程序"
+    },
+    {
+      "en": "I think of this as the next step in a sequence:",
+      "zh": "我把这看作一个序列中的下一步："
+    },
+    {
+      "en": "- Software 1.0: humans write explicit code.",
+      "zh": "- Software 1.0：人类编写显式代码。"
+    },
+    {
+      "en": "- Software 2.0: humans create datasets, objectives, and neural networks; the program is learned into weights.",
+      "zh": "- Software 2.0：人类构建数据集、目标函数和神经网络；程序被学习进权重里。"
+    },
+    {
+      "en": "- Software 3.0: humans program LLMs through prompts, context, tools, examples, memory, and instructions.",
+      "zh": "- Software 3.0：人类通过 prompt、上下文、工具、示例、记忆和指令来给 LLM 编程。"
+    },
+    {
+      "en": "In Software 3.0, the context window becomes the main lever. The LLM is an interpreter over that context, performing computation over digital information.",
+      "zh": "在 Software 3.0 里，上下文窗口成了主要的操作杆。LLM 是运行在这段上下文之上的解释器，对数字信息执行计算。"
+    },
+    {
+      "en": "One example is installation. In the old world, installing a complex tool across many environments required a brittle shell script full of conditionals. In the Software 3.0 world, the installer can be a block of instructions you paste into an agent. The agent reads the local environment, debugs errors, adapts to the machine, and completes the setup.",
+      "zh": "安装就是一个例子。在旧世界里，要在多种环境中安装一个复杂工具，需要一个塞满条件判断、脆弱易碎的 shell 脚本。在 Software 3.0 的世界里，安装器可以是一段你粘贴给 agent 的指令。agent 会读取本地环境、调试报错、适配这台机器，然后完成配置。"
+    },
+    {
+      "en": "That is a different kind of program. It is less precise, but more adaptive.",
+      "zh": "这是另一种程序。它不那么精确，但更有适应性。"
+    },
+    {
+      "en": "## 3. MenuGen and the Moment Software Disappears",
+      "zh": "## 3. MenuGen 与软件消失的那一刻"
+    },
+    {
+      "en": "I used MenuGen as an example of a deeper shift.",
+      "zh": "我用 MenuGen 作为例子，说明一个更深层的转变。"
+    },
+    {
+      "en": "MenuGen was a traditional web app: take a picture of a restaurant menu, OCR the dish names, generate images of the dishes, and render the result in a UI. It required frontend code, APIs, image generation, deployment, auth, payments, secrets, and infrastructure.",
+      "zh": "MenuGen 是一个传统的 Web 应用：拍下餐厅菜单的照片，用 OCR 识别菜名，生成菜品图片，再把结果渲染到 UI 里。它需要前端代码、API、图像生成、部署、鉴权、支付、密钥管理和基础设施。"
+    },
+    {
+      "en": "But later, I saw the Software 3.0 version: take a photo of the menu, give it to a multimodal model, and ask it to render dish images directly onto the menu image.",
+      "zh": "但后来我看到了它的 Software 3.0 版本：拍下菜单照片，交给一个多模态模型，让它直接把菜品图片渲染到菜单图上。"
+    },
+    {
+      "en": "In that version, much of the app disappears. The neural network directly transforms input media into output media. The old software stack was scaffolding around a transformation the model can now perform directly.",
+      "zh": "在那个版本里，应用的大部分都消失了。神经网络直接把输入媒体转换成输出媒体。旧的软件栈不过是围绕一次转换搭起的脚手架，而这次转换如今模型可以直接完成。"
+    },
+    {
+      "en": "This is one of the most important founder implications: AI is not just a faster way to build the old apps. Some apps should stop existing as apps.",
+      "zh": "这是对创业者最重要的启示之一：AI 不只是更快地造出旧应用的方式。有些应用本就不该再以应用的形式存在。"
+    },
+    {
+      "en": "## 4. The New Opportunity Is Not Just Faster Programming",
+      "zh": "## 4. 新机会不只是编程更快"
+    },
+    {
+      "en": "The shift is broader than coding. LLMs automate forms of information processing that were not previously programmable.",
+      "zh": "这场转变比写代码更广。LLM 自动化了那些此前无法编程的信息处理形式。"
+    },
+    {
+      "en": "My LLM Wiki pattern is the clearest example. Instead of using retrieval-augmented generation to answer questions from raw documents each time, an agent incrementally compiles raw sources into a persistent Markdown wiki: summaries, entity pages, concept pages, contradictions, cross-links, logs, and evolving synthesis.",
+      "zh": "我的 LLM Wiki 模式是最清楚的例子。与其每次都用检索增强生成（RAG）从原始文档里回答问题，不如让 agent 增量地把原始素材编译成一个持久化的 Markdown wiki：摘要、实体页、概念页、矛盾之处、交叉链接、日志，以及不断演进的综合结论。"
+    },
+    {
+      "en": "No classical program could robustly maintain that kind of knowledge base across messy human documents. But an LLM can.",
+      "zh": "没有哪个经典程序能在杂乱的人类文档之上稳健地维护这样一个知识库。但 LLM 可以。"
+    },
+    {
+      "en": "The lesson: do not only ask, \"What existing workflow can AI speed up?\" Also ask, \"What information transformation was impossible before, but is now natural?\"",
+      "zh": "这里的教训是：不要只问\"AI 能加速哪些现有工作流？\"还要问：\"哪种信息转换过去做不到，现在却变得自然而然？\""
+    },
+    {
+      "en": "## 5. Verifiability Explains Where AI Moves Fastest",
+      "zh": "## 5. 可验证性解释了 AI 在哪里进步最快"
+    },
+    {
+      "en": "My core automation framework is:",
+      "zh": "我的核心自动化框架是："
+    },
+    {
+      "en": "- Traditional software automates what you can specify.",
+      "zh": "- 传统软件自动化你能明确规定的东西。"
+    },
+    {
+      "en": "- LLMs and reinforcement learning automate what you can verify.",
+      "zh": "- LLM 和强化学习自动化你能验证的东西。"
+    },
+    {
+      "en": "If a task has an automatic reward or success signal, models can practice it. This is why math, coding, tests, benchmarks, games, and many engineering tasks improve so quickly. They are resettable, repeatable, and rewardable.",
+      "zh": "如果一项任务有自动的奖励或成功信号，模型就能反复练习它。这就是数学、编程、测试、benchmark、游戏以及许多工程任务进步如此之快的原因。它们可重置、可重复、可给奖励。"
+    },
+    {
+      "en": "This also explains why coding agents feel dramatically better than many ordinary chatbot experiences. Coding gives the model feedback: tests pass or fail, programs run or crash, diffs can be inspected, benchmarks can be measured.",
+      "zh": "这也解释了为什么 coding agent 的体验比很多普通聊天机器人好得多。编程会给模型反馈：测试通过或失败，程序运行或崩溃，diff 可以审查，benchmark 可以度量。"
+    },
+    {
+      "en": "## 6. Jagged Intelligence Has Two Axes: Verifiability and Training Attention",
+      "zh": "## 6. 参差的智能有两个维度：可验证性与训练投入的关注度"
+    },
+    {
+      "en": "The interview added an important refinement to the verifiability thesis.",
+      "zh": "这次访谈给\"可验证性\"这一论点补充了一个重要的细化。"
+    },
+    {
+      "en": "Model capability is not only about whether a task is verifiable. It also depends on whether the task was emphasized by labs during training, post-training, synthetic data generation, and reinforcement learning.",
+      "zh": "模型能力不只取决于任务是否可验证，还取决于实验室在预训练、后训练、合成数据生成和强化学习中是否重点关照过这类任务。"
+    },
+    {
+      "en": "A rough formula:",
+      "zh": "一个粗略的公式："
+    },
+    {
+      "en": "capability spike ~= verifiability x training attention x data coverage x economic value",
+      "zh": "能力尖峰 ≈ 可验证性 × 训练关注度 × 数据覆盖度 × 经济价值"
+    },
+    {
+      "en": "Chess is a good example. When GPT-4 improved at chess, that was not necessarily because general intelligence smoothly improved everywhere. It may also have been because much more chess data was included in the training mix.",
+      "zh": "国际象棋是个好例子。GPT-4 下棋变强，未必是因为通用智能在各处平滑地提升了，也可能是因为训练配比里加入了多得多的棋类数据。"
+    },
+    {
+      "en": "This matters because frontier models do not come with a manual. They are artifacts of pretraining mixtures, RL environments, benchmark pressure, product priorities, and economic incentives. They spike in some places and behave strangely in others.",
+      "zh": "这一点很重要，因为前沿模型没有说明书。它们是预训练数据配比、RL 环境、benchmark 压力、产品优先级和经济激励共同塑造的产物。它们在某些地方冒出尖峰，在另一些地方表现怪异。"
+    },
+    {
+      "en": "So the practical question for a founder is: are you on the model's rails?",
+      "zh": "所以对创业者来说，实际的问题是：你是否走在模型的轨道上？"
+    },
+    {
+      "en": "If your task sits inside a region that is verifiable and heavily trained, the model may fly. If not, it may fail in surprisingly basic ways. You may need better context, tools, fine-tuning, your own evals, or your own reinforcement learning environment.",
+      "zh": "如果你的任务落在一个既可验证、又被大量训练过的区域里，模型可能一飞冲天。如果不是，它可能在一些出乎意料的基础环节上翻车。你也许需要更好的上下文、工具、微调、自己的评测集，或者自己的强化学习环境。"
+    },
+    {
+      "en": "## 7. Vibe Coding vs. Agentic Engineering",
+      "zh": "## 7. Vibe Coding 与 Agentic Engineering"
+    },
+    {
+      "en": "I distinguish two related but different ideas:",
+      "zh": "我区分两个相关但不同的概念："
+    },
+    {
+      "en": "- Vibe coding raises the floor. It lets almost anyone create software by describing what they want.",
+      "zh": "- Vibe coding 抬高下限。它让几乎任何人都能通过描述自己想要什么来创造软件。"
+    },
+    {
+      "en": "- Agentic engineering raises the ceiling. It is the professional discipline of coordinating fallible agents while preserving correctness, security, taste, and maintainability.",
+      "zh": "- Agentic engineering 抬高上限。它是一门专业技艺：协调会犯错的 agent，同时守住正确性、安全性、品味和可维护性。"
+    },
+    {
+      "en": "Vibe coding is fine for prototypes and personal tools. Agentic engineering is what serious teams need.",
+      "zh": "Vibe coding 用来做原型和个人工具没问题。严肃的团队需要的是 agentic engineering。"
+    },
+    {
+      "en": "The agentic engineer does not blindly accept generated code. They design specs, supervise plans, inspect diffs, write tests, create evaluation loops, manage permissions, isolate worktrees, and preserve quality.",
+      "zh": "Agentic engineer 不会盲目接受生成的代码。他们设计规范、监督计划、审查 diff、编写测试、搭建评测闭环、管理权限、隔离 worktree，并守住质量。"
+    },
+    {
+      "en": "My MenuGen payment bug is a useful example. The agent tried to match Stripe purchases to Google accounts using email addresses. That is plausible code, but bad system design: the Stripe email and Google login email can differ. A human needs enough product and engineering judgment to insist on persistent user IDs.",
+      "zh": "我 MenuGen 里的支付 bug 是个有用的例子。agent 试图用邮箱地址把 Stripe 的购买记录匹配到 Google 账号。这段代码看着合理，却是糟糕的系统设计：Stripe 邮箱和 Google 登录邮箱可能不一样。人需要有足够的产品和工程判断力，坚持使用持久化的用户 ID。"
+    },
+    {
+      "en": "The frontier skill is not memorizing every API detail. Agents can remember whether a tensor library uses dim, axis, keepdim, reshape, or permute. The human still needs to understand the underlying concepts: storage, views, memory copies, invariants, identity, security boundaries, and the shape of the system.",
+      "zh": "前沿的技能不是背下每个 API 细节。Agent 能记住某个张量库用的是 dim、axis、keepdim、reshape 还是 permute。人仍然需要理解底层概念：存储、视图、内存拷贝、不变量、身份标识、安全边界，以及系统的整体形状。"
+    },
+    {
+      "en": "## 8. Hiring Should Change",
+      "zh": "## 8. 招聘方式应该改变"
+    },
+    {
+      "en": "If agentic engineering is the new professional skill, hiring should test it directly.",
+      "zh": "如果 agentic engineering 是新的专业技能，招聘就应该直接考它。"
+    },
+    {
+      "en": "Traditional coding puzzles are increasingly mismatched. A better interview might be: build a substantial project with agents, deploy it, make it secure, and then have adversarial agents try to break it.",
+      "zh": "传统的编程谜题越来越不对路。更好的面试可能是：用 agent 构建一个有分量的项目，把它部署上线，做好安全防护，然后让对抗性的 agent 试着攻破它。"
+    },
+    {
+      "en": "This tests the real skill:",
+      "zh": "这考的是真本事："
+    },
+    {
+      "en": "- Can the candidate decompose work for agents?",
+      "zh": "- 候选人能否把工作拆解给 agent？"
+    },
+    {
+      "en": "- Can they write useful specs?",
+      "zh": "- 他们能写出有用的规格说明（spec）吗？"
+    },
+    {
+      "en": "- Can they preserve quality while moving fast?",
+      "zh": "- 他们能在快速推进的同时保住质量吗？"
+    },
+    {
+      "en": "- Can they review generated work?",
+      "zh": "- 他们能审查生成的成果吗？"
+    },
+    {
+      "en": "- Can they secure and harden a system?",
+      "zh": "- 他们能给系统做安全加固吗？"
+    },
+    {
+      "en": "- Can they use agents as leverage rather than produce slop?",
+      "zh": "- 他们能把 Agent 当作杠杆，而不是产出一堆垃圾吗？"
+    },
+    {
+      "en": "The old \"10x engineer\" idea may become much more extreme. People who master agentic workflows may outperform others by far more than 10x.",
+      "zh": "过去\"10 倍工程师\"的说法，可能会变得远为极端。掌握 agentic 工作流的人，超出其他人的幅度可能远远不止 10 倍。"
+    },
+    {
+      "en": "## 9. Founders Should Look for Valuable Verifiable Environments",
+      "zh": "## 9. 创业者应该寻找有价值、可验证的环境"
+    },
+    {
+      "en": "For founders, one important opportunity is finding domains that are valuable, verifiable, and undertrained by frontier labs.",
+      "zh": "对创业者来说，一个重要机会是找到那些有价值、可验证，而前沿实验室训练不足的领域。"
+    },
+    {
+      "en": "If you can create a domain-specific environment where models can try actions and receive reliable rewards, you may be able to improve performance with fine-tuning or reinforcement learning even if the base model is not already excellent there.",
+      "zh": "如果你能构建一个特定领域的环境，让模型在其中尝试动作并获得可靠的奖励信号，那么即便基座模型在这个领域本来并不出色，你也有可能通过微调或强化学习把表现提上去。"
+    },
+    {
+      "en": "The most obvious domains, like coding and math, are already heavily targeted by labs. But many economically important domains may have latent verifiable structure that has not yet been exploited.",
+      "zh": "最显眼的领域，比如编程和数学，已经被各家实验室重点攻占了。但许多具有经济价值的领域，可能潜藏着尚未被利用的可验证结构。"
+    },
+    {
+      "en": "That is a startup wedge.",
+      "zh": "这就是创业公司的切入点。"
+    },
+    {
+      "en": "## 10. Agent-Native Infrastructure: Build for the Agent, Not Just the Human",
+      "zh": "## 10. Agent 原生基础设施：为 Agent 而建，而不只是为人而建"
+    },
+    {
+      "en": "Most software is still built for humans clicking through screens.",
+      "zh": "大多数软件仍然是为在屏幕上点来点去的人类设计的。"
+    },
+    {
+      "en": "Docs say things like \"go to this URL, click this button, open this settings panel.\" But increasingly the user is not the human directly. The user is the human's agent.",
+      "zh": "文档里写的是\"打开这个 URL，点击这个按钮，打开这个设置面板\"。但用户越来越不再是人类本身，而是人类的 Agent。"
+    },
+    {
+      "en": "This means products need agent-native surfaces:",
+      "zh": "这意味着产品需要提供 Agent 原生的接口界面："
+    },
+    {
+      "en": "- Markdown docs.",
+      "zh": "- Markdown 文档。"
+    },
+    {
+      "en": "- CLIs.",
+      "zh": "- CLI（命令行工具）。"
+    },
+    {
+      "en": "- APIs.",
+      "zh": "- API。"
+    },
+    {
+      "en": "- MCP servers.",
+      "zh": "- MCP server。"
+    },
+    {
+      "en": "- Structured logs.",
+      "zh": "- 结构化日志。"
+    },
+    {
+      "en": "- Machine-readable schemas.",
+      "zh": "- 机器可读的 schema。"
+    },
+    {
+      "en": "- Copy-pasteable agent instructions.",
+      "zh": "- 可直接复制粘贴的 Agent 指令。"
+    },
+    {
+      "en": "- Safe permissioning.",
+      "zh": "- 安全的权限管理。"
+    },
+    {
+      "en": "- Auditable actions.",
+      "zh": "- 可审计的操作。"
+    },
+    {
+      "en": "- Headless setup flows.",
+      "zh": "- 无界面（headless）的配置流程。"
+    },
+    {
+      "en": "I think about this in terms of sensors and actuators. A sensor turns some state of the world into digital information. An actuator lets an agent change something. The future stack is agents using sensors and actuators on behalf of people and organizations.",
+      "zh": "我用传感器和执行器来理解这件事。传感器把世界的某种状态转化为数字信息，执行器让 Agent 能够改变某些东西。未来的技术栈，就是 Agent 代表个人和组织去使用传感器与执行器。"
+    },
+    {
+      "en": "The MenuGen deployment story remains a useful benchmark. Building the app was easy compared to wiring Vercel, auth, payments, DNS, secrets, and production settings. In a mature agent-native world, I should be able to say \"build MenuGen\" and have the agent deploy the whole thing without manual clicking.",
+      "zh": "MenuGen 的部署经历仍然是一个有用的参照。相比把 Vercel、鉴权、支付、DNS、密钥和生产环境配置串起来，写这个应用本身反倒轻松。在一个成熟的 Agent 原生世界里，我应该只需要说一句\"把 MenuGen 建起来\"，Agent 就能把整套东西部署完，不需要我手动点任何按钮。"
+    },
+    {
+      "en": "## 11. Ghosts, Not Animals",
+      "zh": "## 11. 是幽灵，不是动物"
+    },
+    {
+      "en": "My Animals vs. Ghosts framing is a way to avoid bad intuitions.",
+      "zh": "我提出的\"动物 vs. 幽灵\"这个框架，是为了避免错误的直觉。"
+    },
+    {
+      "en": "LLMs are not animals. They do not have biological drives, embodied survival pressure, curiosity, play, or intrinsic motivation in the animal sense. They are statistical simulations of human artifacts, shaped by pretraining, post-training, RL, product feedback, and economic incentives.",
+      "zh": "LLM 不是动物。它们没有生物性的驱动力，没有具身的生存压力，也没有动物意义上的好奇心、玩耍欲或内在动机。它们是对人类产物的统计模拟，由预训练、后训练、RL、产品反馈和经济激励共同塑造而成。"
+    },
+    {
+      "en": "This matters because anthropomorphic expectations mislead us. These systems can be brilliant in one moment and bizarrely dumb in the next. They are not smooth human minds. They are jagged, alien tools.",
+      "zh": "这一点很重要，因为拟人化的期待会误导我们。这些系统可以这一刻才华横溢，下一刻又蠢得离谱。它们不是平滑连续的人类心智，而是参差不齐、异质的工具。"
+    },
+    {
+      "en": "The right posture is neither dismissal nor blind trust. It is empirical familiarity: learn where they work, where they fail, what they were trained for, and how to build guardrails around them.",
+      "zh": "正确的姿态既不是一概否定，也不是盲目信任，而是经验性的熟悉：搞清楚它们在哪里管用、在哪里失灵、被训练来做什么，以及如何围绕它们建立护栏。"
+    },
+    {
+      "en": "## 12. Education: You Can Outsource Thinking, But Not Understanding",
+      "zh": "## 12. 教育：思考可以外包，理解不能"
+    },
+    {
+      "en": "We ended on education. There is a line I keep returning to:",
+      "zh": "我们最后聊到了教育。有一句话我反复回到："
+    },
+    {
+      "en": "You can outsource your thinking, but you can't outsource your understanding.",
+      "zh": "你可以把思考外包出去，但你没法把理解外包出去。"
+    },
+    {
+      "en": "Even if agents do more of the work, the human still needs understanding to direct them. You need to know what is worth building, what question matters, what result is suspicious, and what tradeoff is acceptable.",
+      "zh": "即便 Agent 承担了更多工作，人类仍然需要理解力来指挥它们。你得知道什么值得做、什么问题重要、什么结果可疑、什么取舍可以接受。"
+    },
+    {
+      "en": "This is why I am interested in LLM knowledge bases. They are not just answer machines. They are tools for transforming information into understanding.",
+      "zh": "这也是我对 LLM 知识库感兴趣的原因。它们不只是答案机器，而是把信息转化为理解的工具。"
+    },
+    {
+      "en": "This also connects to my tiny microGPT project: a complete GPT training and inference implementation in a single dependency-free Python file. The educational artifact becomes small enough for both humans and agents to inspect. The human expert contributes the distilled artifact and the taste behind it; the agent can then explain it interactively to each learner.",
+      "zh": "这也和我那个小小的 microGPT 项目相关：一个完整的 GPT 训练与推理实现，全部装在一个不依赖任何第三方库的 Python 文件里。这个教学产物小到人和 Agent 都能通读检查。人类专家贡献的是提炼后的产物以及背后的品味；然后 Agent 可以针对每个学习者交互式地讲解它。"
+    },
+    {
+      "en": "## The Big Picture",
+      "zh": "## 全局图景"
+    },
+    {
+      "en": "The main thesis of the conversation is that AI is becoming a new operating layer for digital work.",
+      "zh": "这场对话的核心论点是：AI 正在成为数字工作的一个新操作层。"
+    },
+    {
+      "en": "The scarce thing is shifting:",
+      "zh": "稀缺的东西正在转移："
+    },
+    {
+      "en": "- Less scarce: code generation, API recall, boilerplate, first drafts, repetitive setup, simple transformations.",
+      "zh": "- 不再稀缺：代码生成、API 记忆、样板代码、初稿、重复性的配置工作、简单转换。"
+    },
+    {
+      "en": "- More scarce: understanding, taste, eval design, security, system boundaries, agent orchestration, domain-specific feedback loops, and knowing when the model is off the rails.",
+      "zh": "- 更加稀缺：理解力、品味、eval 设计、安全、系统边界、Agent 编排、特定领域的反馈闭环，以及判断模型什么时候跑偏了。"
+    },
+    {
+      "en": "For founders, the most important questions are:",
+      "zh": "对创业者来说，最重要的问题是："
+    },
+    {
+      "en": "- What becomes possible when the primary user is an agent acting for a human?",
+      "zh": "- 当主要用户是替人类行动的 Agent 时，什么变得可能了？"
+    },
+    {
+      "en": "- What workflows can be rebuilt around sensors, actuators, and verifiable loops?",
+      "zh": "- 哪些工作流可以围绕传感器、执行器和可验证闭环重建？"
+    },
+    {
+      "en": "- What software should disappear into direct model transformations?",
+      "zh": "- 哪些软件应该消失，直接变成模型的转换过程？"
+    },
+    {
+      "en": "- What domains are valuable and verifiable but not yet heavily trained by frontier labs?",
+      "zh": "- 哪些领域有价值、可验证，但还没有被前沿实验室大量训练？"
+    },
+    {
+      "en": "- What human judgment must remain in the loop to preserve quality?",
+      "zh": "- 为了保住质量，哪些人类判断必须留在闭环之中？"
+    },
+    {
+      "en": "My current worldview is not that AI simply makes everyone faster at the old work. It is that the work itself is being reorganized around agents. Software, research, education, infrastructure, and knowledge work are all becoming variations of the same pattern:",
+      "zh": "我现在的世界观并不是\"AI 只是让每个人把原来的活干得更快\"，而是工作本身正在围绕 Agent 重组。软件、研究、教育、基础设施和知识工作，都在变成同一个模式的不同变体："
+    },
+    {
+      "en": "define the context\ndefine the tools\ndefine the feedback loop\ndefine the guardrails\nlet agents work\npreserve human understanding",
+      "zh": "定义上下文\n定义工具\n定义反馈闭环\n定义护栏\n让 Agent 干活\n保住人类的理解力"
+    },
+    {
+      "en": "# Sequoia Ascent 2026: Andrej Karpathy in Conversation with Stephanie Zhan",
+      "zh": "# Sequoia Ascent 2026：Andrej Karpathy 与 Stephanie Zhan 对谈"
+    },
+    {
+      "en": "Edited transcript. Lightly cleaned for readability, with obvious transcription errors corrected, filler removed, and a few relevant links added.",
+      "zh": "编辑后的文字稿。为便于阅读做了轻度整理，修正了明显的转录错误，删去了口头填充词，并补充了几个相关链接。"
+    },
+    {
+      "en": "## Introduction",
+      "zh": "## 引言"
+    },
+    {
+      "en": "Konstantine: Someone you all know, someone who has become, in this AI revolution, a teacher of AI. In every revolution there is the technologist, but there is also the teacher, the person who actually informs and instructs how this transformation is going to happen. Andrej has become that teacher to the world.",
+      "zh": "Konstantine：这位大家都认识，在这场 AI 革命中，他成了 AI 的老师。每一场革命里都有技术专家，但也都有老师——那个真正告诉大家这场变革将如何发生、并给出指引的人。Andrej 已经成了全世界的这位老师。"
+    },
+    {
+      "en": "Early at Autopilot at Tesla, co-founder of OpenAI, he left it all to start Eureka Labs, where he leaned into the idea of an AI that was a true instructor. We're happy to have Andrej Karpathy with our partner Stephanie Zhan.",
+      "zh": "他早年在特斯拉做 Autopilot，是 OpenAI 的联合创始人，后来放下这一切创办了 Eureka Labs，全力投入\"让 AI 成为真正的教师\"这个想法。我们很高兴请到 Andrej Karpathy，与我们的合伙人 Stephanie Zhan 一起对谈。"
+    },
+    {
+      "en": "Stephanie: Hi everyone. We're excited for our first special guest. He has helped build modern AI, explain modern AI, and occasionally rename modern AI.",
+      "zh": "Stephanie：大家好。我们很期待今天的第一位特别嘉宾。他参与构建了现代 AI，解释了现代 AI，偶尔还给现代 AI 重新命名。"
+    },
+    {
+      "en": "He helped co-found OpenAI. He helped get Autopilot working at Tesla. And he has a rare gift for making the most complex technical shifts feel both accessible and inevitable.",
+      "zh": "他参与联合创办了 OpenAI，帮特斯拉把 Autopilot 跑了起来。他还有一种罕见的天赋：能把最复杂的技术变迁讲得既好懂，又让人觉得理所当然。"
+    },
+    {
+      "en": "You all know him for having coined the term vibe coding last year. But just in the last few months, he said something even more startling: he has never felt more behind as a programmer. That's where we're starting today. Thank you, Andrej, for joining us.",
+      "zh": "大家都知道，去年是他造出了 vibe coding 这个词。但就在最近几个月，他说了一句更让人吃惊的话：作为程序员，他从未如此感到自己落后。今天我们就从这里开始。谢谢你，Andrej，来参加我们的活动。"
+    },
+    {
+      "en": "Andrej: Hello. Excited to be here and to kick us off.",
+      "zh": "Andrej：大家好。很高兴来到这里，为我们开场。"
+    },
+    {
+      "en": "## The December 2025 Agentic Inflection",
+      "zh": "## 2025 年 12 月的 Agentic 拐点"
+    },
+    {
+      "en": "Stephanie: A couple of months ago, you said you've never felt more behind as a programmer. That's startling to hear from you, of all people. Can you help us unpack that? Was that feeling exhilarating or unsettling?",
+      "zh": "Stephanie：几个月前你说，作为程序员你从未如此感到自己落后。这话从你口中说出来，实在让人吃惊。能帮我们拆解一下吗？那种感觉是令人兴奋，还是令人不安？"
+    },
+    {
+      "en": "Andrej: A mixture of both, for sure.",
+      "zh": "Andrej：肯定是两者兼有。"
+    },
+    {
+      "en": "Like many of you, I've been using agentic tools like Claude Code, Codex, and adjacent things for a while, maybe over the last year. They were very good at chunks of code, but sometimes they would mess up and you had to edit them. They were helpful.",
+      "zh": "和在座很多人一样，我用 Claude Code、Codex 这类 agentic 工具以及周边的一些东西已经有一段时间了，大概过去一年吧。它们处理一块块代码很在行，但有时会搞错，你得动手改。它们是有用的。"
+    },
+    {
+      "en": "Then I would say December was a clear point. I was on a break, so I had more time. I think many other people were similar. I started to notice that with the latest models, the chunks just came out fine. Then I kept asking for more and they still came out fine. I couldn't remember the last time I corrected it. I started trusting the system more and more.",
+      "zh": "然后我会说，12 月是一个明确的节点。我当时在休假，时间更多。我想很多人也差不多。我开始注意到，用最新的模型，一块块代码出来就是对的。于是我不断要更多，它们出来还是对的。我已经想不起上一次纠正它是什么时候了。我开始越来越信任这套系统。"
+    },
+    {
+      "en": "I do think it was a stark transition. A lot of people experienced AI last year as a ChatGPT-adjacent thing, but you really had to look again as of December, because things changed fundamentally, especially in this agentic, coherent workflow. It really started to work.",
+      "zh": "我确实认为这是一次鲜明的转变。去年很多人体验到的 AI 还是 ChatGPT 那一类东西，但到了 12 月你真的得重新看一遍，因为事情发生了根本变化，尤其是在这种 agentic 的、连贯的工作流上。它真的开始管用了。"
+    },
+    {
+      "en": "That realization sent me down the rabbit hole of infinite side projects. My side-projects folder is extremely full with random things. I was coding all the time. That happened in December, and I've been looking at the repercussions since.",
+      "zh": "这个认识让我一头扎进了无穷无尽的副业项目里。我的 side-projects 文件夹塞满了各种乱七八糟的东西。我一直在写代码。那是 12 月发生的事，之后我就一直在观察它带来的种种影响。"
+    },
+    {
+      "en": "## Software 3.0",
+      "zh": "## Software 3.0"
+    },
+    {
+      "en": "Stephanie: You've talked about LLMs as a new computer. It isn't just better software; it's a new computing paradigm. Software 1.0 was explicit rules. Software 2.0 was learned weights. Software 3.0 is this. If that is true, what does a team build differently the day they actually believe it?",
+      "zh": "Stephanie：你谈过 LLM 是一种新的计算机。它不只是更好的软件，而是一种新的计算范式。Software 1.0 是显式规则，Software 2.0 是学出来的权重，Software 3.0 就是现在这个。如果这是真的，那么一个团队真正相信它的那天，做法会有什么不同？"
+    },
+    {
+      "en": "Andrej: Software 1.0 is writing code. Software 2.0 is programming by creating datasets and training neural networks. Programming becomes arranging datasets, objectives, and neural network architectures.",
+      "zh": "Andrej：Software 1.0 是写代码。Software 2.0 是通过构建数据集、训练神经网络来编程。编程变成了安排数据集、目标函数和神经网络架构。"
+    },
+    {
+      "en": "Then what happened is that if you train GPT models or LLMs on a sufficiently large set of tasks, implicitly, because the internet contains many tasks, these models become programmable computers in a certain sense.",
+      "zh": "接下来发生的事情是：如果你在足够大的任务集合上训练 GPT 模型或 LLM，由于互联网本身就包含大量任务，这些模型在某种意义上就隐式地变成了可编程的计算机。"
+    },
+    {
+      "en": "Software 3.0 is about programming through prompting. What's in the context window is your lever over the interpreter, and the interpreter is the LLM. It interprets your context and performs computation in digital information space.",
+      "zh": "Software 3.0 是通过提示词来编程。上下文窗口里的内容就是你操控解释器的杠杆，而解释器就是 LLM。它解读你的上下文，并在数字信息空间中执行计算。"
+    },
+    {
+      "en": "A few examples drove this home for me. When OpenClaw came out, to install it you would normally expect a shell script. But to target many platforms and many kinds of computers, shell scripts usually balloon and become extremely complex. You're stuck in the Software 1.0 universe of wanting to write exact code.",
+      "zh": "有几个例子让我彻底想通了这一点。OpenClaw 刚出来时，按常理你会以为安装它需要一段 shell 脚本。但要覆盖众多平台、各种类型的计算机，shell 脚本通常会急剧膨胀，变得极其复杂。你被困在 Software 1.0 的世界里，总想把每一行代码都写得分毫不差。"
+    },
+    {
+      "en": "The OpenClaw installation was instead a block of text that you copy and paste into your agent. It is like a little skill: copy this, give it to your agent, and it will install OpenClaw. That is more powerful because you're working in the Software 3.0 paradigm. You don't have to spell out every detail. The agent has intelligence. It looks at your environment, performs intelligent actions, and debugs in the loop.",
+      "zh": "而 OpenClaw 的安装方式，是一段你复制粘贴给自己 agent 的文本。它就像一个小技能：复制这段话，交给你的 agent，它就会把 OpenClaw 装好。这种方式更强大，因为你是在 Software 3.0 的范式下工作。你不必把每个细节都交代清楚。agent 有智能，它会查看你的环境，采取聪明的行动，并在循环中调试。"
+    },
+    {
+      "en": "That is a different way of thinking. What is the piece of text to copy-paste into your agent? That is now part of the programming paradigm.",
+      "zh": "这是一种不同的思维方式。要复制粘贴给 agent 的那段文本是什么？这如今也成了编程范式的一部分。"
+    },
+    {
+      "en": "Another example is MenuGen. You sit down at a restaurant, get a menu, and there are no pictures. I don't know what many of these things are. I wanted to take a photo of the menu and get pictures of what those dishes might look like in a generic sense.",
+      "zh": "另一个例子是 MenuGen。你在餐厅坐下，拿到菜单，上面没有图片。很多菜我根本不知道是什么。我想给菜单拍张照，然后看到这些菜大致长什么样。"
+    },
+    {
+      "en": "So I built an app. You upload a photo, it OCRs all the titles, uses an image generator to get pictures, and shows them to you. It runs on Vercel and rerenders the menu.",
+      "zh": "于是我做了个 app。你上传一张照片，它用 OCR 识别出所有菜名，调用图像生成器生成图片，再展示给你。它跑在 Vercel 上，把菜单重新渲染一遍。"
+    },
+    {
+      "en": "Then I saw the Software 3.0 version, which blew my mind. You take the photo, give it to Gemini, and say: use Nano Banana to overlay the things onto the menu. It returns an image of the menu I took, but with pictures rendered into the pixels.",
+      "zh": "后来我看到了 Software 3.0 版本的做法，直接把我震住了。你拍下照片，交给 Gemini，说一句：用 Nano Banana 把这些东西叠加到菜单上。它返回的还是我拍的那张菜单图，只不过图片已经渲染进了像素里。"
+    },
+    {
+      "en": "All of MenuGen is spurious in that framing. It is working in the old paradigm. That app shouldn't exist. In the Software 3.0 paradigm, the neural network does more of the work. Your prompt or context is the image, and the output is an image. There is no need for all the app machinery in between.",
+      "zh": "在这个框架下，整个 MenuGen 都是多余的。它还停留在旧范式里。那个 app 根本不该存在。在 Software 3.0 范式中，神经网络承担了更多工作。你的提示词或上下文就是那张图像，输出也是一张图像。中间那一整套 app 机制完全没有必要。"
+    },
+    {
+      "en": "People have to reframe. Don't only work in the existing paradigm and think of AI as a speedup of what exists. New things are available now.",
+      "zh": "人们必须换个框架思考。不要只在既有范式里做事，把 AI 当成对现有流程的提速。现在有全新的可能性了。"
+    },
+    {
+      "en": "And it is not just programming becoming faster. This is more general information processing that is now automatable. Previous code worked over structured data. You wrote code over structured data.",
+      "zh": "而且这不只是编程变快了。这是更广义的信息处理，如今可以自动化了。以往的代码处理的是结构化数据，你是在结构化数据之上写代码。"
+    },
+    {
+      "en": "With my LLM knowledge bases project, you get LLMs to create wikis for your organization or for you personally. This is not a program in the old sense. There was no code that could create a knowledge base based on a bunch of messy facts. But now you can take documents, recompile them, reorder them, and create something new and interesting as a reframing of the data.",
+      "zh": "在我的 LLM 知识库项目里，你可以让 LLM 为你的组织、或者为你个人创建 wiki。这不是旧意义上的程序。过去没有任何代码能基于一堆杂乱的事实构建出知识库。但现在你可以把文档拿来重新编译、重新排序，创造出某种新颖有趣的东西，作为对数据的重新组织与呈现。"
+    },
+    {
+      "en": "These are new things that weren't possible before. I keep trying to come back to that: not only what can we do faster, but what couldn't be possible before? That is more exciting.",
+      "zh": "这些都是以前做不到的新事情。我一直想回到这一点：不只是\"什么能做得更快\"，而是\"什么以前根本不可能\"。后者才更令人兴奋。"
+    },
+    {
+      "en": "## Neural Computers",
+      "zh": "## 神经计算机"
+    },
+    {
+      "en": "Stephanie: I love the MenuGen progression. If you extrapolate further, what is the 2026 equivalent of building websites in the 90s, mobile apps in the 2010s, or SaaS in the cloud era? What will look obvious in hindsight that is still mostly unbuilt today?",
+      "zh": "Stephanie: 我很喜欢 MenuGen 这个演进过程。如果再往前推演，2026 年相当于 90 年代做网站、2010 年代做移动应用、云时代做 SaaS 的那件事是什么？有哪些今天基本还没人做、但事后回头看会显得理所当然的东西？"
+    },
+    {
+      "en": "Andrej: Going with the MenuGen example, a lot of this code shouldn't exist. The neural network should be doing most of the work.",
+      "zh": "Andrej: 还是拿 MenuGen 举例，这里面的很多代码根本不该存在。大部分工作应该由神经网络来做。"
+    },
+    {
+      "en": "The extrapolation looks very weird. You could imagine completely neural computers in a certain sense. Imagine a device that takes raw video or audio into a neural net and uses diffusion to render a UI unique for that moment.",
+      "zh": "再往前推演，画面会变得非常怪异。你可以设想某种意义上的完全神经化的计算机。想象一台设备，把原始视频或音频输入神经网络，再用扩散模型渲染出一个专属于此刻的 UI。"
+    },
+    {
+      "en": "In the early days of computing, people were a little confused about whether computers would look like calculators or neural nets. In the 1950s and 1960s, it was not obvious which way it would go. We went down the calculator path and built classical computing.",
+      "zh": "在计算的早期，人们对于计算机究竟该像计算器还是像神经网络，其实有些困惑。在 1950 和 1960 年代，走哪条路并不明朗。我们最终选了计算器那条路，构建起了经典计算体系。"
+    },
+    {
+      "en": "Neural nets are currently running virtualized on existing computers. But you can imagine a flip where the neural net becomes the host process and CPUs become coprocessors. Intelligence compute and neural-network compute become the dominant spend of FLOPs.",
+      "zh": "目前神经网络是在现有计算机上虚拟化运行的。但你可以想象一次反转：神经网络成为主进程，CPU 变成协处理器。智能计算、神经网络计算成为 FLOPs 开销的主体。"
+    },
+    {
+      "en": "You can imagine something foreign, where neural nets do most of the heavy lifting and use tools as a historical appendage for deterministic tasks. What is really running the show is neural nets networked in some way.",
+      "zh": "你可以想象一种陌生的形态：神经网络承担绝大部分重活，把工具当作历史遗留的附属物，用来处理确定性任务。真正主导一切的，是以某种方式联网的神经网络。"
+    },
+    {
+      "en": "That is the extrapolation, but I think we will get there piece by piece.",
+      "zh": "这就是推演的终点，但我认为我们会一块一块地走到那里。"
+    },
+    {
+      "en": "## Verifiability and Jagged Intelligence",
+      "zh": "## 可验证性与参差的智能"
+    },
+    {
+      "en": "Stephanie: I'd love to talk about verifiability: the idea that AI will automate faster and more easily in domains where the output can be verified. If that framework is right, what work is about to move much faster than people realize? And what professions do people think are safe, but are actually highly verifiable?",
+      "zh": "Stephanie: 我很想聊聊可验证性：也就是这样一个观点——在输出可以被验证的领域，AI 会更快、更容易实现自动化。如果这个框架成立，哪些工作即将以远超人们预期的速度推进？又有哪些职业，大家以为很安全，实际上却高度可验证？"
+    },
+    {
+      "en": "Andrej: Traditional computers automate what you can specify in code. This latest round of LLMs can automate what you can verify.",
+      "zh": "Andrej: 传统计算机自动化的是你能用代码明确描述的东西。而这一轮 LLM 能自动化的，是你能验证的东西。"
+    },
+    {
+      "en": "When frontier labs train these LLMs, they train them in giant reinforcement learning environments with verification rewards. Because of that, models progress and become jagged entities. They peak in capability in verifiable domains like math, code, and adjacent areas, and they stagnate or remain rough around the edges where things are not in that space.",
+      "zh": "前沿实验室训练这些 LLM 时，是在巨大的强化学习环境里、用带验证奖励的方式训练的。正因如此，模型不断进步，却成了参差不齐的存在。它们在数学、代码这类可验证领域及相邻方向上能力拔尖，而在不属于这个范畴的地方则停滞不前，或者仍然粗糙。"
+    },
+    {
+      "en": "I wrote about verifiability because I was trying to understand why these things are so jagged. Some of it has to do with how labs train the models. Some of it also has to do with what labs focus on and what they put into the data distribution. Some things are significantly more valuable economically, so labs create more environments for those settings. Code is a good example.",
+      "zh": "我写可验证性这个主题，就是想搞清楚为什么这些东西如此参差。一部分原因跟实验室怎么训练模型有关，另一部分跟实验室关注什么、往数据分布里放什么有关。有些事情的经济价值明显更高，所以实验室会为这些场景造更多环境。代码就是个很好的例子。"
+    },
+    {
+      "en": "There are probably many verifiable environments that you could think about that did not make it into the mix because they are not as economically useful to have capability around.",
+      "zh": "你大概能想出很多可验证的环境，但它们没能进入训练配方，因为在这些方向上具备能力的经济回报没那么高。"
+    },
+    {
+      "en": "One favorite example for a while was: how many letters are in \"strawberry\"? Models famously got this wrong. That has now been patched. The newer example is: I want to go to a car wash to wash my car, and it's 50 meters away. Should I drive or walk? State-of-the-art models may tell you to walk because it's close.",
+      "zh": "有段时间我最爱举的例子是：\"strawberry\"里有几个字母？模型答错这个问题曾经出了名。现在这个坑已经被补上了。更新的例子是：我想去洗车店洗车，距离 50 米，我该开车还是走路？最先进的模型可能会告诉你走过去，因为很近。"
+    },
+    {
+      "en": "How is it possible that a state-of-the-art model can refactor a 100,000-line codebase or find zero-day vulnerabilities, yet tells me to walk to the car wash? That's jaggedness. To the extent models remain jagged, it means you need to be in the loop. You need to treat them as tools and stay in touch with what they are doing.",
+      "zh": "一个最先进的模型能重构十万行代码的代码库，能找出零日漏洞，却让我走路去洗车店——这怎么可能？这就是参差。只要模型仍然参差，就意味着你必须留在回路里。你得把它们当工具用，并且随时掌握它们在做什么。"
+    },
+    {
+      "en": "My writing on verifiability is trying to understand this pattern. I think it is some combination of \"verifiable\" plus \"labs care.\"",
+      "zh": "我关于可验证性的写作，就是想理解这个规律。我认为它是\"可验证\"加上\"实验室在乎\"两者的某种组合。"
+    },
+    {
+      "en": "Another anecdote is chess. From GPT-3.5 to GPT-4, people noticed that chess improved a lot. Some people thought that was just general capability progress. But I think it is public information that a large amount of chess data made it into the pretraining set. Because it was in the data distribution, the model improved much more than it would by default.",
+      "zh": "另一个例子是国际象棋。从 GPT-3.5 到 GPT-4，人们注意到棋力提升了很多。有人以为这只是通用能力的自然进步。但我认为，大量国际象棋数据进入了预训练集，这是公开信息。正因为它在数据分布里，模型的提升幅度远超默认情况下的水平。"
+    },
+    {
+      "en": "Someone at OpenAI decided to add that data, and now there is a capability spike. That is why I stress this dimension: we are slightly at the mercy of what the labs do and what they put into the mix. You have to explore the model they give you. It has no manual. It works in some settings and not others.",
+      "zh": "OpenAI 的某个人决定加入那批数据，于是就出现了一个能力尖峰。这也是我强调这个维度的原因：我们在某种程度上受制于实验室做了什么、往配方里放了什么。你必须自己去摸索他们给你的模型。它没有说明书。它在某些场景下管用，在另一些场景下不管用。"
+    },
+    {
+      "en": "If you are in the circuits that were part of reinforcement learning, you fly. If you are outside the data distribution, you struggle. You have to figure out which circuits your application is in. If you are not in those circuits, then you have to look at fine-tuning or doing some of your own work, because it may not come out of the LLM out of the box.",
+      "zh": "如果你落在强化学习覆盖的那些\"电路\"里，你就一路畅通。如果你在数据分布之外，你就会步履维艰。你得搞清楚自己的应用落在哪些电路上。如果不在，那你就得考虑微调，或者自己做一些工作，因为这未必能从开箱即用的 LLM 里直接得到。"
+    },
+    {
+      "en": "## Startup Opportunities in Verifiable Domains",
+      "zh": "## 可验证领域中的创业机会"
+    },
+    {
+      "en": "Stephanie: If you were a founder today, and you were solving a tractable, verifiable problem, but you looked around and saw that the labs have started getting to escape velocity in obvious domains like math and coding, what would your advice be?",
+      "zh": "Stephanie: 假设你今天是个创业者，正在解决一个可处理、可验证的问题，但环顾四周发现，实验室在数学、编程这些显而易见的领域已经开始达到逃逸速度，你会给出什么建议？"
+    },
+    {
+      "en": "Andrej: Verifiability makes something tractable in the current paradigm because you can throw a huge amount of reinforcement learning at it.",
+      "zh": "Andrej: 可验证性让一件事在当前范式下变得可处理，因为你可以往上砸海量的强化学习。"
+    },
+    {
+      "en": "That remains true even if the labs are not focusing on it directly. If you are in a verifiable setting where you can create reinforcement learning environments or examples, then you can potentially do your own fine-tuning and benefit from it. That technology fundamentally works. If you have diverse datasets or RL environments, you can use a fine-tuning framework, pull the lever, and get something that works pretty well.",
+      "zh": "即便各家实验室没有直接投入精力，这一点依然成立。如果你处在一个可验证的场景里，能够构建强化学习环境或样例，那你就有可能自己做微调，并从中获益。这项技术从根本上是行得通的。只要你有足够多样的数据集或 RL 环境，就可以用一个微调框架，拉一下这根杠杆，得到一个效果相当不错的东西。"
+    },
+    {
+      "en": "I don't want to give away specific examples, but there are valuable reinforcement learning environments that people could think of that are not part of the current frontier-lab mix.",
+      "zh": "我不想透露具体的例子，但确实存在一些有价值的强化学习环境，是人们能想到、却不在当前前沿实验室的训练组合里的。"
+    },
+    {
+      "en": "Stephanie: On the flip side, what still feels automatable only from a distance? What domains or professions are safer than others?",
+      "zh": "Stephanie：反过来看，有哪些事情只是远看着像是能自动化？哪些领域或职业比其他的更安全？"
+    },
+    {
+      "en": "Andrej: Ultimately, almost everything can be made verifiable to some extent, some things more easily than others. Even for writing, you can imagine having a council of LLM judges and getting something reasonable.",
+      "zh": "Andrej：归根结底，几乎所有事情都能在某种程度上变得可验证，只是有的容易些，有的难些。哪怕是写作，你也可以想象组建一个由 LLM 组成的评审团来打分，得到还算合理的结果。"
+    },
+    {
+      "en": "So it is more about what is easy or hard.",
+      "zh": "所以问题更多在于难易之分。"
+    },
+    {
+      "en": "## Vibe Coding vs. Agentic Engineering",
+      "zh": "## Vibe Coding 与 Agentic Engineering"
+    },
+    {
+      "en": "Stephanie: Last year you coined the term vibe coding. Today we are in a world that feels more serious, more agentic engineering. What is the difference between the two, and what would you call what we are in today?",
+      "zh": "Stephanie：去年你提出了 vibe coding 这个词。今天我们身处一个感觉更严肃的世界，更像是 agentic engineering（智能体工程）。这两者的区别是什么？你会怎么称呼我们今天所处的状态？"
+    },
+    {
+      "en": "Andrej: Vibe coding is about raising the floor for everyone in terms of what they can do in software. Everyone can vibe code anything, and that is amazing.",
+      "zh": "Andrej：Vibe coding 的意义在于抬高所有人的下限——在软件这件事上，每个人能做到的事情变多了。任何人都能用 vibe coding 做出任何东西，这非常了不起。"
+    },
+    {
+      "en": "Agentic engineering is about preserving the quality bar of professional software. You are not allowed to introduce vulnerabilities because of vibe coding. You are still responsible for your software, just as before. But can you go faster? Spoiler: you can. The question is how to do that properly.",
+      "zh": "Agentic engineering 则是要守住专业软件的质量标准。你不能因为 vibe coding 就引入漏洞。你仍然要对自己的软件负责，和以前一样。但你能不能更快？剧透一下：能。问题是怎么把这件事做对。"
+    },
+    {
+      "en": "I call it agentic engineering because it is an engineering discipline. You have agents, which are spiky entities. They are fallible and stochastic, but extremely powerful. How do you coordinate them to go faster without sacrificing your quality bar?",
+      "zh": "我把它叫做 agentic engineering，因为它是一门工程学科。你手上有一群 agent，它们是能力参差不齐的实体（spiky entities），会犯错、带随机性，但又极其强大。你要如何协调它们，在不牺牲质量标准的前提下跑得更快？"
+    },
+    {
+      "en": "Vibe coding raises the floor. Agentic engineering is about extrapolating the ceiling. I think there is a very high ceiling on agentic-engineer capability. People used to talk about the 10x engineer. I think this is magnified a lot more. 10x is not the speedup people can gain. People who are very good at this can peak much higher than that.",
+      "zh": "Vibe coding 抬高下限，agentic engineering 则是把上限往外推。我认为 agentic engineer 的能力上限非常高。过去人们常说 10 倍工程师，我觉得这个倍数还要被放大得多。10 倍并不是人们能获得的加速比，真正擅长这件事的人，峰值可以远远高于此。"
+    },
+    {
+      "en": "## What AI-Native Coding Looks Like",
+      "zh": "## AI 原生的编程是什么样"
+    },
+    {
+      "en": "Stephanie: Last year Sam Altman came to Ascent and said people of different generations use ChatGPT differently. If you're in your 30s, you use it as a Google search replacement. If you're in your teens, ChatGPT is your gateway to the internet.",
+      "zh": "Stephanie：去年 Sam Altman 来到 Ascent，说不同世代的人使用 ChatGPT 的方式不一样。三十多岁的人把它当作 Google 搜索的替代品；十几岁的人则把 ChatGPT 当作通往互联网的入口。"
+    },
+    {
+      "en": "What is the parallel in coding? If we watched two people code using OpenClaw, Claude Code, or Codex, one mediocre and one fully AI-native, how would you describe the difference?",
+      "zh": "在编程上有什么对应的情形？如果我们旁观两个人用 OpenClaw、Claude Code 或 Codex 写代码，一个水平平庸，一个完全 AI 原生，你会怎么描述这种差别？"
+    },
+    {
+      "en": "Andrej: It is about getting the most out of the tools available, using their features, and investing in your own setup.",
+      "zh": "Andrej：关键在于把手头的工具用到极致，用足它的功能，并且在自己的工作环境上持续投入。"
+    },
+    {
+      "en": "Engineers have always done this with tools like Vim or VS Code. Now the tools are Claude Code, Codex, and so on. You invest in your setup and use what is available.",
+      "zh": "工程师们一直都在这么做，只不过以前的工具是 Vim 或 VS Code。现在的工具变成了 Claude Code、Codex 等等。你在自己的配置上投入，把现有的能力用起来。"
+    },
+    {
+      "en": "One related thought is hiring. Many people want to hire strong agentic engineers, but most hiring processes have not been refactored for agentic-engineer capability. If you are giving out small puzzles to solve, that is still the old paradigm.",
+      "zh": "一个相关的话题是招聘。很多人都想招到强的 agentic engineer，但大多数招聘流程并没有针对 agentic engineer 的能力做过重构。如果你还在出一些小谜题让人解，那仍然是旧范式。"
+    },
+    {
+      "en": "Hiring should look more like: give someone a big project and see them implement it. For example, write a Twitter clone for agents, make it good and secure, then have agents simulate activity on it. Then I will use ten Codex agents to try to break the website you deployed, and they should not be able to break it.",
+      "zh": "招聘更应该像这样：给一个人一个大项目，看他怎么把它实现出来。比如，写一个面向 agent 的 Twitter 克隆版，做得又好又安全，然后让 agent 在上面模拟活动。接着我会用十个 Codex agent 去尝试攻破你部署的这个网站，而它们应该攻不破。"
+    },
+    {
+      "en": "Watching people in that setting, building a bigger project and using the tooling, is closer to what I would look for.",
+      "zh": "在这样的场景里观察一个人构建更大的项目、使用这些工具，更接近我想考察的东西。"
+    },
+    {
+      "en": "## What Human Skills Become More Valuable?",
+      "zh": "## 哪些人类技能会变得更值钱？"
+    },
+    {
+      "en": "Stephanie: As agents do more, what human skill becomes more valuable, not less?",
+      "zh": "Stephanie：随着 agent 承担越来越多的工作，哪种人类技能会变得更值钱，而不是更不值钱？"
+    },
+    {
+      "en": "Andrej: Right now the agents are like interns. You still have to be in charge of aesthetics, judgment, taste, and oversight.",
+      "zh": "Andrej：现在的 agent 就像实习生。审美、判断力、品味和监督，仍然得由你来把关。"
+    },
+    {
+      "en": "One of my favorite examples is from MenuGen. You sign up with a Google account, but you purchase credits using Stripe. Both have email addresses. My agent tried to assign purchased credits by matching the Stripe email address to the Google email address.",
+      "zh": "我最喜欢的例子之一来自 MenuGen。你用 Google 账号注册，但用 Stripe 购买额度。两边都有邮箱地址。我的 agent 试图通过把 Stripe 的邮箱和 Google 的邮箱匹配起来，来分配已购买的额度。"
+    },
+    {
+      "en": "But those can be different emails. The user might not get the credits they purchased. Why would you use email addresses to cross-correlate funds? You need a persistent user ID. This is the kind of mistake agents still make.",
+      "zh": "但这两个邮箱可能根本不是同一个。用户可能拿不到自己买的额度。为什么要用邮箱地址来交叉核对资金归属？你需要一个持久化的用户 ID。这就是 agent 目前还会犯的那类错误。"
+    },
+    {
+      "en": "People have to be in charge of the spec and plan. I don't even fully like \"plan mode\" as a concept, though it is useful. There is something more general: you work with your agent to design a detailed spec, maybe basically the docs, and get agents to write them. You are in charge of oversight and the top-level categories. The agents do much of the work underneath.",
+      "zh": "人必须负责规格和方案。我其实并不完全喜欢\"plan mode\"（计划模式）这个概念，尽管它有用。还有一件更普适的事：你和 agent 一起设计一份详细的规格说明，也许基本上就是文档，然后让 agent 把它们写出来。你负责监督和顶层的分类结构，底下的大部分工作由 agent 完成。"
+    },
+    {
+      "en": "As another example, with tensors in neural networks, there are many details across PyTorch, NumPy, pandas, and so on: dim versus axis, reshape, permute, transpose, keepdim. I don't remember this stuff anymore because I don't have to. These details are handled by the intern because agents have good recall.",
+      "zh": "再举个例子，神经网络里的张量，在 PyTorch、NumPy、pandas 等库之间有大量的细节差异：dim 还是 axis、reshape、permute、transpose、keepdim。我已经不记这些东西了，因为我不需要记。这些细节交给实习生处理就行，因为 agent 的记忆检索能力很好。"
+    },
+    {
+      "en": "But you still have to understand the fundamentals. You need to know that there is underlying tensor storage, that you can manipulate a view of the same storage, or create different storage, which is less efficient. You still need to know enough to avoid copying memory unnecessarily.",
+      "zh": "但你仍然必须理解 fundamentals（基本原理）。你得知道底层有张量存储，知道你可以操作同一块存储的一个视图，也可以创建新的存储——后者效率更低。你仍然需要懂到足以避免不必要的内存拷贝。"
+    },
+    {
+      "en": "So you are in charge of taste, engineering, design, and whether the system makes sense. You ask for the right things: for example, we tie everything to unique user IDs. The agents fill in the blanks.",
+      "zh": "所以你负责的是品味、工程、设计，以及整个系统是否说得通。你要提出正确的要求：比如，所有东西都绑定到唯一的用户 ID 上。剩下的空白由 agent 来填。"
+    },
+    {
+      "en": "Stephanie: Do you think taste and judgment matter less over time, or does the ceiling just keep rising?",
+      "zh": "Stephanie：你觉得品味和判断力会随着时间变得不那么重要，还是说上限只会不断抬高？"
+    },
+    {
+      "en": "Andrej: I hope it improves. The reason it does not improve right now is probably that it is not part of the reinforcement learning. There may be no aesthetics reward, or it is not good enough.",
+      "zh": "Andrej：我希望它能改善。现在之所以没改善，大概是因为它不在强化学习的范围内。可能压根没有审美方面的奖励，或者这个奖励做得还不够好。"
+    },
+    {
+      "en": "When I look at the code, sometimes I get a heart attack. It is not always amazing code. It can be bloated, copy-pasted, awkwardly abstracted, brittle. It works, but it is gross. I hope this improves in future models.",
+      "zh": "我看那些代码的时候，有时会心脏病发作。它并不总是漂亮的代码。可能臃肿、复制粘贴、抽象得很别扭、脆弱易碎。它能跑，但很恶心。我希望未来的模型能有所改进。"
+    },
+    {
+      "en": "A good example is my microGPT project, where I tried to simplify LLM training as much as possible. The models hate this. They can't do it. I kept trying to prompt an LLM to simplify more and more, and it just couldn't. You feel like you are outside the RL circuits. It feels like pulling teeth.",
+      "zh": "一个很好的例子是我的 microGPT 项目，我试着把 LLM 训练简化到极致。模型们讨厌这件事，它们做不到。我不断提示 LLM 让它继续简化、再简化，它就是做不到。你会感觉自己走到了 RL 回路之外，那种感觉就像拔牙一样费劲。"
+    },
+    {
+      "en": "So people remain in charge of this for now. But I don't think there is anything fundamental preventing improvement. The labs just haven't done it yet.",
+      "zh": "所以目前这部分还得由人来把关。但我不认为有什么根本性的障碍阻止它变好，只是各家实验室还没做而已。"
+    },
+    {
+      "en": "## Ghosts, Not Animals",
+      "zh": "## 是幽灵，不是动物"
+    },
+    {
+      "en": "Stephanie: I'd love to come back to jagged forms of intelligence. You wrote a thought-provoking piece around Animals vs. Ghosts: we are not building animals, we are summoning ghosts. These are jagged forms of intelligence shaped by data and reward functions, but not by intrinsic motivation, fun, curiosity, or empowerment in the way evolution shaped animals.",
+      "zh": "Stephanie：我很想回到\"锯齿状智能\"这个话题。你写过一篇发人深省的文章，谈 Animals vs. Ghosts（动物与幽灵）：我们不是在造动物，而是在召唤幽灵。这些是由数据和奖励函数塑造出来的锯齿状智能，而不是像进化塑造动物那样，由内在动机、乐趣、好奇心或自主掌控欲（empowerment）塑造出来的。"
+    },
+    {
+      "en": "Why does that framing matter? What does it change about how you build, deploy, evaluate, or trust them?",
+      "zh": "这个框架为什么重要？它会改变你构建、部署、评估或信任它们的方式吗？"
+    },
+    {
+      "en": "Andrej: I wrote about it because I am trying to wrap my head around what these things are. If you have a good model of what they are and are not, you will be more competent at using them.",
+      "zh": "Andrej：我写它，是因为我在努力搞清楚这些东西到底是什么。如果你对它们是什么、不是什么有一个好的心智模型，你用起来就会更得心应手。"
+    },
+    {
+      "en": "I don't know if the framing has direct practical power. It is a little philosophical. But it is about coming to terms with the fact that these things are not animal intelligence. If you yell at them, they are not going to work better or worse. They are statistical simulation circuits. The substrate is pretraining, then reinforcement learning bolted on top.",
+      "zh": "我不确定这个框架有没有直接的实用价值，它有点哲学意味。但它是要让你接受一个事实：这些东西不是动物智能。你冲它们吼，它们不会干得更好，也不会更差。它们是统计模拟回路。底座是预训练，然后在上面螺栓式地接上强化学习。"
+    },
+    {
+      "en": "It is a mindset: what am I interacting with, what is likely to work, what is not likely to work, and how do I modify it? I don't have five obvious outcomes that make your system better. It is more about being suspicious of the system and figuring it out empirically over time.",
+      "zh": "这是一种心态：我在跟什么东西打交道，什么做法可能有效，什么不太可能有效，我又该怎么调整它？我给不出五条显而易见的结论，说照做你的系统就会变好。它更多是让你对这个系统保持怀疑，然后靠经验、随时间一点点摸索清楚。"
+    },
+    {
+      "en": "## Agent-Native Infrastructure",
+      "zh": "## Agent 原生的基础设施"
+    },
+    {
+      "en": "Stephanie: You are deep in working with agents that do not just chat. They have real permissions, local context, and actually take action on your behalf. What does the world look like when we all live in that world?",
+      "zh": "Stephanie：你深度接触的 agent 已经不只是聊天了。它们拥有真实的权限、本地上下文，并且真的会代表你去执行动作。当所有人都生活在这样一个世界里，那个世界会是什么样？"
+    },
+    {
+      "en": "Andrej: A lot of people here are probably excited about what the agent-native environment looks like. Everything has to be rewritten. Most things are still fundamentally written for humans.",
+      "zh": "Andrej：在座很多人大概都很期待 agent 原生环境的样子。一切都得重写。现在绝大多数东西，本质上仍然是为人写的。"
+    },
+    {
+      "en": "When I use frameworks or libraries, the docs are still written for humans. This is my favorite pet peeve. Why are people still telling me what to do? I don't want to do anything. What is the thing I should copy-paste to my agent?",
+      "zh": "我用框架或库的时候，文档仍然是写给人看的。这是我最受不了的一点。为什么人们还在告诉我该做什么？我什么都不想做。我应该复制粘贴给我的 agent 的那段东西，到底在哪儿？"
+    },
+    {
+      "en": "Every time I am told \"go to this URL\" or \"click here,\" I think: no. The industry has to decompose workloads into sensors and actuators over the world. How do we make things agent-native? How do we describe them to agents first, and build automation around data structures that are legible to LLMs?",
+      "zh": "每次有人告诉我\"去这个网址\"或者\"点这里\"，我心里都想：不要。整个行业必须把工作负载拆解成对世界的感知器（sensors）和执行器（actuators）。我们怎样才能让事物变得 agent 原生？怎样先向 agent 描述它们，再围绕 LLM 能读懂的数据结构来构建自动化？"
+    },
+    {
+      "en": "I hope there is a lot of agent-first infrastructure. With MenuGen, the hard part was not writing the code. The trouble was deploying it on Vercel, wiring services, settings, DNS, auth, payments, secrets, and production configuration.",
+      "zh": "我希望出现大量 agent 优先的基础设施。做 MenuGen 时，难的不是写代码，而是把它部署到 Vercel 上，把各种服务、设置、DNS、认证、支付、密钥和生产环境配置串起来。"
+    },
+    {
+      "en": "I would hope I could prompt an LLM: build MenuGen. Then I don't touch anything, and it is deployed on the internet. That would be a good test of whether our infrastructure is becoming agent-native.",
+      "zh": "我希望能直接给 LLM 一句提示：把 MenuGen 建出来。然后我什么都不用碰，它就部署到互联网上了。这将是一个很好的检验，看我们的基础设施是否正在变得 agent 原生。"
+    },
+    {
+      "en": "Ultimately, I do think we are going toward a world where people and organizations have agent representation. My agent will talk to your agent to figure out meeting details and other tasks. That is roughly where things are going.",
+      "zh": "归根结底，我确实认为我们正在走向这样一个世界：个人和组织都有自己的 agent 代表。我的 agent 会和你的 agent 对话，敲定会议细节和其他事务。大致就是朝这个方向走。"
+    },
+    {
+      "en": "## Education and Understanding",
+      "zh": "## 教育与理解"
+    },
+    {
+      "en": "Stephanie: We have to end on education. You are probably one of the best in the world at making complex technical concepts simple, and you think deeply about education. What remains worth learning deeply when intelligence gets cheap?",
+      "zh": "Stephanie：我们最后必须聊聊教育。把复杂的技术概念讲简单这件事，你大概是全世界最厉害的人之一，而且你对教育有很深的思考。当智能变得廉价，还有什么值得深入去学？"
+    },
+    {
+      "en": "Andrej: There was a tweet that blew my mind recently, and I keep thinking about it:",
+      "zh": "Andrej：最近有条推文让我大为震撼，我一直在想它："
+    },
+    {
+      "en": "You can outsource your thinking, but you can't outsource your understanding.",
+      "zh": "你可以把思考外包出去，但你没法把理解外包出去。"
+    },
+    {
+      "en": "That is nicely put. I am still part of the system. Information still has to make it into my brain. I am becoming the bottleneck of even knowing what we are trying to build, why it is worth doing, and how to direct my agents.",
+      "zh": "这话说得真好。我仍然是这个系统的一部分。信息仍然得进到我的脑子里。哪怕只是搞清楚我们到底想造什么、为什么值得做、该怎么指挥我的 agent，我都正在成为瓶颈。"
+    },
+    {
+      "en": "Something still has to direct the thinking and processing. That is constrained by understanding.",
+      "zh": "总得有东西来指挥思考和处理的过程。而这受限于理解力。"
+    },
+    {
+      "en": "This is one reason I am excited about LLM knowledge bases. They are a way for me to process information. Whenever I see a different projection onto information, I feel like I gain insight. It is synthetic data generation over fixed data.",
+      "zh": "这也是我对 LLM 知识库感到兴奋的原因之一。它们是我处理信息的一种方式。每当我看到同一份信息的另一种投影，我就觉得自己获得了新的洞察。这本质上是在固定数据之上做合成数据生成。"
+    },
+    {
+      "en": "When I read an article, I have my wiki being built up from those articles. I love asking questions about it. Ultimately these are tools to enhance understanding. Understanding is still the bottleneck because you cannot be a good director if you do not understand.",
+      "zh": "我读文章的时候，会让我的 wiki 从这些文章里逐步搭建起来。我很喜欢就它提问。说到底，这些都是增强理解力的工具。理解力仍然是瓶颈，因为如果你不理解，你就当不好那个指挥者。"
+    },
+    {
+      "en": "The LLMs do not fully excel at understanding. You are still uniquely in charge of that. Tools that enhance understanding are incredibly interesting and exciting.",
+      "zh": "LLM 在理解这件事上还谈不上出色。这一块仍然由你独一无二地掌管。能增强理解力的工具，非常有意思，也非常令人兴奋。"
+    },
+    {
+      "en": "Stephanie: I'm excited to come back here in a couple of years and see if we have been fully automated out of the loop, and whether they take care of understanding as well. Thank you so much, Andrej.",
+      "zh": "Stephanie：我很期待过几年再回到这里，看看我们是不是已经被彻底自动化、挤出了这个循环，以及它们是不是连理解也一并接管了。非常感谢你，Andrej。"
+    },
+    {
+      "en": "Andrej: Thank you.",
+      "zh": "Andrej：谢谢。"
+    },
+    {
+      "en": "Konstantine: Stephanie, Andrej, thank you so much.",
+      "zh": "Konstantine：Stephanie、Andrej，太感谢你们了。"
+    }
+  ]
+}

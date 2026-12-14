@@ -1,0 +1,839 @@
+{
+  "id": "lenny-drew-houston",
+  "title": "Drew Houston (Dropbox CEO): Product craft, AI Dash & lessons from scaling",
+  "author": "Drew Houston × Lenny Rachitsky",
+  "org": "Dropbox CEO",
+  "category": "AI 工具与编程",
+  "type": "podcast",
+  "url": "https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/drew-houston/transcript.md",
+  "wordCount": 18707,
+  "zhCharCount": 37382,
+  "audioFile": "/data/audio/lenny-drew-houston.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:48:55.925Z",
+  "summaryData": {
+    "title_zh": "Dropbox 创始人 Drew Houston：从病毒式增长到巨头围剿，18年创业的真实起伏与 AI Dash 的重生",
+    "one_liner": "产品市场契合不是一次性成就，而是会被巨头不断击碎的动态战场——创始人的成长曲线必须跑在公司前面。",
+    "summary": "在这期 Lenny's Podcast 深度访谈中，Dropbox CEO Drew Houston 罕见地撕开了「一路高歌」的创业叙事，完整复盘了公司18年的三个时代：2007—2014年的病毒式狂飙（估值从600万美元飙至40亿，用户数字贴满墙壁直到天花板）；2015年前后苹果、微软、谷歌全面入场，Google Photos 以终身免费无限存储直接「核平」其商业模式，Carousel 与 Mailbox 相继被砍，员工不再愿意穿公司T恤；以及当下借助 AI 产品 Dash 重新定义 Dropbox 的第三阶段。他的核心论点是：PMF 不是二元的、一劳永逸的状态，它会被竞争者持续打破；而应对之道在于创始人自身的学习速率——主动奔向不适、警惕聪明人的「合理化仓鼠」、用「假如我百分之百负责」的心态复盘，让个人成长曲线始终领先公司成长曲线。对产品、技术与设计从业者而言，这既是一份关于增长工程与巨头竞争的实战教材，也是一堂关于韧性、自我认知与长期主义的坦诚课。",
+    "key_points": [
+      "早期增长是可工程化的：一段针对 Hacker News 极客文化埋梗的演示视频让 beta 等待名单一夜从5000涨到85000人，配合推荐奖励与共享文件夹的病毒循环，公司连续数年翻倍甚至10倍增长，估值从2007年的600万美元跃升至2011年的40亿美元。",
+      "巨头的降维打击可以瞬间摧毁商业模式：Google Photos 提供终身免费无限存储，直接「核平」了 Dropbox 的付费逻辑；公司被迫砍掉 Carousel 和 Mailbox，全面转向生产力工具，但叙事反而恶化——员工不再愿意穿公司T恤，所有人都在问「你怎么把我们带进这个坑」。",
+      "PMF 不是二元状态，也不会永久有效：它会被竞争对手不断打破，创业者不该寻找「一键向上」的捷径，也不该因为处境艰难而自责；龙永远在那里，登顶之后依然如此。",
+      "聪明人往往更难学习：越是从小被认定为「天才」，犯错就越像对身份的攻击，会催生极快的「合理化仓鼠」来自我开脱。Houston 的解法是刻意自问「假如这件事百分之百是我的责任」「若有完美后见之明我会怎么做」——几个痛苦的小时，能省下痛苦的几年。"
+    ],
+    "quotes": [
+      "你的学习速率，很大程度上取决于你把自己推出舒适区的程度——创始人要学会奔向那种不适感，而不是逃离它。",
+      "没有哪个按钮能让一切永远向上向右，别去找它，也别因为事情艰难就觉得自己不行。"
+    ],
+    "tags": [
+      "Dropbox",
+      "创始人成长",
+      "产品市场契合",
+      "病毒式增长",
+      "巨头竞争",
+      "AI产品"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# Behind the founder | Drew Houston (Dropbox)",
+      "zh": "# 创始人背后 | Drew Houston（Dropbox）"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 访谈实录"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:00):\nPeople just don't realize the wild journey that you have been on over the past 18 years building this company. It feels like there's almost been these three eras of Dropbox. The first era of you're killing it.",
+      "zh": "Lenny Rachitsky (00:00:00):\n大家根本没意识到，过去 18 年里你打造这家公司走过的是一段多么疯狂的旅程。感觉 Dropbox 几乎经历了三个时代。第一个时代，你们势如破竹。"
+    },
+    {
+      "en": "Drew Houston (00:00:10):\nFor the first several years, it was doubling, 10-xing every year. Taping user counts that we printed out to the wall, and then running out of space on the wall. Having to put 100,000 users, 200,000, 500,000, 1,000,000, 10,000,000 on the ceiling.",
+      "zh": "Drew Houston (00:00:10):\n最初那几年，每年都在翻倍、每年都是十倍增长。我们把用户数打印出来贴在墙上，后来墙上贴不下了。只能把 10 万用户、20 万、50 万、100 万、1000 万这些数字贴到天花板上。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:23):\nAnd there's the second era, which I'll just say, everyone's trying to kill you.",
+      "zh": "Lenny Rachitsky (00:00:23):\n然后是第二个时代，我就直说了：所有人都想干掉你们。"
+    },
+    {
+      "en": "Drew Houston (00:00:26):\nWe started getting all the incumbents. Apple, Microsoft, Google. All of them launched competing products, but weirdly, it was sort of like you see the videos where there's the mushroom cloud in the distance. You see it. But you don't hear, or notice it. It was also clear that winter was coming.",
+      "zh": "Drew Houston (00:00:26):\n所有巨头都开始入场了。苹果、微软、谷歌，全都推出了竞品。但奇怪的是，那种感觉就像你看某些视频里，远处升起蘑菇云——你看见了，却没听见，也没察觉。同时也很清楚，寒冬要来了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:41):\nIt feels like the year 2015 was a pivotal year where things started to shift.",
+      "zh": "Lenny Rachitsky (00:00:41):\n感觉 2015 年是个转折点，事情从那时开始变了。"
+    },
+    {
+      "en": "Drew Houston (00:00:45):\nI'd start to hear a louder set of critics inside, and outside the company. Less than a year later, Google Photos launches. And not only does it provide a lot of the same value, but they also gave you free unlimited storage for life. And so, they just totally nuked our business model.",
+      "zh": "Drew Houston (00:00:45):\n我开始听到公司内部和外部越来越响的批评声。不到一年后，Google Photos 上线了。它不仅提供了大量同样的价值，还给你终身免费的无限存储空间。就这样，他们彻底炸掉了我们的商业模式。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:01:02):\nYou end up fighting wars on three or four fronts against the big kahunas that have infinite cash, and can do whatever they want.",
+      "zh": "Lenny Rachitsky (00:01:02):\n结果你要在三四条战线上同时开战，对手是那些现金无限、想干什么就干什么的大佬。"
+    },
+    {
+      "en": "Drew Houston (00:01:08):\nSo it killed Carousel, killed Mailbox, went all-in on productivity. And I wish I could say, \"Then, everything got better.\" It was the opposite, actually. The narrative completely flipped on the company. Suddenly, your employees don't want to wear your T-shirt anymore. Everybody's looking to you, and is wondering, \"How the hell did you get us in this situation?\"",
+      "zh": "Drew Houston (00:01:08):\n于是我们砍掉了 Carousel，砍掉了 Mailbox，全力押注生产力工具。我真希望自己能说\"然后一切都好起来了\"。事实恰恰相反。外界对公司的叙事彻底反转了。突然之间，你的员工不愿意再穿公司的 T 恤了。所有人都盯着你，心里在想：\"你到底是怎么把我们搞到这个境地的？\""
+    },
+    {
+      "en": "Lenny Rachitsky (00:01:28):\nToday, my guest is Drew Houston. This may be the most interesting, and most useful episode of my podcast so far. Especially if you're a founder, or if you someday want to be a founder. Drew shares the very real talk story of what it's been like to build Dropbox over the past 18 years. Including the ups, and especially the downs. He shares stories that he's never shared before, the struggles he's been through that very few people know about, what it's like to compete with big tech, how he's thinking about the future of the company. And also, what he's learned about himself throughout the journey.",
+      "zh": "Lenny Rachitsky (00:01:28):\n今天我的嘉宾是 Drew Houston。这可能是我播客到目前为止最有意思、也最有用的一期。尤其如果你是创始人，或者将来想成为创始人。Drew 毫无保留地讲述了过去 18 年打造 Dropbox 的真实经历，包括高光时刻，尤其是低谷。他分享了一些从未讲过的故事，一些几乎没人知道的挣扎，与科技巨头竞争是什么感受，他如何思考公司的未来，以及这一路上他对自己有了哪些新的认识。"
+    },
+    {
+      "en": "(00:02:01):\nThis is a very special episode that I suspect founders will be studying for years to come.A big thank you to Drew for sharing these stories and lessons with us. If you enjoy this podcast, don't forget to subscribe and follow it in your favorite podcasting app, or YouTube. It's the best way to avoid missing feature episodes, and it helps the podcast tremendously. With that, I bring you Drew Houston. This episode is brought to you by Paragon. The integration infrastructure for B2B SaaS companies.",
+      "zh": "(00:02:01):\n这是一期非常特别的节目，我猜创始人们会在未来很多年里反复研读。非常感谢 Drew 与我们分享这些故事和经验。如果你喜欢这个播客，别忘了在你常用的播客 App 或 YouTube 上订阅关注。这是不错过后续节目的最好方式，也对播客帮助极大。接下来，有请 Drew Houston。本期节目由 Paragon 赞助——面向 B2B SaaS 公司的集成基础设施。"
+    },
+    {
+      "en": "(00:02:28):\nIs AI on your 2025 product roadmap? Whether you need to enable RAG with your user's external data like Google Drive files, Gong transcripts, or Jira tickets, or build AI agents that can automate work across your users' other tools. Integrations are the foundation, but building all these integrations in-house will cost you years of engineering. Time you don't have given the fast pace of AI. That's where Paragon's all-in-one integration platform comes in. Build scalable workflows to ingest all of your users' external data into your RAG pipelines.",
+      "zh": "(00:02:28):\nAI 在你的 2025 年产品路线图里吗？无论你需要用用户的外部数据（比如 Google Drive 文件、Gong 会议记录或 Jira 工单）来实现 RAG，还是要构建能在用户其他工具之间自动完成工作的 AI Agent，集成都是基础。但自己从零搭建这些集成，会耗掉你好几年的工程时间——在 AI 这种节奏下，你根本没有这么多时间。这正是 Paragon 一站式集成平台的用处。搭建可扩展的工作流，把用户的全部外部数据接入你的 RAG 管道。"
+    },
+    {
+      "en": "(00:02:59):\nAnd leverage ActionKit, their latest product, to instantly give your AI agents access to over 100 integrations, and 1,000s of third-party actions with a single API call. Leading AI companies like AI21, You.com, 11x, and Coffee.ai are already shipping new integrations seven times faster with Paragon. Keeping their engineers focused on core product development. Ready to accelerate your AI roadmap this year? Visit useparagon.com/Lenny to get a free MVP of your next product integration.",
+      "zh": "(00:02:59):\n再用上他们的最新产品 ActionKit，一次 API 调用就能让你的 AI Agent 立刻接入 100 多个集成、数千个第三方操作。AI21、You.com、11x、Coffee.ai 等领先 AI 公司已经借助 Paragon 把新集成的交付速度提升了七倍，让工程师专注于核心产品开发。准备好在今年加速你的 AI 路线图了吗？访问 useparagon.com/Lenny，免费获得你下一个产品集成的 MVP。"
+    },
+    {
+      "en": "(00:03:33):\nThis episode is brought to you by Explo. A game changer for customer-facing analytics, and data reporting. Are your users craving more dashboards, reports, and analytics within your product? Are you tired of trying to build it yourself? As a product leader, you probably have these requests in your roadmap, but the struggle to prioritize them is real. Building analytics from scratch can be time-consuming, expensive, and a really challenging process. Enter, Explo. Explo is a fully white-labeled embedded analytics solution designed entirely with your user in mind. Getting started is easy.",
+      "zh": "(00:03:33):\n本期节目还由 Explo 赞助——面向客户的分析与数据报表领域的变革者。你的用户是不是越来越想要产品内的仪表盘、报表和分析功能？你是不是已经厌倦了自己动手造？作为产品负责人，这些需求大概早就躺在你的路线图里，但要给它们排优先级实在头疼。从零搭建分析功能既费时又费钱，过程还极其难搞。这时候 Explo 就派上用场了。Explo 是一套完全白标（white-label）的嵌入式分析方案，整个设计都以你的用户为中心。上手很简单。"
+    },
+    {
+      "en": "(00:04:08):\nExplo connects to any relational database, or warehouse. And with its low-code functionality, you can build and style dashboards in minutes. Once you're ready, simply embed the dashboard, or report into your application with a tiny code snippet. The best part? Your end users can use Explo's AI features for their own report, and dashboard generation. Eliminating customer data requests for your support team. Build, and embed a fully white-labeled analytics experience in days. Try it for free at explo.co/Lenny. That's E-X-P-L-O dot C-O slash Lenny. Drew, thank you so much for being here. Welcome to the podcast.",
+      "zh": "(00:04:08):\nExplo 可以连接任何关系型数据库或数据仓库。借助它的低代码能力，你几分钟就能搭好仪表盘并调好样式。做好之后，只需一小段代码片段，就能把仪表盘或报表嵌进你的应用。最棒的是什么？你的终端用户可以用 Explo 的 AI 功能自己生成报表和仪表盘，从此不用再向你的支持团队提数据需求。几天时间，就能构建并嵌入一套完全白标的分析体验。到 explo.co/Lenny 免费试用。也就是 E-X-P-L-O 点 C-O 斜杠 Lenny。Drew，非常感谢你来参加节目。欢迎来到播客。"
+    },
+    {
+      "en": "Drew Houston (00:04:51):\nOh, thank you, Lenny. It's great to be here.",
+      "zh": "Drew Houston (00:04:51):\n谢谢你，Lenny。很高兴能来。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:04:53):\nI have been so looking forward to this conversation for so many reasons. One, is I feel like people just don't realize the wild journey that you have been on over the past 18 years building this company. You told me a few of these stories when we had dinner recently, and I was just like, \"You need to come on the podcast, and tell this stuff. I think it'll be really useful to a lot of people.\"",
+      "zh": "Lenny Rachitsky (00:04:53):\n我一直特别期待这次对话，原因有很多。第一，我觉得大家根本没意识到，过去 18 年里你打造这家公司走过的是一段多么疯狂的旅程。前段时间我们一起吃饭时，你讲了其中几个故事，我当时就想：\"你必须来播客上讲这些。我觉得这对很多人都会非常有用。\""
+    },
+    {
+      "en": "(00:05:12):\nAnd then also, I feel like you're just a very real talk founder that isn't afraid to share what's really going on. I think a lot of founders don't actually tell you the things they're going through. It's always, \"Killing it. We're killing it all the time.\" So for all those reasons, I'm really excited to have this chat, and this opportunity to stand with you and hear these stories. So thank you again for doing this.",
+      "zh": "(00:05:12):\n另外，我觉得你是那种非常敢说真话的创始人，不怕把真实情况摊开来讲。我想很多创始人其实不会告诉你他们正在经历什么，永远是\"势头很好，我们一直势头很好\"。就是因为这些原因，我特别期待这次聊天，期待能和你一起坐下来听这些故事。再次感谢你愿意来。"
+    },
+    {
+      "en": "Drew Houston (00:05:29):\nMe too, and I've been a big fan of the podcast.",
+      "zh": "Drew Houston (00:05:29):\n我也是，我一直是这个播客的忠实听众。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:05:31):\nOh.",
+      "zh": "Lenny Rachitsky (00:05:31):\n哦。"
+    },
+    {
+      "en": "Drew Houston (00:05:32):\nI learned a lot.",
+      "zh": "Drew Houston (00:05:32):\n我从中学到了很多。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:05:33):\nOh, wow. I appreciate that. The way I'm thinking we structure this conversation is, as an outsider, it feels like there's almost been these three eras of Dropbox. And tell me if I am missing something, but essentially, it feels like there's the first era of you're killing it. Just up and to the right killing it. Dropbox is on fire.",
+      "zh": "Lenny Rachitsky (00:05:33):\n哇，谢谢。我是这么设想这次对话的结构的：作为一个外部观察者，我感觉 Dropbox 几乎经历了三个时代。如果我漏了什么请纠正我。大体上，第一个时代是你们势如破竹，曲线一路向右上方走，Dropbox 火得不行。"
+    },
+    {
+      "en": "(00:05:52):\nAnd then, there's the second era that I think fewer people know about, which I'll just say, everyone was trying to kill you. All the incumbents are coming after you. I like that it leads you to sigh. This is going to be good. And then, there's the current era. I'll say the third era of just rethinking what Dropbox could be. Does that sound roughly right? That's a good way to think about that?",
+      "zh": "(00:05:52):\n然后是第二个时代，我觉得知道的人更少，我就直说了：所有人都想干掉你们。所有巨头都冲着你来。我喜欢你这一声叹气——这期会很精彩。再往后就是当下这个时代，我称之为第三个时代：重新思考 Dropbox 可以成为什么。大致是这样吗？这么理解合适吗？"
+    },
+    {
+      "en": "Drew Houston (00:06:11):\nI think that's right. Yep.",
+      "zh": "Drew Houston (00:06:11):\n我觉得没错。是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:06:12):\nOkay, awesome. So let's start with this first era, and spend some time here. Which is, I think, the era most people know you for. There's the big Hacker News launch, the demo video of the thumb drive you're always losing, the referral program everyone's always studying. You're almost the epitome of viral growth. And so, let's just talk about just things here that maybe people don't know about. Maybe some moments that are really important to you, memories that stand out to you. So maybe just start wherever you want to start about this time of the history of Dropbox.",
+      "zh": "Lenny Rachitsky (00:06:12):\n好，太好了。那我们就从第一个时代开始，多花点时间聊聊。我想这也是大多数人对你的印象所在：Hacker News 上那次大发布，那个\"总是丢 U 盘\"的演示视频，那个人人都在研究的推荐奖励计划。你们几乎是病毒式增长的典范。所以我们就聊一些大家可能不知道的事，一些对你来说真正重要的时刻、印象深刻的记忆。你想从哪儿开始都行，就聊聊 Dropbox 这段历史。"
+    },
+    {
+      "en": "Drew Houston (00:06:41):\nI mean, I started Dropbox more out of just personal frustration, and it really felt like something that only I was super interested in as far as file syncing. And focusing on one customer, which is myself. And then there's the story of me forgetting my thumb drive on a trip to New York, and things like that, and coding. I won't get into all that. I had a lot of friends who were in Y Combinator, and many friends who had moved from Boston where I was living out to California. And doing that whole pilgrimage, or kind of maybe one-way pilgrimage.",
+      "zh": "Drew Houston (00:06:41):\n我创办 Dropbox，更多是出于自己的挫败感。当时真觉得，文件同步这件事好像只有我一个人特别在意。我只聚焦一个用户，就是我自己。然后就是我出差去纽约忘了带 U 盘之类的故事，还有写代码的过程，这些我就不细说了。我有很多朋友在 Y Combinator，也有很多朋友从我当时住的波士顿搬去了加州，去完成那场朝圣——或者说，某种单向的朝圣。"
+    },
+    {
+      "en": "(00:07:14):\nAnd feeling a little bit left out, but then also having this idea for Dropbox. And then I think some of the most memorable things were the moments where Dropbox really felt like it was taking on a life of its own, or maybe it belonged to the internet, and not so much to me anymore. So for example, we had a lot of success with these demo videos. First, was just getting into Y Combinator. It sort of worked backwards from thinking about, \"What does Paul Graham do all day?\" And my hypothesis was that he just hits refresh on Hacker News like everyone else. Like me, like everyone else.",
+      "zh": "(00:07:14):\n当时有点被落下的感觉，但同时我又有了 Dropbox 这个想法。我觉得最难忘的一些时刻，是 Dropbox 真的开始有了自己的生命，或者说它更像是属于整个互联网，而不再那么属于我了。举个例子，我们做的那些演示视频非常成功。第一步就是进 Y Combinator。我的思路其实是倒推出来的：「Paul Graham 一整天都在干什么？」我的假设是，他跟我、跟所有人一样，就是不停地刷 Hacker News。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:07:46):\nThis was you trying to figure out how to get Paul Graham's attention?",
+      "zh": "Lenny Rachitsky (00:07:46):\n所以你那是在琢磨怎么引起 Paul Graham 的注意？"
+    },
+    {
+      "en": "Drew Houston (00:07:49):\nYeah.",
+      "zh": "Drew Houston (00:07:49):\n对。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:07:49):\nI love that. \"What does Paul Graham do all day?\" Okay.",
+      "zh": "Lenny Rachitsky (00:07:49):\n我太喜欢这个了。「Paul Graham 一整天都在干什么？」好，继续。"
+    },
+    {
+      "en": "Drew Houston (00:07:52):\nYeah. Well, my first company was doing online SAT prep, and I was 21 when I started that. But in the world, there's a lot that Y Combinator has in common with college admissions. You have 1,000,000 people applying for very few spots. And the more you can get some kind of hook, or find some kind of side door. That was the thinking, and I was like, \"All right. Well, if I can create some kind of viral video, put it on Hacker News, get Paul's attention, that'd be one way to do it.\"",
+      "zh": "Drew Houston (00:07:52):\n是啊。我第一家公司做的是在线 SAT 备考，创办时我 21 岁。但说到底，Y Combinator 和大学招生有很多共通之处：一百万人申请，名额却少得可怜。你越是能找到一个抓人的亮点，或者找到某扇侧门，机会就越大。当时我就是这么想的：「好吧，如果我能做一个病毒式传播的视频，发到 Hacker News 上，引起 Paul 的注意，那也是一条路。」"
+    },
+    {
+      "en": "(00:08:21):\nAnd that was inspired by a book called Guerrilla Marketing that I had read, which is basically how to do marketing if you have no money. Which was a good fit for where we were. I say, \"We.\" It was just me at the time. And sure enough, I made this video that was basically a pretty straightforward screencast of Dropbox. Showing it working on my computer, and then it hit the top of Hacker News for two days. I don't think it can really happen anymore, but sure enough, we got a note from Paul saying, \"Hey, this is interesting, but you need a co-founder.\"",
+      "zh": "(00:08:21):\n这个想法来自我读过的一本书，叫《Guerrilla Marketing》（游击营销），讲的基本上就是没钱的时候怎么做营销。这跟我们当时的处境很契合。我说「我们」，其实那时候只有我一个人。果然，我做了一个视频，内容就是一段相当朴素的 Dropbox 屏幕录像，展示它在我电脑上是怎么跑起来的。结果它在 Hacker News 榜首挂了两天。我觉得这种事现在不太可能再发生了，但当时确实奏效了——我们收到了 Paul 的一条留言：「嘿，这个挺有意思，不过你需要一个联合创始人。」"
+    },
+    {
+      "en": "(00:08:56):\nWhich was a problem because it's clear that the YC application deadline for the next cycle was maybe a week or two away. So Paul was basically sending me a helpful note that, \"I know you're not dating anyone, but you need to be married in the next two weeks if you want to get into YC.\" So I ended up finding my co-founder, Arash, and there's just story after story like that in the early days. So I'd say the first chapter was characterized by just feels like one moment I'm sort of paddling in the ocean alone on a little board. The next, I'm just like a hundred feet off the ground on this tidal wave trying to stay on.",
+      "zh": "(00:08:56):\n这就麻烦了，因为很明显，YC 下一轮的申请截止日期大概只剩一两周。所以 Paul 基本上是在好心提醒我：「我知道你现在还没在跟谁谈恋爱，但如果你想进 YC，你得在两周内结婚。」后来我找到了我的联合创始人 Arash。早期这样的故事一个接一个。所以我会说，第一个阶段的特征就是：前一秒我还独自趴在一块小板子上在海里划水，下一秒就被一道巨浪托到一百英尺的高空，拼命想不掉下来。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:09:32):\nHow long does this period last of just Hacker News to something starts to change? How long is this up and to the right period?",
+      "zh": "Lenny Rachitsky (00:09:32):\n从 Hacker News 那一波到情况开始变化，这段时期持续了多久？这种一路向右上方走的阶段有多长？"
+    },
+    {
+      "en": "Drew Houston (00:09:40):\nIt was the first several years. So I started the company back in 2007. I might have been 24 at the time, moved to California. And so, I'd say it was first probably seven years from 2007 to 2014 were really that crazy fever dream .com experience where it's a blur. I mean, basically, get into Y Combinator. After we finish Y Combinator, that culminates in Demo Day, and getting your first investors. At Demo Day was this guy named Pejman Nozad who is an angel investor who also owned a rug store in Palo Alto. He runs Pear there.",
+      "zh": "Drew Houston (00:09:40):\n是最初的好几年。我是 2007 年创办公司的，那时可能 24 岁，然后搬到了加州。所以我会说，大概是从 2007 到 2014 这七年，真的是那种疯狂发烧梦一般的 .com 体验，一切都快得模糊成一片。基本上就是：进 Y Combinator；读完 YC，以 Demo Day 收尾，拿到你的第一批投资人。Demo Day 上有个人叫 Pejman Nozad，他是天使投资人，同时还在帕洛阿尔托开了一家地毯店。他现在经营 Pear。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:10:24):\nOh, and he runs Pear. [inaudible 00:10:25].",
+      "zh": "Lenny Rachitsky (00:10:24):\n哦，他还经营 Pear。[听不清 00:10:25]。"
+    },
+    {
+      "en": "Drew Houston (00:10:24):\nYeah, and he runs Pear now. He introduced us to Sequoia. He came with us to the pitch, which I learned later it was unusual. And that was on a Friday, and then Saturday Mike Moritz is in our apartment. But anyway, so we raised money from Sequoia, and that was a seed round in 2007. So right after we finished Y Combinator. And then, basically, you start with a pretty narrow circle of what you're working on.",
+      "zh": "Drew Houston (00:10:24):\n对，他现在经营 Pear。是他把我们介绍给了红杉（Sequoia）。他还陪我们一起去做了路演——后来我才知道这挺不寻常的。那是个周五，到了周六，Mike Moritz 就出现在我们的公寓里了。总之，我们从红杉拿到了钱，那是 2007 年的一轮种子融资，就在我们结束 Y Combinator 之后。然后，基本上，你一开始做的事情圈子是很窄的。"
+    },
+    {
+      "en": "(00:10:53):\nI mean, right in the beginning it's just really just coding, and talking to customers. But that circle kept expanding pretty rapidly. So in 2007, we were just building the first prototype of the product. It was in closed beta for about a year. And in end of 2008, we launched at what's now TechCrunch Disrupt. Our demo totally failed. The wifi wasn't working on stage, so a live demo is quite underwhelming. So that took a few years off my life, but fortunately, we had accumulated this big beta waiting list from basically doing another version of that Hacker News video.",
+      "zh": "(00:10:53):\n我是说，最开始真的就是写代码、跟用户聊。但这个圈子扩张得非常快。2007 年我们还在做产品的第一个原型，封闭测试做了大约一年。2008 年底，我们在如今叫 TechCrunch Disrupt 的那个活动上发布了产品。我们的演示彻底失败了——台上的 wifi 不通，所以现场演示的效果相当令人失望。那件事让我少活了好几年。但幸运的是，我们靠又做了一版那个 Hacker News 视频，攒下了一份很长的 beta 等候名单。"
+    },
+    {
+      "en": "(00:11:33):\nEngineered to be even more viral, and have all these memes, and things in it. But similarly, a few minute demo video of, \"What's Dropbox? And here's moving stuff between a Windows PC, and a Mac. And here's all these little Easter eggs about the HD DVD encryption key, or [inaudible 00:11:50] who was one of the first YouTubers. Tom Cruise jumping on a couch in Scientology.\" This was a long time ago. 15 years ago, or something. But we put this video on Dig, and Reddit. And our beta waiting list went from 5,000 to 85,000 people overnight.",
+      "zh": "(00:11:33):\n这一版是刻意设计得更具病毒传播性的，里面塞了各种梗。但同样是一段几分钟的演示视频：「Dropbox 是什么？这里演示怎么在 Windows PC 和 Mac 之间搬文件。」还有一堆小彩蛋，比如 HD DVD 的加密密钥，或者 [听不清 00:11:50]——他是最早的 YouTube 博主之一——还有 Tom Cruise 在山达基教相关话题里跳沙发那段。这都是很久以前的事了，十五年前左右吧。我们把这个视频发到了 Digg 和 Reddit 上，beta 等候名单一夜之间从 5,000 人涨到了 85,000 人。"
+    },
+    {
+      "en": "(00:12:09):\nSo we got this initial seed audience by chasing that early adopter set. And then, we also figured out these viral motions around our referral program, and shared folders. And so Dropbox started expanding virally for the first several years. And then a lot of the engineering that we applied to the product of Dropbox can't have a bad day when it comes to your wedding photos, and tax returns, and all the things people put in Dropbox. So we took a while to get the beta right before we felt comfortable opening up to the broader public.",
+      "zh": "(00:12:09):\n所以我们是通过瞄准那批早期尝鲜者，拿到了最初的种子用户。接着，我们又围绕推荐奖励计划和共享文件夹摸索出了这些病毒式增长的机制。于是最初那几年，Dropbox 是靠病毒传播不断扩张的。另外，我们在 Dropbox 这个产品上投入的大量工程工作，是因为它「不能有失手的一天」——人们的婚礼照片、报税单，以及所有放进 Dropbox 的东西，都容不得出错。所以我们花了不少时间把 beta 打磨好，才敢放心地向更广泛的大众开放。"
+    },
+    {
+      "en": "(00:12:40):\nBut then, we applied that same engineering mentality to these viral loops. And this was all the era when social media was exploding, and Facebook, and Facebook platform. All these startups were setting new land speed records for fastest to 1,000,000 users, or 10,000,000 users. Things like Zynga. And all of this was built on this emerging playbook of virality, which in turn came from epidemiology. The study of the spread of viruses turned out to be a good parallel for the consumer internet. Draw your own conclusions.",
+      "zh": "(00:12:40):\n但接下来，我们把同样的工程思维用到了这些病毒循环上。那正是社交媒体爆发的年代，Facebook、Facebook 平台。所有这些创业公司都在刷新纪录：最快达到 100 万用户、1000 万用户。像 Zynga 这样的公司。而这一切都建立在一套刚刚成型的病毒传播方法论之上，这套方法论又源自流行病学。研究病毒如何传播，结果发现它是消费互联网的一个很好的类比。各位自行体会。"
+    },
+    {
+      "en": "(00:13:13):\nAnd then we were like, \"Oh, there's no reason this wouldn't work for Dropbox.\" And some of our early investors, Hadi and Ali Partovi, talked to us about how Facebook thought about growth. And then there were a lot of great people in the early days who had really fine-tuned, and mastered a lot of that. We tried many things. Conventional, and unconventional. But the things around virality, and the referral program really worked.",
+      "zh": "(00:13:13):\n然后我们就想：「哦，没理由这套东西在 Dropbox 上不管用。」我们的一些早期投资人，Hadi 和 Ali Partovi，跟我们讲了 Facebook 是怎么思考增长的。早期还有很多厉害的人，他们把这套东西打磨、掌握得非常到位。我们试了很多办法，常规的、非常规的都试过。但真正奏效的，是围绕病毒传播和推荐奖励计划的那些做法。"
+    },
+    {
+      "en": "(00:13:39):\nAnd so for the first several years, it was just doubling, 10-xing every year. Taping user counts that we printed out to the wall, and then running out of space on the wall. Having to put a 100,000, 200,000, 500,000, 1,000,000, 10,000,000 on the ceiling. So it was wild. And it was super fun, but it was also super stressful. But going from maybe $6,000,000 valuation in 2007, to $27,000,000 in 2008, to then $4,000,000,000 valuation in 2011, being on magazine covers. Just that whole experience was wild.",
+      "zh": "(00:13:39):\n所以最初那几年，就是每年翻倍、每年十倍。我们把用户数打印出来贴在墙上，然后墙上贴不下了，只好把 10 万、20 万、50 万、100 万、1000 万贴到天花板上。真的很疯狂。既超级好玩，也超级有压力。但从 2007 年大概 600 万美元的估值，到 2008 年的 2700 万美元，再到 2011 年 40 亿美元的估值，登上杂志封面——整段经历都很疯狂。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:14:19):\nThe visual of the user numbers extending onto the ceiling is such a good one. Of just how quickly things grew. Okay. So let's transition to the second era. So things have been going great, keeps growing. Obviously, challenges along the way, but it feels like it's just grow, grow, grow. It feels like the year 2015 was a pivotal year where things started to shift. Does that sound right?",
+      "zh": "Lenny Rachitsky (00:14:19):\n用户数字一路贴到天花板上，这个画面太棒了，一下就能感受到增长有多快。好，那我们进入第二个阶段。此前一切都很顺利，一直在增长。当然一路上也有挑战，但感觉就是长、长、长。我感觉 2015 年是个转折之年，事情开始起变化。这么说对吗？"
+    },
+    {
+      "en": "Drew Houston (00:14:43):\nYeah.",
+      "zh": "Drew Houston (00:14:43):\n对。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:14:44):\nOkay. Yeah. Let's talk about that.",
+      "zh": "Lenny Rachitsky (00:14:44):\n好，那我们就聊聊这个。"
+    },
+    {
+      "en": "Drew Houston (00:14:46):\nYeah. Maybe the end of the first era, the start of our teenage years, would've been around 2013, or 2014. And maybe before that. 2011, 2012, we started getting all the incumbents, or all the big platform companies. Apple, Microsoft, Google. All of them launched competing products in one form, or another. But weirdly, it was like you see the videos where there's the mushroom cloud in the distance. You see it. But you don't hear, or notice it. So it mostly just seemed like nothing happened.",
+      "zh": "Drew Houston (00:14:46):\n好。第一个阶段的结束、我们「青春期」的开始，大概是 2013 或 2014 年。也许还要更早一点。2011、2012 年，那些老牌巨头、所有大平台公司就开始陆续出手了：苹果、微软、谷歌，全都以某种形式推出了竞品。但奇怪的是，那感觉就像你看某些视频里远处升起的蘑菇云——你看见了，但你听不到，也没真正注意到。所以大部分时候，看起来就像什么都没发生。"
+    },
+    {
+      "en": "(00:15:27):\nWhen Steve Jobs was on stage in 2011 announcing iCloud, calling out Dropbox by name as something that will be viewed as archaic. And similarly, we always felt like we were in the shadow of the hammer of Google launching Google Drive, which had been rumored long before we even started the company. For the first several years, we were just sort of quivering, waiting for the shoe to drop. And the product's launched, but you would never be able to look at our numbers and see when that happened. And the press often writes about competition like, \"Oh, it's a shotgun blast.\"",
+      "zh": "(00:15:27):\n2011 年，Steve Jobs 站在台上发布 iCloud，点名说 Dropbox 这种东西以后会被视为过时。同样地，我们一直觉得自己活在 Google 那把大锤的阴影下——Google Drive 的传闻，早在我们创办公司之前就有了。头几年我们就那么战战兢兢地等着另一只靴子落地。后来产品发布了，可你从我们的数据曲线上根本看不出那是哪一天。媒体写竞争的时候，常常把它形容成\"一枪霰弹轰过来\"。"
+    },
+    {
+      "en": "(00:16:06):\nWhen, later, I would learn it's more of a boa constrictor. But the end of that first chapter really culminated in us recognizing that we experienced a lot of benefits of being this kind of product for everyone. And in fact, it would be kind of hard for me to describe in the early days who Dropbox is for, or what it does. It was similar to what's a phone for, or what's a computer for? And in the beginning, that was a blessing. It meant that those viral loops would really work. Pretty much everybody you would hit would have a need for something like Dropbox. Either a personal need, or a work need, or both.",
+      "zh": "(00:16:06):\n后来我才明白，它更像一条蟒蛇，慢慢把你缠死。第一章真正的收尾，是我们意识到：做一款\"人人都能用\"的产品，确实带来了很多好处。事实上，早期我很难说清 Dropbox 是给谁用的、到底做什么。这就像问\"手机是干什么的\"\"电脑是干什么的\"一样。一开始这是件好事，意味着那些病毒式传播的循环真的能跑起来。你碰到的几乎每一个人，都会有类似 Dropbox 的需求——要么是个人需求，要么是工作需求，或者两者都有。"
+    },
+    {
+      "en": "(00:16:43):\nBut we recognized even back then before competition that, \"Hey, people are using us primarily for things like backup, backing up their devices, or storage. People are using us for photo sharing. People are using us as a collaborative space at work, and often, in huge companies.\" And then, we felt that there was a lot of tension between these use cases. So for example, the ideal file server replacement for an IT admin is going to look quite different from the ideal consumer photo sharing app. And we also recognize things like, \"Well, we're going to be competing in many cases with the device, or the operating system.\"",
+      "zh": "(00:16:43):\n但即便在竞争到来之前，我们就已经意识到：\"大家主要拿我们做备份，备份自己的设备，或者当存储空间用；有人拿来分享照片；有人把它当成工作里的协作空间，而且往往是在超大公司里。\"接着我们发现，这些使用场景之间存在很大的张力。举个例子，对 IT 管理员来说理想的文件服务器替代品，跟理想的消费者照片分享 App，长得完全不一样。我们也意识到另一件事：\"在很多情况下，我们要跟设备本身、跟操作系统竞争。\""
+    },
+    {
+      "en": "(00:17:22):\nWhen you look at something like iCloud, it's like, \"Yeah. When you turn on your iPhone for the first time, it's probably not going to give you an ad for Dropbox.\" So we're like, \"Hey, we need to address some of these issues,\" and expanded to some new areas to diversify. The first two things we did were, after getting enough complaints from IT administrators asking us what the hell these photo sharing features were for, we pulled all the photo sharing functionality out into a separate and new app we called Carousel. Where the basic value prop was phones, to that point, were limited in their storage by the amount of physical storage on the device.",
+      "zh": "(00:17:22):\n你看 iCloud 就明白了：\"对啊，你第一次打开 iPhone，它大概不会给你弹一个 Dropbox 的广告。\"所以我们想：\"这些问题得解决。\"于是往一些新领域扩张，做多元化。我们做的头两件事之一是：在 IT 管理员抱怨了无数次、质问我们那些照片分享功能到底是干什么用的之后，我们把所有照片分享功能拆出来，做成一个独立的新 App，叫 Carousel。它的基本价值主张是：在那之前，手机的存储受限于设备本身的物理容量。"
+    },
+    {
+      "en": "(00:18:00):\nWe're like, \"This is silly. You should be able to have your whole life in your pocket.\" So be able to store everything in the cloud, but have the experience be as if everything were locally there through a lot of caching, and sleight of hand, and thumbnails, and things like that. So there's much engineering there. And then, secondly, we saw people were using us at work, and we're like, \"Well, there's a lot of different adjacent workflows.\" And there was a startup called Mailbox that built the first great mobile email client. Had a lot of funny parallels. They had a [inaudible 00:18:26]-",
+      "zh": "(00:18:00):\n我们觉得：\"这太蠢了。你应该能把整个人生装进口袋里。\"也就是把所有东西存在云端，但通过大量缓存、各种障眼法、缩略图之类的手段，让体验就像所有东西都在本地一样。这里面有大量工程活儿。第二件事是，我们看到人们在工作中用 Dropbox，就想：\"周边还有很多不同的工作流。\"当时有家创业公司叫 Mailbox，做出了第一款真正好用的移动端邮件客户端。有意思的巧合不少。他们有一个 [听不清 00:18:26]——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:18:26):\nOh, that's right. They're famous for that waitlist.",
+      "zh": "Lenny Rachitsky (00:18:26):\n哦对，他们那个等待名单（waitlist）特别出名。"
+    },
+    {
+      "en": "Drew Houston (00:18:28):\nYeah.",
+      "zh": "Drew Houston (00:18:28):\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:18:28):\nThat's a really good point.",
+      "zh": "Lenny Rachitsky (00:18:28):\n这点说得真好。"
+    },
+    {
+      "en": "Drew Houston (00:18:29):\nWhich was crazy.",
+      "zh": "Drew Houston (00:18:29):\n当时简直疯狂。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:18:30):\nYeah.",
+      "zh": "Lenny Rachitsky (00:18:30):\n是啊。"
+    },
+    {
+      "en": "Drew Houston (00:18:30):\nAnd so we're like, \"I don't know. Maybe this is going to be our Instagram,\" and so we bought those guys. And then 2014, I'm on stage painting this picture of Dropbox's future. I'm like, \"We're going to help be the way that you remember your life. We're going to be your productivity. The new productivity suite on your phone,\" and all these things. But then it was this dissonance where there were so many things that were going right, and certainly the numbers, user numbers, revenue numbers. We were sort of accidentally cash flow positive maybe a year after launching.",
+      "zh": "Drew Houston (00:18:30):\n所以我们就想：\"说不准，这可能就是我们的 Instagram。\"于是把那帮人买了下来。然后到了 2014 年，我站在台上描绘 Dropbox 的未来：\"我们要帮你记住自己的人生，我们要成为你的生产力工具，成为你手机上的新一代生产力套件\"，诸如此类。但接下来出现了一种割裂感：明明有那么多事情在往好的方向走，尤其是数字——用户数、收入数。我们大概在上线一年后，就不小心实现了现金流为正。"
+    },
+    {
+      "en": "(00:19:06):\nIt was also clear that winter was coming, or that things weren't exactly as they seemed. Then the start of the second chapter, 2015, I'd start to hear a louder set of critics inside, and outside the company. And I'd been thinking for a long time like, \"All right, man, we're really fighting wars on all these very disparate fronts.\" We're with storage. We're competing with the device to back up the device with photo sharing, or competing with Facebook, Snap, Instagram, Google, Apple.",
+      "zh": "(00:19:06):\n但同时也很清楚，冬天要来了，或者说事情并不像表面看上去那样。第二章从 2015 年开始，公司内部和外部的批评声都变大了。而我早就一直在想：\"好吧，我们其实是在一堆毫不相干的战线上同时打仗。\"存储这块，我们在跟设备本身竞争，做设备备份；照片分享这块，我们在跟 Facebook、Snap、Instagram、Google、Apple 竞争。"
+    },
+    {
+      "en": "(00:19:47):\nOn productivity, we're competing with Microsoft, and Google. And then, there's a whole new cohort of companies like Slack. And then, there's this experience of one day I am standing on stage talking about how Carousel, and Mailbox, and everything are the future of the company. Less than a year later, Google Photos launches. And not only does it provide a lot of the same value, and in many ways very inspired by what we had done, but they also gave you free unlimited storage for life. Not just photos, but video.",
+      "zh": "(00:19:47):\n生产力这块，我们在跟 Microsoft 和 Google 竞争。然后又冒出一批全新的公司，比如 Slack。接着就有这么一段经历：某一天我还站在台上讲 Carousel、Mailbox 这些东西是公司的未来；不到一年后，Google Photos 发布了。它不仅提供了大量同样的价值，很多方面明显是受了我们做法的启发，而且还给你终身免费的无限存储——不只是照片，连视频也算。"
+    },
+    {
+      "en": "(00:20:24):\nAnd so they just totally nuked our business model in ways that were bad enough in terms of just their obvious impact, but even worse because it was so easily anticipated. So this became a very public, and personal embarrassment for me. How could we not have predicted that, or been out in front of that? And then, that started this period. I'd say that was the beginning of chapter two where it was we went from the company that could do no wrong to the company that could do no right, which was a big flip. It was probably early summer, maybe late spring, when Google Photos launched.",
+      "zh": "(00:20:24):\n所以他们直接把我们的商业模式炸没了。光是明面上的冲击就已经够糟，更糟的是这事儿本来完全可以预料到。这成了我一次非常公开的、也很私人的难堪：我们怎么可能没预测到？怎么可能没有提前一步布局？由此进入了一段时期。我觉得那就是第二章的开端——我们从一家\"怎么做都对\"的公司，变成了一家\"怎么做都错\"的公司，翻转得非常彻底。Google Photos 发布大概是初夏，也可能是暮春。"
+    },
+    {
+      "en": "(00:21:10):\nAt first, I'm just thinking like, \"Okay. This was a big miss on my part. How do we get out of this? We need to tackle some of these competitive issues much more ahead on.\" And then, what's the problem? Well, the problem is that every incumbent is going to copy your product. They're going to bundle it with our platforms, and then they're going to kill the economics. And that was clear what was going to happen with Google Photos. It was very similar product experience bundled with Android, bundled with all of Google's different touch points, and then free.",
+      "zh": "(00:21:10):\n一开始我只是想：\"好吧，这是我犯的一个大错。怎么走出来？我们得更早地正面处理这些竞争问题。\"那问题到底是什么？问题是：每一个巨头都会抄你的产品，把它捆绑进自家平台，然后把这门生意的经济性彻底摧毁。Google Photos 会发生什么，一目了然：非常相似的产品体验，捆绑 Android，捆绑 Google 所有的触点，然后免费。"
+    },
+    {
+      "en": "(00:21:51):\nSo that was problematic enough for Carousel, but I'm like, \"Wait, this is going to happen with everything that we're doing. Same thing with Mailbox.\" I had even pitch the founders to join Dropbox by saying, \"Look, you're going to wake up tomorrow, and Gmail, and Apple Mail, and everything is just going to have these swipes and snoozes. The UI, it's not a durable source of advantage. We'll buy that problem from you.\"",
+      "zh": "(00:21:51):\n这对 Carousel 来说已经够麻烦了，但我一想：\"等等，我们做的每一件事都会遇到这个。Mailbox 也一样。\"我当初劝那两位创始人加入 Dropbox 时甚至说过：\"你明天一觉醒来，Gmail、Apple Mail 这些全都会带上滑动和延后提醒（snooze）。UI 不是可持续的优势来源。这个问题我们从你手里买走。\""
+    },
+    {
+      "en": "(00:22:19):\nAnd that's exactly what happened. So I'm like, \"All right. Even in theory, how do we deal with this?\" And I'd gotten the criticism over the years that Dropbox is a commodity, and investors in the early days would be like, \"Hey, this is kind a graveyard of a space, and DOA.\" And I thought, \"Well, how do other companies deal with this kind of competition, and commodities?\" So there's a great book by AG Lafley and Roger Martin called Playing to Win.",
+      "zh": "(00:22:19):\n结果事情就是这样发生的。所以我想：\"好吧，哪怕纯从理论上讲，我们该怎么应对？\"这些年我一直听到一种批评：Dropbox 是个大宗商品式的生意。早期的投资人会说：\"这个领域基本是坟场，一出生就死了（DOA）。\"我就想：\"那别的公司是怎么应对这种竞争、这种同质化的？\"于是我看到一本很好的书，AG Lafley 和 Roger Martin 写的《Playing to Win》。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:22:53):\nRoger's been on the podcast.",
+      "zh": "Lenny Rachitsky (00:22:53):\nRoger 上过我的播客。"
+    },
+    {
+      "en": "Drew Houston (00:22:54):\nYeah. I'm a huge fan of Roger's. And I was like, \"All right. Well, if we think we're selling a commodity, try literally selling paper towels.\" Which is what AG, and Procter & Gamble, and a lot of CPG companies do. And AG was the CEO of Procter & Gamble at the time. And basically, he and Roger did this download of how they think about competition, and markets, and advantage. And a lot of it's thinking really critically about where do you play, and how do you win?",
+      "zh": "Drew Houston (00:22:54):\n是的，我是 Roger 的超级粉丝。我当时想：\"好吧，如果我们觉得自己在卖一个同质化的商品，那就干脆去看看真的在卖纸巾的人是怎么做的。\"这正是 AG、宝洁以及很多消费品（CPG）公司在做的事。AG 当时是宝洁的 CEO。他和 Roger 基本上把他们思考竞争、市场和优势的方式完整地梳理了一遍。核心很大一部分，就是极其严肃地想清楚两个问题：你在哪儿竞争（where do you play），你怎么赢（how do you win）？"
+    },
+    {
+      "en": "(00:23:28):\nSo being very selective about the markets you're in, and only being in markets where you can have a leadership position. And then, being really crisp about what is your leadership position? And so that was a very timely thing to read in terms of, \"All right. Dropbox looks like one product, but it's really participating in many different markets. And our big risk might be that we're the number two best thing in each of those markets, which would be a bad situation.\"",
+      "zh": "(00:23:28):\n也就是对你所处的市场非常挑剔，只进入那些你能拿到领导地位的市场。然后，把\"你的领导地位究竟是什么\"讲得非常清晰。这本书来得非常及时：\"好吧，Dropbox 看起来是一个产品，但它实际上同时在很多个不同的市场里竞争。而我们最大的风险，可能是在每一个市场里都只做到第二好——那就很糟糕了。\""
+    },
+    {
+      "en": "(00:23:55):\nAnother really influential book was Only the Paranoid Survive by Andy Grove, and I'd been a big fan of Andy's. High Output Management is another great book of his, which was my introduction to management. At least, his theory of management. So just loved that book. And then Only the Paranoid Survive talks about Intel's experience where they actually had something like this happen that I wasn't aware of, and we all know Intel as the microprocessor company, Intel Inside. At least in the 80s, 90s.",
+      "zh": "(00:23:55):\n另一本对我影响很大的书是安迪·格鲁夫的《只有偏执狂才能生存》。我一直很崇拜安迪，他的《高产出管理》也是一本好书，是我接触管理的入门读物——至少是他那套管理理论的入门。我特别喜欢那本书。而《只有偏执狂才能生存》讲的是英特尔的一段亲身经历，那段经历我之前并不知道。我们都知道英特尔是做微处理器的公司，\"Intel Inside\"，至少在八九十年代是这样。"
+    },
+    {
+      "en": "(00:24:27):\nBut before, they were in microprocessors. They sold memory, RAM. In the 70s, they were running into a situation where they were really high growth, successful business selling memory. But then, they had these Japanese competitors that were just building memory faster, better, cheaper. Just on every dimension. And potentially, also, things like anti-competitive things where the government might be subsidizing these manufacturers. This feeling not only they might just be better at the game, but there's also not a level playing field.",
+      "zh": "(00:24:27):\n但在那之前，他们做的是内存，卖 RAM。七十年代，他们的内存业务增长很快、非常成功。可后来冒出一批日本竞争对手，做出的内存更快、更好、更便宜，每一个维度都碾压。而且可能还存在一些反竞争的因素，比如政府给这些厂商补贴。那种感觉不只是\"对手可能比我们更擅长这场游戏\"，还有\"这根本不是一场公平的较量\"。"
+    },
+    {
+      "en": "(00:25:05):\nBut meanwhile, you wouldn't see it in their numbers. They're still growing. And just that there were these weird dissonant experiences where salespeople just suddenly have problems selling into accounts that used to be a slam dunk, or things that used to work just stop working. And this happens. Blackberry's, and Nokia's best sales years happened in the years after launching the iPhone. So these things don't actually change immediately. And so Andy labeled these moments strategic inflection points for a company, and I'm like, \"Yeah. Then, we're definitely in a strategic inflection point.\"",
+      "zh": "(00:25:05):\n但同时，你在财报数字上看不出来，他们还在增长。只是会出现一些奇怪的、不协调的现象：销售人员突然发现在某些客户那里卖不动了，而那些单子以前是十拿九稳的；或者过去管用的招数突然就不管用了。这种事真的会发生。黑莓和诺基亚销量最好的年份，恰恰出现在 iPhone 发布之后的那几年。所以变化并不会立刻显现。安迪把这种时刻称为公司的\"战略转折点\"，我当时就想：\"对，我们肯定正处在一个战略转折点上。\""
+    },
+    {
+      "en": "(00:25:40):\nBut they were dealing with, \"Oka., our whole business is memory. How do we deal with this competition?\" And there's this little vignette where he and Gordon Moore, one of the other co-founders of Intel, said, \"Hey, let's pretend we're consultants to ourselves. What would we do?\" And what they immediately decided was, \"Oh, well, we clearly get out of the memory business, and put all of our chips on this sketchy little microprocessor thing that was much smaller. But very high growth, and potentially big market.\" And then they're like, \"Well, why don't we do that?\"",
+      "zh": "(00:25:40):\n但他们当时面对的问题是：\"好吧，我们全部的业务就是内存，怎么应对这种竞争？\"书里有个小片段：他和英特尔另一位联合创始人戈登·摩尔说：\"咱们假装自己是给自己做咨询的顾问，我们会怎么做？\"他们立刻得出的结论是：\"显然应该退出内存业务，把所有筹码押在那个不起眼的微处理器上——那块业务小得多，但增长极快，而且潜在市场很大。\"然后他们又想：\"那我们为什么不真这么干呢？\""
+    },
+    {
+      "en": "(00:26:10):\nOnly problem with that is it's like Google saying, \"Yeah. Let's get out of search, and go all in on Gmail, or something, or YouTube.\" So it just seemed insane. Andy cautions in the book that, \"Look, most of the time CEOs want options. They want to hedge their bets, but what you really want to do in these strategic inflection points is go all in one thing.\" Or as Mark Twain put it, \"Put all your eggs in one basket, and watch that basket.\" And I was like, \"All right. This makes sense to me, but man, this is going to be painful.\" So we go away for 4th of July. I'm with my family in New Hampshire. I reread the book, I come back. All right. I'm like, \"Well, we really got to do it.\" Then, I just killed Carousel, killed Mailbox. Went all in on productivity...",
+      "zh": "(00:26:10):\n唯一的问题是，这就好比谷歌说：\"对，我们不做搜索了，全力押注 Gmail，或者 YouTube 之类的。\"听起来简直疯了。安迪在书里提醒说：\"大多数时候，CEO 想要保留选择余地，想两头下注。但在战略转折点上，你真正该做的是全力押注一件事。\"或者用马克·吐温的话说：\"把所有鸡蛋放进一个篮子，然后看好那个篮子。\"我当时想：\"好吧，这道理我认，但天哪，这会很痛。\"后来我们去过独立日假期，我和家人在新罕布什尔州。我把那本书重读了一遍，回来之后就想：\"我们真的必须这么干了。\"于是我砍掉了 Carousel，砍掉了 Mailbox，全力投入生产力方向……"
+    },
+    {
+      "en": "Drew Houston (00:27:00):\nKilled mailbox, went all in on productivity. To some extent, that was a relatively easy decision because most of our subscribers, 80% of people paying for Dropbox were using it at work. But that meant foreclosing on photo sharing and consumer and storage and all these things that Dropbox had become synonymous with and to this day are some of the things that we're most recognized for. And I wish I could say then everything got better. It was the opposite, actually, the narrative completely flipped on the company. The press started, we killed these new products, and then internally and externally, the narrative became super negative. Articles would come out every week or two, like, oh, Dropbox could be the first dead deck of corn. And then sometimes we've all seen this in tech companies get in this washing machine of self-perpetuating negative press. And if it goes deep enough, I mean, Uber had this for a while later, Meta's had this over their history, lots of companies where you just can't get the monkey off your back.",
+      "zh": "Drew Houston (00:27:00):\n砍掉 Mailbox，全力投入生产力。某种程度上，这个决定相对容易，因为我们大部分订阅用户——付费使用 Dropbox 的人里有 80%——是在工作场景中使用它的。但这也意味着放弃照片分享、消费者市场、存储，以及所有那些让 Dropbox 成为代名词的东西，直到今天，这些仍然是我们最被人熟知的标签。我真希望自己能说，之后一切就好起来了。事实恰恰相反，外界对公司的叙事彻底反转了。我们砍掉这些新产品之后，媒体开始报道，公司内部和外部的舆论都变得极其负面。每隔一两周就有文章出来，说什么\"Dropbox 可能会成为第一只死掉的独角兽\"。这种情况我们在科技公司身上都见过：你会被卷进一台负面报道自我循环的洗衣机里。如果陷得够深——后来 Uber 有一阵子就是这样，Meta 在其历史上也经历过——很多公司都会遇到这种甩不掉的包袱。"
+    },
+    {
+      "en": "(00:28:06):\nAnd then because what the reporters end up doing is they basically park their metaphorical van behind your office. They interview all the people that you just fired and then print everything that they say anonymously as if it were facts. And there's a lot of truth to what the press were saying, so I can't really blame them or saying they were being unfair, but it immediately put recruiting into this deep freeze. You're just in the situation. You've started this company, it's been super successful, and then suddenly your employees don't want to wear your T-shirt anymore. And frankly, you don't even want to wear your T-shirt anymore. It's just your pride in your own company takes a big hit.",
+      "zh": "(00:28:06):\n因为记者们最后的做法，基本上就是把他们那辆想象中的采访车停在你办公室后面，把你刚裁掉的人挨个采访一遍，然后把他们说的话匿名刊出来，仿佛那就是事实。媒体的说法里有很多是真的，所以我没法怪他们，也不能说他们不公平。但这立刻让招聘进入了冰封期。你就处在这样一种境地：你创办了这家公司，它曾经无比成功，然后突然之间，员工不愿意再穿印着公司 logo 的 T 恤了。说实话，连你自己都不想穿了。你对自己公司的那份自豪感，遭受了沉重打击。"
+    },
+    {
+      "en": "(00:28:50):\nAnd meanwhile, I've talked mostly about the external market competitive forces, but inside the company was a mess too. The business's revenue had scaled so much faster than our ability to hire and build the right infrastructure and operations internally. And so everybody's just panicking and being like, \"All right, well good, Drew, we're not doing Carousel, we're not doing Mailbox. What are we doing?\" And the truth was like, if I knew the answer to that, we would be doing it, but it's just this is going to take some time to figure out. So it was pretty tough when everybody's looking to you as the founder and CEO looking for quick fixes and answers, and also just wondering, how the hell did you get us in this situation?",
+      "zh": "(00:28:50):\n与此同时，我前面讲的主要是外部市场和竞争压力，但公司内部也是一团糟。业务收入的增长速度，远远超过了我们招人、搭建合适内部基础设施和运营体系的能力。所以所有人都慌了，都在问：\"行吧 Drew，我们不做 Carousel 了，也不做 Mailbox 了，那我们到底做什么？\"而真相是：如果我知道答案，我们早就在做了，但这需要时间去想清楚。当所有人都盯着你这个创始人兼 CEO，等着速效药和答案，同时还在心里嘀咕\"你到底是怎么把我们搞到这步田地的\"，那段时间真的很难熬。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:29:36):\nWow. So we're going to talk about how you're actually turning things around and the work you're doing now, learning from this experience. But I have a lot of questions about this part of the journey.",
+      "zh": "Lenny Rachitsky (00:29:36):\n哇。我们接下来会聊你是怎么真正把局面扭转回来的，以及你现在做的事、从这段经历中学到的东西。但关于这段旅程的这一部分，我还有很多问题。"
+    },
+    {
+      "en": "Drew Houston (00:29:45):\nYeah, yeah.",
+      "zh": "Drew Houston (00:29:45):\n嗯，嗯。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:29:46):\nJust to almost summarize the journey, it's like launch, killing it, viral, find all these opportunities, find all these big markets. You start three different product lines. There's the enterprise use case, there's the consumer file storage use case, there's photo sharing, there's productivity, and then basically every big incumbent's like, okay, great, we're going to come eat your lunch. And you end up fighting wars on three or four fronts against the big kahunas that have infinite cash and can do whatever they want. It's interesting the way you described the Apple launch of just like it was this mushroom cloud you didn't quite see for a while, but the Google Photos launch was like, okay, that was more clear of like, okay, this is bad news. I know it's always easy in hindsight of like, oh, I should have done something different when Apple launched this thing. But is there anything maybe you could have done, or was it even possible to have adjusted course at that point? Or was it like, okay, this is tough and we need time to figure it out?",
+      "zh": "Lenny Rachitsky (00:29:46):\n差不多算是给这段旅程做个总结：产品上线，大获成功，病毒式传播，发现各种机会，发现各种大市场。你启动了三条不同的产品线：企业级用例、消费者文件存储用例、照片分享，还有生产力。然后基本上每一家巨头都说：\"太好了，我们要来抢你的饭碗了。\"结果你在三四条战线上同时开战，对手是那些现金无限、想干什么就干什么的大块头。有意思的是你描述苹果发布时的感觉——那是一朵蘑菇云，你有好一阵子都没真正看清；但 Google Photos 发布时就很明确了：\"好吧，这是坏消息。\"我知道事后诸葛亮总是容易的，比如\"苹果发布那东西的时候我就该换个做法\"。但当时有没有什么你本可以做的事？或者说，在那个节点上还有可能调整航向吗？还是说只能接受\"这很难，我们需要时间想清楚\"？"
+    },
+    {
+      "en": "Drew Houston (00:30:45):\nWell, we panicked about the Apple thing too, because that also, that created a much smaller version of the tempest in a teapot that the Google Photos did. It was just much less public. Or it was just less obvious that we would be so out position. And actually we were more surprised to the upside when it's Google Drive launches, iCloud launches, OneDrive launches. And even as they build version two that we just didn't really notice that much of a problem. And I also studied over the years what happened in Netscape and companies like [inaudible 00:31:27] MySpace or these other cautionary tales. And interestingly, Internet Explorer was a thing that eventually undermined Netscape enough to permanently throw it into a negative trajectory. But Internet Explorer 1.0, 2.0, even maybe 3.0 just weren't that good and didn't really do anything but Internet Explorer 4.0, 5.0 and all the bundling, that really made a big difference, or big negative difference.",
+      "zh": "Drew Houston (00:30:45):\n其实苹果那件事我们也慌过，因为它同样掀起了一场风波，只是规模比 Google Photos 那次小得多，也没那么公开。或者说，我们会被如此压制这一点，当时还不那么明显。实际上，Google Drive 发布、iCloud 发布、OneDrive 发布的时候，我们反而更多是感到意外的乐观。哪怕他们做出第二版，我们也没觉得有多大问题。这些年我还研究过网景，以及 [听不清 00:31:27]、MySpace 之类的前车之鉴。有意思的是，Internet Explorer 最终确实严重削弱了网景，把它永久性地推入了下行轨道。但 Internet Explorer 1.0、2.0，甚至可能 3.0，都并不怎么样，基本没造成什么影响；真正带来巨大差别——或者说巨大的负面差别——的是 Internet Explorer 4.0、5.0，以及所有的捆绑预装。"
+    },
+    {
+      "en": "(00:31:55):\nAnd then another thing that was interesting was, so there's a big time lag where between when these products launch and when they actually have an impact, because often it's not so much the existence of the product or it's availability, it's the constant bundling or the constant iteration, or it's the boa constrictor, in any given second, it's not much tighter, but over the following day, you're in a bad place.",
+      "zh": "(00:31:55):\n还有一件有意思的事：这些产品从发布到真正产生冲击，中间存在很长的时间差。因为起作用的往往不是产品本身的存在或可用性，而是持续的捆绑、持续的迭代。就像一条蟒蛇缠住你：在任何一秒里，它都没有收紧多少，但再过一天，你的处境就很糟糕了。"
+    },
+    {
+      "en": "(00:32:24):\nBut another thing that was interesting was one cool thing that we got to do and moving to California is you get to actually meet people who had been at these companies. And one of those people was a guy named Bill Campbell who was at Netscape during that whole period, and I had asked him, I'm like, \"Man, that's really unfair. That sucks what happened with Microsoft and bundling with Windows and all these things and the antitrust and this and that.\" And he's looked at me, he laughed at and snorted and he's like, \"Microsoft did not kill us. We killed ourselves.\" And so that was the other half of what was the problem within Dropbox was a lot of our wounds were self-inflicted in that we were struggling to keep scaling and launching all these products. And the Dropbox products had stagnated.",
+      "zh": "(00:32:24):\n但另一件有意思的事是，搬到加州之后有个很酷的机会：你能真正见到那些当年在这些公司待过的人。其中一位叫 Bill Campbell，那整段时间他都在 Netscape。我问他：\"老兄，这太不公平了。微软把产品捆绑进 Windows，还有反垄断那些事，搞成这样真是太糟了。\"他看着我，笑了一声，哼了一下，说：\"微软没有杀死我们。是我们自己杀死了自己。\"这就是 Dropbox 问题的另一半——我们很多伤口都是自己造成的：我们一直在艰难地维持扩张、不停发布新产品，而 Dropbox 本身的产品却停滞了。"
+    },
+    {
+      "en": "(00:33:25):\nAnd I started to learn the hard way that, okay, yeah, I now understand what Bill is talking about, because we were hiring all these smart people, but the things we would do as a company would seem really stupid. And then some of these things were me personally, like yeah, I knew about from reading all these different things, but for whatever reason, I guess we just kept going anyhow. We were just too confident in our ability to respond, or we got lulled into this complacency, we were like, \" Oh, well.\" Because it hasn't been a problem, it won't be a problem in the future.",
+      "zh": "(00:33:25):\n我开始用惨痛的方式明白过来：好吧，是的，我现在懂 Bill 在说什么了。因为我们招了一堆聪明人，但公司做出来的事情却显得很蠢。其中有些还是我个人造成的——是啊，那些道理我从各种书里都读到过，但不知为什么，我想我们还是照旧往前冲。我们对自己应对问题的能力太自信了，或者说被一种自满麻痹了，心想：\"哦，算了。\"因为过去没出过问题，就以为将来也不会出问题。"
+    },
+    {
+      "en": "(00:34:03):\nBut I'd say there's something about the Google Photos launch that just really set things off kilter. And then also for me personally, I think, I'd go from feeling good but stressed out all the time to mostly feeling bad all the time. And I just remember leaving, really trying to get away from the office for a little bit during this period, picked my teeth up off the ground. And the good news, I bought a place in Hawaii, so I was doing that in Hawaii, but didn't feel very good in any way.",
+      "zh": "(00:34:03):\n但我得说，Google Photos 的发布确实让一切彻底失衡了。对我个人来说也是，我从\"感觉还不错但一直压力很大\"变成了\"大部分时候都感觉很糟\"。我记得那段时间我真的很想离开办公室躲一躲，把自己的牙从地上捡起来。好消息是，我在夏威夷买了个房子，所以我是在夏威夷捡牙的，但无论怎么看都不觉得好受。"
+    },
+    {
+      "en": "(00:34:42):\nAnd then I learned. I had to really figure out a lot of different things for myself to be the leader that could get us through this. Because mostly what I felt was like, man, I felt like we'd been doing such a good job, but now, man, if I really screw this up, or maybe I don't know what I'm doing. And then I had to really reset on a number of fronts. One is I just remember thinking my 18-year-old self would be like, what the hell are you complaining about? You did it. This is so great, and yet I felt so bad about things. And so I'm like, yeah, both of those things are true. How do I navigate that? And I think one part that was really helpful is getting a sense of equanimity basically, and doing a lot around mindfulness and meditation to distance... One thing that happens when you're a founder and your company succeeds is your identity is fused with the company. And so it's easy to get into a situation where you only feel good if the company's... Or how you feel is how the company is doing, and you need to separate that a little bit. So what that looked like for me is recognizing, yeah, there's really not an easy button that keeps things up and to the right forever. And most of the entrepreneurs that are my heroes had various periods of wandering in the desert. Those things instead of just being problems were probably the crucible that forged the people that they became. So the presence of badness is not necessarily you are bad. And it's like, yeah, now you're just getting your stripes as an entrepreneur.",
+      "zh": "(00:34:42):\n然后我开始学习。我必须为自己搞清楚很多事情，才能成为那个能带我们穿过这一关的领导者。因为当时我最主要的感受是：老天，我一直觉得我们做得挺好的，可现在，如果我真把这事搞砸了怎么办，或者也许我根本不知道自己在干什么。于是我不得不在好几个层面重新校准。第一，我记得自己想，18 岁的我会说：你到底在抱怨什么？你做到了啊。这多棒啊。可我却对一切感觉这么糟。我就想，是啊，这两件事都是真的。那我该怎么面对？我觉得很有帮助的一点，是获得一种内心的平静（equanimity），做了大量正念和冥想的练习，让自己拉开一点距离……当你是一个创始人、公司又成功了的时候，会发生一件事：你的身份认同和公司融为一体。于是你很容易陷入一种状态——只有公司好的时候你才感觉好，或者说你的心情就等于公司的经营状况，而你需要把这两者稍微分开。对我来说，这意味着承认：是啊，真没有什么一键按钮能让曲线永远向上向右。我崇拜的那些创业者，大多都经历过各种在沙漠里徘徊的时期。那些经历不只是麻烦，很可能正是锻造出他们后来样子的熔炉。所以，糟糕的事情存在，并不等于你这个人糟糕。而是说，是啊，你现在才算真正在创业者这条路上挣到自己的资历。"
+    },
+    {
+      "en": "(00:36:41):\nAnd people were really helpful during that period. So I mentioned Bill Campbell. He was nice enough that we just stayed in touch and he would take me out to dinner every now and then. And I would be freaking out, but I was always surprised he'd never seemed to be freaking out. And mostly he'd just be saying like, all right, he'd dust you off and smack you and say, get your ass back out there. And he was literally a coach of the Columbia football team in addition to being a great technology executive and advisor to many of the great founders that I looked up to. He was really helpful because he helped me believe in myself even when I wouldn't believe in myself. And then people like Andy Grove who had written all these books, I'm like, well, at least I'm having this problem. But yeah, then that raised a question for me. I'm like, okay, I've been through this chapter one where everything's up and to the right, but I ran out of merit badges or Xbox achievements to collect. I was like, we did it. We got the product to this many users, we got it to where we got this valuation, or let me back up. So my whole life, or it's common, I think for a lot of founders, especially if you get good grades and stuff, you follow pretty linear path from childhood, from first get the right test scores, then get into the right college, get into the right college, take the right classes, get the right internship, get the right job. And early startup life is like that a lot. It's like, okay, have an idea. Find a co-founder, get into Y Combinator, get funding from Sequoia.",
+      "zh": "(00:36:41):\n那段时间，很多人帮了我。比如我提到的 Bill Campbell。他人很好，我们一直保持联系，他时不时带我出去吃个饭。我当时慌得不行，但让我意外的是，他好像从来不慌。他基本上就是那种：好了，帮你拍拍身上的土，拍你一巴掌，说，赶紧给我滚回去上场。他除了是一位出色的科技公司高管、许多我敬仰的伟大创始人的顾问之外，还真的当过哥伦比亚大学橄榄球队的教练。他帮了我大忙，因为在我自己都不相信自己的时候，他让我相信自己。还有 Andy Grove 这样写过那么多书的人，我会想，好吧，至少我不是唯一遇到这个问题的人。但这也给我带来了一个疑问。我想，好吧，我已经走完了第一章，一切都在向上向右，可我发现自己没有更多荣誉徽章、没有更多 Xbox 成就可以收集了。我当时想：我们做到了。我们把产品做到了这么多用户，做到了这个估值——不，让我往回说一点。我这辈子，或者说我觉得很多创始人都是这样，尤其是那种成绩很好的人，从小走的是一条相当线性的路：先考出对的分数，然后进对的大学，选对的课，拿到对的实习，找到对的工作。创业早期也很像这样：好，有个想法，找个联合创始人，进 Y Combinator，拿到红杉（Sequoia）的投资。"
+    },
+    {
+      "en": "(00:38:22):\nWatch an MVP just in 10 million, a hundred million, billion valuation. And I felt like we'd cleared all that. And so actually one of the other problems was, I don't even know what Dropbox needs to be and I don't even know what I need that I want to be in the world. And so part of this was also reconnecting to some kind of sense of purpose, because if I was really honest with myself, I was like, well, I'm just checking boxes and advancing and leveling up like a video game or something, but now I'm here. I'm like, all right, is it just big numbers bigger? It's also not that fun to just launch something that you put your soul into and then just have it get crushed with these competitors. It's even worse when you're bringing all these hundred other people who worked on that thing through that meat grinder too.",
+      "zh": "(00:38:22):\n做出一个 MVP，然后一千万、一亿、十亿估值。我感觉这些我们都通关了。所以其实另一个问题是：我甚至不知道 Dropbox 应该成为什么，也不知道我自己想在这个世界上成为什么。所以这件事的一部分，也是重新找回某种使命感。因为如果我对自己足够诚实，我会说：我只是在打勾、在升级、在像玩电子游戏一样往上爬，但现在我到了这儿。我想，好吧，难道就是把大数字变得更大？而且，把你倾注了灵魂的东西推出去，然后被这些竞争对手碾碎，这一点也不好玩。更糟的是，你还把另外上百个为这个东西付出过的人，一起拖进了那台绞肉机。"
+    },
+    {
+      "en": "(00:39:10):\nSo are we just inventing things 10 minutes before Google and Apple do? If not, what are we doing? And then if we're really, really honest with ourselves, I think it's hard to argue that no one would've invented cloud photo gallery that wasn't constrained to your local storage. So I had to really rethink what does the company need to do. That actually took a longer time to answer than I wanted, but then also just what do I want to do? And I was like, well, you know what? I'm going to do this.",
+      "zh": "(00:39:10):\n所以，我们难道只是在 Google 和 Apple 动手前十分钟抢先发明点东西？如果不是，那我们到底在干什么？再往下，如果我们对自己真的、真的诚实，我觉得很难说\"不会有人去做一个不受本地存储限制的云端相册\"这种事。所以我必须重新想清楚：公司需要做什么？这个问题花掉的时间比我期望的要长。但同时还有：我自己想做什么？我当时想，好吧，你知道吗？我就要做这件事。"
+    },
+    {
+      "en": "(00:39:45):\nWhat I ended up settling on was like, look, coming back to my 18-year-old self, I was like, all right, stop complaining. This is a pretty good situation. You wanted something where the learning curve would be steep. Here it is. You get to do this really meaningful work to build things for millions of people, work with awesome teammates. There's always good things about it, and you've chosen this life, so stop complaining about the burdens because it's really dangerous if you start to resent the job or feel like a victim because that's just corrosive to everything else that you can get in this spin cycle.",
+      "zh": "(00:39:45):\n我最后落到的结论是这样的：回到我 18 岁的自己，我说，好了，别抱怨了。这处境相当不错。你不是想要一条学习曲线陡峭的路吗？给你了。你能做这种真正有意义的工作，为数百万人造东西，和很棒的队友一起共事。这里面总有好的部分，而且这是你自己选的人生，所以别再抱怨那些负担了。因为一旦你开始怨恨这份工作、或者觉得自己是受害者，那就非常危险——它会腐蚀你在这个高速旋转的循环里能得到的一切。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:40:20):\nWhat helped you come to that place? Because that sounds like a very hard place to get to and a very important place. Was that Bill Campbell advice? How long did it take you to go from this is not going well and life sucks to, okay, let's look at it this way?",
+      "zh": "Lenny Rachitsky (00:40:20):\n是什么帮你走到那个状态的？因为听起来那是个很难抵达、也非常重要的位置。是 Bill Campbell 的建议吗？从\"一切都不顺、生活糟透了\"到\"好吧，我们换个角度看\"，你花了多久？"
+    },
+    {
+      "en": "Drew Houston (00:40:35):\nI think there were a couple unlocks that were pretty fast, but I think again, this was not like, oh, then I felt better and we lived happily ever after at all. There were some moments of recognition where I was able to, I always try to get away from the mayhem or the whirlwind and recenter myself and do think weeks and things like that. And so those were really helpful because I felt when I diagnosed, well, when I'm on this treadmill and just firefighting or how did I miss this important thing? It's like, well, basically the root causes of being on the treadmills, I was too busy firing to aim, and then I thought I would do my aiming on vacations and things like that. But no, I need to get off the treadmill every now and then and make the space to really address some of these bigger questions.",
+      "zh": "Drew Houston (00:40:35):\n我觉得有几个关键的解锁来得挺快，但我还是要说，这绝不是\"然后我就感觉好了，从此幸福快乐\"那种故事。有一些顿悟的时刻，我总能想办法从混乱和旋风里抽身出来，重新找回自己的中心，做一些\"思考周\"之类的事情。这些真的很有帮助，因为当我诊断自己的状态时——就是我在这台跑步机上不停救火，或者\"我怎么会漏掉这么重要的事？\"——我发现，之所以一直在跑步机上，根本原因是我忙着开火，忙得没时间瞄准，而我原本以为可以在假期里补上瞄准这件事。但不行，我需要时不时从跑步机上下来，腾出空间，真正去处理那些更大的问题。"
+    },
+    {
+      "en": "(00:41:31):\nBecause it's not like I didn't forget about them. They just were always below the fold on my to-do list to deal with. And then until a few years go by and you're like, wait. Yeah, we really were just strategically out of position. The other way I came to some of these conclusions is a combination of things. So I think picking up a meditation or mindfulness practice, having therapists personally, having coaches, having friends and mentors, other founder friends. And so I wouldn't say it was any one thing, but I think you have to build this whole ecosystem of support around yourself and recognize no one's going to do that for you. And it's super important.",
+      "zh": "(00:41:31)：\n倒不是我把它们忘了，而是它们在我的待办清单上永远排在下面，轮不到处理。直到几年过去，你才反应过来：等等，我们在战略上确实站错了位置。我得出这些结论的另一条路径，是好几件事叠加在一起的结果：开始冥想或正念练习，找自己的心理咨询师，请教练，还有朋友、导师，以及其他创业者朋友。所以我不会说是哪一件事起了作用，我觉得你得在自己周围搭建一整套支持系统，并且意识到没人会替你做这件事。而这非常重要。"
+    },
+    {
+      "en": "(00:42:12):\nAnd then to Bill's other point, he was like, yeah, Microsoft wasn't killing us, we were killing ourselves, I think having to ask some hard questions to myself of, yeah, some of these wounds were self-inflicted. As much as there might be, I could look at this and say, oh, Microsoft is mean, or Google was mean, or Apple was mean, but I'm like, I drove the ship towards these rocks. So that's one downside of being founder, CEO. You can't blame the last guy. I think one of the big questions every founder has to figure out is not just, how do I have equanimity? What's my purpose? But then also, what am I doing that is destroying the company?",
+      "zh": "(00:42:12)：\n再说回 Bill 的另一个观点，他说，是啊，不是微软在弄死我们，是我们自己在弄死自己。我得问自己一些很难面对的问题：没错，有些伤口是自己划的。我完全可以看着这一切说，哦，微软太坏了，或者谷歌太坏了，苹果太坏了——但我心里清楚，是我把船开向了这些礁石。这就是身兼创始人和 CEO 的一个坏处：你没法怪上一任。我觉得每个创始人都必须想清楚的大问题，不只是\"我怎么保持内心的平静？我的使命是什么？\"，还包括\"我正在做的哪些事，是在毁掉这家公司？\""
+    },
+    {
+      "en": "(00:42:57):\nBecause everybody's got strengths and weaknesses, but as CEO, both your strengths and your weaknesses are massively amplified and a lot of blind spots in your personality can become huge cultural dysfunctions in the company. And so step one to dealing with that is building awareness. And one thing that floated around the company for a while was the Enneagram, which on the surface is a personality typing thing like Myers-Briggs. I often describe it as it's like Myers-Briggs, but actually useful. The way it works is it's a personality typing system. You get a number from one through nine that's your dominant... Or there's nine types that are numbered. It's similar to Myers-Briggs in that Myers-Briggs has 16 types of letters like ENFJ or different things. But I find that Myers-Briggs is more descriptive. So it tells you, okay, you're an introvert, not an extrovert or vice versa. You're judging instead of perceiving. But I could never really work out what that meant. And so it's descriptive versus predictive or causal.",
+      "zh": "(00:42:57)：\n因为每个人都有长处和短处，但作为 CEO，你的长处和短处都会被极大地放大，你性格里的很多盲区，会变成公司里巨大的文化 dysfunction（功能失调）。所以应对的第一步是建立觉察。有一阵子公司里流行九型人格（Enneagram），表面上看，它跟 MBTI（Myers-Briggs）一样是给人格分类的东西。我常说它就像 MBTI，只不过真的有用。它的机制是一套人格分类系统，你会得到一到九之间的一个数字，那是你的主导类型……或者说一共有九种类型，各有编号。这一点跟 MBTI 类似，MBTI 有 16 种由字母组成的类型，比如 ENFJ 之类。但我觉得 MBTI 更偏描述性：它告诉你，好，你是内向而不是外向，或者反过来；你是判断型而不是感知型。可我一直搞不明白那到底意味着什么。所以它是描述性的，而不是预测性或因果性的。"
+    },
+    {
+      "en": "(00:44:06):\nEnneagram I find is the theory that is really about your fundamental motivations. What are you running towards and what are you running away from? And the theory goes through some combination of your wiring from your genetics and your early childhood. Your autopilot is fixed after your childhood in that you just have instinctive responses to things. Now it's autopilot. It doesn't mean it's your destiny. You could override it, but it's super important to become aware of what are you running from and towards. And the Enneagram gives you a really good map to do that.",
+      "zh": "(00:44:06)：\n我发现九型人格这套理论真正讲的是你最根本的动机：你在奔向什么，又在逃离什么？这套理论认为，它来自你的基因构造和童年早期经历的某种组合。童年之后，你的自动驾驶模式就固定了——你对事情会有本能反应，从此进入自动驾驶。但这不意味着它就是你的命运，你可以覆盖它。只是，弄清楚自己在逃离什么、奔向什么，极其重要。而九型人格给了你一张很好的地图去做这件事。"
+    },
+    {
+      "en": "(00:44:44):\nAnd so I'm reading this book and it starts by you type yourself, and I'm rolling my eyes. I'm like, okay, I'm a seven. What's a seven? And then you read, each type has its own chapter and you read the chapter and I was like, oh my God, this completely describes who I am down to my core. And I was almost looking over my shoulder. Who the hell did this? I thought I was a special snowflake, but apparently not. Okay, I'm listening. And [inaudible 00:45:16] with a lot of my early coaching experiences, which are, you do a 360, your coach sits you down, they're like, here are your strengths. In my case, it would be things like, oh, you're really creative and you like new ideas. That's okay. And second, you really love people. You build great relationships with people. I'm like, okay. Uh-huh. Third, you're really comfortable in chaos and resilient. I was like, this coaching thing is great. See, yeah, that was my first coach. And then you flip to your development areas because no one calls them weaknesses.",
+      "zh": "(00:44:44)：\n于是我读这本书，开头让你先给自己定型，我一边翻白眼一边想，行吧，我是七号。七号是什么？然后往下读，每种类型都有单独一章，读完那一章我就震惊了：天哪，这把我这个人从里到外描述得一模一样。我几乎要回头看一眼——这到底是谁写的？我一直以为自己是独一无二的那片雪花，看来并不是。好吧，我洗耳恭听。还有 [听不清 00:45:16]，我早期的很多次教练辅导都是这样：先做一轮 360 度评估，教练让你坐下，说，这是你的优势。在我这儿就是，哦，你很有创造力，喜欢新想法。行，还行。第二，你真的很喜欢人，能跟人建立很好的关系。我心想，嗯，对对。第三，你在混乱中特别自在，抗压能力强。我当时觉得，教练这东西太棒了。是的，那是我的第一位教练。然后你翻到\"待发展项\"，因为没人会管它们叫\"弱点\"。"
+    },
+    {
+      "en": "(00:45:49):\nIt's like, all right, one is you're bored by routine and really undisciplined. Second is you're really conflict avoidant. And third is you're intuitive, but you're also pretty chaotic and don't create enough structure for people so they're mostly confused. And when you pair the two together, you're like, oh, wait. Yeah, I'm creative and like new ideas, but I'm bored by routine and I'm a bit of a space cadet. All right, you love good relationships with people, but you don't want to make them unhappy so you don't tell them the truth basically about things that are difficult to hear. And it's going to be a similar map of things depending on your personality type or circumstances. But the Enneagram was that map for me to be like, okay, I've got these things that are genuinely great, but I need to address these downsides of the company's conflict avoidant, so we're not telling the truth and then making a bunch of predictable mistakes, or I'm creating this really chaotic environment where people don't know what they're supposed to be doing.",
+      "zh": "(00:45:49)：\n上面写着：第一，你对例行事务感到无聊，而且非常缺乏自律。第二，你极度回避冲突。第三，你靠直觉行事，但也相当混乱，不给团队建立足够的结构，所以他们大部分时候都是懵的。把两边对照着看，你就会想：哦，等等。是啊，我有创造力、喜欢新想法，但我对例行事务感到无聊，还有点神游天外。好吧，我喜欢跟人保持好关系，但我不想让他们不高兴，所以那些难听的真话我基本不说。根据你的人格类型或处境不同，这张对照表的具体内容会不一样，但道理相通。九型人格对我来说就是那张地图，让我看清：好，我身上确实有一些真正出色的东西，但我必须处理这些负面效应——公司回避冲突，所以我们不讲真话，接着一再犯下那些完全可以预见的错误；或者，我制造了一个极其混乱的环境，人们不知道自己该干什么。"
+    },
+    {
+      "en": "(00:46:57):\nThat's a problem. My personality is quite directly, I'm going to torpedo the company unless I do something about it. The same is true for any founder. And I'm a type seven, it's the enthusiast. It's like, again, central casting is like a lot of new things and creative and love just interesting things. But then a space cadet, FOMO, some of the shadow side of it, and every type has a thing like that. So really understanding, okay then, I was also just frustrated in the day-to-day of my work, I'm like, yeah, I'm not really getting to do these creative things where I'm too busy firing to aim. I'm missing these bigger picture things that are really taking the ship way too close to the rocks. Okay. Then I need to then understand what those things are and either work on myself or hire the right people who don't have those issues or one way or another, just make it so the company is not so exposed to my personal dysfunction.",
+      "zh": "(00:46:57)：\n这是个问题。我的性格相当直接地在把公司往水下炸——除非我做点什么。任何创始人都是如此。我是七号，\"热情者\"。还是那句话，典型画像就是喜欢大量新鲜事物、有创造力、热爱一切有意思的东西。但另一面是神游天外、错失恐惧（FOMO），这是它的阴影面，每种类型都有类似的东西。所以真正想明白之后：我在日常工作里也一直很挫败，心想，是啊，我根本没机会做那些创造性的事，因为我忙着开火，没时间瞄准。我漏掉了那些更大的全局问题，而正是它们把船开得离礁石太近了。好，那我接下来就得搞清楚这些问题是什么，要么改造自己，要么招来没有这些毛病的合适的人，总之想办法让公司不至于如此暴露在我个人的功能失调之下。"
+    },
+    {
+      "en": "(00:47:56):\nAnd so yeah, it was a whole constellation of things like that where it's like, all right, we have to get... I mean, after this whole tailspin, we got to work. I'm like, all right, first business issues. The most urgent issues were just blowing all this cash. We need to get the P&L to look a lot better and get out of this land grab mode or fighting with Google on giving more free storage away or just being in these fundamentally unprofitable things. And so we did that. We cut the unprofitable parts of the business. We turned cash flow positive in 2016, maybe several months after this reckoning, and that set the tracks for getting into a billion run rate in 2017, going public in 2018.",
+      "zh": "(00:47:56)：\n所以，是一整串这样的事情凑在一起，让我意识到：好吧，我们得……我是说，经历了这一整场失控下坠之后，我们必须动手了。我想，好，先说业务问题。最紧迫的就是我们在疯狂烧钱。我们得让损益表好看很多，退出这种圈地模式，别再跟谷歌拼谁送的免费存储空间更多，别再做这些根本不赚钱的事。于是我们做了：砍掉不盈利的业务板块。2016 年我们现金流转正，大概就在这场清算之后几个月，这也为 2017 年做到十亿美元年化收入、2018 年上市铺好了轨道。"
+    },
+    {
+      "en": "(00:48:40):\nWe had to come up with a new vision and mission for the company, which I'll maybe save for chapter three. And then I was also just trying to do things that helped sustain me through the difficult things. I'm like, well, I am an engineer. As a little kid, I was coding since childhood. I knew I wanted be a founder. I didn't know I wanted be a CEO, so I backed into being a CEO. And then, so I'm like, man, there's a lot of tedious things about being an executive. So I was like, I'm going to find ways to automate tedious parts of my job and learn machine learning in 2016 and '17, and that ended up being really important later on. But then also it's just coming to terms with my job and what I wanted to do from a personal perspective, which included things like, oh, I'm lucky in that being a CEO is, I always wanted a steep learning curve.",
+      "zh": "(00:48:40)：\n我们还得为公司提出新的愿景和使命，这个也许留到第三章再讲。同时我也在试着做一些能帮自己撑过艰难时刻的事。我想，我是个工程师啊。我从很小的时候就开始写代码，一直知道自己想当创始人，但没想过要当 CEO，所以我算是稀里糊涂当上了 CEO。然后我就发现，天，当高管有一大堆枯燥乏味的事。于是我想，我要想办法把工作中枯燥的部分自动化，顺便在 2016、2017 年学机器学习——这件事后来变得非常重要。但除此之外，这也是在跟我这份工作、跟我个人到底想做什么达成和解，其中包括这样一点：哦，我挺幸运的，因为当 CEO 这件事——我一直想要一条陡峭的学习曲线。"
+    },
+    {
+      "en": "(00:49:33):\nIn a lot of professions like in sports or math or chess or certain academic fields, you peak in your twenties or thirties. CEO's not like that. You can go your whole life and still not be a master. So I'm like, for better or worse, it's pretty cool that I can do this kind of work. And then I don't really get that much out of just chasing bigger numbers. The thing that is my favorite thing about Dropbox is looking over someone's shoulder in Starbucks and seeing if the little Dropbox icon is there. Building something that becomes a verb, taking some of the pain out of technology, things like that. So really reorienting. Yeah, it's not about just the external scoreboard just much. It's more about the craft of being a great CEO and building things I'm really proud of or really making a difference. And so those kinds of things, none of them all coalesce. It's like this lens that slowly and stubbornly comes into focus, but making the time to have some of that reflection was super important.",
+      "zh": "(00:49:33)：\n在很多行当里，比如体育、数学、国际象棋，或者某些学术领域，你的巅峰期就在二三十岁。CEO 不是这样。你可以干一辈子，仍然算不上大师。所以我就想，不管是好是坏，能做这样一份工作还挺酷的。另外，单纯追逐更大的数字，并不能给我带来多少满足感。Dropbox 最让我喜欢的一点，是在星巴克越过别人的肩膀瞄一眼，看看那个小小的 Dropbox 图标在不在。做出一个变成动词的产品，把技术带来的某些痛苦消解掉，诸如此类。所以这真的是一次重新校准。是的，重点不再那么在于外部的记分牌，而更多在于打磨\"当一个优秀 CEO\"这门手艺，做出真正让自己自豪的东西，或者真正带来改变。这些东西没有哪一件是一下子拼合起来的。它更像一枚镜头，缓慢而顽固地逐渐对焦清晰，但腾出时间去做这样的反思，极其重要。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:50:36):\nSo much of what you're describing makes me think about founder mode in a lot of different ways. One is your point about how you didn't have a lot of time to think about where things might be going and how the markets are shifting, and that has to happen, basically, no one else is going to do that if it's not you. Also, just this idea of how much of the solution was you understanding yourself better, reflecting on where you have strengths and weaknesses. Also, I'll mention, so before I had Brian Chesky on the podcast, I asked you, \"What should I ask Brian?\" And you asked me to ask him basically about founder mode, which was the first time I think you talked about it, and now it's like this whole thing. So you've been in the middle of all that for a long time. I guess just any thoughts on the importance of that and how you think about that as a founder?",
+      "zh": "Lenny Rachitsky (00:50:36)：\n你描述的这些，让我从很多不同角度想到 founder mode（创始人模式）。一是你提到的那点：你没有太多时间去思考事情可能往哪儿走、市场在如何变化，而这件事必须发生——如果不是你来做，基本上没有别人会做。还有，解决方案中有很大一部分，其实是你更了解自己，去反思自己的长处和短处。另外我还想提一件事：在我请 Brian Chesky 上播客之前，我问过你：\"我该问 Brian 什么？\"你让我问他关于 founder mode 的事，我想那是你第一次谈起它，而现在它已经成了一个热门话题。所以你早就身处这一切之中很久了。关于它的重要性，以及作为创始人你怎么看待它，你有什么想法？"
+    },
+    {
+      "en": "Drew Houston (00:51:19):\nSo founder mode means a lot of things to a lot of people. So it's a bit of a Rorschach test, but I think parts of it that really resonate with me are, there's this evolution you go on as a founder where you don't know what you're doing and everything is new and unfamiliar. And then you're also very involved in all the details because there's no one else to be involved in the details. It's not like someone else is coding for you if you're just in your room at home. But then over time, you have to, there's this, Ben Horowitz calls it the Product-CEO Paradox, where the first way that companies die is from founders not letting go. And so you need to learn to scale yourself and hand off your responsibilities and operate at a higher level of abstraction. But then the second way that companies kill themselves is the founders get too far away.",
+      "zh": "Drew Houston (00:51:19)：\nfounder mode 对不同人意味着不同的东西。它有点像罗夏墨迹测验。但其中真正让我共鸣的部分是：作为创始人，你会经历一段演化——起初你不知道自己在干什么，一切都是新的、陌生的。同时你也深度介入所有细节，因为没有别人能去管这些细节。如果你只是待在家里的房间中，可没有别人替你写代码。但随着时间推移，你必须……Ben Horowitz 把这称为\"产品型 CEO 悖论\"（Product-CEO Paradox）：公司死掉的第一种方式，是创始人不肯放手。所以你得学会把自己规模化，把职责交出去，在更高的抽象层级上运作。但公司自杀的第二种方式，是创始人离得太远了。"
+    },
+    {
+      "en": "(00:52:23):\nAnd I felt like I had done that. That's a big part of the problem that led to a lot of this chaos at the end of chapter two, where I was like, oh, man, I'm on this treadmill. I'm doing stuff, but I'm clearly not setting the right direction. Or people are confused or it's not working, and I was too distant from the product. And then there's all kinds of issues you can get into as you hire an executive team and get that to function well. And so I think there's a debate to what extent founder mode is a mindset or a destination. To me, I think the destination part is pretty important. I think it's like after that learning journey, suddenly you have this conviction from actually knowing, from having lived experience and navigating a lot of these things where suddenly it's a lot clearer.",
+      "zh": "(00:52:23)：\n我觉得我当时就是这样。这正是导致第二章结尾那一堆混乱的重要原因：我心想，天啊，我在这台跑步机上，我一直在做事，但显然没有把方向定对。或者说大家很困惑，或者事情根本运转不起来，而我离产品太远了。此外，当你招来一支高管团队、想让它顺畅运转时，还会遇到各种各样的问题。所以我认为，关于 founder mode 究竟是一种心态还是一个终点，是有争论的。对我来说，我觉得\"终点\"这一面相当重要。我感觉是，走完那段学习历程之后，你突然有了一种源自真正了解、源自亲身经历和一路摸爬滚打的笃定，很多事情一下子清楚多了。"
+    },
+    {
+      "en": "(00:53:10):\nYou don't have the same kind of confusion or learning curve problem. And then if you start out being too far leaned in, then you lean out too far. And I think a lot of that founder mode flip is when you're like, hey, this is not the company I want to be running. I need to be more involved. I need to stop making excuses. And basically, I also don't want to apologize or negotiate all the time for the kind of company that I want to be part of and run. So I had that too over time, maybe more towards a chapter three, some of those elements of... And I don't know if there's a way to get to this destination without some level of pain. Certainly the Elons and Steve Jobs of the world had big spans of wandering in the desert where they were not as cool as they are-",
+      "zh": "(00:53:10)：\n你不再有那种同样的困惑，或者学习曲线上的难题。如果你一开始扎得太深，接着又会退得太远。我觉得所谓 founder mode 的那次翻转，很多时候就是你意识到：嘿，这不是我想经营的公司。我得更投入一些。我得停止给自己找借口。而且基本上，我也不想为了自己想加入、想经营的那种公司，一直道歉、一直讨价还价。随着时间推移我也经历了这个，可能更接近第三章的时候，有那么一些……我不知道有没有办法不经历某种程度的痛苦就抵达这个终点。至少世上的那些 Elon、那些 Steve Jobs，都有过大段在荒漠中徘徊的日子，那时候他们可不像现在这么酷——"
+    },
+    {
+      "en": "Drew Houston (00:54:00):\n... spans of wandering in the desert where they were not as cool as they are today. The things they were doing weren't working, and they managed things very differently in that sort of post wandering phase. Suddenly had this level of conviction, and intuition that they might not have had before, or they sanded down some of their more counterproductive instincts. Again, there's a lot of surface area.",
+      "zh": "Drew Houston (00:54:00)：\n……大段在荒漠中徘徊的日子，那时候他们可不像今天这么酷。他们做的事情行不通，而在走出荒漠之后的那个阶段，他们管理事物的方式变得非常不同。突然有了那种此前可能并不具备的笃定和直觉，或者说，他们磨掉了自己身上一些反而有害的本能。再说一次，这里面的涉及面很广。"
+    },
+    {
+      "en": "(00:54:27):\nI don't know if anybody has a common definition of founder mode, but certainly that evolution, the way I think about is it is very difficult. One of the hardest things when you're running a company is that you're hiring all these execs who the only thing you know is they know a lot more about the subject matter than you do. What does it even mean to bring someone in, bring an exec who had managed a double-digit billion dollar P&L at Google, and what am I supposed to tell him how sales works or marketing? It's easy to be too leaned out there where you're not really setting a clear direction. Each founder is going to have their own things that are easy, things that are harder. Step one is being aware of them, and then being intentional about, how do I offset those things? Then you eventually get to a point where the learning curve flattens out. You actually do have some experience, and you can have a lot more conviction about what the company should do, and where you want it to go.",
+      "zh": "(00:54:27)：\n我不知道是否有人对 founder mode 有一个公认的定义，但那段演化过程，在我看来确实非常艰难。经营公司最难的事情之一是：你招来一堆高管，而你唯一确定知道的是，他们在各自专业领域比你懂得多得多。把一个人请进来——一位在 Google 管过百亿美元级损益（P&L）的高管——这到底意味着什么？我又凭什么去告诉他销售该怎么做、市场营销该怎么做？在这种情形下很容易退得太远，以至于你其实并没有设定清晰的方向。每位创始人都有自己觉得容易的事和更难的事。第一步是意识到它们，然后有意识地去想：我怎么把这些短板补上？再往后，你终会走到学习曲线趋于平缓的那个点。你确实积累了一些经验，于是对公司该做什么、你想把它带向哪里，能有多得多的笃定。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:55:25):\nAwesome. The way you described it to me, which has really stuck with me, is as a founder, as you said, you're in there leaning in, doing, on top of everything, micromanaging. Then you lead out, and hire execs that you think are smarter than you, and delegate more. Then it's like, \"Oh, things aren't going great,\" and come right back into it.",
+      "zh": "Lenny Rachitsky (00:55:25)：\n太棒了。你当时跟我描述的那个说法，我一直记着：作为创始人，就像你说的，你先扎进去，亲自动手，事事都盯，微观管理。然后你退出来，招来你觉得比你更聪明的高管，更多地授权。接着就是：\"哦，情况不太妙。\"于是又一头扎回去。"
+    },
+    {
+      "en": "Drew Houston (00:55:40):\nYeah. Specifically, it's often well-intended or it's often even not conscious, but as you hire these execs, and then you also build up an HR function, you get coaches, and things like that, and then the things are not going well, one thing that can happen is you start collecting all this feedback. People are like, \"Wait, if I can give Drew some negative feedback, then maybe I can displace some of the ...\" It's sort of easy to get into a situation where you're sort of being my to-do list of problems, just weaknesses, and flaws I needed to work on was super long, way longer than anyone else's. On the one hand I'm like, \"Yes, I am wholly accountable, and responsible for everything in the company as its CEO.\" That's not wrong. But you can end up just carrying too much of the water, so a lot of it ended up having to be this pushing back a bit. Be like, \"All right, yes, there are things I need to work on, but that can't be an excuse for my execs to somehow evade accountability.\"",
+      "zh": "Drew Houston (00:55:40)：\n是的。具体来说，这往往出于善意，甚至常常是无意识的：你招来这些高管，又搭起 HR 职能，配上教练之类的东西，然后事情进展不顺，可能出现的一种情况是，你开始收集所有这些反馈。有人会想：\"等等，如果我能给 Drew 提点负面反馈，也许我就能推掉一部分……\"很容易陷入这样一种局面：你成了那份问题待办清单——我需要改进的弱点、毛病列得超级长，比任何人的都长得多。一方面我会想：\"没错，作为 CEO，公司里的一切我都完全担责。\"这没说错。但你可能最后扛了太多本不该你扛的东西，所以后来很大一部分工作变成了适度地往回推。就是说：\"好吧，是的，我有需要改进的地方，但这不能成为我的高管们逃避责任的借口。\""
+    },
+    {
+      "en": "(00:56:52):\nThere's these sorts of systemic things that can creep in for sure. Then you get this feedback, and you're like, \"Now, I'm doing all this behavior,\" or, \"Now, I'm behaving in ways that I don't think are really right.\" Or I'm like, \"Everything is just negotiated compromise with everyone on the roadmap or on how we behave or strategy.\" At some point you end up blowing that up as a founder, and that was certainly my experience.",
+      "zh": "(00:56:52)：\n这类系统性的东西确实会悄悄渗进来。然后你拿到这些反馈，心想：\"现在我在做所有这些行为调整\"，或者\"现在我的行事方式，我自己都觉得不太对\"。又或者我会想：\"所有事情都变成了跟每个人谈判妥协——路线图上、我们的行为方式上、战略上，全是如此。\"到了某个节点，作为创始人你会把这套东西整个掀翻，我的经历 certainly 就是这样。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:57:19):\nThis episode is brought to you by Vanta. When it comes to ensuring your company as top-notch security practices, things get complicated fast. Now, you can assess risk, secure the trust of your customers, and automate compliance for SOC 2, ISO 27001, HIPAA, and more. With a single platform, Vanta.",
+      "zh": "Lenny Rachitsky (00:57:19)：\n本期节目由 Vanta 赞助。要确保公司具备一流的安全实践，事情很快就会变得复杂。现在，你可以评估风险、赢得客户信任，并自动化 SOC 2、ISO 27001、HIPAA 等合规工作。一个平台就够了——Vanta。"
+    },
+    {
+      "en": "(00:57:39):\nVanta's market leading trust management platform helps you continuously monitor compliance alongside reporting, and tracking risks. Plus, you can save hours by completing security questionnaires with Vanta AI. Join thousands of global companies that use Vanta to automate evidence collection, unify risk management, and streamline security reviews. Get $1,000 off Vanta when you go to vanta.com/lenny. That's V-A-N-T-A.com/lenny.",
+      "zh": "(00:57:39)：\nVanta 领先的信任管理平台，帮你持续监控合规状况，同时生成报告、追踪风险。此外，用 Vanta AI 填写安全问卷，还能省下好几个小时。全球已有数千家公司使用 Vanta 来自动化证据收集、统一风险管理、简化安全审查。访问 vanta.com/lenny，即可减免 1,000 美元。网址是 V-A-N-T-A.com/lenny。"
+    },
+    {
+      "en": "(00:58:11):\nI think this is a great segue to get into chapter three. Basically, what I understand from what you're going through right now is you're rebooting the team, you're rebooting the core business, you're rebooting the product. I think it might be good to start with the team. You talked a few times about just how you feel like you got to a point where the team wasn't shipping as much as you thought you would, as much as you think they should. Talk about maybe that part of it, of just realizing, \"Hey, this part of the business needs to change. Then we can talk about the product, and the direction you've discovered.\"",
+      "zh": "(00:58:11):\n我觉得这正好可以引出第三章。我对你现在正在经历的事情的理解是：你在重启团队，重启核心业务，重启产品。我想不妨先从团队说起。你几次提到，你觉得到了一个节点，团队的产出没有达到你预期的水平，也没有达到你认为他们应该达到的水平。也许可以先聊聊这部分——你是怎么意识到\"嘿，业务的这一块需要改变\"的。然后我们再聊产品，以及你摸索出来的方向。"
+    },
+    {
+      "en": "Drew Houston (00:58:42):\nMy playbook as an entrepreneur is to get really frustrated by something, and then try to solve that personally. I'll cover the team, and what direction we ended up choosing together. My first frustration was forgetting a thumb drive, and then wanting to never have that problem again.",
+      "zh": "Drew Houston (00:58:42):\n我作为创业者的套路是：被某件事搞得特别抓狂，然后自己动手去解决它。我会讲团队，也会讲我们最终一起选定的方向。我的第一个抓狂时刻是忘了带 U 盘，然后就希望这辈子别再碰上这个问题。"
+    },
+    {
+      "en": "(00:59:03):\nBut my second big frustration was like, \"Man, this scaling this company was way harder than it should have been.\" Thank God I had people like Bill, Andy, friends, mentors to guide me along. A lot of people don't have access to that. But I feel like I could have written myself postcards that would've made this a little bit easier. Or, there are just some things that don't make sense about how you scale a company. There seem to be things that are really broken about the way we work in general.",
+      "zh": "(00:59:03):\n但我的第二个大抓狂是：\"天哪，把这家公司做大，比它本该有的难度难太多了。\"谢天谢地，我身边有 Bill、Andy 这样的朋友和导师一路指点。很多人是没有这种资源的。但我总觉得，我本可以给自己写几张明信片，让这条路稍微好走一点。或者说，公司扩张这件事本身，有些地方就是说不通。我们整体的工作方式，似乎有些东西是真的坏掉了。"
+    },
+    {
+      "en": "(00:59:40):\nAs I was piecing through a lot of the challenges, I'm like, \"All right, what should Dropbox do?\" We should probably not do things that would've been invented by everybody else 10 minutes later. Where are the problems that are not solving themselves? One problem I felt like was not solving itself was this problem of being just on this treadmill where I'm like, \"I'm working really hard. I'm in meetings all day, emails all night. Is this it?\"",
+      "zh": "(00:59:40):\n在我一条条梳理这些难题的时候，我在想：\"好吧，Dropbox 该做什么？\"那些十分钟后别人也会做出来的东西，我们大概不该去做。哪些问题是不会自己解决的？有一个我觉得不会自己解决的问题，就是那种一直在跑步机上的状态：我心想，\"我干活很拼，白天全在开会，晚上全在回邮件。就这样了吗？\""
+    },
+    {
+      "en": "(01:00:08):\nFirst of all problem, no complaints. But I'm like, \"This is so weird. Yeah, I'm making huge strategic mistakes, because I'm too busy firing the aim, and I'm upset at myself about a lot of these things.\" But then I look left, look right, I'm like, \"Wait, everybody is too busy firing the aim.\" Everybody is on the same treadmill.",
+      "zh": "(01:00:08):\n首先，这算不上什么可抱怨的问题。但我会想：\"这也太怪了。是啊，我在犯重大的战略错误，因为我忙着开火，忙到没时间瞄准，而且我为这些事对自己很不满意。\"可我左看看右看看，发现：\"等等，所有人都忙着开火，没时间瞄准。\"所有人都踩在同一台跑步机上。"
+    },
+    {
+      "en": "(01:00:28):\nI'm like, \"This is bizarre. Who's winning here?\" It's like if I was working hard, and the company is benefiting, then no problem. But I'm very busy, but I'm not really productive. I'm not putting in a lot of creative input. Then the company's not getting a lot of creative output. It just seems like lose, lose, lose all around.",
+      "zh": "(01:00:28):\n我就想：\"这太荒唐了。这里头谁赢了？\"如果我很拼，公司也从中受益，那没问题。但我是很忙，却并不真正高产。我没有投入多少创造性的输入，公司也就得不到多少创造性的输出。这看起来就是各方皆输，输个彻底。"
+    },
+    {
+      "en": "(01:00:50):\nI'm like, \"Why are we on this treadmill?\" We know from brain science that people are most happy, most productive, fulfilled, engaged, kind of everything you want, where we'd rattle off the same list, like when people are focused, when there's some kind of flow state, when they've had enough sleep, when they have a sense of purpose. We know all that. Yet we go to work, and it's like this cage fight of who's busiest, who's gotten the least sleep, who's most inbox zero. Then you look at the environment on our screens, now, especially after COVID, we live with that.",
+      "zh": "(01:00:50):\n我就问：\"我们为什么要待在这台跑步机上？\"脑科学早就告诉我们，人最快乐、最高产、最有成就感、最投入的状态——你能想到的所有好词，我们都能列出同一份清单——出现在人专注的时候，进入某种心流的时候，睡够了的时候，有目标感的时候。这些我们都知道。可一到上班，就变成一场笼中斗：比谁最忙，比谁睡得最少，比谁的收件箱清零得最彻底。再看看我们屏幕上的工作环境，尤其是疫情之后，我们就活在那里面。"
+    },
+    {
+      "en": "(01:01:33):\nThat's where we work. We don't work in an office, no matter what flavor of hybrid you are, you're working on a screen. COVID relocated us from offices to screens. You look what's on that screen, it's like, \"Yeah, if you wanted to design a working environment that made it impossible to ever focus, ever get into a flow state, bombard you with just constant interruptions, distractions, and busy work, then yeah, you can squint and see me even before COVID, but definitely after.",
+      "zh": "(01:01:33):\n那就是我们工作的地方。我们不是在办公室里工作——不管你是哪种混合办公模式，你都是在一块屏幕上工作。疫情把我们从办公室搬到了屏幕上。你看看屏幕上都是些什么，就会觉得：\"是啊，如果你想设计一个让人永远无法专注、永远进不了心流、被没完没了的打断、干扰和琐事轰炸的工作环境，那就是这个样子。\"眯着眼看，疫情之前就已经有苗头了，疫情之后更是明摆着。"
+    },
+    {
+      "en": "(01:01:59):\nBut that people are like, \"Yeah, I'm really not feeling great.\" I'm not feeling super engaged because half of my work is bullshit, the other half I'm just distracted to death. I'm like, \"Why is this this? All right. Maybe Dropbox doesn't have to exist. Maybe we did the thing. Maybe I should go.\" Maybe I'm ready for the tech bro ascendancy. Maybe I should be flying cars, space, cancer, climate ...",
+      "zh": "(01:01:59):\n可大家的状态是：\"唉，我感觉真不太好。\"我谈不上有多投入，因为我一半的工作是狗屁倒灶的破事，另一半则被干扰得要死。我就想：\"为什么会这样？好吧。也许 Dropbox 没必要存在了。也许我们该做的事已经做完了。也许我该走了。\"也许我该去当那种飞升的科技大佬了。也许我该去搞飞行汽车、太空、癌症、气候……"
+    },
+    {
+      "en": "Lenny Rachitsky (01:02:26):\nAyahuasca.",
+      "zh": "Lenny Rachitsky (01:02:26):\n死藤水（Ayahuasca）。"
+    },
+    {
+      "en": "Drew Houston (01:02:28):\nYeah, right. But then I would talk to people who were actually working on those things, and they were on the same treadmill. I interviewed this director of engineering at SpaceX. I was like, \"Oh my God, you're actually going to Mars. This is so cool. How do you guys work together? How are you going to get to Mars?\" He's like, \"I don't really understand the question.\"",
+      "zh": "Drew Houston (01:02:28):\n对，没错。但后来我去跟那些真在做这些事的人聊，发现他们也在同一台跑步机上。我采访过 SpaceX 的一位工程总监。我说：\"天哪，你们真的要去火星，太酷了。你们是怎么协作的？你们打算怎么上火星？\"他说：\"我不太明白你的问题。\""
+    },
+    {
+      "en": "(01:02:50):\nI'm like, \"What tools do you use? How do you work together? How are we going to get to Mars?\" The answer was basically, \"We're going to get to Mars through a lot of emails, and a lot of files.\" I was like, \"Oh, my God.\" Most of the time, we correctly think about technology as just like force multiplier, like the amplifier of our abilities. But from another perspective, we're only as good as organizations as our tools, or tools can become the limiting factor. It's really a problem when the mechanism through which we were getting work done has gone from being a force multiplier, and amplifier to a suppressor. We are the frogs in the boiling water where this kind happen one day at a time.",
+      "zh": "(01:02:50):\n我说：\"你们用什么工具？怎么协同工作？怎么才能到火星？\"答案基本上是：\"我们靠大量邮件和大量文件去火星。\"我当时就：\"我的天。\"大多数时候，我们把技术看作力量的倍增器，是我们能力的放大器，这么想没错。但换个角度看，作为一个组织，我们的上限就是工具的上限，或者说，工具可能成为限制因素。真正的问题在于：我们完成工作所依赖的那套机制，已经从力量的倍增器、放大器，变成了抑制器。我们就是温水里的青蛙，这一切是一天一天慢慢发生的。"
+    },
+    {
+      "en": "(01:03:36):\nAll the people working on those things, and there are many others, they're all dealing with the same issues of, \"I can't focus my tools. I'm fighting with my tools.\" Somehow the tools went from helping us get the work done to becoming the work, as we layer. It went from 5 of them, to 10 of them, to 500 of them.",
+      "zh": "(01:03:36):\n所有在做那些事的人——还有很多其他人——都在面对同样的问题：\"我没法专注，我的工具在跟我作对。\"不知怎么的，工具从帮我们干活的助手，变成了活儿本身，因为我们一层层往上叠。从 5 个工具，到 10 个，再到 500 个。"
+    },
+    {
+      "en": "(01:03:51):\nYeah. I'm like, \"All right. If Einstein were alive today, what would his day be like?\" He would wake up. He'd have to delete a bunch of LinkedIn notifications. He'd get down to work, start writing equations, and then someone would Slack him, and interrupt him. Then he'd get back to work. Would we still understand relativity if Einstein were living in that kind of working environment? Probably not.",
+      "zh": "(01:03:51):\n是啊。我就想：\"好吧，如果爱因斯坦活在今天，他的一天会是什么样？\"他起床，得先删掉一堆 LinkedIn 通知。然后开始干活，写方程，接着有人在 Slack 上找他，把他打断。然后他再回去工作。如果爱因斯坦生活在那样的工作环境里，我们还能有相对论吗？大概率不能。"
+    },
+    {
+      "en": "(01:04:17):\nEven just visiting my dad at work when I was a kid, a lot of things were the same. He had a phone, a PC and an office, but he could turn his phone off. He got 5 emails a day, not 500. He would literally come home from work with a briefcase, put it down, and stop thinking about work. Then when he would be in the office, he could close the door, and actually get stuff done.",
+      "zh": "(01:04:17):\n小时候我去我爸单位玩，很多东西其实是一样的。他有一部电话、一台 PC、一间办公室，但他可以把电话关掉。他一天收 5 封邮件，不是 500 封。他下班回家会拎个公文包，往那一放，就不再想工作的事了。而在办公室的时候，他可以关上门，真正把事做完。"
+    },
+    {
+      "en": "(01:04:40):\nI'm not saying we should go back to the early 90's, but I'm saying it wasn't always like this. The whole frontier of productivity at the time felt like it was just taking us in the wrong direction. Things like Slack, which are wonderful tools, also chop up your day into little fragments, and make you cognitively diabetic. There's a lot of empty carbs in our collaboration, and our collaboration tools.",
+      "zh": "(01:04:40):\n我不是说我们该回到 90 年代初，我是说，事情并非一直如此。当时整个生产力工具的前沿方向，感觉就是在把我们往错误的路上带。像 Slack 这样的工具很好用，但它也把你的一天切成碎片，让你在认知上得糖尿病。我们的协作，以及我们的协作工具里，有太多\"空热量碳水\"。"
+    },
+    {
+      "en": "(01:05:05):\nI'm like, \"Okay, here is a problem that's not solving itself. Actually, none of our competitors even are framing the problem correctly. What we should be recognizing is that our ultimate non-renewable resource is our time, our attention, mostly our brain power, our creative energy. I think as a civilization, we're going to, hopefully in 5 or 10 years be like, \"Man, we took this crazy detour where we basically hooked up that brain power to this thing that was just burning off half of it as friction with our tools.\" That was dumb. Yet no company was even talking about this, let alone fixing it.",
+      "zh": "(01:05:05):\n我就想：\"好，这就是一个不会自己解决的问题。事实上，我们的竞争对手连问题都没框对。我们该认识到的是：我们终极的不可再生资源，是我们的时间、我们的注意力，更主要是我们的脑力、我们的创造性能量。我想作为一个文明，希望五年或十年后我们会回过头说：'天哪，我们绕了一段离谱的弯路——把脑力接上了一台机器，结果一半的脑力都当成与工具摩擦的损耗烧掉了。'那太蠢了。可当时没有一家公司在谈这件事，更别说去解决它。\""
+    },
+    {
+      "en": "(01:05:49):\nThen we came up with a new Dropbox mission. It became Dropbox is designing a more enlightened way of working, because the way we were working is unenlightened, unexamined. Meanwhile, we were patient zero as the company. No one was doing a lot of thinking. Everybody's kind of busy. Everybody's bumping into each other. There were a lot of cultural problems. Like that we were faster. Your company grows, and rises, the easier it is for new people in the company to think they hit a home run instead of starting on third base. A lot of complacency, entitlement, and preoccupation with things other than our customers or other than our products set in.",
+      "zh": "(01:05:49):\n于是我们提出了 Dropbox 的新使命：Dropbox 要设计一种更 enlightened（更清明、更有觉知）的工作方式。因为我们原来的工作方式是不清明的、未经审视的。与此同时，我们自己公司就是零号病人。没人在认真思考，大家都很忙，大家互相撞来撞去。文化上也有很多问题。比如公司越做越大、越做越顺，新来的人就越容易以为自己一上场就打了个本垒打，而忘了自己其实是站在三垒起跑的。自满、理所当然的心态，以及对客户和产品之外的事情的过度关注，都慢慢滋生了。"
+    },
+    {
+      "en": "(01:06:37):\nIt wasn't all bad. I think there were a lot of good things we had to pay attention to. We were scaling up the business financially. We were getting ready to go public. We had to mature a lot of things, but we lost sight of the place that money is coming from is from our customers, and the thing they really want is a great experience.",
+      "zh": "(01:06:37):\n也不是全是坏事。我觉得有很多好的方面值得我们留意。我们在财务上把业务规模做起来了，在为上市做准备，很多事情必须走向成熟。但我们忽略了一点：钱的来源是客户，而客户真正想要的，是一份出色的体验。"
+    },
+    {
+      "en": "(01:06:58):\nWe've been tackling this in a lot of different ways. First is just things like after COVID hit, suddenly the world is working in a completely different way. We saw this as a big opportunity, not just a crisis. Or once you got past the crisis part of COVID, there was a big opportunity. COVID kind of wrecked everything, but we didn't have to put the floorboards back down in the same places. I'm a big fan of people like Peter Drucker, and lots of people who think about the nature of work, and this idea of we're finally decoupling work from our physical location. It's a big deal. It's probably one of the biggest changes to knowledge work in our lifetimes. Or even since Drucker coined that term knowledge work in 1959.",
+      "zh": "(01:06:58):\n我们一直在用很多不同的方式解决这个问题。首先是像疫情这样的变化——疫情一来，整个世界的工作方式突然完全变了。我们把它看作一个巨大的机会，而不只是一场危机。或者说，等你熬过疫情最危急的那段，后面其实是一个大机会。疫情把一切都砸烂了，但我们没必要把地板按原来的位置铺回去。我很喜欢彼得·德鲁克这类人，以及很多思考工作本质的人，他们提出的一个想法是：我们终于可以把工作和物理位置解耦了。这是件大事，可能是我们这辈子知识工作领域最大的变化之一，甚至可以说是自 1959 年德鲁克提出\"知识工作\"这个词以来最大的一次变化。"
+    },
+    {
+      "en": "(01:07:44):\nIt's like, \"Cool. For the first time, we can actually design how we work in ways that our parents couldn't, or the way that most of us just receive how we work from our parents.\" But like, \"Hey, we can actually do things completely differently.\" We came up with this whole virtual first model where we're 90% remote, but then most importantly, we're trying to rebuild the new product stack for distributed work. I'll talk a little bit about where the new things we're doing, and then I'll come back to how we're rebooting some of the core.",
+      "zh": "(01:07:44):\n感觉就是：\"太好了。我们第一次可以真正去设计自己的工作方式，而不是像父辈那样——或者说，我们大多数人的工作方式其实都是从父辈那里被动继承来的。\"而是可以说：\"嘿，我们完全可以用一种截然不同的方式做事。\"于是我们提出了这套 Virtual First（虚拟优先）模式：90% 的时间远程办公。但更重要的是，我们在尝试为分布式工作重建一整套新的产品栈。我先讲讲我们在做的那些新东西，然后再回过头来说我们怎么重启核心业务。"
+    },
+    {
+      "en": "(01:08:16):\nBut initially, after COVID, we studied a lot of how other remote first companies had worked. We synthesized with a lot of primary research of other companies like GitLab, Automattic, and others who had been doing this for a long time. We collated all that, synthesized a common playbook, open sourced it. If anybody's curious about this, you could find Dropbox. We've open sourced our virtual first toolkit. Then since COVID, designing a working model very in line with our new mission with a lot of benefits. It really works. The employee retention, satisfaction, engagement or offer separates all the things we care about have been significantly up since COVID. There's many factors to that, but there's a lot that's working about the model. But really, we're approaching it from a product standpoint.",
+      "zh": "(01:08:16):\n最初，疫情之后，我们研究了很多其他 remote first（远程优先）公司是怎么运作的。我们结合大量一手调研，参考了 GitLab、Automattic 等早就这么干了很多年的公司，把这些资料汇总起来，提炼出一套通用的操作手册，然后开源了。如果有人感兴趣，可以去 Dropbox 找，我们把 Virtual First 工具包开源了。疫情之后，我们设计出的这套工作模式，和我们的新使命高度契合，好处也很多。它确实有效。员工留存率、满意度、敬业度、offer 接受率——所有我们在意的指标，疫情之后都显著上升了。这背后有很多因素，但这套模式确实有很多地方是奏效的。不过说到底，我们是从产品的角度来处理这件事的。"
+    },
+    {
+      "en": "(01:09:07):\nIn deciding to turn Dropbox into this lab for distributed work, we're like, \"Okay, when you open up your laptop in 2025, 2030, what do you see?\" Hopefully, there's some new stuff or some things that are different on there. What are those things, and how do we bring them back?",
+      "zh": "(01:09:07):\n在决定把 Dropbox 变成分布式工作的实验室时，我们想的是：\"好吧，到了 2025 年、2030 年，你打开笔记本电脑，会看到什么？\"希望上面有些新东西，或者有些不一样的东西。那些东西是什么？我们又该怎么把它们做出来？"
+    },
+    {
+      "en": "(01:09:20):\nOne of the first things you lose when you go distributed is context. We get a lot. You get a lot for free from osmosis. Just, \"Oh, hey, how are you doing? How's this?\" Or, \"Oh, do you have that thing?\" But then when you're remote, then a lot of that gets replaced with endless video meetings, and lots of Slack messages, which is super inefficient.",
+      "zh": "(01:09:20):\n转向分布式之后，你最先失去的东西之一就是上下文。很多信息你原本是免费获得的，靠的是耳濡目染。比如随口一句\"嘿，最近怎么样？这事儿进展如何？\"或者\"哦对，那个东西你有吗？\"但一旦远程，这些就被没完没了的视频会议和大量 Slack 消息取代了，效率极低。"
+    },
+    {
+      "en": "(01:09:41):\nAlso, one thing that was clear across the board from all the successful remote first companies was you have to be more documented, but then you have a lot more documents. This started turning up very obvious problems, which is like, \"Wait, why do I have 1 search box at home, and 10 search boxes at work? Why is it easier to search all of human knowledge than my company's knowledge? Why is this problem getting worse not better every year?\" If you think about it, we've got 10 search boxes that you search 10% of our stuff. I'm like, \"We should just fix this.\"",
+      "zh": "(01:09:41):\n另外，从所有成功的 remote first 公司身上都能清楚看到一点：你必须把更多东西写成文档，但这样一来文档也就多了起来。这就暴露出一些非常明显的问题：\"等等，为什么我在家里只有一个搜索框，在公司却有十个？为什么搜索全人类的知识，比搜索我公司的知识还容易？为什么这个问题一年比一年严重，而不是越来越好？\"你想一想，我们有十个搜索框，每个只能搜到 10% 的内容。我就想：\"这事儿我们就该把它解决掉。\""
+    },
+    {
+      "en": "(01:10:14):\nAgain, even just as a frustrated user, maybe 2018, 2019, I'm having this problem myself. I'm like, \"It's really hard to find stuff.\" Plus there's always cool vector search stuff, and deep learning stuff happening. Even for ChatGPT, I'm going to make a personal search engine that takes us, so I shouldn't have to, right? If I search for strategy, and the title of the document is plan, it should get it right, and the matching should be fuzzy. Then I built something like this. I'm like, \"Oh my God, it completely works.\"",
+      "zh": "(01:10:14):\n再说一次，哪怕只是作为一个被折磨的用户——大概是 2018、2019 年吧——我自己就深受其苦。我想：\"找个东西真的太难了。\"再加上当时向量检索、深度学习这些酷炫的技术不断涌现。哪怕是 ChatGPT 出现之前，我就想给自己做一个个人搜索引擎，把这些东西整合进来——本来就不该这么费劲，对吧？如果我搜\"strategy\"，而文档标题叫\"plan\"，它也应该能找出来，匹配应该是模糊的。于是我做了个这样的东西，然后发现：\"我的天，居然完全管用。\""
+    },
+    {
+      "en": "Lenny Rachitsky (01:10:42):\nYou built this yourself, you're saying?",
+      "zh": "Lenny Rachitsky (01:10:42):\n你是说，这是你自己动手做的？"
+    },
+    {
+      "en": "Drew Houston (01:10:45):\nYeah, it went nowhere for a couple of years, but then after COVID, and after we're dealing with all these information problems, I'm like, \"Yeah, we should be the company that helps you get the right information at the right time to the right person.\" I built that little hacked up search engine thing that I made, might be an ingredient to this.",
+      "zh": "Drew Houston (01:10:45):\n对。这东西搁置了好几年没什么进展，但疫情之后，当我们被这些信息问题折腾得够呛时，我就想：\"对，我们就应该成为那家帮你在正确的时间、把正确的信息、送到正确的人手里的公司。\"我当初随手拼凑的那个小搜索引擎，说不定就是其中的一块拼图。"
+    },
+    {
+      "en": "(01:11:08):\nWe bought a little company called Command E that was doing universal search, and we created this new product called Dropbox Dash. Basically, Dash connects to all your different apps. It gives you universal search. Then obviously after ChatGPT, not only can you do conventional search, but you can ask questions in natural language, and answer a lot of the questions that ChatGPT can't because it's not connected to your stuff. If you ask ChatGPT like, \"When does my lease expire? Where's that slide from last year's product launch,\" can't tell you because it's not personalized. Because it's not connected to your information. We did all of that for this whole connector platform where we index the known universe of SaaS apps, have this kind of intelligence engine that brings all of it into a common representation, and lets you do conventional search, natural language search.",
+      "zh": "(01:11:08):\n我们收购了一家叫 Command E 的小公司，他们做的是通用搜索，然后我们做出了一款新产品，叫 Dropbox Dash。简单说，Dash 连接你所有的应用，提供通用搜索。ChatGPT 出来之后，显然你不只能做传统搜索，还能用自然语言提问，而且能回答很多 ChatGPT 答不了的问题——因为它没连上你自己的东西。你要是问 ChatGPT：\"我的租约什么时候到期？去年产品发布会的那页幻灯片在哪儿？\"它答不上来，因为它不是个性化的，因为它没有连接到你的信息。为此我们搭了一整套连接器平台，把已知的 SaaS 应用世界全都索引进来，再用一个智能引擎把它们统一成同一种表示形式，让你既能做传统搜索，也能做自然语言搜索。"
+    },
+    {
+      "en": "(01:11:58):\nThen more than that, we want to organize your working life for you. Stepping back even further, often it happens that a company likes to starts solving a problem, and that problem is never permanently solved. In a lot of ways, Dash is the biggest, best embodiment of solving the same kinds of problems I started Dropbox to begin with. Because on the one hand, I was talking about thumb drive, but I wasn't, really. If you think about the higher level job to be done, I was like, \"No, the real issue is that it's super hard to find my stuff, organize my stuff, share my stuff, and secure my stuff.\"",
+      "zh": "(01:11:58):\n不止如此，我们还希望帮你把工作生活组织好。再往回退一步看，常常有这样的情形：一家公司开始着手解决某个问题，但这个问题从来没有被彻底解决过。在很多意义上，Dash 是我当年创办 Dropbox 想解决的那类问题的最完整、最好的一次体现。因为一方面，我当时嘴上说的是 U 盘，但其实说的并不是 U 盘。如果你想的是更高层次的\"待办任务\"（job to be done），我真正的意思是：\"不，真正的问题是，找到我的东西、整理我的东西、分享我的东西、保护我的东西，全都难得要命。\""
+    },
+    {
+      "en": "(01:12:36):\nIn the beginning that was like my stuff was my files, and the scattering was across devices. Now, the stuff is tabs in my browser, and cloud tools. But it's a lot of the same problems. We've talked a lot about search, but then organize is still a big problem. There's no desktop folder or desktop as in the physical realm, when you're in your browser. It's just this ocean of content that washes by you. Then you get tired. You nuke the whole environment. But there's nothing to come back to. There's no collection concept. Files have folders, songs have playlists, links have ... If you're getting ready for board meeting or remodeling a house, there's no common container. If you have a Google doc, and a 10 gig, 4K video, and an air table, this is a new problem.",
+      "zh": "(01:12:36):\n一开始，\"我的东西\"指的是我的文件，散落各处指的是散落在不同设备上。现在，\"东西\"变成了浏览器里的标签页和各种云端工具，但很多问题其实是同一类。我们聊了很多搜索，但\"整理\"仍然是个大问题。在浏览器里，没有桌面文件夹，也没有现实意义上的\"桌面\"，只有一片内容的汪洋从你面前冲刷而过。然后你累了，索性把整个环境清空重来。但清空之后没有任何东西可以回来，没有\"集合\"这个概念。文件有文件夹，歌曲有播放列表，链接有什么呢……如果你正在准备董事会，或者在装修房子，没有一个通用的容器可用。如果你手上同时有一份 Google 文档、一个 10GB 的 4K 视频和一个 Airtable 表格，这就是一个新问题了。"
+    },
+    {
+      "en": "(01:13:25):\nDash also has this thing called Stacks, and has basically smart collections that helps make sharing a lot easier. But again, a lot of this was an intersection of like, \"Yeah, how has work changed since COVID? What crazy little science projects have I done? Then how should one find, organize, and share their information in the cloud era? If I were to build Dropbox today, what would it look like?\" Dash is first part of the answer. We're super excited. But we just launched it two months ago, and signed up our first customers. Then I can come back to just rebooting the core business too. I think one of the big challenges or lessons from this whole period is that one, is as part of the problem we had with competition, and this chapter two was external, but a lot of it was internal, where we couldn't organize ourselves effectively. The business has scaled so much faster than our ability to manage it. First is to recognize this is not an unusual problem. Many companies, not all, but certainly many, and actually many in SaaS productivity have this sophomore slump where you have the super successful first product, but then it's challenging to build the next platinum album. Dropbox has fallen into that category. You could say Zoom, Slack, others.",
+      "zh": "(01:13:25):\nDash 还有个功能叫 Stacks，本质上是一种智能集合，让分享变得容易得多。但话说回来，这一切其实是几条线索的交汇：\"疫情之后工作方式发生了什么变化？我自己捣鼓过哪些疯狂的小实验项目？在云时代，人们究竟该怎么查找、整理和分享自己的信息？如果让我今天重新做一遍 Dropbox，它会是什么样？\"Dash 就是答案的第一部分。我们非常兴奋。不过它两个月前才刚发布，刚刚签下第一批客户。接下来我可以再回头讲讲重启核心业务的事。我觉得这段时期最大的挑战或者说教训之一是：我们在竞争上遇到的问题，以及所谓\"第二章\"的困境，一部分来自外部，但很大一部分来自内部——我们没法有效地组织自己。业务的扩张速度，远远超过了我们管理它的能力。首先要认识到，这并不是什么罕见的问题。很多公司——不是全部，但确实很多，尤其是 SaaS 和生产力工具领域的很多公司——都会遭遇这种\"二年级低谷\"：第一款产品极其成功，但要做出下一张白金唱片就很难了。Dropbox 就属于这一类，Zoom、Slack 等等也可以这么说。"
+    },
+    {
+      "en": "(01:14:58):\nFirst, it's easy to feel bad about it yourself, but no, you're not. This is actually a very common problem. Then there's a lot of solutions. People devise lots of solutions to this. Part of it's structural. Your company has to go from a pretty fun, and stable state of a functional organization where you have engineering in product design, there's one product, and there's one customer. Everybody's working, we are all in the same direction for the same team to then when you have multiple products, then you have all these conflicts. How much should we invest in the core business versus the new thing? Who should have authority in the company? You try to build multiple products in a functional org, but then you lose accountability.",
+      "zh": "(01:14:58):\n首先，你很容易因此自责，但其实不必——这是个非常普遍的问题。其次，解决办法有很多，人们为此想出了各种各样的方案。其中一部分是结构性的问题。你的公司必须从一种相当愉快、稳定的职能型组织状态转型：那时工程、产品、设计各司其职，只有一个产品、一类客户，所有人朝同一个方向、为同一个团队干活；而一旦有了多个产品，各种冲突就冒出来了。核心业务和新业务之间该怎么分配投入？公司里谁该有决策权？你想在一个职能型组织里同时做多个产品，结果就是责任不清。"
+    },
+    {
+      "en": "(01:15:50):\nPeople are like, \"I'm spending a lot. I'm trying to make Dropbox work. I'm trying to make mailbox work. I'm trying to make paperwork, and all these things.\" Then you respond by breaking up into groups or business units. We have a product business unit, product GM structure. Then you have to refactor things to have a common technical platform, and all the GNA functions. There's this metamorphosis, and maturation you need to go through that is mega obvious to experienced people. That you're just totally blindsided by this if you're solving it by trial and error. There's a great book, Zone to Win, that talks about some of this, what needs to happen internally by Geoffrey Moore.",
+      "zh": "(01:15:50):\n大家会说：\"我投入了这么多精力，我想把 Dropbox 做好，想把 Mailbox 做好，还想把 Paperwork 和其他这些东西都做好。\"于是你的应对方式是拆分成不同的组或事业部。我们采用的是产品事业部、产品总经理（GM）的架构。接着你还得重构，搭出一个统一的技术平台，以及所有的 G&A（综合行政）职能。这是一次蜕变和成熟的过程，对有经验的人来说再明显不过，但如果你靠试错去摸索，就会被它打个措手不及。Geoffrey Moore 写过一本很好的书叫《Zone to Win》，讲的就是这类问题——公司内部需要发生哪些变化。"
+    },
+    {
+      "en": "(01:16:35):\nThen there's a lot of cultural problems that set in. We just touched on some of them at a high level. But whether you're in a company or an empire, a civilization, what gets you to the top turns out to be pretty similar things. You have this outsider, challenger mentality where you have to eat what you kill, and the odds are against you. Through hard work, learning, and grinding, you start moving up the curve faster. But then once you're successful, then there's a temptation to take the foot off the gas or enjoy the finer things in life or just focus on other things, be it other than what got you there. I think what we experienced, many other companies experienced, Bill Campbell experienced in Netscape, the success plants, the seeds of failure in terms of complacency, entitlements, or taking your eye off of what got you to be successful in the first place, yeah, I went from earning a lot of the early stage startup founder merit badges to earning the stagnation, and irrelevance merit badge. Now, the turnaround merit badge. Part of that is the turnaround playbook.",
+      "zh": "(01:16:35):\n然后还会滋生一堆文化上的问题。刚才我们只是笼统地提了几点。但无论你身处一家公司、一个帝国还是一个文明，让你登顶的东西其实都差不多。你有那种外来者、挑战者的心态：打到什么吃什么，胜算本来就不在你这边。靠着苦干、学习和死磕，你开始沿着曲线加速往上爬。可一旦成功了，你就会想松油门，想享受生活里更好的东西，或者干脆把注意力放到别的事情上，而不是当初让你成功的那些事。我觉得我们经历的，很多其他公司也经历过，Bill Campbell 在 Netscape 也经历过：成功本身就埋下了失败的种子——自满、觉得一切理所应当，或者不再盯着当初让你成功的东西。是啊，我从拿到一堆早期创业者的\"成就徽章\"，变成了拿到\"停滞与边缘化\"徽章。现在则是\"扭亏为盈\"徽章。这背后有一部分就是转型翻盘的打法。"
+    },
+    {
+      "en": "(01:17:47):\nOkay, first, it's just getting out of this delusional state where you think you're great, just splashing cold water on everyone, and be like, \"Look, we haven't shipped any. Last three years, the only thing our customers have really meaningfully seen from our product is a price increase. What the hell are we doing?\"",
+      "zh": "(01:17:47):\n好，第一步就是走出那种自我感觉良好的幻觉，给每个人泼一盆冷水：\"看看，过去三年我们什么都没发布。客户从我们产品上真正感受到的唯一变化，就是涨价。我们到底在干什么？\""
+    },
+    {
+      "en": "(01:18:08):\nA lot of it is getting back to like, \"Hey, we have to focus on craft. We have to embrace a growth mindset and learning. We have to stop blaming external factors or displacing blame. We have to be a high agency culture.\" There's a cultural transformation that you have to personally embody, and be clear about.",
+      "zh": "(01:18:08):\n很大程度上是要回到这样的状态：\"嘿，我们得专注于打磨产品的功夫，得拥抱成长型思维和学习，得停止归咎外部因素、停止推卸责任，得成为一种高能动性（high agency）的文化。\"这是一场文化转型，你必须亲身示范，并且把它讲清楚。"
+    },
+    {
+      "en": "(01:18:29):\nThen in our case, we had to reboot the whole exec team. We've had all the time getting the right kind of leadership team in place for the end of chapter two and three. Part of what happens in conjunction with a lot of the cultural stuff I just talked about, is also you can have this as the talent flywheels flying forward, and flies in reverse. You have a new set of issues where you get all these amazing people in the company, but they want to work for Facebook, not MySpace. You start having retention problems when the narrative goes negative. We start bleeding talents, and then it's also really hard to hire people for the same reasons. Especially, as I think about where the big lessons from chapter two that we've addressed in chapter three, the seniority gap is something that can accumulate because much of the talent can fly to the next shiny thing. What you do in response typically is, you promote a lot of people internally, which is good for them. It seems good for them in the short term, because they're just getting a lot more authority, and responsibility quickly. People like that on day one. But it's a problem because suddenly people are solving problems through trial and error. Things may be new to them that are not new to the industry, and suddenly no knowns to the industry are unknown and knowns to those leaders. Then usually you can get around that by hiring a layer of experienced execs or having enough of them in the company. But in the talent wars of the late teens, we were in the situation as were many companies where, any exec you talked to with any experience had five offers from fan companies for three times the comp, and a third of the workload, or 10 offers from pre-IPO startups, and C-level roles. These are offers in hand. The only thing that really worked to even just keep the lights on was basically giving people double promotions so that they could justify someone who's a director at company X, making him a VP at Dropbox. Then you had to do that because they literally had offers in hand of many millions of dollars a year. Otherwise, you'd just hire no one. That cooled off a lot after the correction in SaaS, after we got more of our vision straight, and certainly after we've been working on things like Dash.",
+      "zh": "(01:18:29):\n然后在我们这儿，整个高管团队都得换一遍。我们一直在为第二章结尾和第三章配齐合适的领导团队。和我刚才讲的那些文化问题相伴发生的，还有一件事：人才飞轮既能正向转，也能反向转。你会遇到一组新问题——公司里进来了一批很优秀的人，但他们想去 Facebook，而不是 MySpace。一旦叙事转向负面，留人就开始出问题。人才开始流失，而且出于同样的原因，招人也变得极难。特别是回想第二章那些大教训、以及我们在第三章里如何解决它们时，\"资历断层\"（seniority gap）是会不断累积的，因为大量人才会飞向下一个更闪亮的东西。通常的应对是内部大量提拔，这对被提拔的人是好事，至少短期看起来是好事，因为他们很快就拿到了更多权力和责任，第一天大家当然乐见其成。但问题在于，突然之间所有人都要靠试错来解决问题。有些事对他们来说是全新的，对整个行业却并不新鲜——于是行业里的\"已知\"，在这些领导者那里成了\"未知\"。通常你可以靠招一层有经验的高管、或者公司里本来就有足够多有经验的人来绕过这个问题。但在 2010 年代末的人才大战里，我们和很多公司一样处境尴尬：你接触的任何一个有点经验的高管，手上都有五份来自 FAANG 公司的 offer，薪酬三倍、工作量三分之一；或者十份 pre-IPO 创业公司的 C 级职位 offer。这些都是已经拿到手的 offer。当时唯一能勉强维持运转的办法，基本上就是给人\"双跳晋升\"——比如某人在 X 公司是总监，到 Dropbox 就得给他 VP，这样才说得过去。你不得不这么做，因为他们手里真的握着年薪数百万美元的 offer。否则你根本招不到人。后来 SaaS 回调之后，这种情况缓和了很多；等我们把自己的愿景理得更清楚之后，尤其是在我们开始做 Dash 这类东西之后，就更缓和了。"
+    },
+    {
+      "en": "(01:20:59):\nBut that seniority gap is really rough. Where ...",
+      "zh": "(01:20:59):\n但那个资历断层真的很难受。就是……"
+    },
+    {
+      "en": "Drew Houston (01:21:00):\nSeniority gap is really rough where you need to have enough experienced people in the company who can then train your high potential people. And again, that sounds obvious, but it's very difficult to do that in an environment where the talent flywheel is going in your direction and then starts flying away from you really quickly. And then through the battlefield promotions and these double promotions on hiring, you can end up a situation where there's a huge voltage drop in terms of people's matching between what your company needs and what they know how to do. And that also doesn't mean hire only experienced people either because then you're splicing in a lot of outside DNA into your organism. But what you want is to keep it roughly in balance. I mean 60-40, 40-60, 50-50, whatever. But your high potential people also lose out if they don't have experienced people learning from.",
+      "zh": "Drew Houston (01:21:00):\n资历断层真的很难受：你需要公司里有足够多有经验的人，来带那些高潜力的人。这话听着又是显而易见的道理，但当人才飞轮先是朝你转、然后飞快地离你而去时，要做到这一点非常困难。再加上战场式提拔、招人时的双跳晋升，最后可能出现的情况是：公司需要的能力，和这些人实际会做的事之间，出现巨大的\"电压落差\"。这也不意味着只招有经验的人，因为那等于往你的有机体里嫁接大量外部 DNA。你要的是大致保持平衡。六四、四六、五五，都行。但如果高潜力的人身边没有有经验的人可学，他们也是受损的一方。"
+    },
+    {
+      "en": "(01:22:00):\nSo that's a little bit, I think that it was a big part of the stagnation. Again, it's not because the people, but this was something that I was doing to my team. So it's not them or certainly on my watch, but I think it's a dynamic you have to be careful of like do we have the right balance of people who are super high potential and talented, but doing their thing for the first time? Are they paired with people who have been there, done that, this is not the biggest job of their life, and that they can help those people up the learning curve faster such that the aggregate learning curve or the aggregate learning rate of your company is what it needs to be.",
+      "zh": "(01:22:00):\n所以这算是……我觉得这是停滞的一大原因。再说一次，这不是人的问题，而是我对团队做的事造成的。所以不是他们的问题，当然也是在我任内发生的。但我认为这是一种你必须警惕的动态：我们有没有恰当的比例——一边是超高潜力、很有天赋但第一次干这摊事的人，另一边是过来人，做过见过、这不是他们人生中最大的一份工作，能帮前者更快爬上学习曲线，从而让公司整体的学习曲线、或者说整体学习速率达到应有的水平？"
+    },
+    {
+      "en": "Lenny Rachitsky (01:22:41):\nMan, I feel like there's a book here of lessons for founders, things that you never hear about until-",
+      "zh": "Lenny Rachitsky (01:22:41):\n天啊，我感觉这里头有一本给创始人的书，全是那种你不到那一步根本听不到的教训——"
+    },
+    {
+      "en": "Drew Houston (01:22:51):\nMind the seniority gap.",
+      "zh": "Drew Houston (01:22:51):\n当心资历断层。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:22:55):\nThat's one of so many. People think about becoming founders, they start companies, \"Oh, I'm going to start a company, there we go.\" And then, they think about that first part of the journey that you talked about. And most people don't even get that part. And the best case scenario is you experience a ton of growth. And then, the way you described it to me previously is you hit the final bosses where showing all the success and they're like, \"Oh, I see there's a big market here. Let's go after it.\" And you're battling Apple and Google and Microsoft and Meta, and a lot of people don't think about that and how that's the future if you do well.",
+      "zh": "Lenny Rachitsky (01:22:55):\n这只是众多教训之一。人们想着当创始人、开公司：\"哦，我要创业了，走吧。\"然后他们想的是你说的那段旅程的第一部分。而大多数人连那一步都走不到。最好的情况是你经历了爆发式增长。接着，就像你之前跟我描述的那样，你撞上了最终 Boss——所有人都看到了成功，然后说：\"哦，我看到这里有个大市场，我们去抢吧。\"于是你要跟 Apple、Google、Microsoft、Meta 对打。很多人没想过这一层，也没想过如果你做得好，这就是你的未来。"
+    },
+    {
+      "en": "Drew Houston (01:23:28):\nYeah, every time you move up a league, your reward is a stronger and better opponent and potentially more unlevel playing field. And that's just the way it is. You can't control that. All you can control is how you respond. And so, you want your company's response to embrace that challenge and use it as a mechanism to get stronger. Easy to say, hard to do.",
+      "zh": "Drew Houston (01:23:28):\n是啊，每升一级联赛，你的奖励就是一个更强、更厉害的对手，而且赛场可能更不平坦。事情就是这样，你控制不了。你唯一能控制的是自己怎么应对。所以你希望公司的反应是拥抱这个挑战，把它当成让自己变强的机制。说起来容易，做起来难。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:23:51):\nYeah. So maybe just to start reflecting on some of the lessons from this journey, because there's a lot here. One question people may be wondering is, should I even be a founder? Should I start a company? A lot of people, there's a lot of pain that you've been sharing of the challenge of starting companies. What do you tell people that are asking you like, \"Hey, should I start a company? Am I right to be a founder?\" Is there any advice there that you could share?",
+      "zh": "Lenny Rachitsky (01:23:51):\n是的。也许我们可以开始回顾一下这段旅程中的一些经验教训，因为这里面内容很多。大家可能会想的一个问题是：我到底该不该创业？我该不该创办一家公司？你分享了很多创业过程中的痛苦和挑战。当有人问你\"嘿，我该不该创业？我适合当创始人吗？\"的时候，你会怎么回答？有什么建议可以分享吗？"
+    },
+    {
+      "en": "Drew Houston (01:24:18):\nI don't know what made me want to be a founder. I just showed up that way. And so, there's probably some chemical imbalance of some form that causes people to do it, but I had a lot of insecurity about should I be a CEO? Because coming from the technical side, because I was like, I can do the engineering and technology, but all I know about being a CEO is I do not know how to do all of those things that CEOs do, and I do not look like that, I do not talk like that, it's intimidating.",
+      "zh": "Drew Houston (01:24:18):\n我不知道是什么让我想成为创始人。我天生就是这样。所以，可能是某种化学失衡驱使人们去做这件事吧。但我对自己该不该当 CEO 这件事有很多不安全感。因为我是技术出身，我会做工程和技术，但对当 CEO 这件事，我只知道一件事——CEO 要做的那些事情我都不会，我看起来不像 CEO，说话也不像 CEO，这让我很发怵。"
+    },
+    {
+      "en": "(01:24:46):\nSo I think first is it doesn't have to be an all or nothing decision. I mean, obviously it's all encompassing decision to become, to start a company, but you'll have many points along the way where you can keep calibrating. And I think the biggest thing is, or advice I got from one of the founders of a company where I worked was I was like, oh, should I be CEO? Should I not be CEO? Should I be CTO? He's like, \"Look, just try it, be CEO, see how it goes.\"",
+      "zh": "(01:24:46):\n所以我觉得首先，这不是一个非此即彼的决定。当然，创办一家公司是一个全身心投入的决定，但在这个过程中你会有很多节点可以不断调整。我觉得最重要的一点——或者说我从之前工作过的一家公司的一位创始人那里得到的建议是——我当时在想，我该不该当 CEO？还是当 CTO？他说：\"别想了，先试试当 CEO，看看怎么样。\""
+    },
+    {
+      "en": "(01:25:17):\nInitially, I thought I was like, all right, well I'm going to get the company to 100 million valuation and the trend will just be going faster, faster and faster, faster. And instead of just getting thrown off of it, I'll just hit stop and retire. And I thought that sounded like a great plan. But then, moving to the Bay Area, you suddenly meet, you throw a rock and hit 10 people who've done that. And what do you learn? This was just shocking to me because I talked to one of the advisors I mentioned earlier. He's like, \"Yeah, the day I sold my company was the saddest day of my life.\" I'm like, \"What?\" As a 24-year-old, and he's like, \"Yeah. Well, I just felt like the company had drifted away from what it was supposed to be and I just didn't like it.\" I think they're certain in the founder mode trough where you're like, wait, things are screwed up and it's on my watch, but I'm not really sure what happened and what do I do about it? So I think burnout is the biggest thing that will kill you. And so, I think that's why these coping methods and getting your own head is important, but if you do that, then it's also this amazing experience. And then often so many founders go back and start another company and another company. And you don't have to, but there's a reason that people do that because there's just a lot of rewarding aspects of it, building great things with great people that impact huge populations.",
+      "zh": "(01:25:17):\n一开始我想的是，好吧，我要把公司做到一亿美元估值，然后势头会越来越快、越来越快，到时候我不用被甩下来，我自己按下暂停键退休就好。我当时觉得这是个很棒的计划。但搬到湾区之后，你随便扔块石头就能砸到十个已经做到这件事的人。然后你学到了什么？有一件事让我非常震惊——我跟前面提到的一位顾问聊天，他说：\"是啊，我卖掉公司的那天是我人生中最难过的一天。\"我当时才 24 岁，我说：\"什么？\"他说：\"是的，我觉得公司已经偏离了它本该有的样子，我不喜欢那样了。\"我觉得这就是创始人模式中那个低谷期——你会发现，等等，事情搞砸了，而且是在我的任上搞砸的，但我不太清楚到底发生了什么，也不知道该怎么办。所以我认为倦怠是最大的杀手。这也是为什么那些应对方法和调整好自己的心态很重要。但如果你做到了，这也是一段了不起的经历。很多创始人会回去再创办一家公司，然后再一家。你不一定非要这样做，但人们这么做是有原因的——和优秀的人一起打造伟大的产品、影响数以百万计的人，这件事本身就有很多令人满足的地方。"
+    },
+    {
+      "en": "(01:26:42):\nWhat I found is that founders keep doing this because they love it in some way, or at least have a love-hate relationship with it or can't imagine something else that they would otherwise be doing and I'm probably the same way. But I think to get through that, you have to, Ben Horowitz also said the hardest thing for a CEO is to manage your own psychology. And we've talked a lot about, yeah, first you have to be aware of what your psychology is, and then how do you make sure you're not resenting or hating your company or yourself and view...",
+      "zh": "(01:26:42):\n我发现创始人之所以一直做下去，是因为他们在某种程度上热爱这件事，或者至少对它又爱又恨，或者想象不出自己还能做什么别的事情。我大概也是这样。但我觉得要挺过这些，你必须——Ben Horowitz 也说过，CEO 最难的事情是管理自己的心理状态。我们聊了很多，是的，首先你得意识到自己的心理状态是什么，然后确保你不会怨恨或厌恶你的公司或你自己……"
+    },
+    {
+      "en": "(01:27:18):\nI think the hardest thing for a founder, challenge is not optional. You're going to be challenged, but the suffering is optional. You don't actually have to suffer. I mean, look, there's crunch periods or times where it's taxing, but it doesn't have to be this experience of suffering all the way or burning out or being really angry and sad all the time. Although certainly, in my experience that I did get in periods where I was just sad and angry all the time. So you need to figure out how do you work your way out of that.",
+      "zh": "(01:27:18):\n我觉得对创始人来说最难的一点是：挑战不是可选的，你一定会遇到挑战，但痛苦是可选的。你其实不必受苦。当然，会有冲刺期或者压力很大的时候，但不必一路都在受苦、倦怠，或者一直愤怒和悲伤。虽然在我的经历中，确实有过一段时间我就是持续地悲伤和愤怒。所以你需要想办法从那种状态中走出来。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:27:47):\nSo along those lines, I'm curious, so you've shared a few things that have helped you level up as a leader and push through that. You mentioned meditation, Bill Campbell, a coach. You mentioned a few books. What has helped you continue to level up and stay ahead of where the company needs you? Sometimes you fell behind, sometimes you're ahead. What are some tips for founders that are trying to stay ahead of where things are going?",
+      "zh": "Lenny Rachitsky (01:27:47):\n顺着这个话题，我很好奇——你分享了一些帮助你作为领导者不断成长、突破瓶颈的方法。你提到了冥想、Bill Campbell 这位教练，还提到了几本书。是什么帮助你持续提升，始终走在公司需要你的前面？有时候你会落后，有时候你会领先。对于那些想要保持领先的创始人，你有什么建议？"
+    },
+    {
+      "en": "Drew Houston (01:28:12):\nWell, I think first thing is I think a theme that's carried throughout a lot of these different chapters is you have to figure out what game you're playing and what the rules are when the game keeps changing. So I like in addition to the Enneagram or coding, I also like a long time video game player and there's a great game called, everybody's familiar with StarCraft. It's an awesome game. I think it has many lessons and riddles for an aspiring entrepreneur, many parallels with running a company. I'll save that for another one.",
+      "zh": "Drew Houston (01:28:12):\n嗯，我觉得首先有一个贯穿我们聊到的很多不同阶段的主题：你必须弄清楚自己在玩什么游戏，以及当游戏不断变化时规则是什么。除了九型人格和编程之外，我还是一个长期的电子游戏玩家。有一款很棒的游戏，大家都知道《星际争霸》（StarCraft）。这是一款很牛的游戏，我觉得里面对有志创业者有很多启示和谜题，跟经营公司有很多相通之处。这个话题留到下次再聊。"
+    },
+    {
+      "en": "(01:28:54):\nBut this idea, Mindshare is a big resource. It's not actually how much money or economy or land or whatever or-",
+      "zh": "(01:28:54):\n但这个概念——心智带宽是一种重要资源。关键不在于你有多少钱、经济实力、地盘什么的，或者——"
+    },
+    {
+      "en": "Lenny Rachitsky (01:29:03):\nActions?",
+      "zh": "Lenny Rachitsky (01:29:03):\n操作数？"
+    },
+    {
+      "en": "Drew Houston (01:29:03):\nMilitary. Yeah, it's like you can only do so much or think about so much, your attention, but that's actually not the big lesson. In StarCraft and other games, there's this concept of there's a micro and macro, and I would add to that, there's also the meta game. Okay, so what's that? Micro in these games, something like StarCraft is like, all right, can you click really fast and move your people and build things really quickly? And it's like the mechanics. Every second, how many hundreds of things are you doing per minute or how many things are you doing per second? And that's like a conditioning and practice and one kind of thing.",
+      "zh": "Drew Houston (01:29:03):\n军事力量。对，就是你能做的事情是有限的，能思考的事情也是有限的，你的注意力就那么多。但这其实不是最大的启示。在《星际争霸》和其他游戏中，有一个概念叫微操（micro）和宏观运营（macro），我还要加上一个——元博弈（meta game）。好，这是什么意思？在《星际争霸》这类游戏里，微操就是：你能不能点得很快，快速移动你的单位、快速建造东西？这是操作层面的。每分钟你能做几百个操作，或者每秒能做多少个操作？这是一种条件反射式的训练和练习。"
+    },
+    {
+      "en": "(01:29:43):\nThen, there's the macro game. Well, could come back to the micro, in a product context or in a startup context, that might be things like, all right, how do I, often the stuff around product design and technology and distribution. So early founders especially are going to be totally fixated on here's how I make this great design and here's how the engineering works and here's how we get users and here's how our sales motion works, or here's how our viral loop works or things like that. And it's very in the details.",
+      "zh": "(01:29:43):\n然后是宏观运营。回到微操，在产品或创业的语境下，可能就是那些围绕产品设计、技术和分发的事情。早期创始人尤其会完全聚焦在：我怎么做出好的设计、工程怎么实现、怎么获取用户、销售流程怎么跑通、病毒传播循环怎么运转之类的。这些都是非常细节层面的东西。"
+    },
+    {
+      "en": "(01:30:12):\nAnd then, there's the macro game. In StarCraft, that might be things like, well, clicking a lot is important, but overall you're really managing your economy. So do you have more expansions and resources than the other player? Are you building up your military? Are you getting your balance of the investment in economy and military? Are you scouting? Do you know what the other person's doing? It's more strategic and conceptual. So things in the startup realm that would feel more like that are more like, all right, not just the mechanics of how does this feature work, but more like, all right, what's the business model? What's the market? Who are my competitors? How do I differentiate myself? How's this all going to evolve over time as the category goes from super high growth to more mature, things like that? And you respond, okay, we got to go from one product to multiple products, so then we have to reorganize the company that way and we blah, blah, blah.",
+      "zh": "(01:30:12):\n然后是宏观运营。在《星际争霸》里，点击速度快固然重要，但整体上你真正在管理的是你的经济。你有没有比对手更多的分矿和资源？你有没有在发展军事力量？经济和军事之间的投入比例是否合理？你有没有侦察？你知不知道对手在干什么？这更偏战略和概念层面。在创业领域，对应的就不只是某个功能怎么实现的机制问题，而是：商业模式是什么？市场是什么？竞争对手是谁？我怎么差异化？随着这个品类从高速增长走向成熟，这一切会怎么演变？然后你做出应对——好吧，我们得从一个产品扩展到多个产品，那就得按这个方向重组公司，等等等等。"
+    },
+    {
+      "en": "(01:31:11):\nAnd then I'd say there's also this, the meta game, which in gaming is a pretty specific thing. It's like some combination of the game itself gets updated so that as the creators, they make this unit stronger and this area unit is stronger, and this ground unit weaker and try to keep this big system in balance. And then, also as this community of players figures out new strategies and this big repeated game of rock paper, scissors, people figure out, okay, this one strategy is now categorically better. And it's always this adversarial thing that's always shifting. And so, playing StarCraft in 2020 is pretty different from playing StarCraft in 2015 or 2010 because everything, both the players are shifting and the game itself is shifting. And the game, it's usually not shifting a lot. So it's really more of an ecological effect.",
+      "zh": "(01:31:11):\n然后还有元博弈，在游戏领域这是一个相当具体的概念。一方面是游戏本身会更新——开发者把这个单位加强了，那个空中单位加强了，那个地面单位削弱了，试图让这个庞大的系统保持平衡。另一方面，玩家社区会摸索出新策略，在这个巨大的、反复进行的石头剪刀布博弈中，人们发现某种策略现在明显更优。这始终是一个对抗性的、不断变化的过程。所以 2020 年打《星际争霸》跟 2015 年或 2010 年打是很不一样的，因为一切都在变——玩家在变，游戏本身也在变。不过游戏本身通常变化不大，所以更多是一种生态效应。"
+    },
+    {
+      "en": "(01:32:02):\nSo I think it's super important. And then, in a startup context, what's the meta game? Well, I'd say some of it is just business cycles. So I think you'll have, as you see, there's this boom in the late teens in SaaS and in tech. There's a bit of an AI boom happening right now. It's not that different from what, or parts of it are not that different from what happened with the dotcom era in '99, 2000 or the web 2.0 era in 2007 or others. And then, you have these bust times like 2008 and 2000, 2001, et cetera. So there's a market cycle thing that often creates similar dynamics where it's like five years ago every tech company was hiring the maximal number of people that it could. And then, that created one talent dynamic. Now, it's a lot of companies are keeping high comp flat or negative, so that's just a very different thing. But even those are cyclical.",
+      "zh": "(01:32:02):\n所以我觉得这非常重要。那么放到创业的语境里，元游戏是什么？我会说，其中一部分就是商业周期。你看，2010 年代后期 SaaS 和整个科技行业有一波繁荣，现在又正在发生一波 AI 热潮。它跟 1999、2000 年的互联网泡沫时期，或者 2007 年前后的 Web 2.0 时代所发生的事情，并没有太大不同——至少某些部分是这样。然后你又会遇到 2008 年、2000 到 2001 年这样的低谷期。所以市场周期常常制造出类似的局面：五年前，每家科技公司都在拼命招人，能招多少招多少，这就形成了一种人才格局；而现在，很多公司把高薪岗位的数量维持在持平甚至负增长，这就是完全不同的状况了。但即便是这些，也是周期性的。"
+    },
+    {
+      "en": "(01:33:03):\nThen, you want to identify how is this game of business actually fundamentally permanently changing? So for example, we launched Dash, we usually do a press thing, conventional press, tech press, we got almost no coverage for it. And yet all the stuff we did on social or going direct was way, way, way more impactful. And it's not just Dropbox or in tech, but it's also presidential election. All the candidates are on podcasts. Yes, they're on CNN too, but not really. So that's just a new thing. How do you manage the brand of your company or launch products, things like that. The nature of marketing is changing. And that changed when, in 2007 too, instead of hiring PR firms and buying AdWords and stuff, we were creating these viral videos and we were using math from epidemiology to create these viral loops. In a lot of ways, Dropbox took that, transplanted that consumer internet playbook into business software.",
+      "zh": "(01:33:03):\n接下来，你要去识别：商业这场游戏，有哪些根本性的、永久性的变化正在发生？举个例子，我们发布 Dash 的时候，按惯例做了一轮传统媒体、科技媒体的公关，结果几乎没拿到什么报道。反倒是我们在社交媒体上做的、以及直接触达用户的那些动作，影响力要大得多得多。而且这不只发生在 Dropbox 或科技圈，总统大选也一样——所有候选人都在上播客。是的，他们也上 CNN，但那已经不是重点了。这就是一个新变化：你该怎么经营公司品牌、怎么发布产品，诸如此类。营销的本质正在改变。2007 年那会儿也发生过一次这样的变化：我们没有去雇公关公司、买 AdWords 之类的，而是自己制作病毒式传播的视频，用流行病学里的数学模型来设计病毒传播循环。在很多方面，Dropbox 就是把消费互联网的这套打法移植到了商业软件上。"
+    },
+    {
+      "en": "(01:34:10):\nBut the thing is you need to understand what game you're playing and you need to get good at the micro. It's not that the meta is more important than the micro, it's like you need to do all three at the same time. And so, that's really the hard part. And then, when things are shifting. And the way you know what game you're playing is to be systematic about training yourself and probably the single most useful, or at least important to me piece of advice I could give is you have to figure out how to keep your personal growth curve ahead of the company's growth curve. The single most important impactful thing for me has been reading because talk about this micro, macro, meta games or abstractions, this is the kind of stuff you can learn from history.",
+      "zh": "(01:34:10):\n但关键在于，你得搞清楚自己在玩的是哪一场游戏，同时还得把微观层面的功夫练好。不是说元游戏比微观操作更重要，而是这三层你必须同时兼顾。这才是真正难的地方，尤其是在一切都在变动的时候。而判断自己在玩哪场游戏的方法，就是系统化地训练自己。我能给出的最有用、或者说至少对我个人最重要的一条建议是：你必须想办法让自己的个人成长曲线跑在公司成长曲线前面。对我来说影响最大的一件事就是阅读——因为说到微观、宏观、元游戏这些层次，或者各种抽象概念，这类东西恰恰是你可以从历史中学到的。"
+    },
+    {
+      "en": "(01:34:55):\nLearning what happened in Netscape ended up being pretty important to what happened at Dropbox in 2014. Learning what happened to Procter & Gamble and selling makeup ended up actually being pretty relevant. So I think having a broad information diet is really important. And I've collated a list of books that were really impactful to me. You can find a way to share that. All right, I'd be happy to share that.",
+      "zh": "(01:34:55):\n了解网景（Netscape）当年发生了什么，后来对 2014 年 Dropbox 的处境变得相当重要。了解宝洁卖化妆品的故事，结果也非常有参考价值。所以我认为，保持广泛的信息摄取真的很重要。我整理过一份对我影响很大的书单，可以想办法分享出来。好的，我很乐意分享。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:35:18):\nAbsolutely.",
+      "zh": "Lenny Rachitsky (01:35:18):\n太好了。"
+    },
+    {
+      "en": "Drew Houston (01:35:20):\nBut in a lot of ways, as a CEO, you have to be right about a lot of things, especially and including things you haven't done before. And I think from that perspective at least, I'd say there's things that are challenging for your head and things that are challenging for your heart. The head challenge is one that's more like, all right, how do I cultivate wisdom really quickly? And so, in addition to a lot of technical books about here's how you do marketing or product or management or things like that. So it could be around higher level, almost philosophical when it's things like Buffett or Munger or Bezos would be more on that end of the spectrum. But it's not just reading. I think having a community of people that you can learn from is really important. And I've also found it's interesting, you learn having stable of people that are at the same stage as you, couple people, a couple stages ahead, 2 years ahead, 5 years ahead, 20 years ahead.",
+      "zh": "Drew Houston (01:35:20):\n但在很多方面，作为 CEO，你必须在很多事情上判断正确，尤其是那些你从没做过的事。至少从这个角度看，我会说有些挑战是考验头脑的，有些是考验内心的。头脑上的挑战更像是：好吧，我要怎样才能飞快地积累智慧？所以除了大量讲怎么做营销、做产品、做管理的技术类书籍之外，还可以往更高层次、近乎哲学的方向走，比如巴菲特、芒格、贝索斯，就更偏这一端。但不只是阅读。我觉得拥有一个可以向其学习的社群同样非常重要。我还发现一件有意思的事：你要有一批人，有的和你处在同一阶段，有的领先你一两个阶段——领先两年、五年、二十年。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:36:23):\nAnd this is founders, other CEOs?",
+      "zh": "Lenny Rachitsky (01:36:23):\n这些人指的是创始人、其他 CEO 吗？"
+    },
+    {
+      "en": "Drew Houston (01:36:25):\nOther founders, founders and CEOs, exactly, because you'll learn different things from them. So first of all, when you're in the early innings, you'll actually get more useful advice often from your peers because they're going through the same thing. So it's like, how do I raise a seed round? You're going to get a lot more out of someone who did that a year ago or is doing that now. Then if I asked the doc, \"How do you raise a seed round?\" He'd be like, \"I don't remember. Just build a good company.\"",
+      "zh": "Drew Houston (01:36:25):\n其他创始人，创始人和 CEO，没错，因为你能从他们身上学到不同的东西。首先，当你还处在早期阶段时，往往从同龄同阶段的同伴那里得到的建议更有用，因为他们正在经历同样的事。比如\"我该怎么融种子轮？\"——你去问一个一年前刚做过、或者正在做这件事的人，收获会大得多。要是我去问 Doc：\"种子轮怎么融？\"他大概会说：\"我不记得了。把公司做好就行。\""
+    },
+    {
+      "en": "(01:36:55):\nAnd you'll see that as you talk to people at different phases. I think again, early stage it's more about the micro, about the product and distribution, then there's this continuum. So then it's about your business model and monetization and the financials, then it's about defensibility and maintaining that advantage. And as you talk to, as I talked to my peers would be more about the product. That was the scaffold I would see over founders.",
+      "zh": "(01:36:55):\n跟不同阶段的人聊，你就会看到这一点。我还是觉得，早期更多是微观层面的事，是产品和分发；然后有一条连续的演进路径：接着是商业模式、变现和财务，再往后是防御性、以及如何守住优势。我和同阶段的同行聊，话题更多围绕产品。这就是我在创始人身上看到的那个框架。"
+    },
+    {
+      "en": "(01:37:26):\nAnd then, people that were further out, actually they still knew all the micro stuff and had feelings about it, but they're almost philosophical in nature like philosophers and just very broad intellectually and drawing lots of distinctions from lots of different things and knew a lot about a lot. And I think most of the tenured founders that I'm, most of the founder CEOs who've been at it for 10, 20 years plus, I'm at 17, almost all of them read voraciously. So I think combination of reading and community are the most important things.",
+      "zh": "(01:37:26):\n而那些走得更远的人，其实微观层面的东西他们照样门儿清，也有自己的看法，但他们的气质近乎哲学家——智识上非常广博，能从各种各样的事物中做出大量区分，对很多领域都懂得很多。我发现那些资历深的创始人，也就是干了十年、二十年以上的那批创始人 CEO（我自己是十七年），几乎全都嗜书如命。所以我认为，阅读加社群，这两者的结合是最重要的。"
+    },
+    {
+      "en": "(01:38:02):\nBut then, the last thing is being systematic about it. So in line with what does it mean to keep your personal growth curve ahead of the company's growth curve? I think one way to do that exercise is think about is always be working back from, in one year from now, what will I wish I had been learning today? Two years, five years? And often, those to-do lists are pretty different.",
+      "zh": "(01:38:02):\n最后一点是要系统化地去做。那么，\"让个人成长曲线跑在公司成长曲线前面\"具体意味着什么？我觉得一个练习方法是：始终从未来倒推——一年之后，我会希望今天的自己在学什么？两年后呢？五年后呢？你会发现，这几份待办清单往往差别很大。"
+    },
+    {
+      "en": "(01:38:23):\nSo in 2008, I would've been focused on just getting users for Dropbox, but then looking ahead to a year later, I would've been building the first business functions in the company, and then five years later, it would be thinking about how do we fight with Google and Microsoft and all these other things. And then, for my own skills, it would be like 2008 where like how do I raise a scale to venture round and what do all these terms mean and things like that. But then, how do I be a great leader, great manager, comfortable speaking publicly, things like that. And the things that are further out are often the most intimidating, but you also have the most time to learn and you often can psych yourself out in terms of like, oh, this is just new and uncomfortable. And I did say this is one of the hard challenges. You're always going to have that feeling of discomfort. And instinctively, what you're going to want to do is run away from it because you're human. It's uncomfortable to feel like to confront these things that you're not good at or might be embarrassing or threatening. And so, I think an important part of being a founder is learning to run towards that feeling not away from it. That's a big part of your learning rate is the extent to which you're pushing yourself beyond discomfort.",
+      "zh": "(01:38:23):\n比如在 2008 年，我关注的可能只是给 Dropbox 拉用户；但往前看一年，我该做的是搭建公司最初的各项业务职能；再看五年之后，就得思考我们怎么跟 Google、微软这些对手竞争，等等。而就我自己的技能而言，2008 年想的是：怎么融一轮规模化的风险投资？这些条款都是什么意思？诸如此类。但再往后，就变成：我怎么成为一个出色的领导者、出色的管理者，怎么在公开场合从容演讲，等等。越是远期的事情往往越让人望而生畏，但你留给学习的时间也最多。你常常会被自己吓退，觉得\"哦，这只是件陌生又不舒服的事\"。我确实说过，这是最难的挑战之一：那种不适感会一直存在。而出于本能，你想做的就是逃开，因为你是人——去面对那些自己不擅长、可能出丑、或者让你感到威胁的事情，是很不舒服的。所以我认为，做创始人的一个重要功课，就是学会朝那种感觉冲过去，而不是躲开。你的学习速度，很大程度上取决于你把自己推出舒适区多远。"
+    },
+    {
+      "en": "(01:39:43):\nAnd so having that list of a year from now, two years from now, five years from now, what can I start learning today? And then, recognizing these things, they're all trainable. So in five weeks you're not going to be a great guitar player or surgeon or manager, leader, but in five years you can put a pretty big dent in those problems. And people who enter college and leave college often have a lot more relevant knowledge after those four years. So just having that growth mindset.",
+      "zh": "(01:39:43):\n所以要列出那份清单：一年后、两年后、五年后，我今天可以开始学什么？然后要意识到，这些能力全都是可以训练的。五周之内，你成不了优秀的吉他手、外科医生，也成不了优秀的管理者或领导者；但五年时间，足够你在这些问题上取得相当大的突破。人们进大学、出大学，四年之后往往就多了一大堆真正有用的知识。所以，就是要保有这种成长型心态。"
+    },
+    {
+      "en": "(01:40:16):\nAnd I'd say the last piece of it that is also tricky in addition to going from a heart or mindset perspective going towards discomfort and in addition to a lot of the other stuff we talked about being like how do you have a sense of equanimity, you're not burning out and finding a sustainable pace. I think the other thing is often smart people have more trouble learning than otherwise. And there's this great article that I, it's probably my most handed out articles probably from the '70s or '80s or something called Teaching Smart People How to Learn. Because what ends up happening is the more book smart you are or the more you were identified as gifted or intelligent as a kid, the more not knowing something or being wrong, it's not just not knowing something or being wrong, it's like an assault on your identity.",
+      "zh": "(01:40:16):\n我想说，最后还有一块也挺棘手：除了从心态和心性的层面主动走向不适，除了我们聊过的其他那些——比如怎么保持内心的平静、不把自己烧干、找到一个可持续的节奏——我觉得还有一点是，聪明人往往比其他人更难学习。有一篇特别好的文章，大概是我转发给别人最多的一篇，应该是七十年代或八十年代的东西，叫《教聪明人如何学习》（Teaching Smart People How to Learn）。因为最终会发生的是：你越是那种书本上的聪明，或者小时候越是被认定为\"有天赋\"\"智商高\"，那么\"不懂某件事\"或者\"犯错\"对你来说就不只是不懂或犯错那么简单了，它更像是对你身份认同的一次攻击。"
+    },
+    {
+      "en": "(01:41:11):\nAnd so, I found that one of the best predictors of an exact continuity of this scale, it's not just what they know or what they can do, but the extent to which they can actually be aware of their failures and not blame or dismiss things because smart people have a really fast rationalization hamster. They can convince themselves that, well, here's how they were technically right even though clearly they were wrong or clearly the thing didn't work out and they let themselves off the hook. And all of this happens unconsciously as a protective mechanism.",
+      "zh": "(01:41:11):\n所以我发现，判断一个人在这条成长曲线上能走多远，最好的预测指标之一，不只是他知道什么、能做什么，而是他在多大程度上真的能意识到自己的失败，而不是去甩锅或者把事情一笔带过。因为聪明人脑子里那只合理化的仓鼠跑得飞快。他们能说服自己：你看，严格来说我其实是对的——哪怕明摆着是他们错了，或者事情明摆着没成——然后就这么放自己一马。而这一切都是在无意识中发生的，是一种自我保护机制。"
+    },
+    {
+      "en": "(01:41:47):\nSo I think finding ways to take responsibility or always have a mindset of what if I were a hundred percent responsible for this? What if it was no one else's fault? What if it's entirely in my control? And those things are never true, but that's always... Or with perfect hindsight, what would I have done differently? And just owning things ends up being more painful in the short run, but then some painful hours can save painful years. And there's a great book on that mindset stuff, the 15 Principles of Conscious Leadership, Diana Chapman and some co-authors, and she's been a coach and friend of mine. She's amazing and it has really helped me on that front. But really, how do you train your head and train your heart? There's different things you do for each, but all in service of keeping your personal growth curve ahead of the company's growth curve.",
+      "zh": "(01:41:47):\n所以我觉得，要想办法去承担责任，或者始终抱着这样一种心态：假如这件事我要负百分之百的责任呢？假如这不是任何别人的错呢？假如它完全在我的掌控之中呢？这些假设从来都不成立，但总是……或者说，如果带着事后诸葛亮的完美视角回看，我当初会怎么做才不一样？把事情揽到自己身上，短期内确实更痛苦，但几个小时的痛苦，可能省下好几年的痛苦。关于这种心态，有本很好的书，《清醒领导的 15 条原则》（The 15 Principles of Conscious Leadership），作者是 Diana Chapman 和另外几位合著者，她一直是我的教练，也是我的朋友。她非常了不起，这本书在这方面帮了我大忙。但说到底，你要怎么训练自己的头脑、训练自己的内心？两者要做的事情不一样，但都是为了同一个目标：让你个人的成长曲线，跑在公司成长曲线的前面。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:42:39):\nI love how tactically your advice is. There's this piece of advice of think what do I need to know a year from now, two years from now, five years from now, this reading list, this idea of having staggered staged founders in a community to help you along this journey, this article about how smart people learn and how to get past this block. So I love just how concrete a lot of this stuff is. So then, just zooming out and maybe final reflections on this journey, as you described this, it's basically the epitome of the hero's journey that you've been on here. Things are good, trouble appears, you enter this other land of everyone coming at you trying to squash you in every direction, battling them, and then emerging now into this new land with all the things you've learned, coming back to the original idea of what Dropbox could have been. So I think that's partly why it's so interesting is it's the epitome of-",
+      "zh": "Lenny Rachitsky (01:42:39):\n我特别喜欢你这些建议的实操性。比如那条\"想想一年后、两年后、五年后我需要懂什么\"，比如那份阅读清单，比如在一个社群里安排处在不同阶段的创始人来一路帮你，还有那篇讲聪明人如何学习、如何跨过这道坎的文章。我很喜欢你这些东西的具体程度。那么把镜头拉远一点，也许是对这段旅程的最后一些感想——照你这么讲下来，这基本上就是英雄之旅的标准范本：一切顺利，麻烦出现，你闯进另一片地界，所有人从四面八方扑上来想把你碾碎，你和他们搏斗，然后带着学到的一切走进新的天地，回到 Dropbox 最初本来可能成为的那个样子。我觉得这也是它之所以这么有意思的部分原因，它就是……的极致体现——"
+    },
+    {
+      "en": "Drew Houston (01:43:29):\nBut we still got to make it fully out of the, we're on our way up, we're clawing our way back up.",
+      "zh": "Drew Houston (01:43:29):\n但我们还没完全爬出来呢，我们正在往上走，正一点一点往上爬。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:43:37):\nThe dragon's still out there. The incumbents still exist.",
+      "zh": "Lenny Rachitsky (01:43:37):\n恶龙还在外面。那些巨头还在。"
+    },
+    {
+      "en": "Drew Houston (01:43:41):\nAnd by the way, it will always be like that. You're never done with that. It's not like you reach the A-top or you don't have to if you don't want it.",
+      "zh": "Drew Houston (01:43:41):\n顺便说一句，这事永远都会是这样。你永远不会有\"结束\"的那一天。不是说你爬到山顶就完事了——当然，如果你自己不想要，也可以不去爬。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:43:53):\nAnd it makes me think about, as you're talking, people think about product market fit and something, a lesson from this journey is just like product market fit is not a binary. You will have it now. You've got it and you have it and will last forever. It's constantly being broken by other people or if there's something you've discovered that is a big market. And maybe final reflection on the story you've shared things that might be helpful to people, just the journey you've been on that might be helpful to founders who are going through this right now or will probably go through this.",
+      "zh": "Lenny Rachitsky (01:43:53):\n听你这么说，我想到的是产品市场匹配（product market fit）。大家总把它当成某种终点，而这段旅程给出的一个教训恰恰是：PMF 不是一个非黑即白的开关。不是你现在有了、拿到了，就能一直拥有、永远持续下去。它会不断被别人打破，或者你发现的某个东西本身就是个大市场。最后一个问题，也许是对这个故事的收尾感想：你走过的这段路，有哪些可能对别人有用？对那些正在经历、或者大概率将要经历这些的创始人，有什么帮助？"
+    },
+    {
+      "en": "Drew Houston (01:44:20):\nI think it's important to remember we're all really lucky to be able to do this kind of work. And the things that I got out of... When I was 18, the things I thought I would get out of starting company would've been the things you would think. It'd be like, oh, I'll be really well-known or really rich or build these awesome things. I think there's benefits to that, but what I've grown to appreciate a lot more is over time is this thing or the experience and the journey of starting a company can really be of forge for a better character or there's transfer. A lot of what you learn here is transferable in many different domains.",
+      "zh": "Drew Houston (01:44:20):\n我觉得很重要的一点是要记住：我们能做这样的工作，其实都非常幸运。我从中得到的东西……我 18 岁的时候，以为创业能带给我的，无非就是你能想到的那些：哦，我会变得很有名，或者很有钱，或者做出很牛的东西。我觉得这些确实有好处，但随着时间推移，我越来越体会到、也越来越珍惜的是另一件事：创业这段经历、这段旅程，真的可以像一座熔炉，把你锻造成品格更好的人；而且它是可迁移的，你在这里学到的很多东西，能迁移到许多完全不同的领域。"
+    },
+    {
+      "en": "(01:45:11):\nI just had a little kid, Charlie, he's one-year-old, so I know we're both in new dad mode, but I'm like, it's made me a better husband, it'll make me a better father, made me a better person. And then, I just say, listen, there's no easy button where things are just up to the right and so don't look for one and don't feel bad if things are difficult. But ultimately, one of the biggest surprises about being able to spend time with all these interesting people and founder CEOs who've created these iconic companies is at the end of the day, they do it because they love it.",
+      "zh": "(01:45:11):\n我刚有了个小孩，Charlie，一岁了，所以我知道咱俩现在都是新手爸爸模式。我就想说，创业让我成了更好的丈夫，也会让我成为更好的父亲，让我成了更好的人。然后我只想说：听着，没有哪个\"一键轻松\"按钮，能让事情一路向右上方走，所以别去找它，也别因为事情很难就觉得自己不行。但归根结底，能和这么多有意思的人、这么多打造出标志性公司的创始人 CEO 相处，最大的意外之一是：说到底，他们做这件事，是因为他们热爱它。"
+    },
+    {
+      "en": "(01:45:56):\nAnd so, I think learning to decouple... That doesn't mean they're always having a good time at all. Most of them use metaphors like Jensen or Eli, like chewing broken glass, staring into the abyss, and yet for a lot of these people, there's at the end of the day, nothing they'd rather do. So I think finding the gun in that.",
+      "zh": "(01:45:56):\n所以我觉得，要学会把这两件事拆开看……这绝不是说他们一直都过得很开心。他们中的大多数人用的比喻，像 Jensen 或者 Eli 说的，是\"嚼碎玻璃\"\"凝视深渊\"。可对这些人里的很多位来说，说到底，世上再没有他们更想做的事了。所以我觉得，要在这当中找到那份乐趣。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:46:19):\nI'm very excited to follow the next chapter of your journey. I am really thankful that you shared these stories. I think this is going to be helpful to a lot of people. I think this is a story that people study for a long time because it's common and not talked about much. Drew, thank you so much for being here. For folks that want to maybe check out what you're building, anything you want to share, where should they go?",
+      "zh": "Lenny Rachitsky (01:46:19):\n我非常期待追踪你这段旅程的下一章。真的很感谢你分享这些故事，我觉得这会帮到很多人。我想这是一个会被人们长久研究的故事，因为它很常见，却又很少被谈起。Drew，太感谢你来上节目了。如果有人想去看看你们在做的东西，你有什么想分享的吗？他们该去哪儿？"
+    },
+    {
+      "en": "Drew Houston (01:46:40):\nI'm just Drew Houston on all the socials and then we got our new product, Dropbox Dash, dropbox.com/dash. Right now, it's for companies. We'll have a downloadable version. You could just get on your phone or your computer soon. But Lenny, this is awesome, super fun, really big fan of what you do.",
+      "zh": "Drew Houston (01:46:40):\n所有社交平台上我都是 Drew Houston。然后我们有新产品 Dropbox Dash，网址是 dropbox.com/dash。目前它面向企业，很快我们会推出可以直接下载到手机或电脑上的版本。Lenny，这次聊得太棒了，特别开心，我是你做的这些内容的忠实粉丝。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:46:59):\nAwesome. Same. Drew, thank you so much for being here.",
+      "zh": "Lenny Rachitsky (01:46:59):\n太好了，我也一样。Drew，非常感谢你来做客。"
+    },
+    {
+      "en": "Drew Houston (01:47:03):\nThanks.",
+      "zh": "Drew Houston (01:47:03):\n谢谢。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:47:04):\nBye everyone. Thank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com. See you in the next episode.",
+      "zh": "Lenny Rachitsky (01:47:04):\n各位再见。非常感谢你的收听。如果你觉得这期内容有价值，可以在 Apple Podcasts、Spotify 或你常用的播客应用上订阅本节目。也请考虑给我们打个分或留个评论，这真的能帮助其他听众找到这档播客。你可以在 lennyspodcast.com 上找到所有往期节目，或者了解更多关于本节目的信息。下期见。"
+    }
+  ]
+}

@@ -1,0 +1,746 @@
+{
+  "id": "lenny-rahul-vohra",
+  "title": "Rahul Vohra (Superhuman CEO): Product-market fit engine & game-design UX",
+  "author": "Rahul Vohra × Lenny Rachitsky",
+  "org": "Superhuman",
+  "category": "Figma & 产品设计",
+  "type": "podcast",
+  "url": "https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/rahul-vohra/transcript.md",
+  "wordCount": 15347,
+  "zhCharCount": 32476,
+  "audioFile": "/data/audio/lenny-rahul-vohra.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:28:57.790Z",
+  "summaryData": {
+    "title_zh": "Superhuman CEO Rahul Vohra：产品市场匹配引擎、游戏化设计与「单一决定性理由」",
+    "one_liner": "真正的增长不靠病毒机制，而靠值得被谈论的产品；PMF 要刻意忽略一部分用户反馈。",
+    "summary": "这是 Lenny Rachitsky 对 Superhuman 创始人兼 CEO Rahul Vohra 的深度访谈。Rahul 从把 Rapportive 卖给 LinkedIn 的经历讲起：在增长负责人 Elliot Shmukler 那里，他学到「不存在真正病毒式的产品」——Facebook 巅峰期病毒系数也只有约 0.7，通讯录导入这类功能的终身系数约 0.4，真正驱动持续增长的是无法被测量的口碑。由此他把「创造愉悦」「交付非凡品质」「构建卓越」写进公司价值观，让增长的原料内生于组织。对话的另一条主线是产品速度：当市场和用户开始抱怨 Superhuman「变慢了」，他选择重新审视交付节奏与协作方式，并把邮件从单机工具推向多人协作（Superhuman 2.0），同时补齐 Intune、移动端合规等企业级能力，拿下三大战略咨询公司之一。他还分享了从 Reid Hoffman 处学来的决策工具 SDR（单一决定性理由）：一堆弱理由不等于一个强理由。对产品、增长与设计从业者而言，这是一场关于反共识思考与极致细节的实战课。",
+    "key_points": [
+      "病毒式增长是个神话：Elliot Shmukler 指出没有产品能长期维持大于 1 的病毒系数，Facebook 鼎盛期约 0.7 且仅持续约一年，LinkedIn 通讯录导入的终身系数约 0.4 已算不错；真正的秘密是无法测量的口碑传播。",
+      "把增长写进价值观：Superhuman 的核心价值观包括「创造愉悦」「交付非凡品质」「构建卓越」——做出让人忍不住向他人讲述的产品，比设计邀请机制更根本；同时用推荐送月份激励个人用户，用真正的多人协作解决企业场景的传播动力问题。",
+      "PMF 的反直觉做法：必须一边极度专注地倾听用户、一边刻意不采纳大量早期用户的反馈，因为你要做的不是所有人都想要的东西；关键在于筛选听谁、以及在所听之中取舍什么。",
+      "从单机到多人再到企业级：邮件是最常用却仍停留在单人模式的工具，Superhuman 2.0 对标 Figma、Notion、Loom 的默认协作；企业侧则需服务 IT、职场管理等多方利益相关者，如实现 Microsoft Intune 管控附件与复制粘贴，最终打动一家三大战略咨询公司，其内部测算每人每周节省 3.3 小时。",
+      "SDR 决策法：任何重要决策都应能找出一个单独就足以支撑它的理由；若只能列出一堆弱理由，说明你还没想清楚为什么要做——每个功能都有机会成本，宁可为一个强理由而做。"
+    ],
+    "quotes": [
+      "不存在真正病毒式的产品。没有任何应用能在有意义的时间跨度里维持大于 1 的病毒系数——即便是鼎盛时期的 Facebook，也只有大约 0.7。真正的秘密是口碑：那种你无法测量、不属于任何功能机制的传播，是一个用户自发地把你的产品告诉另一个用户。",
+      "你必须刻意不去采纳许多早期用户的反馈——而这恰恰发生在你极度专注地倾听他们、努力做人们想要的东西的同时。我们要做的就是做出人们想要的东西，但它不可能属于所有人。",
+      "多个低质量的理由，很少能加总成一个高质量的理由。任何一个功能都是另一个你没做的功能；如果我要为一堆弱理由去做这件事，而本可以为一个强理由去做另一件事，我宁愿选后者。"
+    ],
+    "tags": [
+      "产品市场匹配",
+      "增长与口碑",
+      "产品设计",
+      "游戏化UX",
+      "决策方法论",
+      "Superhuman",
+      "创始人访谈"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# Superhuman's secret to success | Rahul Vohra (CEO and founder)",
+      "zh": "# Superhuman 的成功秘诀 | Rahul Vohra（CEO 兼创始人）"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 访谈逐字稿"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:00):\nLet's talk about product market fit.",
+      "zh": "Lenny Rachitsky (00:00:00):\n我们来聊聊产品市场匹配（product-market fit）。"
+    },
+    {
+      "en": "Rahul Vohra (00:00:01):\nYou have to deliberately not act on the feedback of many of your early users, and this is at the same time as listening to people intensely and building what people want. That's what we're here to do, is to make something that people want, but it can't be all people. And the question becomes, how do you listen to them? And then even of what they say, what do you pay attention to and what don't you? The trick here is-",
+      "zh": "Rahul Vohra (00:00:01):\n你必须刻意不去采纳很多早期用户的反馈——而与此同时，你又在极其认真地倾听用户、打造人们想要的东西。我们做这件事的目的就是做出人们想要的产品，但它不可能满足所有人。于是问题就变成了：你要怎么听他们说？在他们说的这些话里，哪些该重视，哪些不该？这里的诀窍是——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:26):\nYou're not doing what a lot of CEOs think they need to be doing with their time. A lot of CEOs think they need to spend time on hiring or org building and you intentionally, \"I will spend time on product and marketing design.\"",
+      "zh": "Lenny Rachitsky (00:00:26):\n你没有在做很多 CEO 认为自己该花时间做的事。很多 CEO 觉得自己的时间应该花在招聘或组织建设上，而你却刻意选择：\"我要把时间花在产品和营销设计上。\""
+    },
+    {
+      "en": "Rahul Vohra (00:00:36):\nThis is a technique that I call the switch lock. It's born out of the observation that your calendar says what you thought you were going to do, but it's really only your trail of work that describes what you actually did. How can we capture that? So I came up with the following idea. What if I just did whatever the heck I wanted?",
+      "zh": "Rahul Vohra (00:00:36):\n这是我称之为\"switch lock\"的一个方法。它源于一个观察：你的日历记录的是你以为自己打算做什么，但真正描述你实际做了什么的，只有你的工作轨迹。我们怎么才能把这个记录下来？于是我想到了下面这个主意：如果我干脆想干什么就干什么，会怎么样？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:56):\nWhat's the most pivotal moment in your career, in your life?",
+      "zh": "Lenny Rachitsky (00:00:56):\n在你的职业生涯、在你的人生中，最关键的转折时刻是什么？"
+    },
+    {
+      "en": "Rahul Vohra (00:00:58):\nI learned the real secret behind virality. There is no such thing as a truly viral product. What then is the true secret? It is-",
+      "zh": "Rahul Vohra (00:00:58):\n我学到了病毒式传播背后真正的秘密。根本不存在真正意义上病毒式传播的产品。那真正的秘密是什么？它是——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:01:12):\nToday my guest is Rahul Vohra. Rahul is the founder and CEO of Superhuman and one of the most thoughtful and insightful and articulate founders that I've met. As you'll see in our conversation, it's hard not to be captivated by Rahul's storytelling skills and also his really insightful takes on how to build great products and teams.",
+      "zh": "Lenny Rachitsky (00:01:12):\n今天的嘉宾是 Rahul Vohra。Rahul 是 Superhuman 的创始人兼 CEO，也是我见过的最有思想、最有洞察力、最善于表达的创始人之一。从我们的对话中你会看到，很难不被 Rahul 讲故事的能力所吸引，也很难不被他对如何打造优秀产品和团队的深刻见解所折服。"
+    },
+    {
+      "en": "(00:01:32):\nThis episode is for anyone who's looking to build their product taste, help their teams move faster, learn how to think better from first principles. And also learn about Superhuman's very unique approach to building their company, including why they manually onboarded every single new user for years and why they decided to stop. Why they ignored most of their customer feedback on their way to finding product market fit, and also how you can use his approach to finding product market fit for your own company. Also, the power of game design in building great products, a very contrarian take on pricing strategy, what Rahul has learned about building scaled products on top of AI and LLMs and so much more.",
+      "zh": "(00:01:32):\n这期节目适合任何想要培养产品品味、帮助团队跑得更快、学习如何更好地从第一性原理出发思考的人。你还会了解到 Superhuman 打造公司的独特方式，包括他们为什么多年来坚持手动为每一位新用户做入门引导，以及后来为什么决定停止；他们在寻找产品市场匹配的过程中为什么忽略了大部分客户反馈，以及你如何把他的这套方法用在自己的公司上。此外还有游戏设计在打造优秀产品中的力量、一个非常反共识的定价策略观点、Rahul 在 AI 和 LLM 之上构建规模化产品所学到的经验，等等等等。"
+    },
+    {
+      "en": "(00:02:07):\nA huge thank you to Ed Sims, Conrad Irwin, Bell Trenchard and Gaurav Vohra for suggesting questions and topics for this conversation. If you enjoy this podcast, don't forget to subscribe and follow it in your favorite podcasting app or YouTube. Also, if you become a yearly subscriber of my newsletter, you get a year free of Superhuman that you can start using immediately. You also get a year free of Notion, Perplexity Pro, Granola and Linear. Check it out at lennysnewsletter.com. With that, I bring you Rahul Vohra.",
+      "zh": "(00:02:07):\n非常感谢 Ed Sims、Conrad Irwin、Bell Trenchard 和 Gaurav Vohra 为这次对话推荐问题和话题。如果你喜欢这个播客，别忘了在你常用的播客应用或 YouTube 上订阅关注。另外，如果你成为我 newsletter 的年度订阅者，你可以免费获得一年的 Superhuman，立刻就能开始用。你还能免费获得一年的 Notion、Perplexity Pro、Granola 和 Linear。详情请见 lennysnewsletter.com。接下来，有请 Rahul Vohra。"
+    },
+    {
+      "en": "(00:02:38):\nThis episode is brought to you by Eppo. Eppo is a next generation A/B testing and feature management platform, built by alums of Airbnb and Snowflake, for modern growth teams. Companies like Twitch, Nero, ClickUp and DraftKings rely on Eppo to power their experiments. Experimentation is increasingly essential for driving growth and understanding the performance of new features, and Eppo helps you increase experimentation velocity while unlocking rigorous deep analysis in a way that no other commercial tool does.",
+      "zh": "(00:02:38):\n本期节目由 Eppo 赞助播出。Eppo 是新一代 A/B 测试与功能管理平台，由 Airbnb 和 Snowflake 的前员工打造，专为现代增长团队而生。Twitch、Nero、ClickUp 和 DraftKings 等公司都依靠 Eppo 来驱动实验。实验对于推动增长、理解新功能表现越来越不可或缺，而 Eppo 能帮你提升实验速度，同时以其他商业工具都做不到的方式，解锁严谨深入的分析。"
+    },
+    {
+      "en": "(00:03:08):\nWhen I was at Airbnb, one of the things that I loved most was our experimentation platform where I could set up experiments, easily, troubleshoot issues, and analyze performance all on my own. Eppo does all that and more, with advanced statistical methods that can help you shave weeks off experiment time and accessible UI for diving deeper into performance. And out-of-the-box reporting that helps you avoid annoying prolonged analytic cycles. Eppo also makes it easy for you to share experiment insights with your team, sparking new ideas for the A/B testing flywheel. EPO powers experimentation across every use case, including product, growth, machine learning, monetization, and email marketing. Check out EPO at get epo.com/lenny and 10 x your experiment velocity. That's geteppo.com/lenny.",
+      "zh": "(00:03:08):\n我在 Airbnb 的时候，最喜欢的东西之一就是我们的实验平台——我可以自己轻松地搭建实验、排查问题、分析表现。Eppo 能做到这一切，而且更多：先进的统计方法能帮你把实验周期缩短数周，易用的 UI 让你深入挖掘数据表现，开箱即用的报表帮你摆脱冗长烦人的分析周期。Eppo 还让你能轻松地把实验洞察分享给团队，为 A/B 测试飞轮激发新想法。Eppo 支持所有场景的实验，包括产品、增长、机器学习、变现和邮件营销。访问 geteppo.com/lenny 了解 Eppo，把你的实验速度提升十倍。网址是 geteppo.com/lenny。"
+    },
+    {
+      "en": "(00:03:56):\nThis episode is brought to you by the Fundrise Flagship Fund. Full disclosure, real estate investing is boring. Prediction markets are exciting. Meme coins are a thrill ride. Even the stock market can swing wildly on a headline. Hello, DeepSeek. But with real estate investing, there's no drama or adrenaline or excuses to refresh your portfolio every few minutes, just bland and boring stuff like diversification and dividends. So you won't be surprised to learn that the Fundrise Flagship Real Estate Fund is a complete snooze fest.",
+      "zh": "(00:03:56):\n本期节目由 Fundrise Flagship Fund 赞助播出。坦白说，房地产投资很无聊。预测市场很刺激。Meme 币是过山车。就连股市也可能因为一条新闻剧烈波动——你好啊，DeepSeek。但房地产投资没有戏剧性，没有肾上腺素，也没有理由每隔几分钟就刷新一次你的投资组合，只有分散配置、分红这类平淡无奇的东西。所以当你听说 Fundrise Flagship 房地产基金无聊到让人昏昏欲睡时，你大概不会感到意外。"
+    },
+    {
+      "en": "(00:04:28):\nThe fund holds $1.1 billion worth of institutional caliber real estate managed by team of pros focused on steadily growing your net worth for decades to come. See, boring. That's the point. You can start investing in minutes and with as little as $10 by visiting fundrise.com/lenny. Carefully consider the investment objectives, risks, charges, and expenses of the Fundrise Flagship Fund before investing. Find this information and more in the fund's prospectus at fundrise.com/flagship. This is a paid ad.",
+      "zh": "(00:04:28):\n这只基金持有价值 11 亿美元的机构级房地产资产，由一支专业团队管理，专注于在未来几十年里稳步增长你的净资产。看吧，很无聊。这正是重点。访问 fundrise.com/lenny，几分钟就能开始投资，最低只需 10 美元。投资前请仔细考量 Fundrise Flagship Fund 的投资目标、风险、收费和费用。这些信息及更多内容可在基金的招募说明书中查阅，网址为 fundrise.com/flagship。这是一则付费广告。"
+    },
+    {
+      "en": "(00:05:04):\nRahul, thank you so much for being here. Welcome to the podcast.",
+      "zh": "(00:05:04):\nRahul，非常感谢你来这里。欢迎来到这个播客。"
+    },
+    {
+      "en": "Rahul Vohra (00:05:07):\nHello, hello and thank you for having me Lenny.",
+      "zh": "Rahul Vohra (00:05:07):\n你好你好，谢谢你邀请我，Lenny。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:05:10):\nI have so many questions for you. We're going to have so much to talk about. I actually want to start with your time before Superhuman. When I was preparing for this chat, I actually asked you, what's the most pivotal moment in your career in your life? And you told me that other than starting Superhuman, it was selling your previous company Rapportive to LinkedIn. So let me just start there. What was that experience like? What do people not know about this phase in your life and just why was it so pivotal?",
+      "zh": "Lenny Rachitsky (00:05:10):\n我有太多问题想问你，我们要聊的东西太多了。我其实想从你创办 Superhuman 之前的经历开始。准备这次对话时，我问过你：在你的职业生涯、在你的人生中，最关键的转折时刻是什么？你告诉我，除了创办 Superhuman，就是把上一家公司 Rapportive 卖给 LinkedIn。那我们就从这里开始吧。那是怎样一段经历？关于你人生的这个阶段，有哪些是人们不知道的？它为什么如此关键？"
+    },
+    {
+      "en": "Rahul Vohra (00:05:37):\nSo for folks that don't know, Rapportive was my last company. It was the first Gmail extension to scale to millions of users. Basically on the right-hand side of Gmail, we would show you what people look like, where they work, links to their recent tweets, their LinkedIn profile and everything else that they were doing online. So if you were hiring, marketing, selling in BD, super useful. It turns out we somehow attracted most of LinkedIn's daily active users onto this one free app, and I then ultimately ended up selling that to LinkedIn. That by far, as you said, was the most pivotal thing I'd done in my career, prior to starting Superhuman.",
+      "zh": "Rahul Vohra (00:05:37):\n先给不了解的朋友介绍一下，Rapportive 是我的上一家公司。它是第一个用户规模达到数百万的 Gmail 扩展。基本上，我们会在 Gmail 右侧向你展示对方长什么样、在哪里工作、他们最近的推文链接、LinkedIn 主页，以及他们在网上做的其他一切。所以如果你在做招聘、市场营销、销售或 BD，它会非常有用。结果我们 somehow 把 LinkedIn 的大部分日活用户都吸引到了这一款免费应用上，而我最终把它卖给了 LinkedIn。正如你所说，在创办 Superhuman 之前，这无疑是我职业生涯中最关键的一件事。"
+    },
+    {
+      "en": "(00:06:22):\nNow, had I known that we'd amassed most of LinkedIn's active users onto one app, I would have sold it for far more. But the actual pivotal moment was really who I got to work with. Because I reported to LinkedIn's head of Growth, Elliot Shmukler. He was responsible for scaling LinkedIn from 25 million members to when I joined, north of 250 million members. And during my first one-on-one, I learned the real secret behind virality and big hint, it's not about viral mechanics. Overall that acquisition experience gave me the time to figure out what was next and the resources to truly swing for the fences.",
+      "zh": "(00:06:22):\n如果当时我知道我们已经把 LinkedIn 的大部分活跃用户聚到了一款应用上，我会卖出高得多的价格。但真正关键的转折，其实是我得以共事的那个人。因为我当时的汇报对象是 LinkedIn 的增长负责人 Elliot Shmukler。他负责把 LinkedIn 从 2500 万会员做到我加入时的超过 2.5 亿会员。而在我们的第一次一对一会议上，我学到了病毒式传播背后真正的秘密——先剧透一下，跟病毒传播机制无关。总的来说，那次收购的经历给了我时间去想清楚下一步做什么，也给了我资源去真正放手一搏。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:07:02):\nOkay. Well, I have to follow this thread that you put out there, what the secret is to virality. What did you learn there?",
+      "zh": "Lenny Rachitsky (00:07:02):\n好吧，你抛出的这条线索我必须追问下去：病毒式传播的秘密到底是什么？你在那里学到了什么？"
+    },
+    {
+      "en": "Rahul Vohra (00:07:08):\nWell, in my first one-on-one, I sat down with Elliot and I said, \"Hey, I'm here to learn. Please teach me everything that you know about virality.\" And he said, \"Okay. Well, hate to burst your bubble, but there is no such thing as a truly viral product.\" I said, \"What do you mean? How do you explain Facebook for that matter? How do you explain LinkedIn?\" And he said, \"What I mean is, no app has sustained a viral factor of greater than one for any real period of time.\" Even Facebook in its heyday had a viral factor of about 0.7. And he told me that lasted for perhaps a year, so one person was creating about 0.7 new users.",
+      "zh": "Rahul Vohra (00:07:08):\n在第一次一对一会议上，我和 Elliot 坐下来，我说：\"嘿，我是来学习的。请把你知道的关于病毒式传播的一切都教给我。\"他说：\"好吧，虽然不想戳破你的幻想，但根本不存在真正意义上病毒式传播的产品。\"我说：\"什么意思？那 Facebook 怎么解释？LinkedIn 又怎么解释？\"他说：\"我的意思是，没有任何一款应用能在任何一段真正的时间里，把病毒系数维持在大于 1 的水平。\"即便是鼎盛时期的 Facebook，病毒系数也只有大约 0.7。他告诉我，那个状态大概持续了一年，也就是说一个人带来大约 0.7 个新用户。"
+    },
+    {
+      "en": "(00:07:57):\nI double-clicked again and I said, \"Well Elliot, what about the address book import?\" This is one of the things that LinkedIn got famous or infamous for. You could import your address book and then it would spam slash invite everyone who happens to be members of LinkedIn in your address book, and then eventually it would just invite everyone to LinkedIn. And he said, \"That's an amazing feature, but you have to remember not everyone is going to use it all the time.\" So even that feature had a lifetime viral factor of about 0.4, and that's considered good.",
+      "zh": "(00:07:57)：\n我又追问了一句：\"那 Elliot，通讯录导入呢？\"这可是 LinkedIn 当年出名——或者说臭名昭著——的招数之一。你可以导入自己的通讯录，然后它就会给通讯录里恰好已经是 LinkedIn 会员的人狂发垃圾邮件／邀请，到最后干脆把所有人都邀请一遍。他说：\"那是个很厉害的功能，但你得记住，不是每个人都会一直用它。\"所以即便是那个功能，整个生命周期的病毒系数也只有大约 0.4，而这已经算是不错的了。"
+    },
+    {
+      "en": "(00:08:28):\n 0.4 is good for a viral feature, 0.6 is great, something like 0.7 is absolutely incredible. You're in the stratosphere up with Facebook at that time. So I said, \"Well, okay, all of these things by definition are going to Peter out. There's going to be an asymptote. None of these viral mechanics keep on compounding. Which actually makes sense, it would be a little absurd if things just kept on growing. What then is the true secret behind virality?\" And he said, \"It is word of mouth. It is the virality you can't measure that isn't a mechanic that isn't in a feature. It is when one user spontaneously tells another user about your product.\" That really colored how I think about growth and virality. Since then, it has shaped so much of what we do at Superhuman and so much of how I think about growing brands.",
+      "zh": "(00:08:28)：\n对一个病毒式功能来说，0.4 算好，0.6 算很好，0.7 左右就简直不可思议了——那时候你已经和 Facebook 一起站在平流层了。于是我说：\"好吧，那按定义这些东西最终都会衰减，会趋近一条渐近线。没有哪种病毒机制能一直复利下去。这其实也说得通，要是东西能无限增长下去，反倒有点荒谬。那病毒式传播背后真正的秘密到底是什么？\"他说：\"是口碑。是那种你无法测量的病毒式传播，它不是一种机制，也不藏在某个功能里。它是一个用户自发地把你的产品告诉另一个用户。\"这句话彻底改变了我看待增长和病毒式传播的方式。从那以后，它塑造了我们在 Superhuman 做的很多事情，也塑造了我思考品牌增长的整套方式。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:09:23):\nWow, you're such a great storyteller. I'm just listening here, just captivated, \"What is he going to say next?\" That was fascinating. I actually have a post that I'm going to link to that, that very much aligns with what you're talking about, which is titled, Virality is a Myth mostly. It's based, I forget, on this book where they do all this research on actual viruses. It turns out they're not actually spreading in this exponential way, there's one person that spreads it to a lot of people and it keeps happening.",
+      "zh": "Lenny Rachitsky (00:09:23)：\n哇，你真是太会讲故事了。我就在这儿听着，完全被吸引住了，心里想着\"他接下来要说什么？\"太有意思了。我正好有一篇文章，回头会把链接放出来，跟你说的这个非常契合，标题叫《病毒式传播基本上是个神话》（Virality is a Myth mostly）。它基于——我忘了是哪本书了——他们对真实病毒做了大量研究。结果发现，病毒其实并不是以指数方式扩散的，而是某一个人把它传给很多人，然后这样的事不断重复发生。"
+    },
+    {
+      "en": "(00:09:52):\nThat's actually apparently what the data shows. I'm curious if you found this same thing, which is, when people think of an app as going viral, it's one person with a massive platform sharing it and their audience adopts it and that's just one to many and then it just happens a couple of times and it looks like it's going viral, but it's a person to many people, not many people to many people. Thoughts on that?",
+      "zh": "(00:09:52)：\n据说数据呈现出来的就是这样。我很好奇你是不是也发现了同样的现象：当人们觉得某个应用在\"病毒式传播\"时，其实是一个拥有巨大平台的人在分享它，他的受众跟着采用了，这就是一对多；然后这样的事发生几次，看起来就像在病毒式传播，但它是一个人传给很多人，而不是很多人传给很多人。你怎么看？"
+    },
+    {
+      "en": "Rahul Vohra (00:10:14):\nYeah, we've definitely found that there are whales, to use the gaming terminology, that one person is going to be responsible for inviting 25, 50, 100 people, and they may have various motivations for doing that. In Superhuman, as an individual subscriber, if you refer somebody else and they sign up, you both get a free month, which is a great incentive if you're paying out of pocket.",
+      "zh": "Rahul Vohra (00:10:14)：\n是的，我们确实发现有\"鲸鱼用户\"——借用游戏行业的说法——一个人就能负责邀请 25 个、50 个、100 个人，而他们这么做的动机可能各不相同。在 Superhuman，如果你是个人订阅用户，你推荐别人注册成功，你们俩都能免费用一个月，对于自掏腰包的人来说，这是个很有吸引力的激励。"
+    },
+    {
+      "en": "(00:10:39):\nWe have people who send many, many hundreds of invites and there are some people who essentially have free Superhuman for life now due to how many people they've invited. But of course that incentive doesn't necessarily work inside of a company or inside of a team where ultimately it's the company paying for the product, so you have to then come up with new motivations for those people. That's where there really isn't any substitute to having a genuinely multiplayer or a genuinely collaborative product. That's one of the huge evolutions we've taken Superhuman through over the last, probably about two years.",
+      "zh": "(00:10:39)：\n我们有些用户发出了好几百封邀请，还有些人因为邀请的人太多，现在基本上等于终身免费用 Superhuman。但当然，这种激励在公司内部或团队内部未必管用，因为最终掏钱买产品的是公司，所以你得为这些人想出新的动机。这时候，真正多人协作的产品就没有任何替代品了。这也是过去大概两年里，我们让 Superhuman 经历的一次重大演进。"
+    },
+    {
+      "en": "(00:11:15):\nEarly last year we launched what we call Superhuman 2.0. The basic idea is, we saw almost every single other app of note become collaborative by default, Figma, Notion, Loom. These are all multiplayer or collaborative by default. Yet email, the one tool that we all use more than anything else, even more than things like Slack, was still firmly stuck in its single-player origins.",
+      "zh": "(00:11:15)：\n去年年初我们发布了所谓的 Superhuman 2.0。基本思路是：我们看到几乎所有其他叫得上名字的应用都默认变成了协作型产品——Figma、Notion、Loom，它们全都默认是多人协作的。可偏偏邮件，这个我们所有人用得比什么都多、甚至比 Slack 这类工具还多的工具，仍然牢牢困在它单人模式的出身里。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:11:43):\nI want to come back to something that you mentioned that I didn't come back to you that I think is really core to what you just shared, which is word of mouth being so important. People talk about all these viral features and sharing contact books and all these things. And your point is, that takes you to a place, but really what helps a consumer-ish product spread is word of mouth, people sharing with each other. Which, then the question is, how do you do that? We're going to talk about a lot of things that you did to make Superhuman something people want to share, but in the end it's just making something people want to share. That's the definition almost. Then it's like, what makes people want to share stuff? It's amazing, it's helping them, something that is remarkable.",
+      "zh": "Lenny Rachitsky (00:11:43)：\n我想回到你提过、但我当时没接话的一点，我觉得它是你刚才那段分享的核心，就是口碑有多重要。大家总在谈各种病毒式功能、共享通讯录之类的东西。而你的观点是：那些能把你带到某个位置，但真正让一个偏消费级的产品扩散开来的，是口碑，是人们互相分享。那接下来的问题就是：怎么做到？我们后面会聊很多你为了让 Superhuman 变成人们愿意分享的东西所做的事，但归根结底，就是做出人们愿意分享的东西。这几乎就是定义本身。那再往下问：什么会让人们想分享一个东西？它很棒，它帮到了他们，它是某种值得被人谈论的东西。"
+    },
+    {
+      "en": "Rahul Vohra (00:12:22):\nWell, it turns out, because you mentioned remarkableness, that is one of our core company values. If you think about what a company has to do, it has to grow. How do things grow? Well, let's take Elliot's advice at face value, and I believe it's true, it's creating something that people share. You mentioned one way of doing it, which is something that people want to share. There's actually another way, which is simply creating something remarkable, and you used that word, and that is one of the core values of Superhuman.",
+      "zh": "Rahul Vohra (00:12:22)：\n说来也巧，你提到了\"值得被人谈论\"（remarkable），这正是我们公司的核心价值观之一。你想，一家公司必须做什么？它必须增长。东西怎么增长？我们就照字面接受 Elliot 的建议吧——我也相信这是对的——就是创造人们会去分享的东西。你说了一种做法：做人们想分享的东西。其实还有另一种做法，就是干脆做出非凡的、值得被人谈论的东西。你用的正是这个词，而它就是 Superhuman 的核心价值观之一。"
+    },
+    {
+      "en": "(00:12:53):\nWe have, create delight, create something that is so joyful that really truly brings people delight. We have deliver remarkable quality, something that is so striking, so compelling and worthy of attention that people can't but help tell others about it. Then we have build the extraordinary, which is a measure of the efficacy or the innovativeness of what we want to build. That's another trick, which is literally baking these raw ingredients for growth into your company values.",
+      "zh": "(00:12:53)：\n我们有一条叫\"创造愉悦\"（create delight），做出让人如此快乐、真真切切带来愉悦的东西。还有一条叫\"交付非凡品质\"（deliver remarkable quality），做出如此惊艳、如此有说服力、如此值得关注的东西，以至于人们忍不住要告诉别人。然后是\"打造卓越\"（build the extraordinary），它衡量的是我们想做的东西有多有效、多有创新性。这就是另一个诀窍：把这些增长的原始要素，直接写进公司的价值观里。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:13:23):\nI didn't know that was one of your values. That makes so much sense. Okay, we're going to come back to that, because I think that is... There's so much to learn about how you think about product and how you think about building the company that builds the product. But I want to actually start here with how this conversation came to be.",
+      "zh": "Lenny Rachitsky (00:13:23)：\n我还不知道这是你们的价值观之一。这太说得通了。好，我们待会儿还会回到这儿，因为我觉得这……关于你怎么思考产品、怎么思考\"打造那家打造产品的公司\"，有太多可学的了。不过我想先从这次对话是怎么促成的说起。"
+    },
+    {
+      "en": "(00:13:41):\nThe CEO of Product Hunt, Rajiv, tweeted months ago, he tweeted this and we're going to show this if you're on YouTube, \"Superhuman's product velocity feels like it's kicked into another gear as of late. Does anyone else notice this?\" I saw that, I'm like, \"I completely have noticed this. It feels like there's just feature shipping left and right, AI this, AI that. It feels like it's just a new company.\" And I tagged you on the tweet. I'm like, \"Hey Rahul, what's changed?\" And you answered with a few things and it just made it clear there's a lot to learn about what you did.",
+      "zh": "(00:13:41)：\nProduct Hunt 的 CEO Rajiv 几个月前发了条推，如果你在 YouTube 上看，我们会把这条推展示出来：\"Superhuman 的产品迭代速度最近好像换了一个挡位。有人也注意到了吗？\"我看到就想：\"我完全注意到了。感觉功能左一个右一个地往外发，AI 这个、AI 那个，简直像换了家公司。\"于是我在那条推上 @ 了你，说：\"嘿 Rahul，发生了什么变化？\"你回了几点，一下子就让人明白，你做的这些事里有很多值得学的东西。"
+    },
+    {
+      "en": "(00:14:12):\nBecause a lot of companies are in this phase of just, \"Things aren't moving as fast as we want. We used to be so much faster, we used to ship all these features and now we don't.\" So I think this is a really cool real case study illustrative example that we can analyze. So let me ask you this, what did you notice that told you something needed to change at Superhuman? And then what did you change that actually had the most impact on your ability to ship and move faster?",
+      "zh": "(00:14:12)：\n因为很多公司都处在这样一个阶段：\"事情推进得没有我们希望的那么快。我们以前快得多，以前能发这么多功能，现在不行了。\"所以我觉得这是一个特别好的真实案例，一个可以拿来剖析的示例。那我问你：你注意到了什么，让你意识到 Superhuman 有些地方必须改变？然后你改了什么，对你们交付和提速的能力影响最大？"
+    },
+    {
+      "en": "Rahul Vohra (00:14:37):\nI think what we noticed was this sentiment, and we felt it first ourselves, but we also started hearing it from the market, from our users, from our customers, that we'd slowed down. And as a founder, as a CEO, that's the absolute last thing you want to hear. It's our job after all to speed things up. When I ask people what do they mean by slowing down, they didn't mean the product, of course, the product wasn't working any slower, but that the pace of delivery seemed to have slowed down.",
+      "zh": "Rahul Vohra (00:14:37)：\n我想我们注意到的就是这种情绪，我们自己先感觉到了，后来也开始从市场上、从用户和客户那里听到：我们慢下来了。作为创始人、作为 CEO，这是你最不想听到的话。毕竟我们的职责就是让事情变快。当我追问大家\"慢下来\"具体指什么时，他们指的当然不是产品本身——产品运行并没有变慢——而是交付的节奏似乎慢了下来。"
+    },
+    {
+      "en": "(00:15:09):\nI think to break this down, it's important to start by defining what we mean by a slowdown. There's the kind of slowdown that is unavoidable in certain spaces, and then there is the kind of slowdown that is quite avoidable. We actually had both. So starting with unavoidable slowdown, you can classify anything that you build in a company into one of two categories, solution deepening and market widening. Now, solution deepening means making your product better for its existing users, but not making it available to more users. Whereas market widening means making your product available to more users, but not making the product itself any better.",
+      "zh": "(00:15:09)：\n我觉得要把这件事拆清楚，首先得定义什么叫\"变慢\"。有一类 slowdown 在某些领域是不可避免的，另一类则是完全可以避免的。我们两种都有。先说不可避免的那类：你在公司里做的任何东西，都可以归入两类之一——解决方案深化（solution deepening）和市场拓宽（market widening）。解决方案深化，是指让产品对现有用户更好用，但并不把它开放给更多用户；而市场拓宽，是指让产品能被更多用户使用，但产品本身并没有变得更好。"
+    },
+    {
+      "en": "(00:15:50):\nThere are some spaces, there are some markets, there are some platforms where market widening is really fast and really easy, and there are some spaces, email is one of them where market widening is really hard and really slow. But when we started we had a great deal of focus. We only supported Gmail, we were only on the web. In those early years, we could pour every ounce of R&D energy, every engineering dollar, into solution deepening, making the product better for existing users. And of course users loved it. It's how we got to product market fit. It's how most startups do.",
+      "zh": "(00:15:50)：\n有些领域、有些市场、有些平台，拓宽市场又快又容易；也有些领域——邮件就是其中之一——拓宽市场既难又慢。但我们刚起步时非常聚焦：只支持 Gmail，只做网页版。在最初那几年里，我们可以把每一分研发精力、每一块工程预算都投入到深化解决方案上，也就是让产品对现有用户更好用。用户当然喜欢这样。我们就是这样找到产品市场契合的，大多数创业公司也是这么走过来的。"
+    },
+    {
+      "en": "(00:16:24):\nBut at a certain point, almost every company then has to start investing in widening the market. For example, the market of people who will use a new Gmail front end but without a mobile app, does exist, but it is relatively small. This is something that every new email startup is going to learn sooner or later. In order to keep on growing, you are going to have to need to add an iOS app and then a MacOS app, and then a Windows app, and then an Android app. Then you'll soon want to support Office 365. But that's not one thing, that's actually three things, because you have to support Office 365 on desktop and then on iOS and then on Android. That's all much easier said than done.",
+      "zh": "(00:16:24)：\n但到了某个节点，几乎每家公司都得开始投入资源去拓宽市场。举个例子，愿意用一个全新的 Gmail 前端、但不需要移动 App 的人群确实存在，只是规模相对很小。这是每家做邮件的创业公司迟早都会明白的道理。想要继续增长，你就得先做 iOS App，再做 macOS App，然后是 Windows App，接着是 Android App。很快你又会想支持 Office 365。但这不是一件事，而是三件事，因为你得在桌面端支持 Office 365，还得在 iOS 和 Android 上分别支持。这些说起来容易，做起来难得多。"
+    },
+    {
+      "en": "(00:17:04):\nI think we at Superhuman now know things about these APIs that literally no other company knows, and I would not wish it upon my worst enemy. So fast-forward to today, and Superhuman now works wherever you do on every combination of Gmail, Outlook, Mac, Windows, Web, iOS, Android, and this actually turns out to be a really great technology moat. Almost no other email app can claim this. It's taken many years of intense investment. I think we'll touch on this later, but it's one of the main reasons why we can sell into the enterprise, because we now know everyone can use it.",
+      "zh": "(00:17:04)：\n我觉得今天在 Superhuman，我们对这些 API 的了解，恐怕没有任何一家别的公司比得上，而这种经历我可不希望落到我最讨厌的人头上。快进到今天，Superhuman 已经能在你工作的任何地方运行，Gmail、Outlook、Mac、Windows、网页、iOS、Android 的任意组合都支持。而这实际上构成了一条非常坚固的技术护城河，几乎没有别的邮件应用敢这么说。这背后是多年高强度的投入。我想后面还会聊到这一点，但它是我们能卖进企业客户的主要原因之一——因为我们现在知道，每个人都能用它。"
+    },
+    {
+      "en": "(00:17:37):\nBut this is the hard part, when you're doing that market widening, you're not solution deepening, so your perceived product velocity may decrease. You can avoid some of these things with some smart technology decisions, but mostly you just have to grind through it, and it is worth it to get to the other side. Then there's the kind of slowdown that is avoidable. If I remember my answer to Rajiv's tweet, that was the kind I was talking about. In that case it was our management structure, or who does what.",
+      "zh": "(00:17:37)：\n但难点就在这里：当你在拓宽市场时，你就没在深化解决方案，于是外界感知到的产品迭代速度可能会下降。有些问题可以靠聪明的技术决策绕过去，但大部分时候你只能硬着头皮熬过去，而熬到另一头是值得的。接下来是可避免的那类减速。如果我没记错自己回复 Rajiv 那条推文的内容，我当时说的就是这一类。在我们这里，问题出在管理架构上，也就是谁负责什么。"
+    },
+    {
+      "en": "(00:18:07):\nWhen we hired our initial executive teams, I followed very conventional wisdom. I ended up with a set of VPs and eight, I think direct reports, maybe even nine. I thought that's what you were meant to do. That's how startups are meant to scale. But as anyone who's been there knows, eight direct reports is a lot. It's a lot of hiring, it's a lot of goal setting, it's a lot of OKRs, it's a lot of accountability conversations, and fortunately also it's a lot of firing. No CEO ever gets their executive team right on the first try. That time I had for the things that I think I can genuinely be world-class at things like product and design and technology and marketing, that all began to rapidly disappear, and as a result the organization began to slow down.",
+      "zh": "(00:18:07)：\n组建最初的高管团队时，我完全照着常规经验来。最后招了一批 VP，我记得有八个直接汇报给我的人，也许甚至是九个。我以为就该这么做，创业公司就该这么扩张。但凡是经历过的人都知道，八个直接下属实在太多了：大量的招聘、大量的目标设定、大量的 OKR、大量的问责谈话，不幸的是，还有大量的解雇。没有哪个 CEO 能一次就把高管团队搭对。结果，我留给那些我自认能做到世界顶尖水平的事情——产品、设计、技术、市场——的时间迅速消失，整个组织也随之慢了下来。"
+    },
+    {
+      "en": "(00:18:54):\nUnfortunately, I was also tracking my time very closely, I had this crazy way of tracking it. At one point I noticed I was spending six to 7% of my week on these areas, these areas where I can truly be world-class at. So I had two realizations. Number one, as CEO, once you get to a certain scale, and we were definitely at that scale, you can actually define what you want the role of a CEO to be at your company. And number two, the Superhuman opportunity deserves everyone who works at the company to spend as much time as possible in their zone of genius, so that includes me as well as everybody else. What I did is, I hired a really great president, I went from eight direct reports to two, and the amount of time that I spend on product design, technology and marketing went up from six to 7% to about 60% to 70% of my week.",
+      "zh": "(00:18:54)：\n所幸我当时也在非常细致地记录自己的时间，用的是一套挺疯狂的方法。有一次我注意到，我每周只花 6% 到 7% 的时间在这些领域上，而这些恰恰是我真能做到世界顶尖的领域。于是我有了两点认识。第一，作为 CEO，一旦公司到了某个规模——我们当时显然已经到了——你其实可以自己定义 CEO 在这家公司应该扮演什么角色。第二，Superhuman 这个机会值得公司里的每个人都尽可能多地待在自己的\"天才区\"（zone of genius）里，这既包括我，也包括其他所有人。我的做法是：招了一位非常出色的总裁，把直接下属从八个减到两个，而我花在产品设计、技术和市场上的时间，从每周的 6%–7% 涨到了大约 60%–70%。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:19:49):\nJust to mirror back a few things. One is, people may feel like you are not shipping as much as you used to because you're actually building things they don't care about, which is support for office and all these things that they don't need, but the business needs to expand, integrations with Microsoft and Android and all these things. I think that's such a good point, that it looks like nothing's happening when there's a lot of good stuff happening for other users that aren't you.",
+      "zh": "Lenny Rachitsky (00:19:49)：\n我复述几点确认一下。第一，大家可能觉得你们发版不如以前频繁了，因为你其实在做他们并不关心的东西——比如支持 Office，以及种种他们用不上、但业务扩张必须做的事：跟微软的集成、Android 等等。我觉得这个点特别好：看起来好像什么都没发生，实际上正在为另一批不是你这样的用户做大量有价值的事。"
+    },
+    {
+      "en": "(00:20:15):\nThen there's this point about people delegate. Then a leader of delegates, hires all these execs and they're like, \"This is not what I wanted. Why have I done this?\" And you think it's going to speed up, but it slows down. A couple threads here that are really interesting. One is this time tracking thing, I need to know how do you do this? The fact that you knew seven to 8% or whatever the number is, to that granularity of your time you're spending on things you wanted was that low, how do you do time tracking? Let's not go super far, but just what's your approach?",
+      "zh": "(00:20:15)：\n还有一点是关于授权的。一个领导者开始授权，招来一堆高管，然后心想：\"这不是我想要的，我干嘛要这么干？\"你以为会提速，结果反而变慢了。这里有几条线索都很有意思。一是时间记录这件事，我一定得知道你是怎么做的。你居然能精确到 7%–8%（或者具体是多少）这种颗粒度，知道自己花在真正想做的事情上的时间少得可怜——你到底怎么记录时间的？不用讲得太深，就说说你的方法。"
+    },
+    {
+      "en": "Rahul Vohra (00:20:48):\nThis is a technique that I call the Switch log. It's born out of the observation that your calendar says what you thought you were going to do, but it's really only your trail of work that describes what you actually did. So how can we capture that? And actually, how can we create a system of work that isn't tethered to a calendar, where you aren't at the behest of what some timetable says you do or you don't have to do? So I came up with the following idea, what if I just did whatever the heck I wanted? What if every single time I change task I just Slack DM'd my EA, but this also works in Slackbot, it just has to go somewhere. I Slack DM'd my EA and I said, \"TS:,\" and then a few words for the task I was doing.",
+      "zh": "Rahul Vohra (00:20:48)：\n这是我称之为\"切换日志\"（Switch log）的方法。它源于一个观察：日历记录的是你以为自己将要做什么，而只有你的工作轨迹才能说明你实际做了什么。那我们怎么把它记录下来？更进一步，我们能不能建立一套不被日历绑住的工作系统，让你不必听命于某张时间表规定你该做或不该做什么？于是我想到了这么一个主意：如果我干脆想干什么就干什么呢？如果每次切换任务，我就给我的行政助理（EA）发一条 Slack 私信呢——其实发给 Slackbot 也行，只要有个地方接收就好。我给 EA 发私信，写上\"TS:\"，后面跟几个词描述我正在做的任务。"
+    },
+    {
+      "en": "(00:21:45):\nWell, that would create certain changes. Instead of having to constantly look at the calendar and think, \"Oh, should I stop this task, start that task, I can just do what I want.\" If what I feel right now is, \"Oh boy, I really need to prepare for Lenny's podcast, I'll go ahead and do that.\" And if I get bored or distracted eight minutes in, which sometimes happens because something else just bubbles up to the top of my mind, well, there's a reason that my body is bubbling it up to the top of my mind. I also practice transcendental meditation, so I'm very keen on the idea of being aware and listening to what's bubbling up.",
+      "zh": "(00:21:45)：\n这样一来，某些东西就变了。我不必再不停盯着日历琢磨\"哎，我是不是该停下这件事、开始那件事\"，我可以做自己想做的事。如果此刻我的感觉是\"天哪，我真得为 Lenny 的播客做准备了\"，那我就去做。如果八分钟后我就腻了或者分心了——这有时确实会发生，因为别的事情浮上了心头——那么，我的身体把它顶到意识最上层，是有原因的。我也练习超觉静坐（transcendental meditation），所以我非常认同保持觉察、倾听那些浮现上来的念头。"
+    },
+    {
+      "en": "(00:22:20):\nSo it's okay for me to then go and attend to that thought as opposed to start to expend my focus points or my discipline or willpower on the thing that I thought I was meant to be doing. All I'd have to do is I'd go back to Slack, \"TS: Dealing with this other thing.\" And by the way, you should obviously turn up for your meetings. I'm not saying just blow through your meetings and not turn up for your one-on-ones. Definitely do those things. What I'm saying is, do what feels right for as long as it feels right to do. Then at the end of the week you can see where your time is going.",
+      "zh": "(00:22:20)：\n所以我完全可以转去处理那个念头，而不是把注意力点数、自律或意志力消耗在我原以为自己该做的事情上。我要做的只是回到 Slack，写一句\"TS: 处理另一件事\"。顺便说一句，会议你当然该到场。我不是说你可以随便放鸽子、连一对一都不去。那些一定要做。我说的是：做当下感觉对的事，一直做到感觉不再对为止。然后到周末，你就能看清自己的时间都去哪儿了。"
+    },
+    {
+      "en": "(00:22:55):\nI realized at one point that I was spending only in those days 5% of my time on recruiting, whereas perhaps I should be spending 20 or 30% or more of my time on recruiting. But the biggest thing was, I saw I was only spending six to 7% of my time on product, on design, on technology and marketing. These are things where I know I'm really good at them. I should either be teaching people how to do them or doing them or some combination of both. That's probably the best thing for me. It keeps me really happy, very joyful, it keeps me sharp, but it's also scaling the organization. So that's how we had that kind of an insight. Once you have this Slack Log, you can then graph it and chart it and see where your time is actually going.",
+      "zh": "(00:22:55)：\n有一次我意识到，那阵子我只花了 5% 的时间在招聘上，而也许我本该花 20%、30% 甚至更多。但最关键的是，我发现自己只花了 6%–7% 的时间在产品、设计、技术和市场上。这些是我确知自己非常擅长的事。我要么教别人怎么做，要么自己上手做，或者两者结合。这大概是对我最好的安排：它让我很快乐、很有愉悦感，让我保持敏锐，同时也在推动组织规模化。我们就是这样得到那个洞察的。有了这份 Slack 日志，你就可以把它画成图表，看清自己的时间究竟流向了哪里。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:23:37):\nHow cool. Clearly this is an app opportunity or an agent opportunity where you're just telling this thing every time. It's essentially tracking context, which we're always hearing, try not to avoid context which switches.",
+      "zh": "Lenny Rachitsky (00:23:37)：\n太酷了。这显然是个 App 的机会，或者说 Agent 的机会——你只要每次切换时告诉它一声就行。它本质上是在追踪上下文，而我们总是听到一句话：尽量避免上下文切换。"
+    },
+    {
+      "en": "Rahul Vohra (00:23:50):\nI think context switches are fine. There's definitely this idea that, for every interruption you have, the brain does take roughly 21 minutes on average to recover, to get back to the efficacy before that you were disturbed. It's a big deal, of course, I'm building productivity software, we designed Superhuman to minimize the amount of distraction and disruption that's possible within the app. But if you are working on something and at the back of your mind something bubbles up, you have to attend to it in one way or the other. Sometimes I just write it down, actually, I don't have my notebook with me, but it's really big. I have a gigantic, whatever twice the size of A4 is, I guess A3 sketchbook and I always have a 4H pencil, so whenever one of those thoughts comes up, I just scribble it down. Or I actually stop what I'm doing and I attend to that task, because there's a reason it's bubbling up right now.",
+      "zh": "Rahul Vohra (00:23:50):\n我觉得上下文切换本身没什么问题。确实有这么一个说法：每被打断一次，大脑平均需要大约 21 分钟才能恢复，回到被打扰之前的效率水平。这当然是件大事——我做的就是生产力软件，我们把 Superhuman 设计成尽可能减少应用内的干扰和打断。但如果你正在做一件事，脑子里忽然冒出另一件事，你总得用某种方式去处理它。有时候我就把它写下来。其实我现在没带笔记本，但它真的很大——我有一本巨大的、大概是 A4 两倍大的本子，我想应该是 A3 的速写本，而且我总是备着一支 4H 铅笔，所以只要这类念头一冒出来，我就随手记下来。或者我干脆停下手头的事，去处理那件任务，因为它此刻冒出来是有原因的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:24:44):\nI love that you know exactly the type of paper and pencil, 4H pencil, A3 paper, [inaudible 00:24:51]. Okay, this is going to be a theme. You mentioned meditation, you said you do TM, so you do 20 minutes in the morning, 20 minutes... Do you do it that style or you do a longer session?",
+      "zh": "Lenny Rachitsky (00:24:44):\n我很喜欢你对纸和笔的型号都一清二楚，4H 铅笔、A3 纸，[听不清 00:24:51]。好吧，这会成为一个主题。你提到了冥想，你说你练的是 TM（超觉静坐），所以是早上 20 分钟、再 20 分钟……你是按这个方式来，还是做一次更长的？"
+    },
+    {
+      "en": "Rahul Vohra (00:25:01):\nI do about half an hour in the morning, including rest time. The physical rest component of it is very important to me. So it's 20 minutes of the actual meditation, then 10 minutes of rest. I do that in the morning as well as in the afternoon at around 3:00 PM",
+      "zh": "Rahul Vohra (00:25:01):\n我早上大概做半小时，包含休息时间。其中身体休息的那部分对我非常重要。所以是 20 分钟真正的冥想，再加 10 分钟休息。我早上做一次，下午三点左右再做一次。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:25:13):\nAnd you just carve that out in your calendar. Everyone knows Rahul at three o'clock, he's going to be out.",
+      "zh": "Lenny Rachitsky (00:25:13):\n你就直接在日历上把这段时间划出来。所有人都知道，Rahul 三点钟是不在的。"
+    },
+    {
+      "en": "Rahul Vohra (00:25:17):\nAbsolutely. My EA knows, they're the one who's organizing the calendar and making sure things happen when they need to happen. They also know that nothing can override this TM block. Without it I genuinely start to fall apart. But with it, I'm able to access some very deep competencies that I didn't have before. I've been doing this now for about four or five years, and initially I simply felt happier, occasionally even more euphoric coming out of a really great meditation session. But over time I found that my ability to focus was increasing. I could hold attention on something for much longer, but I also was able to become much more creative and much more expressive.",
+      "zh": "Rahul Vohra (00:25:17):\n完全正确。我的行政助理知道，日历是他安排的，负责让该发生的事在该发生的时候发生。他也知道，没有任何事情可以占用这段 TM 时间。少了它，我真的会开始垮掉。而有了它，我能调动一些以前并不具备的、很深层的能力。我到现在已经练了四五年，最初我只是感觉更快乐，偶尔从一次特别好的冥想中出来时甚至有种欣快感。但随着时间推移，我发现自己的专注力在提升。我能把注意力在一件事上保持更久，同时也变得更有创造力、更善于表达。"
+    },
+    {
+      "en": "(00:26:02):\nThese are well-known side effects, as it were, or intended effects for some people of TM. And interestingly about TM, if you compare it to other forms of meditation, they don't have quite the same impact across quite as many executive functions. So there's something particularly interesting that's going on with transcendental meditation as opposed to other forms that folks are still trying to unravel and figure out.",
+      "zh": "(00:26:02):\n这些可以说是 TM 众所周知的副作用，或者说对某些人而言正是他们想要的效果。有意思的是，如果把 TM 和其他形式的冥想相比，其他形式并没有在如此多的执行功能上产生同样程度的影响。所以超觉静坐相比其他形式，确实有某种特别值得关注的机制在起作用，人们至今还在试图解开、弄清楚它。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:26:26):\nIf folks want to, if they're inspired and they want to check out this form of meditation, any advice on where they could go learn?",
+      "zh": "Lenny Rachitsky (00:26:26):\n如果大家听了受启发，想去试试这种冥想方式，你有什么建议，去哪儿学？"
+    },
+    {
+      "en": "Rahul Vohra (00:26:32):\nAbsolutely, a lot. But in summary, have a coach teach you. I had many false starts myself with meditation, trying the various apps, learning from books. None of it really worked for me. What worked was having one-on-one teaching from someone themselves who had been taught one-on-one the Yogic or the Raja tradition of teaching. This person in particular had also been a venture-backed founder multiple times over, so they're very well aware of the kinds of stresses that I tend to be under. And all of his clients are mostly in technology as well. If you're in the Bay Area, this person's name is Laurent Valasek. They run an institution called the Peak Leadership Institute. And this is all about how we can live a more integrated and whole life. Integrating wellness practices like meditation, but for the purpose of unlocking peak performance in life and in business.",
+      "zh": "Rahul Vohra (00:26:32):\n当然，能说的很多。但总结起来就是：找一位教练来教你。我自己冥想有过很多次失败的开头，试过各种 App，也从书里学，没有一样真正对我有用。真正有效的是接受一对一的教学，而教你的人本身也是通过一对一的方式，传承瑜伽传统或 Raja（王瑜伽）传统的教学法。这位老师本人还多次做过拿风险投资的创业者，所以他非常清楚我通常承受的是哪一类压力。而且他的客户几乎也都在科技行业。如果你在湾区，这个人叫 Laurent Valasek，他经营一家机构，叫 Peak Leadership Institute。这一切的核心是：我们如何活出更整合、更完整的人生——把冥想这类身心健康实践融入进来，但目的是在人生和事业中释放巅峰表现。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:27:31):\nThank you for sharing that. That is very actionable. We're going to link to that in the show notes.",
+      "zh": "Lenny Rachitsky (00:27:31):\n谢谢你分享这些，非常有可操作性。我们会在节目笔记里放上链接。"
+    },
+    {
+      "en": "(00:27:35):\nOkay. I'm going to try to bring us back on course. The other thing you mentioned that I think is really interesting is hiring a president. A lot of founders and leaders might be hearing this and be like, \"Going from eight reports and doing all these things I don't want to, spending most of my time on the product and design and marketing, amazing.\" What did this president take off your plate and what is their responsibility and that allowed you to do the stuff you wanted to do?",
+      "zh": "(00:27:35):\n好，我试着把我们拉回主线。你提到的另一件我觉得特别有意思的事，是招了一位总裁。很多创始人和领导者听到这儿可能会想：\"从八个直接下属、还要干一堆我不想干的事，变成把大部分时间花在产品、设计和市场营销上，太棒了。\"这位总裁具体帮你卸掉了哪些事？他的职责是什么，又是怎么让你能做自己想做的事的？"
+    },
+    {
+      "en": "Rahul Vohra (00:27:58):\nThe biggest thing was taking off the operations and the management of the executive team and the rest of the company. Think of the president role in Superhuman as an operationally extremely challenging and a very growthful role. It is perfect for someone who wants to go on to be a CEO in their next role. Instead of hiring and firing that team, instead of managing and setting their goals, instead of the accountability conversations, someone else who's now doing that.",
+      "zh": "Rahul Vohra (00:27:58):\n最大的一块，是把运营、以及高管团队和公司其余部分的管理接了过去。可以把 Superhuman 的总裁这个角色理解为一个运营上极具挑战、同时成长空间极大的职位。它非常适合那种下一站想做 CEO 的人。招聘和解雇这支团队、管理他们并设定目标、那些问责谈话，不再是我去做，而是由另一个人来做。"
+    },
+    {
+      "en": "(00:28:35):\nIn addition, because that's not the only job, in addition, they're also a very strong thought partner when it comes to corporate strategy. When it comes to, where do we take act one, our email product? How far do we go down the multiplayer path? How aggressively should we lean into AI? What's a reasonable gross margin in a world with AI? Are we from a financial perspective okay dipping now and then coming back later? When should we start building our second product? How do we think about our R&D strategy? Should we keep on hiring in the Bay Area, or as we've done for many of our recent hires, should we continue hiring in Latin America? Should we consider other time zones as well? And so on and so on and so on. I'm just randomly coming up with questions, but the list is truly endless.",
+      "zh": "(00:28:35):\n另外——因为这不是他唯一的工作——在公司战略上，他还是一个非常强的思考伙伴。比如：我们的第一幕，也就是邮件产品，要往哪儿走？多人协作这条路要走多深？我们该多激进地押注 AI？在有 AI 的世界里，多少毛利率算合理？从财务角度看，我们现在先下探、之后再回升，这样可以吗？我们什么时候该开始做第二款产品？研发战略该怎么想？我们是继续在湾区招人，还是像最近很多新员工那样，继续在拉美招人？要不要也考虑其他时区？等等等等。我只是随口列举一些问题，但这个清单真的是无穷无尽的。"
+    },
+    {
+      "en": "(00:29:27):\nAnother way to think about it is, it's almost like a grown-up co-founder. The two people I co-founded the company with, Comrade and Vivek, they've long since gone from Superhuman. We're now a 10-year-old organization and I'm one those rare founders that is persisting and thriving actually 10 years in. That said, the journey never gets easier, it gets different and you still need that co-founding energy around you. I have a handful of people in the organization who are in their roles providing that kind of energy, that kind of input, and who thrive off doing so. Then the president role is definitely one of them.",
+      "zh": "(00:29:27):\n另一种理解方式是：他几乎就像一个成熟版的联合创始人。当年和我一起创办公司的两个人，Comrade 和 Vivek，早就离开 Superhuman 了。我们现在是一家十年的公司，而我属于那种少见的、十年之后还在坚持、而且还活得不错的创始人。话虽如此，这段旅程从来不会变得更轻松，只是变得不一样，你身边依然需要那种联合创始人的能量。组织里有那么几个人，在各自的岗位上提供这种能量、这种输入，而且他们本身就从中获得成就感。总裁这个角色绝对是其中之一。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:30:07):\nIncredibly interesting. There's so much there. One, just a couple of things I'll share and then I want to move on to a different topic. One is just, it's cool the solution to helping you move faster and do the work you want to do is org design. That feels like a really doable thing. If you're finding you're not spending time on things you want to spend time on and things aren't moving as fast as you want, it's essentially you can find people to take on things that you don't want and shift the way that the org is structured and that could solve a lot of problems. That's what it did for you. Then I think it's also really interesting, there's this lesson here of as a founder, if you're just feeling depleted or just don't have the partner you want, you could bring someone on that could be that person.",
+      "zh": "Lenny Rachitsky (00:30:07):\n太有意思了，里面信息量很大。我先分享两点，然后想换个话题。第一点是，帮你跑得更快、去做你想做的工作，解决方案居然是组织设计，这挺酷的。这感觉是一件很可行的事。如果你发现自己没在做想做的事，事情推进也没你想要的那么快，本质上你可以找人接手你不想做的部分，调整组织结构，这就能解决很多问题。你的情况正是如此。第二点我觉得也很有意思，这里有个启示：作为创始人，如果你感到被耗干了，或者身边没有你想要的那种搭档，你可以引入一个人来充当那个角色。"
+    },
+    {
+      "en": "Rahul Vohra (00:30:50):\nAbsolutely.",
+      "zh": "Rahul Vohra (00:30:50):\n完全同意。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:30:52):\nOkay. There's so much there. That was much more of a rich area than I even expected. I want to zoom out a little bit, and there's a couple themes that came up again and again when I talked to folks that you've worked with, investors in Superhuman. The two themes are contrarian thinking, in terms of building the company, and strong attention to detail. Let's spend a little time on attention to detail. Like I said, this is one of the things that came up again and again when I was asking people about you. So I have this quote from Ed Sims, and maybe your first investor. Were they your first investor?",
+      "zh": "Lenny Rachitsky (00:30:52):\n好，这里面内容真多，比我预期的还要丰富。我想稍微拉远一点看。我和那些跟你共事过的人、以及 Superhuman 的投资人聊的时候，有两个主题反复出现：一是反共识的思考方式，体现在公司建设上；二是对细节的极强关注。我们先花点时间聊聊对细节的关注。就像我说的，这是我问别人对你的看法时反复出现的一点。我这里有一句 Ed Sims 的话，他也许是你的第一位投资人？他是你的第一位投资人吗？"
+    },
+    {
+      "en": "Rahul Vohra (00:31:27):\nYeah, that there's a bunch of people on Twitter who are going to fight for that. But to set the record straight, Ed Sim did actually write the first three checks into Superhuman.",
+      "zh": "Rahul Vohra (00:31:27):\n是啊，Twitter 上有一堆人会争这个名头。但把事实说清楚：Ed Sim 确实开出了投给 Superhuman 的头三张支票。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:31:35):\nFirst three checks? At subsequent rounds.",
+      "zh": "Lenny Rachitsky (00:31:35):\n头三张支票？是在后续几轮里吗？"
+    },
+    {
+      "en": "Rahul Vohra (00:31:38):\nWell, yeah. Quick sidebar on that, he runs Boldstart Ventures alongside his partner Elliot Durbin. They have a particular interest in backing second-time founders, but they'll also back first-time founders, and they love application and infrastructure areas like Superhuman, so we were like the perfect investment. He also wrote a check from his previous fund into a Rapportive, and I think I'd made him five X that money. Nothing to write home about, but definitely, \"I'm going to back this guy again.\" So I went to him and I said, \"Hey listen, this is going to sound crazy. I want to take on Gmail.\" He said, \"Do you have a deck?\" I was like, \"Yeah, here it is one slide, here it is.\" And there was a screenshot of Gmail with most of it scribbled out, \"I want to build that and it's going to be amazing.\"",
+      "zh": "Rahul Vohra (00:31:38):\n嗯，是的。这里插一句题外话：他和合伙人 Elliot Durbin 一起经营 Boldstart Ventures。他们特别偏好投第二次创业的人，但也会投第一次创业的人，而且很喜欢 Superhuman 这类应用层和基础设施层的公司——所以我们简直是完美的投资标的。他之前还用上一支基金给 Rapportive 开过一张支票，我大概帮他赚了五倍。不算什么值得大书特书的回报，但足以让他觉得\"这个人我还要再投一次\"。于是我去找他，说：\"听着，这话听起来可能有点疯。我想挑战 Gmail。\"他说：\"你有 deck 吗？\"我说：\"有，就一页，给你。\"那页上是 Gmail 的截图，大部分内容都被涂掉了，\"我想做的就是这个，它会非常惊艳。\""
+    },
+    {
+      "en": "(00:32:25):\nSo he said, \"Cool, we're in. Can I wire you the money?\" And I said, \"No, I don't even have a bank account yet.\" I come back two days later with a bank account and he's like, \"Cool, I want to wire you 750 K.\" And I said, \"I don't even know what I'm going to do with that money. I'm not paying myself, I won't for a while. We don't have any employees. I can't think of anything I want to spend it on. Tell you what, I'll just take 250 K.\" And he was like, \"What?\" I'm like, \"Yeah, I'll just take 250 K.\" We start having the conversation around venture economics. I'm like, \"Yeah, it's fine, we'll figure it out.\" Then a few months back I took another 250 K and a few months back I took another 250 K as I began inventing ways and finding channels to deploy capital properly.",
+      "zh": "(00:32:25):\n他说：\"行，我们投了。我现在就把钱汇给你？\"我说：\"别，我连银行账户都还没开。\"两天后我带着银行账户回来，他说：\"好，我要给你汇 75 万美元。\"我说：\"我都不知道拿这笔钱干什么。我不给自己发工资，短期内也不会发。我们没有员工。我想不出有什么要花钱的地方。这样吧，我先只要 25 万。\"他说：\"什么？\"我说：\"对，先给我 25 万就行。\"接着我们开始聊风险投资的经济逻辑。我说：\"没事，我们会想清楚的。\"后来过了几个月我又拿了 25 万，再过几个月又拿了 25 万——因为我逐渐摸索出了办法，找到了能把资金真正用出去的渠道。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:33:11):\nI love this story. I love all these stories you're sharing I've never heard before. And by the way, it is awesome. We're talking about him coming on the podcast, maybe breaking our VC rule. So specifically the story he shared with me that is maybe an example of you and your attention to detail is, he said that you created your own font because existing fonts weren't good enough. Is that true?",
+      "zh": "Lenny Rachitsky (00:33:11):\n我太喜欢这个故事了。你分享的这些故事我都从没听过，都很精彩。顺便说一句，这真的很棒。我们正在讨论请他来上播客，也许要破一破我们不请 VC 的规矩。他跟我讲过一个故事，特别能体现你对细节的执着：他说你自己造了一套字体，因为现有字体都不够好。这是真的吗？"
+    },
+    {
+      "en": "Rahul Vohra (00:33:31):\nKind of. Okay. The font that we use today is a modified version of Adelle Sans. The story there is, I looked at all of the major font families, and honestly none of them was what I would call truly excellent. That may sound like an odd thing to say. So let's, if you will permit me to talk about typography and email-",
+      "zh": "Rahul Vohra (00:33:31):\n算是吧。是这样：我们今天用的字体是 Adelle Sans 的改版。当时的情况是，我把所有主流字体家族都看了一遍，说实话，没有一款称得上真正出色。这话听起来可能有点奇怪。所以，如果你允许我聊聊字体排印和邮件——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:33:55):\nPlease.",
+      "zh": "Lenny Rachitsky (00:33:55):\n请讲。"
+    },
+    {
+      "en": "Rahul Vohra (00:33:56):\nThe first thing we did was, we took our UI and we laid it out in about 15 different styles using examples of the major font families. We actually printed these out and we left them on a desk in the middle of our office. Sometimes with design, you want to tune in to your immediate most visceral response, but sometimes you want to truly let a design marinate. And this was the latter. So we let these designs marinate, we let these font choices percolate. Like I said, none of them was truly excellent.",
+      "zh": "Rahul Vohra (00:33:56):\n我们做的第一件事，是把 UI 用主流字体家族各排了一版，一共大约 15 种样式。我们把这些真的打印出来，摊在办公室中间的一张桌子上。做设计有时候要捕捉自己最直接、最本能的反应，但有时候你得让一个设计慢慢\"腌\"入味。这次属于后者。我们就让这些设计慢慢沉淀，让这些字体选择慢慢发酵。就像我说的，没有一款是真正出色的。"
+    },
+    {
+      "en": "(00:34:31):\nNumber one, I was looking for a font that was in and of itself gorgeous. Number two, I was looking for a font that could also convey a message of any kind, without overpowering the sentiment of that message. For example, does the font work when this is inviting you to a party? Many fonts, including almost all serif fonts, are actually too somber or too sober for that. Or to pick another extreme, does the font work if it is informing you of somebody's passing, many fonts are just too jaunty for that. You wouldn't want that kind of message in Comic Sans, for example. And number three, I was optimizing for a font that made reading speed and comprehension really fast. And number four, I was looking for a font that made email addresses themselves look great. So I discarded all the 15 because they weren't good enough, and after searching high and low, I came across a font called Adelle Sans, which is designed by a foundry called Type Together, type-together.com. They have a whole bunch of lovely fonts, go check them out.",
+      "zh": "(00:34:31):\n第一，我要找的是一款本身就美得惊人的字体。第二，我要找的字体还得能承载任何类型的内容，而不压过内容本身的情绪。举个例子：当它用来邀请你去参加派对时，这款字体合适吗？很多字体，包括几乎所有衬线字体，其实都太肃穆、太一本正经了。再换个极端：当它用来告知你某人去世的消息时，这款字体合适吗？很多字体又太活泼跳脱了。比如你不会希望这种消息用 Comic Sans 来呈现。第三，我要优化的是阅读速度和理解速度，越快越好。第四，我要找的字体还得让邮箱地址本身看起来漂亮。所以那 15 款我全否掉了，因为都不够好。四处搜寻之后，我找到了一款叫 Adelle Sans 的字体，出自一家叫 Type Together 的字体设计公司，type-together.com。他们有一大堆很好看的字体，推荐你去看看。"
+    },
+    {
+      "en": "(00:35:36):\nAnd if you go through my list, number one, Adelle Sans is gorgeous. I think each character is a work of art. It's beautifully formed. Number two, Adelle Sans is, I would say upbeat, it's optimistic, yet it's serious enough to convey any kind of message. It has just the right amount of personality, yet not too much personality. Number three, Adelle Sans is also unusually narrow, and that actually fits email particularly well. One of my pet peeves with Gmail, which by default uses Ariel, is that the lines are as wide as your window. So if you're in a wide screen, then the lines get really arbitrarily long. The problem with really wide and really long lines, is that they decrease reading speed. Because by the time you've reached the end of one line, your eyes have lost track of the start of the next line. And Ariel itself has fairly wide characters, which further exacerbates that.",
+      "zh": "(00:35:36):\n按我那份清单一条条对：第一，Adelle Sans 很美。我觉得每一个字符都是一件艺术品，造型极其漂亮。第二，Adelle Sans 我会说它是明快的、乐观的，同时又足够严肃，能承载任何类型的内容。它的个性恰到好处，又不至于个性过头。第三，Adelle Sans 的字宽异常窄，这一点对邮件特别合适。我对 Gmail 有个很在意的毛病：它默认用 Arial，行宽会跟着窗口宽度走。所以你要是用宽屏，每一行就会长得没边。行太长太宽的问题在于会降低阅读速度——因为当你读完一行到末尾时，眼睛已经找不到下一行的起点了。而 Arial 本身的字符还偏宽，这就更雪上加霜。"
+    },
+    {
+      "en": "(00:36:30):\nSo at Superhuman we, if you've used the product, you know this, we fix the line length or the typographical measure to the optimal length for reading speed, which depending on the font is around 90 to 120 characters. And Adelle Sans is quite narrow, so it actually lets us do this on quite small windows with fairly dense line. So we get a lot of information on fairly small windows without getting a very long typographical measure, optimizing for reading speed and for comprehension. Then number four, finally Adelle Sans has very unusual treatment of the at symbol in an email address. It actually puts the base of the A in the at on the same baseline as the rest of the text.",
+      "zh": "(00:36:30):\n所以在 Superhuman，如果你用过我们的产品就知道，我们把行长（也就是排印学上的\"版心宽度\"）固定在阅读速度最优的长度上，具体取决于字体，大约是 90 到 120 个字符。Adelle Sans 相当窄，所以即便窗口很小，我们也能排出信息密度相当高的行。这样一来，在很小的窗口里就能承载大量信息，同时不会让行变得过长，从而优化阅读速度和理解效率。第四点，最后，Adelle Sans 对邮箱地址里的 @ 符号有一种非常特别的处理方式：它把 @ 里那个 a 的底部，放在和其余文字相同的基线上。"
+    },
+    {
+      "en": "(00:37:15):\nSo for example, if your name has an A, my name does Rahul at Vohra, three A's and or two A's and an at, they're all actually on the same baseline. It's a small thing, but it makes the email addresses look incredibly natural. If you look at that and then you actually look at email addresses laid out in other fonts, those other the fonts look really clunky and awkward because the A is kind of shifted around and it just looks a bit silly in my opinion. Now Adelle Sans isn't perfect. So we then worked with a type designer on some of the specific details that there are some of the glyphs, which get a little pinchy as it were, and what we use today is very close to retail Adelle Sans.",
+      "zh": "(00:37:15):\n举个例子，如果你的名字里有 A——我的名字就有，Rahul at Vohra，三个 A，或者说两个 A 加一个 @——它们其实都在同一条基线上。这是个很小的细节，但它让邮箱地址看起来极其自然。你先看这个，再去看用其他字体排的邮箱地址，那些字体就显得笨重别扭，因为那个 a 的位置被挪来挪去，在我看来有点傻气。不过 Adelle Sans 也不是完美的。所以我们后来找了一位字体设计师，一起打磨了一些具体细节——有些字形略显局促。我们今天用的版本，和零售版的 Adelle Sans 已经非常接近了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:37:55):\nAnd this was pre-launch or this was after you'd already launched?",
+      "zh": "Lenny Rachitsky (00:37:55):\n这是在产品上线之前，还是已经上线之后？"
+    },
+    {
+      "en": "Rahul Vohra (00:37:58):\nWe'd probably had about 10, 15 users at the time.",
+      "zh": "Rahul Vohra (00:37:58):\n当时大概有十到十五个用户吧。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:38:03):\nSo I think that's pretty contrarian unique to be this focused on the font and the typeface before you even launched. This was like, \"Is this even going to be a thing? Will anyone even care?\" And I think this says a lot about the way you think about product.",
+      "zh": "Lenny Rachitsky (00:38:03):\n我觉得这挺反共识、挺独特的：产品还没上线，就在字体和字形上如此较真。那时候的问题应该是\"这东西到底能不能成？会有人在乎吗？\"我觉得这很能说明你做产品的方式。"
+    },
+    {
+      "en": "Rahul Vohra (00:38:17):\nOh yeah, that thought never crossed my mind. I think we'll probably come to it later, but the idea that, is this never going to be a thing? I think that's a dangerous thought. We can't start thinking that way, because at what point do you stop second-guessing yourself?",
+      "zh": "Rahul Vohra (00:38:17):\n哦，是的，那种念头我从没动过。我想我们后面大概会聊到，但\"这东西是不是根本成不了\"——我觉得这是个危险的念头。我们不能开始那样想，因为一旦那样想，你什么时候才能停止自我怀疑？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:38:35):\nInteresting. So you were confident this was going to work, so because I am so confident it'll work, I need them to get this right. There's also this trap founders fall into of just spending too much time perfecting a thing that never works and there's always advice launch early, launch often. Thoughts there? How do you find that balance? What's your advice there?",
+      "zh": "Lenny Rachitsky (00:38:35):\n有意思。所以你当时确信这事能成，正因为确信能成，才必须把这些细节做对。但创始人也容易掉进另一个陷阱：花太多时间去打磨一个根本跑不通的东西。而大家总建议\"尽早上线、频繁上线\"。你怎么看？这个平衡怎么找？你的建议是什么？"
+    },
+    {
+      "en": "Rahul Vohra (00:38:57):\nHow much to spend time ahead of launch really does depend on the markets and the structure, the nature of your business model. For example, let's say you are building a marketplace in a greenfield opportunity, so imagine the Lyft or Uber in their heyday. There's a strong network effect, because the more cars you have on your platform, the shorter waiting times are, therefore people are going to preferentially use your app versus the other person's app. That's when there's no time to spare, that's when you probably shouldn't even be sleeping. You're going to hire the most aggressive maniacal people possible. You're going to work 120-hour weeks, because every marginal minute actually does matter. Every marginal minute in the market, growing compounding is going to make your next year even better.",
+      "zh": "Rahul Vohra (00:38:57):\n上线前该投入多少时间，真的取决于市场、结构，以及你商业模式的性质。举个例子，假设你在一片空白市场里做一个双边平台，想象一下 Lyft 或 Uber 鼎盛时期的样子。那里有很强的网络效应：平台上的车越多，等待时间就越短，用户就会优先用你的 App 而不是对手的。这种时候一分钟都不能浪费，你甚至可能都不该睡觉。你要招最凶悍、最疯狂的人，你要一周工作 120 小时，因为每多争取一分钟都真的有意义。在市场上每多争取一分钟，复利累积起来，都会让你的下一年更好。"
+    },
+    {
+      "en": "(00:39:51):\nThat's actually not true of all startups and it certainly isn't true of something like Superhuman. Yes, working harder is always better and we work tremendously hard at Superhuman, but not to the point where it made sense to release something that didn't work. I'm reminded of a story of a founder that was in Y Combinator, told me about their demo day experience. They used Mailbox, which some folks may remember was also a startup, and Dropbox famously acquired them for about a hundred million dollars. The reason that they were well known, apart from the acquisition, is they were the first to popularize, swipe to archive or swipe to mark down, which of course is now standard in Superhuman and every other app.",
+      "zh": "(00:39:51)：\n但这并不适用于所有创业公司，对 Superhuman 这样的产品来说尤其不适用。没错，更拼命总是更好，我们在 Superhuman 也确实拼得非常凶，但还没到\"把一个根本不能用的东西发出去也划算\"的地步。我想起一位 Y Combinator 的创始人跟我讲的 demo day 经历。他们当时用的是 Mailbox——有些人可能还记得，这也是一家创业公司，后来被 Dropbox 以大约一亿美元收购，这事很有名。除了这笔收购之外，Mailbox 之所以出名，是因为它第一个把\"滑动归档\"\"滑动标记已读\"这类手势推广开来，如今这已经是 Superhuman 和其他所有邮件应用的标配了。"
+    },
+    {
+      "en": "(00:40:43):\nThis founder was using Mailbox and was having an amazing demo day. They're working the room, they're meeting investors, they're pitching their photography app in this case. He went home that night and went to his laptop, fired up mailbox and sent off a bunch of follow-up emails. He waited the day, didn't hear back, he waited two days, didn't hear back. On the third morning he figured something was up, so he fired up Gmail, went to his sent mail, and you guessed it, there were no sent mails there. So something had broken with mailbox. So he's cursing to himself trying to remind himself everything's going to be okay. Sent all the same emails from Gmail manually and they all came through.",
+      "zh": "(00:40:43)：\n这位创始人当时用着 Mailbox，demo day 那天状态极好。他在会场里四处走动、结识投资人，推销自己的摄影应用。当晚回到家，他打开笔记本，启动 Mailbox，一口气发了一堆跟进邮件。等了一天，没回音；等了两天，还是没回音。第三天早上，他觉得不对劲，于是打开 Gmail，进了\"已发送\"文件夹——你猜怎么着，一封都没有。也就是说，Mailbox 出了问题。他一边在心里骂娘，一边安慰自己一切都会好起来，然后用 Gmail 手动把那些邮件重发了一遍，这次全都发出去了。"
+    },
+    {
+      "en": "(00:41:37):\nBut then one of the investors said, \"Hey, by the way, you might want to check your email clients, because I've been getting some of your emails twice.\" Now he goes back into his Gmail, he sees that yes, actually the original emails that were queued up in mailbox have now indeed been sent, and some of the investors, and unfortunately most of the investors he actually pitched twice. Now, is this the end of the world? No, an investor can overlook that. Probably a good thing that you're trying new apps. But was it horrifying and was it really scary? Absolutely.",
+      "zh": "(00:41:37)：\n可接着有位投资人说：\"对了，你可能得检查一下你的邮件客户端，因为我收到了两遍你的邮件。\"他回到 Gmail 一看，果然，之前卡在 Mailbox 队列里的那些邮件现在也发出去了。有些投资人——很不幸，是大部分投资人——被他推销了两遍。这是世界末日吗？不是，投资人能谅解，你在尝试新应用说不定还是件好事。但这事吓不吓人、可不可怕？绝对吓人。"
+    },
+    {
+      "en": "(00:42:08):\nImagine this wasn't investors, imagine this was a customer, someone who you were trying to convince to buy your thing and that you knew what you were doing and you had attention to detail and you had everything just buttoned up and under control. Well, now you've lost face, now you look foolish. That's why when you have mission-critical products like email where you are interfacing with customers, with candidates, with investors, it turns out to really matter. Email is mission-critical. It's not something where you can simply launch with a half-baked product.",
+      "zh": "(00:42:08)：\n再设想一下，对面不是投资人，而是客户——一个你想说服他掏钱买你产品的人，你想让他相信你是专业的、你注重细节、你把一切都安排得妥妥当当、尽在掌握。这下你丢脸了，显得像个蠢货。所以当你做的是邮件这种关键任务型产品，你要用它跟客户、候选人、投资人打交道时，这一点就真的要命了。邮件是关键任务，不是那种可以拿个半成品就上线的东西。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:42:40):\nThis is such an important nuance take on, there's always this debate, how much to focus on craft and user experience, how much to focus on time to launch and get it out and speed. What I'm hearing here, which I completely agree with is, it depends on the market you're in and the criticality essentially of your product. So if it's email, it just needs to work and you need to get that right, you need to spend all the time, you need to get that right.",
+      "zh": "Lenny Rachitsky (00:42:40)：\n这是一个非常重要的细微差别。关于该花多少精力打磨工艺和用户体验、该花多少精力抢时间尽快发布求速度，一直都有争论。我从你这里听到的——我完全同意——是：这取决于你所处的市场，以及你的产品到底有多关键。如果是邮件，那它就必须能用，你必须把这件事做对，必须投入全部时间把它做对。"
+    },
+    {
+      "en": "(00:43:03):\nThis reminds me of something else that when your early investors shared with me, Bill Trenchard from First-Round Capital. He talked about how speed was the thing that you just dialed up as a lever to 11. That's where you just, \"We will make this the focus. Speed, speed, speed.\" I think maybe the lesson there is, you pick the thing that you think will most differentiate you, make you significantly better than what's out there. So just thoughts on how you decided speed was the thing you were going to obsess with, and advice for folks that are trying to decide where to dial up things to 11?",
+      "zh": "(00:43:03)：\n这让我想起你的早期投资人之一、First Round Capital 的 Bill Trenchard 跟我说过的一件事。他说速度就是那个你要把旋钮拧到 11 的杠杆，就是那种\"我们就把这个当成核心。速度、速度、速度\"。我想这里的启示或许是：挑出你认为最能让自己与众不同、能显著优于现有产品的那一点。所以想请你聊聊，你是怎么认定速度就是你要死磕的那件事的？以及对那些还在纠结该把哪个旋钮拧到 11 的人，有什么建议？"
+    },
+    {
+      "en": "Rahul Vohra (00:43:37):\nBill is right and I agree with him, you have to pick something. Knowing what to pick is the trick. In the early days of Superhuman, I read a book on positioning that really influenced my thinking. It is, I believe called Positioning the Battle for Your Mind. It struck me how the most well-known brands have stood for one clear thing, they have a clear position. So in order for Superhuman to be memorable, I believed that we needed to occupy a clear position that was unique and which was available and which reinforced our product strategy.",
+      "zh": "Rahul Vohra (00:43:37)：\nBill 说得对，我同意他的看法，你必须选一样东西。难就难在知道该选什么。Superhuman 早期，我读过一本讲定位的书，对我的思考影响很大，我记得书名叫《定位：争夺用户心智》（Positioning: The Battle for Your Mind）。让我印象深刻的是，最知名的品牌都只代表一件清晰的事，它们有清晰的定位。所以我认为，要让 Superhuman 被人记住，我们就必须占据一个清晰的定位——它得是独特的、无人占据的，并且能强化我们的产品战略。"
+    },
+    {
+      "en": "(00:44:12):\nIn the first year of Superhuman, therefore, I interviewed hundreds of potential customers about their experience with Gmail and with Outlook. And predictably, almost everybody says that email takes way too much time. But interestingly, many people also said that Gmail and Outlook were way too slow. That was how I first thought that speed could be an interesting position for us. I then asked myself, \"Is the position of speed unique and is it available?\" And the answer was overwhelmingly yes, because almost no software was being sold or has ever been sold on the value proposition of speed. The last time I could remember anyone trying to do this, was when Google launched Chrome, and obviously that went incredibly well for them. You may remember they had slow-motion videos where they were comparing Chrome render webpages and showing that was faster than an actual strike of lightning. No one had done it since then.",
+      "zh": "(00:44:12)：\n于是在 Superhuman 的第一年，我访谈了几百位潜在用户，问他们使用 Gmail 和 Outlook 的体验。不出所料，几乎所有人都说邮件太耗时间。但有意思的是，很多人还说 Gmail 和 Outlook 太慢了。这就是我第一次觉得\"速度\"可能是个有意思的定位。接着我问自己：\"速度这个定位独特吗？有人占了吗？\"答案是压倒性的肯定——因为几乎没有软件是以速度作为价值主张来卖的，过去也极少。我能想起来上一次有人这么干，是 Google 推出 Chrome 的时候，显然那次他们做得极其成功。你可能还记得他们那些慢镜头视频，把 Chrome 渲染网页的速度和一道真实的闪电作对比，结果显示 Chrome 更快。从那以后就再没人做过这件事了。"
+    },
+    {
+      "en": "(00:45:15):\nI then asked, \"Well, does speed reinforce our product strategy?\" And again, the answer was overwhelmingly yes. I knew that our competition was not going to be startups, it was incumbents. And I also knew that incumbents generally struggle with speed, because by definition they have massive scale and usually entrenched architecture. Then finally I did what I call the cocktail party test, which is to look at the cocktail parties and to watch how people pitch your product to other people. In our case the pitches were simple. People would say, \"Dude, you have to use it, it's really fucking fast.\" And that's it. That was the pitch. That's how I knew that speed would be a really great position for us to start with.",
+      "zh": "(00:45:15)：\n然后我又问：\"速度能强化我们的产品战略吗？\"答案同样是压倒性的肯定。我知道我们的竞争对手不会是创业公司，而是在位的老牌玩家。我也知道这些老牌玩家通常都在速度上吃力，因为他们体量庞大，架构往往积重难返。最后我做了一个我称之为\"鸡尾酒会测试\"的检验：去鸡尾酒会上观察人们是怎么向别人推荐你的产品的。在我们这儿，推荐词特别简单。大家会说：\"哥们儿，你一定要用，它快得离谱。\"就这样，这就是全部的推荐词。我由此确信，速度会是我们起步时一个非常棒的定位。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:46:01):\nI'm excited to chat with Christina Gilbert, the founder of OneSchema, one of our longtime podcast sponsors. Hi Christina.",
+      "zh": "Lenny Rachitsky (00:46:01)：\n我很高兴能和 OneSchema 的创始人 Christina Gilbert 聊一聊，OneSchema 是我们播客的长期赞助商之一。你好，Christina。"
+    },
+    {
+      "en": "Christina Gilbert (00:46:08):\nYes, thank you for having me on, Lenny.",
+      "zh": "Christina Gilbert (00:46:08)：\n你好，谢谢你邀请我，Lenny。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:46:10):\nWhat is the latest with OneSchema? I know you now work with some of my favorite companies like Ramp, Vanta, Scale and Watershed. I heard that you just launched a new product to help product teams import CSVs from especially tricky systems like ERPs.",
+      "zh": "Lenny Rachitsky (00:46:10)：\nOneSchema 最近有什么新进展？我知道你们现在服务的公司里有不少是我的心头好，比如 Ramp、Vanta、Scale 和 Watershed。我听说你们刚发布了一款新产品，帮产品团队从 ERP 这类特别棘手的系统里导入 CSV。"
+    },
+    {
+      "en": "Christina Gilbert (00:46:24):\nYes, so we just launched OneSchema of FileFeeds, which allows you to build an integration with any system in 15 minutes, as long as you can export a CSV to an SFTP folder. We see our customers all the time getting stuck with hacks and workarounds, and the product teams that we work with don't have to turn down prospects because their systems are too hard to integrate with. We allow our customers to offer thousands of integrations without involving their engineering team at all.",
+      "zh": "Christina Gilbert (00:46:24)：\n是的，我们刚推出了 OneSchema 的 FileFeeds，只要你能把 CSV 导出到一个 SFTP 文件夹，就能在 15 分钟内搭建起与任何系统的集成。我们经常看到客户被各种临时补丁和变通方案卡住；而和我们合作的产品团队，不必再因为对方系统太难对接而放弃潜在客户。我们让客户能够提供数千种集成，完全不需要工程团队介入。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:46:47):\nI can tell you that if my team had to build integrations like this, how nice would it be to be able to take this off my roadmap and instead use something like OneSchema. Not just to build it but also to maintain it forever.",
+      "zh": "Lenny Rachitsky (00:46:47)：\n我可以告诉你，如果我的团队要做这类集成，能把这件事从路线图里拿掉、改用 OneSchema 这样的方案，那该有多好。不只是搭建，还有之后永无止境的维护。"
+    },
+    {
+      "en": "Christina Gilbert (00:46:59):\nAbsolutely, Lenny. We've heard so many horror stories of multi-day outages from even just a handful of bad records. We are laser focused on integration reliability to help teams end all of those distractions that come up with integrations. We have a built-in validation layer that stops any bad data from entering your system and OneSchema will notify your team immediately of any data that looks incorrect.",
+      "zh": "Christina Gilbert (00:46:59)：\n完全同意，Lenny。我们听过太多惨痛的案例：仅仅几条脏数据，就能导致连续好几天的服务中断。我们把全部精力聚焦在集成的可靠性上，帮团队终结这些因集成而起的干扰。我们内置了一层校验机制，阻止任何脏数据进入你的系统；一旦发现看起来不对的数据，OneSchema 会立刻通知你的团队。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:47:19):\nI know that importing incorrect data can cause all kinds of pain for your customers and quickly lose their trust. Christina, thank you for joining us and if you want to learn more, head on over to OneSchema.co. That's one OneSchema.co.",
+      "zh": "Lenny Rachitsky (00:47:19)：\n我知道导入错误的数据会给客户带来各种麻烦，也会很快让他们失去信任。Christina，谢谢你来参加节目。想进一步了解的朋友，可以访问 OneSchema.co，也就是 one OneSchema.co。"
+    },
+    {
+      "en": "(00:47:33):\nThe next area I want to spend time on and I imagine we'll have much insight is, some of the contrarian ways you approach building Superhuman that a lot of companies never thought about doing that you did that worked out for you. So the first is manually onboarding every single new user. Sure, startups have done this, founders bring on some folks and then cool, show it to them and then they stop doing that and then it's self-service or sales teams. How far did you scale this manual onboarding phase of your company? How many people did you have onboarding people, how many people did you manually onboard?",
+      "zh": "(00:47:33)：\n接下来我想花时间聊的一个话题——我相信这里会有很多洞见——是你在打造 Superhuman 时那些反常规的做法：很多公司压根没想过要这么干，而你做了，而且效果很好。第一个就是手动为每一位新用户做 onboarding。当然，创业公司都干过这事：创始人拉几个人过来，演示给他们看，然后就不做了，改成自助注册或者交给销售团队。你们把这个手动 onboarding 的阶段撑到了多大规模？有多少人专门负责给用户做 onboarding？你们一共手动 onboard 了多少人？"
+    },
+    {
+      "en": "Rahul Vohra (00:48:12):\nSo for folks that don't know, in those early days we insisted on one-to-one concierge onboarding, and it was absolutely the right thing to do. You couldn't use Superhuman unless you went through the onboarding experience. Now it's almost the reverse. Almost every new Superhuman customer goes through self-service. The onboarding experience is still there, but again it is absolutely the right thing to do. To answer your question, at peak we had about 20 people doing manual onboarding.",
+      "zh": "Rahul Vohra (00:48:12):\n先给不了解情况的人交代一下：早期我们坚持一对一的管家式 onboarding（人工引导上手），这绝对是正确的做法。你不走完这套引导流程，就用不了 Superhuman。现在几乎反过来了，几乎每一位新的 Superhuman 客户都是自助完成的。引导体验还在，但同样，这么做绝对是对的。回答你的问题：高峰时期我们大概有 20 个人在做人工 onboarding。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:48:40):\nOkay, so it's not that many people. That's really interesting. Because I always imagined it was like a massive team, but 20 people can handle a lot, is the takeaway there. What was the scale where you stopped manual onboarding, just for folks that are thinking about doing this and then when to stop?",
+      "zh": "Lenny Rachitsky (00:48:40):\n好吧，其实没多少人。这挺有意思的。我一直以为那是一支庞大的团队，但结论是，20 个人能覆盖的量已经很大了。你们是在什么规模上停掉人工 onboarding 的？这个问题是给那些正在考虑这么做、又想知道何时该收手的人听的。"
+    },
+    {
+      "en": "Rahul Vohra (00:48:55):\nI think the reason to stop is that there will always be certain personality types who do not want to go through a one-on-one onboarding. At a certain point those people will become very important, and you'll need to be ready with a world-class self-service option. When we started building self-service, it seemed nearly impossible. In fact, it was terrifying, because it's difficult to overstate how much the entire DNA of the company was built around this idea that we would onboard users manually. After all, we did so much in our one-to-one onboardings and there's only so much that software can do. Now, we did after a lot of grind and persistence eventually figure it out and we have a world-class self-service experience today, but we did not at the time.",
+      "zh": "Rahul Vohra (00:48:55):\n我觉得该停下来的理由是：总有某些性格类型的人，不愿意走一对一的引导流程。到了某个阶段，这批人会变得非常重要，你就必须准备好一套世界级的自助方案。我们开始做自助流程的时候，这件事看上去几乎不可能。说实话，挺吓人的，因为整个公司的 DNA 都建立在\"我们要人工带用户上手\"这个理念之上，这种程度怎么形容都不为过。毕竟我们在一对一 onboarding 里做了太多事情，而软件能做的终究有限。后来靠着大量的苦功和坚持，我们最终还是把它做出来了，今天我们有世界级的自助体验——但当时没有。"
+    },
+    {
+      "en": "(00:49:49):\nSo the flip side is, why would you even do this to begin with? What we found is two things. Number one, the user metrics are excellent for things like engagement, retention, product market fit score, MPS, virality, for all of those metrics. I think you you'll significantly beat your industry benchmarks if you go to the effort of one-on-one onboarding your early customers. It becomes so powerful to have that early cohort of super fans when it comes to things like building a brand. If folks remember that conversation from way up at the top, what is it that creates true virality? It's not viral mechanics, it's word of mouth. It is brand. This is how you can kickstart a brand.",
+      "zh": "(00:49:49):\n那么反过来问，一开始为什么要这么干？我们发现有两点。第一，各项用户指标都非常漂亮：参与度、留存、产品市场契合度得分（MPS）、传播性，所有这些指标。我认为，如果你愿意花力气给早期客户做一对一 onboarding，你会大幅跑赢行业基准。当你拥有一批早期的超级粉丝，在做品牌这类事情上，威力会非常大。如果大家还记得开头那段对话——真正带来病毒式传播的是什么？不是病毒式增长机制，而是口碑，是品牌。这就是启动一个品牌的方式。"
+    },
+    {
+      "en": "(00:50:32):\nAnd number two, in a world where you can easily and quickly raise funding, like for example the zero interest rate phenomenon era, you can actually use dollars to avoid building a first-time user experience and all of the normal growth loops that you would then have to build. You would then instead focus all of your engineers on finding product market fit or in solution deepening or in market widening, but not for example on a first-time user experience, not for example on activation, because you have humans doing activation for you. By contrast I saw other companies often competing spend almost half their engineering dollars on those things, on self-service flows for products that ultimately did not find products market fit. So makes sense to do if you really want to create that brand, which I think all consumer-ish companies need to do. And if there is money falling off trees, for whatever reason, which we did have for a period of time, arguably AI companies have that again today. So if you can weave this into your strategy, I think you should, but you should also know when to stop.",
+      "zh": "(00:50:32):\n第二，在一个融资又快又容易的世界里——比如零利率那个年代——你其实可以用钱来省掉首次用户体验（first-time user experience）的开发，以及随之而来的那一整套常规增长闭环。这样你就能把所有工程师都投在寻找产品市场契合、加深解决方案或者拓宽市场上，而不是投在首次用户体验上，也不是投在激活上，因为有真人在替你做激活。相比之下，我看到其他一些常常与我们竞争的公司，把将近一半的工程投入花在这些事情上，花在自助流程上，而那些产品最终并没有找到产品市场契合。所以，如果你真的想打造品牌——我认为所有偏消费类的公司都需要这么做——这么干是划算的。而且如果不知什么原因，钱像从树上掉下来一样好拿（我们确实有过那么一段时间，可以说今天的 AI 公司又赶上了），那么如果你能把它编进自己的战略里，我觉得就该这么做，但你同时也得知道什么时候该停。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:51:40):\nSuper interesting. I guess some factors to think about, because I wanted to ask you when should people consider doing this? If they're hearing this and they're like, \"This is awesome, so many problems solved if I just have somebody onboarding every new user, everyone's activated. Amazing.\" So some of the variables you're sharing is, do you have like cheap cash to invest in say, it doesn't have to be 20 people, it could be a few people to start. Then if there's an LTV, ACV element of just are you going to make enough from a new customer? Imagine that's a variable. Is there anything else you think founders should think about?",
+      "zh": "Lenny Rachitsky (00:51:40):\n太有意思了。我想这里有几个需要权衡的因素——我本来就想问你，人们什么时候该考虑这么做？如果有人听到这儿心想：\"太棒了，只要安排个人给每位新用户做 onboarding，一堆问题就都解决了，所有人都被激活了，完美。\"你提到的变量之一是：你有没有便宜的钱可以投进去，不一定非得 20 个人，起步时几个人也行。然后是 LTV、ACV 这一层：你从一个新客户身上赚到的钱够不够？我猜这也是个变量。还有什么你觉得创始人应该考虑的？"
+    },
+    {
+      "en": "Rahul Vohra (00:52:14):\nAbsolutely. You don't want to lose money doing this. We always made money doing onboarding to be clear, it's just that at a certain point the mass market, whether it for us it's enterprise or all of the prosumers in the world, you hit a top of funnel width, it needs to be wide enough where manually onboarding no longer makes sense.",
+      "zh": "Rahul Vohra (00:52:14):\n当然有。你不会想做这件事还亏钱。说清楚一点：我们做 onboarding 一直是赚钱的。只是到了某个阶段，面向大众市场——对我们来说是企业客户，或者全世界的 prosumer（专业型消费者）——你的漏斗顶部会宽到一定程度，宽到人工 onboarding 不再划算。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:52:37):\nAwesome. Okay, let's talk about product market fit. I know that everyone, when they think of Rahul, they think product market fit. You wrote this epic First Round post that described the way you guys approach product market fit. We're not going to spend a lot of time on describing it, because people can look it up. So let me just ask you this, what are a couple of things that you think people still don't understand about finding product market fit, getting to product market fit? Considering it's the most important thing you got to figure out as a founder. If you don't find something people want, nothing else matters. Anything there you want to share.",
+      "zh": "Lenny Rachitsky (00:52:37):\n太好了。那我们聊聊产品市场契合吧。我知道大家一想到 Rahul，就会想到产品市场契合。你写过一篇堪称史诗的 First Round 文章，讲了你们是怎么做产品市场契合的。我们不打算花太多时间去复述它，因为大家可以自己去查。所以我就问一个问题：关于寻找产品市场契合、达成产品市场契合，你觉得有哪几点是人们至今仍然没搞明白的？毕竟这是创始人最需要搞清楚的事。如果你没找到人们想要的东西，其他一切都不重要。这方面有什么想分享的？"
+    },
+    {
+      "en": "Rahul Vohra (00:53:12):\nThe core ideas are still weird enough that I'll start there. Which is number one, you can measure product market fit. Number two, you can optimize product market fit. Number three, you can systematically, even numerically increase product market fit. And number four, you can even have an algorithm write your roadmap for you, and that is a roadmap that is guaranteed to increase product market fit. Now, if that sounds crazy, I would be the first to admit it doesn't seem like that should be true, but go check out that post. I think it is still the most widely shared post on First Round Review, it's called How Superhuman Built an Engine to Find Product Market Fit, or just Google the Superhuman Product Market Fit Engine. And you'll see the algorithm laid out there fully explained and why it works.",
+      "zh": "Rahul Vohra (00:53:12):\n那几个核心观点到今天仍然足够反直觉，我就从它们说起。第一，产品市场契合是可以测量的。第二，产品市场契合是可以优化的。第三，你可以系统性地、甚至用数值的方式提升产品市场契合。第四，你甚至可以让一个算法来替你写路线图，而且这份路线图保证能提升产品市场契合。如果这听起来很疯狂，我第一个承认：它看上去就不像是真的。但去看看那篇文章吧。我想它至今仍是 First Round Review 上传播最广的一篇，标题叫《Superhuman 如何打造了一台寻找产品市场契合的引擎》（How Superhuman Built an Engine to Find Product Market Fit），或者直接 Google \"Superhuman Product Market Fit Engine\"。你会看到那个算法被完整地展开讲解，以及它为什么有效。"
+    },
+    {
+      "en": "(00:54:07):\nI'd say the second thing is to get to product market fit, you have to deliberately not act on the feedback of many of your early users. This is at the same time as listening to people intensely and building what people want. That's what we're here to do, is to make something that people want. But it can't be all people. It can't be everybody. The question becomes, how do you listen to them? And then even of what they say, what do you pay attention to and what don't you? All of that's covered in the Product Market Fit Engine.",
+      "zh": "(00:54:07):\n我要说的第二点是：要达成产品市场契合，你必须刻意不去采纳许多早期用户的反馈。而这与\"认真倾听用户、做人们想要的东西\"是同时成立的。我们做这些就是为了做出人们想要的东西。但不可能是所有人，不可能是每一个人。于是问题就变成了：你怎么听他们说？在他们说的话里，哪些你要在意，哪些不必在意？这些在\"产品市场契合引擎\"里全都讲到了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:54:45):\nOkay, I got to follow this thought on algorithmically building your roadmap to increase product market fit. Talk about how one would do that.",
+      "zh": "Lenny Rachitsky (00:54:45):\n好，我得追问一下\"用算法生成路线图来提升产品市场契合\"这个思路。讲讲具体怎么做。"
+    },
+    {
+      "en": "Rahul Vohra (00:54:55):\nWell, that's really the meat of the engine. Let's see if I can condense it here in a very easy to grok fashion. Let's assume for the sake of argument, that you can put a number on product market fit, and it turns out you can. Very simply, you're going to ask people, \"How would you feel if you can no longer use this product?\" You give them three responses. One of them is very disappointed, the other is somewhat disappointed, and the other is not disappointed. Very disappointed means, \"I'd be devastated. I love this product. I need this product.\"",
+      "zh": "Rahul Vohra (00:54:55):\n这其实就是整台引擎的核心。我看看能不能在这儿把它压缩成特别好理解的版本。为了讨论方便，我们先假设你能给产品市场契合打出一个分数——事实证明你确实可以。做法很简单，你去问用户：\"如果你再也不能用这个产品了，你会有什么感受？\"给他们三个选项：非常失望、有点失望、不失望。\"非常失望\"意味着：\"我会崩溃的。我爱这个产品。我需要这个产品。\""
+    },
+    {
+      "en": "(00:55:30):\nWhat Sean Ellis found, Sean Ellis, if you don't know him, is the guy who coined the term growth hacker, and he instrumented, benchmarked this initial question. What he found, is that the companies that struggled to grow almost always had less than 40%, very disappointed. Whereas the companies that grew the fastest almost always had more than 40%, very disappointed. And this question, this metric is way more predictive of success than something, for example, like net promoter score.",
+      "zh": "(00:55:30):\nSean Ellis 发现了什么呢——如果你不认识他，他就是提出 growth hacker（增长黑客）这个词的人——他把这个最初的问题做了量化和基准测试。他发现，那些增长吃力的公司，\"非常失望\"的比例几乎总是低于 40%；而增长最快的公司，这个比例几乎总是高于 40%。而且这个问题、这个指标，对成功的预测力远远强于比如净推荐值（NPS）之类的东西。"
+    },
+    {
+      "en": "(00:56:03):\nOkay, so far so easy. How do we make this number go up? Well, you want more people to be very disappointed without your product. The trick here is not to act too much on the feedback that the very disappointed people are giving you, because they already love your product. Also, not to act at all really on the feedback that the not disappointed people are giving, you because they're so far from loving your product that they're essentially a lost cause. But to focus on the segment of the somewhat disappointed people, they kind of love your product, but something, and I would wager something small, is holding them back.",
+      "zh": "(00:56:03):\n好，到目前为止都很简单。那怎么把这个数字往上提？你希望有更多人一旦用不上你的产品就会非常失望。这里的诀窍是：不要过多采纳那些\"非常失望\"的人给的反馈，因为他们已经爱上你的产品了；同样，也基本不要去采纳\"不失望\"的人给的反馈，因为他们离爱上你的产品太远，基本上属于无可挽回。真正要聚焦的是\"有点失望\"这一群人：他们算是有点喜欢你的产品，但有个东西——我敢说往往是个很小的东西——把他们挡住了。"
+    },
+    {
+      "en": "(00:56:43):\nYou then divide them into two camps, the camp for whom the main benefit of your product resonates and the camp for whom it doesn't. What do I mean by that? Well, you go back to the people who really love your product and you basically ask them why? What is it about my products that you really love? In the early days of Superhuman, it would have been speed and keyboard shortcuts and the overall design aesthetic as well as the time that we were saving you. You then go back to the somewhat disappointed users, and in the Superhuman example, I would simply ask, \"Wait, do you like Superhuman because of its speed or for something else?\" And if it's something else, well, and this is hard to do, but politely disregard those people and their feedback. Because even if you built everything that they asked for, they're still pulling you in a different direction. And the thing that they like the most from your product isn't actually what the people who en mass love it the most for, is.",
+      "zh": "(00:56:43):\n然后你把他们分成两个阵营：一个阵营认同你产品的核心好处，另一个不认同。这话什么意思？你回头去找那些真正热爱你产品的人，问他们为什么——我的产品到底哪一点让你这么喜欢？在 Superhuman 早期，答案是速度、键盘快捷键、整体的设计美感，以及我们帮你省下的时间。接着你再回头找那些\"有点失望\"的用户。以 Superhuman 为例，我会直接问：\"等一下，你喜欢 Superhuman 是因为它快，还是因为别的？\"如果是因为别的——这一步很难做到——那就礼貌地把这些人和他们的反馈放到一边。因为哪怕你把他们要的东西全做出来，他们仍然是在把你往另一个方向拽。他们最喜欢的那个点，其实并不是大多数人热爱这款产品的理由。"
+    },
+    {
+      "en": "(00:57:38):\nYou have then articulated the subsegment of the subsegment that it makes sense to pay attention to, and there's another question in the engine to figure out what they don't like about the product. Now you have a list of things people love, you have a list of things people don't love, and you can work down that list to make the product market fit score go up. And basically at the start of every planning cycle, I advise spending half your time doubling down on what people really love and half your time systematically overcoming the objections of the somewhat disappointed users, but specifically those for whom the main benefit resonates.",
+      "zh": "(00:57:38):\n这样你就界定出了\"细分中的细分\"——真正值得关注的那一小群人。引擎里还有另一个问题，用来搞清楚他们不喜欢产品的哪些地方。现在你手上有两份清单：一份是人们热爱的点，一份是人们不喜欢的点，你可以顺着清单一项项做下去，把 product-market fit 分数往上推。基本上，在每个规划周期开始时，我建议你把一半时间用来加倍强化人们真正热爱的东西，另一半时间用来系统性地消除\"有点失望\"用户的顾虑——但只针对那些认同核心好处的人。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:58:14):\nThat was an excellent summary. I know I said we wouldn't spend a ton of time here, but I'm really glad we did. That was really helpful. Let me ask you this, I know you used this initially in the early days, are you still operating in this way in some form?",
+      "zh": "Lenny Rachitsky (00:58:14):\n这个总结太棒了。我知道我说过不会在这上面花太多时间，但我真的很高兴我们聊了。特别有帮助。我想问你：我知道你最早是在创业初期用这套方法的，现在你们还在以某种形式这么做吗？"
+    },
+    {
+      "en": "Rahul Vohra (00:58:24):\nWe don't run the engine as is for Superhuman as a whole. There are enough subcomponents of Superhuman now that are almost individual products. For example, Superhuman for Sales, our multiplayer and collaboration features, how we think about the enterprise, AI is its whole thing, but we do sometimes run it on those individual pieces. For example, we'll ask a salesperson, the Product Market Fit Engine, as it relates to Superhuman for sales. As we think about starting new products, we would absolutely deploy the product market fit engine.",
+      "zh": "Rahul Vohra (00:58:24):\n我们不再把这套引擎原封不动地跑在整个 Superhuman 上了。现在 Superhuman 里有足够多的子模块，几乎各自都是独立产品。比如 Superhuman for Sales、我们的多人协作功能、我们对企业客户的思考方式，AI 本身也自成一块。但我们有时会在这些单独的模块上跑这套引擎。比如我们会问一位销售人员：就 Superhuman for Sales 而言，跑一遍 Product Market Fit Engine。而当我们要启动新产品时，绝对会动用这套 product-market fit 引擎。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:58:59):\nAwesome. The way you ask this question is an in-product interstitial sort of survey pop-up thing?",
+      "zh": "Lenny Rachitsky (00:58:59):\n太好了。你问这个问题的方式，是在产品里插一个类似弹窗的问卷吗？"
+    },
+    {
+      "en": "Rahul Vohra (00:59:04):\nYou can do it however you want. The way Sean initially benchmarked the number was via email surveys. I think email surveys work just fine. The key thing is, and this applies to any survey methodology, if you're going to change the method of surveying, all of your old numbers are invalidated. So it's just a new baseline going forwards.",
+      "zh": "Rahul Vohra (00:59:04):\n你想怎么做都行。Sean 最初确立那个基准数值时用的是邮件问卷。我觉得邮件问卷完全够用。关键在于——这一点对任何问卷方法都适用——如果你要更换调研方式，之前所有的数据就都失效了。所以那之后只能算是一条新的基线。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:59:25):\nGot it. We had Sean on the podcast and he describes this method in detail. So if folks want to explore the Sean Ellis test, listen to that podcast. We'll link to it.",
+      "zh": "Lenny Rachitsky (00:59:25):\n明白。我们请 Sean 上过播客，他详细讲了这套方法。所以如果大家想深入了解 Sean Ellis 测试，去听那期节目，我们会放上链接。"
+    },
+    {
+      "en": "(00:59:33):\nOkay, next topic that I'm excited to get your take on, is game design versus gamification. This is one of the more unique ways you think about designing product. When people hear you talk about this, they think it's like, \"Oh, gamification making things like games. Oh, it's Zynga, Farmville, I don't want to do that.\" But you actually have a really different perspective on why you need to think about game design as you design products. Talk about your insights there.",
+      "zh": "(00:59:33):\n好，下一个我很想听你怎么看的话题：游戏设计（game design）与游戏化（gamification）。这是你思考产品设计时比较独特的一个角度。别人听你讲这个，第一反应往往是：\"哦，游戏化，把东西做成游戏。哦，Zynga、FarmVille 那一套，我可不想那么干。\"但你的视角其实很不一样——为什么在设计产品时需要思考游戏设计。讲讲你的洞察。"
+    },
+    {
+      "en": "Rahul Vohra (00:59:58):\nWell, I strongly believe that we should make business software like we make games, because when we make products like we make games, people find them fun. They tell their friends, they fall in love with them. It's another way actually of backing into where we open this conversation, which is you're making a brand, you are giving reason for word of mouth. It's actually an altogether different kind of product development. So how do we do this? Well, as you've said, it's not gamification, that doesn't work. Game design works, but game design is not gamification. It's not, for example, simply taking your product and adding points, levels, trophies or badges.",
+      "zh": "Rahul Vohra (00:59:58):\n我坚信，我们应该像做游戏那样做商业软件。因为当我们像做游戏那样做产品时，人们会觉得它好玩，会告诉朋友，会爱上它。这其实是另一条路，通向我们这场对话开头的那个点：你在打造一个品牌，你在给口碑传播提供理由。这是一种完全不同的产品开发方式。那具体怎么做？正如你所说，不是游戏化，那条路走不通。有效的是游戏设计，而游戏设计不等于游戏化。它不是简单地给你的产品加上积分、等级、奖杯或徽章。"
+    },
+    {
+      "en": "(01:00:40):\nTo understand why gamification does not work, we actually have to start with human motivation. There's a very interesting study from Stanford that demonstrates the difference perfectly. In the 1970s, these Stanford researchers recruited children who were aged three to four years old, and all of these kids were generally pre-interested in drawing. Some kids were told they would get a reward, a certificate with a gold seal and a ribbon. And some kids were not told about any reward and they did not even expect one or didn't know of one. Now each child was then invited into a separate room to draw for six minutes and afterwards they would either get the reward or not.",
+      "zh": "(01:00:40):\n要理解游戏化为什么行不通，得先从人的动机说起。斯坦福有一项非常有意思的研究，把这个差别展示得淋漓尽致。上世纪 70 年代，斯坦福的研究者招募了一批三到四岁的孩子，这些孩子本来就都对画画有兴趣。一部分孩子被告知他们会得到奖励：一张带金色印章和丝带的证书。另一部分孩子没被告知有任何奖励，他们甚至压根不知道、也没期待过奖励。然后每个孩子被单独请进一个房间画六分钟，画完之后，要么拿到奖励，要么没有。"
+    },
+    {
+      "en": "(01:01:21):\nOver the next few days, the children were observed to see how much they would continue to draw by themselves. So the children with no reward, they spent 17% of their time drawing, but the children who expected a reward, sadly they only spent 8% of their time drawing. The very presence of a reward halved their motivation. So what's happening? What's happening here, is researchers differentiate intrinsic motivation and extrinsic motivation. With intrinsic motivation we do things because they are inherently interesting and satisfying, and with extrinsic motivation, we do things to earn rewards and to achieve external goals. That's the problem with rewards, is they just massively undermine intrinsic motivation. That's why gamification doesn't work. And when gamification does work, it's because the underlying experience was already designed like a game.",
+      "zh": "(01:01:21):\n接下来几天，研究者观察这些孩子还会自发地画多少画。没有奖励的那组孩子，把 17% 的时间花在画画上；而期待奖励的那组，很遗憾，只花了 8%。奖励的存在本身，就把他们的动力砍掉了一半。这是怎么回事？研究者区分了内在动机（intrinsic motivation）和外在动机（extrinsic motivation）。内在动机是指我们做一件事，因为它本身就有趣、令人满足；外在动机是指我们做一件事，是为了拿到奖励、达成外部目标。奖励的问题就在这里：它会大幅削弱内在动机。这就是游戏化行不通的原因。而当游戏化真的奏效时，那是因为底层体验本来就是按游戏的思路设计的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:02:19):\nWhat makes something like a game? I know Superhuman is really good at this, of just your inbox zero quest that you're on. Just to make that a little more real, what is game design? What does that mean to you? What makes it feel like a game?",
+      "zh": "Lenny Rachitsky (01:02:19):\n什么东西才算\"像游戏\"？我知道 Superhuman 在这方面做得很好，比如你正在完成的那个\"收件箱清零\"任务。说得再具体一点：什么是游戏设计？对你来说它意味着什么？是什么让它感觉像一款游戏？"
+    },
+    {
+      "en": "Rahul Vohra (01:02:32):\nWell, maybe folks don't know this, but before I was a founder, you can probably tell, I was actually professionally a game designer. And as it turns out, there is no unifying theory of game design. To create games, what we need to do is draw upon the arts and the science of psychology, mathematics, storytelling, interaction design. And at Superhuman we've identified five key areas that we really care about, goals, emotions, toys, controls and flow. And across these we've identified many principles of game design. One example principle would be, make fun toys and then combine those into games.",
+      "zh": "Rahul Vohra (01:02:32):\n可能有些人不知道——不过你大概能看出来——在创业之前，我的职业其实是游戏设计师。而事实是，游戏设计并没有一套统一的理论。要做游戏，我们得借鉴心理学、数学、叙事、交互设计这些领域的艺术与科学。在 Superhuman，我们确定了五个真正在意的关键领域：目标、情绪、玩具、操控和心流（flow）。围绕这五个方面，我们提炼出了许多游戏设计原则。举个例子：先做出好玩的玩具，再把它们组合成游戏。"
+    },
+    {
+      "en": "(01:03:12):\nA question I like to ask is, are toys the same as games? They do seem different. For example, we play with toys, but we play games. A ball is a toy, but football is a game. As it turns out, the best games are constructed out of toys. Why? Because then they are fun on both levels, the toy and the game itself. So for example, in Superhuman, one of our favorite toys is the time auto-completer. If you use Superhuman, this is the thing that appears when you hit H, when you snooze or set reminders on emails. You can type whatever you want, it can be gibberish and it does its best to understand you. For example, if you type in 2D, that becomes two days, 3H is three hours, one MO is one month. The time auto-completer is fun because it indulges your playful exploration.",
+      "zh": "(01:03:12):\n我喜欢问一个问题：玩具和游戏是一回事吗？它们看起来确实不同。比如我们说\"玩玩具\"，也说\"玩游戏\"，但用法不一样。球是玩具，足球是游戏。而事实证明，最好的游戏是用玩具搭出来的。为什么？因为这样它在两个层面上都好玩：玩具本身，以及游戏本身。比如在 Superhuman，我们最喜欢的玩具之一是时间自动补全器。如果你用 Superhuman，就是按 H 键、给邮件设置延后处理或提醒时冒出来的那个东西。你可以随便输，哪怕是乱码，它也会尽力理解你。比如输入 2D，就是两天；3H 是三小时；one MO 是一个月。这个时间自动补全器之所以好玩，是因为它纵容你带着玩心去探索。"
+    },
+    {
+      "en": "(01:04:06):\nIn onboardings, it wasn't long before I saw people asking, \"What can it do? Where does it break? How does it work? What happens if I keep on typing in a series of tens? Well, it turns out that's October the 10th at 10:10 PM. Well, how about a series of twos? Well, that's February the second, 2022 at 2:00 PM.\" Then you start trying more complex inputs like in a fortnight and a day, and that works, which is a pleasant surprise. And it's not long before you find more pleasant surprises like time zone math happens without you thinking about it. You can just type in 8:00 AM in Tokyo and it turns out that's 8:00 PM Eastern Time and you no longer have to do the time zone math.",
+      "zh": "(01:04:06):\n在新用户引导阶段，我很快就看到有人开始问：\"它能干什么？在哪儿会崩？它是怎么工作的？我要是一直输一串 10 会怎样？\"结果是 10 月 10 日晚上 10:10。\"那输一串 2 呢？\"那是 2022 年 2 月 2 日下午 2:00。接着你会试更复杂的输入，比如 \"in a fortnight and a day\"（两周零一天后），居然也能识别，这是个惊喜。很快你还会发现更多惊喜，比如时区换算它替你算了，你根本不用操心。你只要输入 \"8:00 AM in Tokyo\"，它就知道那是美东时间晚上 8:00，你再也不必自己做时区换算了。"
+    },
+    {
+      "en": "(01:04:45):\nThen most people were really delighted to find out that if you really want, you can snooze emails until never, i.e. you can literally type in never, and the email will never come back. It had like a little shrug emoji at the same time. Is this toy going to win awards? Nope. But is it fun actually, surprisingly yes. So what I would encourage people to do is, think about the features of their product. Do those features indulge, playful, exploration? Are they fun even without a goal? And do they elicit moments of pleasant surprise? If so, you have a toy and you can combine that with other toys and actually start to build a game.",
+      "zh": "(01:04:45):\n后来大多数人惊喜地发现，如果你真的愿意，可以把邮件延后到\"永不\"——也就是说，你可以直接输入 never，这封邮件就再也不会回来了。同时它还会配一个耸肩的小表情。这个玩具能拿奖吗？不能。但它好玩吗？出乎意料地，是的。所以我想鼓励大家做的是：想一想自己产品的功能。这些功能是否允许用户放纵、玩闹、探索？即使没有目标，它们是否也好玩？它们是否会带来令人愉悦的意外时刻？如果是，那你就有了一个玩具，你可以把它和其他玩具组合起来，真正开始构建一款游戏。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:05:28):\nIf people were to listen to this segment of the podcast, they would never guess we're talking about B2B software and email, which I love. Let's talk about pricing strategy and your approach to pricing. Another very contrarian approach that you guys took where you charge $30 a month for email that was free, that people don't need to pay for anywhere. And it's worked and now a lot of companies are thinking of it this way. You've even raised your prices recently. What have you learned about pricing strategy that you think might be helpful to folks?",
+      "zh": "Lenny Rachitsky (01:05:28):\n如果有人只听播客的这一段，他们绝对猜不到我们在聊 B2B 软件和电子邮件，这一点我特别喜欢。我们来聊聊定价策略，以及你们对定价的思路。这是你们采取的另一个非常反共识的做法：一款本来免费、在哪儿都不用花钱的邮件工具，你们却收每月 30 美元。而且它奏效了，现在很多公司也开始这么想。你们最近甚至还涨了价。关于定价策略，你有哪些心得是可能对大家有帮助的？"
+    },
+    {
+      "en": "Rahul Vohra (01:05:58):\nI always say the same thing when it comes to pricing, which is before you figure out pricing, you must first figure out positioning. Superhuman is the best email tool on the market. We fortunately have the metrics to show this. One of the cool things about selling an email tool, is you can compare the 30 days prior to using Superhuman to the 30 days after, or the year before to the year after. We do that obviously. We're able to show that people get through their email twice as fast with Superhuman, that they respond one to two days faster, and that they save four hours or more every single week. Because of that, we're very confident in saying that Superhuman is the best email tool on the market and that we're building it for high performing teams and high performing individuals. In other words, we serve the high end of the market.",
+      "zh": "Rahul Vohra (01:05:58):\n说到定价，我总是说同一句话：在确定价格之前，你必须先确定定位。Superhuman 是市面上最好的邮件工具。幸运的是，我们有数据可以证明这一点。卖邮件工具的一个好处是，你可以把用户使用 Superhuman 之前的 30 天和之后的 30 天做对比，或者前一年和后一年做对比。我们当然会这么做。我们能够证明：用 Superhuman，人们处理邮件的速度快了一倍，回复速度快了一到两天，每周至少节省四个小时。正因如此，我们非常有底气地说，Superhuman 是市面上最好的邮件工具，我们是为高绩效团队和高绩效个人打造它的。换句话说，我们服务的是市场的高端。"
+    },
+    {
+      "en": "(01:06:48):\nOnce you understand your positioning, you can then move on to pricing. And one of the best books on this is a book called Monetizing Innovation by Madhavan Ramanujam. And Madhavan covers a lot of ways to develop pricing. We used one of the easiest methods, which is the Van Westendorp Price Sensitivity [inaudible 01:07:08]. In the early years, we asked, I think it was around a hundred of our earliest users, the following four questions. Number one, at what price would you consider Superhuman to be so expensive that you would not consider buying it? Number two, at what price would you consider Superhuman to be priced so low that you'd be worried about its quality and you wouldn't buy it? At number three, what price would you consider Superhuman to be starting to get expensive, so that it's not out of the question, but you'd have to give some thought to buying it? And number four, at what price would you consider Superhuman to be a bargain? A great buy for the money?,",
+      "zh": "(01:06:48):\n一旦你想清楚了定位，就可以进入定价环节。这方面最好的书之一是 Madhavan Ramanujam 写的《Monetizing Innovation》（货币化创新）。Madhavan 讲了很多制定价格的方法。我们用的是其中最简单的一种，也就是 Van Westendorp 价格敏感度[听不清 01:07:08]。早期我们问了大约一百位最早期的用户以下四个问题。第一，价格高到什么程度，你会觉得 Superhuman 太贵了，根本不会考虑购买？第二，价格低到什么程度，你会担心 Superhuman 的质量，因而不买？第三，什么价格会让你觉得 Superhuman 开始变贵了，虽然不至于完全不考虑，但买之前得掂量一下？第四，什么价格会让你觉得 Superhuman 很划算，物超所值？"
+    },
+    {
+      "en": "(01:07:45):\nNow most startups orient around price point number four. This is especially true for greenfield opportunities, marketplaces, you've got to set the transaction value around price 0.4. Basically when you want as many people to sign up as is humanly possible, at the top of the funnel. But the price point that supports our best in class, best in category position, is actually the third one. It starts to feel expensive, but then you sit down and you think about the time that you spend in email, the ROI, and you still buy it anyway. It turns out that the median answer for the third question was $30 per month, and that's how we picked our price.",
+      "zh": "(01:07:45):\n大多数创业公司是围绕第四个价格点来定位的。对于全新市场机会、双边市场尤其如此，你得把交易额定在第四个价格点附近。基本上就是当你希望在漏斗顶端吸引尽可能多的人注册时。但真正支撑我们\"同类最佳、品类最佳\"定位的，其实是第三个价格点。它开始让人觉得有点贵，但你坐下来想想自己花在邮件上的时间、想想投入产出比，最后还是买了。结果第三个问题的中位数答案是每月 30 美元，我们的价格就是这么定下来的。"
+    },
+    {
+      "en": "(01:08:27):\nAnd once we picked our price, we then do a quick gut check on market size. For example, we're a venture scale company, but at the time the question that we had to ask is, \"Could we grow into a billion dollar valuation?\" Well, let's assume that at that point our valuation is 10 times our ARR, so our ARR would have to be a hundred million dollars. Well, that would be 300,000 subscribers at $30 per month. That is conservatively assuming no other ways to increase ARP. You mentioned price increase, you can also go up market, you can sell new products and so on. We asked ourselves, without those tricks, do we think we can get to hundreds of thousands of subscribers? And we answered emphatically, yes, so we went ahead with that price.",
+      "zh": "(01:08:27):\n定完价格之后，我们会快速做一次市场规模的直觉校验。比如说，我们是一家风投规模的公司，但当时我们必须问的问题是：\"我们能成长为一家估值十亿美元的公司吗？\"那就假设那时我们的估值是 ARR 的 10 倍，那么 ARR 就得达到一亿美元。按每月 30 美元算，那就是 30 万订阅用户。这还是保守估计，假设没有其他提高 ARP（每用户平均收入）的办法。你提到涨价，你也可以往更高端的市场走，可以卖新产品，等等。我们问自己：不靠这些花招，我们能不能做到几十万订阅用户？我们的回答是斩钉截铁的\"能\"，所以就按这个价格推进了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:09:13):\nOkay, there's a couple more things I want to chat about in the time that we have and then I know you have to run. One is around AI and the work you guys are doing there. I know that's been a big unlock. And then two, the stuff you're doing in the enterprise. Then if we have time, there's a question I want to ask that I think is a really interesting way you guys operate.",
+      "zh": "Lenny Rachitsky (01:09:13):\n好，剩下的时间里我还想聊几件事，我知道你之后还得赶时间。一是 AI，以及你们在这方面做的工作，我知道那是一个巨大的突破。二是你们在企业级市场上做的事情。如果还有时间，我还想问一个问题，关于你们一种我觉得特别有意思的运作方式。"
+    },
+    {
+      "en": "(01:09:29):\nLet's talk about AI first. It feels like there's this being in the right place at the right time. It feels like you guys have been building this for a while, and then AI just unlocked another stage in what you're able to do with email. Just talk about what you've done and what how you think about AI integrating into what you're doing, how it's enabled you to kind of take off again?",
+      "zh": "(01:09:29):\n先聊 AI 吧。感觉这有点像\"在对的时间出现在对的地点\"。感觉你们已经做了很久，然后 AI 恰好解锁了你们在邮件上能做的下一个阶段。说说你们做了什么，你怎么看待把 AI 融入你们正在做的事，它又是怎么让你们再次起飞的？"
+    },
+    {
+      "en": "Rahul Vohra (01:09:52):\nIt's true that sometimes startups boil down to being in the right place at the right time. We actually had a massive AI launch recently about two weeks ago, but even before then we had multiple flagship AI features. Our first AI feature was write with AI, jot down a few words and we'll turn them into a fully written email. We actually match the voice and tone in the emails you've already sent. So unlike Co-pilot, unlike Gemini, unlike basically every other email app, the email sounds like you. This AI feature is way more popular than I expected it to be. On average today, users are using it 37 times per week.",
+      "zh": "Rahul Vohra (01:09:52):\n确实，有时候创业公司成败就归结于是否在对的时间出现在对的地点。我们最近其实有一次大规模的 AI 发布，大概两周前，但在那之前我们就已经有多个旗舰级 AI 功能了。我们的第一个 AI 功能是\"用 AI 写作\"：随手写几个词，我们就把它变成一封完整的邮件。我们会匹配你已经发出的邮件里的语气和口吻。所以不像 Copilot，不像 Gemini，基本上不像其他任何邮件应用，这封邮件读起来就像你本人写的。这个 AI 功能的受欢迎程度远超我的预期。今天用户平均每周使用它 37 次。"
+    },
+    {
+      "en": "(01:10:33):\nNumber two, our next AI feature was auto summarize, which shows a one line summary above every conversation. And as new emails arrive, it updates instantly. Again, unlike Co-pilot and Gemini, it's pre-computed. One of the things we do is, we go above and beyond to make these features really premium and feel amazing. The next AI feature after that was instant reply. Imagine waking up to an inbox where every email already has a draft reply. You would simply edit and then send, and sometimes you wouldn't even need to edit. I can share because we just finished this analysis, that over 2024, the percentage of emails that are AI written and sent with Superhuman has grown four times just in one year.",
+      "zh": "(01:10:33):\n第二，我们的下一个 AI 功能是自动摘要，它会在每个会话上方显示一行摘要。有新邮件进来时，它会即时更新。同样，不同于 Copilot 和 Gemini，它是预先计算好的。我们做的一件事是，不惜多花功夫，把这些功能打磨得真正高端、体验惊艳。再下一个 AI 功能是即时回复。想象一下，早上醒来打开收件箱，每封邮件都已经有一份回复草稿。你只需要编辑一下然后发送，有时候甚至不用编辑。我可以分享一个数据，因为我们刚做完这项分析：整个 2024 年，通过 Superhuman 由 AI 撰写并发送的邮件占比，仅一年就增长了四倍。"
+    },
+    {
+      "en": "(01:11:20):\nThen if I remember correctly, the feature after that was Ask AI. Email of course, is this treasure trove of critical information, things like project statuses, customer communication, meeting updates, deal execution, and so much more. And for over 40 years we've had to rely on what we hilariously call, search. You have to remember senders, guess keywords, scan subject lines, and now you can just ask, \"Where is the queue one offsite?\" or, \"What are my flight details?\" Or, \"What is the top five most positive customer responses to the Ask AI launch?\" A task by the way, which previously used to take me 20 or 30 minutes to read through all the emails and then create that report now happening in less than five seconds.",
+      "zh": "(01:11:20):\n如果我没记错，再之后的功能是 Ask AI。邮件当然是一座关键信息的宝库，比如项目状态、客户沟通、会议更新、交易执行等等。而四十多年来，我们一直只能依赖那个被我们戏称为\"搜索\"的东西。你得记住发件人是谁，猜关键词，扫主题行。而现在你可以直接问：\"Q1 的 offsite 在哪儿？\"或者\"我的航班信息是什么？\"或者\"对 Ask AI 发布最正面的五条客户反馈是什么？\"顺便说一句，这个任务以前我得花二三十分钟读完所有邮件再整理出报告，现在不到五秒就完成了。"
+    },
+    {
+      "en": "(01:12:09):\nRecently we, like I said, announced our biggest evolution yet. Superhuman AI is constantly helping you. It's organizing your inbox. It's also making sure you never drop the ball. We have things that we call Auto Labels. You can now write a short prompt like job applications or requests to review work, and you can then immediately see when emails match that prompt, when people apply for a job or they ask you to review work. With Auto Reminders, if your email needs a response, Superhuman will now automatically set a reminder. You don't have to remember to do that and you'll never drop the ball again. All you need to do is hit send. With Auto Drafts, Superhuman will now automatically draft your follow-up emails for you and will soon be drafting replies to basically every email that needs a response.",
+      "zh": "(01:12:09):\n最近，就像我说的，我们宣布了迄今为止最大的一次进化。Superhuman AI 会持续不断地帮你。它在整理你的收件箱，也在确保你不会漏掉任何事。我们有个东西叫自动标签（Auto Labels）。你现在可以写一句简短的提示词，比如\"求职申请\"或\"请我审阅工作的请求\"，然后就能立刻看到哪些邮件符合这个提示——有人来应聘，或者有人请你审阅工作。有了自动提醒（Auto Reminders），如果你的某封邮件需要对方回复，Superhuman 现在会自动设置一个提醒。你不用记着去做这件事，也再不会漏掉任何事。你要做的只是点发送。有了自动草稿（Auto Drafts），Superhuman 现在会自动帮你起草跟进邮件，而且很快就要为基本上每一封需要回复的邮件起草回复了。"
+    },
+    {
+      "en": "(01:12:59):\nAnd finally, with what we call Workflows, you can now turn email into repeatable automated workflows. For example, I often get emails from people who are interested in working at Superhuman, and I would normally reply to that candidate and I would let them know that the team will take a look. I'll then forward to the original message, including any resume or any letter to our head of people and operations and ask her to reach out, if interested. With Workflows, I can now automate this entire process. It's, you can imagine, creating a little flowchart of what has to happen. Not only does that save a huge amount of time, with Workflows you don't even have to be in your inbox. In fact, you don't even have to be working. You could be on vacation while Superhuman AI is working for you.",
+      "zh": "(01:12:59):\n最后，借助我们称之为 Workflows（工作流）的功能，你现在可以把邮件变成可重复执行的自动化流程。举个例子，我经常收到想来 Superhuman 工作的人发来的邮件，通常我会回复这位候选人，告诉他团队会看一下；然后把原始邮件——包括简历或求职信——转发给我们的人力与运营负责人，请她在感兴趣的情况下主动联系对方。有了 Workflows，我现在可以把这整套流程自动化。你可以把它想象成画一张小小的流程图，把该发生的步骤串起来。这不仅省下大量时间，而且用 Workflows 时你甚至不必待在收件箱里。事实上，你连工作都不必在做。你可以去度假，让 Superhuman AI 替你干活。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:13:53):\nThis sounds like product market fit to me. This all sounds wonderful. It just makes sense. This is the stuff we've been promised, our underwater cities and flying cars and then just email that just works magically and replies for us and all these things. I love all these things you're doing.",
+      "zh": "Lenny Rachitsky (01:13:53):\n在我看来，这就是 product-market fit（产品市场契合）。这些听起来都很棒，就是顺理成章。这才是当初人们许诺给我们的东西——水下城市、飞行汽车，结果真正兑现的，是一个能神奇地运转、替我们回邮件、还能做各种事情的邮箱。我很喜欢你正在做的这些事。"
+    },
+    {
+      "en": "(01:14:08):\nFor folks that are building with AI. I'm curious, what's maybe been the biggest surprise, either good or bad, building so deeply on top of AI models that you think might be helpful for folks to just, \"Watch out for this,\" or, \"Hey, check this out.\"?",
+      "zh": "(01:14:08):\n对于那些正在用 AI 做产品的人，我很好奇：如此深度地构建在 AI 模型之上，最大的意外是什么？不管是好的还是坏的，有没有什么你觉得值得提醒大家\"小心这个坑\"，或者\"嘿，来看看这个\"的经验？"
+    },
+    {
+      "en": "Rahul Vohra (01:14:25):\nI think for me the biggest surprise has been how unpredictable the user love has been in terms of what they love and what they don't love. For example, write with AI. This sounds like a commodity feature and on all surface level it is. Every email app, every writing surface has a write with AI feature in. I would wager ours is the best at emails and surprisingly that's what we do. But the surprising thing was just how much people love it and how often it gets used. 37 times per user per week is still mind-blowing to me. I had not expected that, so that's the most surprising thing.",
+      "zh": "Rahul Vohra (01:14:25):\n对我来说，最大的意外是用户的喜爱程度太不可预测了——他们喜欢什么、不喜欢什么，完全出乎意料。比如 Write with AI（用 AI 写作）。这听起来像是个大路货功能，从表面上看也确实如此。每一个邮件应用、每一个写作界面都有\"用 AI 写作\"。我敢说我们在写邮件这件事上做得最好，而这恰恰就是我们在做的事。但令人意外的是，人们竟然这么喜欢它，用得这么频繁。每位用户每周使用 37 次，这个数字至今让我震惊。我完全没料到，所以这是最让我意外的一点。"
+    },
+    {
+      "en": "(01:15:11):\nAnd on the flip side, there were certain AI features where I did expect a ton of usage, but we didn't quite get the usage that we were perhaps hoping for. Hopefully I'm not AI Kramer, but basically everything I thought would work out well, people use it less than they thought they did. And everything where I was like, \"I don't know, but let's build the thing,\" people love that.",
+      "zh": "(01:15:11):\n反过来，也有一些 AI 功能，我原本预期会有大量使用，结果实际用量并没有达到我们的期望。希望我不是\"AI 版 Kramer\"（《宋飞正传》里那个总把一切搞反的角色），但基本上，凡是我认为会大获成功的，人们用得比预想的少；凡是我说\"我也说不准，但先做出来吧\"的，人们反而爱得不行。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:15:33):\nInteresting.",
+      "zh": "Lenny Rachitsky (01:15:33):\n有意思。"
+    },
+    {
+      "en": "Rahul Vohra (01:15:34):\nMaybe I should just create an anti-me to do AI road-mapping.",
+      "zh": "Rahul Vohra (01:15:34):\n也许我该造一个\"反向我\"，专门来做 AI 路线图。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:15:38):\nThat's in a simple agent right there, whatever Rahul says, do the opposite.",
+      "zh": "Lenny Rachitsky (01:15:38):\n这就是一个现成的 agent：Rahul 说什么，就反着做。"
+    },
+    {
+      "en": "Rahul Vohra (01:15:41):\nYeah.",
+      "zh": "Rahul Vohra (01:15:41):\n是啊。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:15:42):\nOkay. Another maybe a last topic. I know that you guys are starting to move into the enterprise. When people think of Superhuman, they think of it's consumer-y, it's for people, and you guys are doing a lot of work to make it a B2B enterprise product. For founders maybe that are starting to think about this transitioning from PLG to sales led and B2B enterprising, what have you learned about just what it takes to get to that point and what does that sales motion look like for you guys?",
+      "zh": "Lenny Rachitsky (01:15:42):\n好，再聊最后一个话题。我知道你们开始进军企业市场了。大家一想到 Superhuman，就觉得它很\"消费级\"，是给个人用的，而你们正在花大力气把它做成 B2B 企业产品。对于那些开始考虑从 PLG（产品驱动增长）转向销售驱动、转向 B2B 企业市场的创始人，你在\"要走到那一步需要什么\"这件事上学到了什么？你们的销售打法又是什么样的？"
+    },
+    {
+      "en": "Rahul Vohra (01:16:10):\nIn some ways, it's very like selling to prosumers, except these users are not coming from Gmail where prosumers would normally come from, they're coming from Outlook. And Outlook users have very different expectations to Gmail users. For example, Outlook users expect their email app to also be a fully featured calendar app, whereas Gmail users are happy with those two things being entirely different. As a result, we've invested in calendar very heavily and we continue to do so. There's only so much I can say, but it's pretty exciting.",
+      "zh": "Rahul Vohra (01:16:10):\n在某些方面，这很像卖给 prosumer（专业型消费者），只不过这些用户不是从 Gmail 过来的——prosumer 通常来自 Gmail——他们来自 Outlook。而 Outlook 用户和 Gmail 用户的期待非常不同。比如，Outlook 用户希望邮件应用同时也是一个功能完备的日历应用，而 Gmail 用户则完全接受这两者是分开的两个东西。因此我们在日历上投入了大量资源，而且还在继续投入。我能说的有限，但这确实相当令人兴奋。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:16:49):\n[inaudible 01:16:49].",
+      "zh": "Lenny Rachitsky (01:16:49):\n[听不清 01:16:49]。"
+    },
+    {
+      "en": "Rahul Vohra (01:16:48):\nOutlook users are also used to certain safeguards, like if you've used Outlook in an enterprise, warnings when a recipient is external to your domain or what Outlook users might know as sensitivity labels. And as a result we've built support for external recipient indicators and sensitivity labels. But in some ways it's very different to selling to prosumers because there are other stakeholders involved. For example, we've built support for enterprise mobile management by implementing Microsoft Intune.",
+      "zh": "Rahul Vohra (01:16:48):\nOutlook 用户还习惯了一些安全防护机制。比如你在企业里用过 Outlook 就知道，当收件人在你的域之外时会有警告，还有 Outlook 用户可能熟悉的敏感度标签（sensitivity labels）。为此我们做了外部收件人标识和敏感度标签的支持。但在另一些方面，这和卖给 prosumer 又很不一样，因为还牵涉到其他利益相关方。举个例子，我们通过接入 Microsoft Intune，实现了对企业移动设备管理的支持。"
+    },
+    {
+      "en": "(01:17:22):\nWe recently sold one of the big three strategy consulting firms, which is super exciting. I can't say which one, but they love Superhuman and they have thousands of people internally using Superhuman. This is after a year... They've been piloting for a year and then accelerating over the last few months. We only just got them the mobile app, believe it or not. Because, at an enterprise like that, there are significant controls on what a allowed compliant mobile app can and cannot do. For example, IT needs to be able to control which apps can save attachments or which apps you can copy and paste text into from email. And for many enterprises, those controls are super important.",
+      "zh": "(01:17:22):\n我们最近拿下了三大战略咨询公司中的一家，这特别令人兴奋。我不能说是哪一家，但他们非常喜欢 Superhuman，内部有数千人在用。这是在一年之后……他们试用了一年，最近几个月才开始加速铺开。说出来你可能不信，我们才刚刚给他们交付移动端应用。因为在这样的企业里，对一款合规的移动应用能做什么、不能做什么，有相当严格的管控。比如，IT 部门必须能够控制哪些应用可以保存附件，以及邮件里的文本可以复制粘贴到哪些应用里。对很多企业来说，这些管控至关重要。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:18:14):\nWow, okay. So it sounds like essentially just building all these features that large companies need, is kind of the road you're on right now.",
+      "zh": "Lenny Rachitsky (01:18:14):\n哇，好吧。所以听起来，你们现在走的这条路，本质上就是把大公司需要的这些功能一个个补齐。"
+    },
+    {
+      "en": "Rahul Vohra (01:18:21):\nExactly. And there's two stakeholders. There's the users, which are actually quite different because they're Outlook users and Calendar is one of the main ways that manifests. There's a whole bunch of other stakeholders, IT is one of them, but there are others as well. For example, companies this large have workplace management groups who want to see analytics of how people are working, how they can make their teams more efficient, so it truly is a multi-threaded sale with multiple stakeholders.",
+      "zh": "Rahul Vohra (01:18:21):\n没错。而且这里有两类利益相关方。一类是用户，他们其实 quite 不一样，因为他们是 Outlook 用户，日历就是这种差异最主要的体现之一。另一类是一大批其他利益相关方，IT 是其中之一，但还有别的。比如，这么大的公司会有职场管理部门，他们希望看到关于员工如何工作的分析数据，想知道怎样让团队更高效。所以这确实是一场多线并行、涉及多个利益相关方的销售。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:18:49):\nThey had a product from Linear on the podcast [inaudible 01:18:51], and he actually, I don't know if you heard that episode, but he talks about how they decide what to prioritize, the thing they never build is middle managers needing to track how their reports are doing and things like that. That's an interesting opportunity for you guys maybe to cut stuff. I don't know.",
+      "zh": "Lenny Rachitsky (01:18:49):\nLinear 的产品负责人上过这个播客 [听不清 01:18:51]，不知道你听没听过那一期，他讲到他们怎么决定优先级——他们绝不做的，就是中层管理者用来追踪下属表现之类的需求。这对你们来说也许是个砍掉一些东西的机会。我也说不好。"
+    },
+    {
+      "en": "(01:19:07):\nAnyway, I want to end on one more nugget. Okay, I'm glad we have time for this. You shared that you have this system internally at Superhuman for making decisions. You call it Single Decisive Reason, SDR. What is that?",
+      "zh": "(01:19:07):\n不管怎样，我想用一个干货收尾。还好我们有时间聊这个。你分享过，Superhuman 内部有一套做决策的方法，你们叫它 Single Decisive Reason（单一决定性理由），简称 SDR。这是什么？"
+    },
+    {
+      "en": "Rahul Vohra (01:19:22):\nSDR is a thinking tool that I picked up from Reid Hoffman during my time at LinkedIn. The idea here is that for important decisions, you should be able to identify one, one reason that on its own supports the decision. It's based on the observation that all too often we rely on a collection of weak reasons to justify decisions. It's very, very easy to do this. Imagine you are contemplating a decision, you write a list of the pros and the cons. There are three pros, but let's say there are 10 or 15 cons. The sheer number of cons, the effort of thinking them through, the time it took to write them down, is going to affect you, consciously or worse subconsciously. This is especially true, I've seen in group settings, which just in general are a little bit more risk averse and a little bit more consensus driven.",
+      "zh": "Rahul Vohra (01:19:22):\nSDR 是我在 LinkedIn 期间从 Reid Hoffman 那里学到的一个思考工具。核心想法是：对于重要决策，你应该能找出一个理由——仅仅这一个理由，本身就足以支撑这个决策。它基于这样一个观察：我们太常依赖一堆薄弱的理由来为决策辩护了。这么做非常容易。设想你正在斟酌一个决策，你列出利弊清单。利有三条，但弊假设有十条、十五条。弊的数量之多、把它们想清楚所费的力气、写下来所花的时间，都会影响你——有意识地影响，或者更糟，潜意识地影响。我发现这在群体场景中尤其明显，而群体决策总体上本来就更厌恶风险、更追求共识。"
+    },
+    {
+      "en": "(01:20:17):\nSo whenever anyone is making a decision and they bring that decision to me and they say, \"Well, we want to do this because of X, Y, Z, and there are multiple reasons.\" I ask them, \"What's the SDR? What's the single decisive reason?\" If they can't yet isolate it, that tells me they haven't yet figured out why they want to make the decision. It doesn't mean the decision is wrong, it just means that they haven't figured out the singular reason why we should do the thing. They can then go through their list of reasons and ask, \"Is this alone enough to support this decision?\" Meaning if this was true and all the other things were not true, would I still do it? And sometimes we still do, but actually sometimes we don't. We realize that a collection of weak reasons alone means that, for example, the outcome is less likely than we thought it was, or it was hiding a really strong reason on the other side of the decision.",
+      "zh": "(01:20:17):\n所以每当有人做决策、把这个决策拿到我面前，说\"我们想这么做，因为 X、Y、Z，理由有好几个\"，我就会问：\"SDR 是什么？那个单一决定性理由是什么？\"如果他们还找不出来，那就说明他们还没想清楚自己为什么要做这个决策。这并不意味着决策是错的，只是意味着他们还没找到那个唯一的、我们该做这件事的理由。接下来他们可以逐条审视自己的理由清单，问一句：\"仅凭这一条，足以支撑这个决策吗？\"也就是说，假如只有这一条成立、其他全都不成立，我还会做吗？有时候答案是仍然会做，但有时候答案是不会。我们会意识到，一堆薄弱理由堆在一起，可能意味着结果的达成概率比我们以为的要低，或者它掩盖了反对这个决策的那一侧一个非常有力的理由。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:21:11):\nThat is very cool. This is just when someone comes to you with a decision, the way you use this idea is, you ask them what's the single decisive reason?",
+      "zh": "Lenny Rachitsky (01:21:11):\n这太酷了。所以当有人带着一个决策来找你时，你运用这个方法的方式，就是问他：那个单一决定性理由是什么？"
+    },
+    {
+      "en": "Rahul Vohra (01:21:20):\nPretty much. Yeah. And what they can't do, obviously this happens, people are human and natural, they'll usually start mentioning three or four things, and that's fine. And then I will say, \"Okay, but if only one of those was true and you're still advocating for this decision, what is it?\" I think that's just a bar for a good decision.",
+      "zh": "Rahul Vohra (01:21:20):\n差不多就是这样。对。而他们做不到的是——当然这种情况确实会发生，人嘛，都是普通人，很自然——他们通常会一口气列出三四条理由，这没问题。然后我会说：\"好，但如果这里面只有一条成立，你依然主张做这个决定，那是哪一条？\"我觉得这就是判断一个好决策的门槛。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:21:40):\nWhy is that so important? Because you found that a bunch of low quality reasons just don't add up to a good reason to do something?",
+      "zh": "Lenny Rachitsky (01:21:40):\n为什么这一点这么重要？是因为你发现，一堆低质量的理由加起来，也凑不出一个做某件事的好理由？"
+    },
+    {
+      "en": "Rahul Vohra (01:21:50):\nMultiple reasons, which is ironic. But that's my SDR for why SDRs work. Which is yes, multiple low quality reasons rarely add up to a high quality reason to do something. But there are also other things as well, which is, any decision you take has an opportunity cost. Any feature you build is another feature that you didn't build. If we're going to build this for a collection of weak reasons, whereas we could build that for one strong reason, I'd much rather build that for one strong reason. Now this is all other things being equal, and these things often end up being quite complicated, but you can apply SDR all the way down. You just did that to me, what's my SDR for SDR?",
+      "zh": "Rahul Vohra (01:21:50):\n多条理由——这挺讽刺的。但这就是我为 SDR（单一决定性理由）之所以有效给出的 SDR。也就是说：没错，多条低质量的理由很少能叠加成一条高质量的理由。但还有别的原因：你做的任何决定都有机会成本。你造了某个功能，就意味着另一个功能没造。如果我们要为一堆薄弱的理由去做这个，而本可以为一个强有力的理由去做那个，那我宁愿为那一个强理由去做那个。当然，这是在其他条件相同的前提下，而现实中这些条件往往相当复杂，但你可以把 SDR 一路用到底。你刚才就是这么对我的——那我为 SDR 给出的 SDR 是什么？"
+    },
+    {
+      "en": "Lenny Rachitsky (01:22:30):\nThere we go. Rahul, is there anything that we haven't covered that you wanted to cover? Is there any last piece of wisdom you want to leave listeners with before we let you go?",
+      "zh": "Lenny Rachitsky (01:22:30):\n这就对了。Rahul，还有什么我们没聊到、但你想聊的吗？在我们放你走之前，有没有最后一点智慧想留给听众？"
+    },
+    {
+      "en": "Rahul Vohra (01:22:43):\nI feel good. I think we covered a lot. Thank you for asking amazing questions. This was really fun.",
+      "zh": "Rahul Vohra (01:22:43):\n我挺满足了。我觉得我们聊了很多。谢谢你提出这么多精彩的问题。这次真的很开心。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:22:51):\nThis was incredible. Okay, so let me just ask you this then. Where can folks find you online? Where can they check out Superhuman? What should they know before they try it out? And then just how can listeners be useful to you?",
+      "zh": "Lenny Rachitsky (01:22:51):\n这次太棒了。好，那我就问你这个吧。大家在网上哪里能找到你？在哪里可以了解 Superhuman？在试用之前他们应该知道些什么？还有，听众能怎么帮到你？"
+    },
+    {
+      "en": "Rahul Vohra (01:23:02):\nIf you want to find me online, I am generally on X. That is x.com/rahulvohra, R-A-H-U-L V-O-H-R-A. My DMs are open, so feel free to ping me. If you're going to do that, I would suggest also emailing me, that's rahul@superhuman.com, and hopefully I'll see your message soon.",
+      "zh": "Rahul Vohra (01:23:02):\n如果你想在网上找到我，我一般都在 X 上，就是 x.com/rahulvohra，R-A-H-U-L V-O-H-R-A。我的私信是开放的，随时可以找我。如果你打算这么做，我建议同时也给我发封邮件，地址是 rahul@superhuman.com，这样我应该能更快看到你的消息。"
+    },
+    {
+      "en": "(01:23:22):\nIf you haven't tried Superhuman, then gosh, what are you doing? This is my call to you to do so, because your time is worth more than whatever you think it might be. So go download Superhuman and give it a shot. Invite your team. The metrics are real. I know they sound like the kind of metrics that startups make up, but getting through your email twice as fast, responding one to two days sooner, saving four hours or more every single week, they're all real.",
+      "zh": "(01:23:22):\n如果你还没试过 Superhuman，天哪，你还在等什么？这就是我对你的号召，去试试吧，因为你的时间比你以为的更值钱。所以去下载 Superhuman，试一试。把你的团队也拉进来。那些数据是真的。我知道它们听起来像是创业公司编出来的那种数字，但处理邮件的速度快一倍、回复提前一到两天、每周省下四个小时甚至更多——这些全都是真的。"
+    },
+    {
+      "en": "(01:23:51):\nActually, speaking of which, the consulting firm I mentioned earlier, because they're so into data and into analysis, they wanted to corroborate those numbers for themselves, and so they did. They ran their own internal case study on Superhuman, and they were like, \"Yeah, you're saving our partners 3.3 hours per person per week. And there's only one other tool that we've bought that does that, which is ChatGPT. So thank you. We love Superhuman. We're rolling it out.\" If that sounds interesting to you or your company, please do give it a shot.",
+      "zh": "(01:23:51):\n说到这个，我之前提到的那家咨询公司，因为他们特别看重数据和分析，就想自己验证一下这些数字，于是他们真去做了。他们在内部对 Superhuman 做了一次案例研究，然后说：\"没错，你们让我们的合伙人每人每周省下 3.3 小时。我们买过的工具里只有一个也能做到这一点，那就是 ChatGPT。所以谢谢你们。我们爱 Superhuman，我们要全面铺开。\"如果这听起来对你或你的公司有吸引力，请务必试一试。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:24:25):\nThat is super cool. Reflecting back on what I imagine this conversation would look like, a lot of contrarian thinking and attention to detail, I think that's exactly what it was. Rahul, you're awesome. Thank you so much for being here.",
+      "zh": "Lenny Rachitsky (01:24:25):\n太酷了。回想我原本设想这场对话会是什么样子——大量的逆向思考和对细节的关注——我觉得它恰恰就是这样。Rahul，你太棒了。非常感谢你来这里。"
+    },
+    {
+      "en": "Rahul Vohra (01:24:39):\nThank you. Bye everyone.",
+      "zh": "Rahul Vohra (01:24:39):\n谢谢。大家再见。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:24:40):\nBye everyone.",
+      "zh": "Lenny Rachitsky (01:24:40):\n大家再见。"
+    },
+    {
+      "en": "(01:24:43):\nThank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review, as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com. See you in the next episode.",
+      "zh": "(01:24:43):\n非常感谢你的收听。如果你觉得这期内容有价值，可以在 Apple Podcasts、Spotify 或你常用的播客应用上订阅本节目。也请考虑给我们打个分或留个评论，这真的能帮助其他听众找到这档播客。你可以在 lennyspodcast.com 上找到所有往期节目，或了解更多关于本节目的信息。下期见。"
+    }
+  ]
+}

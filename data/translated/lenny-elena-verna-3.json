@@ -1,0 +1,1007 @@
+{
+  "id": "lenny-elena-verna-3",
+  "title": "Elena Verna 3.0: Product-led growth & AI monetization loops",
+  "author": "Elena Verna × Lenny Rachitsky",
+  "org": "PLG 增长专家",
+  "category": "AI 工具与编程",
+  "type": "podcast",
+  "url": "https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/elena-verna-30/transcript.md",
+  "wordCount": 17297,
+  "zhCharCount": 34992,
+  "audioFile": "/data/audio/lenny-elena-verna-3.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:38:24.935Z",
+  "summaryData": {
+    "title_zh": "Elena Verna：那些永远不奏效的增长策略，以及真正该用的增长框架",
+    "one_liner": "增长不是招个人就能解决的魔法——创始人先跑通PMF和数据，再谈增长团队。",
+    "summary": "这是 Lenny Rachitsky 播客史上首位三度回归的嘉宾 Elena Verna。她曾在 Miro、Amplitude、Dropbox、SurveyMonkey 主导增长，并为 Superhuman、MongoDB、Netlify 等数十家公司提供顾问服务。这次她把矛头对准行业里最顽固的迷信：一份「永远不奏效却仍被反复投入资源」的增长清单，加上三个她最信赖的增长思考框架。她的核心判断很反直觉——增长团队的解雇率甚至高于 CMO，根源不是人不行，而是公司在错误的阶段用错误的方式期待增长。她主张创始人主导增长（founder-led growth）：在拿到扎实的 PMF（留存良好、Sean Ellis 测试高分）和足以支撑实验的数据量之前，不要组建增长团队；有些公司到 1~2 亿美元 ARR 才建团队，反而更健康，因为全公司都被训练成对增长负责，而不是把责任外包给一个孤岛。她还给出销售驱动与产品驱动的招聘次序判断，并直言品牌重塑/官网改版几乎从未带来实质业绩提升，以及「所有举措都是实验」是一种瘫痪性疾病。对产品、增长与设计从业者而言，这是一次难得的祛魅：先问阶段与前提，再谈战术。",
+    "key_points": [
+      "过早招增长负责人是最常见的致命错误：创始人必须自己把公司带到 100 万、500 万乃至 1000 万美元 ARR，PMF 与分发方式无法外包给一份漂亮简历；有公司直到 1~2 亿美元 ARR 才建增长团队，且越晚建越好，因为全公司会因此学会为增长负责。",
+      "组建增长团队有两个硬前提：一是扎实的 PMF（用户不仅来解决问题，还留得下来，可用 Sean Ellis「离不开你的产品」比例衡量），二是数据——「10 个客户不是数据，那是一张 Google Sheet」，没有可分析、可提出假设、可做实验的用户量就别谈增长团队。",
+      "招聘次序取决于钱怎么收：销售驱动型公司应先招销售，销售承担变现、激活与留存，此时所谓「增长营销团队」往往只是改了名的 demand gen（顺便让薪资报价高出 20~30%）；只有当自助式（freemium/试用/产品主导激活变现）开始产生收入时，增长岗才应排在销售之前。",
+      "另外两条被她点名的无效动作：新 CMO 上任后的品牌重塑或官网改版「从未见过带来有意义的业绩结果」，常常只是个人品味的投射；以及把每一项增长举措都做成实验——她称之为「一种让人瘫痪的疾病」，会让团队丧失下重注的判断力。"
+    ],
+    "quotes": [
+      "要搞清楚你的产品市场匹配以及如何把它分发出去，这不是你能外包给别人的事。不会有人拿着一份闪亮的简历过来挥一挥魔杖，病毒传播、注册、付费、留存就全都出现了。",
+      "幽默是让人卸下防备最好的方式，它能指出我们每天面对的痛点与困境，而不让任何人进入防御状态——因为我们都能嘲笑自己生活的荒诞。"
+    ],
+    "tags": [
+      "产品驱动增长",
+      "增长团队搭建",
+      "PMF",
+      "B2B SaaS",
+      "创始人主导增长",
+      "增长框架"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# The ultimate guide to product-led sales | Elena Verna",
+      "zh": "# 产品驱动销售的终极指南 | Elena Verna"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 访谈实录"
+    },
+    {
+      "en": "Elena Verna (00:00:00):\nGrowth is a fairly new field. You have a lot of renowned interest in growth hacks, like what is the sure things to get growth. In the age of social media everybody and anybody tries to share their tips and tricks. Oftentimes things that are completely out of context or they are very specific to one example and actually do not apply as a pattern.",
+      "zh": "Elena Verna (00:00:00):\n增长是一个相当新的领域。大家对增长黑客（growth hack）抱有极大的兴趣，比如到底有什么办法能确保增长。在社交媒体时代，人人都想分享自己的技巧和窍门。而这些东西往往完全脱离了上下文，或者只适用于某一个特定案例，根本无法作为一种通用模式来套用。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:21):\nWe're going to start with growth tactics that never work. If you see these items on your roadmap, you should probably not do them. What's number one?",
+      "zh": "Lenny Rachitsky (00:00:21):\n我们先从那些永远不管用的增长战术说起。如果你在自己的路线图上看到这些事项，那你大概就不该去做。第一条是什么？"
+    },
+    {
+      "en": "Elena Verna (00:00:26):\nWe live in tech. There's always lots of startups and startups obviously looking to grow. There is a huge misconception in the field that in order to get growth going, you need a growth team. To figure out your product market fit and how to distribute it, it's not something that you can outsource to somebody.",
+      "zh": "Elena Verna (00:00:26):\n我们身处科技行业。创业公司总是层出不穷，而创业公司显然都想增长。这个领域里有一个巨大的误解：以为要把增长做起来，就得先有一支增长团队。但要搞清楚你的产品市场匹配（PMF），以及怎么把它分发出去，这件事是没法外包给别人的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:42):\nPowerful words. I'm loving this list already.",
+      "zh": "Lenny Rachitsky (00:00:42):\n说得很有力。我已经开始喜欢这份清单了。"
+    },
+    {
+      "en": "Elena Verna (00:00:45):\nNumber two, this was my favorite and it might be a little spicy. Never ever once have I seen a rebrand or redesign, especially of UK marketing site produce good performance results. New CMO comes in designing their website or designing the brand as if it was reflection of their personal taste, and oftentimes it's promised with our acquisition is going to go up and it never materializes into anything meaningful.",
+      "zh": "Elena Verna (00:00:45):\n第二条，这是我最喜欢的一条，可能也有点扎心。我从来没有见过一次品牌重塑或重新设计——尤其是营销官网的改版——能带来好的业绩结果。新来的 CMO 上任，重新设计网站、重新设计品牌，仿佛那是在体现他个人的审美品味，而且往往还伴随着一句承诺：\"我们的获客量会涨上去。\"可这从来没有兑现成任何有意义的成果。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:01:12):\nA lot of contrary intakes here, I love this.",
+      "zh": "Lenny Rachitsky (00:01:12):\n这里有好多反共识的观点，我很喜欢。"
+    },
+    {
+      "en": "Elena Verna (00:01:14):\nNumber three, if every single one of your initiatives that you're doing on growth is an experiment that's a problem. It's almost like a disease, like a paralyzing disease.",
+      "zh": "Elena Verna (00:01:14):\n第三条，如果你在增长上做的每一件事都是一次实验，那就是个问题。这几乎像一种病，一种让人瘫痪的病。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:01:28):\nToday my guest is Elena Verna, my first ever third time repeat guest. Elena is the smartest person that I know on B2B Growth. She's also hilarious. She's led growth at companies like Miro Amplitude, Dropbox, and SurveyMonkey. She's advised dozens of companies on growth including Superhuman, MongoDB, Netlify, Similarweb, Sanity, Maze, so many more. In our conversation, Elena shares 10 growth strategies and tactics that never work yet that she keeps seeing people and companies invest lots of resources into. She also covers her three favorite growth frameworks that help you wrap your head around how to think about growth, and she also does a short dive into the non-traditional career paths that we both went down. If you spend any time working on product growth or lead people or work with people working on growth, this episode is for you. If you enjoy this podcast, don't forget to subscribe and follow it in your favorite podcasting app or YouTube. It's the best way to avoid missing feature episodes and it helps the podcast tremendously. With that, I bring you Elena Verna.",
+      "zh": "Lenny Rachitsky (00:01:28):\n今天我的嘉宾是 Elena Verna，她是我第一位第三次回访的嘉宾。在 B2B 增长这件事上，Elena 是我认识的最聪明的人。她还特别幽默。她曾在 Miro、Amplitude、Dropbox 和 SurveyMonkey 等公司负责增长。她还为几十家公司提供过增长咨询，包括 Superhuman、MongoDB、Netlify、Similarweb、Sanity、Maze，等等等等。在这次对话中，Elena 分享了 10 条永远不管用、但她不断看到人和公司往里投入大量资源的增长策略与战术。她还讲了自己最喜欢的三个增长框架，帮你理清该如何思考增长；此外她也简短聊了聊我们俩走过的那些非传统职业路径。如果你的工作涉及产品增长，或者你在带团队、在与做增长的人共事，这一期就是为你准备的。如果你喜欢这个播客，别忘了在你常用的播客 App 或 YouTube 上订阅并关注它。这是避免错过后续节目最好的方式，也对这个播客帮助极大。接下来，就请听我与 Elena Verna 的对话。"
+    },
+    {
+      "en": "(00:02:32):\nThis episode is brought to you by Sinch the customer communications cloud. Here's the thing about digital customer communications, whether you're sending marketing campaigns, verification codes or account alerts, you need them to reach users reliably. That's where Sinch comes in. Over 150,000 businesses, including eight of the top 10 largest tech companies globally use Sinch's API to build messaging, email and calling into their products. And there's something big happening in messaging that product teams need to know about, Rich Communication Services or RCS, think of RCS as SMS 2.0. Instead of getting texts from a random number, your users will see your verified company name and logo without needing to download anything new. It's a more secure and branded experience, plus you get features like interactive carousels and suggested replies.",
+      "zh": "(00:02:32):\n本期节目由客户通信云平台 Sinch 赞助播出。关于数字化客户通信，有一点很关键：无论你发送的是营销活动、验证码还是账户提醒，你都需要它们可靠地送达用户。这正是 Sinch 的用武之地。超过 15 万家企业——包括全球十大科技公司中的八家——都在使用 Sinch 的 API，把消息、邮件和通话能力构建进自己的产品。而在消息领域，正在发生一件产品团队必须知道的大事：富通信服务（Rich Communication Services，简称 RCS）。你可以把 RCS 理解为 SMS 2.0。用户收到的不再是一个陌生号码发来的短信，而是经过验证的公司名称和 logo，而且无需下载任何新东西。这是一种更安全、更有品牌感的体验，此外你还能用上互动轮播卡片、建议回复等功能。"
+    },
+    {
+      "en": "(00:03:22):\nAnd here's why this matters. US carriers are starting to adopt RCS. Sinch is already helping major brands send RCS messages around the world and they're helping Lenny's podcast listeners get registered first before the rush hits the US market. Learn more and get started at sinch.com/Lenny. That's S-I-N-C-H.com/Lenny.",
+      "zh": "(00:03:22):\n这件事之所以重要，原因在于：美国的运营商已经开始采用 RCS。Sinch 已经在帮助各大品牌在全球范围内发送 RCS 消息，并且正在帮助 Lenny 播客的听众抢在这股热潮涌入美国市场之前先行完成注册。了解更多并开始使用，请访问 sinch.com/Lenny。也就是 S-I-N-C-H.com/Lenny。"
+    },
+    {
+      "en": "(00:03:45):\nThis episode is brought to you by Vanta. When it comes to ensuring your company has top-notch security practices, things get complicated fast, now you can assess risk, secure the trust of your customers, and automate compliance for SOC 2, ISO 27001, HIPAA and more with a single platform, Vanta. Vanta's market-leading trust management platform helps you continuously monitor compliance alongside reporting and tracking risks. Plus, you can save hours by completing security questionnaires with Vanta AI. Join thousands of global companies that use Vanta to automate evidence collection, unify risk management, and streamline security reviews. Get $1,000 off Vanta when you go to Vanta.com/Lenny. That's V-A-N-T-A.com/Lenny.",
+      "zh": "(00:03:45):\n本期节目由 Vanta 赞助播出。要确保公司具备一流的安全实践，事情很快就会变得复杂。现在，你可以用一个平台——Vanta——来评估风险、赢得客户信任，并自动化 SOC 2、ISO 27001、HIPAA 等合规工作。Vanta 市场领先的信任管理平台，能帮你持续监控合规状况，同时进行风险报告与追踪。此外，借助 Vanta AI 填写安全问卷，你还能省下好几个小时。全球已有数千家公司使用 Vanta 来自动收集证据、统一风险管理、简化安全审查。访问 Vanta.com/Lenny，即可减免 1,000 美元。也就是 V-A-N-T-A.com/Lenny。"
+    },
+    {
+      "en": "(00:04:40):\nElena, thank you so much for being here. Welcome back to the podcast, our first ever third-time repeat guest. What an honor Dancing if you're not watching on video. Thank you for being here. I was actually just looking at our first episode, which we recorded almost over two years ago, September of 2022, and someone just today left a comment. People are still finding and watching it, and this comment encapsulates why I love having you on this podcast. This person said, \"Wow, every word from Elena encapsulates years of knowledge. This is one to digest, slowly go back to and put on repeat. Thanks for sharing your experience with the world\"",
+      "zh": "(00:04:40):\nElena，非常感谢你来这里。欢迎回到播客，你是我们第一位第三次回访的嘉宾。（如果你没在看视频的话——我正在这儿跳舞呢。）真是莫大的荣幸。谢谢你来。我刚才还在翻我们的第一期节目，那是差不多两年多以前录的，2022 年 9 月，而就在今天还有人留了评论。大家仍在找到并观看那一期，而这条评论恰好概括了我为什么这么喜欢请你上这个播客。这个人说：\"哇，Elena 说的每一个字都浓缩了多年的积累。这是一期需要慢慢消化、反复回看、循环播放的节目。谢谢你把自己的经验分享给全世界。\""
+    },
+    {
+      "en": "Elena Verna (00:05:23):\nThank you for having me. And my north star metric is insights per minute. That's what I try to use whenever I have any live meetings with people so it squarely fits within what I'm optimizing for. That's great.",
+      "zh": "Elena Verna (00:05:23):\n谢谢你邀请我。我的北极星指标是\"每分钟洞察数\"（insights per minute）。只要和人有任何实时交流，我都会尽量以此为准，所以这完全契合我在优化的目标。太好了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:05:37):\nThat needs to be my KPI on this podcast, \"Insights per minute.\"",
+      "zh": "Lenny Rachitsky (00:05:37):\n这也该成为我这个播客的 KPI——\"每分钟洞察数\"。"
+    },
+    {
+      "en": "Elena Verna (00:05:40):\nI think you have it. I think your insights per minute is pretty high.",
+      "zh": "Elena Verna (00:05:40):\n我觉得你已经做到了。我觉得你的每分钟洞察数相当高。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:05:44):\nThat is. I do shoot for that, although I have learned you also needed to feel good and feel their story. There's an interesting combo stuff. You can't just be insight, insight, insight.",
+      "zh": "Lenny Rachitsky (00:05:44):\n确实。我是朝这个目标努力的，不过我也学到，你还得让人感觉良好、让人感受到他们的故事。这里面有一种有意思的组合。你不能只是洞察、洞察、洞察。"
+    },
+    {
+      "en": "Elena Verna (00:05:54):\nIt's all about how you present them too. Storytelling is a big portion of it actually to stick.",
+      "zh": "Elena Verna (00:05:54):\n关键还在于你怎么把它们呈现出来。要让洞察真正留下来，讲故事其实占了很大比重。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:06:00):\nAlready insight. That's an insight right there. There's two areas that I want to spend time on with you, and these are areas I know you've been thinking a lot about. One is growth tactics that never work, that people keep spending time on and waste their time on. And I know you have a nice list of things you've seen that just don't work that people keep trying. And then two is growth frameworks, your favorite growth frameworks to help people wrap their mind around how to think about growth and grow their product. We're going to start with growth tactics that never works. Maybe just frame what we're going to talk about, talk about what this list and collection of tactics that we're going to talk about is.",
+      "zh": "Lenny Rachitsky (00:06:00):\n这就已经是一条洞察了。刚才那句就是一条洞察。有两个领域我想和你好好聊聊，我知道这也是你一直在深入思考的方向。一是那些永远不管用、人们却不断花时间、白白浪费时间的增长战术。我知道你有一份很不错的清单，列的都是你见过根本行不通、但大家还在反复尝试的做法。二是增长框架，也就是你最喜欢的那些增长框架，帮人们理清该如何思考增长、如何让自己的产品增长起来。我们先从永远不管用的增长战术开始。要不你先给我们框定一下，我们要聊的这份清单、这组战术到底是什么。"
+    },
+    {
+      "en": "Elena Verna (00:06:36):\nGrowth is a fairly new field compared to marketing or product management or engineering. There's a lot of people that are now accumulated that have 10 years or so experience, but there's also a lot of newcomers and because there's ratio of actually newcomers, it's much higher than those people that have five, 10 years of experience of doing growth. You have a lot of renowned interest in growth hacks. What is the sure things to get growth? What is the sure thing to get that metric up? How can I contribute to success with the company the fastest way possible? All of these shortcuts and obviously in the age of social media where everybody and anybody tries to share their tips and tricks and this and that, people are grasping for oftentimes things that are completely out of context or they are very specific to one example and actually do not apply as a pattern or simply not even applicable to their type of business whatsoever.",
+      "zh": "Elena Verna (00:06:36):\n相比市场营销、产品管理或工程，增长是一个相当新的领域。现在已经积累了不少有十年左右经验的人，但同时也有大量新人涌入，而且新人的比例远远高于那些做了五年、十年增长的人。于是大家对增长黑客抱有极大的兴趣：有什么办法能确保增长？有什么办法能确保那个指标涨上去？我怎样才能以最快速度为公司的成功做出贡献？全都是这类捷径。而在社交媒体时代，人人都想分享自己的技巧窍门、这个那个，人们抓到的往往是完全脱离上下文的东西，或者只适用于某一个特定案例、根本无法作为通用模式套用的东西，甚至压根就不适用于他们自己的业务类型。"
+    },
+    {
+      "en": "(00:07:35):\nThere's just a lot of failure happening in growth teams. Actually, I think growth teams are becoming one of those departments that has a higher head of growth firing rate than even CMOs because people are coming in, there's a bunch of expectations, \"Hey, you're ahead of growth or you are a growth pm or you're a growth marketer, you're supposed to drive growth.\" And when that growth does not happen, here comes the axe and people off they go and the recycle and cycle starts all over in order to populate those positions. I think that there's just a lot of misinformation I would say probably out there in terms of what growth actually is and how it should be done in the companies. And today I just want to cover some of the biggest ones that I see as a patterns as I'm advising companies, as I'm operating in companies because it's just so blatant yet there's very few pieces of information on this for people to learn from.",
+      "zh": "(00:07:35)：\n增长团队里正在发生大量的失败。事实上，我觉得增长团队正在变成这样一个部门：增长负责人的被解雇率甚至比 CMO 还高。因为人招进来了，一堆期待压上来——\"你是增长负责人，或者你是增长 PM、增长营销，你就该把增长做出来。\"可一旦增长没出现，斧头就落下来了，人走人换，然后为了填上这些岗位，整个循环又从头开始。我觉得外面关于\"增长到底是什么\"\"在公司里该怎么做增长\"的错误信息实在太多了。今天我想聊聊我在给公司做顾问、在公司里实操时反复看到的那些最典型的误区，因为它们太明显了，可供大家学习的相关信息却又少得可怜。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:08:31):\nAmazing. What's number one?",
+      "zh": "Lenny Rachitsky (00:08:31)：\n太好了。第一条是什么？"
+    },
+    {
+      "en": "Elena Verna (00:08:34):\nNumber one, I have to start with hiring. There's lots of positions open all the time. There's so many from head of growth to growth PM there's a lot of rotation, as I said that is happening in the field. Very few growth people actually stay in the job for over a year or two years. There's a lot of constant churn and constant rehiring. And when you doing hiring, there's a lot of mistakes that are actually happening in hiring that I just want to start off on the list. It's not a roadmap item, but oh my gosh, there's just so much fault that is happening here. And I did write about it on your blog of hiring for growth. There's a little bit of a reference to that and one of the biggest latent issues that I see is hiring too soon for growth.",
+      "zh": "Elena Verna (00:08:34)：\n第一条，我必须从招聘说起。岗位一直在放出来，从增长负责人到增长 PM，数量非常多，就像我说的，这个领域的人员流动很大。真正能在一个岗位上待满一两年的增长人很少，一直是不断的流失、不断的重新招聘。而在招聘这件事上，有很多错误正在发生，我想把它放在清单的第一位。它不是一条路线图上的事项，但天哪，这里出的错实在太多了。我在你的博客上写过一篇关于增长招聘的文章，这里会稍微引用一下。而我看到的最大的隐性问题之一，就是过早地为增长招人。"
+    },
+    {
+      "en": "(00:09:17):\nWe live in tech, there's always lots of startups. Startups are obviously looking to grow and there is a huge misconception in the shield that in order to get growth going, you need a growth team, absolutely not true. In order to get the growth going in the company, a founder and the founding team have to figure out how to make it grow to the first, let's say a million, 5 million, 10 million in ARR. Some of the companies don't even create growth teams until they're a hundred, 200 million in ARR because to figure out your product market fit and how to distribute it's not something that you can outsource to somebody. It's not somebody that with a shiny resume can come over and all of a sudden wave a magic wand and all of a sudden you have viral campaigns and a bunch of signups coming through and everybody's paying and everybody's retaining.",
+      "zh": "(00:09:17)：\n我们身处科技行业，创业公司永远层出不穷。创业公司当然都想增长，而这个圈子里有一个巨大的误解：以为要让增长跑起来，就得有一支增长团队。这完全不对。要让公司的增长跑起来，创始人和创始团队必须先自己搞清楚，怎么把 ARR 做到第一个——比方说一百万、五百万、一千万美元。有些公司甚至到了一亿、两亿美元 ARR 才组建增长团队，因为找到产品市场契合点（PMF）、想清楚怎么分发产品，这件事你没法外包给别人。不是随便找个简历漂亮的人过来，挥一挥魔法棒，突然之间就有了病毒式传播的活动、涌进来一堆注册，人人都付费、人人都留存。"
+    },
+    {
+      "en": "(00:10:09):\nThat just doesn't happen. I see that mistake happening a lot. I really believe that the founder led growth is not being popularized enough that you do not need growth teams until you actually can start running experiments on your user base, which means that you have volume of users that you can learn from and optimize and innovate on, and that first wave of growth has to be founder led.",
+      "zh": "(00:10:09)：\n这种事根本不会发生。我看到这个错误一再上演。我真心认为，\"创始人主导增长\"这件事被讲得还不够多：在你真正能对自己的用户群跑实验之前，你并不需要增长团队——所谓能跑实验，意味着你有足够体量的用户，可以从中学到东西、做优化、做创新。而第一波增长，必须由创始人来主导。"
+    },
+    {
+      "en": "(00:10:35):\nAnd there's two specific reasons that I incur on, which is before you have growth team, before you would think about growth team first you need to have solid PMF, product market fit, means that you have a solution to a problem and you have customers not only coming in and solving that problem with your solution, but they're also retaining and staying with you. There is a good retention. You can use channel score of how many people would say that they cannot live without your product as well, but there's some sort of PMF. And then number two, you have data growth cannot function without data. If you have 10 users or 10 customers, that's not data, that's a G-sheet with your customers and you don't need a growth team for that. Until you have data that you can actually do an analysis and you can create hypotheses on and you can start applying experimentation, don't even think about growth team.",
+      "zh": "(00:10:35)：\n我会强调两个具体前提。也就是说，在你有增长团队之前、在你开始考虑增长团队之前，第一，你得有扎实的 PMF，也就是产品市场契合：你针对某个问题给出了解决方案，而且客户不只是进来用你的方案解决了这个问题，还会留下来、持续用下去。留存要好。你也可以用 Sean Ellis 那个指标——有多少人会说\"没有你的产品我就活不下去\"——总之得有某种形式的 PMF。第二，你得有数据。增长离不开数据。如果你只有 10 个用户、10 个客户，那不叫数据，那是一张记着客户的 Google 表格，你不需要为此配一支增长团队。在你拿到能做分析、能据此提出假设、能开始跑实验的数据之前，连增长团队这个念头都别动。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:11:32):\nJust to summarize a few of the things you just said, just for folks, you basically have seen startups look for a head of growth to join and solve their growth problem and your insight there is just almost always that is not going to be the solution to your problem until you have strong retention already, have a really high score on the channel score if don't have a ton of data yet and party advice is just the founder should continue to do this for as long as possible. A million ARR is one milestone a lot of people recommend. To your point, a lot of companies wait lot longer.",
+      "zh": "Lenny Rachitsky (00:11:32)：\n我把你刚才说的几点替大家总结一下：你基本上看到很多创业公司想招一位增长负责人进来，替他们解决增长问题；而你的判断是，这几乎从来都不是问题的解法——除非你已经有了很强的留存，Sean Ellis 那个指标的分数很高，也有了足够多的数据。你的建议是，创始人应该尽可能长久地自己扛这件事。一百万美元 ARR 是很多人推荐的一个里程碑，但正如你所说，很多公司会等得更久。"
+    },
+    {
+      "en": "Elena Verna (00:12:06):\nYes. And honestly, the longer you wait, the better it is because that way your entire company will be trained to be responsible for growth as opposed to putting this one island with a growth team and saying, \"They're going to be growing,\" and what is the rest of the company doing? Honestly, the longer you wait, the better.",
+      "zh": "Elena Verna (00:12:06)：\n是的。老实说，等得越久越好。因为这样整个公司都会被训练成\"人人对增长负责\"，而不是划出一座孤岛叫增长团队，然后说\"增长交给他们了\"——那公司其他人干什么呢？说真的，等得越久越好。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:12:24):\nAs you talk about this, sales is a part of what you described here, like hiring your first sales person. And I guess how do you think about your first head of growth versus salesperson? Is there anything advice there is? Like for B2B SaaS, you probably don't hire head of growth for even longer, you hire sales first or what's your advice?",
+      "zh": "Lenny Rachitsky (00:12:24)：\n说到这儿，销售也是你描述的这套逻辑的一部分，比如招第一个销售。那你怎么比较第一位增长负责人和第一位销售？这里有什么建议吗？比如做 B2B SaaS，可能招增长负责人的时间还要更晚，先招销售？你的建议是什么？"
+    },
+    {
+      "en": "Elena Verna (00:12:42):\nIt depends on how you're actually going to collect the monies. If your money collection is going to happen through sales team primarily, then you absolutely should be hiring sales way before growth. In fact, in the sales led companies, growth teams are not necessarily needed even that much. You might have a growth marketing team, which is really a demand gen team that is rebranded for growth marketing so they can charge you 20 to 30% more in their salaries, but at the end of the day, sales is doing your monetization. They are doing your activation, they are doing your retention and success efforts. For sales like companies, yeah, higher sales, absolutely. Unless you're starting to do self-serve revenue.",
+      "zh": "Elena Verna (00:12:42)：\n这取决于你到底靠什么收钱。如果收钱主要靠销售团队，那你绝对应该先招销售，远早于招增长。事实上，在销售驱动的公司里，增长团队甚至未必那么必要。你可能会有一支\"增长营销团队\"，其实就是需求挖掘（demand gen）团队换了个\"增长营销\"的名头，好让他们的薪资要价高出 20% 到 30%。但说到底，帮你变现的是销售，做激活的是销售，做留存和客户成功的也是销售。所以对销售驱动的公司来说，没错，先招销售，绝对的。除非你开始做自助式（self-serve）收入。"
+    },
+    {
+      "en": "(00:13:23):\nYou're trying to have product sell itself through potentially freemium acquisition, trial acquisition or you actually having product led activation, monetization, that's when you would need a growth person. If you're starting with self-serve monetization, growth hire should be frankly first before sales. Your sales are going to be more opportunistic in nature versus if you sales led company, go ahead, hire sales, wait for growth until you are ready to overlay product-led growth on top of your sales motion.",
+      "zh": "(00:13:23)：\n如果你想让产品自己把自己卖出去——通过免费增值获客、试用获客，或者你真的在用产品来完成激活和变现——这时候你才需要增长的人。如果你是从自助式变现起步的，那坦白说，增长应该排在销售前面先招，你的销售会更偏机会型。反过来，如果你是销售驱动的公司，那就先招销售，增长可以等，等到你准备好在销售动作之上叠加产品驱动增长的时候再说。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:13:57):\nThat's an excellent clarification. Basically what I'm hearing, the advice is hire your ahead of growth only when you have clear product market fit and you're a product-led company and beyond a millionaire ARR ideally something like that.",
+      "zh": "Lenny Rachitsky (00:13:57)：\n这个澄清非常到位。我听到的建议基本上是：只有当你已经有清晰的产品市场契合、是一家产品驱动的公司，并且 ARR 过了一百万美元、最好是更多的时候，才去招增长负责人。"
+    },
+    {
+      "en": "Elena Verna (00:14:11):\nRight. And I won't say you're product-led company. You are relying on product-led motion to resolve a lot of the growth levers within you because you don't have to be fully product-led company. But if product, let's say acquires people, let's say with the SEO or SEM, and then its product is meant to activate them and then sales closes them, sales would be obviously important as well, but growth would have to come in a little bit sooner as well. If you have any product-led components where product is responsible for acquisition, activation, monetization or retention, that's where growth comes in.",
+      "zh": "Elena Verna (00:14:11)：\n对。不过我不会说\"你必须是产品驱动的公司\"，而是说你在依靠产品驱动的动作来解决内部很多增长杠杆——你不必是完全产品驱动的公司。但假如产品负责获客，比如通过 SEO 或 SEM 把人带进来，然后由产品完成激活，最后由销售成交，那销售显然也很重要，但增长也得稍微早一点进场。只要你有产品驱动的环节，让产品去负责获客、激活、变现或留存中的任何一环，增长就该在那里介入。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:14:48):\nWe talked deeply about that specific topic in our first conversation, just for folks, want to go deeper there. There's lot there.",
+      "zh": "Lenny Rachitsky (00:14:48)：\n这个话题我们在第一次对谈里深入聊过，如果有朋友想再深挖，那里有很多内容。"
+    },
+    {
+      "en": "Elena Verna (00:14:53):\nI need to bring it back. This is keeps happening.",
+      "zh": "Elena Verna (00:14:53)：\n我得把它再拎回来。这事一直在发生。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:14:55):\nI love that.",
+      "zh": "Lenny Rachitsky (00:14:55)：\n我很喜欢这点。"
+    },
+    {
+      "en": "Elena Verna (00:14:55):\nI need to repeat it. You need to repeat it three times right before it sticks to people. Hopefully this is the third time.",
+      "zh": "Elena Verna (00:14:55)：\n我得重复讲。一件事得重复三遍，才能真正刻进人们脑子里。希望这次是第三遍。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:15:01):\nAbsolutely. I'm only saying that because people may be wanting more of what you're describing and I will point them to our first episode, which gives deep on that one topic.",
+      "zh": "Lenny Rachitsky (00:15:01)：\n完全同意。我之所以提这个，是因为可能有人想听更多关于你说的这些内容，我会把他们指向我们的第一期节目，那一期专门深聊了这个话题。"
+    },
+    {
+      "en": "Elena Verna (00:15:09):\nAmazing.",
+      "zh": "Elena Verna (00:15:09)：\n太好了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:15:10):\nExcellent. Anything else before we move on to number two?",
+      "zh": "Lenny Rachitsky (00:15:10)：\n很好。在进入第二条之前，还有别的要补充吗？"
+    },
+    {
+      "en": "Elena Verna (00:15:13):\nNo, let's move on to number two.",
+      "zh": "Elena Verna (00:15:13)：\n没有了，我们直接进第二条吧。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:15:14):\nLet's do it.",
+      "zh": "Lenny Rachitsky (00:15:14)：\n那就开始。"
+    },
+    {
+      "en": "Elena Verna (00:15:16):\nNumber two, this is on the other side on the matured company where I see a trend over and over, and it's becoming even more prominent right now of when companies growth slows down, which inevitably happens for a lot of businesses, it happens for a variety of reasons. We're not going to go into the reasons as to why growth can be slowing down and then they hire a shiny growth head to fix the problem, to basically saying, \"Our business is slowing down. We are on the decline. We're going to bring this person, or we're going to put this team together and our growth is going to accelerate.\" That just does not happen. If you have the overall business slowing down, your head of growth is destined to fail because the reason business is slowing down is much deeper than not having a growth team.",
+      "zh": "Elena Verna (00:15:16):\n第二点，这是另一头的情况——成熟公司。我反复看到一个趋势，而且现在越来越明显：当公司增长放缓时（这对很多企业来说是不可避免的，原因也五花八门，我们就不展开讨论增长为什么会放缓了），他们的做法是招一个光鲜亮丽的增长负责人来解决问题， basically 就是说：\"我们的业务在放缓，我们在走下坡路。我们要把这个人请进来，或者组建这样一个团队，然后我们的增长就会重新加速。\"但这根本不会发生。如果整个业务都在放缓，你的增长负责人注定会失败，因为业务放缓的原因，远比\"缺一个增长团队\"要深得多。"
+    },
+    {
+      "en": "(00:16:03):\nGrowth team can optimize, growth can maybe lift it by 10, 15%. Maybe that's enough for you. Even that is on the upper end of what growth team will be able to do if there is a slow-down trajectory. But what's important is that if you have core product and core marketing issues, growth team will not be able to fix them for you. You're going to have to address the big elephant in the room as to why business is slowing down in the first place as opposed to just plopping a growth team on the issue and expecting them to do miracles while the rest of the business continues chugging on the same trajectory that caused the slowdown in the first place.",
+      "zh": "(00:16:03):\n增长团队能做的是优化，也许能把指标拉升 10%、15%。也许这对你来说就够了。但在下行的轨迹里，这已经是增长团队所能做到的上限了。关键在于：如果你的核心产品和核心营销出了问题，增长团队是没法替你解决的。你必须正视房间里那头大象——业务当初为什么会放缓，而不是往问题上硬塞一个增长团队，指望他们创造奇迹，同时业务的其余部分还沿着导致放缓的那条老路继续往前跑。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:16:41):\nWow, I've never heard this point before and it's such an important one and it's very related to your first point. Growth isn't going to build a product people want, they will help you grow it",
+      "zh": "Lenny Rachitsky (00:16:41):\n哇，这个观点我从没听人讲过，而且太重要了，跟你第一点也高度相关。增长团队不会帮你做出人们想要的产品，他们只是帮你把它做大。"
+    },
+    {
+      "en": "Elena Verna (00:16:53):\nExactly.",
+      "zh": "Elena Verna (00:16:53):\n完全正确。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:16:54):\nIf your business is slowing, your product market fit basically might be disappearing and growth isn't solving that problem.",
+      "zh": "Lenny Rachitsky (00:16:54):\n如果你的业务在放缓，那基本上意味着你的 product-market fit（产品市场契合）可能正在消失，而增长解决不了这个问题。"
+    },
+    {
+      "en": "Elena Verna (00:16:59):\nDisappearing, it may be degrading, it may be being eaten by a competitor because there's somebody that is stomping on your territory. The point is growth can amplify great product market fit and growth can help you grow faster once you are already growing. But if you are slowing down and you have issues with either your go-to-market strategy or your core product strategy with your core product market fit, growth is going to be absolutely helpless to do anything. And it's honestly, it's a huge waste of money because at those size of the companies, you would make fairly large growth teams in order to tackle every single product flow and interface that is already out there and invented.",
+      "zh": "Elena Verna (00:16:59):\n正在消失，也可能是在退化，或者被竞争对手蚕食——有人正在踩你的地盘。重点是：增长能放大优秀的 product-market fit，在你已经处于增长状态时帮你长得更快。但如果你正在放缓，而且问题出在你的 go-to-market 策略、核心产品策略或核心的 product-market fit 上，那增长完全无能为力。说实话，这也是巨大的资金浪费，因为到了那个体量的公司，你会组建相当庞大的增长团队，去覆盖已经上线、已经做出来的每一条产品流程和每一个界面。"
+    },
+    {
+      "en": "(00:17:45):\nIt's a huge expense. ROI on it, maybe at least one to one. What you put into it, you might get that much out of it, but it's not going to be enough to create a J curve of the reacceleration by just relying on growth team. I think it's just like this is where the name growth team plays against it because, \"We're looking for growth. Do you have a growth team?\" No. I don't have a better idea by the way how to name it, but this is where I think it's misunderstood that there's the silver bullet of a perfect head of growth, perfect growth team that can reverse the trajectory of the business.",
+      "zh": "(00:17:45):\n这是一笔巨额开销。ROI 大概最多也就一比一：投进去多少，可能就收回多少，但这不足以靠增长团队本身画出一条重新加速的 J 型曲线。我觉得恰恰是\"增长团队\"这个名字害了它——\"我们要增长。你们有增长团队吗？\"顺便说一句，我也想不出更好的叫法。但误解就出在这里：大家以为存在一颗银弹，一位完美的增长负责人、一支完美的增长团队，就能扭转业务的走势。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:18:26):\nThen for folks that are thinking about, \"Wow, maybe I should be hiring head of growth,\" when should you hire head of growth? When you're an established company,",
+      "zh": "Lenny Rachitsky (00:18:26):\n那对于正在琢磨\"哇，也许我该招个增长负责人\"的人来说，什么时候该招增长负责人？当你已经是一家成熟公司的时候……"
+    },
+    {
+      "en": "Elena Verna (00:18:33):\nIf you are declining in your revenue growth or whatever other metric that you're looking at, your weekly active users or whatnot, see at least that you're able to plateau it so you can stop the decline. There is already a visible trajectory that your core product and your core marketing teams are able to at least reverse the degradation of the metrics. Ideally, you would even start to see some immediate signs of life that there is potential in the business, in the pockets, and then you can put growth into it to really blow it up to the full extent. But if you are on a decline, just don't do it because there's going to be very disappointing results in the year or so.",
+      "zh": "Elena Verna (00:18:33):\n如果你的营收增速，或者你关注的其他任何指标——周活跃用户之类的——正在下滑，至少要看到你能把它拉平，止住跌势。也就是说，已经有明确的迹象表明，你的核心产品团队和核心营销团队至少能扭转指标的恶化。理想情况下，你甚至已经开始看到一些立竿见影的复苏信号，说明业务的某些角落里还有潜力，这时候你再投入增长，把它彻底放大到极致。但如果你还在下行通道里，就别做，因为接下来一年左右的结果会让你非常失望。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:19:18):\nAwesome. Great one, let's move on. Number three.",
+      "zh": "Lenny Rachitsky (00:19:18):\n太棒了。这条很好，我们继续。第三点。"
+    },
+    {
+      "en": "Elena Verna (00:19:23):\nNumber three, this is my favorite, and it might be a little spicy because if there's any marketers listening out here, but doing rebrand more specifically, homepage redesign to drive growth. This is what hurts me so much and I've lived through so many of these and never ever once have I seen a rebrand or redesign, especially a UK marketing site, produce good performance results. Now, there's many reasons as to why you might want to do a rebrand, why you might want to design your marketing site because you're trying to enter a new market, new category, your product has evolved and you need to do a full update. But those are almost like it's a logging indicator that something needs to change and you're changing it and then you know that you're going to have to optimize the hell out of it in order to actually bring it even to the previous performance results.",
+      "zh": "Elena Verna (00:19:23):\n第三点是我的最爱，可能会有点辛辣——尤其是在座如果有做营销的朋友——具体说就是：靠品牌重塑，尤其是官网首页改版来驱动增长。这件事让我特别难受，我经历过太多次了，而我从来没有见过一次品牌重塑或改版，尤其是营销官网的改版，能带来好的业绩结果。当然，你想做品牌重塑、想重新设计营销官网，理由可以有很多：你要进入一个新市场、新品类，你的产品演进了，需要做一次全面更新。但这些几乎就像是一个滞后指标，说明有些东西必须变了，于是你去改；而你心里清楚，改完之后你得拼命优化，才能把它拉回到原来的表现水平。"
+    },
+    {
+      "en": "(00:20:22):\nIt's like a stepping stone back, but there is a much bigger room for upside that you can get to, but you are going to have to work to get to that upside. But yet so many companies, there's a story that happens all the time. I hire a new CMO, new CMO comes in, they're like, \"What's inside my house here? My house is not designed to my liking. Let me repaint these walls. I want this shade of blue. Let me put the couches over here.\" And they start almost designing their website or designing the brand as if it was reflection of their personal taste. And oftentimes it's promised with our acquisition is going to go up, our category penetration is going to go up, our education or awareness is going to go up.",
+      "zh": "(00:20:22):\n它像是往后退了一步，但换来的是更大的上行空间——只不过你得付出努力才能拿到那份上行收益。可偏偏那么多公司，同一个剧本反复上演：我招了一位新 CMO，新 CMO 一进来就说：\"我这房子里都是些什么？这房子不合我的品味。我把这些墙重新刷一遍吧，我要这种蓝。沙发挪到这边来。\"他们开始按自己的个人审美去设计网站、设计品牌。而且往往还伴随着承诺：我们的获客会上升，品类渗透率会上升，用户教育或认知度会上升。"
+    },
+    {
+      "en": "(00:21:10):\nAnd it never materializes into anything meaningful because again, if you're doing it as a step towards unlocking new global maxima, sure, I love that. Do it. Go after it. Know that you have a ton of work ahead of you in order to actually unlock that global maxima. But to ever promise a homepage redesign or marketing site redesign in order to drive more acquisition is a failed promise that is going to be led by lots of agency money spending, often a million dollars plus, lots of arguing about which shade of blue your brand color is going to be, and eight to 10 months at the minimum of development and very lackluster results afterwards.",
+      "zh": "(00:21:10):\n但这些从来不会兑现成任何有意义的结果。再说一遍，如果你把它当作通往新的全局最优解的一步，那没问题，我很赞成，去做，去争取——只要你知道，前面有一大堆活儿等着你，才能真正解锁那个全局最优。但如果承诺\"首页改版\"或\"营销官网改版\"能带来更多获客，那就是一个注定落空的承诺：过程中要花掉大把代理商费用，通常一百万美元起步，还要为品牌色到底该用哪种蓝吵个不停，开发周期最少八到十个月，最后拿到的结果乏善可陈。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:21:58):\nOh man, I'm loving this list already. This is great. To your point, it may still be worth doing if you're coming into it eyes wide open, this isn't going to drive growth, but we're setting ourselves up for a future brand that's world-class and we know our current brand stinks and our homepage needs to be refreshed. If you're aware, it's not going to drive growth, it might be okay.",
+      "zh": "Lenny Rachitsky (00:21:58):\n天哪，我已经爱上这份清单了。太好了。顺着你的话说，如果你是睁大眼睛、心里有数地去做，那可能还是值得的：这不会带来增长，但我们是在为未来打造一个世界级的品牌打基础，我们清楚现在的品牌很糟糕，首页也确实该翻新了。如果你明白它不会驱动增长，那也许没问题。"
+    },
+    {
+      "en": "Elena Verna (00:22:19):\nEvery single time I've seen a marketing site at least rebrand, it's been a step back in performance that then is being treated as a fire drill to fix. Just don't do it if you expect immediate results out of it, or at least educate the team on how long it's going to take to get to the point where you think that there's going to be upside away from your original brand.",
+      "zh": "Elena Verna (00:22:19):\n我见过的每一次营销官网品牌重塑，表现上都是倒退一步，然后就变成一场救火演习，全员抢修。如果你指望它立刻见效，那就别做；至少要让团队明白，要走到你认为能超越原有品牌、真正产生上行收益的那个点，需要多长时间。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:22:48):\nI've experienced this not just with marketing sites, but most redesigns. Redesign of the product.",
+      "zh": "Lenny Rachitsky (00:22:48):\n这种情况我不只在营销官网上见过，大多数改版都是这样。产品改版也是。"
+    },
+    {
+      "en": "Elena Verna (00:22:53):\nProduct redesign. How much product and engineering work comes into just changing a logo in your product or changing colors? It's insane. With no results ever, there's no results.",
+      "zh": "Elena Verna (00:22:53):\n产品改版。仅仅是在产品里换个 logo、换套配色，就要投入多少产品和工程的工作量？简直离谱。而且从来没有任何结果，就是没有结果。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:23:06):\nAnd to your point, it's like, \"We've spent six months redoing onboarding. Everything we've built builds on this new design and experience, we can't not launch it. Every team is working on this new world, we're just going to launch it and then we're going to claw back. We're going to figure out how to get it back.\" That's how it goes.",
+      "zh": "Lenny Rachitsky (00:23:06):\n而且正如你说的，情况往往是这样：\"我们已经花了六个月重做 onboarding（新手引导）。我们做的所有东西都建立在这套新设计和新体验之上，不可能不上线。每个团队都在这个新版本上干活，我们就先上线，然后再一点点抢回来，想办法把指标追回去。\"事情就是这么发展的。"
+    },
+    {
+      "en": "Elena Verna (00:23:26):\nIt's a new starting point and that starting point is going to be much lower than your current optimized experience that you have. Whether it's well optimized or not optimized, it doesn't matter. It's gone through some level of optimization versus rebrand is always a shot in the dark. It might be prettier, sure, but that doesn't mean it's going to perform well. Obviously never say never. Sometimes it might work, and if it worked for you, I am so glad. But that's an outlier and don't treat it as a pattern.",
+      "zh": "Elena Verna (00:23:26):\n那是一个新的起点，而这个起点会比你现有那套已经优化过的体验低得多。不管它优化得好还是根本没优化，都无所谓——它至少经历过某种程度的优化，而品牌重塑永远是一次盲赌。它可能更好看，没错，但这不代表它表现会更好。当然，话不能说死。有时候它确实管用，如果它对你管用，我真心为你高兴。但那是个例外，别把它当成规律。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:23:57):\nAnd I was just going to say, I think everyone listening to this that is working on something like this is probably thinking, \"No, I think we have a good shot at this.\"",
+      "zh": "Lenny Rachitsky (00:23:57):\n我正想说，我觉得正在听这期节目、手上又在做类似事情的人，大概都在想：\"不，我觉得我们这次挺有戏的。\""
+    },
+    {
+      "en": "Lenny Rachitsky (00:24:00):\n... is working on something like this is probably thinking, \"No, I think we have a good shot at this. We've really thought deeply about this and it might actually be really positive.\" In your experience, it sounds like you've seen it work occasionally, or is it just never?",
+      "zh": "Lenny Rachitsky (00:24:00):\n……手上在做类似事情的人，大概都在想：\"不，我觉得我们这次挺有戏的。我们真的深入思考过这件事，结果说不定会非常好。\"以你的经验来看，听起来你偶尔见过它奏效，还是说从来就没成过？"
+    },
+    {
+      "en": "Elena Verna (00:24:15):\nThe best I've ever seen is that it produced net neutral results and it produced us better ability to optimize towards something bigger. That's the best case scenario. So if you're working on it, my biggest advice is not to say you stop. Just understand that the goal here is not to drive at launch, in the seven-day readout after launch, some increased performance.",
+      "zh": "Elena Verna (00:24:15):\n我见过最好的情况，也就是结果打平，同时让我们更有能力朝着更大的目标去做优化。这就是最好的情形了。所以如果你正在做这件事，我最大的建议不是让你停下来，而是要明白：这里的目标不是在上线时、在上线后第七天的复盘里，拿到某种性能提升。"
+    },
+    {
+      "en": "(00:24:38):\nThe goal here should be, we will launch, we will probably see a hit, model out and forecast for a hit, and then give yourself two to three months at the minimum, ideally more like six months, to really optimize it back to a good standing where it can potentially outperform. But you need to bake in that three to six months of work after the launch, which is what a lot of companies and teams forget to do because they just move on. Because it's like big initiative, big pop, and off we go to our next project.",
+      "zh": "(00:24:38):\n目标应该是：我们会先上线，很可能会看到一次下跌——建模和预测时就按会下跌来算——然后给自己至少两到三个月，理想情况下是六个月左右，把它真正优化回一个良好的水平，届时才有可能超过原来。但你必须把上线后这三到六个月的工作量提前算进去，而这恰恰是很多公司和团队忘记做的，因为他们做完就往下走了。毕竟这是个大项目、大动作，搞完就奔赴下一个项目了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:25:08):\nI love that we're only at number three. This is amazing. Let's do number four.",
+      "zh": "Lenny Rachitsky (00:25:08):\n我很喜欢我们才讲到第三条这一点。太精彩了。我们来聊第四条吧。"
+    },
+    {
+      "en": "Elena Verna (00:25:13):\nOkay. Number four is obsessing over your competition. Okay, so there's a little bit of a gotcha here. I tear down companies all the time. I have thousands of Gmail accounts that I sign up for any and every product. I go through their entire experience. I look at their monetization strategies. I look at their activation. I do it across direct competition of the company that I'm working with as well. I want to know what I'm playing against.",
+      "zh": "Elena Verna (00:25:13):\n好。第四条是过度盯着竞争对手。这里有个小小的陷阱。我一直在拆解各家公司的产品。我有几千个 Gmail 账号，用来注册各种各样的产品。我会走完它们的整个体验流程，研究它们的变现策略，研究它们的新用户激活。对我所服务公司的直接竞品，我也一样这么做。我得知道自己在跟谁过招。"
+    },
+    {
+      "en": "(00:25:45):\nSo knowing what your competition is doing is extremely important. Being inspired by some aspects of what your competition is doing in their experience is a wonderful place to originate an ideation or potentially try to implement into your product as well. But blatantly saying, \"Hey, we're going to copy all of these best tactics or all of these flows because, hey, they're doing better than us. Let's just rip them and do exactly the same. Why isn't our onboarding looks the same as this onboarding? This company is so successful.\"",
+      "zh": "(00:25:45):\n所以，了解竞争对手在做什么极其重要。从竞品体验中的某些方面获得启发，是一个很好的创意起点，也可以考虑把它落到自己的产品里。但明目张胆地说：\"嘿，我们要把这些最佳战术、这些流程全都抄过来，因为人家做得比我们好。直接扒下来，一模一样照做。为什么我们的新手引导跟人家的不一样？这家公司多成功啊。\""
+    },
+    {
+      "en": "(00:26:20):\nThat's where things really go wrong because every single experience is very unique to their customer, to their channel. You don't even know if you're getting their actual experience or you use some tester cell or you're getting some personalized thing based on where you signed up from, who you said that you are. So you don't even know what actually the overall thing looks like most of the time and putting that into your product, it just leads to very subpar results. And there's a lot of drive, especially to have it as a shortcut. \"Okay, we don't want to go through this ideation or user research. We don't want to do user interviews, but we don't want to do A/B testing. It works for them. It must work for us. Let's just go and do it.\" And it fails 95% of the time.",
+      "zh": "(00:26:20):\n问题就出在这里，因为每一套体验都高度依赖于它自己的客户、自己的渠道。你甚至不知道自己看到的是不是他们真实的体验，还是被分到了某个测试组，或者拿到的是根据你从哪里注册、你自称是什么人而生成的个性化版本。所以大多数时候，你根本不知道整体到底是什么样，把这些东西塞进自己的产品，只会带来非常糟糕的结果。而且大家特别倾向于把它当捷径：\"好吧，我们不想走一遍构思或用户调研的流程，不想做用户访谈，也不想做 A/B 测试。这对他们有效，那对我们肯定也有效。直接照做吧。\"结果 95% 的情况下都会失败。"
+    },
+    {
+      "en": "(00:27:08):\nNow, there are certain pieces that I would rightly recommend. I already said inspiration. I use it for inspiration all the time. I'm like, \"Okay, what's cool? What is everybody doing?\" So because I want to just stay in the know on what other people are implementing and hopefully if it's in the control experience, it works and it worked better. I use web archives a ton for locked out pages too. I'm like, okay, how did it look last year? Why does their whole page look this way, or the pricing page? And I analyze that and I try to extrapolate some results.",
+      "zh": "(00:27:08):\n当然，有些部分我是会正经推荐的。我刚才说了灵感。我一直拿它来找灵感。我会想：\"好，有什么酷的？大家都在做什么？\"因为我就是想随时掌握别人在落地什么东西，而且如果那是对照组的体验、并且效果更好，那就更有参考价值了。对于需要登录才能看到的页面，我也会大量使用网页存档。我会想，好，去年它长什么样？为什么他们整个页面、或者定价页要做成这样？我会去分析，并试着从中推断出一些结论。"
+    },
+    {
+      "en": "(00:27:40):\nI also think that there is a lot of patterns you start to notice as you start tearing down all of these companies. You're like, \"Oh, these elements are always the same.\" That means all of these companies are arriving to these things and they seem to be winning elements. And you can take those elements and put them into your product, but you can never skip the ideation, the design, the user research, the customer interview, the experimentation step.",
+      "zh": "(00:27:40):\n我还觉得，当你开始拆解所有这些公司时，会注意到很多规律。你会想：\"哦，这些元素总是一样的。\"这说明所有这些公司都得出了同样的做法，而它们看起来就是有效的元素。你可以把这些元素拿来放进自己的产品，但你绝不能跳过构思、设计、用户调研、客户访谈和实验验证这些步骤。"
+    },
+    {
+      "en": "(00:28:04):\nAnd you should always balance it with actually innovating yourself in your product. Because copying competition is like the fastest way to mediocrity because you'll never be a leader if you copied somebody else. Leader is by default is somebody that is able to separate themselves from the pack in something else. And if you are trying to just be, I don't know who is ever trying to be the mediocre middle of the pack, but maybe it's a good starting point, but never the end goal.",
+      "zh": "(00:28:04):\n而且你应该始终把它与在自己产品里真正做创新这两件事平衡好。因为抄袭竞争对手是通往平庸最快的路——如果你抄别人，你永远成不了领导者。所谓领导者，本质上就是在某件事上能把自己和其他人区分开来的人。如果你只是想……我不知道谁会一心想做那个平庸的中间选手，但那也许是个不错的起点，绝不该是终点。"
+    },
+    {
+      "en": "(00:28:37):\nThe only other thing that I'll say before I'll stop talking is benchmarks. Benchmarks are also very dangerous here to use because benchmarks are usually done on all of the competition, on all of the softwares out there. And the way people define numbers is so different from company to company. Even if you look as something as simple as signups. Okay, how many signups should you be on average getting? Or your conversion from prospecting visitor to a signup? Or from a signup to activated user? It's so depends on how do you define prospect visitor? Some companies define it as all traffic. Some define it as new traffic. Some of them define it on the new IP address, new persistent id. How Google analytics defines it. How Amplitude defines it.",
+      "zh": "(00:28:37):\n在我闭嘴之前，还想说一件事：基准数据（benchmarks）。在这里用基准数据也很危险，因为基准通常是基于所有竞争对手、市面上所有软件做出来的。而各家公司对数字的定义方式差别极大。哪怕你看的是注册量这么简单的指标也一样。好，你平均应该拿到多少注册？或者从潜在访客到注册的转化率是多少？从注册到激活用户的转化率又是多少？这完全取决于你怎么定义\"潜在访客\"。有的公司定义为全部流量，有的定义为新流量，有的按新 IP 地址、新的持久化 ID 来定义。Google Analytics 是怎么定义的，Amplitude 又是怎么定义的。"
+    },
+    {
+      "en": "(00:29:21):\nSo all of these definitions are so different. So taking also any benchmark that is derived from competition and saying, \"This is where we should be,\" is also so dangerous because it might not even be applicable depending on how you define the metric. And one of the things that all of those benchmarking data fails is to actually look at specific definitions. And that's not to say that benchmarks are not extremely valuable data point in your decision making because it's an input that you should leverage to say what it could be possible. But to just blindly it and set it is just a sure way to fail any of your initiatives and efforts.",
+      "zh": "(00:29:21):\n所有这些定义都千差万别。所以，拿任何一个源自竞品的基准数据来说\"我们就该做到这个水平\"，同样非常危险，因为按你对指标的定义方式，它可能根本不适用。而所有这些基准数据的一个通病，就是没有去看具体的定义。这并不是说基准数据不是决策中极有价值的数据点——它是你应该利用的一项输入，用来判断什么是有可能做到的。但盲目照搬、直接把它设成目标，那就是让你的任何项目和努力必然失败的稳妥办法。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:30:04):\nYou're telling me that there's no shortcuts?",
+      "zh": "Lenny Rachitsky (00:30:04):\n你是在告诉我，根本没有捷径？"
+    },
+    {
+      "en": "Elena Verna (00:30:10):\nI wish there were. I mean, I've been doing this for over 15 years. If there were any shortcuts, I'd be all over them. There are patterns and there are frameworks, but there's no shortcuts.",
+      "zh": "Elena Verna (00:30:10):\n我倒希望有。我是说，我做这行已经十五年以上了。要真有捷径，我早就扑上去了。有规律，也有框架，但没有捷径。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:30:20):\nSo people hearing this, they're like, \"Okay, don't copy the competition. Use it for inspiration.\" It's a little hard to know exactly the line between those two. Is there an example that you can think of where you took really interesting inspiration from someone and it worked for a company you're working with? Or you copied someone and it's just like, \"Oh, that failed. That was a bad idea.\"",
+      "zh": "Lenny Rachitsky (00:30:20):\n听到这里的人可能会想：\"好吧，别抄竞争对手，把它当灵感来源。\"但这两者之间的界线到底在哪，有点难把握。你能想到什么例子吗——你从别人那里获得了特别有意思的启发，并且在你服务的公司身上奏效了？或者你抄了某个人，结果就是\"唉，失败了，这是个坏主意\"。"
+    },
+    {
+      "en": "Elena Verna (00:30:41):\nI use competition to understand the general framework of how people collect some information or resolve certain steps. So, for example, a sharing model so many products like, \"Hey, can you share this with somebody?\" Well, you can go and spend so much time of figuring out how it should look. Or you can go to Slack, you can go to Figma, you can go to Nero, you can go to Notion. Like, okay, Google, how are they doing sharing model? You can look at all of that and say, \"Okay, here's all of the common elements that all of them have. Here's the pieces that I think will apply to my product. Here's things that do not, and here's what I can derive from it.\"",
+      "zh": "Elena Verna (00:30:41):\n我用竞品来理解人们收集某类信息、或完成某些步骤的通用框架。比如分享机制，很多产品都会问：\"嘿，你能把这个分享给别人吗？\"你可以花大量时间去琢磨它该长什么样。或者你可以去看看 Slack、看看 Figma、看看 Miro、看看 Notion。比如 Google，他们的分享机制是怎么做的？你可以把这些都看一遍，然后说：\"好，这是它们共有的所有元素；这是我认为适用于我产品的部分；这是不适用的部分；这是我能从中提炼出来的东西。\""
+    },
+    {
+      "en": "(00:31:19):\nI use it as an input into ideation, but I never use it as a destination for the result, if that makes sense. Because it's very helpful to not start from scratch. The empty start problem is real and competition is a wonderful way to not have that and to have input into it, but never to just say, \"Oh, we can skip the design cycle off we go,\" or, \"Just slap our colors on it. If it works for them, it's going to work for us.\" So I have extensive Nero boards with everybody's onboarding flows, with everybody's pricing pages, their sharing model, their invite colleagues models that I reference all the time.",
+      "zh": "(00:31:19):\n我把它当作构思的一项输入，但绝不把它当成结果的终点——如果这么说你能理解的话。因为不用从零开始，是非常有帮助的。\"空白起步\"的问题是真实存在的，而竞品是摆脱它、为构思提供输入的绝佳途径，但绝不能因此就说：\"哦，我们可以跳过设计环节，直接开干\"，或者\"把我们的配色刷上去就行。既然对他们有效，对我们也会有效。\"所以我在 Miro 上存了大量看板，收录了各家的新手引导流程、定价页、分享机制、邀请同事的机制，我会经常翻看参考。"
+    },
+    {
+      "en": "(00:32:00):\nBut they've never been the exact thing that I would use for any company as opposed to say, \"Hey, I think this is a great starting point for you. Here are the things that I think will work very well for your company and for your product and take these elements. The rest you need to go and do themselves, so at least that way there's a starting point.\"",
+      "zh": "(00:32:00):\n但我从来不会把它们原封不动地拿来给某家公司用。我会说：\"嘿，我觉得这是个很好的起点。这些是我认为对你们公司、你们产品会很有效的东西，把这些元素拿走。剩下的你得自己去做——至少这样你有个起点。\""
+    },
+    {
+      "en": "(00:32:22):\nAnd this is why I also started doing a lot more of my own, almost, prototypes, like skeletons of here's the elements that you should do in these flows. I have one for pricing page, I have one for homepage, but you need to put in your own [inaudible 00:32:36] into it, in order for it to actually work.",
+      "zh": "(00:32:22):\n这也是为什么我开始更多地做自己的原型，差不多就是骨架：这些流程里你应该包含哪些元素。我有一个定价页的，有一个首页的，但你必须把自己的[听不清 00:32:36]填进去，它才能真正起作用。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:32:39):\nWhat made me realize this back in the day was thinking at Airbnb, especially, thinking about people looking at our flow and being like, they've got it all figured out. We're just going to copy what they've done, so thoughtful and have tested everything. And knowing how that has not happened and how so much of this was guesswork and we hate so much of it. Just thinking about people trying to copy this thinking we know what we're doing. It's like, \"What are you guys even thinking?\"",
+      "zh": "Lenny Rachitsky (00:32:39):\n当年让我意识到这一点的，是在 Airbnb 的时候，尤其是想到别人看着我们的流程会想：他们全都想明白了，我们照抄就行，考虑得多周到，什么都测过了。而我知道事实根本不是这样，其中大量都是瞎猜，我们自己都讨厌里面很多东西。一想到有人要抄这些、还以为我们知道自己在干什么，我就想说：\"你们到底在想什么啊？\""
+    },
+    {
+      "en": "Elena Verna (00:33:02):\nOh my God, I actually had that happen to me. At Dropbox not so long ago, somebody reached out and they're like, \"Oh, I looked.\" It was like some page on activation flow and they're like, \"Oh, I love this page. This is so cool. I love what you've done here. I'm going to go take it to my company.\" I'm like, \"We haven't touched it in 10 years. This page is only visible for small cohort of people. Please don't do it. Please don't copy it. It performs like shit. I know it's out there, but it's not meant to be out there. Nobody thoughtfully put it out there.\" So that's definitely a huge failure point that you can run into.",
+      "zh": "Elena Verna (00:33:02):\n天哪，这事真在我身上发生过。就在不久前，在 Dropbox，有人来找我，说：\"哦，我看了……\"是某个激活流程的页面，他们说：\"我太喜欢这个页面了，太酷了，你们这里做得真好，我要拿回我们公司用。\"我说：\"这页面我们十年没动过了。它只对一小撮人可见。求你别这么干，别抄它。它的表现烂得要命。我知道它挂在外面，但它本来不该在外面，没有人是深思熟虑之后把它放出去的。\"所以这绝对是个你可能踩到的大坑。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:33:42):\nRight, if it's like a fancy company, assume they're just so smart and diligent about every little pixel and decision.",
+      "zh": "Lenny Rachitsky (00:33:42):\n对，如果是家光鲜的公司，大家就默认他们对每一个像素、每一个决策都又聪明又严谨。"
+    },
+    {
+      "en": "Elena Verna (00:33:48):\nIf people only knew of how much craziness is happening in those big companies and how much chaos there is.",
+      "zh": "Elena Verna (00:33:48):\n要是人们知道那些大公司里有多少荒唐事、有多混乱就好了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:33:57):\nOh man, that's a whole other podcast episode.",
+      "zh": "Lenny Rachitsky (00:33:57):\n哎，那够再聊一整期播客了。"
+    },
+    {
+      "en": "Elena Verna (00:33:59):\nWhole other podcasts, yes.",
+      "zh": "Elena Verna (00:33:59):\n好几期都够，是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:34:00):\nOkay, number five.",
+      "zh": "Lenny Rachitsky (00:34:00):\n好，第五条。"
+    },
+    {
+      "en": "Elena Verna (00:34:02):\nOkay, I have this one. It's a little bit Meta, but I see it happening all the time. We love to think that our problems are unique. I'm working in this company and we have this gross problem and we need to go and figure out the solution from the grounds up. Maybe this is a little bit related to the competition point, but I'm very sorry to break it to all of you, but your problem is not unique. I am 99% sure of that. Your problem has been felt by somebody somewhere in probably many, many places and you trying to re-engineer solution is time lost to market and has a huge opportunity cost.",
+      "zh": "Elena Verna (00:34:02):\n好，这条有点元（meta），但我一直看到它发生。我们总爱觉得自己的问题是独一无二的。我在这家公司，我们有个特别棘手的问题，得从零开始摸索出解法。这可能跟前面讲竞品那条有点关联，但很抱歉要打破各位的幻想：你的问题并不独特。我有 99% 的把握。你的问题在某个地方、很可能是很多很多地方，早就有人体会过了；而你试图重新造一遍解法，就是在损失上市时间，机会成本极高。"
+    },
+    {
+      "en": "(00:34:49):\nSo my biggest thing that I try to get people is don't think that you have unique problems. You don't. I know we love to. It'd be fun to have something unique to learn, but with so many startups, with so many people in our industry, in your industry, whichever industry that is, your problem has been solved by somebody. Or at least that there's a lot of failures on the problem that you should be learning from. And number one thing that whenever you have an initiative or whenever you have a metric that you need to go and move, to not start from scratch, ever. Do not start from scratch. It's the worst thing that you can do because you can waste so many cycles on trying to do something that probably has already been solved, which means how do you approach this as a result?",
+      "zh": "(00:34:49):\n所以我最想让大家明白的一点是：别以为你的问题是独一无二的。不是的。我知道我们都爱这么想，有个独特的东西可以研究确实挺有意思，但行业里有这么多创业公司、这么多人——不管是哪个行业——你的问题已经有人解决过了。或者至少，在这个问题上已经有大量失败案例值得你去学。所以第一条原则就是：每当你启动一个项目，或者要去推动某个指标时，永远不要从零开始。别从零开始。这是你能做的最糟糕的事，因为你可能在一件大概率已经被解决的事情上白白耗掉无数个周期。那结果就是，你该怎么下手？"
+    },
+    {
+      "en": "(00:35:41):\nWell, you can look at competition and how they're solving the problem. That's one input, for sure. You should go find people that have solved this problem because there are people there and people love to talk about what they do. So take advantage of that human psychology and go find those people and just ask them, \"How did you do it? What did you do? What happened?\" Obviously, not all the time everybody's going to respond, but we have LinkedIn, we have X. Go out there, find the people that you think or ask around in your network of who you think might have similar solutions and just go talk to people. It would be incredible shortcut if you're talking about an actual hack that is a hack to get to an optimal solution.",
+      "zh": "(00:35:41):\n你可以看看竞品是怎么解决这个问题的。这肯定是一个输入。你还应该去找那些已经解决过这个问题的人，因为这样的人是存在的，而且人们很乐意聊自己做过的事。那就利用这种人性，去找到这些人，直接问他们：\"你是怎么做的？你做了什么？后来怎么样？\"当然，不是每次每个人都会回你，但我们有 LinkedIn，有 X。去外面找你觉得可能有过类似解法的人，或者在你的人脉圈里打听一下，然后就去跟人聊。如果你说的是真正的捷径，那这就是通往最优解的捷径。"
+    },
+    {
+      "en": "(00:36:26):\nAnd then the last thing that I would also say is that solving any one problem uniquely is extremely inefficient. We are evolving so fast in our market, you need to be able to patternize your solutions. Patternize, is that a word?",
+      "zh": "(00:36:26):\n最后我还想说一点：把每一个问题都当成独一份来解决，效率极低。我们这个市场演进得太快了，你必须能把解法模式化。Patternize（模式化），这算个词吗？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:36:43):\nLet's make it a word.",
+      "zh": "Lenny Rachitsky (00:34:43):\n那我们就把它变成一个词。"
+    },
+    {
+      "en": "Elena Verna (00:36:44):\nMake patterns. Make patterns out of your solutions. So more you can stop looking at as a unique data point or unique problem and more as there is, I need to fit it into existing pattern or I need to figure out the framework on how to solve not only this problem but other problems. The faster you'll be able to get at least to like 60% of the solution there. And then you can do very authentic implementation of whatever you want to do. But to go from zero to 60 manually, as a one-off, we do not have time in the industry right now to do it, unless you want to be left behind.",
+      "zh": "Elena Verna (00:36:44):\n建立模式。把你的解法归纳成模式。你越是不把它看成一个孤立的数据点或孤立的问题，而是看成\"我需要把它套进已有的模式里\"，或者\"我需要找出一个框架，不只解决这个问题，还能解决其他问题\"，你就越快地至少拿到 60% 的解法。然后你再去做真正贴合自己的落地实现。但从零到 60% 全靠手工、当成一次性的活儿来干——这个行业现在没这个时间给你，除非你想被甩在后面。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:37:23):\nBam. Powerful words. Is there an example that comes to mind of you doing this either the wrong way of just thinking this was unique and realizing I should have talked to people, or where you actually realized something was not unique?",
+      "zh": "Lenny Rachitsky (00:37:23):\n砰。很有力的话。有没有什么例子浮现在你脑海里？要么是你做错了的那种——以为这事独一无二，后来才意识到早该找人聊聊；要么是你真的发现某件事并不独特。"
+    },
+    {
+      "en": "Elena Verna (00:37:37):\nI'll give you actually an example that I had when I was at Nero. At Nero, we were first trying to stand up community, and I was tasked to do it, and I've never done it before. So I was banging my head around against the wall and I'm like, \"Okay, how do I do it? What software do we use? Where do we acquire users? What kind of content is going to go in there?\"",
+      "zh": "Elena Verna (00:37:37):\n我给你举个我在 Nero 时的例子。在 Nero，我们第一次尝试搭建社区，这活儿交给了我，而我以前从没做过。我就在那儿撞墙，心想：\"好吧，我该怎么做？用什么软件？去哪儿获取用户？里面该放什么样的内容？\""
+    },
+    {
+      "en": "(00:38:02):\nSo I was approaching it almost like a finding product market fit, and I will fail so much doing it. And I honestly only have a year to get to some sort of traction before this is going to get shut down because company is impatient, company is moving fast. So if this is going to be a failure point, it's either going to be taken away from me, which is fair, or we is going to close the door on it, which would be a huge failure both on my point and for company as a whole.",
+      "zh": "(00:38:02):\n所以我几乎是把它当成寻找 PMF（product-market fit，产品市场匹配）在做，而且这么做我会失败无数次。老实说我只有一年时间来做出点起色，否则这事就会被砍掉，因为公司没耐心，公司跑得快。所以如果它成了失败点，要么这活儿从我手里被拿走——这也公平——要么我们直接把它关掉，那对我个人和整个公司来说都是巨大的失败。"
+    },
+    {
+      "en": "(00:38:29):\nSo I went and I started talking to a bunch of people that have done communities, and I remember talking to Caroline from Atlassian who has stood up community. I actually hired her as an advisor afterwards and she's like, \"Well, are you talking about a user community or an agency community or a partner community?\" And I'm like, my mind was blown. I'm like, \"I even considering all of these angles because I was just literally thinking about users only.\" And she's like, \"Well, you shouldn't necessarily start with the user community. If you want some results out of it, go to agency or partner communities first.\" She would applying it to me in a structural way for me to grasp my head around it and then implement something that had much better results at the end that I wouldn't even gotten to probably until six, eight months later, if I didn't talk to her.",
+      "zh": "(00:38:29):\n于是我去找了一堆做过社区的人聊。我记得跟 Atlassian 的 Caroline 聊过，她搭建过社区，后来我还把她聘为顾问。她说：\"你说的是用户社区、代理商社区，还是合作伙伴社区？\"我当时脑子都炸了。我说：\"我根本没考虑过这些角度，我满脑子只有用户。\"她说：\"你不一定非要从用户社区开始。如果你想拿到些成果，先去做代理商或合作伙伴社区。\"她用一种结构化的方式把这件事讲给我，让我能抓住要领，然后落地出来的东西结果好得多——如果没跟她聊，我大概还得再过六到八个月才能走到那一步。"
+    },
+    {
+      "en": "(00:39:19):\nSo I think it has to come with a place of knowing that you don't know everything and humility to say, \"Hey, I need help,\" and I might have a already fancy title. At that point, I was an interim CMO at Nero and I'm like, \"I don't know how to do this.\" And it actually earns you a lot more credit than you think. And a lot of people are afraid to admit that they don't know how to solve a problem and that's why they start from scratch. But you need to really put your ego aside and get some help faster than trying to hit every single failure point along the way.",
+      "zh": "(00:39:19):\n所以我觉得，这得从\"承认自己并非无所不知\"出发，得有 humility（谦逊）去说一句\"嘿，我需要帮助\"——哪怕我已经有个挺光鲜的头衔了。那时我是 Nero 的临时 CMO，我却说：\"我不知道这事该怎么做。\"而这其实给你赢得的尊重比你想象的多得多。很多人不敢承认自己不知道怎么解决一个问题，所以他们才从零开始。但你真的得把自我放到一边，尽快寻求帮助，而不是沿路把每一个失败点都撞一遍。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:40:02):\nAnd the thing that'll really hurt your ego is failing. And so the more you could do to avoid failing and being successful with this initiative by talking to people, doing research.",
+      "zh": "Lenny Rachitsky (00:40:02):\n而真正伤自尊的其实是失败。所以你越是能通过跟人聊、做调研来避免失败、把这个项目做成……"
+    },
+    {
+      "en": "Elena Verna (00:40:12):\nAnd to be fair, failure is going to be unavoidable. If you talk about growth, growth is about failure. My big motto, life motto on growth is that you have to fail to learn. You can't just constantly succeed. Success is an output of a lot of failures, but the question is, how much time do you have to fail? And a lot of times we don't realize how many failure cycles we're going to have to go through before we get a success, and that company, or even market, has no time for that. So still expect to fail, sure, but the timeline for failures is going to be shortened quite a bit.",
+      "zh": "Elena Verna (00:40:12):\n不过说句公道话，失败是躲不掉的。说到增长，增长本身就是关于失败的。我的人生信条、也是我做增长的信条就是：你必须先失败，才能学到东西。你不可能一直成功。成功是大量失败的产物，但问题在于，你有多少时间可以用来失败？很多时候我们没意识到，在拿到一次成功之前要经历多少轮失败，而公司、甚至市场，根本等不起。所以，该失败还是会失败，没错，但留给失败的时间窗口会被大幅压缩。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:40:54):\nOkay, so we've gone halfway through your list. There's 10 items on this list, right?",
+      "zh": "Lenny Rachitsky (00:40:54):\n好，你的清单我们已经过了一半了。这份清单一共 10 条，对吧？"
+    },
+    {
+      "en": "Elena Verna (00:40:58):\nYes, yes. There's 10 items. Next one is a good one.",
+      "zh": "Elena Verna (00:40:58):\n对，对，一共 10 条。下一条挺有意思。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:41:01):\nI'm excited to chat with Christina Gilbert, the founder of OneSchema, one of our longtime podcast sponsors. Hi, Christina.",
+      "zh": "Lenny Rachitsky (00:41:01):\n很高兴能和 OneSchema 的创始人 Christina Gilbert 聊一聊，OneSchema 是我们播客的长期赞助商之一。你好，Christina。"
+    },
+    {
+      "en": "Christina Gilbert (00:41:08):\nYes. Thank you for having me on, Lenny.",
+      "zh": "Christina Gilbert (00:41:08):\n你好，谢谢你邀请我，Lenny。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:41:10):\nWhat is the latest with OneSchema? I know you now work with some of my favorite companies like Ramp, Vanta, Scale, and Watershed. I heard that you just launched a new product to help product teams import CSVs from especially tricky systems like ERPs.",
+      "zh": "Lenny Rachitsky (00:41:10):\nOneSchema 最近有什么新进展？我知道你们现在服务的客户里有不少是我很喜欢的公司，比如 Ramp、Vanta、Scale 和 Watershed。听说你们刚发布了一款新产品，帮产品团队从 ERP 这类特别难搞的系统里导入 CSV。"
+    },
+    {
+      "en": "Christina Gilbert (00:41:26):\nYes, so we just launched OneSchema file feeds, which allows you to build an integration with any system in 15 minutes as long as you can export a CSV to an SFTP folder. We see our customers all the time getting stuck with hacks and workarounds and the product teams that we work with don't have to turn down prospects because their systems are too hard to integrate with. We allow our customers to offer thousands of integrations without involving their engineering team at all.",
+      "zh": "Christina Gilbert (00:41:26):\n是的，我们刚推出了 OneSchema file feeds，只要你能把 CSV 导出到一个 SFTP 文件夹，就能在 15 分钟内搭好与任何系统的集成。我们经常看到客户被各种临时补丁和变通方案卡住，而我们合作的产品团队不必再因为对方系统太难对接而放弃潜在客户。我们让客户可以提供上千种集成，完全不需要工程团队介入。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:41:47):\nI can tell you that if team had to build integrations like this, how nice would it be to be able to take this off my roadmap and instead use something like OneSchema and not just to build it, but also to maintain it forever?",
+      "zh": "Lenny Rachitsky (00:41:47):\n我可以告诉你，如果团队得自己做这类集成，能把这件事从我的路线图上拿掉、改用 OneSchema 这样的方案，那该有多好——而且不只是搭建，还包括之后长期的维护。"
+    },
+    {
+      "en": "Christina Gilbert (00:41:59):\nAbsolutely, Lenny. We've heard so many horror stories of multi-day outages from even just a handful of ad records. We are laser-focused on integration reliability to help teams end all of those distractions that come up with integrations. We have a built-in validation layer that stops any bad data from entering your system, and OneSchema will notify your team immediately of any data that looks incorrect.",
+      "zh": "Christina Gilbert (00:41:59):\n完全同意，Lenny。我们听过太多惨痛的案例：哪怕只是少数几条广告记录出问题，也能导致连续好几天的服务中断。我们把精力高度集中在集成的可靠性上，帮团队摆脱集成带来的种种干扰。我们内置了一层校验机制，阻止任何脏数据进入你的系统；一旦发现看起来不对的数据，OneSchema 会立刻通知你的团队。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:42:19):\nI know that importing incorrect data can cause all kinds of pain for your customers and quickly lose their trust. Christina, thank you for joining us and if you want to learn more, head on over to oneschema.co. That's oneschema.co.",
+      "zh": "Lenny Rachitsky (00:42:19):\n我知道，导入错误的数据会给客户带来各种麻烦，也会很快让他们失去信任。Christina，谢谢你来参加节目。想进一步了解的话，请访问 oneschema.co，也就是 oneschema.co。"
+    },
+    {
+      "en": "(00:42:33):\nLet me summarize the first five real quick and then we'll keep going. So the first is, wait longer than you think to hire a head of growth. Wait until you have product market fit, maybe a million, or especially if you're self-serve oriented.",
+      "zh": "(00:42:33):\n我先快速总结一下前五条，然后我们接着往下聊。第一条：招增长负责人这件事，要比你以为的时机再晚一些。等到你有了产品市场匹配（PMF），也许到了一百万（营收）的时候再招，尤其是如果你走的是自助服务路线。"
+    },
+    {
+      "en": "(00:42:45):\nNumber two is if your growth is declining, the head of growth won't solve that problem. First, stop the decline at least. Third is redesigning your homepage, marketing page. Rebranding is not only not going to help you grow, it's going to probably hurt growth and slow things down. And so just go into that wide eyes wide open.",
+      "zh": "(00:42:45):\n第二条：如果你的增长在下滑，增长负责人解决不了这个问题。首先至少要把下滑止住。第三条：重新设计首页、营销页面。品牌重塑不仅帮不了增长，很可能还会拖累增长、让节奏变慢。所以做这件事之前，一定要睁大眼睛、心里有数。"
+    },
+    {
+      "en": "(00:43:07):\nFour is don't just copy the competition and assume they know what they're doing and assume that what they do is going to work for you. Use it as inspiration. On the other hand, look at get inspiration from experts, competition, trends, things like that to help you solve your problem, which you think is no one solved before. It turns out every problem you're solving someone has solved in some way, most likely.",
+      "zh": "(00:43:07):\n第四条：别照抄竞争对手，别假定他们知道自己在干什么，也别假定他们的做法对你同样有效。把它当作灵感来源就好。另一方面，要从专家、竞品、趋势这些地方汲取灵感，帮你解决那个你以为从没人解决过的问题。事实是，你要解决的每一个问题，大概率都已经有人以某种方式解决过了。"
+    },
+    {
+      "en": "Elena Verna (00:43:30):\nYes, especially in growth. I mean, I know this can apply to a lot of product management and to marketing as well, but in growth, when you're talking about how do I lift activation or have a really big drop off between activation and monetization? These things are a lot more patternized than you would expect them to be, so go and find those patterns as opposed to trying to re-engineer it.",
+      "zh": "Elena Verna (00:43:30):\n是的，增长领域尤其如此。我是说，这一点在产品管理和市场营销上很多也适用，但在增长里，当你问\"我怎么提升激活率\"，或者\"为什么激活到付费之间流失这么大\"的时候，这些问题的套路化程度远超你的想象。所以去找那些现成的模式，而不是想着从头重新造一遍。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:43:55):\nAwesome. Okay, let's keep going. Number six.",
+      "zh": "Lenny Rachitsky (00:43:55):\n太好了。好，我们继续。第六条。"
+    },
+    {
+      "en": "Elena Verna (00:43:57):\nSo next one. Next one is a little spicy one too, and that is part of growth you owning some channels. A lot of growth teams own acquisition. So owning channels and growth prioritizing SEO, SEM, social, is one of the biggest mistakes I think a growth team can do. Now, obviously, I'm not saying don't do SEO, or don't do SEM, so organic search or paid search. I'm not saying that. However, as a growth team, your number one priority is to create your own or your earned channel. So channel that you've earned and that nobody else can compete in but you.",
+      "zh": "Elena Verna (00:43:57):\n下一条也有点\"辣\"：增长团队应该自己掌握一部分渠道。很多增长团队负责获客。而由增长团队来掌控渠道、把 SEO、SEM、社交媒体排在优先级最前面，我认为是增长团队最容易犯的重大错误之一。当然，我不是说别做 SEO 或 SEM，也就是自然搜索和付费搜索，我不是这个意思。但作为增长团队，你的头号优先级应该是打造属于你自己的、或者说你\"挣来的\"渠道（earned channel）——一个你凭本事赢得、除了你之外没人能参与竞争的渠道。"
+    },
+    {
+      "en": "(00:44:45):\nWhat do I mean by that? When you're doing organic search or paid search, you're making Google richer. Great for Google. Google is an incredible company, but by dumping money into paid marketing, you are paying them and you're paying for their distribution and access to their distribution. If you're doing social too, like you're doing, let's say, Instagram or whatnot, paid advertising in Instagram, that's great, but all of that works on algorithm. An algorithm can giveth, but algorithm can also taketh away at any point. And you have no control because you don't own those channels. You are playing with other players and you're competing against them in somebody else's channel.",
+      "zh": "(00:44:45):\n这话什么意思？当你做自然搜索或付费搜索时，你是在让 Google 更有钱。这对 Google 是好事，Google 是家了不起的公司，但你把钱砸进付费营销，就是在给他们付钱，为他们的分发能力、以及触达这些分发的机会买单。社交媒体也一样，比如你在 Instagram 之类的平台投付费广告，这没问题，但这一切都建立在算法之上。算法能给你，也能随时收回。而你毫无掌控力，因为这些渠道不属于你。你是在别人的渠道里，和其他玩家一起玩、和他们竞争。"
+    },
+    {
+      "en": "(00:45:29):\nNow, on the other side, there can be your own earned channel. What is earned channel? It really goes into the concept of product-led growth acquisition, which means you're relying on virality, on word of mouth, on user-generated content in order to attract new acquisition through top of the funnel. So why is that earned and why do I put that above, let's say organic search, which is SEO, obviously, is wonderful? But again, search just goes to Google. That's great. Versus if you build your own user-generated content in your own community, nobody else can compete with you in that. That is yours. Your competitors cannot buy their eyeballs. Their people are going to be attracting other people.",
+      "zh": "(00:45:29):\n另一条路，则是打造你自己\"挣来的\"渠道。什么叫 earned channel？它其实就落在产品驱动增长（PLG）的获客理念上：依靠病毒传播、口碑、用户生成内容，从漏斗顶端吸引新用户。为什么说这是\"挣来的\"？为什么我把它排在自然搜索之上——SEO 当然很好，但搜索最终还是流向 Google，那也不错。相比之下，如果你在自己的社区里沉淀出自己的用户生成内容，没人能在这上面跟你竞争，那是属于你的。你的竞争对手买不到这些眼球。是你的用户在帮你吸引更多人。"
+    },
+    {
+      "en": "(00:46:21):\nReferrals from people to people are everything. So, Lenny, if I, let's say I sign up for, say, Superhuman and I invite you into it. That is much stronger acquisition tactic versus you looking for and finding Superhuman, let's say on paid marketing advertisements. And especially with our age right now where search as an interface is changing towards AI interface and the AI interface is giving a lot less credit to all of the content. Content is almost becoming a database and there's a new UI that is being developed on it. Before it was Google was the UI, and now AI is coming in with a new UI, and there's not as much control that you have over this new UI that is being developed.",
+      "zh": "(00:46:21):\n人与人之间的推荐，胜过一切。所以 Lenny，比如说我注册了 Superhuman，然后邀请你进来，这种获客方式远比你通过付费广告找到 Superhuman 更有效。尤其是在当下这个时代，搜索作为一种交互界面正在向 AI 界面转变，而 AI 界面给内容的\"署名\"少得多。内容几乎变成了一个数据库，上面正在长出一套新的 UI。以前 Google 就是那个 UI，现在 AI 带着一套新 UI 进来了，而你对这套正在成型的新 UI，几乎没有多少掌控力。"
+    },
+    {
+      "en": "(00:47:05):\nFocusing on these earned channels that you own becomes the outmost priority. And if you don't have them on your growth roadmap, you are going to be in some really big trouble over the next year to two years because your cost of acquisition is only going to go up. Your competition and those channel is only going to go up. You're constantly going to be praying to algorithm Gods to giveth your way, but again, they can taketh at any point. And it's really one of those fundamental growth team failure points if they don't spend enough time on virality and user generated content to create their own earned acquisition.",
+      "zh": "(00:47:05):\n因此，聚焦这些你自己拥有的 earned channel，就成了最高优先级。如果你的增长路线图里没有它们，未来一到两年你会遇到大麻烦，因为你的获客成本只会越来越高，这些渠道里的竞争只会越来越激烈。你会不停地向算法之神祈祷，求它多赏你一点流量，但它随时可以收回去。如果增长团队没有在病毒传播和用户生成内容上投入足够时间、去建立属于自己的 earned 获客渠道，这就是增长团队最根本的失败点之一。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:47:48):\nWow. Okay. This is incredible. This is its own podcast episode in theory that we could do of how to actually do this. We're not going to cover the strategy. Also, this may not necessarily work for every company. Your point is, you can grow other ways, but this is by far ...",
+      "zh": "Lenny Rachitsky (00:47:48):\n哇，好，这太精彩了。理论上，光\"具体怎么做\"就够单独做一期播客了。我们今天不展开讲策略。另外，这也未必适用于每一家公司。你的意思是，你可以靠别的方式增长，但这一种远远……"
+    },
+    {
+      "en": "Lenny Rachitsky (00:48:00):\nYour point is you can grow other ways, but this is by far the most powerful, most effective, cheapest, most likely to succeed. If you can figure this out.",
+      "zh": "Lenny Rachitsky (00:48:00):\n你的意思是，你可以靠别的方式增长，但只要你能把这条路跑通，它就是最强大、最有效、最便宜、也最有可能成功的那一种。"
+    },
+    {
+      "en": "Elena Verna (00:48:08):\nIt's not cheapest. It's actually cost a lot of product and engineering and even marketing resources to stand up. So it's not the cost of a budget, but it's cost of people that will have to work to create your own channel, so to speak, for acquisition. And you're right, maybe that's not for everybody, but it's actually applicable to more products than people realize. Because, every single product has some sort of team functionality, some sort of roles that they need to do. Every product can drive word of mouth loop... Well, actually, that's not true. Not every product can drive word of mouth loop, but they can drive recommendations and they can create user generated content.",
+      "zh": "Elena Verna (00:48:08):\n它并不是最便宜的。要把这套东西搭起来，其实要投入大量产品、工程，甚至市场资源。所以代价不在预算上，而在人身上——得有人去干活，才能打造出属于你自己的获客渠道，可以这么说。你说得对，这也许并不适合所有人，但它适用的产品其实比大家以为的要多。因为每一个产品都有某种团队协作功能，都有某种需要区分的角色。每个产品都能驱动口碑循环……嗯，其实这话不对。不是每个产品都能驱动口碑循环，但它们可以驱动推荐，也可以创造用户生成内容（UGC）。"
+    },
+    {
+      "en": "(00:48:46):\nOne of those tactics usually applies to at least one product. So there is an opportunity to create some sort of earned channel, even though it might feel unnatural at the beginning depending on how you reach PMF and how you've scaled in the first couple of stages of it. But if you are not exploring it and if you are not investing into it or at least trying and failing within it, I think that you are really leaving too much of your growth future into the hands of somebody else that you have low control over.",
+      "zh": "(00:48:46):\n这些打法里，通常至少有一种适用于某个产品。所以你总有机会做出某种 earned channel（赢得型渠道），哪怕一开始会觉得别扭——这取决于你是怎么达到 PMF 的，以及在最初几个阶段是怎么扩张的。但如果你不去探索、不去投入，甚至连试都没试过、没失败过，我觉得你就是把自己未来的增长过多地交到了别人手里，而你对他们几乎没有掌控力。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:49:19):\nSo the advice here is your growth team. It's okay if they work on SEM, pay growth basically and SEO, but most of your effort and investment should be in earned channel, owned channels, specifically virality generated content?",
+      "zh": "Lenny Rachitsky (00:49:19):\n所以这里的建议是：你的增长团队做 SEM、付费增长和 SEO 也没问题，但大部分精力和投入应该放在 earned channel 和 owned channel（自有渠道）上，具体说就是病毒传播和用户生成内容？"
+    },
+    {
+      "en": "Elena Verna (00:49:35):\nDiversify. Just diversify your strategy. So not all of it is reliant on somebody else giving you access to their distribution. Now, for example, a Dropbox, over 50% of acquisition comes through sharing. So I load something into my Dropbox, maybe I need to send it out for signature. Maybe I need to just share this file to transfer it to somebody. Maybe I just need to share this file as a final delivery to my clients that I was working with. Well, that recipient then is now aware of Dropbox, so it solved the brand awareness.",
+      "zh": "Elena Verna (00:49:35):\n多元化。把你的策略多元化就行。这样你就不会完全依赖别人给你开放他们的分发渠道。举个例子，Dropbox 超过 50% 的获客来自分享。我往 Dropbox 里传了个东西，也许我需要发出去让人签字；也许我只是要把这个文件传给某个人；也许我只是要把文件作为最终交付物发给正在合作的客户。那么接收方就因此知道了 Dropbox——品牌认知的问题就这么解决了。"
+    },
+    {
+      "en": "(00:50:09):\nBy that action of sharing, you actually almost activated that recipient too, so you don't need to educate them anymore on how the product works and whatnot. And the percentage of those recipients sign up to become Dropbox users, and that accounts for 50% of acquisition. That is a stable earned channel that nobody can compete with, and it's only for Dropbox to lose, so to speak. And we actually had our own growth pod focused on it. Because to optimize both sender experience and the recipient experience, because it was such a powerful growth and growth engine that driven the company, and every business should have an attempt at one of these.",
+      "zh": "(00:50:09):\n通过这一次分享动作，你其实几乎把接收方也激活了，不用再教育他产品怎么用之类的。而这些接收方中有一定比例会注册成为 Dropbox 用户，这部分占了获客的 50%。这是一个稳定的 earned channel，没人能跟你竞争，可以说只有 Dropbox 自己把它丢掉的可能。我们当时还专门有一个 growth pod（增长小组）盯着它，去同时优化发送方和接收方的体验，因为它就是驱动整个公司的强大增长引擎。每家企业都应该试着做一个这样的东西。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:50:51):\nI think this is going to be a really good push for a lot of growth teams to think about what could we do here? Number seven. Four to go",
+      "zh": "Lenny Rachitsky (00:50:51):\n我觉得这对很多增长团队会是个很好的推动，让他们想想：我们在这里能做点什么？第七条。还剩四条。"
+    },
+    {
+      "en": "Elena Verna (00:50:58):\nNumber seven. We've talked about this at least a little bit in our last podcast too. But I see this as a question that comes up all the time and something that people are afraid of to invest, which is a mistake. Every single company starts with their growth efforts focused either on product-led growth. Hey, I'm going to have everything being done self-serve or on sales in marketing. I'm going to have sales team and then I'm going to have marketing team and they're going to do all of the work and my product is just going to create the functionality. And that's good and fine for a while depending on how long that while is. But not overlaying every single way that you can grow through product, through marketing and through sales as an evolution. Is a huge mistake that a lot of growth teams fail to iterate on and innovate on.",
+      "zh": "Elena Verna (00:50:58):\n第七条。上次播客里我们至少也聊过一点。但我发现这个问题总是被提起，而且大家不敢往里投入，这是个错误。每家公司起步时，增长的重心要么放在产品驱动增长（PLG）上——我要让一切都自助完成；要么放在销售和市场上——我要有销售团队、市场团队，活儿都由他们干，我的产品只负责提供功能。这在一段时间内是没问题的，至于这段时间有多长就不一定了。但不把产品、市场、销售这三条增长路径叠加起来、当成一个演进过程去做，是个巨大的错误，很多增长团队都没能在这一点上迭代和创新。"
+    },
+    {
+      "en": "(00:51:53):\nThe way that I best be comparing it is if product has a product-market fit, which is great, that product-market fit is not going to last that product forever. They're always going to have to have a second horizon. They're always going to have to have a product-market fit expansion efforts in order to continue to grab as many people and solve as many people's problems as possible and increasing their team. Well, the same comes with growth. If you have a growth model that works for you, that's wonderful, good for you. Optimize it, grow it, scale it, create a team that will be nurturing it and that will be amplifying it, but you're going to need to evolve it, and that evolution needs to come through overlaying other growth models on top of it. So, A, you are diversified away from just one growth model failing, because a lot of times you're going to get into a situation of law.",
+      "zh": "(00:51:53):\n我觉得最好的类比是这样：如果产品有了 product-market fit（产品市场匹配），那很好，但这个匹配不可能永远支撑这个产品。他们总得有第二条地平线，总得去做产品市场匹配的扩展，才能持续覆盖更多人、解决更多人的问题，并扩大自己的团队。增长也是一样。如果你有一个跑得通的增长模型，那太好了，恭喜你。去优化它、放大它、规模化它，建一个团队来培育它、放大它——但你必须让它演进，而演进的方式就是把其他增长模型叠加上去。这样，第一，你就实现了多元化，不会因为单一增长模型失效而全盘崩塌，因为很多时候你会撞上所谓的\"定律\"。"
+    },
+    {
+      "en": "(00:52:48):\nI love Andrew Chen's article here. It's called a Law of Shitty Clickthroughs. Where if you over-optimize the same thing over and over again, it has minimal returns, and some growth models have very limited time spans. Some of them are huge, some can grow for sharing loop at Dropbox. It's 17 years in the making and it's still firing. Good for it. That's amazing. But that's very much an anomaly. Most of growth loops spin out their ability to produce meaningful results for you within the first five to six to seven years.",
+      "zh": "(00:52:48):\n我很喜欢 Andrew Chen 的那篇文章，叫《Law of Shitty Clickthroughs》（垃圾点击率定律）。意思是，如果你对同一件事反复过度优化，回报会越来越小，而且有些增长模型的有效窗口非常短。有些则很长，比如 Dropbox 的分享循环，做了 17 年还在跑。真不错，太厉害了。但这非常反常。大多数增长循环在头五到六到七年里，就会耗尽为你产出有意义结果的能力。"
+    },
+    {
+      "en": "(00:53:21):\nSo continuously overlaying those different growth models, and what I'm specifically talking about is product-led growth, marketing- led growth, sales-led growth, and introducing it into this ecosystem constantly is what really separates companies that can continue growing for a long periods of times versus the ones that can see a really big blip, potentially even unicorn type of growth rates of 70, 80, whatever plus percent, and then it starts to slow down. And don't wait until that slowdown happens. You need to really start thinking about different ways that you can attract people to grow so you are not leaving a gap in the market that somebody else can enter and own. As opposed to you playing in every way in where you can interact with your customer.",
+      "zh": "(00:53:21):\n所以，不断叠加不同的增长模型——我具体指的是产品驱动增长、市场驱动增长、销售驱动增长——持续把它们引入这个生态，才是真正区分两类公司的地方：一类能长期持续增长，另一类只能出现一个巨大的脉冲，甚至可能是独角兽级别的增速，70%、80%、随便多少个百分点以上，然后就开始放缓。别等到放缓发生了才行动。你得真正开始思考还有哪些不同的方式能把人吸引过来、实现增长，这样你就不会在市场上留下一个缺口，让别人钻进来占住。相反，你应该在每一个能触达客户的环节都下场。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:54:13):\nThe way I think about this is the S-curves of every growth model and growth lever, right? Eventually it'll help and then slow down and see you want to find the next S-curve on things that'll grow your business.",
+      "zh": "Lenny Rachitsky (00:54:13):\n我的理解是，每个增长模型、每个增长杠杆都有自己的 S 曲线，对吧？它最终会起作用，然后放缓，所以你要去找下一条能推动业务增长的 S 曲线。"
+    },
+    {
+      "en": "Elena Verna (00:54:24):\nYes, absolutely. The way that I see it often is that especially when growth teams, they hit a really big result out of some initiative, they just keep trying to focus on that over and over again. And sometimes that focus is warranted. Like I said, our sharing loop at Dropbox has its own growth team against it. Great, but at the same time, a lot that's not warranted for all of the... Or you need to realize that there's not more choose to squeeze out of this thing and then you need to go and you need to move on.",
+      "zh": "Elena Verna (00:54:24):\n对，完全同意。我经常看到的情况是，尤其当增长团队从某个项目里拿到了一个特别大的成果，他们就会一遍又一遍地死磕那一件事。有时候这种专注是有道理的。就像我说的，Dropbox 的分享循环有专门的增长团队盯着，很好。但同时，很多时候这种专注并不成立……或者说，你得意识到这件事已经榨不出更多汁水了，然后你就得往前走，去做别的。"
+    },
+    {
+      "en": "(00:54:57):\nWhich actually brings me to a little bit of a next thing too, is you need to do it every 18 months. Because a lot of them are going to fail. And every five years or so, you for sure need new channel, new growth loops, new tactics, new engines so to speak, to power your growth engine. Whether it's overlaying sales on top of self-serve, whether you're doing a lot of, let's say virality right now in terms of acquisition and you're going into marketing a lot heavier. But every five years something big has to start taking a big portion of your volume. And for that every 18 years you need to introduce something-",
+      "zh": "(00:54:57):\n这其实也引出了下一点：你需要每 18 个月做一次。因为其中很多都会失败。而大约每五年，你肯定需要新的渠道、新的增长循环、新的打法、新的引擎，来给你的增长引擎供能。可能是在自助服务之上叠加销售，也可能是你现在获客主要靠病毒传播，接下来要更重地投入市场。但每五年，必须有某个大东西开始承担你相当一部分的量。为此，每 18 年你就得引入一些新东西——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:55:39):\n18 months.",
+      "zh": "Lenny Rachitsky (00:55:39):\n18 个月。"
+    },
+    {
+      "en": "Elena Verna (00:55:40):\nSorry. Yeah. Every 18 months you need to introduce something new in order for it to continue evolving.",
+      "zh": "Elena Verna (00:55:40):\n抱歉，对。每 18 个月你就得引入一些新东西，才能让它持续演进。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:55:49):\nAnd was that number eight of the list we're going through or that's like a bonus piece of advice?",
+      "zh": "Lenny Rachitsky (00:55:49):\n这是我们这份清单里的第八条，还是算一条额外赠送的建议？"
+    },
+    {
+      "en": "Elena Verna (00:55:52):\nNo, that's just a bonus piece of advice.",
+      "zh": "Elena Verna (00:55:52):\n不，这只是一条额外赠送的建议。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:55:55):\nOkay, cool. Okay, got it. And so the advice here essentially is you'll find something that is helping you grow, assume that will slow down at some point, start thinking about other levers and growth models to layer on top of that.",
+      "zh": "Lenny Rachitsky (00:55:55):\n好，明白了。所以这里的建议本质上是：你会找到某个正在帮你增长的东西，那就假定它总有一天会放缓，提前开始想还有哪些杠杆和增长模型可以叠加上去。"
+    },
+    {
+      "en": "Elena Verna (00:56:08):\nYeah.",
+      "zh": "Elena Verna (00:56:08):\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:56:10):\nSomething I've seen, let me know if you agree, is usually there's going to be one lever that has most of your growth for a long, long time, and so all other things are not going to be as big, but they are still important.",
+      "zh": "Lenny Rachitsky (00:56:10):\n我观察到的一个现象——你看是否认同——通常会有一个杠杆在很长时间里贡献了你大部分的增长，所以其他所有东西都不会有那么大的体量，但它们依然重要。"
+    },
+    {
+      "en": "Elena Verna (00:56:20):\nSo the way I think about it is I try to focus 20 to 25% of growth teams time annually. Not every given sprint or not every given quarter, but annually to introduce a new growth loop, or to introduce a new channel, or to introduce something new that can potentially bring us additional umpth to our growth engine. I know that a lot of it is going to fail. None of it is gold on any growth metrics because you cannot goal it immediately, let's say on monetization or immediately acquisition. You're just going to cut it at its knees immediately if you're not going to let it evolve into something that can be monetized, that can be responsible for acquisition. So example on Mirrorverse, which is a user-generated content library of all of the mirror boards that people create, it took us probably 18 months until we started putting metrics expectations on it.",
+      "zh": "Elena Verna (00:56:20):\n我的思路是这样的：我会尽量把增长团队每年 20% 到 25% 的时间，用来引入一个新的增长循环、开辟一个新渠道，或者尝试一些新东西，看能不能给增长引擎再加一把劲。注意是\"每年\"，不是每个迭代周期，也不是每个季度。我知道这里面很多尝试都会失败。这些尝试在增长指标上都不算数，因为你没法立刻给它定目标——比如立刻要求它带来变现，或者立刻带来获客。如果你不给它时间演化成一个能变现、能承担获客的东西，一上来就用指标卡它，那就是把它扼杀在摇篮里。举个例子，Miro 的 Mirrorverse，那是一个用户生成内容库，收录了大家创建的所有 Miro 白板。我们大概花了 18 个月，才开始对它提出指标上的期待。"
+    },
+    {
+      "en": "(00:57:18):\nBefore that, it was a thing that we were testing. And it was being used by a lot of people, but we're like, we don't even know exactly quite how this is going to fit all together. And then it started taking off as both engagement engine as well as acquisition engine. But it's important to constantly give your team room to try those new ideas. Otherwise, you're going to find yourself that your growth loops and your growth engine is slowing down and you don't have time to find that second horizon. And that is the worst situation to be in. That's where growth starts to slow down. And to recover out of that is impossible because you need revenue. You need revenue, you need revenue, you need revenue. And these growth loops on average take six months, a year, a year and a half to start producing even visible revenue. So that's why you need to start layering it very soon into your initiatives.",
+      "zh": "(00:57:18):\n在那之前，它就是一个我们在测试的东西。用的人不少，但我们心里也清楚：我们还不完全知道这东西最终要怎么拼进整个体系。后来它开始起势，既成了互动引擎，也成了获客引擎。但关键在于，你得持续给团队留出空间去试这些新想法。否则你会发现，自己的增长循环和增长引擎正在减速，而你已经没时间去找第二条增长曲线了。那是最糟糕的处境，增长就是从那里开始放缓的。而且一旦掉进去，几乎不可能爬出来，因为你需要营收。你需要营收，你需要营收，你需要营收。可这些增长循环平均要六个月、一年、一年半，才能开始产出哪怕看得见的营收。所以你必须很早就把它们叠加进自己的计划里。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:58:13):\nTo make this even more concrete for people that are starting to like, oh, shit I got to do this. Can you just give us a list that doesn't have to be exhaustive of potential growth loops, levers, methods, engines for folks to consider? You've mentioned a few, but just give a list of people like, okay, got it. Maybe we'll try one of these.",
+      "zh": "Lenny Rachitsky (00:58:13):\n为了让那些已经开始想\"糟了，我得干这件事\"的人更有抓手，你能不能给我们列一份清单？不用穷尽所有可能，就是一些值得考虑的增长循环、杠杆、方法、引擎。你前面提到了几个，但能不能列一串，让大家看完能说\"好，明白了，也许我们可以试试其中一个\"。"
+    },
+    {
+      "en": "Elena Verna (00:58:29):\nI'm really big on creating a growth loop out of user generated content. I think with everything that is happening with AI and SEO at the moment, your biggest claim to fame on content strategy will be harnessing user generated content. Whether it's user generated templates, whether it's user generated case studies, review, whatever it is you need to start investing into it now, creating a library out of it, using it for activation purposes, using it then for acquisition purposes, using community to spark the conversations around it. That can be a really wonderful strategy that everybody should consider of whether there's juice in it within your product. Other ones can be, hey, we're a very, let's say individualistic product, but can we actually create a referral mechanism for it?",
+      "zh": "Elena Verna (00:58:29):\n我特别看重把用户生成内容做成一个增长循环。考虑到当下 AI 和 SEO 领域正在发生的一切，我认为你在内容策略上最大的杀手锏，就是把用户生成内容利用起来。不管是用户生成的模板、用户生成的案例研究、评价，还是别的什么，你现在就得开始投入：把它做成一个内容库，用它来做激活，再用它来做获客，用社区围绕它激发讨论。这会是一个非常棒的策略，每个人都该想一想：在自己的产品里，这条路有没有搞头。另一个方向是：假设我们的产品非常个人化，那我们能不能给它设计一套推荐机制？"
+    },
+    {
+      "en": "(00:59:23):\nFor B2C, that's actually very straightforward. A lot of B2C products thrive on referrals. For B2B, It can be more of invitation of other team members into the product to complete other jobs to be done. Hey, I've done this. I need my manager to see it. Can I create a report to share with my manager? And all of a sudden it starts to spread within the company. So creating additional almost product functionality that then creates these loops potentially for you. So it can be a slew of things. Obviously, I would highly recommend just understanding all of the menus of these earned tactics. I should do a blog post on it actually. And then just see what works for you or not. Because at least ideation step a bit has to happen. If especially you're relying on search engines for your acquisition, start thinking about some of the earned channels as soon as possible.",
+      "zh": "(00:59:23):\n对 B2C 来说，这其实很直接，很多 B2C 产品就是靠推荐裂变做起来的。对 B2B 来说，它更多体现为邀请其他团队成员进入产品，去完成其他的待办任务（jobs to be done）。比如：\"这件事我做完了，我需要让我的经理看到。我能不能生成一份报告分享给他？\"于是产品突然就开始在公司内部扩散了。也就是说，你可以增加一些近乎产品功能的东西，让它反过来为你创造这些循环。可以做的事情有一大堆。当然，我强烈建议你先把这些 earned（口碑赢得型）打法的\"菜单\"完整了解一遍——说起来我真该写一篇博客讲讲这个。然后再看哪些对你有用、哪些没用。因为至少构思这一步是必须做的。尤其是如果你的获客依赖搜索引擎，那就尽早开始考虑一些 earned 渠道。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:00:22):\nAnd even though you recommend spend more time on earned channels, owned channels, there's also explore SEO, explore paid growth, right? Sales?",
+      "zh": "Lenny Rachitsky (01:00:22):\n虽然你建议把更多时间花在 earned 渠道和 owned（自有）渠道上，但也还是要探索 SEO、探索付费增长，对吧？还有销售？"
+    },
+    {
+      "en": "Elena Verna (01:00:33):\nAbsolutely. I mean, almost everybody that's paid, arguably almost too soon potentially. There's a point to make that shouldn't be. A company should not be doing paid right now, but SEO, social resellers, all of those are wonderful tactics. Obviously, I skew very heavily towards earned channels just because once you stand that up, that's a gift that just keeps on giving and nobody can take that away from you. But that doesn't mean that other tactics and other channels should not be explored as well.",
+      "zh": "Elena Verna (01:00:33):\n当然。我是说，几乎所有人都在做付费投放，甚至可以说几乎都做得太早了。确实有理由认为，一家公司现阶段不该做付费。但 SEO、社交、分销商，这些都是很好的打法。显然我非常偏向 earned 渠道，因为一旦你把它建起来，它就是一份不断给你回报的礼物，而且没人能从你手里夺走。但这并不意味着其他打法、其他渠道就不该去探索。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:01:06):\nAmazing. Let's keep going. So we have three to go. Number eight.",
+      "zh": "Lenny Rachitsky (01:01:06):\n太好了。我们继续，还剩三条。第八条。"
+    },
+    {
+      "en": "Elena Verna (01:01:10):\nSo number eight, this one's kind of a doozy and I think a lot of people don't do it. I don't know why they don't do it. I think it's such an incredible ability to propel forward. And that is, what doesn't work, as I said in the previous growth tactics, is trying to think that each problem is unique and you need to solve it on your own. Maybe this is not so much does it work, but not hiring advisors is something that I do not recommend for you to do. You can get access to anybody for one hour a week. Yeah, you'll have to pay them. So nobody's going to volunteer their hour. We're all very, very busy. But hiring advisors is the biggest career amplification and your business amplification can possibly do. Because to create a network of people that have all of these data points and those all of the other patterns that you can do is something that can just propel you so far forward.",
+      "zh": "Elena Verna (01:01:10):\n第八条，这条挺重磅的，我觉得很多人没做。我不知道他们为什么不做。在我看来，这是一种极强的推进力。就像我在前面讲增长打法时说过的，行不通的做法是：认为每个问题都是独一无二的，必须靠自己解决。也许这一条与其说是\"什么有效\"，不如说是\"不请顾问\"——这是我不建议你做的事。你完全可以每周花一小时接触到任何人。是的，你得付钱，没人会白白贡献自己的一小时，我们都非常非常忙。但聘请顾问，是你能做的、对个人职业生涯和对业务放大效果最大的一件事。因为建立起一个人际网络，让这些人身上携带的各种数据点、各种模式为你所用，能把你往前推进得非常远。"
+    },
+    {
+      "en": "(01:02:16):\nThat doesn't mean you have to do everything advisor says. That's not the point. They're not the strategy setter. But they are additional input into your decision-making that you otherwise wouldn't have. You can go and hire somebody from Atlassian. You can go and hire somebody from Airbnb that have been and lived through all of this and they can help you solving your problem. So I think any growth team that does not have an advisor is a growth team that is underperforming. Because even me who I've advised so many companies, I've operated at so many companies, I don't know everything. Every time I take an operator role, I hire advisors for myself. Because that is the fastest way to learn anything, and I often see these teams that just try to figure out everything on their own and not have any advisors on their boards, so to speak.",
+      "zh": "(01:02:16):\n这不是说顾问说什么你就得照做什么，那不是重点。他们不是替你定战略的人。但他们是给你的决策提供的额外输入，而这些输入你原本根本拿不到。你可以去请一个 Atlassian 出来的人，也可以去请一个 Airbnb 出来的人，他们亲身经历过这一切，能帮你解决你的问题。所以我认为，任何一个没有顾问的增长团队，都是一个表现不及自身潜力的团队。因为哪怕是我——我给那么多公司做过顾问，在那么多公司做过一线操盘——我也不可能什么都懂。每次我接手一个操盘手的角色，我都会给自己请顾问。因为那是学任何东西最快的方式。而我经常看到有些团队，什么都想自己摸索出来，所谓的\"董事会\"里连一个顾问都没有。"
+    },
+    {
+      "en": "(01:03:11):\nI'm not even talking like an official board. I'm talking not even an advisory board. But you can hire somebody as a contractor that will be your advisor, I think is a huge mistake, especially in this day and age. Because we have a big asymmetry of information. In our field, there's very little available to learn because we're all very cagey because of competition. But at the end of the day, people know a lot of the stuff and how it worked for them internally, and I highly, highly encourage you to not try to wing it on your own.",
+      "zh": "(01:03:11):\n我说的甚至不是正式的董事会，也不是顾问委员会。你完全可以把某个人当作外部承包商聘来，让他做你的顾问。不这么做，我觉得是个巨大的错误，尤其是在今天这个时代。因为我们这个领域存在严重的信息不对称。可供学习的东西非常少，因为出于竞争，大家都讳莫如深。但说到底，人们其实知道很多东西，知道这些做法在他们公司内部是怎么跑通的。所以我非常非常强烈地建议你：别想着自己一个人硬扛着瞎摸索。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:03:45):\nAlong those lines, there's also advice of just like, don't worry about advisors. You never know if they're going to be useful. There's all these hanger-ons that join your startup and want to help, but they're not helpful. If you give one tip for a founder or team that's interviewing advisors, looking for an advisor to vet them to help them find people that are actually great, what would your tip be?",
+      "zh": "Lenny Rachitsky (01:03:45):\n顺着这个话题，也有另一种说法：别操心顾问了，你根本不知道他们到底有没有用。总有一堆闲人凑到你的创业公司旁边说想帮忙，但其实帮不上什么。如果只给一条建议，给那些正在面试顾问、寻找顾问、想要甄别他们的创始人或团队，帮他们找到真正靠谱的人，你会给什么建议？"
+    },
+    {
+      "en": "Elena Verna (01:04:07):\nI have actually a good one. Many advisors might not like it though. I think that you should not hire an advisor until you do some sort of workshop with them on the problem that you're experiencing. See them in action. See what kind of information they can provide to you, because any advisor that is cagey about what they know is not the type of advisor that you're going to want to have on your team. You want to have somebody that has lived through it that can talk to you, to your face about it, that is able to have hard conversations. That is able to provide you necessary examples. That is able to give you and connect dots for you for necessary patterns. So instead of just saying, \"Oh, this person looks good, let me hire them as an advisor.\" Say, \"Hey, let's have a workshop first. I have this problem. I think that you can help me fix it.\"",
+      "zh": "Elena Verna (01:04:07):\n我还真有一条不错的建议，不过很多顾问可能不会喜欢。我认为，在你和对方针对你正在遇到的问题做过某种形式的工作坊之前，不要聘请他当顾问。先看他在实战中的表现，看他能给你提供什么样的信息。因为任何一个对自己所知的东西藏着掖着的顾问，都不是你想留在团队里的那种人。你要的是真正亲历过这些事的人，能当面跟你把事情讲清楚，能进行艰难的对话，能给出必要的实例，能帮你把那些关键的模式串成线、连成点。所以，别只是说\"哦，这人看起来不错，我请他当顾问吧\"，而要说：\"嘿，我们先做一场工作坊。我有这么个问题，我觉得你能帮我解决它。\""
+    },
+    {
+      "en": "(01:04:57):\nPay them for it, whatever their rate is for that workshop, for sure. See how they actually interact with your team and then hire them on ongoing retainer bases. Because that creates an interview loop that is very practical, that is very quick to understand whether you can work with them, they can work with you, and whether they have anything to contribute to you. And then every single month evaluate whether that advisor should stay with you. Some advisors, they only need to be with the company for three months and off they go, that's fine. Some of them might stick with you for four or five years, but every single month you should go and say, did they add any value? I'm not saying that advisors should have any monetary expectations like revenue attribution, so to speak to them. But did you find value in having conversations with them? Did they offer anything valuable to you?",
+      "zh": "(01:04:57)：\n当然要付钱，按他们做这类工作坊的报价来付。先看看他们和你的团队实际怎么互动，然后再以长期顾问聘用的方式签下来。因为这相当于一个非常务实的面试环节，能很快判断出你能不能和他们合作、他们能不能和你合作，以及他们到底有没有东西可以贡献给你。之后每个月都评估一次：这位顾问还该不该留下。有些顾问只需要陪公司三个月，然后就可以走了，这没问题；有些可能会跟你四五年。但每个月你都应该问一句：他们带来价值了吗？我不是说顾问要背什么货币化的指标，比如把营收归因到他们头上。而是说，你觉得跟他们聊有价值吗？他们给过你什么有价值的东西吗？"
+    },
+    {
+      "en": "Lenny Rachitsky (01:05:49):\nThat was an awesome tip. And I could see why people would be like, \"God damn. Elena, don't say that.\" It makes so much sense. Here we go. Number nine. Here we go.",
+      "zh": "Lenny Rachitsky (01:05:49)：\n这个建议太棒了。我也能理解为什么有人会想：\"天哪，Elena，别这么说。\"但这真的很有道理。好，我们继续。第九条。来吧。"
+    },
+    {
+      "en": "Elena Verna (01:05:59):\nMy last one is also that I see something way too often nowadays on growth teams specifically. This is very, very gross problem. And that is too much risk averseness on growth, where you're starting to test everything. If every single one of your initiatives that you're doing on growth is an experiment, that's a problem and that is something that you should take a look at and say, what am I doing and why do I need a precise scientific measurement for every single thing that I touch in order for it to go to production or to hit the market?",
+      "zh": "Elena Verna (01:05:59)：\n我最后一条，也是我现在在增长团队身上看得太多的一件事，尤其在增长团队里。这是个非常非常糟糕的问题：增长上过度厌恶风险，什么都要测。如果你在增长上做的每一个动作都是一次实验，那就是问题，你应该停下来审视一下：我到底在干什么？为什么我碰的每一件事，都必须有精确的科学测量，才能上线、才能推向市场？"
+    },
+    {
+      "en": "(01:06:47):\nIt's almost like a disease, like a paralyzing disease, that slows down progress, that slows down velocity, that slows down learnings, that creates very terrible consequences to the output that growth teams produce. And it's a little bit counterintuitive, because experimentation is a way to do growth for growth teams and it's their process. Growth teams are meant to experiment, but I also think that experimenting on everything is something that is quite terrible once the team starts to get locked into that state, and it's really hard to get out of because they're then afraid to do any change until or unless that they test.",
+      "zh": "(01:06:47)：\n这几乎像一种病，一种让人瘫痪的病：它拖慢进展，拖慢速度，拖慢学习，让增长团队的产出变得非常糟糕。这听起来有点反直觉，因为做实验本来就是增长团队做增长的方式，是他们的工作流程。增长团队天生就该做实验。但我同样认为，一旦团队陷入\"什么都要做实验\"的状态，那就相当糟糕，而且很难走出来——因为此后他们会害怕做任何改动，除非先测一遍。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:07:39):\nSo where do you find that balance? I imagine people hearing this are like, oh, yes, this makes sense to me, and then they continue to test basically everything. What's kind of some heuristics you'd recommend for knowing, okay, just don't test that. Don't worry about it. You don't need credit for that win.",
+      "zh": "Lenny Rachitsky (01:07:39)：\n那这个平衡点在哪里？我想很多人听到这里会觉得\"对对对，说得有道理\"，然后回头继续什么都测。你会推荐哪些经验法则，来判断\"这个就别测了，不用纠结，这次赢了也不用记功\"？"
+    },
+    {
+      "en": "Elena Verna (01:07:52):\nFirst of all, I think that people should trust their intuition a little bit more. Data is good, but data is only good if you have enough of it. So if you have low volume real estate, that is going to take you eight months to reach some sort of answer. Do you really want to test it for eight months? What's the point of it? My rule of thumb, if we cannot collect the sample size in the month, we shouldn't test it, period. Because it's just then it's not fast enough. We should just go and do pre versus post. Pre versus post is pretty powerful. It's also a way to assess your impact and you can still roll back if it doesn't work. But don't think that everything needs a scientific explanation to whether it needs to be moved forward or not.",
+      "zh": "Elena Verna (01:07:52)：\n首先，我觉得大家应该多相信一点自己的直觉。数据是好东西，但只有量足够时才是好东西。如果你面对的是一个低流量的位置，要花八个月才能得出某种结论，你真的愿意测八个月吗？意义何在？我的经验法则是：如果一个月内攒不出足够的样本量，就不该测，没有例外。因为那样根本不够快。这时候直接做前后对比就行。前后对比其实很有力，它同样是评估影响的一种方式，而且不奏效你还能回滚。别以为每件事都需要一个科学解释，才能决定要不要往前推。"
+    },
+    {
+      "en": "(01:08:36):\nAlso, experimentation cannot be the way that people make decisions in the company. There's still so much about knowing your user, understanding the market for your brain to connect all of those dots and to know what needs to be an experience that your customers are going to want. That if scientific data, like a very tight determination of the probability that this is a success, it's important, absolutely do it because it might be a really big strategical pivot that you're planning to do. So it's a data point to validate that all of this extra work will be needed. It might be a very high traffic real estate that even 0.1% difference will mean millions of dollars for you.",
+      "zh": "(01:08:36)：\n另外，实验不能成为公司里所有人做决策的方式。了解你的用户、理解市场，靠大脑把这些点连起来，从而知道客户会想要什么样的体验——这里面还有太多东西是实验之外的。当然，如果科学数据、也就是对\"这件事成功概率有多大\"的严格判定确实重要，那就一定要做，因为你可能正在筹划一次重大的战略转向，需要一个数据点来验证这些额外投入是值得的；也可能那是一个流量极高的位置，哪怕 0.1% 的差异对你来说都意味着数百万美元。"
+    },
+    {
+      "en": "(01:09:17):\nBut other than that, it should be just go, go, go. Do pre versus post. By the way, I'm not saying just release and move on. Release, do seven day, 24 hour readout, seven day readout, 28 day readout, even come back to it a year later and measure some of the retention or extension data that is associated with it.",
+      "zh": "(01:09:17)：\n但除此之外，就该是冲、冲、冲。做前后对比。顺便说一句，我不是说发出去就不管了。发布之后，做 24 小时读数、7 天读数、28 天读数，甚至一年后再回头看，衡量与之相关的留存或扩展（extension）数据。"
+    },
+    {
+      "en": "(01:09:38):\nBut to test everything is debilitating to growth teams and app paralyzes them in its place. So kind of look at your initiatives and say, where do I need precision? And it's important and I can get it best in that versus where we should just go for it. And yeah, we will fail there too, and that's okay. And we can roll back and we can figure out how to make it better. But failure is going to happen regardless.",
+      "zh": "(01:09:38)：\n但什么都要测，会让增长团队丧失行动力，把他们钉在原地动弹不得。所以审视一下你手上的项目，问自己：哪里需要精确度？哪里精确度很重要、而且用 A/B 测试能拿到最好的结果？哪些地方直接干就行了。是的，我们也会在那里失败，没关系，我们可以回滚，可以想办法做得更好。反正失败总会发生。"
+    },
+    {
+      "en": "(01:10:08):\nIn statistics, six is tricky. Many people take it for face value versus it's just like a directional data point to say there's likely new distribution that has maybe a different mean, and 5% of the chances. If you measure in 95% statistical significance, you might not even be there, and yet really take it for so granted. Oh, it's going to drive this much lift. So I just think that people stop in this age of data, almost rely enough on their element intuition.",
+      "zh": "(01:10:08)：\n统计学这东西很微妙。很多人把结果当成板上钉钉的事实，而它其实只是一个方向性的数据点：可能存在一个新的分布，均值也许不一样，还有 5% 的概率是另一种情况。就算你测到了 95% 的统计显著性，真实效果也未必就在那儿，可大家却把它当成理所当然——\"哦，它就能带来这么多提升\"。所以我只是觉得，在这个数据时代，人们反而不够依赖自己的直觉了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:10:42):\nA lot of contrary intakes here. I love this. Elena, we've reached number 10. And I know number 10 is like a special one where it's more than one. Quick. Fire.",
+      "zh": "Lenny Rachitsky (01:10:42)：\n这里有好多反共识的观点，我很喜欢。Elena，我们到第 10 条了。我知道第 10 条比较特别，它不止一条。快问快答。"
+    },
+    {
+      "en": "Elena Verna (01:10:53):\nSo number 10 is going to be my little fire round. My fire round on little things that I just see people spending way too much time on it. It hurts my heart, because it's not going to drive any results on them. So number one. Color optimizations. Because the love of God, a blue is a blue is a blue. As long as it's accessible and as long as it's bright enough, off you go. You do not need to test the shades of blue or test it against green or so on. Pick a color, move on, please don't spend time on it. That's an early 2000s tactic. It doesn't work anymore. We pass that in technology sector.",
+      "zh": "Elena Verna (01:10:53)：\n第 10 条就是我的快问快答环节，说说那些我看到大家花了太多时间、让我心疼的小事——因为它们根本带不来任何结果。第一，颜色优化。老天爷啊，蓝就是蓝，蓝就是蓝。只要无障碍可读、只要够亮，就赶紧上。你不需要测蓝色的深浅，也不需要拿蓝色去和绿色之类的对比。挑个颜色，往下走，拜托别在这上面花时间。那是 2000 年代初的玩法，现在不管用了，科技行业早就过了那个阶段。"
+    },
+    {
+      "en": "(01:11:26):\nNumber two. Third party signups. A lot of times we think, oh, we're going to get so much more acquisition if we add Google Auth or if we add Facebook Auth or Slack Auth or Microsoft Auth, whichever auth you want to add to it. In some cases, it's very important to have third party auth. So for example, if you are a developer product, please have a GitHub auth. It's kind of unnecessary. The developers already have the account there, have them connect with it as opposed to create a new one. However, if you're a productivity product, email is fine for the longest time. Gmail is nice. It's not going to drive more acquisition for you. You're just going to do a makeshift, and two more people...",
+      "zh": "(01:11:26)：\n第二，第三方注册登录。我们经常想：加上 Google 登录、Facebook 登录、Slack 登录、微软登录——随便你想加哪个——就能带来更多获客。有些情况下第三方登录确实很重要。比如你做的是面向开发者的产品，请务必提供 GitHub 登录，不提供反而说不过去：开发者本来就有账号，让他们直接连过来，而不是再注册一个新的。但如果你做的是效率工具类产品，邮箱注册在很长一段时间里都够用。Gmail 登录是不错，但它不会给你带来更多获客，你只是做了个凑合的替代方案，多两个人……"
+    },
+    {
+      "en": "Elena Verna (01:12:00):\n... more acquisition for you. You're just going to do a makeshift and two more people using it. It's not going to create incrementality, it's not going to improve your activation, it's not going to improve your retention. It's not a growth tactic. It's part of you just customer experience that you want to invest into. Number three, on the fire round, one email wonders. We stress too much about this one email that we're going to send to this one customer group. And we're like, oh gosh, how much lift is it going to cost? It'll never cause any lift. You will never work as a one-off email. Too few people open it on average, 25% open rate. At best you'll get 40 to 50% open rate. Too few people click it. One email will never do anything. If you're going to go into email, please think about it as a series about communication, about how it interacts with product communication.",
+      "zh": "Elena Verna (01:12:00)：\n……多两个人用它而已。它不会带来增量，不会改善激活，也不会改善留存。它不是一个增长手段，而是你愿意投入的客户体验的一部分。快问快答第三条：一封邮件的幻想。我们太纠结于要发给某一个客户群体的那一封邮件了，心里想着\"天哪，它能带来多少提升？\"它永远带不来任何提升。单发一封邮件永远不起作用。打开的人太少，平均打开率 25%，最好也就 40% 到 50%；点击的人更少。一封邮件成不了任何事。如果你要做邮件，请把它当成一整套沟通序列来考虑，考虑它和产品内的沟通如何配合。"
+    },
+    {
+      "en": "(01:12:48):\nIt's a whole strategy. It's a whole thing. Please don't stress about one-off email. Never test a change in one email. It'll never work. You're going to have to do the whole god damn thing and see how it's going to do. Not just one email, just never going to work.",
+      "zh": "(01:12:48)：\n这是一整套策略，是一整件事。拜托别为一封孤零零的邮件焦虑。永远不要只在一封邮件上测试某个改动，那永远不会奏效。你得把整套该死的东西都做出来，再看整体表现如何。只改一封邮件，永远行不通。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:13:03):\nI'm definitely guilty of this one. That is a really good one for sure. And it's so obvious in hindsight, so I love that you share that.",
+      "zh": "Lenny Rachitsky (01:13:03)：\n这条我绝对犯过。确实说得非常好，而且事后一想又那么显而易见，所以我特别喜欢你把这点讲出来。"
+    },
+    {
+      "en": "Elena Verna (01:13:09):\nYes. And then the last one, growth teams are often too obsessed about removing friction. Because if we remove the steps, then more people are going to get to the destination. And to an extent, if you cause horrible friction in your product where it's just confusing about what the next step is, I agree, go fix the friction of the cognitive load that it takes to complete a step. That is the friction that you should be working on. However, just removing steps or yanking or simplifying things to an oblivion where you lose an identity of what you even do or what you're capable of doing is a completely failed growth tactic. So simplifying may be an initiative of a different problem that you're solving, but if you ever have a line item on your roadmap that says simplified onboarding, please cross it out. It's not going to work because simplifying onboarding is an action.",
+      "zh": "Elena Verna (01:13:09):\n是的。最后一条：增长团队常常过于执着于消除摩擦。因为只要减少步骤，就会有更多人走到终点。在某种程度上，如果你的产品里存在糟糕的摩擦——用户根本搞不清下一步该干什么——那我同意，去解决完成某个步骤所需的认知负担带来的摩擦。这才是你该下功夫的摩擦。但是，单纯地删步骤、砍功能，或者把东西简化到面目全非，以至于连你自己是做什么的、能做什么的身份都丢掉了，那就是彻底失败的增长策略。所以，简化可以是你在解决另一个问题时的举措，但如果你的路线图上有哪一条写着\"简化新手引导\"，请把它划掉。这行不通，因为简化新手引导是一个动作。"
+    },
+    {
+      "en": "(01:14:08):\nWhat is the problem that you're solving? You're never trying to solve a problem of simplifying. You always have a problem of people are confused in it, but people don't know where to go or they get lost in it or they're not educated enough. That is the problem. And simplifying might be a solution, but it can never be a problem on its own. And too many growth teams are just obsessed with this notion that came out I think in early 2000s, like, oh, simplifying is the biggest growth hack that you can do. Do it. It's only a solution to a very specific problem set of too much complexity.",
+      "zh": "(01:14:08):\n你要解决的问题是什么？你从来不是在解决\"简化\"这个问题。你面对的问题永远是：用户在里面感到困惑、不知道该往哪儿走、在里面迷路了，或者他们受到的教育不够。这才是问题。简化可能是一种解法，但它本身永远不能算一个问题。太多增长团队痴迷于这个观念——我记得大概是 2000 年代初冒出来的——\"哦，简化是你能做的最大的增长黑客手段，赶紧做。\"它只是针对\"复杂度过高\"这一类非常具体的问题的解法而已。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:14:48):\nWow, that was a big one to end on. That I think will help a lot of people avoid wasting time. Again, a whole other podcast conversation probably focus just on onboarding advice that you probably have, that I know you have. We've reached the last item. Is there anything else you want to share about this list before we move on?",
+      "zh": "Lenny Rachitsky (01:14:48):\n哇，用这条来收尾真是分量十足。我觉得这能帮很多人避免浪费时间。再说一次，光是你在 onboarding 上的建议——我知道你有一肚子——大概就够单独做一期播客了。我们已经聊到最后一条了。在进入下一个话题之前，关于这份清单，你还有什么想补充的吗？"
+    },
+    {
+      "en": "Elena Verna (01:15:07):\nNo, I think we've spent too much time. We're ready to go.",
+      "zh": "Elena Verna (01:15:07):\n没有了，我觉得我们花的时间已经够多了。可以往下走了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:15:09):\nNot too much. Just enough time. And kind of on a note, I want to call an audible, and so we were going to talk through all of your favorite frameworks. I like the way this conversation has gone. I don't want people to get overwhelmed with information. So one idea is just list maybe your favorite growth frameworks just for folks to go check these out and not spend too much time on each one.",
+      "zh": "Lenny Rachitsky (01:15:09):\n不算多，刚刚好。顺着这个话题，我想临时改一下计划。我们本来打算把你最喜欢的框架逐个讲一遍。但我很喜欢现在这个对话的节奏，也不想让大家被信息淹没。所以有个想法：不如就把你最喜欢的增长框架列一列，让大家自己去查，每个都不用花太多时间展开。"
+    },
+    {
+      "en": "Elena Verna (01:15:30):\nYep, let's do that.",
+      "zh": "Elena Verna (01:15:30):\n好，就这么办。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:15:31):\nOkay.",
+      "zh": "Lenny Rachitsky (01:15:31):\n好的。"
+    },
+    {
+      "en": "Elena Verna (01:15:32):\nGreat. So the list of my favorite growth frameworks. And to me framework by the way, it's not a solution, it's a pattern. It's a pattern that exists across almost every single company out there and it's a starting point for your ideation and to figure out how you can almost shortcut to possible list of solutions as opposed to trying to figure out too hard of how to even define a problem on its own. So number one, it's probably expected if anybody has read anything or listened to me talk is growth loops. I think anybody who thinks about growth and anybody who thinks about growth in the funnel fashion versus understanding what the growth loops are is missing out on the ability to create sustainable growth engine. So it's very important to think about action, reaction that generates another action and it's a self-contained flywheel they can spin. A lot of resources on it at Reforge, Brian Balfour and Casey Winters and Andrew Chen wrote a lot about this.",
+      "zh": "Elena Verna (01:15:32):\n很好。那我来说说我最喜欢的增长框架清单。顺便说一句，在我看来，框架不是解法，而是一种模式。它是几乎每家公司身上都存在的模式，是你构思的起点，让你能近乎抄近道地拿到一份可能的解法清单，而不是苦苦纠结于如何单独定义一个问题。第一个，只要读过我写的东西或听过我演讲的人，大概都能猜到，就是增长循环（growth loops）。我认为，任何思考增长的人，如果还是用漏斗的方式思考增长，而不去理解增长循环是什么，就会错失打造可持续增长引擎的能力。所以非常重要的是去思考：一个动作引发一个反应，这个反应又生成下一个动作，形成一个能自我转动、自成一体的飞轮。Reforge 上有很多相关资源，Brian Balfour、Casey Winters 和 Andrew Chen 都写过大量这方面的内容。"
+    },
+    {
+      "en": "(01:16:33):\nHighly recommend anybody looking into. My next favorite growth framework's actually written by you, Lenny, and Dan, which is a race car framework. Everybody has a really hard time often thinking about what are all of them parts of growth initiatives and which are long-term, short-term, how much are they going to actually produce in results? And race car framework is wonderful because it separates different initiatives into, hey, there's some engines, loops that are just going to keep on spinning. There's some fuel that you're going to need to add into it, potentially like paid marketing dollars. There are some turbo boosts that you may have in your race car that are going to be, let's say big user conferences that you're going to hold as a product or there's [inaudible 01:17:22] and optimizations that you're going to need to do pouring oil into that engine so that actually performs correctly. It's beautiful. I talk about it all the time with everybody.",
+      "zh": "(01:16:33):\n强烈推荐大家去看看。我第二喜欢的增长框架其实是你写的，Lenny，还有 Dan，就是赛车框架（race car framework）。大家常常很难想清楚：增长举措到底由哪些部分组成，哪些是长期的、哪些是短期的，它们实际能产出多少结果。赛车框架妙就妙在，它把不同的举措区分开来：有些是引擎，也就是会一直转下去的循环；有些是你需要往里加的燃料，比如付费营销的钱；有些是你赛车上的涡轮增压，比方说你要为产品举办的大型用户大会；还有 [听不清 01:17:22] 以及你需要做的各种优化，就像往引擎里倒机油，让它真正正常运转。太漂亮了。我一直跟所有人讲这个框架。"
+    },
+    {
+      "en": "(01:17:31):\nThe next favorite growth framework for me comes from Bengali and that's adjacent to user theory. I think that was very powerful in terms of thinking about growth evolution. And as we talked about adding different growth models to your growth ecosystem, different growth loops, but also adjacent users which are outside of your ideal customer profiles or ICP, outside of your core user and how growth team can really bring them in and add additional oomph to your product without even expansion of product market fit by just optimizing their experiences. I'm going to stop at these three because I think those are the most powerful ones.",
+      "zh": "(01:17:31):\n我下一个最喜欢的增长框架来自 Bangaly，就是相邻用户理论（adjacent user theory）。我觉得它在思考增长的演进这件事上非常有力量。就像我们前面聊到的，往你的增长生态系统里加入不同的增长模型、不同的增长循环，同时也包括相邻用户——那些在你的理想客户画像（ICP）之外、核心用户之外的人——增长团队完全可以把他们吸纳进来，为你的产品增添额外的动力，甚至不需要扩展产品市场契合度，只要优化他们的体验就行。我就停在这三个上，因为我觉得它们是最有力量的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:18:09):\nCool. On that last one, [inaudible 01:18:11] Bengali was on the podcast. We'll link to that episode if you want to go deeper on the adjacent using user theory. I love how that was a few minutes on things that could change people's life if they adopt one of these frameworks and learn how to think about growth in this way. It's such a powerful mental model for thinking about all this stuff you've been talking about this entire conversation.",
+      "zh": "Lenny Rachitsky (01:18:09):\n酷。关于最后这个，[听不清 01:18:11] Bangaly 上过这个播客。如果你想更深入地了解相邻用户理论，我们会把那期节目的链接放出来。我很喜欢这一点：短短几分钟讲的东西，如果有人采纳了其中一个框架、学会用这种方式思考增长，是可能改变他人生的。对于你这整场对话里谈的所有内容来说，这都是一个极其强大的心智模型。"
+    },
+    {
+      "en": "Elena Verna (01:18:30):\nYes, those frameworks are like my church in my mind of my system of beliefs of how I think about growth and how I think about it on a strategic level of owning it as a strategy, not just like a tactic or an initiative.",
+      "zh": "Elena Verna (01:18:30):\n是的，这些框架就像我心中的教堂，是我思考增长的信仰体系——是在战略层面上思考它、把它当作一门战略来掌控，而不只是一个战术或一项举措。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:18:47):\nThe church of Elena Verna. Amazing. Okay, so before we wrap up, I want to bring us over to Contrarian Corner, recurring segment on this podcast where I like to ask the guest if there's something they believe that most other people don't believe. Contrarian opinion you might say. Is there anything that comes to mind?",
+      "zh": "Lenny Rachitsky (01:18:47):\nElena Verna 教。太棒了。好，在收尾之前，我想带大家进入\"反共识角落\"（Contrarian Corner），这是本播客的固定环节，我喜欢问嘉宾：有没有什么是你相信、但大多数人并不相信的？可以说是反共识观点。有什么浮现在脑海里吗？"
+    },
+    {
+      "en": "Elena Verna (01:19:08):\nI do have a very contrarian opinion, although it's not so much related to growth as opposed to maybe your personal growth and my contrarian opinion is that full-time jobs are not the best way to monetize the skill that you have. It's one of the packages that everybody should evaluate and take advantage of, but too many people blindly default to that package and don't explore other options that are both available on the market as well as best suited for their personalities, for their interests, and for their skill set. It's like a default plan that everybody subscribes to that is faulty in itself.",
+      "zh": "Elena Verna (01:19:08):\n我确实有一个非常反共识的观点，不过它跟增长关系不大，更多是关于你个人的成长。我的反共识观点是：全职工作并不是把你拥有的技能变现的最佳方式。它是每个人都应该评估、加以利用的一种\"套餐\"，但太多人盲目地默认选了这份套餐，不去探索其他选项——那些既在市场上真实存在、又更契合他们的性格、兴趣和技能组合的选项。它就像一个人人都订阅的默认方案，而这个方案本身就是有缺陷的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:19:57):\nWow. Okay. Wait, we got to hear more. So what are some other packages? I think we're buying some of these packages, these other options, but I guess what should people be thinking about when you say this in terms of what can they actually do and explore?",
+      "zh": "Lenny Rachitsky (01:19:57):\n哇。好吧。等等，我们得多听听。那还有哪些别的套餐？我想我们当中有些人已经在买你说的这些套餐、这些其他选项了。但我猜，当你这么说的时候，大家该思考的是什么？他们实际上可以做些什么、探索些什么？"
+    },
+    {
+      "en": "Elena Verna (01:20:08):\nI'll premise it to saying I don't want to rain parade on full-time roles. They're wonderful on video ability, to learn to get the expertise and depending on which career stage you are at full-time roles might be the absolute necessity for you to move on to and unlock the next level. However, full-time roles boxes into one company that may not be a great fit for us culturally, for our skills, for our ambitions, for our interests. Life is too short for that and ability to really go and figure out your own best monetization model, just like you work on that for your business, you should work for that on yourself without an assumption oftentimes is the only option that you should have.",
+      "zh": "Elena Verna (01:20:08):\n我先声明一下，我不想给全职岗位泼冷水。它们非常棒，能提供可见度、学习机会和专业积累；而且取决于你处在哪个职业阶段，全职岗位可能是你迈向下一层、解锁下一个 level 的绝对必需品。但是，全职岗位把你框死在一家公司里，而这家公司未必在文化上、在技能匹配上、在你的抱负和兴趣上适合你。人生太短，不该这样耗着。你应该有能力去找到最适合自己的变现模型——就像你为自己的生意做这件事一样，你也该为自己做这件事，而不是默认它往往是你唯一的选项。"
+    },
+    {
+      "en": "(01:20:56):\nSo what are the other options? There's so many, obviously the couple known ones. Freelancing, you can be a contractor. I do a lot of advising and consulting because for my brain of how I work and how I like to puzzle solve and pattern match, it works much better to be horizontal across many companies versus vertical on one specific one. But that doesn't mean I still don't take those vertical engagements to deepen my knowledge into any specific topic. But overall it's a lot more interesting for me to pattern match across multiple companies and help them grow as opposed to just focusing on one.",
+      "zh": "(01:20:56):\n那还有哪些选项呢？太多了，显然有几个大家都知道的：自由职业，你可以做承包商。我做了大量的顾问和咨询工作，因为对我这种大脑的运作方式——我喜欢解谜、喜欢做模式匹配——横向跨很多家公司，比纵向深耕某一家要合适得多。但这并不意味着我就不接那些纵向的深度合作，去把某个具体领域的知识挖得更深。不过总体来说，跨多家公司做模式匹配、帮它们成长，比只盯着一家要有意思得多。"
+    },
+    {
+      "en": "(01:21:34):\nThere's interim engagements where there's a predetermined end date to your agreement. There's fractional engagements where you're working part-time on something as opposed to engulfing yourself completely. There's other ways to create courses, there's a way to create newsletters and monetize them like you're doing such a fantastic job. So there's just so many options and people are sometimes paralyzed by fear of instability, that it creates when you start to explore other options because you don't have that contract with that one company that provides you that paycheck every two weeks to rely on. But at the same time you can create diversification for your career and you depend on when you need to pull that trigger and when is the right time for you to explore. But to spend your entire career only assuming full-time is the only way I think is a complete mistake that a lot of people are doing.",
+      "zh": "(01:21:34)：\n还有临时性的合作，合同里就约定好了结束日期。也有部分投入的合作，你只是兼职做某件事，而不是把自己整个人都搭进去。还有别的路子，比如做课程，或者做 newsletter 并把它变现——你在这方面就做得非常出色。所以选择真的很多，只是人们有时会被那种不稳定性带来的恐惧吓住、动弹不得：一旦开始探索其他可能，你就没有那份跟某一家公司签的合同、没有每两周准时到账、可以依靠的那份薪水了。但与此同时，你也能为自己的职业生涯做出分散配置，至于什么时候该扣下扳机、什么时候适合去探索，取决于你自己。可如果你整个职业生涯都只认定全职是唯一的路，我觉得那是个彻底的错误，而很多人正在犯这个错。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:22:33):\nOne of my favorite posts of yours along these lines, which is around increasing... What you want to do is increase optionality and I guess talk about that because I think it's a really powerful piece of advice.",
+      "zh": "Lenny Rachitsky (01:22:33)：\n沿着这个思路，你写的文章里我最喜欢的一篇，是关于增加……你要做的其实是增加\"可选择性\"（optionality）。聊聊这个吧，我觉得这是一条非常有力的建议。"
+    },
+    {
+      "en": "Elena Verna (01:22:46):\nSo this advice of career optionality, being the ultimate north star for anybody in their professional journey is something that I'm very strong on because a lot of people have the goal of, I don't know, maybe I want to be a VP or I want to become a CEO. Or I don't know, I want to be a manager and I want to people manage. And this becomes their north star and they start working towards it. But a lot of people when they get to their perceived corporate ladder north stars find themselves extremely dissatisfied, depressed even by how terrible that job is. Could people manage your job? I wouldn't wish it on my worst enemy because it's a terrible job if you don't enjoy it and you don't know if you're going to like it until you actually do it.",
+      "zh": "Elena Verna (01:22:46)：\n把\"职业可选择性\"当作任何人职业旅程中的终极北极星，这一点我非常坚持。因为很多人的目标是：我不知道，也许我想当 VP，或者我想成为 CEO；又或者，我想做管理者，我想带团队。这就成了他们的北极星，他们开始朝它努力。但很多人真的爬到了自己认定的那个职场阶梯上的北极星位置时，却发现自己极度不满，甚至因为那份工作有多糟糕而抑郁。带团队是你的工作？我连我最讨厌的敌人都不希望他干这个——如果你不喜欢，那真是份糟糕的工作，而在你真正做之前，你根本不知道自己会不会喜欢。"
+    },
+    {
+      "en": "(01:23:33):\nSo I think setting a title as your goal, which so many of us have titles as goals, is very wrong way to think about it as opposed to saying, \"Hey, my goal professional is actually to have options so I can choose what I want to do. So I can choose what fits my life right now that I can choose what fits my skills and that fits my personality and that makes me happy.\"",
+      "zh": "(01:23:33)：\n所以我觉得，把一个头衔设为目标——我们太多人都是拿头衔当目标——是一种非常错误的思路。相比之下，更好的说法是：\"嘿，我的职业目标其实是要拥有选择权，这样我才能选自己想做的事，选当下适合我生活的事，选契合我的技能、契合我的性格、能让我开心的事。\""
+    },
+    {
+      "en": "(01:23:54):\nAnd to get career optionality, if that's your goal, you start thinking about your progression a lot differently. You're not starting to think about it of what will get me to the next title. You start thinking about what will can I do next year that will increase my option pool? And that's very different than just getting to a higher title. And if you start thinking about evaluating opportunities or whether you should stay at the company, whether you should move at the company from the lens of does it increase my options if I stay at this company for one more year or does it keep it the same or does it actually potentially decrease? That is the right way to find your ultimate happy place and happy job that brings you energy, that brings you happiness versus just going for a title and then being very disappointed with what that brings along with it.",
+      "zh": "(01:23:54)：\n如果\"职业可选择性\"是你的目标，那你对自身发展的思考方式就会完全不同。你想的不再是\"什么能让我拿到下一个头衔\"，而是\"明年我能做什么，来扩大我的选择池\"。这跟单纯升到更高的头衔完全是两回事。当你评估机会、判断该留在公司还是该动一动时，如果你用的视角是：在这家公司再多待一年，我的选择是变多了、没变，还是实际上可能变少了？这才是找到你终极舒适位置和理想工作的正确方式——那份能给你能量、给你快乐的工作，而不是奔着一个头衔去，然后对它附带而来的一切大失所望。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:24:48):\nAmazing advice. So important and something I'll add that I think is a balance to what people may be feeling here is like, oh, I'll just bounce around all the best logo companies and create this killer resume. I think you also need to build depth and actual experience that you can tap into if you do any of these things. For example, a lot of people want to jump to like I'm going to be a newsletter person, I'm going to start a podcast, be an advisor before they've done anything real and you have nothing to actually base your advice on and that part is very important.",
+      "zh": "Lenny Rachitsky (01:24:48)：\n非常棒的建议，太重要了。我想补充一点，算是给大家可能产生的想法做个平衡：有人听完会想，那我就在那些名头最响的公司之间跳来跳去，攒出一份亮眼的简历。我觉得你同样需要积累深度和真实的经验，这样在做上面这些事时才有东西可调用。举个例子，很多人还没做过任何实事，就想一步跳到\"我要做 newsletter、我要开播客、我要当顾问\"，可你的建议根本没有实际依据——这一部分非常重要。"
+    },
+    {
+      "en": "Elena Verna (01:25:16):\nYou have to earn your right to unlock optionality and earning that right does usually lie within full-time jobs. That is a universal truth. But then at some point you should start not just looking at full- time jobs as the only option that you have. You should start to think about when can you start unlocking new ones and testing the market on it.",
+      "zh": "Elena Verna (01:25:16)：\n你得先赢得解锁选择权的资格，而赢得这个资格通常确实要靠全职工作。这是一条普适的真理。但到了某个节点，你就不该再把全职工作看成唯一的选项了，你该开始想：什么时候可以解锁新的选项，并拿到市场上去试试水。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:25:39):\nThe other point is that you've been a great example of is it's not a one-way door. You can have full-time job, go to something else, go back to full-time job, be an advisor, be an intern person, be a newsletter person. You do that really well.",
+      "zh": "Lenny Rachitsky (01:25:39)：\n还有一点，你本身就是个很好的例子：这不是一扇单向门。你可以先做全职，再去做别的，然后再回到全职；可以当顾问，可以做实习生，也可以做 newsletter。这些你都切换得很好。"
+    },
+    {
+      "en": "Elena Verna (01:25:53):\nYou should have to do it all. It's all a menu of options and you pick a menu item that fits your best in any given point of your life. It's never say never and never shut the door on anything. Absolutely.",
+      "zh": "Elena Verna (01:25:53)：\n你不必全都做。这就是一份菜单，你在人生的任一阶段挑那道最适合自己的菜就行。永远别说\"绝不\"，也永远别对任何可能性关上大门。完全同意。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:26:03):\nOh my god, Elena, this was incredible. Before we get to our very exciting lighting round, is there anything else you want to share or leave listeners with, maybe a last nugget or thought or not because covered a lot already.",
+      "zh": "Lenny Rachitsky (01:26:03)：\n天哪，Elena，这期太精彩了。在进入我们非常令人期待的快问快答环节之前，你还有什么想分享、想留给听众的吗？也许最后再来一个金句或想法——当然也可能不用，因为我们已经聊了很多。"
+    },
+    {
+      "en": "Elena Verna (01:26:13):\nNo, I think we've covered so much. I don't want to overwhelm.",
+      "zh": "Elena Verna (01:26:13)：\n没有了，我觉得我们已经聊得够多了，不想让大家信息过载。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:26:16):\nLet's do it. With that, we've reached our very exciting lightning round. Are you ready?",
+      "zh": "Lenny Rachitsky (01:26:16)：\n那就开始吧。说到这里，我们进入非常令人期待的快问快答环节。准备好了吗？"
+    },
+    {
+      "en": "Elena Verna (01:26:21):\nYes, I'm ready.",
+      "zh": "Elena Verna (01:26:21)：\n准备好了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:26:22):\nFirst question, surprise, surprise. What are two or three books you've recommended most to other people?",
+      "zh": "Lenny Rachitsky (01:26:22)：\n第一个问题，意料之中：你最常推荐给别人的两三本书是什么？"
+    },
+    {
+      "en": "Elena Verna (01:26:27):\nOkay, so I just finished this book that I love so much, it's not a professional book, but it's Project Hail Mary by Andy Weir. It's the same author that wrote Martian. Martian also was made into a movie. So good, so good. Can't put it down. I think I read it like two days straight. So highly recommend that. And the next one that I also started reading right now is Body Burst. Body Burst is so good. It's actually takes into account AI and how we can upload our consciousness in AI and what can happen with that. So highly recommend that, I think it's actually closer to what potentially can be in the truth for us in the future than not. But I'm a big sci-fi geek, so I read mostly sci-fi books.",
+      "zh": "Elena Verna (01:26:27)：\n好，我刚读完一本特别喜欢的书，不是专业类的，是 Andy Weir 的《挽救计划》（Project Hail Mary）。作者就是写《火星救援》（The Martian）的那位，《火星救援》还被拍成了电影。太好看了，太好看了，根本放不下。我好像是连着两天一口气读完的。强烈推荐。另外我现在刚开始读的一本叫 Body Burst。Body Burst 特别棒，它其实把 AI 考虑进来了，讲我们如何把意识上传到 AI 里，以及随之可能发生什么。也非常推荐，我觉得它描绘的东西，可能比不像的版本更接近我们未来真实会发生的事。不过我是个科幻迷，所以我读的基本都是科幻。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:27:14):\nI have a sci-fi recommendation for you that comes from Noah Smith. I love his newsletters called Noah Opinion and he has a list of his favorite sci-fi books that I've been working my way through. It's called, you may have read it by Werner Vogel, Fire Upon The Deep. Have you heard of this?",
+      "zh": "Lenny Rachitsky (01:27:14)：\n我给你推荐一本科幻，来自 Noah Smith。我很喜欢他的 newsletter，叫 Noah Opinion，他列了一份自己最爱的科幻书单，我一直在照着往下读。其中一本叫——你可能读过——Vernor Vinge 的《深渊上的火》（A Fire Upon the Deep）。你听说过吗？"
+    },
+    {
+      "en": "Elena Verna (01:27:14):\nNo, I have not.",
+      "zh": "Elena Verna (01:27:14)：\n没有，没听过。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:27:29):\nOkay. It's described as not a sci-fi but space, like a space opera where it's epic, the most epic scale of universe story.",
+      "zh": "Lenny Rachitsky (01:27:29)：\n好吧。它被形容为不只是科幻，而是太空歌剧，格局宏大，是最史诗级别的宇宙故事。"
+    },
+    {
+      "en": "Elena Verna (01:27:38):\nI'll download it tonight, it'll be on my list.",
+      "zh": "Elena Verna (01:27:38)：\n我今晚就下载，加进我的书单。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:27:41):\nIt takes a little bit to get into. It's quite unique, but you just keep going and it's incredible and AI plays a big role in it actually.",
+      "zh": "Lenny Rachitsky (01:27:41)：\n开头要花点时间才能读进去，它挺独特的，但你只要一直读下去就会发现它非常了不起，而且 AI 在里面其实扮演了很重要的角色。"
+    },
+    {
+      "en": "Elena Verna (01:27:48):\nThat's awesome. I'll download it.",
+      "zh": "Elena Verna (01:27:48)：\n太好了，我去下载。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:27:49):\nThere you go. Okay, question number two. Favorite recent movie or TV show you've really enjoyed?",
+      "zh": "Lenny Rachitsky (01:27:49)：\n这就对了。好，第二个问题：最近你特别喜欢的一部电影或剧集是什么？"
+    },
+    {
+      "en": "Elena Verna (01:27:55):\nYes. I just got to watching Beef on Netflix. It's so good. I'm not going to spoil it for anybody, Beef. You should watch it. It's a limited series. It's so good. It will run through. I love Veep on HBO. So funny. I've probably watched it two times already the entire series and I'll probably watch it more because it just cracks me up every time. I think this is actually how our government works, so I'm very intrigued by that. And then the last one that I really liked that is coming up with the season two now. So you should catch up with season one is Last One of Us. If you don't like zombie movies or zombie shows, don't watch it. But if zombie and apocalypse is your cup of tea, Last One of Us is so good.",
+      "zh": "Elena Verna (01:27:55)：\n有。我最近才开始看 Netflix 上的《怒呛人生》（Beef），太好看了。我不剧透，《怒呛人生》，你们真该看看。它是限定剧，特别棒，你会一口气追完。我还很喜欢 HBO 的《副总统》（Veep），太搞笑了。整部剧我大概已经完整看了两遍，估计还会再看，因为每次都能把我笑翻。我觉得我们的政府其实就是这么运作的，所以看得津津有味。最后一部我特别喜欢、现在第二季要出的，所以你该先把第一季补上，是 Last One of Us。如果你不喜欢丧尸片或丧尸剧，就别看。但如果丧尸和末日题材正合你口味，Last One of Us 真的很好看。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:28:44):\nOr the Last of Us? Or Last One of Us? Last of Us.",
+      "zh": "Lenny Rachitsky (01:28:44)：\n是 The Last of Us 吧？还是 Last One of Us？是 Last of Us。"
+    },
+    {
+      "en": "Elena Verna (01:28:44):\nIs it Last of Us?",
+      "zh": "Elena Verna (01:28:44)：\n是 Last of Us 吗？"
+    },
+    {
+      "en": "Lenny Rachitsky (01:28:48):\nI'm Googling while we talk, Last of Us. I think it's Last of Us. Yeah, the Last of Us.",
+      "zh": "Lenny Rachitsky (01:28:48)：\n我一边聊一边在谷歌搜，Last of Us。我觉得是 Last of Us。对，The Last of Us。"
+    },
+    {
+      "en": "Elena Verna (01:28:53):\nOh, Last of Us. Okay, Last of Us.",
+      "zh": "Elena Verna (01:28:53)：\n哦，Last of Us。好，Last of Us。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:28:56):\nYou're saying there's a third season coming soon. That's exciting. I didn't know that.",
+      "zh": "Lenny Rachitsky (01:28:56)：\n你是说第三季很快就要来了？那挺让人兴奋的，我还不知道呢。"
+    },
+    {
+      "en": "Elena Verna (01:28:58):\nYeah, it's so good.",
+      "zh": "Elena Verna (01:28:58)：\n是啊，特别好看。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:29:00):\nOkay, I love it as well. Great pick. Okay. Your favorite product you recently discovered that you really like?",
+      "zh": "Lenny Rachitsky (01:29:00)：\n好，我也很喜欢这部，选得好。那么，你最近发现并且真心喜欢的产品是什么？"
+    },
+    {
+      "en": "Elena Verna (01:29:08):\nI recently discovered that they make heated shoes and that changed my life. My feet are always cold and they are boots that actually have heated wires through them and I'm obsessed.",
+      "zh": "Elena Verna (01:29:08)：\n我最近发现居然有加热鞋，这改变了我的生活。我的脚总是冰凉，而这种靴子里面真的布了发热丝，我彻底迷上了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:29:22):\nAnd are you like charging it, like USB plugin kind of thing?",
+      "zh": "Lenny Rachitsky (01:29:22):\n那你是怎么充电的？像 USB 插上去那种？"
+    },
+    {
+      "en": "Elena Verna (01:29:25):\nYeah, I just come in, I plug them in and then I go outside and I'm warm and I think it's magical. I have a jacket, also heated jacket, now I have shoes. I just need my gloves and I'll be all set.",
+      "zh": "Elena Verna (01:29:25):\n对，我回家就插上电，出门的时候脚就是暖的，我觉得这简直是魔法。我还有一件外套，也是加热的，现在又有了鞋。就差手套了，凑齐我就圆满了。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:29:40):\nI love the USB powered clothing. And we should know you live not in Silicon Valley, you live on the East Coast sort of?",
+      "zh": "Lenny Rachitsky (01:29:40):\n我太喜欢 USB 供电的衣服了。另外大家应该知道，你不住在硅谷，你算是住在东海岸？"
+    },
+    {
+      "en": "Elena Verna (01:29:46):\nCentral. In Central. The coldest it gets is 30s here, but I'm always cold, so this is just my love language is something heated that I can sit on. I'm that cat sits underneath the light all the time. And then I also just got AirPod Max, my headphones. I couldn't connect it to my computer. Still technical issues on that, but I love them. The sound is amazing. That's my new favorite gadget that I'm obsessed about.",
+      "zh": "Elena Verna (01:29:46):\n中部，住在中部。这边最冷也就华氏三十几度，但我一年四季都嫌冷，所以我的\"爱的语言\"就是能让我坐在上面的加热玩意儿。我就是那种一直趴在灯底下取暖的猫。另外我刚买了 AirPods Max 耳机，还没法连上我的电脑，技术上还有点问题，但我特别喜欢，音质太棒了。这是我最近迷上的新装备。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:30:14):\nWhat a cool combination, heated shoes and AirPods. Two more questions. Do you have a favorite life motto that you often come back to that you find useful in work and life?",
+      "zh": "Lenny Rachitsky (01:30:14):\n加热鞋配 AirPods，这组合真酷。还有两个问题。你有没有一句常挂在嘴边、在工作和生活中都觉得受用的人生格言？"
+    },
+    {
+      "en": "Elena Verna (01:30:25):\nYeah, it's really one, progress over perfection. I think that you just need to... The velocity of information is far more important than something that I think is perfect and perfection is an outcome that you get to. But progress over perfection all day, any day.",
+      "zh": "Elena Verna (01:30:25):\n有，其实就一句：进步优于完美。我觉得你只需要……信息的流转速度远比\"我认为完美的东西\"重要得多，而完美是你最终抵达的一个结果。但无论何时何地，进步都优于完美。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:30:47):\nVery appropriate for a head of growth person.",
+      "zh": "Lenny Rachitsky (01:30:47):\n这话出自一位增长负责人之口，再合适不过了。"
+    },
+    {
+      "en": "Elena Verna (01:30:51):\nYes.",
+      "zh": "Elena Verna (01:30:51):\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:30:51):\nFinal question. You're not only one of the smartest people I've met on growth, you're also one of the funniest people on social media, especially on LinkedIn. If people aren't following you, they should. They will not only learn, they'll also be highly entertained. Is there a favorite meme that you created that you are very proud of that you can describe that we might want to link to?",
+      "zh": "Lenny Rachitsky (01:30:51):\n最后一个问题。你不仅是我见过在增长领域最聪明的人之一，也是社交媒体上——尤其是 LinkedIn 上——最有趣的人之一。还没关注你的人真该去关注一下，既能学到东西，又能被逗得很开心。有没有哪个你自己做的梗图是你特别得意、可以描述一下、我们也许该放个链接的？"
+    },
+    {
+      "en": "Elena Verna (01:31:13):\nYeah, so I also want to say a lot of people hate me for doing so much memes as well because they think it's not serious. And I actually, I want to rebuttal that really quickly because I think humor is the best way to disarm people and to point out very painful situations that we're facing with every single day or conundrums without putting anybody on defense. Because we can all laugh at the absurdity of the lives that we live in every single day. And a picture's worth a thousand words. And sometimes memes are just the best way to communicate the most complex situations that we are facing within our corporate world. And they help us understand how common all of those situations are. We're not unique. You're not feeling alone by feeling down about what happened. Everybody's going through the same thing. So that's why I love memes because they help connect people on both sides.",
+      "zh": "Elena Verna (01:31:13):\n有。不过我也想说，也有很多人因为我发太多梗图而讨厌我，觉得这不严肃。我想很快反驳一下：我认为幽默是让人卸下防备的最好方式，它能点出我们每天面对的那些非常痛苦的处境或难题，又不会让任何人产生防御心理。因为我们都能对自己每天生活里的荒诞一笑置之。一图胜千言，有时候梗图恰恰是表达职场中最复杂处境的最佳方式。它们还让我们意识到，这些处境有多普遍——我们并不特殊，你不会因为某件事沮丧而感到孤单，每个人都在经历同样的事。所以我喜欢梗图，因为它们能把两边的人连接起来。"
+    },
+    {
+      "en": "(01:32:05):\nEven if you're making fun of one side because they're like, yeah, that is true and this is so funny. So I'm a big proponent of that just because I think it's actually a better way to both unite people and just talk about hard problems that otherwise would be not read if you put it in words.",
+      "zh": "(01:32:05):\n哪怕你在调侃其中一方，他们也会说：\"对啊，就是这样，太好笑了。\"所以我特别推崇这种做法，因为我觉得它既能把人凝聚在一起，又能把那些换成文字就没人愿意读的难题讲出来，而且讲得更好。"
+    },
+    {
+      "en": "(01:32:26):\nBut my favorite meme is actually one of the first ones that I've created and I think it's from Family Guy where they have an elephant and the penguin standing and then there's Moses I think, or some biblical character saying, \"What the hell is this?\" Looking at the elephant and the penguin. And the result of it is a child that has a penguin body and an elephant head. And if you think about elephant as product and penguin as marketing, what the hell is this is gross. Which is a byproduct, a weird, weird byproduct, product and marketing merged together that doesn't really fit with either, yet it's its own entity. I don't know. I think that that's the best to describe to people what [inaudible 01:33:14] is.",
+      "zh": "(01:32:26):\n不过我最喜欢的梗图其实是我最早做的那批之一，我记得素材来自《恶搞之家》（Family Guy）：画面里站着一头大象和一只企鹅，然后好像是摩西，或者某个圣经人物，看着大象和企鹅说：\"这他妈是什么鬼？\"而结果是一个孩子，长着企鹅的身体和大象的脑袋。如果你把大象想成产品，把企鹅想成市场，那\"这他妈是什么鬼\"就是增长——一个副产品，一个怪到不行的副产品：产品和市场揉在一起，跟哪边都不太搭，却又自成一个实体。我说不好，但我觉得这是向别人解释什么是[听不清 01:33:14]的最佳方式。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:33:14):\nSo appropriate. Also, it's hard to describe a meme and make it feel funny. So good job. Thank you for doing that. We'll link to this meme in our show notes. Elena, this was incredible. Thank you again. Thank you for being our first ever third return guest. Hopefully there will be many more episodes of Elena Verna. Two final questions. Where can folks find you online if they want to reach out and learn more and how can listeners be useful to you?",
+      "zh": "Lenny Rachitsky (01:33:14):\n太贴切了。而且用语言描述一个梗图还能让人觉得好笑，真的很难，干得漂亮，谢谢你。我们会在节目笔记里放上这个梗图的链接。Elena，这次聊得太棒了，再次感谢你，谢谢你成为我们第一位三度返场的嘉宾。希望以后还会有更多期 Elena Verna。最后两个问题：如果听众想联系你、了解更多，在网上哪里能找到你？以及听众能怎么帮到你？"
+    },
+    {
+      "en": "Elena Verna (01:33:37):\nFind me on LinkedIn or my Substack. I'm not competing with you Lenny, but I share a lot of my thoughts and everything that I learned on my own Substack. It's just elenaverna.com. LinkedIn is for all of my memes, so go there if you want to laugh, but if you want to learn from what I'm learning, go to my Substack. And how you can be useful? Tell me what problems you're facing now. Don't tell me, oh, how growth is slowing down, what should I do? I can't help you with that, too broad, but if you're having a situation, there's often really good [inaudible 01:34:09] for me to go and write about it or to do more research about it. So I just love to hear what some people's minds, so I can both help them connect their dots as well as learn about it myself.",
+      "zh": "Elena Verna (01:33:37):\n去 LinkedIn 或者我的 Substack 找我。我不是要跟你竞争啊 Lenny，但我会在自己的 Substack 上分享很多想法和我学到的东西，网址就是 elenaverna.com。LinkedIn 上全是我发的梗图，想笑就去那儿；想跟着我一起学，就来我的 Substack。至于怎么帮到我？告诉我你现在正面临什么问题。别跟我说\"哎呀增长放缓了我该怎么办\"，这种我帮不了你，太宽泛了。但如果你遇到的是某个具体情境，那往往就是很好的[听不清 01:34:09]，值得我去写一写、或者做更深入的调研。所以我特别爱听别人脑子里在想什么，这样我既能帮他们把点连成线，自己也能学到东西。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:34:20):\nAnd what's the best way for them to do that? Is it like DM me on LinkedIn, any other-",
+      "zh": "Lenny Rachitsky (01:34:20):\n那他们用什么方式找你最好？比如在 LinkedIn 上私信你，还是别的——"
+    },
+    {
+      "en": "Elena Verna (01:34:24):\nDM me on LinkedIn or just reply to my Substack newsletter email. It goes directly into my personal inbox, so I read every single one of them.",
+      "zh": "Elena Verna (01:34:24):\n在 LinkedIn 上私信我，或者直接回复我 Substack 的邮件通讯。回复会直接进我的个人收件箱，每一封我都会看。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:34:32):\nThat's a really good tip. People don't know that when you get an email on Substack, if you reply, just goes straight to the author.",
+      "zh": "Lenny Rachitsky (01:34:32):\n这是个很实用的小贴士。很多人不知道，收到 Substack 的邮件时，你只要回复，就会直接发给作者本人。"
+    },
+    {
+      "en": "Elena Verna (01:34:37):\nExactly.",
+      "zh": "Elena Verna (01:34:37):\n没错。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:34:38):\nElena, thank you so much for being here.",
+      "zh": "Lenny Rachitsky (01:34:38):\nElena，非常感谢你来参加节目。"
+    },
+    {
+      "en": "Elena Verna (01:34:41):\nOkay, thank you for having me, Lenny.",
+      "zh": "Elena Verna (01:34:41):\n好的，也谢谢你邀请我，Lenny。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:34:43):\nBye everyone.",
+      "zh": "Lenny Rachitsky (01:34:43):\n各位再见。"
+    },
+    {
+      "en": "(01:34:45):\nThank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at LennysPodcast.com. See you in the next episode.",
+      "zh": "(01:34:45):\n非常感谢你的收听。如果你觉得这期内容有价值，可以在 Apple Podcasts、Spotify 或你常用的播客应用上订阅本节目。也请考虑给我们打个分或留条评论，这能帮助更多听众发现这档播客。你可以在 LennysPodcast.com 上找到所有往期节目，或了解更多关于本节目的信息。下期再见。"
+    }
+  ]
+}

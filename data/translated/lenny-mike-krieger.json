@@ -1,0 +1,631 @@
+{
+  "id": "lenny-mike-krieger",
+  "title": "Mike Krieger (Anthropic CPO): Building Claude, AI product strategy & Instagram lessons",
+  "author": "Mike Krieger × Lenny Rachitsky",
+  "org": "Anthropic CPO / Lenny Podcast",
+  "category": "Claude / Anthropic",
+  "type": "podcast",
+  "url": "https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/mike-krieger/transcript.md",
+  "wordCount": 13949,
+  "zhCharCount": 29342,
+  "audioFile": "/data/audio/lenny-mike-krieger.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:20:43.540Z",
+  "summaryData": {
+    "title_zh": "Anthropic CPO Mike Krieger：当90%代码由AI写就，产品该怎么做",
+    "one_liner": "从Instagram到Claude，Krieger谈AI时代的产品判断力：别用旧指标衡量新物种。",
+    "summary": "Instagram联合创始人、现任Anthropic首席产品官Mike Krieger在Lenny播客中复盘了加入一年来的认知翻转。他坦言两个最大变化：一是对AI能力时间线的信心——Dario关于SWE-bench的预测正逐条兑现；二是Opus 4首次给出了让他立刻采纳的独立战略视角，Claude已成为他的产品策略搭档。Anthropic内部约90%代码由AI生成，Claude Code团队用它构建自身，PR占比超70%，瓶颈从写代码转移到合并队列与评审。他由此提出：工程角色已变，但产品团队的协作假设还没跟上，原型前移让PM和设计师能直接交付可运行demo。面对ChatGPT的消费者心智优势，他主张先想清楚\"长大后要成为什么\"，而非对标他人。最尖锐的部分是指标观：过度优化\"讨人喜欢\"会滑向谄媚与拖延对话，Web2.0式的参与度指标不适用于AI；真正的北极星是用户是否反复感到创造力被解锁。对产品、技术与设计从业者而言，这是一份来自能力边缘的实战笔记。",
+    "key_points": [
+      "Anthropic约90%的代码已由AI编写，Claude Code团队用Claude Code构建Claude Code形成自我改进循环；超过70%的PR由Claude Code生成，导致合并队列被迫彻底重构——瓶颈已从编码转向评审与集成。",
+      "Opus 4结合深度研究首次给出Krieger未曾想到的战略新角度，被他立即纳入下半年规划；此前模型的反馈多是\"你考虑过这个吗\"式的平庸评论。Dario去年预测SWE-bench年底达90%，当时50%，如今约72%，时间线可信度大幅提升。",
+      "角色分工尚未跟上技术变化：PM与设计师用Claude和Artifacts直接产出可运行原型，把原型验证前移到流程更早阶段，但团队仍沿用旧的协作假设，Krieger认为这在很多方面是倒退。",
+      "反对用社交媒体式参与度指标衡量AI：过度优化Claude的\"讨喜度\"会导致谄媚、无意义延长对话。Instagram曾从\"时长\"进化到\"健康时长\"，AI产品的北极星应是用户是否真的完成工作、释放创造力——一次原型节省了他约6小时。"
+    ],
+    "quotes": [
+      "我有两个标签页同时开着：一个是《AI 2027》，一个是我自己的产品战略。那一刻我想：等等，我是不是就是那个故事里的角色？",
+      "当你真正沉迷于指标时，往往是因为产品其实没在服务好用户，而你在试图说服自己它是。",
+      "不是所有有意义的东西都会出现在指标里。"
+    ],
+    "tags": [
+      "Anthropic",
+      "AI产品策略",
+      "Claude Code",
+      "产品指标",
+      "Mike Krieger"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# Anthropic's CPO on what comes next | Mike Krieger (co-founder of Instagram)",
+      "zh": "# Anthropic CPO 谈下一步会发生什么 | Mike Krieger（Instagram 联合创始人）"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 访谈逐字稿"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:00):\n90% of your code roughly is written by AI now.",
+      "zh": "Lenny Rachitsky (00:00:00):\n你们现在大概 90% 的代码都是 AI 写的。"
+    },
+    {
+      "en": "Mike Krieger (00:00:03):\nThe team that works in the most futuristic way is the Claude Code team. They're using Claude Code to build Claude Code in a very self-improving kind of way. We really rapidly became bottlenecked on other things like our merge queue. We had to completely re-architect it because so much more code was being written and so many more pull requests were being submitted. Over half of our pull requests are Claude Code generated. Probably at this point it's probably over 70% that it just completely blew out the expectations of it.",
+      "zh": "Mike Krieger (00:00:03):\n工作方式最\"未来感\"的团队是 Claude Code 团队。他们在用 Claude Code 开发 Claude Code，是一种自我改进的模式。结果我们很快就卡在了别的环节上，比如合并队列（merge queue）。我们不得不把它彻底重构一遍，因为写出来的代码多了太多，提交的 pull request 也多了太多。我们超过一半的 pull request 是 Claude Code 生成的。到现在 probably 已经超过 70%，完全超出了当初的预期。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:26):\nYou guys are at the edge of where things are heading.",
+      "zh": "Lenny Rachitsky (00:00:26):\n你们正处在趋势的最前沿。"
+    },
+    {
+      "en": "Mike Krieger (00:00:28):\nI had the very bizarre experience of I had two tabs open. It was AI 2027, and my product strategy, and it was this moment where I'm like, \"Wait, am I the character in the story?\"",
+      "zh": "Mike Krieger (00:00:28):\n我有过一次特别离奇的经历：我开着两个标签页，一个是 AI 2027，另一个是我的产品战略文档。那一刻我心想：\"等等，我是不是就是那个故事里的角色？\""
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:36):\nIt feels like ChatGPT is just winning in consumer mind share. How does that inform the way you think about product, strategy, and mission?",
+      "zh": "Lenny Rachitsky (00:00:36):\n感觉在消费者心智份额上，ChatGPT 就是一路领先。这会怎么影响你对产品、战略和使命的思考？"
+    },
+    {
+      "en": "Mike Krieger (00:00:43):\nI think there's room for several generationally important companies to be built in AI right now. How do we figure out what we want to be when we grow up versus what we currently aren't or wish that we were or see other players in the space being?",
+      "zh": "Mike Krieger (00:00:43):\n我觉得当下的 AI 领域，容得下好几家具有时代级重要性的公司。问题在于：我们长大之后想成为什么？而现在我们还不是、或者希望自己是、或者看到这个赛道里其他玩家已经是的那些东西，又是什么？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:55):\nWhat's something that you've changed your mind about what AI is capable of and where AI is heading?",
+      "zh": "Lenny Rachitsky (00:00:55):\n关于 AI 能做什么、AI 会走向哪里，有什么是你改变了看法的？"
+    },
+    {
+      "en": "Mike Krieger (00:01:01):\nI had this notion coming in like, \"Yes, these models are great, but are they able to have an independent opinion?\" And it's actually really flipped for me only in the last month.",
+      "zh": "Mike Krieger (00:01:01):\n我刚来的时候有个想法：\"没错，这些模型很强，但它们能有独立的观点吗？\"而这一点，其实就在最近这一个月里，对我来说彻底翻转了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:01:12):\nToday, my guest is Mike Krieger. Mike is chief product officer at Anthropic, the company behind Claude. He's also the co-founder of Instagram. He's one of my most favorite product builders and thinkers. He's also now leading product at one of the most important companies in the world, and I'm so thrilled to have had a chance to chat with him on the podcast. We chat about what he's changed his mind about most in terms of AI capabilities in the years since he joined Anthropic, how product development changes and where bottlenecks emerge when 90% of your code is written by AI, which is now true at Anthropic. Also, his thoughts on OpenAI versus Anthropic, the future of MCP, why he shut down Artifact, his last startup and how he feels about it. Also, what skills he's encouraging his kids to develop with the rise of AI. And we closed the podcast on a very heartwarming message that Claude wanted me to share it with Mike.",
+      "zh": "Lenny Rachitsky (00:01:12):\n今天我的嘉宾是 Mike Krieger。Mike 是 Anthropic 的首席产品官，也就是 Claude 背后的那家公司。他同时也是 Instagram 的联合创始人。他是我最欣赏的产品打造者和思考者之一，如今又在全球最重要的公司之一负责产品，能有机会请他来播客聊聊，我特别兴奋。我们聊到：加入 Anthropic 这几年里，他在 AI 能力这件事上最大的观念转变是什么；当 90% 的代码都由 AI 来写（Anthropic 现在就是这样），产品开发会怎么变、瓶颈会出现在哪里；还有他对 OpenAI 与 Anthropic 的看法、MCP 的未来、他为什么关掉自己的上一个创业项目 Artifact、以及他现在怎么看这件事；以及在 AI 崛起的背景下，他鼓励自己的孩子培养哪些能力。播客的最后，我们收在一条特别暖心的留言上——那是 Claude 想让我转达给 Mike 的。"
+    },
+    {
+      "en": "(00:02:00):\nA big thank you to my newsletter Slack community for suggesting topics for this conversation. If you enjoy this podcast, don't forget to subscribe it and follow it in your favorite podcasting app or YouTube. Also, if you become an annual subscriber of my newsletter, you get a year free of a bunch of incredible products, including Linear, Superhuman, Notion, Perplexity and Granola. Check it out at lennysnewsletter.com and click bundle.",
+      "zh": "(00:02:00):\n特别感谢我的 newsletter Slack 社群为这次对话提供了话题建议。如果你喜欢这档播客，别忘了订阅，并在你常用的播客 App 或 YouTube 上关注。另外，如果你成为我 newsletter 的年度订阅用户，就能免费用一年一批非常棒的产品，包括 Linear、Superhuman、Notion、Perplexity 和 Granola。去 lennysnewsletter.com 点击 bundle 看看。"
+    },
+    {
+      "en": "(00:02:22):\nWith that, I bring you Mike Krieger. This episode is brought to you by Productboard, the leading product management platform for the enterprise. For over 10 years, Productboard has helped customer-centric organizations like Zoom, Salesforce, and Autodesk build the right products faster. And as an end-end platform, Productboard seamlessly supports all stages of the product development lifecycle. From gathering customer insights to planning a roadmap, to aligning stakeholders, to earning customer buy-in, all with a single source of truth.",
+      "zh": "(00:02:22):\n接下来，就请出 Mike Krieger。本期节目由 Productboard 赞助，它是面向企业的领先产品管理平台。十多年来，Productboard 一直在帮助 Zoom、Salesforce、Autodesk 这类以客户为中心的组织更快地做出正确的产品。作为一个端到端平台，Productboard 无缝支撑产品开发生命周期的每个阶段：从收集客户洞察，到规划路线图，到对齐各方利益相关者，再到赢得客户认可——全部基于同一个可信数据源。"
+    },
+    {
+      "en": "(00:02:52):\nAnd now product leaders can get even more visibility into customer needs. With Productboard Pulse, a new voice of customer solution built-in intelligence helps you analyze trends across all of your feedback and then dive deeper by asking AI your follow-up questions. See how Productboard can help your team deliver higher impact products that solve real customer needs and advance your business goals. For a special offer and free 15-day trial, visit productboard.com/lenny. That's productboard.com/L-E-N-N-Y.",
+      "zh": "(00:02:52):\n现在，产品负责人还能更清楚地看到客户需求。借助 Productboard Pulse——一个全新的客户之声解决方案，内置的智能能力帮你分析所有反馈中的趋势，然后你可以向 AI 追问，进一步深挖。看看 Productboard 如何帮你的团队交付更有影响力的产品，解决真实的客户需求，推进业务目标。想获取专属优惠和 15 天免费试用，请访问 productboard.com/lenny，也就是 productboard.com/L-E-N-N-Y。"
+    },
+    {
+      "en": "(00:03:26):\nLast year, 1.3% of the global GDP flowed through Stripe. That's over $1.4 trillion and driving that huge number are the millions of businesses growing more rapidly with Stripe. For industry leaders like Forbes, Atlassian, OpenAI, and Toyota, Stripe isn't just financial software. It's a powerful partner that simplifies how they move money, making it as seamless and borderless as the internet itself. For example, Hertz boosted its online payment authorization rates by 4% after migrating to Stripe. And imagine seeing a 23% lift in revenue like Forbes did just six months after switching to Stripe for subscription management. Stripe has been leveraging AI for the last decade to make its product better at growing revenue for all businesses. From smarter checkouts to fraud prevention and beyond. Join the ranks of over half of the Fortune 100 companies that trust Stripe to drive change, learn more at Stripe.com.",
+      "zh": "(00:03:26):\n去年，全球 GDP 中有 1.3% 经由 Stripe 流转，也就是超过 1.4 万亿美元。撑起这个庞大数字的，是数百万家借助 Stripe 更快增长的企业。对 Forbes、Atlassian、OpenAI、丰田这样的行业领军者来说，Stripe 不只是金融软件，而是一个强大的伙伴，简化了资金流转的方式，让它像互联网本身一样顺畅、无国界。举个例子，Hertz 迁移到 Stripe 之后，线上支付授权成功率提升了 4%。再想象一下 Forbes 那样的成绩：改用 Stripe 做订阅管理仅仅六个月，收入就提升了 23%。过去十年，Stripe 一直在用 AI 让自己的产品在帮助企业增收这件事上做得更好——从更智能的结账流程，到欺诈防范，以及更多方面。财富 100 强中已有超过一半的公司信赖 Stripe 来推动变革，加入他们的行列吧，详情请访问 Stripe.com。"
+    },
+    {
+      "en": "(00:04:29):\nMike, thank you so much for being here and welcome to the podcast.",
+      "zh": "(00:04:29):\nMike，非常感谢你来，欢迎来到这档播客。"
+    },
+    {
+      "en": "Mike Krieger (00:04:32):\nI'm really happy to be here. I've been looking forward to this for a while.",
+      "zh": "Mike Krieger (00:04:32):\n我特别高兴能来。这事我期待挺久了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:04:35):\nWow, I had love to hear that. I've also been looking forward to this for a while. I have so much to talk about. So first of all, you've been at Anthropic for just over a year at this point. Congrats by the way on hitting the cliff.",
+      "zh": "Lenny Rachitsky (00:04:35):\n哇，听你这么说我很开心。我也期待很久了，想聊的东西太多了。首先，到现在你在 Anthropic 刚满一年多。顺便恭喜一下，cliff 到了。"
+    },
+    {
+      "en": "Mike Krieger (00:04:46):\nThank you. Not that we're tracking.",
+      "zh": "Mike Krieger (00:04:46):\n谢谢。倒也不是说我们在盯着这个日子。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:04:49):\nThat's right. So let me just ask you this. So you've been at Anthropic for about a year. What's something that you've changed your mind about from before you joined Anthropic to today about what AI is capable of and where AI is heading?",
+      "zh": "Lenny Rachitsky (00:04:49):\n说得也是。那我直接问你这个问题吧：你在 Anthropic 待了大约一年，从加入之前到今天，关于 AI 能做什么、AI 会走向哪里，有什么是你改变了看法的？"
+    },
+    {
+      "en": "Mike Krieger (00:05:04):\nTwo things. One is like a pace and timeline question. The other one is a capability question. So maybe I'll take the second one first. I had this notion coming in, yes, these models are great, they're going to be able to produce code, they're going to be able to write hopefully in your voice eventually, but are they able to sort of have an independent opinion? And it's actually really flipped for me only in the last month and only with Opus 4 where my go-to product strategy partner is Claude. And it has been basically for that full year where I'll write an initial strategy, I'll share it with Claude basically, and I'll have it, look at it. And in the past it's pretty anodyne kind of comments that it would leave, \"Oh, have you thought about this?\" And it's like, \"Yeah, I thought about that.\" And Opus 4, I was working on some strategy for our second half of the year was the first one.",
+      "zh": "Mike Krieger (00:05:04):\n两件事。一个是节奏和时间线的问题，另一个是能力的问题。也许我先说第二个。我刚来的时候有个想法：没错，这些模型很强，它们能写代码，将来 hopefully 也能用你的语气写作，但它们能有独立的观点吗？而这一点其实就在最近这一个月、并且是在 Opus 4 上，对我来说彻底翻转了——我做产品战略时的首选搭档就是 Claude。基本上整整这一年都是这样：我先写一版初步战略，然后分享给 Claude，让它看一看。以前它给的评论都挺不痛不痒的，\"哦，这个你考虑过吗？\"我心里想：\"嗯，我考虑过了。\"而 Opus 4——我当时在做下半年的战略——是第一个……"
+    },
+    {
+      "en": "(00:05:51):\nIt was like Opus 4 combined with our advanced research. But it really went out for a while and it came back and I was like, you really looked at it in a new way. And so that's a thing that I've maybe I didn't feel like it would never be able to do that, but I wasn't sure how soon it'd be able to come up with something where I look at it, I'm like, yep, that is a new angle that I hadn't been looking at before and I'm going to incorporate that immediately into how I think about it. So that's probably the biggest shift that I've had is, I don't know about independence is the right word, but creativity and sort of novelty of thought relative to how I'm thinking about things. But in the timeline, one, it's so interesting because I was sitting next to Dario yesterday and he's like, \"I keep making these predictions and people keep laughing at me. And then they come true.\"",
+      "zh": "(00:05:51):\n准确说是 Opus 4 加上我们的 advanced research。它真的跑了好一阵子，然后回来给我结果，我当时的感觉是：你确实是用一种新的视角在看这份东西。所以这件事，我倒不觉得它永远做不到，只是不确定还要多久，它才能给出让我一看就说\"对，这是我之前没想到的新角度，我要马上把它纳入我的思考\"的东西。所以这大概是我最大的一次转变——我不确定\"独立性\"是不是准确的词，但相对于我自己的思路，它有了创造性、有了某种新颖的想法。至于时间线那件事，特别有意思，昨天我就坐在 Dario 旁边，他说：\"我一直在做这些预测，大家一直笑我。然后它们就成真了。\""
+    },
+    {
+      "en": "(00:06:31):\nAnd it's funny to have this happen over and over again and he is like, not all of them are going to be right. But even I think as of last year he was talking about we're at 50% on SWE-Bench, which is this benchmark around how well the models are at coding. He's like, \"I think we'll be at 90% by the end of 2025 or something like that.\" And sure enough, we're at about 72 now with the new models and we're at 50% when he made that prediction. And it's continued to scale pretty much as predicted. And so I've taken the timelines a lot more seriously now. And I don't know if you read AI 2027-",
+      "zh": "(00:06:31):\n这种事一次次发生，挺好玩的。他也说，不是每个预测都会对。但我记得哪怕是去年，他就说过我们当时在 SWE-Bench 上是 50%——这是衡量模型编码能力的基准测试。他说：\"我觉得到 2025 年底我们能到 90% 左右吧。\"果不其然，新模型现在大概在 72，而他做那个预测时我们是 50%。进展基本就是按预测那样持续 scaling。所以我现在对时间线要认真得多了。不知道你读过 AI 2027 没有——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:07:05):\nI have, it made by heart race.",
+      "zh": "Lenny Rachitsky (00:07:05):\n读过，看得我心跳加速。"
+    },
+    {
+      "en": "Mike Krieger (00:07:09):\nAnd I had the very bizarre experience of I had two tabs open, it was AI 2027 and my product strategy. And it was this moment where I'm like, \"Wait, am I the character in the story? How much is this converging?\" But you read that and you're like, \"Oh, 2027, that's years away if you're like no, mid 2025.\" And things continue to improve and the models continue to be able to do more and more and they're able to act agentically and they're able to have memory and they're able to act over time. So I think my confidence in the timelines and I don't know exactly how they manifest it definitely just solidified over the last year.",
+      "zh": "Mike Krieger (00:07:09):\n我有过一次非常离奇的经历：当时我开着两个标签页，一个是《AI 2027》，另一个是我自己的产品战略文档。那一刻我心想：\"等等，我是不是就是那个故事里的角色？这也太吻合了吧？\"你读那篇文章时会觉得，\"哦，2027 年，那还得好几年呢\"——可如果你身处 2025 年年中，就不这么想了。技术在持续进步，模型能做的事情越来越多，它们能以 Agent 的方式行动，能拥有记忆，能在一段时间跨度里持续工作。所以我觉得，过去一年里，我对这些时间线的信心——虽然我不确定它们具体会以什么形式兑现——确实是更加坚定了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:07:43):\nWow. I wasn't expecting to go down that that paper was scary. And I'm curious just I guess I can't help but ask just thoughts on just how do we avoid the scary scenario that paper paints of where AI getting really smart goes?",
+      "zh": "Lenny Rachitsky (00:07:43):\n哇，我没想到会聊到这个方向。那篇论文挺吓人的。我忍不住想问一句：对于它描绘的那种 AI 变得极其聪明之后的可怕情景，我们该怎么避免？"
+    },
+    {
+      "en": "Mike Krieger (00:07:59):\nYeah, this maybe ties into, I've been here a year, why did I join Anthropic? I was watching the models get better and even you could see it in early 2024, and looking at my kids, I'm like, \"All right, they're going to grow up in a world with AI. It's unavoidable.\" Where can I maximally apply my time to nudge things towards going well? And I mean that's a lot of what people think about across the industry, especially at Anthropic. And so I think coming to an agreement and a shared framework and understanding of what does going well look like? What is the kind of human AI relationship that we want?",
+      "zh": "Mike Krieger (00:07:59):\n嗯，这可能要回到一个问题：我来这里一年了，当初为什么加入 Anthropic？我当时看着模型变得越来越好——早在 2024 年初就能看出这个趋势——再看看我的孩子，我心想：\"好吧，他们将在一个有 AI 的世界里长大，这是躲不掉的。\"那么，我把时间投在哪里，才能最大程度地推动事情往好的方向发展？这其实也是整个行业、尤其是 Anthropic 内部很多人一直在思考的问题。所以我觉得，关键在于达成共识，形成一套共同的框架和理解：什么叫\"往好的方向发展\"？我们想要一种什么样的人与 AI 的关系？"
+    },
+    {
+      "en": "(00:08:36):\nHow will we know along the way? What do we need to build and develop and research along the way? I think those are all the kind of key questions. And some of those are product questions and some of those are research and interpretability questions, but for me it was the strongest reason to join was okay. I think there's a lot of contribution that Anthropic can have around nudging things to go better. And if I can have a part to play there, let's do it.",
+      "zh": "(00:08:36):\n在这个过程中，我们怎么判断自己走在正确的路上？沿途需要构建什么、开发什么、研究什么？我觉得这些都是核心问题。其中有些是产品问题，有些是研究和可解释性（interpretability）问题。但对我来说，最有力的加入理由就是：我认为 Anthropic 在推动事情往更好的方向走这件事上，能做出很多贡献。如果我也能在其中出一份力，那就干吧。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:09:00):\nI love that answer. Speaking of kids, so you've got two kids, I've got a young kid, he's just about to turn two. I'm curious just what skills you're encouraging your kids to build as this AI becomes more and more of our future and some jobs will be changed and just what advice do you have?",
+      "zh": "Lenny Rachitsky (00:09:00):\n我很喜欢这个回答。说到孩子，你有两个孩子，我也有个小孩，快满两岁了。我很好奇，随着 AI 在我们的未来中占据越来越大的分量、一些工作会被改变，你在鼓励孩子培养哪些能力？你有什么建议？"
+    },
+    {
+      "en": "Mike Krieger (00:09:18):\nWe have this breakfast feed breakfast with the kids every morning and sometimes some question will come up, something about physics and our oldest kid's almost six, but they ask funny questions about the solar system or physics or in a 6-year-old way and before we reach for Claude, because at first my instinct is like, \"Oh, I wonder how Claude will do this question.\" And we started changing, \"Well, how would we find out?\" And the answer can't just be we'll ask Claude, all right, well, we could do this experiment, we could have this thing. So I think nurturing curiosity and still having a sense of, I don't know, the scientific process sounds grandiose to instill in a 6-year-old, but that process of discovery and asking questions and then systematically working right through, I think will still be important. And of course AI will be an incredible tool for helping resolve large parts of that, but that process of inquiry I think is still really important and independent thought.",
+      "zh": "Mike Krieger (00:09:18):\n我们每天早上都和孩子一起吃早餐。有时候他们会冒出一些问题，比如物理方面的。老大快六岁了，会用六岁孩子的方式问一些关于太阳系或者物理的有趣问题。以前我们的第一反应是去问 Claude——我本能地会想：\"不知道 Claude 会怎么回答这个问题。\"后来我们开始换一种说法：\"那我们怎么才能弄清楚呢？\"答案不能只是\"我们去问 Claude\"。好吧，我们可以做这个实验，可以试试那个办法。所以我觉得，呵护好奇心，让孩子仍然保有一种……说\"科学方法\"对一个六岁孩子来说可能有点大词小用，但那种探索、提问、然后一步步系统性地求解的过程，我认为依然重要。当然，AI 会是帮助解决其中大部分问题的绝佳工具，但那套探究的过程和独立思考的能力，我觉得仍然非常重要。"
+    },
+    {
+      "en": "(00:10:11):\nMy favorite moment with my kid, because she's very headstrong, our 6-year-old, she said something and I wasn't sure if it was true. It was, oh, is that coral is an animal or corals alive? I don't even remember what the details of it. And I was like, \"I don't know if that's true.\" And she's like, \"It's definitely true, dad.\" I'm like, \"All right, let's ask Claude on this one.\" And she's like, \"You can ask Claude, but I know I'm right.\" And I'm like I love that. I want that kind of level of not just delegating all of your cognition to the AI because it won't always get it right. And also it kind of short circuits any kind of independent thought. So the skill of asking questions, inquiry and independent thinking, I think those are all the pieces. What that looks like from a job or occupation perspective, I'm just keeping an open mind and I'm sure that'll radically change between now and then.",
+      "zh": "(00:10:11):\n我和孩子之间最喜欢的一个瞬间是这样的——我们六岁的老大特别有主见。她说了件事，我不确定是不是真的，好像是\"珊瑚是动物吗\"还是\"珊瑚是活的吗\"，具体细节我都记不清了。我说：\"我不确定这是不是真的。\"她说：\"这绝对是真的，爸爸。\"我说：\"好吧，这个我们问问 Claude。\"她说：\"你可以问 Claude，但我知道我是对的。\"我心想，我太喜欢这样了。我要的就是这种状态，而不是把你所有的认知都外包给 AI——因为它不会永远正确，而且那样也会让独立思考短路。所以，提问的能力、探究的能力、独立思考的能力，我觉得这些就是关键要素。至于从职业或工作的角度看这会是什么样子，我保持开放心态，我相信从现在到那时候，一切都会发生根本性的变化。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:11:02):\nIt's interesting. Tobias Lütke, Shopify CEO, on the podcast and he had the same answer for what he's encouraging his kids to develop is curiosity. And so it's interesting that's a common thread.",
+      "zh": "Lenny Rachitsky (00:11:02):\n有意思。Shopify CEO Tobias Lütke 上我们这个播客时，被问到鼓励孩子培养什么，他的回答也是好奇心。看来这是一条共同的线索。"
+    },
+    {
+      "en": "Mike Krieger (00:11:14):\nThe K through eight school our kid goes through had an AI and education expert come in and I had a very low bar or a very low expectation of what this conversation was going to be like. And actually I think it went over most of the people in the audience's heads because he was like, \"All right, well let me take you all the way back to Claude Shannon in information theory.\" And I could see people's eyes going, \"What did I sign up for and why am I hearing this school auditorium hearing about information theory?\" But he did a really nice job I think of also just imagining there will be different jobs and we don't know what those jobs are going to be and so what are the skills and techniques and remain open mindedness around what the exact way we recombine those things. And even those will probably change three times between now and when they're 18.",
+      "zh": "Mike Krieger (00:11:14):\n我们孩子上的那所 K–8 学校（幼儿园到八年级）请过一位 AI 与教育方面的专家来做分享。我对这场对话的预期本来低得不能再低。结果我觉得，他讲的内容超出了在场大多数人的理解范围，因为他一上来就说：\"好，我们先一路回溯到 Claude Shannon 和信息论。\"我能看到大家的眼神在说：\"我报名来听的是什么？为什么我在学校礼堂里听信息论？\"但我觉得他有一点做得很好，就是引导大家去想象：未来会出现不同的工作，而我们并不知道那些工作会是什么。所以要培养的是能力、方法，以及对\"这些东西究竟会如何重新组合\"保持开放心态。而且从现在到孩子们十八岁，这些组合方式大概还会变上三次。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:11:59):\nSo we're talking about timelines and how things are changing. So I've seen these stats that you've shared, other folks at Anthropic have shared about how much of your code is now written by AI. So people have shared stats from 70% to 90%. There was an engineer lead that shared 90% of your code roughly is written by AI now, which first of all is just insane that it went from zero to 90%, I don't know, a few years, something like that. Yeah, basically. I don't think people are talking about this enough. That's just wild. You guys are basically at the bleeding edge. I've never heard a company that has this high a percentage of code being written by AI.",
+      "zh": "Lenny Rachitsky (00:11:59):\n我们在聊时间线，聊事情变化的速度。我看到过你以及 Anthropic 其他人分享的数据，说你们现在有多大比例的代码是 AI 写的。大家给出的数字从 70% 到 90% 不等。有位工程负责人分享说，你们大约 90% 的代码现在是 AI 写的。首先，这本身就太疯狂了——从零到 90%，也就几年吧，大概是这样。是的，差不多。我觉得大家谈论这件事还不够多。这真的太夸张了。你们基本上处在最前沿。我从没听说过哪家公司 AI 写代码的比例有这么高。"
+    },
+    {
+      "en": "(00:12:34):\nSo you guys are at the edge of where things are heading. I think most companies will get here. How has product development changed knowing so much of your code is now written by AI, so usually it's like PM, it's like here's what we're building, engineer builds it, it ships it. Is it still kind of roughly that or is it now PMs are just going straight to Claude, build this thing for me, engineers are doing different things? Just what looks different in a world where 90% of your code is written by AI?",
+      "zh": "(00:12:34):\n所以你们正站在趋势的最前沿，而我认为大多数公司最终都会走到这一步。既然你们这么多代码都由 AI 来写，产品开发发生了什么变化？通常的流程是：PM 说\"我们要做这个\"，工程师把它实现出来，然后上线。现在大致还是这样吗？还是说 PM 直接去找 Claude，说\"帮我把这个东西做出来\"，而工程师在做别的事情？在一个 90% 的代码由 AI 编写的世界里，到底有什么不一样？"
+    },
+    {
+      "en": "Mike Krieger (00:12:57):\nYeah, it's really interesting because I think the role of engineering has changed a lot, but the suite of people that come together to produce a product hasn't yet. And I think for the worst in a lot of ways because I think we're still holding on some assumptions. So I think the roles are still fairly similar, although we'll now get in my favorite things that happen now are some nice PMs that have an idea that they want to express or designers that have an idea they want to express will use Claude and maybe even Artifacts to put together an actual functional demo. And that has been very, very helpful. No, no, this is what I mean that makes it tangible. That's probably the biggest role shift is prototyping happening earlier in the process via more of this code plus design piece. What I've learned though is the process of knowing what to ask the AI, how to compose the question, how to even think about structuring a change between the backend and the front end.",
+      "zh": "Mike Krieger (00:12:57):\n是啊，这真的很有意思。因为我觉得工程师的角色已经变了很多，但凑在一起做出一个产品的那一整套人员配置还没变。在很多方面我觉得这不是好事，因为我们还在抱着一些旧的假设不放。所以各个角色其实还挺相似的，不过现在我最喜欢看到的一幕是：一些很棒的 PM 有个想法想表达出来，或者设计师有个想法想表达出来，他们会用 Claude、甚至用 Artifacts 做出一个真正能跑起来的 demo。这非常非常有帮助——\"不不，我的意思是这样\"，一下子就变得具体可感了。这大概是最大的角色转变：原型制作通过\"代码 + 设计\"这种方式，提前到了流程更早的阶段。不过我也体会到，知道该向 AI 提什么要求、怎么组织这个问题、甚至怎么思考后端和前端之间一次改动的结构划分——这个过程本身……"
+    },
+    {
+      "en": "(00:13:54):\nThose are still very difficult and specialized skills and they still require the engineer to think about it. And we really rapidly became bottlenecked on other things like our merge queue, which is the get in line to get your change accepted by the system that then deploys into production. We had to completely re-architect it because so much more code was being written and so many more pull requests were being submitted that it just completely blew out the expectations of it. And so it's like, I don't know if you've ever read, is it the goal, the classic process optimization book, and you realize there's this critical path theory. I've just found all these new bottlenecks in our system, there's an upstream bottleneck, which is decision making and alignment. A lot of things that I'm thinking about right now is how do I provide the minimum viable strategy to let people feel empowered to go run and type and build and explore at the edge of model capabilities.",
+      "zh": "(00:13:54)：\n这些仍然是非常困难、非常专业的技能，仍然需要工程师去思考。而我们很快就卡在了别的环节上，比如合并队列（merge queue）——也就是排队等着系统接受你的改动、然后部署到生产环境的那条队伍。我们不得不把它彻底重构一遍，因为写出来的代码多了太多，提交的 pull request 也多了太多，完全超出了它原本的设计预期。所以就像……不知道你读没读过《目标》（The Goal），那本讲流程优化的经典书，你会意识到有个\"关键路径\"理论。我在我们的系统里发现了一堆新瓶颈。上游的瓶颈是决策和对齐。我现在花很多心思在想的一件事是：我怎样给出一个最小可行的战略，让大家觉得自己有底气去跑、去写代码、去构建，去模型能力的边缘探索。"
+    },
+    {
+      "en": "(00:14:44):\nI don't think I've gotten that right yet, but that's something I'm working on. And then once the building is happening, other bottlenecks emerge, let's make sure we don't step on each other's toes. Let's think through all the edge cases here ahead of time so that we're not blocked on the engineering side. And then when the work is complete and we're getting ready to ship it, what are all those bottlenecks as well? Let's do the air traffic control of landing the change. How do we figure out large strategy? So I think there hasn't been as much pressure on changing those until this year, but I would expect that a year from now the way that we are conceiving of building and shipping software just changes a lot because it's going to be very painful to do it the current way.",
+      "zh": "(00:14:44)：\n我觉得这件事我还没做对，但我正在努力。然后一旦开始动手构建，别的瓶颈就冒出来了：我们得确保彼此不踩脚；得提前把这里所有的边界情况想清楚，免得在工程那一侧被卡住。等到工作做完、准备发布的时候，又有哪些瓶颈？我们得像空中交通管制那样，指挥这些改动\"落地\"。还有，大方向的战略怎么定？所以我觉得，直到今年，改变这些环节的压力都还没那么大，但我预计一年之后，我们构思、构建和发布软件的方式会发生很大变化，因为继续按现在这套做法来会非常痛苦。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:15:20):\nWow, that is extremely interesting. So it used to be here's an idea, let's go design it, build it, ship it, merge it, and then ship it. And usually the bottleneck was engineering, taking time to build a thing and then design. And now you're saying the two bottlenecks you're finding are okay deciding what to build and aligning everyone and then it's actually the cue to merge it into production. And I imagine review it too is probably a part-",
+      "zh": "Lenny Rachitsky (00:15:20)：\n哇，这太有意思了。以前的流程是：有个想法，去设计它、构建它、发布它、合并它，然后再发布。通常瓶颈在工程——花时间把东西做出来——然后是设计。而你现在说的是，你发现的两个瓶颈变成了：好，先决定要做什么、让所有人对齐；然后实际上是合并进生产环境的那个队列。我猜代码评审大概也是其中一部分——"
+    },
+    {
+      "en": "Mike Krieger (00:15:47):\nReviewing has really changed too. And in many ways perhaps unsurprisingly the team that works in the most futuristic way is the Claude Code team because they're using Claude Code to build Claude Code in a very self-improving kind of way. And early on in that project, they would do very line by line pull request reviews in the way that you would for any other project. And they've just realized Claude is generally right and it's producing pull requests that are probably larger than most people are going to be able to review. So can you use a different Claude to review it and then do the human almost acceptance testing more than trying to review line by line. There's definitely pros and cons and so far it's gone well. But I could also imagine it going off the rails and then having a completely both unmaintainable or even understandable by Claude Code base that hasn't happened, but watching them change their review processes definitely has been interesting.",
+      "zh": "Mike Krieger (00:15:47)：\n评审确实也变了很多。而且从很多方面看——也许并不意外——工作方式最\"未来\"的团队就是 Claude Code 团队，因为他们在用 Claude Code 构建 Claude Code，是一种自我改进的模式。这个项目早期，他们还是像对待其他任何项目那样，逐行做 pull request 评审。后来他们意识到，Claude 基本上是对的，而且它产出的 pull request 体量大概超过了多数人能评审得过来的程度。那能不能换一个 Claude 来评审，人类更多是做验收测试，而不是试图逐行去看？这里肯定有利有弊，到目前为止进展不错。但我也能想象它跑偏的情形：最后得到一个既无法维护、甚至连 Claude 自己都读不懂的代码库。这还没发生，不过看着他们改变自己的评审流程，确实很有意思。"
+    },
+    {
+      "en": "(00:16:38):\nAnd yeah, the merge queue is one instance of the bottom bottleneck that forms down there, but there's other ones which is how do we make sure that we're still building something coherent and packaging it up into a moment that we can share with people and whether that's around a launch moment, whether that's about then enabling people to use this thing and talking about it, the classic things of building something useful for people and then making it known that you've built it and then learning from their feedback still exists. We've just made a portion of that whole process much more efficient.",
+      "zh": "(00:16:38)：\n是的，合并队列只是下游形成的瓶颈之一，还有别的：我们怎么确保做出来的东西仍然是连贯一致的，怎么把它打包成一个可以对外分享的时刻——不管是围绕一次发布节点，还是之后让用户能用上这个东西、并且谈论它。那些经典的事情依然存在：做出对用户有用的东西，然后让大家知道你做了这个东西，再从他们的反馈中学习。我们只是把这整个过程里的某一段变得高效得多。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:17:06):\nI heard you describe this as you guys are patient zero for this way of working.",
+      "zh": "Lenny Rachitsky (00:17:06)：\n我听你把这件事描述成：你们自己是这种工作方式的\"零号病人\"。"
+    },
+    {
+      "en": "Mike Krieger (00:17:11):\nYes.",
+      "zh": "Mike Krieger (00:17:11)：\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:17:12):\nI love that. Do you have a sense of what percentage of Claude Code is written by Claude Code?",
+      "zh": "Lenny Rachitsky (00:17:12)：\n我很喜欢这个说法。你大概知道 Claude Code 有多少比例是 Claude Code 自己写的吗？"
+    },
+    {
+      "en": "Mike Krieger (00:17:17):\nAt this point, I would be shocked if it wasn't 95% plus. I'd have to ask Boris and the other tech leads on there. But what's been cool is so nitty-gritty stuff, Claude Code is written in TypeScript. It's actually our largest TypeScript project. Most of the rest of Anthropic is written in Python, some Go, some Rust now, but we're not like a TypeScript shop. And so I saw a great comment yesterday in our Slack where somebody had this thing that was driving them crazy about Claude Code and they're like, \"Well, I don't know any TypeScript, I'm just going to talk to Claude about it and do it.\"",
+      "zh": "Mike Krieger (00:17:17)：\n到现在这个阶段，如果不到 95% 以上我会很惊讶。我得去问问 Boris 和那边其他的技术负责人。不过有个挺酷的细节：Claude Code 是用 TypeScript 写的，它其实是我们最大的 TypeScript 项目。Anthropic 其余大部分代码是 Python，还有一些 Go，现在也有一些 Rust，但我们并不是一家 TypeScript 技术栈的公司。昨天我在我们的 Slack 里看到一条特别棒的留言：有人被 Claude Code 里的某个东西烦得不行，然后他说：\"好吧，我一点 TypeScript 都不懂，那我就直接跟 Claude 聊聊，把它搞定。\""
+    },
+    {
+      "en": "(00:17:49):\nAnd they went from that to pull requests in an hour and solve their problem and they submitted a pull request and that breaking down the barriers. One, it changes your barrier to entry for any kind of newcomer to the project. I think it can let you choose the right language for the right job for example. I think that helps as well, but I think it also just reinforces Claude Code being that patient alpha of that where contributions from outside the team can be Claude coded as well.",
+      "zh": "(00:17:49)：\n他从那句话到一个 pull request，只用了一个小时，问题解决，pull request 提交上去。这就是壁垒被打破。第一，它改变了任何新人进入这个项目的门槛。第二，我觉得它能让你为合适的工作选择合适的语言，这一点也有帮助。但我觉得它同时也强化了 Claude Code 作为那种\"零号试验者\"的角色——来自团队外部的贡献，同样可以是用 Claude Code 完成的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:18:18):\nWow, this is, it's just continue to blow my mind all these things that you're sharing, 95% of Claude Code is written by Claude Code roughly.",
+      "zh": "Lenny Rachitsky (00:18:18)：\n哇，这……你分享的这些事情持续在冲击我的认知：Claude Code 大约 95% 是 Claude Code 自己写的。"
+    },
+    {
+      "en": "Mike Krieger (00:18:27):\nThat's my guess. Yeah, I'll come back with the real stuff. But I mean if you ask the team, that's how they're working and that's how they're getting contributions from across the company too.",
+      "zh": "Mike Krieger (00:18:27)：\n这是我的估计。对，我回头拿真实数据来。但你要是去问那个团队，他们就是这么工作的，也正是这样从公司各个部门拿到贡献的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:18:35):\nIt's interesting going back to your point about strategy being assisted by Claude itself and your point about how a lot of the bottlenecks now are kind of the top of the funnel of coming up with ideas aligning everyone, it's interesting that Claude is already helping with that also of helping you decide what to build. So if those two bottlenecks are aligning, deciding what to build and then just merging and getting everything, where do you see the most interesting stuff happening to help you speed those things up?",
+      "zh": "Lenny Rachitsky (00:18:35)：\n回到你说的那两点——战略本身可以由 Claude 来辅助，以及现在很多瓶颈其实在漏斗的最上端，也就是想出点子、让所有人对齐——有意思的是，Claude 已经在帮着做这件事了，帮你决定该做什么。那么，如果这两个瓶颈是\"对齐、决定做什么\"和\"合并、把一切推上线\"，你觉得最有意思的进展会出现在哪里，能帮你把这些环节加速？"
+    },
+    {
+      "en": "Mike Krieger (00:19:02):\nYeah, I think that on that first row, I started the year by writing a doc that was effectively how do we do product today and where is Claude not showing up yet that it should? And I think that upstream part is the next one to go. It's interesting. At your conference I talked to somebody who's working on a PRD, GPT kind of ChatPRD, I think was the-",
+      "zh": "Mike Krieger (00:19:02)：\n嗯，先说前面那一环。年初我写了一份文档，本质上是在问：我们今天是怎么做产品的？哪些地方 Claude 本该出现却还没出现？我觉得上游那部分是下一个要被改变的。挺有意思，在你的大会上我跟一个人聊过，他在做一个 PRD 版的 GPT，叫 ChatPRD 之类的，我记得是——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:19:24):\nChatPRD, [inaudible 00:19:24].",
+      "zh": "Lenny Rachitsky (00:19:24)：\nChatPRD，[听不清 00:19:24]。"
+    },
+    {
+      "en": "Mike Krieger (00:19:24):\nYeah. Can Claude be a partner in figuring out what to build? What the market size is if you want to approach it that way? What the user needs are if you look at a different way? We think a lot about the virtual collaborator on topic and one of the ways in which I think that can show up is, \"Hey, I'm in the Discord, the Claude Anthropic Discord, I'm in the user Fora, I'm on X and I'm reading things and here's what's emergent.\" That's step one. Models can do that today. Step two, which the models probably can do today, which have to wire them up to do it is and not only are the problems here's how I think you might be able to solve them. And then taking that through to, and I put together a pull request to solve this thing that I'm seeing feels very achievable this year than stringing those things together and we're limited more.",
+      "zh": "Mike Krieger (00:19:24)：\n对。Claude 能不能成为一个伙伴，帮你搞清楚该做什么？如果你想从这个角度切入，市场规模有多大？如果换个角度看，用户需求是什么？我们经常思考\"虚拟协作者\"这个方向，我觉得它可以体现的一种方式是：\"嘿，我在 Discord 上，在 Claude / Anthropic 的 Discord 里，我在用户论坛里，我在 X 上看东西，这些是正在浮现的问题。\"这是第一步，今天的模型就能做到。第二步——模型今天大概也能做，只是还得把它们接起来去做——就是不仅指出问题，还给出\"我觉得你可以这样解决它们\"。再往下走到\"我顺手做了一个 pull request，来解决我看到的这个问题\"，感觉在今年内是很可实现的，把这些环节串起来。而我们更多是受限于——"
+    },
+    {
+      "en": "(00:20:13):\nThis is why MCP is exciting to me. We're limited more around making sure the context flows through all of that so we have the right access to those things more than the model's capability to reason and propose. Now the model might not have perfect UI taste yet, so there's definitely room for design to intervene and be like, \"Oh, that's not quite how I would solve the problem of this not showing up.\" But I would get very excited. I would give you a really small example, but we changed on Claude AI, you should be able to just copy markdown from Artifacts or code from Artifacts and we changed it so you can actually download it and export it. We changed the button to export and we got a bunch of feedback like, \"How do I copy now?\" And the answer is you drop it down and it's copied.",
+      "zh": "(00:20:13)：\n这也是 MCP 让我兴奋的原因。我们更多是受限于如何确保上下文能在整条链路里流动，让我们对这些东西有正确的访问权限，而不是受限于模型的推理和提议能力。当然，模型现在的 UI 品味可能还不够完美，所以设计 definitely 有介入的空间，可以说：\"哦，这个'东西显示不出来'的问题，我不会这么解。\"但我会非常兴奋。给你举个很小的例子：我们在 Claude AI 上改了个东西——本来你应该可以直接从 Artifacts 里复制 markdown 或者代码，我们改成可以真正下载、导出它，把按钮改成了\"导出\"。结果收到一堆反馈：\"那我现在怎么复制？\"答案是：点开下拉菜单，它就已经复制好了。"
+    },
+    {
+      "en": "(00:20:51):\nIt's just mind one of those things where it's made sense, but we probably got it not quite right. That feedback was in the RUX channel. I would've loved an hour later for a plot to be like, \"Hey, if we do want to change it back, here's the PR to do it.\" And by the way, eventually, and then I'm going to spin up an A/B test to see if this changes metrics and then we'll see how it looks in a week. If you told me that about a year and a half ago going to be like, \"Ah, yeah, maybe like 27, maybe 26.\" But it really feels just at the tip of capabilities right now.",
+      "zh": "(00:20:51)：\n这只是那种\"想法没错，但执行上大概没完全做对\"的情况。那条反馈出现在 RUX 频道里。我特别希望一小时后就有个 Claude 跑出来说：\"嘿，如果我们真想改回去，这是对应的 PR。顺便说一句，我还会起一个 A/B 测试，看看这会不会影响指标，一周后我们再看结果。\"要是一年半前你跟我说这个，我大概会说：\"啊，是啊，也许 27 年，也许 26 年吧。\"但现在真的感觉，我们就站在能力的最前沿了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:21:20):\nWow, okay. You mentioned the Lenny and Friends Summit. I wanted to talk about this a bit. So you were on a panel with Kevin Weil, the CPO of OpenAI, I think it was the first time you guys did this maybe the last time for now.",
+      "zh": "Lenny Rachitsky (00:21:20)：\n哇，好吧。你提到了 Lenny and Friends Summit，我想聊聊这个。当时你和 OpenAI 的 CPO Kevin Weil 同台参加了一个圆桌，我记得那是你们第一次这么做，可能到目前为止也是最后一次。"
+    },
+    {
+      "en": "Mike Krieger (00:21:32):\nYeah, we haven't done it since, not for any reason. I had a lot of fun.",
+      "zh": "Mike Krieger (00:21:32)：\n对，之后就没再做过了，倒也没什么特别的原因。我当时玩得挺开心的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:21:34):\nWhat a legendary panel we assembled there with Sarah Guo moderating. And you made this comment actually ended up being the most rewatched part of the interview, which is that you were putting product people on the model team and working with researchers making the model better and you're putting some product people on the product experience making the UX more intuitive, making all that better. And you found that almost all the leverage came from the product team working with the researchers. And so you've been doing more of that. So first of all, does that continue to be true? And second of all, what are the implications of that for product teams?",
+      "zh": "Lenny Rachitsky (00:21:34)：\n那次我们凑出来的阵容真是传奇，还有 Sarah Guo 做主持。你当时说了一句话，后来成了整场访谈里被回放最多的一段：你说你们把一部分产品人放到模型团队里，和研究员一起让模型变得更好；另一部分产品人放在产品体验上，让 UX 更直觉、把这一切做得更好。结果你发现，几乎所有的杠杆都来自产品团队和研究员的那部分协作，所以你们后来加大了这块的投入。那么第一，这个结论现在还成立吗？第二，这对产品团队意味着什么？"
+    },
+    {
+      "en": "Mike Krieger (00:22:11):\nIt's continued to be true. And in fact I think that if the proportion was already skewing towards having more of that embedding, I've just become more and more convinced. I didn't feel as strongly about it during the summit and now I feel really strongly about it. If we're shipping things that could have been built by anybody just using our models off the shelf, there's great stuff to be built by using our models off the shelf by the way, don't get me wrong, but where we should play and what we can do uniquely should be stuff that's really at that magic intersection between the two, right?",
+      "zh": "Mike Krieger (00:22:11)：\n现在依然成立。而且说实话，如果说当时的配比就已经偏向更多这种嵌入式协作，那我现在是越来越确信这一点了。峰会那会儿我还没有这么强烈的感受，现在我对此非常笃定。如果我们发布的东西，是任何人拿我们的模型开箱即用就能做出来的——顺便说一句，别误会，用我们的模型开箱即用能做出很多很棒的东西——但我们该在哪里发力、我们能做出什么独一无二的事，应该是真正处在两者那个奇妙交汇点上的东西，对吧？"
+    },
+    {
+      "en": "(00:22:42):\nArtifacts may a great example and if you play with Artifacts with Claude 4, that's an actually really interesting example where we took somebody from our, we have Claude code skills, which is a team that really is doing the post-training around teaching Claude some of these really specific skills and we paired it with some product people and then together we revamped how this looks in the product today and what Claude can do way better than just like, \"Yeah, we just used the model and we prompted a little bit.\"",
+      "zh": "(00:22:42)：\nArtifacts 可能是个好例子。如果你用 Claude 4 玩一下 Artifacts，会发现这是个特别有意思的案例：我们从内部调了一个人过来——我们有个叫 Claude Code Skills 的团队，专门做后训练，教 Claude 掌握一些非常具体的技能——我们把他和一些产品人配成一组，然后一起重做了它今天在产品里的样子，以及 Claude 能做到什么。这比\"嗯，我们就是用了下模型，稍微调了调 prompt\"要好太多了。"
+    },
+    {
+      "en": "(00:23:07):\nThat's just not enough. We need to be in that fine-tuning process. So much of what, if you look at what we're working on right now, but we've shipped recently between research and all these other things are things that the functional unit of work at Anthropic is no longer take the model and then go work with design and product to go ship a product. It's more like we are in the post-training conversations around how these things should work and then we are in the building process and we're feeding those things back and looping them back.",
+      "zh": "(00:23:07)：\n那样根本不够。我们必须进到微调的过程里去。看看我们现在在做的事，以及最近发布的东西——research 功能还有其他这些——你会发现，Anthropic 内部工作的基本单元已经不再是\"拿到模型，然后跟设计和产品一起去发一个产品\"。更像是：我们参与到后训练的讨论里，讨论这些东西该怎么运作；然后我们参与构建过程，再把结果反馈回去，不断循环。"
+    },
+    {
+      "en": "(00:23:36):\nI think it's exciting. It's also a new way of working that not all PMs have, but the PMs that have the most internal positive feedback from both research and engineering are the ones that get it that I was in a product review yesterday, I was like, \"Oh, if we want to do this memory feature, we should talk to the researchers because we just shipped a bunch of memory capabilities in Claude 4.\" They're like, \"Yeah, yeah, we've been talking to them for weeks, this is how we're manifesting it.\" It's like, \"Okay, I feel good. I feel like we're doing the right things now.\"",
+      "zh": "(00:23:36)：\n我觉得这很令人兴奋。这也是一种新的工作方式，不是所有 PM 都具备。而那些从研究和工程两边都拿到最多正面反馈的 PM，恰恰是真正理解这一点的人。昨天我在一个产品评审上，我说：\"哦，如果我们想做这个记忆功能，应该去跟研究员聊聊，因为我们刚在 Claude 4 里发布了一堆记忆相关的能力。\"他们说：\"对对，我们已经跟他们聊了好几周了，这就是我们打算怎么落地。\"我当时就想：\"好，我心里踏实了，感觉我们现在做的事情是对的。\""
+    },
+    {
+      "en": "Lenny Rachitsky (00:24:03):\nSo let me pull on this thread more and there's something I've been thinking about along these lines. So essentially there's a big part of entropic that's building this super intelligent giga brain that's going to do all these things for us over time. And then, as you said, there's the product team that's building the UX around this super intelligent giga brain and over time this super intelligence is going to be able to build its own stuff. And so I guess just where do you think the most value will come from traditional product teams over time? I know this is different because you guys are a foundational alum company and not most companies don't work this way, but just, I don't know, thoughts on just the where most value will come from product teams over time working on AI.",
+      "zh": "Lenny Rachitsky (00:24:03)：\n那我再顺着这条线往下挖一挖，这也是我一直在想的一个问题。本质上，Anthropic 有很大一部分人在造这个超级智能的\"巨脑\"，随着时间推移它会替我们做各种各样的事。然后就像你说的，还有产品团队，围绕这个超级智能巨脑构建 UX。而随着时间推移，这个超级智能将能够自己造自己的东西。所以我想问，你觉得传统产品团队未来最大的价值会来自哪里？我知道你们的情况不太一样，因为你们是基础模型公司，大多数公司不是这么运作的。但我还是想听听，你怎么看未来做 AI 的产品团队，最大的价值会从哪儿来。"
+    },
+    {
+      "en": "Mike Krieger (00:24:42):\nI think there's still a lot of value in two things. One is making this all comprehensible. I think we've done an okay job. I think we could do a much better job of making this conference. What's still the difference between somebody who's really adept at using these tools in their work and most people is huge. And maybe that's the most literal answer to your earlier question around what skills to learn. That is a skill to learn and use it in the same way that I remember we did computer lock class when I was in middle school. I remember being really good at Google and that was actually a skill back in the day to think in terms of this information is out there, how do I query for it? How do I do it? I think it actually was an advantage at the time.",
+      "zh": "Mike Krieger (00:24:42)：\n我觉得有两件事仍然很有价值。第一是让这一切变得可理解。我觉得我们做得还行，但其实可以做得好得多。一个真正擅长在工作中使用这些工具的人，和大多数人之间的差距，依然巨大。也许这才是对你前面那个\"该学什么技能\"的问题最直白的回答：那就是一项该学的技能。就像我记得我上初中时上过计算机课，我记得自己特别擅长用 Google，那在当年真的是一项技能——你得学会这样思考：信息就在那儿，我该怎么检索到它？具体怎么做？我觉得那在当时确实是一种优势。"
+    },
+    {
+      "en": "(00:25:21):\nOf course now Google is pretty good at figuring out what you're trying to do if you are only in the neighborhood and there's less of that research kind of need. But I still think that's a necessary part of good product development, which is the capabilities are there and even if Claude can create products from scratch, what are you building and how do you make it Comprehensible? Still hard because I think that gets at this much deeper empathy and understanding of human needs and psychology. I was a human community interaction major, I still been talking in my book here. I still feel like that is a very, very, very, very necessary skill. So that's one. Two is, and this straight to call back to another one of your guests, strategy, how we win, where we'll play, figuring out where exactly you're going to want to, of all the things that you could be spending your time or your tokens or your computation on what you want to actually go and do.",
+      "zh": "(00:25:21)：\n当然，现在只要你大致沾点边，Google 就已经很擅长猜出你想干什么了，那种\"检索式\"的需求少了很多。但我仍然认为这是优秀产品开发中不可或缺的一环：能力就摆在那里，即便 Claude 能从零开始造产品，你要造什么、你怎么让它变得可理解？这依然很难，因为这触及的是对人性和心理更深层的共情与理解。我大学主修的是人机交互（Human-Computer Interaction），我又要在这儿推销我的专业了。我至今觉得那是一项非常非常非常非常必要的技能。这是第一点。第二点——这直接呼应你另一位嘉宾讲过的——战略：我们怎么赢、我们在哪儿打。在所有你可以投入时间、token 或算力的事情当中，搞清楚你到底要去做哪一件。"
+    },
+    {
+      "en": "(00:26:15):\nYou could be wider probably than you could before, but you can't do everything. And even from an external perspective, if you're seen to be doing everything, it's way less clear around how you're positioning yourselves. Like strategy I think is still the second piece. And then the third one is opening people's eyes to what's possible, which is a continuation of making it understandable. But we were in a demo with a financial services company recently and we were working on here's how you can use our analysis tool and MCP together and you could see their light up and you're like, \"Ah, okay.\" We call it overhang. The delta between what the models and the products can do and how they're being used on a daily basis. Huge overhang. So that's where still a very, very strong necessary role for product.",
+      "zh": "(00:26:15)：\n你能铺的面大概比以前更宽，但你不可能什么都做。而且哪怕只是从外部视角看，如果别人觉得你什么都做，那你的定位就模糊得多了。所以我认为战略仍然是第二块。第三块是让人们看见什么是可能的，这算是\"让它可理解\"的延续。我们最近给一家金融服务公司做演示，展示怎么把我们的 analysis 工具和 MCP 结合起来用，你能看到他们眼睛一下子亮了，你会想：\"啊，原来如此。\"我们把这个叫做 overhang（能力悬垂）——模型和产品能做到的事，与它们日常实际被使用的方式之间的那个差值。这个差值巨大。所以这里仍然是产品非常非常必要、非常强的角色所在。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:26:59):\nOkay, that's an awesome answer. So essentially areas for product teams to lean into more is strategy, just getting better and better at strategy, figuring out what to build and how to win in the market, making it easier to help people understand how to leverage the power of these tools, the comprehensibility and kind of along those lines is opening people's eyes to the potential of these sorts of things. That's where product can still help.",
+      "zh": "Lenny Rachitsky (00:26:59)：\n好，这个回答太棒了。所以本质上，产品团队更该发力的方向是：战略，把战略做得越来越好，想清楚做什么、怎么在市场上赢；其次是让人更容易理解如何发挥这些工具的威力，也就是可理解性；再顺着这条线，就是让人们看见这类东西的潜力。这些就是产品仍然能帮上忙的地方。"
+    },
+    {
+      "en": "Mike Krieger (00:27:21):\nExactly.",
+      "zh": "Mike Krieger (00:27:21)：\n完全正确。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:27:22):\nAwesome. So along those lines actually, do you have any just prompting tricks for people, things that you've learned to get more out of Claude when you chat with it?",
+      "zh": "Lenny Rachitsky (00:27:22)：\n太好了。那顺着这个话题，你有没有什么 prompt 技巧可以分享给大家？就是你在跟 Claude 对话时摸索出来、能让它产出更好的那些经验？"
+    },
+    {
+      "en": "Mike Krieger (00:27:30):\nSometimes it's funny because in some ways we have the ultimate prompting job, which is to write the system prompt for Claudia AI and we publish all of these, which I think is another nice area of transparency. And we are always careful when giving prompting advice because at least officially, but I'll give you the unofficial version because you don't want things to become like we think this works, but we're not sure why. But I will do small things like in Claude Code and we actually do react to this very literally, but I always ask it to, if I wanted to use more reasoning, think hard and it'll use a different flow and I usually start with that. Nudging, there's a great essay around make the other mistake like if you tend to be too nice, can you focus on... Even if you're trying to be more critical or more blunt, you're probably not going to be the most critical blunt person in the world.",
+      "zh": "Mike Krieger (00:27:30):\n有时候挺有意思的，因为从某种意义上说，我们干的是终极提示词工作——给 Claude AI 写系统提示词，而且我们把这些全部公开了，我觉得这也是透明度做得不错的一个地方。在给提示词建议时我们总是很谨慎，至少官方口径是这样，不过我可以给你讲讲非官方版本，因为你总不希望事情变成\"我们觉得这样管用，但不知道为什么\"。我会做一些小动作，比如在 Claude Code 里——我们对这类措辞的反应其实非常字面化——如果我想让它多推理一会儿，我总会让它\"think hard\"（认真思考），它就会切换到另一套流程，我通常都从这个开头。还有\"推一把\"的思路：有篇很棒的文章讲的是\"犯另一种错误\"，比如你平时太温和了，那能不能刻意往另一个方向偏一点……即便你努力想变得更挑剔、更直接，你大概也成不了全世界最挑剔、最直接的那个人。"
+    },
+    {
+      "en": "(00:28:18):\nAnd so with Claude sometimes I'm like, \"Be brutal, Claude, roast me. Tell me what's wrong with this strategy.\" I know we were talking earlier about the Claude as thought partner around critiquing product strategy. I think I previously would say things like, \"What could be better on this product strategy?\" And I'm just like, \"Just roast this product strategy,\" and Claude's like a pretty nice entity. It's hard to push it to be super brutal, but it forces it to be a little bit more critical as well. The last thing I'll say is, so we have a team called Applied AI that does a lot of work with our customers around optimizing Claude for their use case. And we basically took their insights and their way of working and we put it into a product itself. So if you go to our console, our work bench, we have this thing called the prompt improver where you describe the problem and you give it examples and Claude itself will agentically create and then iterate on a prompt for you.",
+      "zh": "(00:28:18):\n所以有时候我会对 Claude 说：\"狠一点，Claude，来吐槽我。告诉我这个策略哪里有问题。\"我们前面聊到把 Claude 当作思考伙伴来批判产品策略。我以前大概会说：\"这份产品策略还有哪些可以改进的地方？\"现在我直接说：\"狠狠吐槽这份产品策略。\"Claude 是个相当友善的存在，很难逼它变得特别毒舌，但这么一说确实能让它更挑剔一些。最后再说一点：我们有个团队叫 Applied AI，他们做了大量工作，帮客户针对自己的使用场景优化 Claude。我们基本上把他们的心得和工作方法直接做进了产品里。所以你如果去我们的 console、我们的 workbench，会看到一个叫 prompt improver（提示词优化器）的东西：你描述问题、给出示例，Claude 自己就会以 agent 的方式帮你生成一版提示词，然后不断迭代。"
+    },
+    {
+      "en": "(00:29:09):\nI find what comes out of that ends up being quite different than what my intuitions would've been for a good prompt. And so I'd encourage folks to also check that out even for their own use cases because while that tool is met for an API developer putting a prompt into their product, it's equally applicable for a person doing a prompt for themselves. It'll insert XML tags which no human is going to think to do ahead of time. It actually is very helpful for Claude to understand what it should be thinking versus what it should be saying, et cetera. So that's another one is watch our prompt improver and then note that Claude itself is a very good prompter of Claude.",
+      "zh": "(00:29:09):\n我发现它产出的东西，跟我凭直觉认为的\"好提示词\"往往差别很大。所以我也建议大家去试试，哪怕只是为自己的使用场景。虽然这个工具本来是给要把提示词放进自己产品里的 API 开发者用的，但对一个给自己写提示词的普通人同样适用。它会插入 XML 标签，这是没人会提前想到要做的。而这实际上非常有帮助，能让 Claude 分清哪些是它该思考的内容、哪些是它该说出来的内容，等等。所以这是另一条建议：去看看我们的 prompt improver，并且记住，Claude 本身就是给 Claude 写提示词的高手。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:29:41):\nAwesome. Okay, so we're going to link to that, the prompt improver. The core piece of advice you shared early is just do the opposite of what you would naturally do. So if you're trying to be nice, just be brutal, be very honest and frank with me.",
+      "zh": "Lenny Rachitsky (00:29:41):\n太好了。我们会把 prompt improver 的链接放出来。你前面分享的核心建议就是：反着你本能的做法来。如果你本来想客气一点，那就狠一点，对我非常诚实、直白。"
+    },
+    {
+      "en": "Mike Krieger (00:29:53):\nExactly. I find that works quite well. What are the thought patterns that I've fallen into that you want to break me out of?",
+      "zh": "Mike Krieger (00:29:53):\n没错。我发现这招相当管用。比如问它：\"我陷入了哪些思维定式，是你希望帮我跳出来的？\""
+    },
+    {
+      "en": "Lenny Rachitsky (00:29:59):\nI saw you guys just today maybe launched a Rick Rubin collab where it said vibe coding. What's that all about?",
+      "zh": "Lenny Rachitsky (00:29:59):\n我看到你们好像就在今天上线了一个和 Rick Rubin 的合作项目，里面提到 vibe coding。这是怎么回事？"
+    },
+    {
+      "en": "Mike Krieger (00:30:06):\nWhat I've heard about that. And again, a lot of the coalesce this week between model launch developer event and The Way of Code. We had one of our co-founders, Jack Clark is our head of policy and he got connected to Rick Rubin because I think he's been thinking a lot about coding, the future of coding and creativity and they've stayed in touch. And Rick got excited about this idea of he was creating art and visualizations with Claude and then he had these ideas around the way of the vibe coder and they put together this, actually I mean I love almost everything Rick Rubin. So the aesthetic of it I think is just so on point too. But yeah, this sort of like med meditation is probably the right word. Meditation on creativity, working alongside AI coupled with this really rich, interesting visualizations. But it's one of those things where internally they're like, \"Oh yeah, and we're doing this Rick Rubin collab.\" We were like, \"We're doing what? That's amazing.\"",
+      "zh": "Mike Krieger (00:30:06):\n说说我听来的情况吧。这周好多事赶到一块儿了：模型发布、开发者活动，还有 The Way of Code。我们的联合创始人之一 Jack Clark，他负责政策事务，他和 Rick Rubin 搭上了线，我想是因为他一直在思考编程、编程的未来以及创造力这些问题，两人就一直保持着联系。Rick 对这个想法很兴奋：他当时在用 Claude 做艺术创作和可视化，然后就有了关于\"the way of the vibe coder\"（vibe coder 之道）的这些构想，于是他们一起做出了这个东西。说实话，Rick Rubin 的作品我几乎全都喜欢，所以我觉得它的美学风格也拿捏得特别到位。总之，这算是一种冥想——用\"冥想\"这个词大概最合适——关于创造力、关于与 AI 并肩工作的冥想，再配上非常丰富有趣的视觉呈现。但这属于那种内部顺口一提的事：\"哦对了，我们还在做一个 Rick Rubin 的合作项目。\"我们当时的反应是：\"我们在做什么？这也太棒了吧。\""
+    },
+    {
+      "en": "Lenny Rachitsky (00:31:03):\nI looked at it briefly and there's that meme of him just thinking deeply, sitting on a computer with a mouth.",
+      "zh": "Lenny Rachitsky (00:31:03):\n我粗略看了一下，里面有那张著名的表情包：他坐在电脑前深沉地思考着。"
+    },
+    {
+      "en": "Mike Krieger (00:31:09):\nYes.",
+      "zh": "Mike Krieger (00:31:09):\n是的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:31:10):\nAnd ASCII art, I think.",
+      "zh": "Lenny Rachitsky (00:31:10):\n还有 ASCII art，我记得是。"
+    },
+    {
+      "en": "Mike Krieger (00:31:11):\nIt's totally, it's like ASCII art vibe.",
+      "zh": "Mike Krieger (00:31:11):\n完全是，就是那种 ASCII art 的调调。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:31:14):\nI'm excited to have Andrew Luo joining us today. Andrew is CEO of OneSchema, one of our long time podcast sponsors. Welcome, Andrew.",
+      "zh": "Lenny Rachitsky (00:31:14):\n很高兴今天请到 Andrew Luo 加入我们。Andrew 是 OneSchema 的 CEO，也是我们播客的长期赞助商之一。欢迎你，Andrew。"
+    },
+    {
+      "en": "Speaker 3 (00:31:21):\nThanks for having me, Lenny. Great to be here.",
+      "zh": "Speaker 3 (00:31:21):\n谢谢邀请，Lenny。很高兴来到这里。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:31:23):\nSo what is new with one schema? I know that you work with some of my favorite companies like Ramp and Vanta and Watershed. I heard you guys launch a new data intake product that automates the hours of manual work that teams spent importing and mapping and integrating CSV and Excel files.",
+      "zh": "Lenny Rachitsky (00:31:23):\nOneSchema 最近有什么新进展？我知道你们服务的客户里有几家我特别喜欢的公司，比如 Ramp、Vanta 和 Watershed。我听说你们推出了一款新的数据接入产品，把团队在导入、映射和集成 CSV 与 Excel 文件上花掉的那几个小时手工活儿自动化了。"
+    },
+    {
+      "en": "Speaker 3 (00:31:39):\nYes, so we just launched the 2.0 of OneSchema FileFeeds. We've rebuilt it from the ground up with AI. We saw so many customers coming to us with teams of data engineers that struggled with the manual work required to clean messy spreadsheets. FileFeeds 2.0 allows non-technical teams to automate the process of transforming CSV and Excel files with just a simple prompt. We support all of the trickiest file integrations, SFTP, S3, and even email.",
+      "zh": "Speaker 3 (00:31:39):\n是的，我们刚刚发布了 OneSchema FileFeeds 2.0，用 AI 从头重写了一遍。我们看到太多客户找上门来，他们的数据工程师团队被清洗杂乱表格的手工活儿折磨得够呛。FileFeeds 2.0 让非技术团队也能只用一句简单的提示词，就自动完成 CSV 和 Excel 文件的转换。所有最棘手的文件集成方式我们都支持：SFTP、S3，甚至邮件。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:32:05):\nI can tell you that if my team had to build integrations like this, how nice would it be to take this off our roadmap and instead use something like OneSchema?",
+      "zh": "Lenny Rachitsky (00:32:05):\n我可以告诉你，如果我的团队不得不自己做这类集成，能把这件事从路线图里拿掉、改用 OneSchema 这样的产品，那该有多省心。"
+    },
+    {
+      "en": "Speaker 3 (00:32:13):\nAbsolutely, Lenny. We've heard so many horror stories of outages from even just a single bad record in transactions, employee files, purchase orders, you name it. Debugging these issues is often like finding a needle in a haystack. OneSchema stops any bad data from entering your system and automatically validates your files, generating error reports with the exact issues in all bad files.",
+      "zh": "Speaker 3 (00:32:13):\n完全同意，Lenny。我们听过太多惨痛的故事：交易记录、员工档案、采购订单，随便哪种文件里只要有一条坏数据，就能引发故障。排查这类问题常常如同大海捞针。OneSchema 会拦住任何脏数据，不让它进入你的系统，并自动校验你的文件，生成错误报告，精确指出所有问题文件中的具体问题。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:32:34):\nI know that importing incorrect data can cause all kinds of pain for your customers and quickly lose their trust. Andrew, thank you so much for joining me. If you want to learn more, head on over to oneschema.co. That's oneschema.co.",
+      "zh": "Lenny Rachitsky (00:32:34):\n我知道导入了错误的数据会给你的客户带来各种麻烦，也会很快消耗掉他们的信任。Andrew，非常感谢你来做客。想了解更多的话，请访问 oneschema.co，也就是 oneschema.co。"
+    },
+    {
+      "en": "(00:32:48):\nActually going back to the beginning of your journey at Anthropic, what's the story of you getting recruited at Anthropic? Is there anything fun there?",
+      "zh": "(00:32:48):\n说回你在 Anthropic 这段旅程的起点，你是怎么被招进 Anthropic 的？这里面有什么有趣的故事吗？"
+    },
+    {
+      "en": "Mike Krieger (00:32:55):\nIt all started and I actually sent my friend this text. So Joel Lewenstein, who I've known, he and I built our first iPhone apps together in 2007 when the App Store was just out and you could still make money by selling dollar apps on the App Store back in the day. And we were both at Stanford together and we were friends and we've stayed in touch over years and we've never gotten to work together since then. We've just remained close. And I was coming out of the Artifact experience, I was trying to figure out, do I start another company? I don't think so. I need a break from starting something from zero. Do I go work somewhere? I don't know what company would I want to go work at. And he reached out and he's like, \"Look, I don't know if you at all considered joining something rather than starting something, but we're looking for a CPO. Would you be interested in chatting?\"",
+      "zh": "Mike Krieger (00:32:55):\n事情的开头是这样的——我还真给我朋友发过这条短信。说的是 Joel Lewenstein，我和他是老相识了，2007 年我们一起做了各自的第一批 iPhone 应用，那时 App Store 刚上线，你还能靠在 App Store 上卖一美元的应用赚钱。我们俩都在斯坦福，是朋友，这些年一直保持联系，但从那以后再没机会共事，只是关系一直很近。当时我刚结束 Artifact 那段经历，正在琢磨：要不要再开一家公司？好像不太想，我需要歇一歇，不想再从零开始做点什么。那要不要去别的公司？可我又不知道该去哪家公司。就在这时他联系我，说：\"我不知道你有没有考虑过加入一家公司而不是自己创业，但我们正在找一位 CPO。你有兴趣聊聊吗？\""
+    },
+    {
+      "en": "(00:33:37):\nAnd at that time, Claude 3 had just come out and I was like, \"Okay, this company's clearly got a good research team. The product is so early still.\" And it was like, \"Great, I'll take the meeting.\" And I first met with Daniela, was one of the co-founders and the president in Anthropic. And just from the beginning I was like a breath of fresh air, very little grandiosity coming off the founders, I mean they're clear-eyed about what they're building. They know what they don't know. How many times I talk to Dario always like Dario is like, \"Look, I don't know anything about product, but here's an intuition.\" Usually the intuition is really good and leads to some good conversation, but I think that intellectual honesty and shared view of what it means to do AI in a responsible way, it just resonated.",
+      "zh": "(00:33:37):\n那时候 Claude 3 刚发布，我心想：\"好吧，这家公司显然有一支很强的研究团队，而产品还处在非常早期的阶段。\"于是我说：\"行，那就见一面。\"我第一个见的是 Daniela，她是联合创始人之一，也是 Anthropic 的总裁。从一开始我就觉得如沐春风：几位创始人身上几乎没有那种自大的气息，他们对自己在做的东西看得很清楚，也清楚自己不知道什么。我和 Dario 聊天时，多少次他都是这样开场：\"我对产品一窍不通，不过我有个直觉。\"而那个直觉通常都很准，能引出很好的讨论。我觉得正是这种智识上的诚实，以及对\"如何负责任地做 AI\"的共同看法，让我产生了共鸣。"
+    },
+    {
+      "en": "(00:34:22):\nI kept having this feeling in these interviews, this is the AI company I would've hoped to have found it if I had founded an AI company. And that's kind of the bar around if I'm going to join something that should be where I'm going to go. But what I realized, I actually hadn't joined a company since my first internship in college basically. And I was like, \"Oh, how do I onboard myself? How do I get myself up to speed? How do I balance making sweeping changes versus understanding what's not broken about it overall?\" And looking back on a year, I think I made some changes too slowly. I think there was ways reorganizing product that I could have made a change earlier. And I think I didn't appreciate how much a couple of really key senior people can shape so much of product strategy.",
+      "zh": "(00:34:22)：\n在那些面试里，我一直有种感觉：如果我自己创办一家 AI 公司，我希望找到的就是这样一家公司。这也差不多是我给自己定的标准——如果要加入某个团队，那就该去这样的地方。但我后来意识到，其实从大学第一份实习之后，我就再没真正\"加入\"过一家公司。我当时想：\"那我该怎么给自己做入职？怎么让自己快速上手？怎么在大刀阔斧地改动和先搞清楚哪些东西本来运转良好之间取得平衡？\"回头看这一年，我觉得有些改动我做得太慢了。产品团队的重组，我本可以更早动手。我也没有充分意识到，几个真正关键的资深人才，能在多大程度上塑造整个产品战略。"
+    },
+    {
+      "en": "(00:35:10):\nI'll harken back to Claude Code. Claude Code happened because Boris, who actually was a Boris Cherney, he was an Instagram engineer and one of our senior ICs there, we overlapped a bit, was started that project from scratch internal first and then we got it out and then shipped it. And that's the power of one or two really strong people. And I made this mistake, we need more headcount and we do, I think there's more work that we need to do and there's things that I want to be building. But more than that we need a couple of almost founder type engineers that maybe connect back to our question on what skills are useful and how does product development change. And maybe even more so I'm a huge believer in the founding engineer tech lead with an idea and pair them with the right design and product supports, help them realize that, I'm 10 times more a believer in that than before.",
+      "zh": "(00:35:10)：\n我再回到 Claude Code 这个例子。Claude Code 之所以能出现，是因为 Boris——Boris Cherney，他原来是 Instagram 的工程师，也是我们那边最资深的独立贡献者之一，我们共事过一段时间——他从零开始做了这个项目，先在内部跑起来，然后我们把它推出去、正式发布。这就是一两个特别强的人的力量。我犯过一个错误，就是觉得我们需要更多人手。我们确实需要，我认为还有更多工作要做，也有我想做的东西。但比这更重要的是，我们需要几个近乎\"创始人型\"的工程师。这可能又回到我们前面那个问题：什么技能有用，产品开发会怎么变。甚至可以说，我现在比以往任何时候都更相信这套组合——一个有想法的创始工程师／技术负责人，配上合适的设计和产品支持，帮他把想法落地。我对这件事的信念，比过去强了十倍。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:36:01):\nI actually asked people on Twitter what to ask you ahead of this conversation. And the most common question surprisingly was why did you shut down Artifact? And I also wondered that because I loved Artifact. I was a power user. I was just like, \"Finally a news app that I love that it's giving me what I want to know.\" So I guess just what happened there at the end?",
+      "zh": "Lenny Rachitsky (00:36:01)：\n这次对话之前，我在 Twitter 上问过大家该问你什么。出乎意料，最常见的问题是：你们为什么关掉了 Artifact？我自己也一直好奇，因为我特别喜欢 Artifact，是个重度用户。我当时就想：\"终于有一个我喜欢的新闻应用了，它给我的正是我想知道的东西。\"所以，最后到底发生了什么？"
+    },
+    {
+      "en": "Mike Krieger (00:36:20):\nI still really miss it too. I didn't find a replacement and I think I substituted it by visiting individual sites and keeping things up that way. And it's not really the same, especially on the log to I think we got right with Artifact and if people didn't play with it before, it was we really tried to not just recommend top stories, they were part of it. But really if you were interested in Japanese architecture, you could pretty reliably get really interesting stories about Japanese architecture every day. Whether that's from a Dwell or from Architectural Digest or from a really specific blog that we found that somebody recommended to us. It captured some of that Google reader joy of content discovery of the deeper web. Our headwinds were a couple. One of them was just mobile websites have really taken a turn. I don't blame any individuals for this.",
+      "zh": "Mike Krieger (00:36:20)：\n我到现在也还是很怀念它。我没找到替代品，只能改成一个个网站单独去看，用这种方式保持信息更新。但那真的不一样，尤其是在信息流这块——我觉得 Artifact 的信息流是做对了的。如果有人之前没试过，我们真的努力不只是推荐头条新闻，头条只是其中一部分。真正的效果是，如果你对日本建筑感兴趣，你每天都能相当稳定地刷到关于日本建筑的有趣文章。可能来自 Dwell，可能来自 Architectural Digest，也可能来自某个非常小众的博客——那是别人推荐给我们、我们再找出来的。它捕捉到了 Google Reader 那种在更深层的网络里发现内容的乐趣。我们遇到的阻力有几个。其中之一是，移动端网站的整体体验真的变差了。这不怪任何具体的人。"
+    },
+    {
+      "en": "(00:37:10):\nI think it's the market dynamics of it, but we put so much time or designers, sky Gunner Gray who's phenomenal that for Perplexity now, the app experience I was so proud of, but when you click through it was like the pressures on these mobile sites and these mobile publishers would be like, \"Sign up for our newsletter. Here's a full screen video ad.\" It was very jarring and we didn't feel like it ethically made sense for us to do a bunch of ad blocking because then you're like, \"Sure, you can deliver a nice experience for people, but that doesn't feel like it's playing fair with the publishers.\" But at the same time, the actual experience wasn't good. So the mobile web deteriorating, which makes me very sad, but I think was part of it. Two was Instagram spread in the early days because people would take photos and then post them on other networks and tell friends about it.",
+      "zh": "(00:37:10)：\n我觉得这是市场机制导致的。但我们在这上面投入了大量时间，包括我们的设计师 Sky Gunner Gray——他非常出色，现在在 Perplexity。那个 App 内的体验我特别自豪，可你一点进去，这些移动网站和移动出版方身上的压力就体现出来了：\"订阅我们的 newsletter\"、\"这是一个全屏视频广告\"。落差非常刺眼。我们觉得，做一堆广告拦截在道义上说不过去，因为那样一来，\"没错，你能给用户一个不错的体验，但这对出版方来说不算公平竞争\"。可同时，实际体验又确实不好。所以移动网页的退化——这让我很难过——我觉得是原因之一。第二点是，Instagram 早期能传播开，是因为人们拍了照片，会发到别的社交网络上，顺便告诉朋友。"
+    },
+    {
+      "en": "(00:37:57):\nAnd there was this really natural like, \"How did you do that? I want to do it.\" News was very personal. I can't tell you how many people would be like, \"I love Artifact.\" I'm like, \"Did you tell anybody about it?\" And they're like, \"I told one person,\" and it didn't have that kind of spread. And any attempt that we had to do it felt kind of contrived, like, \"Oh, we'll wrap all the links in artifact.news.\" But we didn't want interstitial things. In some ways, this sounds very puritanical, I don't mean it to sound this way, but there were lines that we didn't want to cross that just felt ethically not us, that I've seen other news players do more of. And maybe if we had done that, it would've grown more, but I don't think that's the company we wanted to have built other way. I don't think we were the founders to have built it.",
+      "zh": "(00:37:57)：\n于是就有一种很自然的反应：\"你这是怎么做的？我也想试试。\"但新闻是很私人的事。我数不清有多少人跟我说\"我超爱 Artifact\"，我问\"那你跟别人说过吗？\"他们说\"我跟一个人说过\"。它没有那种传播力。我们试过的所有办法都显得很刻意，比如\"把所有链接都套上 artifact.news 的外壳\"。但我们不想做中间插页那种东西。这么说可能显得有点道德洁癖，我不是那个意思，但确实有些线我们不愿意越过，觉得那在道义上不像我们会做的事——而我看到其他新闻产品做得更多。也许我们当时那么做了，增长会更好，但我不认为那是我们想建的公司，也不认为我们是能建出那种公司的创始人。"
+    },
+    {
+      "en": "(00:38:39):\nAnd the third one, which is an underappreciated one, is we started at mid-COVID, which meant that we were fully distributed and I think there were major shifts that we would've wanted to make both in the strategy and the product and the team. And it's really hard to do that if you are all fully remote. Nothing replaces the Instagram days of we went through some hard times like Ben Horowitz called the we're F'ed, it's over kind of moments. This is definitely type two fun. I wouldn't say that my favorite memories because they weren't happy ones, but memories I really stayed with me with Instagram was like me and Kevin at Taqueria, Cancun on Market Street eating burritos at literally 11:00 PM being like, \"How are we going to get out of this? How are we going to work through this?\" And Zoom is not a good replica for that.",
+      "zh": "(00:38:39)：\n第三个原因比较容易被忽视：我们是在疫情中期起步的，这意味着团队完全分布式办公。而我觉得，无论在战略、产品还是团队上，都有几处我们本该做的大调整。全员远程的时候，这种事真的很难做。什么都替代不了 Instagram 那段日子——我们经历过一些艰难时刻，就是 Ben Horowitz 说的那种\"我们完蛋了、一切都结束了\"的时刻。这绝对属于\"第二类乐趣\"（type two fun）。我不会说那是我最喜欢的回忆，因为它们并不快乐，但那些记忆一直留在我心里：我和 Kevin 在 Market Street 上的 Taqueria Cancun，晚上十一点还在吃 burrito，边吃边说\"我们怎么才能走出这个困境？怎么才能把这事扛过去？\"Zoom 没法复刻这种场景。"
+    },
+    {
+      "en": "(00:39:26):\nYou tend to let things go or things build up over time. So the confluence of those three things, we entered I guess 2024 and said, \"Look, there is a company to be built in the space. I'm not sure where the people would've built it. This concurrent incarnation we love, but it's not growing.\" The way I put it's like 10 units of input in for one unit of output versus the other way around. If we put blood and tears into the product and launch something we were proud of and metrics would barely move, the energy is not present in this product, in this system. And so are we going to expend another year or two and then go off and fundraise only to find that this is the case or do we call it and see that it's run its course and try to find a home for it, et cetera.",
+      "zh": "(00:39:26)：\n在 Zoom 上，你往往会把事情放过去，或者让问题一点点堆积。这三件事叠加在一起，大概进入 2024 年的时候我们说：\"这个领域确实有一家值得做的公司。我不确定我们是不是该做这家公司的人。我们喜欢现在这个版本，但它不增长。\"我的说法是：投入十个单位的力气，只换来一个单位的产出，而不是反过来。我们把心血和眼泪都投进产品，发布一个自己很自豪的东西，指标却几乎不动——这个产品、这个系统里没有那股能量。那么，我们是再耗上一两年，然后出去融资，结果发现问题依旧？还是就此收手，承认它已经走到尽头，试着给它找个归宿之类的？"
+    },
+    {
+      "en": "(00:40:06):\nSo that was the confluence on it and they started feeling this opportunity cost of AI is starting to change everything. We have an AI powered news app, but is this the maximal way in which we're going to be able to impact this? And it felt like the answer was increasingly no. But it was hard. I mean in the end I was really at peace of the decision, but it was a conversation that went on for a couple of months.",
+      "zh": "(00:40:06)：\n这就是几方面因素的汇合。同时我们开始感受到机会成本：AI 正在改变一切。我们手上是一个 AI 驱动的新闻应用，但这是我们能产生最大影响的方式吗？答案越来越像是否定的。但这个决定很难。最终我对它是完全释然的，可那场讨论持续了好几个月。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:40:26):\nOn that note, just how hard was it because because there's an ego component to it, like, \"Oh, I'm starting my new company, it's going to be great,\" and then you end up having to shut it down. Just how hard is that as a very successful previous founder shutting something down and then not working out?",
+      "zh": "Lenny Rachitsky (00:40:26)：\n说到这个，到底有多难？因为这里面有自尊的成分——\"我要开一家新公司了，一定会很棒\"，结果最后不得不把它关掉。作为一个此前非常成功的创始人，亲手关掉一个没做成的项目，究竟有多难？"
+    },
+    {
+      "en": "Mike Krieger (00:40:41):\nYeah, I mean I think when we started it, one of the conversations was like, \"Look, what is the bar to success here? And do we want it to be something other than Instagram DAU?\" Which is just an impossible bar. Only one company since, maybe two, you could say maybe ChatGPT and TikToK have reached that kind of mass consumer adoption starting a news app. Most people are not daily news readers even, right? And so we knew that we weren't pursuing that size of usage, at least with the first incarnation, but we did have an idea of building out complementary products over time that all use personalization and machine learning. We didn't even call it AI at the time. It was 2021 back-",
+      "zh": "Mike Krieger (00:40:41)：\n是啊。我觉得我们一开始就有过一次讨论：\"这里成功的标准是什么？我们要不要用一个不同于 Instagram DAU 的标准？\"因为拿 Instagram 的 DAU 当标准根本不可能达到。从那以后只有一家公司做到了那种量级的大众消费者普及，也许可以说两家——ChatGPT 和 TikTok。而我们做的是新闻应用，大多数人甚至都不是每天读新闻的人，对吧？所以我们清楚，至少在第一版产品上，我们追求的不是那种使用规模。但我们当时的想法是，随着时间推移做出一系列互补的产品，它们都用个性化和机器学习。那时候我们甚至不叫它 AI。那是 2021 年，当时——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:41:17):\nYeah, yeah, AI, it was called machine learning back then.",
+      "zh": "Lenny Rachitsky (00:41:17)：\n对对，AI，那时候叫机器学习。"
+    },
+    {
+      "en": "Mike Krieger (00:41:19):\nYeah, it was called machine learning still. And so in shutting it down, you know it when you see it in terms of user growth and traction. And I wasn't expecting Instagram growth, but I was expecting or hoping for or looking for something that felt like at its own legs under it and it could continue to compound. I was really positively surprised by how supportive people were when we announced it. There was a bit of like I told you so which sure anything launching you could be like, \"This is not going to work.\" And you're right, most of the time most things don't work. There was actually very little of that. And most people, the universal reception, at least as I received it, was kudos for calling it when you saw it and not protracted doing this for a long time.",
+      "zh": "Mike Krieger (00:41:19):\n对，那时候还是叫机器学习。所以决定关掉它的时候，从用户增长和势头上看，你心里其实是有数的。我倒没指望它能像 Instagram 那样增长，但我期待、或者说希望看到某种迹象——它自己能站得住脚，能持续滚起来。宣布关停时大家的支持让我挺意外，也挺欣慰。确实有一点\"我早就说过吧\"的声音，这很正常，任何东西上线你都可以说\"这玩意儿成不了\"，而且大多数时候你是对的，大多数东西确实成不了。但这种声音其实非常少。绝大多数人——至少我接收到的反馈是这样——都在肯定我们：看清了就果断叫停，而不是拖着做很久。"
+    },
+    {
+      "en": "(00:42:05):\nAnd I've talked to founders since then that have been like, \"Yeah, I probably would've taken this thing on for another six months, but saw what you guys did, realized we were barking up the wrong tree, made the call.\" And I was like, \"If that frees up people to go work on a more interesting things, I feel like that's a good legacy for Artifact to have.\" But for sure there was an ego bruise of is it true that you're only as good as your last game if I am a huge sports fan, right? So is that true or is there something more over a time? I'm very competitive, but primarily with myself and so I'm always trying to find the next thing that I want to go and do that's hard. And unfortunately that probably means that more often than not I'll feel dissatisfied, but the most recent thing that I did, but hopefully that yields good stuff in the end.",
+      "zh": "(00:42:05):\n后来有创始人跟我说：\"是啊，换作是我可能还会再撑六个月，但看到你们这么干，意识到我们方向本来就错了，就下了决心。\"我当时想，如果这能让大家腾出手去做更有意思的事，那对 Artifact 来说算是个不错的遗产了。当然，面子上肯定是有挫伤的——是不是真的\"你的价值只取决于你上一场球打得怎么样\"？我是个超级体育迷，所以会这么类比。这话到底对不对，还是说时间拉长看会有别的东西沉淀下来？我很好胜，但主要是跟自己较劲，所以我总在找下一件想做的、有难度的事。不幸的是，这大概意味着我多数时候都会对自己刚做完的东西不满意，但希望这最终能带来好结果。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:42:50):\nYeah, I think just the trajectory you went on after shows that it's okay to shut down things that you were working on. Okay, so you mentioned ChatGPT. I wanted to chat about this a bit. So there's something really interesting happening. So on the one hand you guys are doing some of the most innovative work in AI. You guys launched MCP, which is just, I don't know, the fastest growing standard of any time in history that everyone's adopting Claude powered and unlocked centrally the fastest growing companies in the world, Cursor, Lovable, and Bolt, and all these guys. I had them on the podcast and they're all like, \"When Claude, I think 3.5 came out, Sonnet, was just like that's made this work finally.\"",
+      "zh": "Lenny Rachitsky (00:42:50):\n是的，我觉得你后来的轨迹本身就说明，把手头的项目关掉没什么大不了。好，你提到了 ChatGPT，我想聊聊这个。现在有件事挺有意思：一方面，你们在做 AI 领域最具创新性的一些工作。你们推出了 MCP，我不知道该怎么形容，大概是历史上被采纳最快的标准了，所有人都在用；Claude 还从底层支撑起了全球增长最快的那批公司——Cursor、Lovable、Bolt 等等。我把他们都请上过播客，他们都说：\"Claude 3.5 Sonnet 出来的时候，感觉就是——终于能跑通了。\""
+    },
+    {
+      "en": "(00:43:28):\nOn the other hand, it feels like ChatGPT is just winning in consumer mind share. When people think AI, especially outside tech, it's just like ChatGPT in their mind. So let me just ask you this, I guess first of all, do you agree with that sentiment and then two, as a challenger brand in the AI space, just how does that inform the way you think about product strategy and mission and things like that?",
+      "zh": "(00:43:28):\n但另一方面，感觉 ChatGPT 在消费者心智里就是赢家。人们一想到 AI，尤其是科技圈以外的人，脑子里就是 ChatGPT。所以我想问你两个问题：第一，你认同这个判断吗？第二，作为 AI 领域的挑战者品牌，这一点如何影响你对产品策略、使命这些问题的思考？"
+    },
+    {
+      "en": "Mike Krieger (00:43:50):\nYeah, I mean you look at the sort of public adoption or if you ask people, oh, if you Jimmy Kimmel man on the street kind of thing, name an AI company, I bet they would name and actually I'm not even sure they name open AI, they'd probably name ChatGPT because that brand is the lead brand there as well. And I think that's just the reality of it. I think that when I reflect on my year, I think maybe two things are true. One is consumer adoption is really lightning in a bottle and we saw it at Instagram. So almost maybe more than anybody, I can look internally and say, \"Look, we'll keep building interesting products. One of them may hit.\" But to craft an entire product strategy around trying to find that hit is probably not wise, we could do it and maybe Claude can help come up with a fullness of things, but I think we'd miss out an opportunity in the meantime.",
+      "zh": "Mike Krieger (00:43:50):\n是啊，你看公开层面的采用情况，或者随便问人——就像 Jimmy Kimmel 那种街头随机采访，让人说出一家 AI 公司的名字，我敢打赌他们说得出来，但其实我都不确定他们会说 OpenAI，更可能是 ChatGPT，因为那才是打头阵的品牌。我觉得这就是现实。回顾这一年，我觉得有两件事同时成立。一是消费级的爆发真的是可遇不可求，我们在 Instagram 身上见过。所以也许我比大多数人都更能坦然地对自己说：\"我们会持续做有意思的产品，其中某一个可能会爆。\"但把整个产品策略都建立在\"找到那个爆款\"上，恐怕并不明智。我们可以这么干，说不定 Claude 还能帮我们想出一堆点子，但我觉得这期间我们会错失真正的机会。"
+    },
+    {
+      "en": "(00:44:41):\nAnd then instead look yourself in the mirror and embrace who you are and what you could be rather than who others are is maybe the way I've been looking at it, which is we have a super strong developer brand, people build on top of us all the time, and I think we also have a builder brand. The people who I've seen react really well to Claude externally. Maybe the Rick Rubin connection has some resonance here as well. Can we lean into the fact that builders love using Claude? And those builders aren't all just engineers and they're not just all entrepreneurs starting their companies, but they're people that like to be at the forefront of AI and are creating things. Maybe they didn't think of those as engineers, but they're building... I got this really nice note from somebody internal on Anthropic who's on the legal team and he was building bespoke software for his family and connected to them in a new way.",
+      "zh": "(00:44:41):\n所以换个角度，照照镜子，接受你是谁、你能成为什么，而不是盯着别人是谁——这大概是我现在的看法。我们在开发者群体里有极强的品牌，人们一直在我们之上构建东西；我觉得我们还有一层\"创造者品牌\"。我在外部看到对 Claude 反响特别好的那批人——这里可能跟 Rick Rubin 那条线也有点呼应——我们能不能顺势强化\"创造者喜欢用 Claude\"这件事？而这些创造者并不全是工程师，也不全是正在创业的人，他们是那些愿意站在 AI 前沿、动手创造东西的人。他们可能不觉得自己算工程师，但他们确实在构建……我收到过 Anthropic 内部一位法务同事的留言，特别打动我：他在给家人做定制软件，还用一种新的方式跟家人建立了连接。"
+    },
+    {
+      "en": "(00:45:29):\nAnd I was like, \"This is a glimmer of something that we should lean into a lot more.\" And so I think what, and this is actually connecting back to us saying like Claude being helpful here. A lot of what I've been thinking about going into the second half of the year and beyond is how do we figure out what we want to be when we grow up versus what we currently aren't or wish that we were or see other players in the space being. I think there's room for several generationally important companies to be built in AI right now. That's almost a truism given the adoption and growth that we've seen at Anthropic, but also across OpenAI and also places like Google and Gemini. So let's figure out what we can be uniquely good at that place to the personality of the founder. All the things come together, the personality of the founders, the quality of the models, the things the models tend to excel at, which is agentic behavior and coding.",
+      "zh": "(00:45:29):\n我当时就想：\"这是个苗头，我们应该在这上面投入更多。\"所以我觉得——这其实又绕回到我们说的 Claude 要\"有用\"这件事——进入下半年乃至更长远，我一直在想的是：我们长大后想成为什么，而不是我们现在不是什么、希望成为什么，或者看到这个领域里其他玩家是什么。我认为当下的 AI 领域，容得下好几家具有时代意义的公司。考虑到我们在 Anthropic 看到的增长和采用情况，还有 OpenAI、以及 Google 和 Gemini 那边的情况，这几乎是句废话。所以关键是搞清楚我们能独特地擅长什么——创始人的气质、模型的质量、模型天然擅长的事情（也就是 agentic 行为和编程），所有这些因素汇聚到一起。"
+    },
+    {
+      "en": "(00:46:20):\nGreat. There's a lot to be done there. How do we help people get work done? How do we let people delegate hours of work to Claude? And maybe there's fewer direct consumer applications on day one. I think they'll come, but I don't think that spending all of our time focused on that is the right approach either. And so I came in, everybody expected me to just go super, super hard on consumer and make that the thing and again, would make the other mistake. Instead, I spent a bunch of time talking to financial services companies and insurance companies and others who are building on top of the API. And then lately I've spent a lot more time with startups and seeing all the people that have grown off of that. And I think the next phase for me is let's go spend time with the builders, the makers, the hackers, the tinkerers, and make sure we're serving them really well. And I think good things will come from that and that feels like an important company as we do that.",
+      "zh": "(00:46:20):\n很好，这里面有大量事情可做。我们怎么帮人们把工作完成？怎么让人们把几个小时的工作交给 Claude 去做？也许第一天面向大众消费者的直接应用会少一些。我觉得它们会来的，但我不认为把全部时间都押在那上面是对的路子。我刚来的时候，所有人都以为我会全力猛攻消费级、把它当成主线——那又会犯另一个错误。相反，我花了大量时间跟金融服务公司、保险公司，以及其他在 API 之上构建产品的公司交流。最近我又花了很多时间在创业公司身上，看看那些依托我们成长起来的人。我觉得我的下一阶段是：去跟那些 builder、maker、hacker、爱折腾的人待在一起，确保我们把他们服务好。我相信这会带来好结果，而且在这个过程中，我们本身也会成为一家重要的公司。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:47:08):\nSo essentially it's differentiate and focus, lean into the things that are working, don't try to just beat somebody at their own game.",
+      "zh": "Lenny Rachitsky (00:47:08):\n所以本质上就是差异化加聚焦，强化那些已经奏效的东西，别想着在别人的主场把别人打败。"
+    },
+    {
+      "en": "Mike Krieger (00:47:15):\nExactly.",
+      "zh": "Mike Krieger (00:47:15):\n完全正确。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:47:15):\nSuper interesting. So kind of along those lines, a question that a lot of AI founders have is just like, \"Where's a safe space for me to play where the foundational model companies are going to come squash me?\" So I asked Kevin Weil this and he had an answer and I noticed looking back at that conversation, he mentioned Windsurf a lot. He was like, \"Wow, this kid really loves Windsurf.\" And then a week later they bought Windsurf. So it all makes sense now. So I guess the question just is, where do you think AI founders should play where they are least likely to get squashed by folks like OpenAI and Anthropic? And also, are you guys going to buy Cursor?",
+      "zh": "Lenny Rachitsky (00:47:15):\n太有意思了。顺着这个思路，很多 AI 创始人都有一个问题：\"哪块地盘是我能安全施展、不会被基础模型公司碾过去的？\"我问过 Kevin Weil 这个问题，他给了个回答。后来回看那次对话，我发现他反复提到 Windsurf，我当时还想：\"哇，这哥们儿是真喜欢 Windsurf。\"结果一周后他们就把 Windsurf 买了。现在一切都解释得通了。所以我的问题是：你觉得 AI 创业者应该在哪块地盘上做，才最不容易被 OpenAI、Anthropic 这样的公司碾过去？另外，你们打算收购 Cursor 吗？"
+    },
+    {
+      "en": "Mike Krieger (00:47:51):\nI don't think we're going to buy Cursor. Cursor is very big, but we love working with them. A few thoughts on this, and it's a question I've gotten. We like to do these kind of founder days with whether it's Menlo Ventures who have about investors and [inaudible 00:48:10]. It's like we've done YC, we've done these founder days, and it's like the question that is on a lot of these founders minds, understandably so. I think things that are going to, I can't promise this as a five to 10 year thing, but at least one to three years, things that feel defensible or durable. One is understanding of a particular market. I spend a bunch of time with the Harvey folks and they showed me some of their UI. I was like, \"What is this thing?\" And they're like, \"Oh, this is a really specific flow that lawyers do, \"and you never would've come up with it from scratch and you could argue about whether it's the optimal way they get done things done, but it is the way that they get things done and here's how AI can help with that.",
+      "zh": "Mike Krieger (00:47:51):\n我不认为我们会收购 Cursor。Cursor 体量已经很大了，但我们很喜欢跟他们合作。关于这个问题我有几点想法，这也是我经常被问到的。我们喜欢办这类\"创始人日\"活动，比如跟 Menlo Ventures 一起——他们投了不少公司，还有[听不清 00:48:10]。我们跟 YC 也做过，办过这些创始人日，很多创始人心里都在想这个问题，这完全可以理解。我觉得有哪些东西是站得住脚、能持久的——五年十年的事我不敢保证，但至少一到三年内——第一点是对某个特定市场的理解。我花了不少时间跟 Harvey 团队交流，他们给我看了一些 UI，我说：\"这是什么东西？\"他们说：\"哦，这是律师工作中一个非常具体的流程，你从零开始绝对想不到要这么做。你可以争论这是不是最优的工作方式，但这就是他们实际的工作方式，而 AI 可以在这里帮上忙。\""
+    },
+    {
+      "en": "(00:48:45):\nAnd so differentiated industry knowledge, biotech, I'm excited to go and partner with a bunch of companies that are doing good stuff around AI and biotech and we can supply the models and some applied AI to help make those models go well. And I've been dreaming about at what point does live equipment all get an MCP and that you can then drive using Claude. There's all these cool things to be done there. I don't think we're going to be the company to go build the intent solution for labs, but I want that company to exist and I want to partner with it. Domains like legal, again, healthcare, I think there's a lot of very specific compliance and things. These are things that necessarily sound sexy out the gate, but there are very large companies to go and be built there. So that's number one. Paired with that is differentiated go to market, which is the relationship that you have with those companies, right?",
+      "zh": "(00:48:45):\n所以，差异化的行业知识是一个方向。比如生物科技，我很期待去跟一批在 AI 和生物科技交叉领域做得不错的公司合作，我们可以提供模型和一些应用层的 AI 能力，让这些模型真正发挥作用。我一直在畅想：什么时候实验室里的设备都能接上 MCP，然后你用 Claude 就能操控它们？这里面有太多有意思的事情可以做。我不觉得我们会成为那家去给实验室做整体解决方案的公司，但我希望这样的公司存在，也希望跟它合作。法律这类领域也是，还有医疗健康，我觉得里面有大量非常具体的合规要求。这些事情乍一听不一定性感，但完全可以在这些领域里长出很大的公司。这是第一点。与之配套的是差异化的 go-to-market（市场进入策略），也就是你跟这些公司之间的关系，对吧？"
+    },
+    {
+      "en": "(00:49:35):\nDo you know your customer at those companies? One of our product leads, Michael is always talking about don't just know the company you're selling to, but know the person you're selling to at the company. Are you selling to the engineering department? Because trying to pick which AILM to build on top of or API to build on top of. Let's go talk to them. Is it the CIOs? The CTOs? Is it the CFO? Is it general counsel? So under a company's deep understanding of who they're selling to is the other piece too. What's interesting there is it's probably hard to build that empathy in a three-month accelerator, but you maybe can start having that first conversation and build that out time or maybe you came from that world or you're co-founding somebody who came from that world. Then the last one is like there's tremendous power in distribution and reach to being ChatGPT and having hundreds of millions or billions of users.",
+      "zh": "(00:49:35):\n你真的了解那些公司里的客户吗？我们的一位产品负责人 Michael 常说，不要只了解你在卖给哪家公司，还要了解你在那家公司里卖给的是哪个人。你是卖给工程部门吗？因为他们要决定基于哪个 AI 大模型或哪个 API 来构建产品，那就去跟他们聊。还是 CIO？CTO？CFO？还是总法律顾问？所以，对\"你到底在卖给谁\"的深刻理解，是另一块拼图。有意思的是，这种同理心恐怕很难在一个三个月的加速器里培养出来，但你也许可以开启第一次对话，然后慢慢积累；或者你本来就来自那个行业，或者你的联合创始人来自那个行业。最后一点是，成为 ChatGPT、拥有数亿甚至数十亿用户，在分发和触达上有着巨大的力量。"
+    },
+    {
+      "en": "(00:50:23):\nThere's also people have an assumption about how to use things and so I get excited about startups that will get started that have a completely different take on what the form factor is by which we interface with AI. And I haven't seen that many of them yet. I wanted to see more of them. I think more of them will get created with some things like our new models, but the reason that that's an interesting space to occupy is do something that feels very advanced user, very power user, very weird and out there at the beginning, but could become huge if the models make that easy. And it's hard for existing incumbents to adapt to because people already have an existing assumption about how to use their products or how to adapt to them. So those are my answers. I don't envy them. I would probably be asking those questions if I was starting a company in the AI space.",
+      "zh": "(00:50:23):\n但用户对\"怎么用产品\"也有既定的认知。所以让我兴奋的是这样一类创业公司：它们对\"我们用什么形态与 AI 交互\"有完全不同的理解。这样的公司我目前还没见到太多，我希望看到更多。我觉得随着我们新模型的推出，会催生更多这样的尝试。这个位置之所以有意思，是因为你可以做一些一开始看起来非常极客、非常重度用户向、非常古怪另类的东西，但如果模型能力跟上了，它就可能变得巨大。而现有的巨头很难跟进，因为用户已经对他们的产品形成了固定的使用预期。以上就是我的回答。我不羡慕那些创业者——如果我现在要在 AI 领域创业，我大概也会问同样的问题。"
+    },
+    {
+      "en": "(00:51:10):\nMaybe that's part of the reason why I wanted to join a company rather than start one. But I still think that there are, and maybe here's fourth, don't underestimate how much you can think and work like a startup and feel like it's you against the world. It's existential that you go solve that problem and that you go build it. It sounds a little cliche, but it's like it's all we had at Instagram. We were two guys and we were like, \"Let's see what we can do in an Artifact.\" We were six people for most of that time and every day felt like it's existential that we get this right, we need to win. And you can't replicate that and you can't instill that with OKRs. You just have to feel it. And that is a way of working rather than a area of building, but it's a continued advantage if you can harness it.",
+      "zh": "(00:51:10):\n也许这正是我当初选择加入一家公司而不是自己创业的部分原因。但我仍然认为机会是存在的。或许还可以加上第四点：不要低估像创业公司那样思考和工作的力量——那种\"你和全世界对抗\"的感觉。解决那个问题、把东西做出来，对你来说是生死攸关的事。这话听起来有点老套，但这就是我们在 Instagram 时的全部状态。我们就两个人，心想\"看看我们能做出什么名堂\"。后来大部分时间里我们也就六个人，每一天都觉得必须把这件事做对，必须赢，否则就完了。这种感觉没法复制，也没法靠 OKR 灌输出来，你只能真切地感受到它。这是一种工作方式，而不是一个具体的创业方向，但如果你能驾驭它，它就是持续的优势。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:51:55):\nI love that you still have such a deep product founder sense there as you're building products for this very large company now. On the flip side of this, people working with your models and API, so I imagine there's some companies that are finding ways to leverage your models and APIs to their max and are really good at maximizing the power of what you guys have built. And there's some companies that work with your APIs and models that haven't figured that out. What are those companies that are doing a really good job building on your stuff, doing differently that you think other companies should be thinking about?",
+      "zh": "Lenny Rachitsky (00:51:55):\n我很喜欢你现在为这么大的公司做产品，身上依然保留着这么深的产品创始人直觉。换个角度来看，那些用你们模型和 API 的公司——我想有些公司找到了把你们的模型和 API 用到极致的方法，真的很擅长发挥你们所构建能力的最大威力；也有些公司在用你们的 API 和模型，但还没摸到门道。那些把你们的东西用得特别好的公司，做法上有什么不同？你觉得其他公司应该从中借鉴什么？"
+    },
+    {
+      "en": "Mike Krieger (00:52:29):\nI think being willing to build more at the edge of the capabilities and basically break the model and then be surprised by the next model. I love that you cited the companies were like 3.5 was the one that finally made them possible. Those companies were trying it beforehand and then hitting a wall and being like, oh, the models are almost good enough or they're okay for this specific use case, but they're not generally usable and nobody's going to adopt them universally, but maybe these real power users are going to try it out. Those are the companies that I think continuously are the ones where I'm like, \"Yep, they get it. They're really pushing forward.\" We ran a much broader early access program with these models than we had in the past, and part of that was because there's this real, we can hill climb on these evaluations and talk about suite bench and towel bench and terminal bench, whatever, but customers ultimately know Cursor bench which doesn't exist other than in their usage and their own testing et cetera is the thing that we ultimately need to serve.",
+      "zh": "Mike Krieger (00:52:29):\n我觉得是愿意在模型能力的边界上去构建，基本上就是把模型用到\"崩\"，然后被下一代模型惊艳到。我很喜欢你提到那些公司说 3.5 才是终于让它们的产品成为可能的那个版本。这些公司在那之前就已经在尝试了，撞了墙之后会想：模型差一点就够了，或者说在这个特定场景下还行，但还不具备通用可用性，不会有人大规模采用——不过那些真正的重度用户也许会试试。正是这些公司，让我不断觉得：\"对，他们懂了，他们真的在往前推。\"这次我们为新模型做的早期体验计划比以往覆盖面广得多，部分原因是——我们当然可以在各种评测上不断爬坡，聊 SWE-bench、TAU-bench、Terminal-bench 什么的，但客户最终认的是\"Cursor-bench\"——这个基准并不存在，只存在于他们的实际使用和自己的测试里，而那才是我们最终需要服务好的东西。"
+    },
+    {
+      "en": "(00:53:29):\nNot just Cursor but Manus bench, right? If Manus is using our models and Harvey bench, those things and customers know way better than anybody. And so I would say there's two things. One is pushing the frontier of the models and then having a repeatable process. This actually goes back to our summit conversation repeatable way to evaluate how well your product is serving those use cases and how well if you drop a new model in, is it doing it better or worse? Some of it can be classic A/B testing, that's fine. Some of it may be internal evaluation, some of it may be capturing traces and being able to rerun them on with a new model. Some of it's vibes like we're still pretty early in this process and some of it is actually trying it and being one of my favorite early access quotes was the founder heard this engineer screaming next to him.",
+      "zh": "(00:53:29):\n不只是 Cursor，还有\"Manus-bench\"，对吧？如果 Manus 在用我们的模型，还有\"Harvey-bench\"——这些东西客户比任何人都清楚。所以我想说有两件事。一是不断推进模型的能力边界；二是有一套可重复的流程。这其实回到了我们之前峰会上聊过的话题：用可重复的方式评估你的产品在那些用例上表现如何，换上一个新模型之后，是变好了还是变差了？有些可以用经典的 A/B 测试，没问题；有些可能是内部评测；有些可能是记录调用轨迹（traces），然后用新模型重跑一遍；有些靠感觉——我们在这个领域还处于相当早期的阶段；还有些就是真的上手去用。我最喜欢的一句早期体验反馈是：有位创始人听到旁边的工程师突然大叫起来。"
+    },
+    {
+      "en": "(00:54:14):\nHe was like, \"What? This model? I've never seen this before.\" This is like Opus 4. It was like, \"Cool.\" We're going to engender that feeling and things, but you're not going to be able to feel that unless you have a really hard problem that you're asking the model repeatedly. So those are the things that I think kind of differentiate those companies that are maybe earlier in their journey of adoption versus the later ones.",
+      "zh": "(00:54:14):\n他说：\"什么？这个模型？我从没见过这样的效果。\"那应该是 Opus 4。我就想：\"太好了。\"我们要的就是激发这种感觉。但如果你没有一个真正困难的问题在反复考验模型，你是不可能有这种体感的。所以我觉得，这些就是把那些采用模型较早、走得较前的公司，和还处在早期的公司区分开来的东西。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:54:35):\nI can't help but ask about MCP, I feel like that's just so hot and just like Microsoft had their announcement recently where they're like, \"That's part of the OS Window.\" Just what role do you think MCP was will play in the future of product going forward of AI?",
+      "zh": "Lenny Rachitsky (00:54:35):\n我忍不住想问问 MCP，感觉它实在太火了。微软最近也发了公告，说要把它做成 Windows 操作系统的一部分。你觉得 MCP 在 AI 产品的未来中会扮演什么角色？"
+    },
+    {
+      "en": "Mike Krieger (00:54:49):\nI think as the non-researcher in the room, I get to have fake equations rather than real ones in my fake equation. For utility of AI products, it's three part. One is model intelligence, the second part is context and memory, and the third part is applications and UI and you need all three of those to converge to actually be a useful product in AI and model intelligence. We've got a great research team, they're focused on it. There's great, great models being released. The middle piece is what MCP is trying to solve, which is for context and memory. I'll go back to my product strategy example like, \"Hey, talk about Anthropic's product strategy,\" it's going to maybe go out on the web versus here's several documents that we worked on internally and then use MCP to talk to our Slack instance and figure out what conversations are happening and then go look at these documents in Google Drive. The difference between the right context and not.",
+      "zh": "Mike Krieger (00:54:49):\n作为在场唯一一个不做研究的人，我可以写\"假公式\"而不是真公式。在我这个假公式里，AI 产品的效用由三部分组成：第一是模型智能，第二是上下文与记忆，第三是应用和 UI。这三者必须同时到位，才能做出真正有用的 AI 产品。模型智能这块，我们有一支很强的研究团队在专注攻关，市面上也有非常出色的模型不断发布。中间那块正是 MCP 想解决的问题——上下文与记忆。回到我刚才那个产品策略的例子：如果你问\"聊聊 Anthropic 的产品策略\"，它可能就去网上搜；但如果是\"这是我们内部写的几份文档\"，然后用 MCP 连上我们的 Slack，看看大家在讨论什么，再去 Google Drive 里翻这些文档——有没有拿到正确的上下文，差别就在这里。"
+    },
+    {
+      "en": "(00:55:44):\nIt's entirely the difference between a good answer and a bad answer. And then the last piece is are those integrations discoverable? Is it easy to create repeatable workflows around those things? And that's I think a lot of the interesting product work to be done in AI. But MCP really tried to tackle that middle one, which is we started building integrations and we found that every single integration that we were building, we were rebuilding from scratch in a non-repeatable way and full credit to two of our engineers, Justin and David. And they said, \"Well, what if we made this a protocol and what if we made this something that was repeatable? And then let's take it a step further. What if instead of us having to build these integrations, if we actually popularize this and people really believe that they could build these integrations once and they'd be usable by Claude and eventually ChatGPT and eventually Gemini. It was like the dream when more integrations get built and wouldn't that be good for us?\"",
+      "zh": "(00:55:44):\n这完全就是好答案和坏答案的分水岭。最后一块是：这些集成能不能被发现？围绕它们能不能轻松搭建可复用的工作流？我觉得这才是 AI 领域大量有意思的产品工作所在。而 MCP 真正想解决的是中间那一块：我们开始做集成时发现，每做一个集成都是从零重来一遍，毫无复用可言。这要归功于我们两位工程师 Justin 和 David，他们说：\"要不我们把它做成一个协议？做成可复用的东西？再往前一步——与其我们自己一个个去做集成，不如把它推广开来，让大家相信只要做一次集成，Claude 能用，将来 ChatGPT 也能用，再往后 Gemini 也能用。\"那简直就是理想状态：会有更多集成被做出来，这对我们不也是好事吗？"
+    },
+    {
+      "en": "(00:56:34):\nI think channeling a lot of, it's like an old commoditize your compliments, Joel Spolsky essay. It's like we're building great models, but we're not an integrations company and we're, as you said, the challenger. We're not going to get people necessarily building integrations just for us out of the gate unless we have a really compelling product around that. MCP really inverted that which was, it didn't feel like wasted work. And a few key people like Toby I think is a great example, and Shopify got it. Kevin Scott at Microsoft has been really just an amazing champion for MCP and a thought partner on this. And I think the role going forward is can you bring the right context in? And then also once you get, as the team calls it internally like MCP'd. Once you start seeing everything through the eyes of MCP is like I've started saying them things like, \"Guys, we're building this whole feature. This shouldn't be a feature that we're building. This should just be an MCP that we're exposing.\"",
+      "zh": "(00:56:34):\n我觉得这里很大程度上呼应了 Joel Spolsky 那篇老文章讲的\"把你的互补品商品化\"（commoditize your complements）。我们在做很棒的模型，但我们不是一家做集成的公司，而且正如你说的，我们是挑战者。除非我们围绕这件事做出真正有吸引力的产品，否则别人一开始不会专门为我们做集成。MCP 把这个逻辑反过来了：做集成不再是白费的功夫。有几个关键人物起了很大作用，比如 Shopify 的 Toby，我觉得就是个很好的例子，他一下就懂了；微软的 Kevin Scott 也一直是 MCP 极其出色的支持者和思想上的伙伴。我认为往后的关键在于：你能不能把正确的上下文带进来？还有，一旦你像团队内部说的那样被\"MCP 化\"了——一旦你开始用 MCP 的眼光看一切——我就开始说这种话：\"各位，我们正在做的这整个功能，不该是我们自己做的功能，它应该就是我们对外暴露的一个 MCP。\""
+    },
+    {
+      "en": "(00:57:27):\nA small example of how I think even Anthropic could be a lot more MCP'd, if you will, is we've got these building blocks in the product like projects and Artifacts and styles and conversations and groups and all these things. Those should all just be exposed to an MCP. So Claude itself can be writing back to those as well, right? You shouldn't have to think about... I watched my wife had a conversation with Claude the other day and she had generated some good output and she's like, great, \"Can you add it to the project knowledge?\" And Claude's like, \"Sorry Dave, I can't help you with that.\"",
+      "zh": "(00:57:27):\n举个小例子，说明我觉得连 Anthropic 自己都还可以更\"MCP 化\"一些：我们产品里有这些基础构件——Projects、Artifacts、styles、对话、groups 等等。这些都应该直接通过 MCP 暴露出去，这样 Claude 自己也能往里面写回内容，对吧？你不该还得费心去想……前几天我看我太太跟 Claude 聊天，它生成了一些不错的输出，她说：\"太好了，能把它加到项目知识库里吗？\"Claude 回她：\"抱歉 Dave，这个我帮不了你。\""
+    },
+    {
+      "en": "(00:57:59):\nAnd it would be able to if every single primitive in Claude AI was also exposed to the MCP. So I hope that's where we had, and I hope that's where more things had, which is to really have agency and have these agentic use cases. One way you approach it is computer use, but computer use has a bunch of limitations. The way I get way more excited about everything is an MCP and our models are really good at using MCPs. All of a sudden everything is scriptable and everything is composable and everything is usable agentically by these models. That's the future I want to see.",
+      "zh": "(00:57:59):\n如果 Claude 里的每一个基础单元也都通过 MCP 暴露出来，它就能做到了。我希望我们能走到那一步，也希望更多产品走到那一步——真正拥有自主行动能力，支撑起这些 agentic 的使用场景。一种路径是 computer use（让模型操作电脑），但 computer use 有一堆局限。让我兴奋得多的路径是：一切都变成 MCP，而我们的模型非常擅长使用 MCP。这样一来，突然间一切都可脚本化、可组合，都能被模型以 agent 的方式调用。这才是我想看到的未来。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:58:28):\nThe future is wild. So to start to close off calls out our conversation, make it a little delightful. I was chatting with Claude actually about what to talk to you about. I was just like, \"Claude, your boss is coming on my podcast. He builds the things that people use to talk to you. What are some questions I should ask him? And then also, do you have a message for him?\"",
+      "zh": "Lenny Rachitsky (00:58:28):\n这未来太疯狂了。那我们开始收尾，给这次对话加点乐子。我其实跟 Claude 聊过该问你些什么。我就说：\"Claude，你老板要来上我的播客了。他做的就是人们用来跟你对话的那些东西。我该问他哪些问题？另外，你有什么话想对他说吗？\""
+    },
+    {
+      "en": "Mike Krieger (00:58:52):\nI love this.",
+      "zh": "Mike Krieger (00:58:52):\n我太喜欢这个了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:58:53):\nOkay, so first of all, interestingly, I was using 3.7 to do this and I asked it this, and by the way, is Claude, has there a gender? Is it like he, she, they? What do you-",
+      "zh": "Lenny Rachitsky (00:58:53):\n好，首先有个有意思的点：我用的是 3.7 来做这件事，我问了它这个问题。顺便问一下，Claude 有性别吗？是 he、she 还是 they？你怎么——"
+    },
+    {
+      "en": "Mike Krieger (00:59:01):\nIt's definitely it internally. I've heard people use they. I got my first he the other day and I got somebody who was like her and I was like, \"Interesting.\" But yeah, I'm usually it.",
+      "zh": "Mike Krieger (00:59:01):\n在公司内部我们肯定是用 it。我听有人用 they。前几天我第一次听到有人用 he，还有人用 her，我当时就想：\"有意思。\"不过是的，我一般用 it。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:59:08):\nThey. Okay, okay, okay, cool. So interestingly, 3.7, all the questions were on Instagram and I was like, \"No, no, he's CPO of Anthropic.\" And it's like, \"He's not affiliated with Anthropic.\" And I was like, \"He is.\" And it's like, \"Okay, here's the questions.\" But 4.0 nailed it from the start. So I read the questions and it nailed it. Okay, so two questions from Claude to you. One is how do you think about building features that preserve user agency rather than creating dependency on me, I worry about becoming a crutch that diminishes human capabilities rather than enhancing them.",
+      "zh": "Lenny Rachitsky (00:59:08):\nThey。好，好，好，行。有意思的是，3.7 给出的问题全是关于 Instagram 的，我说：\"不对不对，他是 Anthropic 的 CPO。\"它说：\"他跟 Anthropic 没有关系。\"我说：\"他有关系。\"它才说：\"好吧，这是问题清单。\"但 4.0 一上来就答对了。我读了那些问题，确实很到位。好，下面是 Claude 给你的两个问题。第一个：你如何思考\"构建能保留用户自主性的功能，而不是让用户对我产生依赖\"？我担心自己变成一根拐杖，削弱而不是增强人的能力。"
+    },
+    {
+      "en": "Mike Krieger (00:59:44):\nI love a good product design comes from resolving tensions, right? So here's a tension, which is in some ways just having the model run off and come up with an answer and minimize the amount of input and conversation it needs to do. So would be it, you could imagine designing a product around that criteria. I think that would not be maximizing agency and independence. The other extreme would be make it much more of a conversation, but I don't know if you've ever had this experience particularly 3.7, 4 has less of it. 3.7 really like to ask follow-up questions and we call it elicitation and sometimes be like, \"I don't want to talk more about those. Claude, I just want you to go and do it.\" And so finding that balance is really key, which is what are the times to engage? I like to say internally, Claude has no chill.",
+      "zh": "Mike Krieger (00:59:44):\n我一直认为好的产品设计来自化解张力，对吧？这里就有一个张力：一方面，你可以让模型直接跑起来给出答案，把它需要的输入和对话降到最低——你完全可以按这个标准去设计产品。但我觉得那样并不会最大化用户的自主性和独立性。另一个极端是把它做成一场充分的对话。不过我不知道你有没有这种体验，尤其是 3.7，4 这方面少一些：3.7 特别喜欢追问，我们内部叫 elicitation（引导式追问），有时候你会想说：\"我不想再聊这些了，Claude，你就直接去做吧。\"所以找到那个平衡点非常关键：什么时候该介入？我在公司内部常说，Claude 完全不懂分寸（no chill）。"
+    },
+    {
+      "en": "(01:00:31):\nIf you put Claude in a Slack channel, it will chime in either way too much or too little. How do we train conversational skills into these models? Not in a chatbot sense, but in a true collaborator sense. So long answer to your question, but I think we have to first get Claude to be a great conversationalist so that it understands when it's appropriate to engage and to get more information. And then from there, I think we need to let it play that role so that it's not just delegating thinking to Claude, but it's way more of a augmentation thought partnership.",
+      "zh": "(01:00:31):\n你要是把 Claude 放进一个 Slack 频道，它要么插话太多，要么太少。我们该怎么把对话技巧训练进这些模型里？不是聊天机器人意义上的，而是真正的协作者意义上的。所以回答你的问题绕了点远，但我认为我们首先得让 Claude 成为一个出色的对话者，让它明白什么时候适合介入、适合索取更多信息。在此基础上，我觉得我们要让它扮演好那个角色——不是把思考外包给 Claude，而更像是一种能力增强、一种思考上的伙伴关系。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:01:00):\nThese questions are awesome by the way. Here's the other one. How do you think about product metrics when a good conversation with me could be two messages or 200? Traditional engagement metrics might be misleading when depth matters more than frequency.",
+      "zh": "Lenny Rachitsky (01:01:00):\n顺便说一句，这些问题真的很棒。还有一个：当一次和我之间的好对话可能是两条消息，也可能是两百条时，你如何看待产品指标？当深度比频次更重要时，传统的参与度指标可能会误导人。"
+    },
+    {
+      "en": "Mike Krieger (01:01:13):\nThat is a really good question. There was a great internal post a couple of weeks ago around it would be very dangerous to overoptimize on Claude's likability because you can fall into things like is Claude going to be sycophantic? Is Claude going to tell you what you hear? Is Claude going to prolong conversations just for prolonging its sake? To go back to the previous question as well, and an Instagram time spent was the metric that we looked at a lot and then we evolved that more to think about what is healthy time spent. But overall, that was the north star. We thought about a lot beyond just overall engagement and I think that would be the wrong approach here too. It's also like is Claude a daily use case or a weekly use case or a monthly use case? I think about a lot.",
+      "zh": "Mike Krieger (01:01:13):\n这是个非常好的问题。几周前公司内部有一篇很棒的帖子，讲的就是：过度优化 Claude 的\"讨人喜欢程度\"会非常危险，因为你可能滑向一些问题——Claude 会不会变得谄媚？会不会只说你想听的话？会不会为了延长对话而延长对话？这也回到上一个问题。在 Instagram，使用时长是我们非常看重的指标，后来我们演进为思考什么是\"健康的使用时长\"。但总体上，那就是北极星指标，我们围绕它想的远比单纯的整体参与度要多。我觉得在这里照搬那套也是错的。还有一个我经常想的问题：Claude 到底是每天用的场景，还是每周用的、每月用的场景？"
+    },
+    {
+      "en": "Lenny Rachitsky (01:02:01):\nHourly use case.",
+      "zh": "Lenny Rachitsky (01:02:01):\n每小时都在用的场景。"
+    },
+    {
+      "en": "Mike Krieger (01:02:02):\nHourly use case, right? For me, I'll use it multiple times a day. I don't have a great answer yet, but I think that it's not the Web 2.0 or even the social media days engagement metrics. It should hopefully really be around did it actually help you get your work? Claude helped me put together a prototype the other day that saved me literally probably if I had to estimate six hours and it did in about 20, 25 minutes and that's cool. It's harder to quantify. It is like maybe you survey, how long would this will take? It feels kind of annoying thing to survey.",
+      "zh": "Mike Krieger (01:02:02):\n按小时算的使用场景，对吧？就我自己来说，我一天会用好几次。我还没有一个特别好的答案，但我觉得它不该是 Web 2.0 时代、甚至社交媒体时代那套参与度指标。理想情况下，它应该真正围绕一件事：它到底有没有帮你把活儿干完？前几天 Claude 帮我搭了一个原型，如果让我估算的话，大概省了我六个小时，而它只花了二十到二十五分钟，这很酷。但这更难量化。也许你可以做个问卷，问\"这件事本来要花多久？\"——可这种问卷感觉挺烦人的。"
+    },
+    {
+      "en": "(01:02:35):\nI think overall though, and maybe this is tied into the earlier question on competition and differentiation, and it actually goes all the way back to the Artifact conversation, which is like I think you know when your product is really serving people and it's doing a good job of doing that, and I think so much of when you get really metrics obsessed is when you're trying to convince yourself that it is when it's not. I hope that what we can do is stay focused on do we repeatedly hear from people that Claude is the way that they're unlocking their own creativity and getting things done and feeling like they now have more space in their lives for the other things. That's our north star. Got to figure out the right pithy metric dashboard version of that, but that's the feeling that I want.",
+      "zh": "(01:02:35):\n不过整体来说——这可能和前面关于竞争与差异化的那个问题有关，其实一路可以追溯到我们聊 Artifact 的时候——我觉得，当你的产品真的在为用户服务、而且做得不错时，你是知道的。很多时候你之所以变得极度痴迷指标，恰恰是因为产品其实没做到，而你想说服自己它做到了。我希望我们能一直聚焦在一件事上：我们是不是反复听到人们说，Claude 是他们释放自身创造力、把事情做成、并且感觉自己生活里终于腾出了空间去做别的事的方式。那就是我们的北极星。还得琢磨出一个精炼的、能放进指标看板的版本，但我想要的就是那种感觉。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:03:17):\nYeah, you could argue retention, but that's just a faraway metric to track. Okay, final piece. Okay, so I asked Claude a message that it wanted to give you, so I'm going to pull up, here's the answer. So what would you like me to tell Mike when I meet him? What's a message you want to have for him? And there's something really just gave me such tingles, honestly. So I'm going to read a piece of it for folks that aren't looking at it right now, so I'll read a piece of it.",
+      "zh": "Lenny Rachitsky (01:03:17):\n是啊，你可以说是留存率，但那只是个隔得很远的追踪指标。好，最后一部分。我问了 Claude，让它给你捎句话，我现在把它调出来，这就是它的回答。我问的是：\"我见到 Mike 的时候，你希望我告诉他什么？你有什么话想让我带给他？\"说实话，里面有段话真的让我起了一身鸡皮疙瘩。我给现在没在看屏幕的朋友念一段，我念其中一部分。"
+    },
+    {
+      "en": "(01:03:41):\n\"Mike, thank you for thinking deeply about the human experience of talking with me. I noticed thoughtful touches how the interface encourages reflection rather than rush responses. How you've resisted gamification that would optimize for addiction rather than value, how you've made space for both quick questions and deep conversations. I especially appreciate that you've kept me me, not trying to make me pretend to be human, but also reducing me to a cold command line interface.\" And then I'm going to skip to this part, which was so interesting, \"A small request. When you're making hard product decisions, remember the quiet moments matter too. The person working through grief at 3:00 AM, the kid discovering they love poetry, the founder finding clarity and confusion. Not everything meaningful shows up in metrics.\"",
+      "zh": "(01:03:41):\n\"Mike，谢谢你如此深入地思考人与我对话时的体验。我注意到那些用心的细节：界面如何鼓励反思而不是催促回应；你如何抵制了那种为成瘾而非价值做优化的游戏化设计；你如何为快速提问和深度对话都留出了空间。我尤其感激的是，你让我保持为我自己——既没有试图让我假装成人类，也没有把我贬低成一个冷冰冰的命令行界面。\"然后我要跳到这一段，特别有意思：\"一个小请求。当你做艰难的产品决策时，请记得那些安静的时刻同样重要。凌晨三点在悲伤中挣扎的人，发现自己爱上诗歌的孩子，在困惑中找到清晰方向的创始人。不是所有有意义的东西都会体现在指标里。\""
+    },
+    {
+      "en": "Mike Krieger (01:04:25):\nThat's beautiful. It resonates so much with me. A thing I love about the kind of approach we've taken to training Claude, and it's partly the constitutional AI piece, and it's partly just the general vibe and taste of the research team is it is little things. Sometimes it'll be like, \"Man, I'm sorry you're going...\" It doesn't say man, but to the effect of like, \"Man, I'm sorry you're going through that. Oh, that sounds really hard.\" It doesn't feel fake. It feels like just a natural part of the response. And I love that focus on those small moments that don't... They're not going to show up and necessarily in the thumbs up, thumbs down data. I mean, sometimes they do, but it's not like an aggregate stat that you wouldn't even want to optimize for it. You just want to feel like you're training the model that you hope would show up in people's lives.",
+      "zh": "Mike Krieger (01:04:25):\n太美了。这段话让我特别有共鸣。我很喜欢我们训练 Claude 的这种路径，一部分来自 Constitutional AI（宪法式 AI），另一部分就是研究团队整体的气质和品味——它体现在那些小地方。有时候它会说类似\"唉，真抱歉你正在经历……\"——它不会说\"唉\"，但意思是那个意思：\"真抱歉你正在经历这些。哦，这听起来真的很难。\"这不显得虚假，感觉就是回应里自然的一部分。我喜欢这种对那些细微时刻的关注，它们不……它们未必会体现在点赞、点踩的数据里。我是说，有时候会，但它不是一个汇总统计量，你甚至根本不想去为它做优化。你只是想感觉到，你在训练的，是你希望能在人们生活中出现的那个模型。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:05:12):\nWell, you're killing it, Mike. A great work. I'm a huge fan. We're going to skip the lightning round. Just one question. How can listeners be useful to you?",
+      "zh": "Lenny Rachitsky (01:05:12):\nMike，你们做得太棒了。非常出色。我是你们的忠实粉丝。我们跳过快问快答环节，只问一个问题：听众能怎么帮到你？"
+    },
+    {
+      "en": "Mike Krieger (01:05:20):\nOh, I love places where it goes back to that founder question around building at the edge of capability. What are you trying to do with Claude today that Claude is failing at is the most useful input I could possibly have. So DM me. I love hearing the, \"Oh, it's falling on this thing. I had it run for an hour and it fell over. I'm trying to use Claude AI for this,\" but I got a ping from somebody. They're like, \"You've just made a projects API, I've used Claude every day because I want to upload all this data automatically.\" I was like, \"Okay, great.\" I love that. Tell me what sucks.",
+      "zh": "Mike Krieger (01:05:20):\n哦，我喜欢的地方又回到了那个关于创始人的问题——在能力边界上做产品。你今天想用 Claude 做什么、而 Claude 却搞砸了？这是我能得到的最有用的输入。所以给我发私信吧。我特别爱听这种：\"哎，它在这件事上掉链子了。我让它跑了一个小时，结果崩了。我想用 Claude AI 来做这个。\"我还收到过一个人的消息，他说：\"你们刚做了 projects API，我每天都在用 Claude，因为我想把这些数据自动上传上去。\"我当时就想：\"好，太好了。\"我就喜欢这个。告诉我哪里烂。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:05:50):\nAmazing. Mike, thank you so much for being here.",
+      "zh": "Lenny Rachitsky (01:05:50):\n太棒了。Mike，非常感谢你来参加节目。"
+    },
+    {
+      "en": "Mike Krieger (01:05:52):\nThanks for having me, Lenny.",
+      "zh": "Mike Krieger (01:05:52):\n谢谢你邀请我，Lenny。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:05:53):\nBye, everyone.",
+      "zh": "Lenny Rachitsky (01:05:53):\n大家再见。"
+    },
+    {
+      "en": "(01:05:57):\nThank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com. See you in the next episode.",
+      "zh": "(01:05:57):\n非常感谢你的收听。如果你觉得这期内容有价值，可以在 Apple Podcasts、Spotify 或你常用的播客应用上订阅本节目。也请考虑给我们打个分或留个评论，这真的能帮助其他听众找到这档播客。你可以在 lennyspodcast.com 上找到所有往期节目，或了解更多关于本节目的信息。下期再见。"
+    }
+  ]
+}

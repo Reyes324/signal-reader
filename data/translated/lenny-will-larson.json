@@ -1,0 +1,842 @@
+{
+  "id": "lenny-will-larson",
+  "title": "Will Larson (Carta CTO / ex-Stripe): Engineering strategy, Staff+ leadership & AI",
+  "author": "Will Larson × Lenny Rachitsky",
+  "org": "Carta CTO / 前 Stripe",
+  "category": "产品战略与思维",
+  "type": "podcast",
+  "url": "https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/will-larson/transcript.md",
+  "wordCount": 14933,
+  "zhCharCount": 29882,
+  "audioFile": "/data/audio/lenny-will-larson.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:47:59.789Z",
+  "summaryData": {
+    "title_zh": "别再把工程师当孩子养：Carta CTO Will Larson 谈工程战略、Staff+ 领导力与系统思维",
+    "one_liner": "停止把工程师当孩子哄，用真实难题和问责把他们推上高管位；模型永远让位于现实。",
+    "summary": "Will Larson 是 Carta 现任 CTO，曾在 Stripe、Uber、Calm、Digg 担任工程负责人，著有《An Elegant Puzzle》《Staff Engineer》，新书《The Engineering Executive's Primer》将于明年 2 月出版。在这场 Lenny 播客访谈中，他从零利率时代（ZIRP）退潮讲起：过去工程经理一半以上时间用于招聘，如今每月面试可能不到两场甚至归零，团队被裁撤、合并、重新定编成为日常，只会招人的人从明星变成低绩效者。他由此提出一个反直觉的判断——留住工程师的压力曾让公司「哄着」工程师，反而堵死了他们进入真正高层的通道；如今能问责，才能授权。他还用 Stripe 事故治理的亲身失误拆解系统思维的陷阱：团队沉迷于度量而忘了改进，「现实永远不会错，错的永远是模型」。对产品、技术与设计从业者的启发在于：把框架当学习工具而非真理，把决策成本看轻（六个月后没人记得），把高标准与「难合作」之间的分寸想清楚。",
+    "key_points": [
+      "市场换挡重塑工程管理者能力模型：18 个月前许多工程经理一半以上时间在招聘（Larson 在 Uber 曾一天连做六场面试），如今每月两场以下甚至为零；裁员、团队合并与规模重定成为核心工作，只擅长招聘的「高绩效者」可能瞬间变成低绩效者。",
+      "「哄工程师」是双输：以留人为唯一考核的中层管理会本能地屏蔽真实难题，导致无法对工程师问责，也就无法把他们放进真正的高层岗位。Larson 认为当下的转变恰恰让 Staff+ 与工程高管路径重新打开。",
+      "系统思维的正确用法是「存量与流量」建模（推荐 Donella Meadows《Thinking in Systems》），但他在 Stripe 事故管理中亲历陷阱：团队把精力全放在分析与度量上，迟迟不做改进——量两次剪一次可以，但不能永远量下去不剪。",
+      "决策要减重、沟通要重构：他常问「六个月后还有人在意我们今天决定了什么吗？」答案通常是否定的；同时推荐 George Lakoff《Don't Think of an Elephant》学习框架化表达，并指出最被低估的文章《Hard To Work With》——很多最有才华的人因坚持高标准而被视为难合作，终身未解此题。"
+    ],
+    "quotes": [
+      "现实永远不会错。如果你的模型与现实冲突，那一定是模型错了——而那道缝隙，正是你能学到东西的地方。",
+      "我们常常把工程师当孩子对待，而不是给他们作为成年人去承担责任、真正成长的能力。把重要问题挡在他们之外，其实是在害他们。"
+    ],
+    "tags": [
+      "工程管理",
+      "技术领导力",
+      "系统思维",
+      "工程战略",
+      "Staff+ 职业发展"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# The engineering mindset | Will Larson (Carta, Stripe, Uber, Calm, Digg)",
+      "zh": "# 工程思维 | Will Larson（Carta、Stripe、Uber、Calm、Digg）"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 访谈逐字稿"
+    },
+    {
+      "en": "Will Larson (00:00:00):\nI think that we often treat engineers a little bit like children instead of giving them the responsibilities and ability to actually thrive as adults. And so like, \"Oh, the engineers won't want to do that work.\" Well, that's actually not good for the engineers to be sheltered from what is important. And so actually one of the, I think, highlights is that I think we're coming back this moment where we can actually treat engineers like our peers and put them into really senior leadership roles and not have this kind of baseline assumption of like, \"Oh, we have to coddle them or hide them from the real problems.\" And this is how they're going to get the opportunity to grow as well.",
+      "zh": "Will Larson (00:00:00):\n我觉得我们常常把工程师当小孩看待，而不是给他们责任和空间，让他们像成年人一样真正成长。于是就有了那种说法：\"哦，工程师不会愿意做那种工作的。\"可实际上，把工程师和真正重要的事情隔离开，对他们并没有好处。所以我认为，眼下的一个亮点是：我们正在回到这样一个时刻——可以真正把工程师当作同侪，把他们放到非常资深的高管岗位上，而不再默认\"哦，我们得哄着他们，或者别让他们接触真正的问题\"。这也正是他们获得成长机会的方式。"
+    },
+    {
+      "en": "Lenny (00:00:35):\nToday, my guest is Will Larson, one of the most requested guests I've had on this podcast. Will is currently CTO at Carta. He's been a software engineering leader at Stripe, Uber, and Calm. He's the author of two essential books for all engineers, An Elegant Puzzle and Staff Engineer, and he's releasing his newest book The Engineering Executive's Primer in February of next year. He also publishes regularly on his blog at lethain.com, which is a must read for every engineer and eng leader.",
+      "zh": "Lenny (00:00:35):\n今天我的嘉宾是 Will Larson，他是这档播客里被点名邀请最多的嘉宾之一。Will 目前是 Carta 的 CTO，此前在 Stripe、Uber 和 Calm 担任过软件工程负责人。他写过两本每位工程师都该读的书——《An Elegant Puzzle》和《Staff Engineer》，而他的新书《The Engineering Executive's Primer》将于明年二月出版。他还在自己的博客 lethain.com 上持续更新，那是每位工程师和工程管理者都必读的内容。"
+    },
+    {
+      "en": "(00:01:05):\nIn our conversation, Will shares advice on developing your engineering strategy and strategy in general, how to improve the relationship between an eng manager and a PM, how he finds time to write, while also working an intense full-time job, how he recommends approaching measuring engineering productivity, how to develop your company values, an amazing story about his time at Digg and so much more. Will is such a gem of a human and leader and I'm excited to bring you this episode. With that, I bring you Will Larson after a short word from our sponsor.",
+      "zh": "(00:01:05):\n在这次对话中，Will 分享了很多建议：如何制定工程战略乃至更广义的战略，如何改善工程经理与 PM 之间的关系，如何在一份高强度的全职工作之余挤出时间写作，他建议如何衡量工程生产力，如何提炼公司价值观，还有他在 Digg 时期的一段精彩故事，等等。Will 无论是作为一个人还是一位领导者都非常难得，我很高兴把这期节目带给你。接下来，先听一段赞助商的简短介绍，然后我们就进入与 Will Larson 的对话。"
+    },
+    {
+      "en": "(00:01:39):\nToday's episode is brought to you by DX, a platform for measuring and improving developer productivity. DX is designed by the researchers behind frameworks such as Dora, Space and DevEx. If you've tried measuring developer productivity, you know that there are a lot of basic metrics out there and a lot of ways to do this wrong. And getting that full view of productivity is still really hard. DX tackles this problem by combining qualitative and quantitative insights, giving you full clarity into how your developers are doing.",
+      "zh": "(00:01:39):\n本期节目由 DX 赞助播出，这是一个衡量并提升开发者生产力的平台。DX 由 DORA、SPACE、DevEx 等框架背后的研究者设计打造。如果你尝试过衡量开发者生产力，就会知道市面上有大量基础指标，也有大量做错的方式，而要获得对生产力的完整视图依然非常困难。DX 通过结合定性与定量洞察来解决这个问题，让你清楚地看到开发者的真实状态。"
+    },
+    {
+      "en": "(00:02:07):\nDX is used by both startups and Fortune 500 companies, including companies like Twilio, Amplitude, eBay, Brex, Toast, Pfizer, and Proctor and Gamble. To learn more about DX and get a demo of their product, visit their website at getdx.com/lenny. That's getdx.com/lenny.",
+      "zh": "(00:02:07):\nDX 的用户既有初创公司，也有财富 500 强企业，包括 Twilio、Amplitude、eBay、Brex、Toast、Pfizer 和宝洁（Procter & Gamble）。想了解更多关于 DX 的信息并获取产品演示，请访问他们的网站 getdx.com/lenny。也就是 getdx.com/lenny。"
+    },
+    {
+      "en": "(00:02:28):\nToday's episode is brought to you by OneSchema, the embeddable CSV importer for SaaS. Customers always seem to want to give you their data in the messiest possible CSV file. And building a spreadsheet importer becomes a never ending sync for your engineering and support resources. You keep adding features to your spreadsheet importer, but customers keep running into issues. Six months later, you're fixing it. Another date conversion edge-case bug. Most tools aren't built for handling messy data, but OneSchema is. Companies like Scale AI and Pave are using OneSchema to make it fast and easy to launch delightful spreadsheet import experiences.",
+      "zh": "(00:02:28):\n本期节目还由 OneSchema 赞助播出，这是一款面向 SaaS 的可嵌入式 CSV 导入工具。客户似乎总是想用最乱的 CSV 文件把数据交给你。而自建一个表格导入功能，会变成吞噬工程和支持资源的无底洞：你不断给导入器加功能，客户却不断遇到问题；六个月后，你还在修又一个日期转换的边界情况 bug。大多数工具并不是为处理脏数据而生的，但 OneSchema 是。Scale AI 和 Pave 等公司正在用 OneSchema，快速、轻松地推出体验出色的表格导入功能。"
+    },
+    {
+      "en": "(00:03:02):\nFrom embeddable CSV import to importing CSVs from an SFTP folder on a recurring basis. Spreadsheet import is such an awful experience in so many products. Customers get frustrated by useless messages like error online 53 and never end up getting started with your product. OneSchema intelligently corrects messy data so that your customers don't have to spend hours in Excel just to get started with your product. For listeners of this podcast, OneSchema is offering a $1,000 discount. Learn more at oneschema.co/lenny.",
+      "zh": "(00:03:02):\n从可嵌入的 CSV 导入，到定期从 SFTP 文件夹批量导入 CSV，都能覆盖。表格导入在很多产品里都是极其糟糕的体验：客户被\"第 53 行出错\"这类毫无用处的提示搞得一头雾水，最终根本没能开始使用你的产品。OneSchema 能智能修正脏数据，让你的客户不必为了上手你的产品而在 Excel 里耗上几个小时。本播客的听众可享受 1,000 美元优惠，详情请访问 oneschema.co/lenny。"
+    },
+    {
+      "en": "(00:03:36):\nWill, thank you so much for being here and welcome to the podcast.",
+      "zh": "(00:03:36):\nWill，非常感谢你来做客，欢迎来到这档播客。"
+    },
+    {
+      "en": "Will Larson (00:03:40):\nThank you so much. Super, super excited to be here.",
+      "zh": "Will Larson (00:03:40):\n太感谢了。我非常非常兴奋能来这儿。"
+    },
+    {
+      "en": "Lenny (00:03:42):\nSo many people have suggested that I bring you on this podcast. You have a lot of fans out there and I am excited to be digging into engineering topics, which we don't do enough of on this podcast. So thank you for making time for this.",
+      "zh": "Lenny (00:03:42):\n有太多人建议我请你上这档播客了。你在外面有一大批粉丝，而我也很期待深入聊聊工程话题——这类内容我们聊得还不够多。谢谢你抽出时间。"
+    },
+    {
+      "en": "Will Larson (00:03:54):\nNo, thanks. I hope to be a good early engineering guest before you pivot entirely to engineering at some point in the future.",
+      "zh": "Will Larson (00:03:54):\n不客气。希望在你未来某天彻底转向工程内容之前，我能算是一个不错的早期工程类嘉宾。"
+    },
+    {
+      "en": "Lenny (00:04:04):\nWow, I love that. How cool would that be? I was an engineer actually when I started my career. How interesting would that be if we come full circle? Anyway, I thought it'd be fun to start with just what is changing in engineering? It feels like there's been a lot that has changed over the past few years, especially from kind of the ZIRP zero interest rate era to today's market, which is very different. What have you seen most change from an engineer's perspective and then just also what are you telling eng leaders about how to handle all this change?",
+      "zh": "Lenny (00:04:04):\n哇，我很喜欢这个说法。那该多酷啊？其实我职业生涯起步时就是工程师。要是真绕了一圈回到原点，那得多有意思？总之，我想开场先聊一个话题：工程领域正在发生什么变化？感觉过去几年变化很大，尤其是从 ZIRP（零利率政策）时代走到今天这个截然不同的市场。从工程师的视角看，你觉得变化最大的是什么？另外，你会怎么建议工程管理者应对这些变化？"
+    },
+    {
+      "en": "Will Larson (00:04:32):\nI think it's a pretty strange time in the market. So I think that I started working and right before the 2008 kind of crash. And so the first two years there were not so good. When I joined Yahoo, there was a layoff basically every four months. There was a layoff of some sort. It's pretty chaotic. But then we got into the last decade and it was just smooth. So numbers went up, revenue went up, headcount went up and people started learning how to build really large teams.",
+      "zh": "Will Larson (00:04:32):\n我觉得现在的市场挺奇怪的。我是在 2008 年那场崩盘前不久开始工作的，所以头两年过得并不好。我加入 Yahoo 的时候，基本上每四个月就有一轮裁员，总有某种形式的裁员发生，相当混乱。但进入过去这十年之后，一切都很平顺：数字往上走，营收往上走，人数往上走，人们开始学习如何搭建规模非常大的团队。"
+    },
+    {
+      "en": "(00:05:02):\nPeople started learning how to hire a lot. When I was at Uber, some days I would do six interviews back to back. I would just be in a conference room and at some point you can't even remember who you're talking to because you talk to so many people, one after another after another. You just have some scrambled notes you're trying to decode afterwards.",
+      "zh": "(00:05:02):\n人们开始学习如何大规模招人。我在 Uber 的时候，有些日子要连着做六场面试，就一直待在会议室里。面到某个程度，你甚至记不清自己在跟谁说话，因为一个接一个、一个接一个，见的人太多了。事后你只能对着一堆潦草的笔记，努力辨认自己当时写了什么。"
+    },
+    {
+      "en": "(00:05:20):\nPretty different now. A lot of engineering managers are spending half their time or more hiring 18 months ago and now they're doing two interviews a month or less. Maybe zero interviews a month. So there's a real shift in just the amount of time people are putting into hiring. Instead, all these different competencies that have become more critical or a really great engineering director might've just been spending their time hiring really well and that could be a top performer and now that person can't actually demonstrate what they're great at.",
+      "zh": "(00:05:20):\n现在就很不一样了。很多工程经理在 18 个月前会把一半甚至更多的时间花在招聘上，而现在一个月只面两个人，甚至更少，可能一个月一场面试都没有。所以人们投入招聘的时间发生了实实在在的转变。取而代之的是，其他各种能力变得更关键了。一位非常优秀的工程总监，过去可能只要把招聘做好就能成为顶尖绩效者；而现在，这个人反而没法展现自己真正擅长的东西了。"
+    },
+    {
+      "en": "(00:05:51):\nSo that person might be perceived as a low performer if they're not also figuring out how to lead the team, getting deeper into the details and also sometimes getting into the figuring out what is the right allocation, what is the right sizing of the engineering teams, this is stuff that we weren't talking about much or maybe if you really pissed off the CEO, maybe an infrastructure you just grew a little bit slower next year, but different ballgame at this point where teams are actually disappearing, teams are getting cut down, teams are getting consolidated. And that's just something that we've avoided for that ZIRP era that now we become a core part of a lot of the job.",
+      "zh": "(00:05:51):\n于是，如果这个人不同时摸索出如何带领团队、如何更深入地钻进细节，有时还得搞清楚怎样才是合理的人员配置、工程团队应该多大规模，那他可能就会被视为低绩效者。这些事情我们以前很少讨论——或者说，就算你真把 CEO 惹毛了，最坏的结果可能也只是基础设施团队明年增长慢一点。但现在是完全不同的局面：团队真的会消失，会被裁减，会被合并。这正是我们在 ZIRP 时代一直回避的事情，如今却成了很多人工作中的核心部分。"
+    },
+    {
+      "en": "Lenny (00:06:27):\nIt feels like also engineers... They used to have a lot of leverage over companies, inside companies. I imagine that's also changing in a big way.",
+      "zh": "Lenny (00:06:27):\n感觉工程师也是……他们过去在公司内部有很大的话语权。我猜这一点也在发生很大的变化。"
+    },
+    {
+      "en": "Will Larson (00:06:37):\nI think that's true. I think this actually has been bad for engineers in some way. One of my hobby horses is that I think that we often treat engineers a little bit like children instead of giving them the responsibilities and ability to actually thrive as adults. And so like, \"Oh, the engineers won't want to do that work.\"",
+      "zh": "Will Larson (00:06:37):\n我觉得是这样。而且我认为这在某种程度上对工程师反而是坏事。我有一个反复念叨的观点：我们常常把工程师当小孩看待，而不是给他们责任和空间，让他们像成年人一样真正成长。于是就有了那种说法：\"哦，工程师不会愿意做那种工作的。\""
+    },
+    {
+      "en": "(00:06:53):\nWell, that's actually not good for the engineers to be sheltered from what is important. Actually one of the, I think ,highlights is that I think we're coming back this moment where we can actually treat engineers like our peers and put them into really senior leadership roles and not have this baseline assumption of like, \"Oh, we have to coddle them or hide them from the real problems.\" And this is how they're going to get the opportunity to grow as well. That's a highlight for me and the shift recently.",
+      "zh": "(00:06:53):\n可实际上，把工程师和真正重要的事情隔离开，对他们并没有好处。我认为眼下的一个亮点恰恰是：我们正在回到这样一个时刻——可以真正把工程师当作同侪，把他们放到非常资深的高管岗位上，而不再默认\"哦，我们得哄着他们，或者别让他们接触真正的问题\"。这也正是他们获得成长机会的方式。对我来说，这是最近这波变化中的一个亮点。"
+    },
+    {
+      "en": "Lenny (00:07:18):\nI have definitely worked with that and experienced that where you don't want to piss off engineers. And so are you saying that because that's changing, leaders maybe don't have to worry as much about upsetting engineers plus you just generally think we shouldn't treat engineers that way?",
+      "zh": "Lenny (00:07:18):\n我确实共事过、也经历过这种情况：你不想把工程师惹毛。所以你的意思是，既然这一点正在改变，领导者也许就不必那么担心惹工程师不高兴了？再加上你本来就觉得，我们压根不该那样对待工程师？"
+    },
+    {
+      "en": "Will Larson (00:07:33):\nYeah, I think a little bit of both, but I think there's been, in this previous era, where hiring and retention were one of the biggest ways you evaluated middle management. Losing team members was huge, huge issue. And so you started to coddle a little bit, which is actually bad, again, bad for the engineers, bad for the teams, bad for everyone, bad for efficiency of the organization. But now something that I love is we get to give engineers real hard problems and we get to actually hold them accountable. And that means we can put them in senior roles.",
+      "zh": "Will Larson (00:07:33):\n对，我觉得两方面都有。但在过去那个时代，招聘和留人是评估中层管理者最重要的指标之一。团队成员流失是天大的问题。于是你就开始有点惯着他们了，而这其实是坏事——同样地，对工程师不好，对团队不好，对所有人都不好，对组织的效率也不好。但现在有件事我特别喜欢：我们可以把真正棘手的问题交给工程师，也可以真正让他们为此负责。这意味着我们可以把他们放到高级岗位上。"
+    },
+    {
+      "en": "(00:08:07):\nOne of the things that I've been pushing on, I wrote my last book, Staff Engineer about what is the career path for senior engineers. One of the challenges is if we aren't comfortable holding engineers accountable because we just want to retain all the engineers, then we can't put them in senior roles. And so I think we're actually seeing a bit of a shift where we can actually hold them accountable, which means we can put them in senior roles, which means the engineers can actually get what they've been trying to get the entire time, but we haven't been able to because we've been coddling them a little bit too much.",
+      "zh": "(00:08:07):\n这是我一直在推动的事情之一。我的上一本书《Staff Engineer》讲的就是资深工程师的职业路径是什么。其中一个难题是：如果我们因为想把所有工程师都留下来，而不愿意让工程师承担责任，那我们就没法把他们放到高级岗位上。所以我觉得现在确实出现了一点转变——我们可以真正让他们担起责任，这意味着我们可以把他们放到高级岗位上，也意味着工程师终于能拿到他们一直想要的东西；而在此之前我们做不到，因为我们把他们惯得有点过头了。"
+    },
+    {
+      "en": "Lenny (00:08:33):\nOkay. So there's a few directions I want to go and I'm just going to poke around and see where we go. The first is you're a big advocate of systems thinking. We were chatting about this before. I think a lot of people have heard this term systems thinking and there's books about it. It's sounds great. I want to be a systems thinker. What does that actually mean? How do you find you apply it in your work? How do people get better at this way of thinking?",
+      "zh": "Lenny (00:08:33):\n好。我有几个方向想聊，就先随便探探路，看会聊到哪儿。第一个是，你非常推崇系统思维（systems thinking）。我们刚才也聊到这个。我想很多人都听过\"系统思维\"这个词，也有专门讲它的书。听起来很棒——我也想成为一个系统思考者。但它到底是什么意思？你在工作中是怎么用它的？人们又该如何提升这种思维方式？"
+    },
+    {
+      "en": "Will Larson (00:08:57):\nA lot of the least successful but smartest people I've worked with were really strong systems thinking advocates. And so I do want to say every kind of framework has a lot of downsides. There's no framework that people can apply consistently, universally, and get good results. And so briefly on this one, what I see is often people will find a spot where their system and reality are in conflict and they'll be like, \"Reality is wrong.\" And so what's a concrete example?",
+      "zh": "Will Larson (00:08:57):\n我共事过的人里，有不少最聪明却最不成功的，恰恰都是系统思维的坚定拥护者。所以我确实想说，任何一种框架都有很多弊端。没有哪个框架能让人 consistently、放之四海而皆准地套用，还能得到好结果。就这个框架简单说一句：我经常看到的情况是，人们发现自己脑子里的系统和现实相冲突，然后就说：\"是现实错了。\"那具体是什么例子呢？"
+    },
+    {
+      "en": "(00:09:28):\nAt Stripe, we worked on incident management. And so Stripe pretty important company where our API is available. If the API is down, you lose money and if you lose a lot of money, you leave Stripe because you're pretty upset about that. The number one thing businesses need to do is to collect money successfully for the service that they're selling, right? Stripe is super important.",
+      "zh": "(00:09:28):\n在 Stripe，我们做过事故管理（incident management）。Stripe 是一家相当重要的公司，关键在于我们的 API 是否可用。API 一挂，客户就会亏钱；亏得多了，他们就会离开 Stripe，因为这事儿实在让人恼火。企业最需要做到的第一件事，就是为自己卖的服务顺利收到钱，对吧？所以 Stripe 极其重要。"
+    },
+    {
+      "en": "(00:09:49):\nAnd so we did a lot of analysis on incidents trying to understand why things weren't working, what we could do better, but we got so caught up in the analysis that we lost track of whether we're actually improving things. And it took us a while to figure that out because we were so stuck in the systems thinking model and it's not like, \"Oh, the team was wrong.\" It's like, \"I was wrong.\" I was caught up in that model myself, to realize like, \"Hey, we weren't actually prioritizing improvements, we were just prioritizing measurement.\" And you can't keep measuring. There's measure twice, cut once. Sure, but you don't measure infinite times and never get to cut.",
+      "zh": "(00:09:49):\n于是我们对事故做了大量分析，想搞清楚为什么出问题、哪里能做得更好。但我们太沉迷于分析，以至于忘了去看事情到底有没有真的变好。我们花了好一阵才意识到这一点，因为我们太陷在系统思维这套模型里了。而且这不是\"团队错了\"，而是\"我错了\"。我自己就陷在那个模型里，后来才反应过来：\"等等，我们其实并没有优先做改进，我们只是在优先做度量。\"你不能没完没了地量下去。有句老话叫\"量两次，剪一次\"，没错，但你不能量无穷多次，永远不下剪刀。"
+    },
+    {
+      "en": "(00:10:25):\nAnd you do have to cut at some point to actually make impact. But we just got caught a little bit there. I think a lot of people who get too far in systems thinking make the same mistake where they think reality is wrong and reality is never wrong. Reality is always right. Your model is always wrong if it's in conflict with reality. But that conflict, that gap is really interesting and that's where you can learn.",
+      "zh": "(00:10:25):\n你总得在某个时刻下剪刀，才能真正产生影响。但我们当时就有点卡在那儿了。我觉得很多在系统思维里陷得太深的人都会犯同样的错：他们认为是现实错了。可现实永远不会错，现实永远是对的。如果你的模型和现实冲突，那错的永远是模型。但那种冲突、那道落差非常有意思，也正是你能学到东西的地方。"
+    },
+    {
+      "en": "(00:10:49):\nAnd so I had this model. It's really clean. It represents your hiring pipeline that moving through different steps. It represents your incidents and how you remediate incidents. It can model almost anything pretty quickly when you get good at it. And then understanding how reality is in conflict with that, you start to understand where your mental model is wrong and then you can go educate yourself and improve the model and just keep doing that.",
+      "zh": "(00:10:49):\n所以我手上有这么一套模型，它非常干净。它能表示你的招聘漏斗，候选人一步步往下走；也能表示你的事故，以及你如何修复事故。等你熟练了，几乎任何东西都能很快建模出来。然后再去理解现实在哪儿跟它冲突，你就开始明白自己的心智模型哪里错了，接着你可以去学习、去改进模型，就这么不断循环。"
+    },
+    {
+      "en": "(00:11:12):\nAt some point the model is close enough and you can stop doing that and go actually do the work. So that the biggest thing I tell people is this is a great way to learn, but you also have to do things. You can't just learn. That's not our entire job.",
+      "zh": "(00:11:12):\n到了某个程度，模型已经足够接近现实，你就可以停下来，去真正干活了。所以我告诉大家最重要的一点是：这是很好的学习方式，但你也得做事。不能只是学，那不是我们工作的全部。"
+    },
+    {
+      "en": "Lenny (00:11:25):\nTo make it a little more concrete, how would you best describe this idea of systems thinking? What's a good way to just like, \"Okay. I get what you're talking about?\"",
+      "zh": "Lenny (00:11:25):\n说得再具体一点，你会怎么描述\"系统思维\"这个概念？怎样才能让人一下就\"哦，我明白你在说什么了\"？"
+    },
+    {
+      "en": "Will Larson (00:11:32):\nThis is probably a better place to start versus a rambling anecdote about using it.",
+      "zh": "Will Larson (00:11:32):\n从这儿开始讲，大概比扯一段我用它的散漫轶事更合适。"
+    },
+    {
+      "en": "Lenny (00:11:38):\nWe can go backwards. It'll be great.",
+      "zh": "Lenny (00:11:38):\n我们可以倒回去讲，没问题。"
+    },
+    {
+      "en": "Will Larson (00:11:41):\nSystems thinking is basically you try to think about stocks and flows. So stocks are things that accumulate and flows are kind of the movement from a stock to another thing. So what's a simple example of a stock? A stock could be the number of fish in a lake. A stock could be the number of people fishing in a lake. And so a flow between those two could be the number of fish in a lake will decrease at some rate based on the number of people fishing in that lake.",
+      "zh": "Will Larson (00:11:41):\n系统思维基本上就是试着用\"存量\"（stocks）和\"流量\"（flows）来思考。存量是会累积的东西，流量则是从一个存量流向别处的运动。存量的简单例子是什么？可以是湖里的鱼的数量，也可以是在湖里钓鱼的人数。这两者之间的一个流量就是：湖里鱼的数量会以某个速率减少，而这个速率取决于在这个湖里钓鱼的人数。"
+    },
+    {
+      "en": "(00:12:08):\nSo if there's a ton of fishers, the stock of fish will go down faster. There's only a couple of fish, IT will go down slower. But also then there's these flows which kind of dictate that where if we've got much more efficient fishermen, the flow of fish out might go down, but also the fish do reproduce. So then there's another flow going back. So based on the current number of fish and the reproduction rate, the current number of fishers and their fishing rate, you start to see how these can evolve over time. And a lot of this.",
+      "zh": "(00:12:08):\n所以如果钓鱼的人特别多，鱼的存量就下降得更快；如果只有寥寥几个人在钓，就下降得更慢。但还有一些流量在起作用：如果渔民的效率高得多，鱼流出的速率可能就会变化；同时鱼也会繁殖，于是又有另一个反向的流量补回来。这样，根据当前鱼的数量和繁殖率、当前渔民的数量和他们的捕鱼速率，你就能看出这些量随时间如何演变。这里面有很多东西。"
+    },
+    {
+      "en": "(00:12:38):\nSo first always recommend Thinking In Systems by Donella Meadows. Really phenomenal book. And a lot of her work is also kind of referencing the work in Silent Spring by Rachel Carson, which talks about how small amount of carcinogens or something low in the ecosystem or the food chain rather as they get consumed by predators further and further up get concentrated. And that's a kind of a classic systems thinking problem to think about where you wouldn't think a small amount of carcinogens and a small fish actually matter. But as they go up the food chain, they start to concentrate it and an unexpected change can happen.",
+      "zh": "(00:12:38):\n所以我首先总是推荐 Donella Meadows 的《Thinking in Systems》（中译《系统之美》），非常出色的一本书。她的很多工作也在某种程度上呼应了 Rachel Carson 在《寂静的春天》（Silent Spring）里的研究：书中讲到，生态系统里、或者更准确说是食物链底端那些微量的致癌物之类的东西，会随着被越来越上层的捕食者吃掉而不断富集。这就是一个经典的系统思维问题——你本来会觉得，小鱼身上那么一点致癌物根本无关紧要；但随着它们沿食物链往上走，浓度不断累积，就可能发生意料之外的变化。"
+    },
+    {
+      "en": "Lenny (00:13:14):\nSo then going back to your example of the hiring pipeline, let's come back to that to help connect this definition, which I've never heard, which is awesome, very clear to how you actually implemented say in hiring.",
+      "zh": "Lenny (00:13:14):\n那我们回到你刚才招聘漏斗的例子吧。这个定义我以前从没听过，特别清楚，太棒了。我们用它来把这个定义和你实际在招聘中的做法连起来。"
+    },
+    {
+      "en": "Will Larson (00:13:23):\nThe first thing to do is to get a model out there of any sort. And so you think about your stocks. And so in a hiring pipeline you might have potential candidates and this could be basically infinite, and then you have a couple of inflows. So you could have sourced, you could have outreach, you could have referrals, and then you have the candidates and those... How many people get sourced. There's probably a function of number of sources you have dedicated to a role. So you'd have another stock of how many sources you have and then that would impact the rate going from potential candidates to actual candidates you've sourced.",
+      "zh": "Will Larson (00:13:23):\n第一步是先搭出任何一个模型来。你先想你的存量。在招聘漏斗里，你可能有\"潜在候选人\"，这个量基本上是无限的；然后你有几条流入渠道：主动搜寻（sourced）、主动触达（outreach）、内推（referrals）。接着你有了候选人，而这些……有多少人能被搜出来，大概取决于你为某个岗位投入了多少 sourcing 人员。所以你又有一个存量：你有多少名 sourcing 人员，而它会影响从\"潜在候选人\"变成\"你实际搜到的候选人\"的速率。"
+    },
+    {
+      "en": "(00:13:59):\nAnd then from candidates that you have in that box, you'd have a conversion rate for people who pass the first recruiter screen and that would move into step two of your process. And then from step two you have maybe a hiring manager screen and that would be another conversion rate. So you can see over time how the candidates of the infinite potential candidates like wandering around LinkedIn, posting about their deep thoughts, convert into actual people, your first, your second, your third.",
+      "zh": "(00:13:59):\n然后，对于进入这个池子的候选人，会有一个通过第一轮 recruiter 初筛的转化率，通过的人进入流程的第二步。第二步可能是 hiring manager 面试，那又是一个转化率。这样你就能看到，随着时间推移，那些无限多的潜在候选人——比如在 LinkedIn 上四处晃悠、发些深刻感悟的人——是怎么一步步转化成真实的人选，进入你的第一关、第二关、第三关。"
+    },
+    {
+      "en": "(00:14:26):\nBut then as you get deeper into it, you start to actually see interesting things. And so for a lot of candidate or a lot of pipelines, the biggest issue is hiring managers don't want to extend any offers because the hiring managers can't get to confidence on any candidate. And you'll see in this pipeline, you'll see a ton of candidates getting to offer stage, but almost none of them converting from a potential offer to actually offer. And then you can say, \"Hey, here's the problem. You need to go work with the recruiter and the hiring managers on getting conviction about who they should hire.",
+      "zh": "(00:14:26):\n但当你往深处看，就会开始发现有意思的东西。对很多候选人、或者说很多招聘漏斗来说，最大的问题是 hiring manager 不愿意发 offer，因为他们对任何一个候选人都建立不起信心。在这条漏斗里你会看到：大量候选人走到了 offer 阶段，但几乎没有一个能从\"可能发 offer\"真正转化成\"发出 offer\"。这时你就可以说：\"问题在这儿。你得去跟 recruiter 和 hiring manager 一起下功夫，让他们对该招谁形成明确的判断。\""
+    },
+    {
+      "en": "(00:14:56):\nClassic problem with early managers, right? Here's a second problem. Manager wants to extend a ton of offers. They do extend them and none of them actually accept. And so that focuses you on the second problem. But there's a third potential world where actually you're just not getting enough candidates in. You're actually doing a great job of making decisions, great job of closing candidates. There's just not enough candidates coming in. And so by looking at this and you can build this model, then you can go to your applicant tracking system, a greenhouse or whatever and pull the historicals and you can just see how the historicals work versus how you'd expect it to work.",
+      "zh": "(00:14:56)：\n这是新手经理的经典问题，对吧？再看第二个问题：经理想发一大堆 offer，也确实发了，结果没一个人接受。这就把你的注意力引到了第二个问题上。但还有第三种可能的情况：其实你只是候选人进得太少。你做决策做得很好，说服候选人入职也做得很好，就是进来的候选人不够多。所以，通过这样看问题、把模型搭出来，你就可以去 applicant tracking system（招聘管理系统），比如 Greenhouse 之类的，把历史数据拉出来，看看实际的历史表现和你预期的运转方式差在哪里。"
+    },
+    {
+      "en": "(00:15:32):\nYou can see the drop-offs and this helps you figure out where should you go try to fix things first. I think we've all worked in companies where you roll out big changes with no data behind them because like, \"Oh, it feels like we're not hard enough in how we evaluate candidates or something.\" You go change a bunch of stuff. But often the real problem might be that the hiring managers making offer extensions to people who never passed the loop anyway. It's just the managers are issuing too many offers because they're panicking. And man, less true now, but a decade... Or not a decade, two years ago, hiring managers panicking to get offers out, that was a real thing that happened a lot. And this just helps you take a complex kind of abstract problem and turn it into something you can actually work in a systematic way.",
+      "zh": "(00:15:32)：\n你能看到各环节的流失，这能帮你判断该先去修哪里。我想我们都在这样的公司待过：推出一堆大改动，背后却没有任何数据支撑，理由无非是\"感觉我们评估候选人的标准还不够严\"之类的。于是你去改了一大堆东西。但真正的问题往往是，招聘经理在给那些根本没通过面试流程的人发 offer。就是经理们慌了，offer 发得太多。唉，现在这种情况少了，但十年前……不对，不是十年前，是两年前，招聘经理急着把 offer 发出去，这种事当时真的很常见。而这套方法就是帮你把一个复杂、抽象的问题，变成你可以系统性地去处理的东西。"
+    },
+    {
+      "en": "Lenny (00:16:17):\nI feel like product managers will either naturally do it things this way already because a lot of them think in funnels. And it's interesting to hear this version of it of this idea of just following the stock through the flow of the different steps. Awesome. Another thing that I know that you are very passionate about and spend a lot of time thinking about is engineering strategy. I think you have this kind of feeling like engineers don't think enough about the end strategy. Every other function has a strategy and engineers often don't. Talk about what you find there and what your advice is around that.",
+      "zh": "Lenny (00:16:17)：\n我觉得产品经理可能天生就会这么做，因为他们很多人本来就用漏斗思维。听你把这个思路讲成\"追踪存量在各个步骤之间的流转\"，挺有意思的。太棒了。另一件我知道你特别有热情、也花了很多时间思考的事，是工程战略。我感觉你有这么一种体会：工程师对工程战略想得不够多。其他每个职能都有战略，工程师却常常没有。聊聊你在这方面的观察，以及你的建议。"
+    },
+    {
+      "en": "Will Larson (00:16:52):\nFirst, I start to question whether any function has a strategy at most companies. My general experience is that there's very rarely a written strategy for any company. Sometimes it's a value statement. It's like we build the highest quality products and you're like, \"Good. Okay. What do I do with that?\" You're like, \"Build a high quality product.\" You're like, \"Okay. I don't don't know what that means.\"",
+      "zh": "Will Larson (00:16:52)：\n首先，我会先质疑：在大多数公司，是不是真有哪个职能有战略。我的普遍经验是，很少有公司会为任何一件事写下成文的战略。有时候它是一句价值观宣言，比如\"我们做最高质量的产品\"，你会想：\"行，好吧。那我拿它干什么？\"你说：\"那就做个高质量产品。\"然后你想：\"好吧，可我不知道那是什么意思。\""
+    },
+    {
+      "en": "(00:17:15):\nEngineering often has this problem where I think people will make comments in their culture amp or their quarterly surveys or whatever. It's like, \"Hey, the strategy is not clear or where's the engineering strategy?\" And the biggest thing I tell people when they complain and then engineers complain about the product strategy. The PMs don't have any strategy or the business has no strategy. And the reality is product eng and business always have a strategy. It's just often not written down.",
+      "zh": "(00:17:15)：\n工程团队常有这个问题：大家会在 Culture Amp 或者季度调研之类的地方留言，说\"战略不清晰\"或者\"工程战略在哪儿？\"。而当人们抱怨的时候——工程师也会抱怨产品战略，说 PM 根本没有战略，或者业务没有战略——我最想告诉他们的一点是：现实是，产品、工程和业务永远都有战略，只是常常没写下来。"
+    },
+    {
+      "en": "(00:17:45):\nAnd so the first thing I want to do is I push people not to get caught up on the fact that there's no template out there, which is product strategy that someone has forked and filled in. It doesn't mean you don't have a strategy. You do have a strategy. It's maybe a little bit hard to articulate and maybe it's applied inconsistently across different layers of the product reporting chain because it's not written down. But it's never true that there's no product strategy. There's always a product strategy. Sometimes it's bad, but there's always one. And true for engineering as well. There's always an engineering strategy. Just sometimes it's bad.",
+      "zh": "(00:17:45)：\n所以我首先要做的，是劝大家别纠结于\"外面没有一个现成的模板，没有一份别人已经 fork 下来填好的产品战略\"这件事。没有模板不代表你没有战略。你是有战略的。它可能有点难以表述清楚，也可能因为没写下来，在产品汇报线的不同层级上执行得不一致。但\"不存在产品战略\"这种情况从来不会成立。产品战略永远存在，有时它很糟糕，但它一定存在。工程也一样，工程战略永远存在，只是有时很糟糕。"
+    },
+    {
+      "en": "(00:18:21):\nThe first rule of strategy is that if you write it down, then you can improve it. If it's not written down, it's hard to say if this PM is just not a good PM or if they're trying to apply the strategy that they've misunderstood or if they actually are correctly applying the strategy from the head of product that's just not appropriate to the problems they're working on, how do you debug any of that?",
+      "zh": "(00:18:21)：\n战略的第一条规则是：只要你把它写下来，你就能改进它。如果没写下来，你就很难判断：是这个 PM 本身能力不行，还是他在努力执行一套自己理解错了的战略，还是他其实正确地执行了产品负责人定的战略、只不过那套战略并不适合他手上的问题？这些你怎么排查？"
+    },
+    {
+      "en": "(00:18:43):\nIf you have a written document, even if it's not a super compelling strategy, at least you can start debugging. It's like, \"Hey, the head of product should improve the clarity of this document. Hey, this DM actually isn't applying it correctly. Hey, the strategy actually isn't appropriate for this one business unit where it makes sense for the others.\"",
+      "zh": "(00:18:43)：\n如果有一份成文的文档，哪怕战略本身不那么有说服力，至少你可以开始排查了。比如：\"产品负责人应该把这份文档写得更清楚\"；\"这个 PM 其实没有正确地执行它\"；\"这套战略对其他业务单元都合适，唯独对这一个不合适\"。"
+    },
+    {
+      "en": "(00:19:02):\nSo that's the first thing I think about. But the second big theme on strategy I think about is that often good strategy is so boring. It's hard to talk about. For example, on the engineering side of thing, a common strategy that's really good but very boring is we only use the tools we have today. So a lot of times you'll get engineers that want to introduce new programming languages, new databases, new cloud providers. And a really good strategy for almost all companies is like we just use the standard kit we already have today.",
+      "zh": "(00:19:02)：\n这是我首先会想到的。关于战略，我想的第二大主题是：好的战略往往无聊到难以拿出来讲。比如在工程这边，一个非常有效但极其无聊的常见战略是：我们只用今天已有的工具。很多时候你会碰到工程师想引入新的编程语言、新的数据库、新的云服务商。而对几乎所有公司来说，一个非常好的战略就是：我们就用今天已经在用的那套标准工具集。"
+    },
+    {
+      "en": "(00:19:39):\nAnd at Carta, when I joined one of the engineers, Eric Vogel wrote the standard kit and that is our strategy of the tools we use. And you know what? Some people are really frustrated by that and I feel for them. It feels like they're losing control, but the power of these boring strategies is that it focuses people's energy on the problems that we value as a company. And so it is painful coming into alignment if you're kind of slightly misaligned over time, but boring strategies that tell you what actually matters and aligns you with what the company actually caress about are really good for you even if they're a little bit annoying at a time. And I can expand on this idea a lot, but I won't ramble indefinitely on it.",
+      "zh": "(00:19:39)：\n在 Carta，我加入的时候，有位工程师 Eric Vogel 写了这份\"标准工具集\"，那就是我们关于所用工具的战略。你猜怎么着？有些人对此非常不满，我也理解他们，感觉像是失去了掌控权。但这类无聊战略的力量在于，它把大家的精力聚焦到公司真正看重的问题上。所以，如果你原本的方向稍有偏差，被拉回一致的过程确实会痛苦；但这些告诉你什么才真正重要、让你和公司真正在意的东西对齐的无聊战略，对你其实是好事，哪怕当下有点烦人。这个话题我还能展开很多，但我就不没完没了地扯下去了。"
+    },
+    {
+      "en": "Lenny (00:20:21):\nWell, maybe what might be helpful is what are some other examples of engineering strategies that you've seen just to give people even more just like, \"Oh yeah, maybe this should be part of our strategy.\"",
+      "zh": "Lenny (00:20:21)：\n那也许更有帮助的是：你还见过哪些工程战略的例子？让大家更有那种\"哦对，也许这也该成为我们战略的一部分\"的感觉。"
+    },
+    {
+      "en": "Will Larson (00:20:31):\nSo first, what is a definition of strategy? And the best one I've ever seen is from Richard Rumelt. He wrote Good Strategy, Bad Strategy.",
+      "zh": "Will Larson (00:20:31)：\n那先说，战略的定义是什么？我见过最好的定义来自 Richard Rumelt，他写了《好战略，坏战略》（Good Strategy, Bad Strategy）。"
+    },
+    {
+      "en": "Lenny (00:20:40):\nHe's coming on the podcast.",
+      "zh": "Lenny (00:20:40)：\n他要来上这个播客了。"
+    },
+    {
+      "en": "Will Larson (00:20:42):\nAmazing. He also wrote, The Crux I think came out this year sometime, which I also read. I think both great and just a phenomenal thinker who has so much depth. I think one of the challenges of writing about strategy is you're like, I've seen two things and I write the book, but I think the thing that's impressive about Richard Rumelt is he's seen so many different scenarios that he's able to really operate from both the particular but also the general and dataset in a really interesting way. Another book with similar characteristics is How Big Things Get Done by... I forget the authors, but really amazing dataset of how mega projects kind of succeed and fail.",
+      "zh": "Will Larson (00:20:42)：\n太好了。他还写了《The Crux》，我记得是今年某个时候出的，我也读了。两本都很棒，他是个了不起的思想者，思考非常有深度。我觉得写战略这类书的一个难点是：你可能只见过两件事，就把书写出来了。而 Richard Rumelt 让我佩服的地方在于，他见过太多不同的场景，所以他能在具体案例和一般规律、以及数据之间自如切换，方式非常有意思。另一本有类似特质的书是《How Big Things Get Done》，作者我忘了，但那本书里关于大型项目如何成功、如何失败的数据集实在惊人。"
+    },
+    {
+      "en": "(00:21:21):\nBut anyway, Richard Rumelt, definition of strategy is basically three components. There's a diagnosis. What is the current status quo? What are the things that are real today? There are guiding policies which are basically based on the diagnoses, how do you want to address them? And there's actions. And actions are how are we going to implement these guiding policies. He talks a lot about actions because concerned about this idea of inert strategy where you have like, \"We're going to deprecate our old product features we don't use, but no one deprecates any of them.\"",
+      "zh": "(00:21:21)：\n总之，Richard Rumelt 对战略的定义基本上是三个组成部分。第一是诊断：当前的现状是什么？今天真实存在的情况有哪些？第二是指导方针，基本上就是基于诊断，你打算怎么应对这些问题？第三是行动，也就是我们要怎么把这些指导方针落地。他花了很多篇幅讲行动，因为他担心一种\"空转的战略\"：你说\"我们要下线那些没人用的老产品功能\"，结果一个都没下线。"
+    },
+    {
+      "en": "(00:21:52):\nSo he's really concerned about this non implementation kind of useless strategy that doesn't do anything. On engineering, I'm a little bit less worried about that. I think strategy is more interesting on engineering in terms of clarifying how we make future decisions. And so what are a few examples of that? At Uber, we only used our own data centers. We didn't use the cloud. And this has changed since the era I was there, but in the 2014 era, no cloud, and we had a strict no cloud policy. And this was annoying because we had to indent everything ourselves or run copies of everything ourselves.",
+      "zh": "(00:21:52)：\n所以他非常在意这种不落地、什么都不改变、毫无用处的战略。在工程上，我对此的担心要小一些。我觉得战略在工程领域更有意思的地方，是它澄清了我们未来该如何做决策。举几个例子？在 Uber，我们只用自己的数据中心，不用云。我在那儿的时代之后这一点已经变了，但在 2014 年那会儿，就是不上云，我们有严格的\"禁止上云\"政策。这挺烦人的，因为所有东西我们都得自己搭一遍，或者自己跑一套副本。"
+    },
+    {
+      "en": "(00:22:28):\nBut it also meant that we were able to spin up in China in literally three months and some surreal stories from that. We couldn't fit our racks into the data centers, so they had to take the roof off the data center and lift the racks in with the crane.",
+      "zh": "(00:22:28)：\n但这也意味着，我们能在中国 literally 三个月内把服务跑起来，其间还有些魔幻的故事：我们的机柜塞不进数据中心，他们只好把数据中心的屋顶掀开，用起重机把机柜吊进去。"
+    },
+    {
+      "en": "Lenny (00:22:43):\nHoly shit.",
+      "zh": "Lenny (00:22:43)：\n我靠。"
+    },
+    {
+      "en": "Will Larson (00:22:43):\nJust tons of stories and all this had done in three months and truly phenomenal. And Uber wasn't in China for very long, so in some ways you're like, we did all that just a leave? But they left with a nice stake of Didi Kuaidi and not a bad outcome overall. But I think that strategy, we run everything in data centers. We don't use the cloud, meant we were able to move in and out of different geopolitical constraints and companies that relied on cloud presence simply can't. There are fully constrained by where AWS or Google Cloud or Azure have built out. So that's one good example.",
+      "zh": "Will Larson (00:22:43):\n故事多得数不清，而这一切都是在三个月里做完的，真的非常了不起。Uber 在中国待的时间并不长，所以某种程度上你会想：我们干了这么多事，最后就这么撤了？但他们退出时拿到了滴滴快的相当可观的股份，整体来看结果并不差。不过我觉得，那条\"所有东西都跑在自己的数据中心、不用云\"的战略，意味着我们能够在不同的地缘政治限制之间进出，而依赖云的公司根本做不到——它们完全被 AWS、Google Cloud 或 Azure 建了机房的地方框死了。这是一个很好的例子。"
+    },
+    {
+      "en": "(00:23:21):\nAnother good example at Stripe was this idea of we run a Ruby monolith and that's what we did and that's evolved a bit since then. There's more Java and the Stripe of 2023 than there was in the stripe of 2016 or the 2012 or whatnot. But that policy really focused the engineers on building innovative features for our users rather than building different tooling to support different programming languages. And so in both cases, both the Uber policy around running our own data centers and the Stripe policy around Ruby monoliths, a lot of engineers hated these.",
+      "zh": "(00:23:21):\nStripe 也有一个好例子，就是\"我们只跑一个 Ruby 单体应用\"这个想法，当时我们就是这么干的，后来也有了些演变。2023 年的 Stripe 里的 Java，比 2016 年、2012 年那会儿要多。但这条方针真正让工程师把精力集中在为用户打造创新功能上，而不是去造各种工具来支持不同的编程语言。所以这两个案例——Uber 自建数据中心的方针，以及 Stripe 用 Ruby 单体的方针——都有很多工程师讨厌它们。"
+    },
+    {
+      "en": "(00:24:02):\nBut the goal of good strategy is not to appease everyone. The goal of good strategy is to dictate how we invest the limited capacities we have or the limited capabilities we have into the problems we care about. And I think both of them were really effective towards that end.",
+      "zh": "(00:24:02):\n但好战略的目标不是讨好所有人。好战略的目标，是决定如何把我们有限的产能、有限的能力，投到我们真正在意的问题上。我觉得这两条方针在这一点上都非常有效。"
+    },
+    {
+      "en": "Lenny (00:24:17):\nA common theme across all these examples is essentially constraint, deciding we will constrain our options to move faster and focus on the things that really matter.",
+      "zh": "Lenny (00:24:17):\n这些例子有个共同的主题，本质上就是约束：主动限定自己的选项，从而跑得更快，聚焦在真正重要的事情上。"
+    },
+    {
+      "en": "Will Larson (00:24:28):\nIn solving the constraints is to me, I think the most interesting thing that strategy really does, and I think when we talk about bad strategy usually is because the diagnosis is bad and it's usually because people are exerting what they want to be true on constraints where it's like, \"Hey, we can do all of these projects at once.\" And often that's just not true, but it's hard to convince people that when they're the CEO or they are really committed to believing it, but almost all bad strategies basically come down from a willful disbelief of what an accurate diagnosis is, which means then your guiding policies are kind of incoherent to begin with.",
+      "zh": "Will Larson (00:24:28):\n在我看来，把约束想清楚，是战略最有意思的部分。我觉得我们说一个战略糟糕，通常是因为诊断糟糕；而诊断糟糕，往往是因为人们把自己希望成真的东西强加到约束上，比如\"嘿，这些项目我们可以同时全做\"。这常常根本不成立，但当对方是 CEO，或者他就是铁了心要这么相信时，你很难说服他。几乎所有糟糕的战略，归根结底都是刻意不去相信准确的诊断，这就导致你的指导方针从一开始就不自洽。"
+    },
+    {
+      "en": "Lenny (00:25:08):\nAwesome. I'm excited for that episode of Richard where we're going to go real deep into strategy, but maybe just as a lasting topic around there, if someone listening wanted to get better at say end strategy specifically or a strategy in general, is there anything you recommend they do? Is it read these books? Is there anything else?",
+      "zh": "Lenny (00:25:08):\n太棒了。我很期待和 Richard 的那期节目，我们会深入聊战略。不过作为这个话题的收尾，如果有听众想在这方面变得更强，比如具体说是工程战略，或者泛指战略，你有什么建议吗？是读这几本书？还是别的什么？"
+    },
+    {
+      "en": "Will Larson (00:25:26):\nIf people want to get good at strategy, there's a lot of different types of strategy, but here are some things I'd really recommend. First, I think the Richard Rumelt book, I think Good Strategy, Bad Strategy is probably the right starting point. I think The Crux also quite good, but maybe I would read that one second. Great overview of how to think about strategy. Also Thinking in Systems, I mentioned that before related to systems thinking, a big part of strategy is being able to model the reality so we can improve your diagnosis.",
+      "zh": "Will Larson (00:25:26):\n如果想把战略这件事做好——战略有很多种类型——但有几样东西我特别推荐。首先，我觉得 Richard Rumelt 的书，《Good Strategy, Bad Strategy》（《好战略，坏战略》）大概是最合适的起点。《The Crux》也相当好，但我可能会把它放在第二本读。它对如何思考战略做了很棒的概览。还有《Thinking in Systems》（《系统之美》），我之前谈系统思维时提到过它——战略很大一部分是要能对现实建模，这样才能改进你的诊断。"
+    },
+    {
+      "en": "(00:25:56):\nSo I think that one is really quite good as well. If you get into the engineering side of things, there's a lot of interesting books here. There's Technology Strategy Patterns by Evan Hewitt. There's The Value Flywheel effect by Anderson, McCann and O'Reilly. The Phoenix Project by Kim, Behr, Spafford, which is a modern rewrite of The Goal by Goldratt. But I think there's still the missing canonical book is kind of missing on this one. So I took a stab at strategy and my upcoming book, which is coming out the Engineering Executives Primer coming out early next year.",
+      "zh": "(00:25:56):\n所以我觉得这本也非常好。如果往工程这一侧走，这里有不少有意思的书。有 Eben Hewitt 的《Technology Strategy Patterns》，有 Anderson、McCann 和 O'Reilly 的《The Value Flywheel Effect》，还有 Kim、Behr、Spafford 的《The Phoenix Project》（《凤凰项目》），它是 Goldratt《The Goal》（《目标》）的现代改写版。但我觉得这方面还缺一本公认的经典之作。所以我在我即将出版的新书里试着写了战略这块，就是《The Engineering Executive's Primer》，明年年初出。"
+    },
+    {
+      "en": "(00:26:33):\nAlso, took a stab at it. In staff engineer my previous book, but I still think there's a missing book here. So I am dreaming of writing an engineering strategy book for my next project, although we'll see if that actually comes together.",
+      "zh": "(00:26:33):\n我在上一本书《Staff Engineer》里也试过写这个，但我仍然觉得这里缺一本书。所以我一直梦想着下一个项目写一本工程战略的书，不过能不能真做成，还得看。"
+    },
+    {
+      "en": "Lenny (00:26:48):\nWell, let's actually follow that thread of writing something I was definitely hoping to chat about. You write a lot. You've written two, three, four-ish. You're writing a new book. How many books you've published? Two books and there's a third one coming up.",
+      "zh": "Lenny (00:26:48):\n那我们就顺着写作这条线聊吧，这本来就是我特别想聊的。你写得非常多。你已经写了两本、三本、四本左右？你正在写新书。你到底出了几本书？两本，第三本快出来了？"
+    },
+    {
+      "en": "Will Larson (00:27:00):\nSo I have two books. First one with Stripe Press, the second one, self-published and the third one with the Riley coming out in two months effectively.",
+      "zh": "Will Larson (00:27:00):\n我有两本书。第一本是 Stripe Press 出的，第二本是我自己出版的，第三本由 O'Reilly 出，实际上再过两个月就上市了。"
+    },
+    {
+      "en": "Lenny (00:27:08):\nOkay. And then also many, many blog posts for many, many years. I asked a few people what to ask you, and this came up a lot, Gergely Orosz and Alex Xu from ‎ByteByteGo both asked just this question of just, \"How do you make time to write as much as you do?\" And then I also, I'll ask this too and just answer it either first or second, just what impact has writing had on your career? Why do you keep doing it?",
+      "zh": "Lenny (00:27:08):\n好。另外你还写了很多很多博客文章，写了很多很多年。我问了几个人该问你什么，这个问题被反复提到：Gergely Orosz 和 ByteByteGo 的 Alex Xu 都问了同一个问题——\"你是怎么挤出时间写这么多东西的？\"我还想再加一个问题，你可以先答或后答：写作对你的职业生涯有什么影响？你为什么一直坚持写？"
+    },
+    {
+      "en": "Will Larson (00:27:37):\nI feel really strongly that you can write a lot more if you write what you want to write. And so this is one of the reasons I don't write for financial gain and I don't write very much on a schedule, so I've done a few pieces for magazines, et cetera, but I find that actually really draining to be you have a topic, you have to agree on the topic. If a topic starts missing what you want to write about, you can't fix it a lot of the time and you're also on this deadline. You're like, \"Ah, I'm screwing up. I need to ship this. It needs to be done tomorrow.\"",
+      "zh": "Will Larson (00:27:37):\n我有个很强的感受：如果你写的是自己想写的东西，你能写出的量会大得多。这也是我不为赚钱而写作的原因之一，我也基本不按排期写。我给杂志之类的写过几篇稿子，但我发现那真的特别耗人：你得有个选题，还得跟人就选题达成一致；如果这个选题开始偏离你想写的东西，很多时候你没法改，而且你还背着截稿日期。你会想：\"啊，我搞砸了，我得赶紧交，明天就必须完成。\""
+    },
+    {
+      "en": "(00:28:12):\nI just find that really draining. Conversely, when I own the schedule, when I get to write about, \"Hey, I'm writing out something.\" So I started writing this infrastructure engineering book a couple of years ago. It just wasn't there. I just couldn't get it to come together and so I just stopped. I'm not writing it anymore. Maybe I'll come back to it at some point, but probably not.",
+      "zh": "(00:28:12):\n我就是觉得那特别耗人。反过来，当排期由我自己掌控，当我能写自己当下想写的东西时——比如几年前我开始写一本基础设施工程的书，可它就是不成形，我怎么都没法把它捏到一起，于是我就停了。我不写了。也许某天我会回头再写，但大概不会。"
+    },
+    {
+      "en": "(00:28:34):\nTo me, the biggest strength of writing what you want is you get to write where there's energy and you don't have to write where there's no energy, which takes you really, really negative. And this also ties into how I write books, which is that I basically write the entire thing before I start working with a publisher. And if you are, I think diligent and good at anticipating what their concerns are going to be, you can mostly reuse the content that you're trying to write. This is also easier in the sorts of books I write.",
+      "zh": "(00:28:34):\n对我来说，写自己想写的东西最大的好处是：你可以在有能量的地方写，不必在没有能量的地方硬写——后者会让你极度消极。这也和我写书的方式有关：我基本上是把整本书写完，才开始跟出版社合作。如果你足够勤勉，又善于预判他们会担心什么，那你想写的内容大部分都能复用。这一点在我写的这类书里也更容易做到。"
+    },
+    {
+      "en": "(00:29:05):\nI think harder to do in a really technical introduction to MySQL or something, you can't just resequence those chapters and pretend it's going to work. Those chapters build in a different way than the sort of business book that I write does. Writing the stuff that's energizing and just giving up on the stuff that's not energizing, that's how I write a lot and how I've been writing for 16 some years. And the way I keep doing it is just by writing what's energizing and what I'm thinking about now.",
+      "zh": "(00:29:05):\n我觉得换成一本真正技术性的 MySQL 入门书就很难这么干，你不能把章节顺序随便重排，然后假装它还能讲得通。那类书的章节之间的递进方式，和我写的这种商业书不一样。写那些让你有能量的东西，直接放弃那些没能量的东西——这就是我写出大量作品的方法，也是我十六年来一直在用的方法。我能坚持下来，靠的就是只写让我有能量的、我当下正在思考的东西。"
+    },
+    {
+      "en": "(00:29:38):\nI don't write what I'm not thinking about and I don't write for any audience, I just write what is interesting to me. And that means some people don't like it and that's great. That's totally fine. It's not really for them, it's for people who want to follow the ride and that's where I focus.",
+      "zh": "(00:29:38):\n我不写我没在想的东西，也不为任何特定读者群写，我只写我自己觉得有意思的。这意味着有些人不喜欢，那很好，完全没问题。它本来就不是为他们写的，而是为那些愿意跟着这趟旅程走的人写的，我的重心就在这儿。"
+    },
+    {
+      "en": "Lenny (00:29:57):\nThis episode is brought to you by Vanta, helping you streamline your security compliance to accelerate your growth. Thousands of fast-growing companies like Gusto, Qom, Quora, and Modern Treasury trust Vanta to help build scale, manage and demonstrate their security and compliance programs and get ready for audits in weeks, not months. By offering the most in-demand, security and privacy frameworks such as SOC 2, ISO 27001, GDPR, HIPAA and many more, Vanta helps companies obtain the reports they need to accelerate growth, build efficient compliance processes, mitigate risks to their businesses, and build trust with external stakeholders.",
+      "zh": "Lenny (00:29:57):\n本期节目由 Vanta 赞助播出，它帮你简化安全合规流程，加速业务增长。数千家高速成长的公司，比如 Gusto、Qom、Quora 和 Modern Treasury，都信赖 Vanta 来搭建、扩展、管理并展示他们的安全与合规体系，让审计准备从几个月缩短到几周。Vanta 提供需求量最大的安全与隐私框架，包括 SOC 2、ISO 27001、GDPR、HIPAA 等等，帮助企业拿到所需的报告，从而加速增长、建立高效的合规流程、降低业务风险，并与外部利益相关方建立信任。"
+    },
+    {
+      "en": "(00:30:34):\nOver 5,000 fast-growing companies use Vanta to automate up to 90% of the work involved with SOC 2 and these other frameworks. For a limited time Lenny's podcast listeners get $1,000 off of Vanta. Go to vanta.com/lenny. That's vanta.com/lenny to learn more and to claim your discounts. Get started today.",
+      "zh": "(00:30:34):\n超过 5,000 家高速成长的公司在用 Vanta，把 SOC 2 及其他框架相关工作中最多 90% 的部分自动化。限时优惠：Lenny 播客的听众可以减免 1,000 美元。访问 vanta.com/lenny，也就是 vanta.com/lenny，了解详情并领取折扣。现在就开始吧。"
+    },
+    {
+      "en": "(00:30:55):\nOkay. There's a lot more I want to dig into here. How many posts have you written do you think over the 16 years?",
+      "zh": "(00:30:55):\n好。这里还有很多我想深挖的。这十六年里，你觉得自己一共写了多少篇文章？"
+    },
+    {
+      "en": "Will Larson (00:31:00):\nI would guess about a thousand. That would roughly be my assumption. I think there are a few years where I wrote hundreds of posts, and so if you do that like three years, it's not that hard to get to a thousand from there.",
+      "zh": "Will Larson (00:31:00):\n我猜大概一千篇吧，这是我的大致估计。我记得有几年我写了几百篇，如果连着三年都这样，凑到一千篇其实不难。"
+    },
+    {
+      "en": "Lenny (00:31:16):\nThat's incredible, especially because you've had intense jobs for all of those years or most of those years. Very high pressure, fast growing hypergrowth companies. Somehow you find time to work. So first, let me just double click slash co-sign your advice here around paying attention to what gives you energy and working on things that you're actually curious about. This is exactly the advice I give to people. A lot of people start this full-time writer, creator life, and they're like, \"What do people want? What do people want me to write about? What's popular? What's going to inspire go viral?\"",
+      "zh": "Lenny (00:31:16):\n太不可思议了，尤其是这些年——或者说其中大部分年份——你都在做强度很高的工作，压力极大、增长极快的超高速增长公司。你居然还能挤出时间写作。首先我想再强调一下、也附和你刚才那条建议：关注什么事情能给你能量，去做你真正好奇的东西。这也正是我给别人的建议。很多人开始全职写作、做创作者之后，第一反应是：\"大家想要什么？大家希望我写什么？什么话题火？什么能爆？\""
+    },
+    {
+      "en": "(00:31:48):\nAnd that's easy to do a couple times, but then you end up creating this job for yourself that you don't want. You don't want to be spending all your days writing about AI if you're not that excited by AI or whatever's hot these days. What I find is important is almost like 80, 90% of what you write has to be stuff you're excited about. And then maybe there's a bit of, \"Here's what I know people really want. Here's what I know is going to do really well.\" Because otherwise you just burn out. You create a job for yourself that you don't want. Why would you do that?",
+      "zh": "(00:31:48):\n这么做几次很容易，但最后你会给自己造出一份并不想要的工作。如果你对 AI 或者当下任何热门话题其实没那么兴奋，你不会愿意天天写它。我觉得关键在于，你写的东西里得有八九成是你自己真正感兴趣的，剩下也许留一点给\"我知道大家特别想看这个\"\"我知道这篇一定会火\"。否则你就会倦怠，给自己造出一份不想要的工作。何必呢？"
+    },
+    {
+      "en": "Will Larson (00:32:13):\nYeah. I just a hundred percent agree with that. I think the other thing is that everyone converges on the same thing that they think people want. So it's crypto two years ago. It's like AI right now or it's counter AI. AI is going to ruin the world. It's hard to say something very novel because, one, everyone is trying to say something about it. Two, it's almost certainly not what you're that knowledgeable about where if you just stick in your lane, I think the biggest risk to writers is quitting.",
+      "zh": "Will Larson (00:32:13):\n对，我百分之百同意。还有一点是，所有人都会扎堆到他们以为读者想看的那个话题上。两年前是加密货币，现在是 AI，或者是反 AI——AI 要毁灭世界了。在这种话题上很难说出真正新颖的东西：一是所有人都在试图对它发表看法；二是这几乎肯定不是你真正懂的领域。如果你守在自己擅长的赛道里就好得多。我觉得写作者最大的风险是放弃。"
+    },
+    {
+      "en": "(00:32:43):\nA little bit like the 40-year career idea. The biggest risk to content creation of any sort is quitting soon because you get burned out. The biggest risk is not that you grow too slow initially. There's always this sense that you've missed the wave. It's too late to join Substack. The top writers are already there. You'll never be a top writer. It's too late to podcast. There's too many podcasts. You'll never make it. It's too late to join Medium. You'll never make it. There's too many Medium writers.",
+      "zh": "(00:32:43):\n有点像\"四十年职业生涯\"那个思路。做任何形式的内容创作，最大的风险都是因为倦怠而过早放弃，而不是一开始涨得太慢。人们总有一种\"错过了风口\"的感觉：现在入驻 Substack 太晚了，头部作者都已经在那儿了，你永远成不了头部作者；现在做播客太晚了，播客太多了，你做不起来；现在入驻 Medium 太晚了，Medium 上的作者太多了，你做不起来。"
+    },
+    {
+      "en": "(00:33:11):\nBut it is just not true. If you just keep writing good stuff, you'll build an audience over time and you can take that audience from platform to platform. What really matters is finding something you can actually keep doing for the next decade. That's way harder than doing it for one year.",
+      "zh": "(00:33:11):\n但这根本不是事实。只要你持续写出好东西，随着时间推移就会积累起读者，而且你可以把这批读者从一个平台带到另一个平台。真正重要的是找到一件你能在未来十年里一直做下去的事。这比坚持一年难得多。"
+    },
+    {
+      "en": "Lenny (00:33:25):\nWe have the same exact advice on this. This is exactly the things I tell everyone. When I joined Substack, I thought it was too late. I was like, \"Man, it's over.\" And when I started this podcast like, \"Oh man, there's a billion podcasts. How is it ever going to work?\" So I so agree, and I also so agree on the fact that this whole thing is such a... It's a long game. There's a lot of people. I always say it's easy to start a newsletter, hard to keep it up. Nobody actually keeps it up because people are going to come and go. The thing that really separates success from failure is just people that can keep at it. There's not an end game to this. It's an infinite game and it's about being able to sustain that over the long term.",
+      "zh": "Lenny (00:33:25):\n我们在这件事上的建议完全一样，这也是我对每个人说的话。我入驻 Substack 的时候也觉得太晚了，心想\"完了，没戏了\"。我开始做这个播客时也一样：\"天哪，播客都有十亿个了，这怎么可能做得起来？\"所以我特别认同。我也特别认同这件事本质上是一场……长期游戏。人很多，我常说，开一个 newsletter 很容易，坚持下去很难。实际上没人能坚持下去，人来人往。真正区分成功和失败的，就是能不能一直做下去。这件事没有终局，它是一场无限游戏，关键是能不能长期持续下去。"
+    },
+    {
+      "en": "Will Larson (00:34:04):\nYou're not competing with other content creators. If you think of it as an infinite game, you're all working together. You can all help each other grow. There's no maximum number of product writers or thinkers who can be doing something. You're not less successful because [inaudible 00:34:22] exists or something like that. There's no competition there. It's like a false, false dichotomy.",
+      "zh": "Will Larson (00:34:04):\n你不是在和其他内容创作者竞争。如果把它看成一场无限游戏，你们其实是在一起做事，可以互相帮助彼此成长。产品领域的写作者或思考者，数量并没有上限。你不会因为 [听不清 00:34:22] 的存在就变得更不成功，诸如此类。这里不存在竞争，那是一个虚假的、虚假的二元对立。"
+    },
+    {
+      "en": "Lenny (00:34:27):\nYeah. I totally agree with that. Unless there's so many and then all of a sudden what happens is the bar just gets higher, which is good because then people get better stuff and that's fine. That's happening anyway. Just the bar continues to increase because there's more and more content out there. And to me that's the ultimate thing you got to get right is just the bar. You just got to be at a high bar for anyone to care about anything you're writing about. And to your point, to do that well, you have to actually be excited about writing about it and have background and have something to contribute.",
+      "zh": "Lenny (00:34:27):\n对，我完全同意。除非人数多到一定程度，那时候会发生的事情就是门槛被抬高了——这其实是好事，因为读者能读到更好的东西，没什么问题。而且这本来就在发生，内容越来越多，门槛只会不断抬高。对我来说，最终必须做对的就是这个门槛：你得达到足够高的水准，别人才会在意你写的任何东西。而正如你说的，要做到这一点，你必须真的对写这个话题感到兴奋，有相关背景，有能贡献的东西。"
+    },
+    {
+      "en": "(00:34:59):\nI'm just ranting here, but the way I think about this is you need to add something new to the conversation for anyone to pay attention because there's so much fluffy, superficial stuff. And to get anyone to care is you need to say something new that no one's heard before or share new information they haven't seen anywhere else.",
+      "zh": "(00:34:59):\n我这是在发牢骚了，但我的想法是：你得给这场讨论增添一些新东西，才会有人注意，因为空泛、浮于表面的内容实在太多了。想让人在意，你就得说出别人没听过的新观点，或者分享他们在别处没见过的新信息。"
+    },
+    {
+      "en": "Will Larson (00:35:15):\nI totally agree. I could keep ranting about this for the entire time. I don't want to derail on this, but I totally agree.",
+      "zh": "Will Larson (00:35:15):\n完全同意。这个话题我能吐槽一整期节目。我不想跑题，但我完全同意。"
+    },
+    {
+      "en": "Lenny (00:35:23):\nWe'll control ourselves. So then getting very tactical, I think this is what a lot of people are always wondering, how do you make time? What's your workflow? How do you make time for writing so that you keep at it with knowing you have an intense full-time job?",
+      "zh": "Lenny (00:35:23):\n那我们克制一下。接下来聊点非常具体的，我想这是很多人一直好奇的：你怎么挤出时间？你的工作流是什么样的？在有一份高强度全职工作的前提下，你怎么安排出写作时间，让自己能坚持下去？"
+    },
+    {
+      "en": "Will Larson (00:35:34):\nI used to do things differently before I had a kid, so I have a three and a half year old and just timing your life just really shifts a lot once you have kids. But the biggest thing that I found is finding things to write about that also directly relate to what I'm working on. And this is where I can do something that helps me at work and helps me write at the same time because I think it's incredibly hard to find time to write about stuff that has nothing to do with your work.",
+      "zh": "Will Larson (00:35:34):\n有孩子之前我的做法不一样。我现在有个三岁半的孩子，一旦有了孩子，生活的时间安排真的会大变。但我发现最关键的一点是：找那些和我手头工作直接相关的写作题材。这样我做的事情既能帮到工作，也能帮到写作。因为我觉得，要挤出时间去写和工作毫无关系的东西，实在太难了。"
+    },
+    {
+      "en": "(00:36:05):\nAnd this distracts you from your work because these... Particularly if you're in a senior role, these can be pretty demanding jobs, but they're not demanding because you're responding to an urgent DM on Slack every five or six minutes. They're demanding because you need to make some really difficult decisions really well. And I think writing about related topics is a great way to refine your thinking and improve your performance. It's not like a conflict or you do one.",
+      "zh": "(00:36:05):\n而且那会分散你在工作上的注意力，因为……尤其是当你身处高级岗位时，这些工作要求很高。但它们要求高，不是因为你要每隔五六分钟回一条 Slack 上的紧急私信，而是因为你得把一些非常难的决策做得非常好。我认为写相关主题恰恰是打磨思路、提升工作表现的好办法。这两者并不冲突，不是只能二选一。"
+    },
+    {
+      "en": "(00:36:34):\nYou either write or you do your job well. I think you can find a way to align. And so a lot of podcast folks do interviews with folks who are related to what they're thinking about at work, and that's a great way for them to learn, build their network, to refine their thinking, to test their thinking against experts in the field. It's not like in conflict with the work, it's in alignment. So that's one piece. But yeah, I've played around with my schedule a lot.",
+      "zh": "(00:36:34):\n不是\"要么写作，要么把工作做好\"。我觉得你能找到让两者对齐的方式。所以很多做播客的人会去采访和自己工作中正在思考的问题相关的人，这对他们来说是很好的学习方式：建立人脉、打磨思路、拿自己的想法去和行业专家碰撞检验。这和工作不冲突，而是一致的。这是一方面。另外，我确实反复调整过自己的作息安排。"
+    },
+    {
+      "en": "(00:36:58):\nBefore I had a kid, often Saturdays would be the writing day and so morning and early afternoon would just be writing. I can't do that anymore, so now I mostly write at night, which is tricky from an energy management perspective. But the biggest thing I would say is just if you're actually excited about something, you will find time and energy for it. If you're not excited about it and it's 9:00 PM, you're just going to get asleep. And so I really think that this is where you have to schedule a little bit deliberately, but the first thing we talked about around energy management, they really come together. When your schedule gets tight, if you're not energized, you just won't get it done. And why would you? It just doesn't make sense.",
+      "zh": "(00:36:58):\n有孩子之前，周六常常是我的写作日，上午到下午早些时候就用来写作。现在做不到了，所以我主要在晚上写，从精力管理的角度看这挺麻烦的。但我最想说的一点是：如果你真的对一件事感到兴奋，你自然会为它找出时间和精力。如果你不兴奋，到了晚上九点，你只会睡着。所以我真的认为，这里需要有意识地做一点时间安排，但它和我们最开始聊的精力管理其实是合在一起的。当你的日程很紧时，如果你没有能量，你就是做不成。而且何必呢？根本说不通。"
+    },
+    {
+      "en": "Lenny (00:37:41):\nJust to close out this thread for someone that wants to do more writing knows that it's going to be valuable, but just hasn't any one tip that you would leave them with to get on this train?",
+      "zh": "Lenny (00:37:41):\n来给这条线收个尾：如果有人想多写点东西，也知道这会有价值，但就是一直没开始，你会留给他们哪一条建议，帮他们上道？"
+    },
+    {
+      "en": "Will Larson (00:37:51):\nIt depends why people want to write. I tell people, if you just want to write something that is going to help advance your career, you should really focus on writing two or three really good things and spend a ton of time drafting, revising, getting feedback. You just focus on making one great artifact or two or three great artifacts. You don't need to create a long-running blog where you publish every week. There's really no need to do that if your goal is just to create some artifacts that show you're a deep thinker, that help position you in the industry.",
+      "zh": "Will Larson (00:37:51):\n这取决于人们为什么想写。我会告诉大家，如果你只是想写点有助于职业发展的东西，那就应该专注于写出两三篇真正好的文章，花大量时间起草、修改、征求反馈。你就专注做出一件出色的作品，或者两三件出色的作品。你不需要办一个每周更新、长期运营的博客。如果你的目标只是拿出几件作品，证明你是个有深度的思考者，帮你在行业里确立位置，那真的没必要那么做。"
+    },
+    {
+      "en": "(00:38:21):\nDon't start a newsletter if you just want to advance yourself in the industry a little bit. Just write two or three really good things. So that's the first thing I'd say. But if your goal is to write a lot consistently over time, my biggest advice would be just publish. And so there's a lot of people out there with stuff that hundreds of drafts and they've not published anything. And my thing is I publish almost everything I write. If there's something that I'm not going to publish, I don't start writing it because I have a quick check in my head like is this something I can write and publish?",
+      "zh": "(00:38:21):\n如果你只是想在这个行业里稍微往前挪一挪，别去开 newsletter。写两三篇真正好的东西就够了。这是我要说的第一点。但如果你的目标是长期、持续地大量写作，我最大的建议就是：发出去。外面有很多人手里攒着几百份草稿，却一篇都没发过。我的做法是，我写的东西几乎全都发出去。如果某样东西我不打算发，那我压根就不会动笔——因为我脑子里有个快速的自检：这东西我能写出来并且发出去吗？"
+    },
+    {
+      "en": "(00:38:56):\nAnd if my answer was like, \"No, I just don't even start.\" And my accuracy has gotten higher over time as I've written more, but I published pretty much everything I write. That's why some of it is not that good. And that's okay. Again, I want to write. I want to get these ideas out. I want to show what I'm focused on and my evolution as a thinker trying to learn how to operate in these different roles in these different companies. I'm not writing trying to create a polished perfect thing, and also I'm not writing to maximize a reader's experience of reading it.",
+      "zh": "(00:38:56):\n如果答案是\"不能\"，我就干脆不开始。随着写得越来越多，我这个判断的准确率也在提高，但我基本上写什么就发什么。这也是为什么其中有些东西质量并不高。没关系。再说一遍，我想写，我想把这些想法放出来，我想展示我在关注什么，以及作为一个思考者，我在不同公司、不同岗位上摸索如何做好工作时的演进过程。我不是在追求打磨出一件完美的成品，也不是为了让读者的阅读体验最大化而写。"
+    },
+    {
+      "en": "(00:39:27):\nSome people don't like that, and I think that's a totally reasonable thing not to, but I think what I can bring you is my experience as an operator who's actively learning and thinking through. I think that's really valuable to other operators in the industry. In terms of giving you the perfect writing, I try to do that, closer to that. I don't know if I ever hit perfect writing, but that's where my books are. The books are taking a collection of thoughts over a couple of years, cleaning them up a little bit, packaging them. They're way higher quality than my typical writing.",
+      "zh": "(00:39:27):\n有些人不喜欢这样，我觉得完全合理。但我能带给你的，是一个正在一线实操、一边做一边学一边想的人的经验。我认为这对行业里其他同样在一线做事的人很有价值。至于给你尽可能完美的文字，我会努力往那个方向靠。我不知道自己有没有真正写出过完美的文字，但我的书是最接近的。书是把几年间的一堆想法收集起来，稍作梳理、打包成型。它们的质量远高于我平时的写作。"
+    },
+    {
+      "en": "(00:39:56):\nBut yeah, I would just publish a lot. Don't worry about the quality. Sometimes people will send you silly feedback and I just don't respond to that stuff anymore. You never know why people send you something like that. I think trying to debug people you don't know is a bad use of time. It's just kind of like, \"Thank you. Move on to the next. Don't even spend time worrying about it.\"",
+      "zh": "(00:39:56):\n总之，我就是会大量发布，不太纠结质量。有时候别人会给你发来一些莫名其妙的反馈，我现在已经不回了。你永远不知道对方为什么要发这种东西给你。我觉得，试图去 debug 一个你根本不认识的人，是在浪费时间。我的态度基本就是：\"谢谢，下一位。\"连为它烦心的时间都不必花。"
+    },
+    {
+      "en": "Lenny (00:40:19):\nI like that term debug people. I think people way overestimate how much anyone cares about what you put out. Most people are going to look at it for three seconds and be like, \"Eh.\" That's the worst case scenario basically is just like, \"I don't care about this.\" Not like, \"Oh, Will is such a fool.\" What a dumb thing to say. Right? No one has time for that.",
+      "zh": "Lenny (00:40:19):\n我喜欢\"debug 人\"这个说法。我觉得大家严重高估了别人对你发的东西有多在意。大多数人扫三秒，然后\"呃\"一声就过去了。最坏的情况无非就是\"我对这个没兴趣\"，而不是\"哦，Will 真是个大傻瓜，说的什么蠢话\"。对吧？没人有那个闲工夫。"
+    },
+    {
+      "en": "Will Larson (00:40:38):\nAnd if they do, that's a them problem, right? The internet is a big place with a lot of people and there are people who are going to be having a really bad day when they encounter something you do and they're going to channel that anger at you or that frustration at you, but that's not about you. That's just like you happen to be there when they engage with it. You don't have to take that on. That's not your situation. It's okay.",
+      "zh": "Will Larson (00:40:38):\n就算真有，那也是他们自己的问题，对吧？互联网很大，人很多，总会有人在碰上你做的东西时正好过得特别糟，然后把那股怒气或挫败感冲着你发泄出来。但那跟你无关，只是他们发作的时候你恰好在那儿。你不必把它接过来，那不是你的处境。没事的。"
+    },
+    {
+      "en": "Lenny (00:41:03):\nAlso, when you're just starting out, that's going to be the least stressful time to write because nobody knows it or sees it, so that's when it's like \"Take all the crazy... Just do stuff.\" It only gets more stressful as you build an audience over time.",
+      "zh": "Lenny (00:41:03):\n而且刚起步的时候，恰恰是写作压力最小的阶段，因为没人知道、也没人看。所以那时候就该\"放开手脚，随便折腾\"。随着你慢慢积累起读者，压力只会越来越大。"
+    },
+    {
+      "en": "Will Larson (00:41:15):\nYeah, absolutely. Absolutely true.",
+      "zh": "Will Larson (00:41:15):\n对，完全正确，确实如此。"
+    },
+    {
+      "en": "Lenny (00:41:18):\nOkay. Shifting topics. There's a lot of product managers that listen to this. Something PMs often wonder is how to have better relationships with their engineers, their eng managers. What advice could you give to product managers to build more productive happy relationships with their engineers and eng managers?",
+      "zh": "Lenny (00:41:18):\n好，换个话题。听我们节目的有很多产品经理。PM 们经常琢磨的一个问题是：怎么跟工程师、跟工程经理搞好关系。你会给产品经理什么建议，让他们和工程师、工程经理建立起更高效、更愉快的合作关系？"
+    },
+    {
+      "en": "Will Larson (00:41:37):\nSo the core problem, and most of the EM PM peers that I've worked on... There's two core problems. So one, sometimes the incentives are misaligned and that's hard to navigate, but if you can just be honest with each other and understand the incentives, sometimes you can find a compromise, but sometimes the EMs and PMs will be misaligned because just their incentives are so far apart that there's no way to get to the bottom of it. And so this might be timeline related or saying yes to sales related. Or the engineer is like, \"Hey, we definitely can't say yes to that.\" And the PMs are like, \"Actually, we're going to say yes to it because really important for me getting promoted,\" or something like that.",
+      "zh": "Will Larson (00:41:37):\n核心问题嘛……我共事过的大多数 EM（工程经理）和 PM 搭档里，其实有两个核心问题。第一个是激励机制有时候不一致，这很难处理。但如果双方能坦诚相待、理解彼此的激励是什么，有时是能找到一个折中方案的。可有时候 EM 和 PM 就是拧不到一块儿，因为双方的激励差得太远，根本没法调和。这可能体现在排期上，也可能体现在要不要答应销售的需求上。比如工程师说：\"嘿，这个我们肯定不能答应。\"而 PM 说：\"实际上我们就是要答应，因为这对我晋升真的很重要。\"诸如此类。"
+    },
+    {
+      "en": "(00:42:19):\nIs it ever this simple? It's really never that simple. People create simplistic narratives to find villains that they work with. There are no villains in the workplace. They're just people with complex incentives that are doing complex things. But sometimes I talk to EMs who think, \"Oh, the product manager is just saying yes because they want to get promoted because the salesperson will review their promotion or something.\"",
+      "zh": "(00:42:19):\n真有这么简单吗？其实从来没那么简单。人们会编出简化的叙事，好在同事里找出一个反派。职场里没有反派，只有一群带着复杂激励、在做复杂事情的人。但有时我会碰到一些 EM 心想：\"哦，那个产品经理什么都答应，就是想升职，因为销售会参与他的晋升评审。\"之类的。"
+    },
+    {
+      "en": "(00:42:40):\nThe reality is never as simple. The reality is the business needs to sell stuff to remain functioning. You can't just say no and have the business succeed. That doesn't work either. So one, understanding the incentives. The other piece though, and I think this is the more common case or just that the EM or the PM just don't understand the other person's needs and they start arguing before understanding. So my biggest advice to both the EMs and the PMs, is before you try to solve the conflict, it's like pushing to ship this feature, pushing to change the approach. Just make sure you actually understand what they care about.",
+      "zh": "(00:42:40):\n现实从来没那么简单。现实是，公司得卖出东西才能活下去。你不能一味说不，还指望业务成功，那也行不通。所以第一点是理解激励。另一点，我觉得这才是更常见的情况：EM 或 PM 根本没搞懂对方的诉求，还没理解就先吵起来了。所以我给 EM 和 PM 双方最大的建议是：在你试图解决冲突之前——不管是催着上线某个功能，还是要求改变做法——先确保你真的明白对方在意什么。"
+    },
+    {
+      "en": "(00:43:17):\nThere is this idea that you have to make trade-offs and that there are tons of hard trade-offs to be made in the field, but my experience is if you really deeply understand what everyone wants, there's usually a compromised solution that gives everyone exactly what they want. That doesn't take more time. You just have to be willing to dig deeper into it and understand the true needs for each party, which is often not what they're saying by the way, which is part of the confusion.",
+      "zh": "(00:43:17):\n有一种观念是，你必须做取舍，这行里有大量艰难的取舍要做。但我的经验是，如果你真正深入理解了每个人想要什么，通常都能找到一个折中方案，让每个人都拿到自己想要的东西，而且并不额外花时间。你只需要愿意再往下挖一层，弄清各方真正的需求——顺便说一句，那往往不是他们嘴上说的那个，这也正是混乱的一部分来源。"
+    },
+    {
+      "en": "Lenny (00:43:45):\nOn the incentives piece, is there anything you've seen work to fix that problem? Because if PM performance reviews are based on impact engineering, performance reviews are based on interesting projects or uptime, do you just work to change those ladder definitions? What actually can help that situation?",
+      "zh": "Lenny (00:43:45):\n说到激励这一块，你有没有见过什么办法真的能解决这个问题？因为如果 PM 的绩效评估看的是影响力，而工程的绩效评估看的是有没有做有意思的项目、或者系统可用性，那你是去改这些职级标准的定义吗？究竟什么才能真正改善这种局面？"
+    },
+    {
+      "en": "Will Larson (00:44:05):\nSo my biggest thing has been trying to force this idea that EM/PM pairs are peers and they generally have the same performance rating. And there's exceptions here. It could be the EM is clearly not performing and then it's not the PM's fault if the EM is can't show up to work. The team doesn't respect them. Sometimes there's clear non-performance, but generally hard situations are not situations where one person is obviously terrible. Those are easy to diagnose, those are the easy ones. But in cases where there's two folks who seem to be pretty good, but just the overall execution is not working out, I think this idea that same perf rating for both drives a level of one pain, but the right perspective.",
+      "zh": "Will Larson (00:44:05):\n我最主要的做法，是强行推行一个理念：EM 和 PM 是一对平级的搭档，他们通常拿相同的绩效评级。当然有例外。比如 EM 明显没在好好干活，那就不是 PM 的错——如果这个 EM 连班都不来上、团队也不服他，那有时候确实是明显的失职。但一般来说，棘手的局面并不是某一个人显然很糟糕的那种。那种很好诊断，属于简单的情况。真正难的是两个人看起来都挺不错，但整体执行就是不顺。在这种情况下，我认为\"两人拿同一个绩效评级\"这个做法，会带来某种程度上的\"共担痛苦\"，但它树立的视角是对的。"
+    },
+    {
+      "en": "(00:44:56):\nAlso, something that I think Carta has experimented a little bit with over time. Henry, our CEO has a blog post about trifectas in doing that, but not just for EM and for PM, but also for that business leadership as well where you all get graded the same score based on your ability to evaluate and solve for the entire set of constraints, not just your functional constraints.",
+      "zh": "(00:44:56):\n另外还有一件事，Carta 这些年也做了一些尝试。我们的 CEO Henry 写过一篇关于\"三人组\"（trifecta）的博客文章。不只是 EM 和 PM，还包括业务侧的负责人：你们三个人拿同一个分数，评的是你能否评估并解决整套约束条件，而不只是你自己职能范围内的那部分约束。"
+    },
+    {
+      "en": "Lenny (00:45:20):\nWow. That's so interesting. So your recommendation, something you're doing, it sounds like is the engineer manager and the PM get the same performance review rating? And so they're discussed in the same meeting.",
+      "zh": "Lenny (00:45:20):\n哇，太有意思了。所以你的建议、也是你们正在做的，听起来就是：工程经理和 PM 拿同一个绩效评级？而且他们是在同一场会上被讨论的？"
+    },
+    {
+      "en": "Will Larson (00:45:33):\nOur chief product officer, Vrushali and I spend a fair amount of time calibrating together and making sure... Again, there's cases where there's an exception because there's clear issues happening for someone. But on average that is what's happening. And I think people know that's what's happening because we told them that. And I think that's pretty powerful.",
+      "zh": "Will Larson (00:45:33):\n我们的首席产品官 Vrushali 和我会花不少时间一起做校准，确保……还是那句话，也有例外，比如某个人确实出了明显的问题。但平均而言，就是这么运作的。而且我觉得大家都知道是这么运作的，因为我们明确告诉过他们。我认为这一点相当有力量。"
+    },
+    {
+      "en": "Lenny (00:45:55):\nThat is so interesting. I've never heard of that approach. That is definitely solving that problem of EM/PM or...",
+      "zh": "Lenny (00:45:55):\n太有意思了，我从没听说过这种做法。这确实解决了 EM 和 PM 之间的那个问题，或者说……"
+    },
+    {
+      "en": "Will Larson (00:46:01):\nYeah, the incentives are shared now, which isn't perfect. It's still hard to balance them. They can still make the wrong trade-offs, but at least they understand the incentives are shared, which I think is a pretty powerful idea.",
+      "zh": "Will Larson (00:46:01):\n对，现在激励是共享的了。这并不完美，平衡起来依然很难，他们仍然可能做出错误的取舍。但至少他们清楚激励是绑在一起的——我觉得这是个相当有力的想法。"
+    },
+    {
+      "en": "Lenny (00:46:15):\nThat is really interesting. I imagine some companies might even want to include design managers in that, take another step.",
+      "zh": "Lenny (00:46:15):\n这真的很有意思。我想有些公司可能还会更进一步，把设计经理也纳入进来。"
+    },
+    {
+      "en": "Will Larson (00:46:23):\nThe role and the primacy of different functions in different companies varies so much that it's hard to have a one size. You could also imagine where you want a staff engineer in that or not. And so I think very company specific. But yeah, I think design could absolutely be involved particularly for a design led company like an Airbnb or something like that.",
+      "zh": "Will Larson (00:46:23):\n不同公司里各个职能的角色和优先级差别太大了，很难有一套通用方案。你也可以设想，某些情况下你会希望有一位 staff engineer（资深工程师）参与进来，某些情况下则不需要。所以我觉得这非常取决于具体公司。不过没错，设计完全可以参与进来，尤其是对 Airbnb 这类以设计驱动的公司来说。"
+    },
+    {
+      "en": "Lenny (00:46:43):\nWow. So interesting. Maybe just as a final thought there, if a PM is having challenges with their EM, what do you think PMs maybe don't realize their engineering managers are finding important or maybe are stressed about that they're just like, \"Oh wow, I never thought about that.\"",
+      "zh": "Lenny (00:46:43):\n哇，太有意思了。关于这个话题，最后再问一个问题：如果一位 PM 和自己的 EM（工程经理）配合不顺，你觉得有哪些事情是 EM 觉得很重要、或者为之焦虑，但 PM 可能压根没意识到，听完会感叹\"哦，我从没想过这一点\"？"
+    },
+    {
+      "en": "Will Larson (00:47:00):\nI think one of the biggest challenges I've historically seen, particularly in the last decade is this idea that engineering managers have the job of giving their team interesting work. I think that that can put... You often see this in growth teams where the growth team is like, \"Hey, we just need to do a ton of experiments.\" An engineer is like, \"I want to build something brand new.\" And the eng managers in between those try to figure out, \"Need to ship 50 experiments that are pretty boring and they want to do something brand new. I don't know how to do solve this.\"",
+      "zh": "Will Larson (00:47:00):\n我觉得我过去看到的最大挑战之一，尤其是最近这十年，是这样一种观念：工程经理的职责就是给团队分配有意思的工作。这会带来……你在增长团队里经常看到这种情况：增长团队说\"嘿，我们就是需要做大量实验\"，工程师说\"我想做点全新的东西\"，而夹在中间的工程经理就得琢磨：\"我得交付 50 个挺无聊的实验，可他们想做全新的东西，我不知道该怎么解决这个矛盾。\""
+    },
+    {
+      "en": "(00:47:30):\nSo it's a tricky moment. And good EMs find the way to balance, but that's the biggest source of ongoing friction where the EMs have been told by their teams they need to do something that the PMs just have no visibility into. And it makes the EM seem totally unreliable partners because they're trying to solve these little bit of these invisible constraints. And that's where I think pushing further to understand, \"Hey, you keep prioritizing this rewrite into a new programming language.\"",
+      "zh": "(00:47:30):\n所以这是个棘手的时刻。优秀的 EM 能找到平衡的办法，但这也是持续摩擦的最大来源：EM 被自己的团队告知必须做某件事，而 PM 对此完全没有可见度。这就让 EM 看起来像是完全不可靠的合作伙伴，因为他们在试图解决一些看不见的约束。所以我认为要更进一步去理解，比如：\"嘿，你总是把用新编程语言重写这件事排在优先位置。\""
+    },
+    {
+      "en": "(00:48:00):\nTo me that seems like completely idiotic thing to be doing. What's going on? And then once you understand, you might not agree with them, but at least you can have an honest conversation about how to navigate those constraints versus just like, \"Man, you won't believe what my EM partner did today. This bozo did blah, blah, blah.\" And having this victim villain mindset about your peers.",
+      "zh": "(00:48:00):\n\"在我看来这完全是件蠢事。到底怎么回事？\"一旦你理解了原因，你可能仍然不同意他们的判断，但至少你们可以坦诚地讨论如何应对这些约束，而不是变成：\"天啊，你都不敢信我的 EM 搭档今天干了什么，这蠢货居然如何如何。\"——对自己的同事抱着这种\"受害者—反派\"的心态。"
+    },
+    {
+      "en": "Lenny (00:48:24):\nAn adjacent topic that I wanted to spend some time on is measuring engineering velocity productivity. I think it's probably one of the most common and also maybe the most annoying questions eng leaders get is just how do I know if my engineers are moving as quickly as they can? How do we help them move faster? What advice do you give to eng leaders for eng teams just for how to measure productivity well?",
+      "zh": "Lenny (00:48:24):\n还有一个相关话题我想花点时间聊聊，就是衡量工程速度和生产力。我觉得这可能是工程负责人被问到最多、同时也最让人烦的问题之一：我怎么知道我的工程师是不是已经跑得足够快了？我们怎么帮他们跑得更快？关于如何好好衡量生产力，你会给工程负责人和工程团队什么建议？"
+    },
+    {
+      "en": "Will Larson (00:48:44):\nThis is a question that's coming up even more in a moment when we're reducing a lot of the size of teams from the industry when the venture capitalists that are on the board for these venture-backed companies are pushing on the efficiency of engineering. Engineers are trying to figure out how do we represent this? How do we prove that we're appropriately productive for the amount of headcount and funding that we have as an organization?",
+      "zh": "Will Larson (00:48:44):\n这个问题在当下变得愈发突出：整个行业都在大幅缩减团队规模，而那些坐在风险投资支持的公司董事会里的 VC，正在不断施压要求提升工程效率。工程师们则在想办法：我们该怎么呈现这件事？怎么证明以我们组织现有的人数和资金规模来看，我们的产出是合理的？"
+    },
+    {
+      "en": "(00:49:09):\nAnd man, that's hard. So the first way that people focus on trying to answer these questions is just benchmarking by the amount of funding that you have. And that's pretty straightforward to do is a mechanical exercise. You get a data set from your venture capital funds or whatnot, and you figure out, \"Okay. How much should we be spending in R&D? How much should we be spending in engineering? How much should we be sending on infrastructure engineering in R&D?\" And you can benchmark this all out and figure out what the correct numbers are there.",
+      "zh": "(00:49:09):\n唉，这真的很难。人们回答这类问题时最先想到的办法，就是按融资额来做基准对标。这件事做起来相当直接，是个机械化的操作：你从你的 VC 基金或者其他渠道拿到一份数据集，然后算出\"好，我们在研发上应该花多少钱？在工程上应该花多少钱？研发中的基础设施工程又该花多少钱？\"你可以把这些全部对标一遍，算出所谓正确的数字。"
+    },
+    {
+      "en": "(00:49:40):\nThe problem is this is a very mechanical and not very insightful, driven way. It'll get you a defensible answer. It's like the old, no one gets fired for buying IBM, which definitely hasn't been true in my career ever. But this idea that if you just have the right benchmarks, DCs won't judge you for spending too much in engineering, but this doesn't actually help you get to the right place. It just helps you get your board to be less angry at you, which is useful because it's hard to do good work when your board is angry at you.",
+      "zh": "(00:49:40):\n问题在于，这是一种非常机械、缺乏洞察的做法。它能给你一个站得住脚的答案，就像那句老话\"买 IBM 不会被开除\"——在我的职业生涯里这句话从来就没成立过。但这个思路是：只要你有了正确的基准数据，VC 就不会因为你工程花得太多而指责你。可这并不能真正帮你走到正确的位置上，它只是让你的董事会对你少一点火气。这当然有用，因为董事会对你有火气的时候，你很难做好工作。"
+    },
+    {
+      "en": "(00:50:13):\nBut it's not useful in the sense that it doesn't actually help you run your organization effectively. So then there's the much harder mediator problem of how do you actually know if your R&D team or engineering team is effective? What I find is a couple of things. First, if you're a good leader and you talk to engineers, they will tell you... The engineers know if their teams are effective or not. And if they're not, they'll also tell you why not. And their diagnosis can be wrong, but there's a crumb you can start picking up and you can trace the crumbs to figure out what's wrong.",
+      "zh": "(00:50:13):\n但它没用的地方在于，它并不能真正帮你有效地运转组织。于是就有了一个更难的衡量问题：你到底怎么知道自己的研发团队或工程团队是不是高效？我发现有这么几点。第一，如果你是个不错的领导者，你去和工程师聊，他们会告诉你……工程师清楚自己的团队是否高效。如果不高效，他们也会告诉你为什么。他们的诊断可能是错的，但那里有一条线索的起点，你可以顺着这些线索追查下去，弄清问题出在哪。"
+    },
+    {
+      "en": "(00:50:49):\nOften you'll have more experience to analyze the complaints to figure out what kind of the contributing causes are to them. But yeah, if you just go talk to the team on an ongoing basis, you'll know if they're effective or not and you can go work to solve those specific problems. But again, you can't tell your board, \"Oh, it's fine. I talked to the teams that they're good.\" My intuition's spot on because how do they know if your intuition is good or not?",
+      "zh": "(00:50:49):\n通常你会有更丰富的经验去分析这些抱怨，判断背后有哪些成因。总之，只要你持续地去和团队聊，你就会知道他们是否高效，然后就可以着手解决那些具体问题。但话说回来，你不能这样跟董事会讲：\"哦，没事，我跟团队聊过了，他们挺好的，我的直觉很准。\"因为他们凭什么知道你的直觉准不准？"
+    },
+    {
+      "en": "(00:51:17):\nThey're dealing with a huge portfolio and some of their leaders are talking to are good, and some of them have terrible intuition. How do they actually assess? I think it's tricky. What I've tried to do is basically two things. One, aligning engineering evaluation to the business and product goals. So I want us to be wholly accountable with the product goals. Well, we did a good job products like screwing up over there. Obviously, a lot of companies find comfort in doing that, but really we're here to support the product, to support our customers in doing something interesting. We're not here to build novel systems unless it supports the customer and the product.",
+      "zh": "(00:51:17):\n他们手里管着一大堆投资组合，他们接触的领导者中有些人不错，有些人的直觉糟糕透顶。他们究竟该怎么评估？我觉得这很棘手。我尝试做的基本上是两件事。第一，把工程的评估与业务和产品目标对齐。我希望我们对产品目标承担完整的责任。如果我们工程做得漂亮，产品那边却搞砸了，那也没意义。显然很多公司更愿意把责任切割开来图个安心，但我们真正的职责是支撑产品、支撑我们的客户去做有意思的事。除非能服务于客户和产品，否则我们并不是为了构建新颖的系统而存在的。"
+    },
+    {
+      "en": "(00:51:59):\nSo first try to align heavily there. Second, I think just showing the roadmap of the valuable things we've done in the last six months is really powerful. I think sometimes people are like, \"I don't have anything to put there.\" And you're like, \"Yeah, that's a real issue.\" Or if you have the ton of stuff to put there, that's great. I really find that if you just commit, show the number of meaningful, meaty things that have impact that you're doing and you can explain the impact, people will step back and give you space. If you can't populate that list, people will have concerns and rightly so, they should be concerned about that.",
+      "zh": "(00:51:59):\n所以第一步是尽量往那个方向对齐。第二，我觉得光是把过去六个月我们做过的有价值的事情列成一份路线图展示出来，就非常有力量。有时候人们会说：\"我没什么东西可以往上放。\"那你就得承认：\"是啊，这确实是个问题。\"反过来，如果你有一大堆东西可以放上去，那就很棒。我真的发现，只要你肯下功夫，把你做的那些有意义、有分量、有实际影响的事情列出来，并且能解释清楚它们的影响，人们就会退后一步，给你留出空间。如果你填不满这份清单，人们就会有顾虑——而且他们理应感到担忧。"
+    },
+    {
+      "en": "Lenny (00:52:36):\nIs there any metrics or tools or anything like that that you find useful too? Because these are all awesome piece of advice, but I imagine everyone is always just like, \"Give us this number we're tracking, give us this dashboard, see what engineers doing.\"",
+      "zh": "Lenny (00:52:36):\n有没有什么指标、工具之类的东西，你也觉得有用？因为这些建议都很棒，但我想大家总会说：\"给我们一个可以追踪的数字吧，给我们一个 dashboard，让我们看看工程师在干什么。\""
+    },
+    {
+      "en": "Will Larson (00:52:49):\nSo one of the most influential books in the last decade in software engineering leadership and infrastructure is Accelerate by Nicole Forsgren, Gene Kim, and I believe there's a third author on that one, but I'm forgetting right now. Really phenomenal book and it comes up with these four metrics. It comes up with lead time. It comes up with incident remediation time. It comes up with failure rate. And the fourth one of some sort. There's at least 50 different startups out there that are selling you dashboards that instrument these pieces of data and they want you to just evaluate your team on them.",
+      "zh": "Will Larson (00:52:49):\n过去十年在软件工程领导力与基础设施领域最有影响力的书之一，是 Nicole Forsgren、Gene Kim 写的《Accelerate》——我记得还有第三位作者，但一时想不起来了。这本书非常出色，它提出了四个指标：交付前置时间（lead time）、故障修复时间、失败率，还有第四个是什么来着。市面上至少有 50 家创业公司在向你推销 dashboard，把这些数据采集起来，然后希望你直接用它们来评估团队。"
+    },
+    {
+      "en": "(00:53:30):\nThe challenge is these are really good diagnosis metrics. And so hey, our deployments are slow. Why is that? How do we speed them up? But your deployments being slow doesn't make you a good company or a bad company, it just tells you where you should focus on improving. It doesn't actually change how you are. And similarly, if your lead time is quick or slow, it tells you where you should invest or it doesn't actually tell you if you should fire your engineers or something like that. That's way, way more details specific.",
+      "zh": "(00:53:30):\n问题在于，这些其实是很好的诊断指标。比如\"嘿，我们的部署很慢，为什么？怎么加快？\"但部署慢并不决定你是一家好公司还是坏公司，它只是告诉你该把改进的精力放在哪里，并不改变你本身的状况。同样，你的 lead time 是快还是慢，只是提示你该在哪里投入，并不能据此判断你是不是该把工程师开掉之类的事。那种判断要具体得多、细致得多。"
+    },
+    {
+      "en": "(00:54:00):\nSo people do like to see these metrics just like they see uptime metrics. A lot of engineers report on sprint points or stuff like that to their board, which are just totally, totally fake thing to be reporting on. But people get some comfort on it. So my biggest thing here is when people measure things, this isn't an engineering only problem, but when people measure, they take on the perspective of an expert and they can tell you why not to measure everything. They can tell you why every measure is wrong or inaccurate and they rule everything out and so they measure nothing and they go to someone who's not an expert and well actually there's no accurate measure to give.",
+      "zh": "(00:54:00):\n所以人们确实喜欢看这些指标，就像他们看系统可用性（uptime）指标一样。很多工程师会向董事会汇报 sprint 点数之类的东西，这完全是彻头彻尾的假指标。但人们从中能获得某种安慰。我在这件事上最大的感受是：当人们去衡量某件事时——这不只是工程领域的问题——他们会站在专家的视角，能告诉你为什么不该衡量这个、不该衡量那个，能说出每一个指标为什么是错的、不准确的，最后把所有指标都否掉，于是什么都不衡量。然后他们去找一个不是专家的人，说\"其实根本没有什么准确的指标可以给你\"。"
+    },
+    {
+      "en": "(00:54:37):\nThey're not an expert is like you don't know what you're doing. And so you just have to get comfortable measuring something that's not perfect, but you can actually measure and reporting on it and then the measure that's imperfect as people ask questions, that's an opportunity to educate people on why the measure is imperfect. What are some things that misses or kind of the lies from the conversation.",
+      "zh": "(00:54:37):\n可在对方听来，你不是专家就等于你不知道自己在干什么。所以你必须接受：衡量一些并不完美、但你确实能测出来的东西，并且把它汇报出去。而当有人对这个不完美的指标提出疑问时，那恰恰是一个机会，让你去教育大家：这个指标为什么不完美，它漏掉了什么，或者说它在对话中制造了哪些\"谎言\"。"
+    },
+    {
+      "en": "(00:54:59):\nMetrics are about educating the people consuming the metrics about the reality of the rich data underneath. They're not about this perfect data set that shows everything starting with something mediocre and the Dora metrics are really helpful for diagnosis, but if you have to, they can also be a good enough starting place to start reporting to your board or your CEO or to the other executives and then you're like, \"Oh, there's all these problems with them.\"",
+      "zh": "(00:54:59):\n指标的意义在于，让消费这些指标的人了解底下那些丰富数据的真实情况，而不是提供一个能展示一切的完美数据集。先从一个平庸的东西开始就好。DORA 指标对诊断问题非常有帮助，但如果实在没有别的，它们也足以作为一个起点，用来向董事会、CEO 或其他高管汇报。然后你会说：\"哦，这些指标有一堆问题。\""
+    },
+    {
+      "en": "(00:55:22):\nYes. There are all those problems with them, but that's this place you start and you educate people up from there to help them understand the nuances and that's how they become more sophisticated, understanding engineering, not by refusing to give them anything they can possibly measure.",
+      "zh": "(00:55:22):\n是的，它们确实有那一堆问题，但那是你的起点，你要从这里出发去教育大家，帮他们理解其中的细微差别。他们对工程的理解就是这样一点点变得成熟的——而不是靠拒绝提供任何可衡量的东西。"
+    },
+    {
+      "en": "Lenny (00:55:36):\nAwesome. I'm glad that was your answer because we had Nicole on the podcast and she talked through Dora and all the frameworks that she recommends. And she even actually shared some benchmarks that she points people to that give you some sense of just like, \"Are you in a good place roughly or not?\" So we'll point people to that episode to dig deeper. Awesome. I'm glad that you're a fan.",
+      "zh": "Lenny (00:55:36):\n太好了。我很高兴你是这么回答的，因为我们请过 Nicole 上播客，她讲了 DORA 以及她推荐的所有框架。她甚至分享了一些基准数据，会指引大家去看，让你大致判断\"我们现在的状态到底算好还是不好\"。我们会把听众引到那一期去深入了解。太棒了，很高兴你也认可这套东西。"
+    },
+    {
+      "en": "(00:55:55):\nOkay. Just a couple more questions before we get to our very exciting lightning round. One is around values, company values, org values. Do you have some really good advice for people for how to think about coming up with values? What do you share? What do you recommend to people that are trying to figure out what values they should define for their org and their company?",
+      "zh": "(00:55:55):\n好，在进入我们非常精彩的快问快答环节之前，还有几个问题。其中一个关于价值观——公司价值观、组织价值观。对于该如何思考、如何确立价值观，你有没有什么特别好的建议？你会跟那些正在琢磨该为自己的组织和公司定义什么价值观的人分享什么、推荐什么？"
+    },
+    {
+      "en": "Will Larson (00:56:14):\nI mean, values are really interesting, right? And different companies talk about values in different ways. I once worked at a company where the execs went to visit the Facebook campus. They saw the values written up on the wall and they took the Facebook values and wrote them up in our walls and that didn't do a whole lot. It maybe undermined people's confidence in the critical thinking of the executive team that just took these written up on Facebook walls and replicated it.",
+      "zh": "Will Larson (00:56:14):\n价值观这件事真的很有意思，对吧？不同公司谈价值观的方式各不相同。我曾经待过一家公司，高管们去参观 Facebook 园区，看到墙上写着的价值观，就把 Facebook 的价值观抄下来，写到了我们自己的墙上。这基本没起什么作用，反而可能削弱了大家对高管团队批判性思维能力的信心——他们就是把 Facebook 墙上的字照搬了一遍。"
+    },
+    {
+      "en": "(00:56:39):\nBut I think those values did work well for Facebook and those values were meaningful for Facebook. And so first you can't do is just steal values. Value cargo culting. Users first. Great Amazon value. A lot of companies aren't users first and that's okay, but what's not okay is when you put, \"Hey, we're users first,\" and then you actually show the decisions you're making and you clearly aren't users first.",
+      "zh": "(00:56:39):\n但我认为那些价值观对 Facebook 是有效的，对 Facebook 是有意义的。所以第一件不能做的事，就是直接偷别人的价值观，搞价值观的\"货物崇拜\"（cargo culting）。\"用户第一\"，这是亚马逊一条很棒的价值观。很多公司并不是用户第一，这没问题；有问题的是你写上\"嘿，我们用户第一\"，然后你实际做出的决策明摆着不是用户第一。"
+    },
+    {
+      "en": "(00:57:06):\nSo one of the things I think about is just honesty. And so good values have to be honest and so any value can be honest or there's no universally honest values. You can say something like, \"We're thrifty.\" Or we can say something like we spend as much as we need to get the best value. Those are totally different and good companies are run both ways. So the first rule I think about a lot is honesty. You actually do what you claim you do and the value. The second one is applicability. You have to have value that you can actually figure out how to apply to your work.",
+      "zh": "(00:57:06):\n所以我常想的一点就是诚实。好的价值观必须是诚实的，而任何一条价值观都可以是诚实的——不存在放之四海皆诚实的价值观。你可以说\"我们节俭\"，也可以说\"为了拿到最好的价值，该花多少我们就花多少\"。这两者完全不同，而两种做法都能经营出好公司。所以我反复强调的第一条规则是诚实：你声称自己做什么，你就真的在做那件事。第二条是可应用性。你的价值观必须是你真能想清楚怎么用到工作里的。"
+    },
+    {
+      "en": "(00:57:39):\nAnd so one of Stripe's values was no longer a value I believe, but it's optimized globally. And so optimized globally is a really interesting problem because sometimes you'll have something you wanted for interesting value. Sometimes you want to do something and you're like, \"Hey, I want to introduce a new programming language that's better for my team.\" For the organization overall, this is actually much worse for the organization so I'm not going to do it.",
+      "zh": "(00:57:39):\nStripe 曾经有一条价值观叫\"全局最优\"（optimize globally），我记得现在已经不是了。全局最优是个很有意思的难题，因为有时候你会遇到这样的情况：你想做某件事，比如\"嘿，我想引入一门对我的团队更好的新编程语言\"。但对整个组织来说，这其实糟糕得多，所以我不会这么做。"
+    },
+    {
+      "en": "(00:58:03):\nUber didn't have this as a written value, but implicitly Uber's value was do what's good for your team and ignore everyone else because that will slow us down. So the two different companies had opposite values, but they're both very applicable. It's like how should we navigate decisions? Should I optimize for my team or for the organization? So those are applicable to real problems and they were honest where Uber was just like, \"Don't worry about other people.\" Make it work for your team. And that's how they moved so fast because they just didn't worry.",
+      "zh": "(00:58:03):\nUber 没有把这条写成明文价值观，但它隐含的价值观是：做对你团队有利的事，别管其他人，因为那会拖慢我们。所以两家公司持有完全相反的价值观，但两者都非常可应用。它回答的是：我们该怎么做决策？我该为我的团队优化，还是为整个组织优化？这些都对应着真实的问题，而且它们是诚实的——Uber 就是直说\"别操心别人，先把你自己团队的事搞定\"。他们之所以能跑那么快，就是因为他们压根不操心这些。"
+    },
+    {
+      "en": "Lenny (00:58:32):\nWasn't their value of toe-stepping, encouraging toe-stepping, something like that?",
+      "zh": "Lenny (00:58:32):\n他们不是有一条价值观叫\"踩别人的脚\"、鼓励踩别人的脚之类的吗？"
+    },
+    {
+      "en": "Will Larson (00:58:36):\nLet builders build toe stepping. There were a number of values that could be interpreted in different ways and sometimes they got weaponized in various ways as all values do. But these are both interesting in different ways. And so number one is honest and two is applicable. Three is I think the last thing for a good value is this idea of reversibility. So there's some values that aren't actually usable. And so here's a good example. We build good software. Okay. But why would you ever not build good software? That doesn't make sense or we solve customer problems that matter. Good.",
+      "zh": "Will Larson (00:58:36):\n\"让建造者去建造\"（Let builders build）、\"踩别人的脚\"（toe stepping）。有好几条价值观可以被解读成不同的意思，有时也会像所有价值观一样，被人以各种方式武器化。但这两条各有各的有趣之处。所以第一条是诚实，第二条是可应用。第三条，我认为好价值观的最后一点，是\"可反转性\"这个概念。有些价值观其实根本用不上。举个好例子：\"我们打造优秀的软件。\"好吧，可你什么时候会不打造优秀的软件呢？这说不通。或者\"我们解决重要的客户问题\"。很好。"
+    },
+    {
+      "en": "(00:59:22):\nWhat company doesn't think they're solving customer problems that matter? And so there's certain values that just you can't apply. And so I think of these as identity values. These are really just you describing who you want to be or we care about our customers. Great. But who would say they don't care about that? There's certain values that I think of as just identity values and they're not wrong to have identity values, they just aren't very useful.",
+      "zh": "(00:59:22):\n哪家公司不认为自己在解决重要的客户问题呢？所以有些价值观你就是没法应用。我把这类叫作\"身份型价值观\"，它们其实只是在描述你想成为什么样的人。比如\"我们关心客户\"。很好，但谁会说自己不关心客户？有些价值观在我看来就只是身份型价值观。拥有身份型价值观并没有错，只是它们不太有用。"
+    },
+    {
+      "en": "(00:59:51):\nYou can't actually use them for anything. And so I just always push people not to spend too much time on these because they feel good when you're an executive team debating what are these identity values? It's like we're kind to other people or sure that sounds good. We're a family. Sure, that sounds good. That one I guess is a little bit reversible. There's Netflix, which is like, \"We're a team like a sports team. We're not a family.\" And so a little bit reversible, but not perfectly.",
+      "zh": "(00:59:51):\n你实际上拿它们做不了任何事。所以我总是劝大家别在这上面花太多时间，因为当高管团队坐在那儿讨论这些身份型价值观时，感觉是挺好的：\"我们善待他人\"——嗯，听着不错；\"我们是一家人\"——嗯，听着不错。不过后面这条我觉得还算有点可反转性。Netflix 就说：\"我们是一支团队，像一支运动队，我们不是一家人。\"所以它有一点可反转，但不彻底。"
+    },
+    {
+      "en": "(01:00:20):\nBut yeah, these are the three that I found really useful for any value. Is it honest? Is it applicable? And can you reverse it? And if not, it's probably actually not helping the team make decisions.",
+      "zh": "(01:00:20):\n总之，这三条是我觉得对任何价值观都真正有用的检验：它诚实吗？它可应用吗？它能被反转吗？如果不能，那它多半其实帮不了团队做决策。"
+    },
+    {
+      "en": "Lenny (01:00:30):\nThese are great. It reminds me a lot of... I was there during Airbnb's period of coming up with values. Something that I would maybe add and maybe fits into one of these buckets is it needs to be clear who doesn't? There needs to be a group that doesn't quite fit because if everyone fits, you're not doing anything useful. What's the point? Which feels weird to say, why would not everyone fit in our big group of awesome company? But it's clear who is not a good fit, who doesn't belong basically. It's kind of like a cult a little bit like, \"Who's not in our cult? Who doesn't belong?\"",
+      "zh": "Lenny (01:00:30):\n这几条太棒了。这让我想起……Airbnb 确立价值观的那段时间我就在那儿。我可能会补充一点，也许它能归进你说的某一类：必须清楚地界定谁不符合。得有一群人是明显不太契合的，因为如果所有人都符合，那你这条价值观就没起任何作用，意义何在？这话听起来有点怪——为什么会有人不适合我们这家超棒的公司这个大集体呢？但你确实得清楚谁不合适、谁不属于这里。这有点像邪教的味道：\"谁不在我们这个教里？谁不属于我们？\""
+    },
+    {
+      "en": "Will Larson (01:00:59):\nBut I agree. If it doesn't apply to anyone, then why bother saying it? It doesn't mean anything. And you could say it's actually the hiring filter where there are people who you've explicitly chosen not to hire because this wouldn't apply to them. Then I think it's useful because it helps you actually figure out who to bring in. But if it doesn't apply to anyone you're hiring or anyone that you have in the company, then it's just isn't worth having because you already have too many values. You are already trying to get rid of values because you have 17 and you need to get down to four where people can remember them. So if it doesn't apply to anyone, why bother having it at all?",
+      "zh": "Will Larson (01:00:59):\n我同意。如果它对任何人都不适用，那何必说它？它没有任何含义。你也可以把它看成一道招聘筛子：有些人你明确决定不招，正是因为这条价值观对他们不适用。那我觉得它就有用了，因为它帮你真正搞清楚该招什么人进来。但如果它对你要招的任何人、对公司里现有的任何人都不适用，那就不值得留着，因为你的价值观本来就太多了。你已经在想办法删减价值观了——你有 17 条，得砍到 4 条，让大家能记住。所以如果它对谁都不适用，那还留着它干嘛？"
+    },
+    {
+      "en": "Lenny (01:01:32):\nYeah. Integrity is a common one. Integrity. Everyone has that. Nobody wouldn't want integrity. What is unique?",
+      "zh": "Lenny (01:01:32):\n对。\"正直\"就是很常见的一条。正直，每家公司都有。没人会不想要正直。那什么才是独特的？"
+    },
+    {
+      "en": "Will Larson (01:01:38):\nWe're a non-integrity company. We're the company that thinks integrity is bad. That's not a real thing.",
+      "zh": "Will Larson (01:01:38):\n我们是一家不讲正直的公司，我们认为正直是坏事——这根本不存在嘛。"
+    },
+    {
+      "en": "Lenny (01:01:45):\nThe other one I'll add to is honest. So Airbnb, we had six values initially. One of them was simplify and a year or two later everyone just realized we're not actually good at this. We want to simplify, but we're not great at this skill and values should describe who you are not who you want to be and aspire to be. So they cut two values including that one, and they're just like, \"Let's just do these four because this is actually who we are. Let's be honest with ourselves.\"",
+      "zh": "Lenny (01:01:45):\n我再补一条：\"诚实\"。Airbnb 最初有六条价值观，其中一条是\"化繁为简\"。一两年后大家都意识到，我们其实并不擅长这个。我们希望做到简化，但我们在这项能力上并不出色。而价值观应该描述你是谁，而不是你想成为谁、渴望成为谁。所以他们砍掉了两条，包括这一条，然后说：\"我们就守住这四条吧，因为这才是真实的我们。对自己诚实一点。\""
+    },
+    {
+      "en": "(01:02:11):\nOkay, final question. I wanted to visit Failure Corner, something that I've added recently to this podcast where people share a story of failure. And you have this amazing post about your experience with Digg and the rewrite that you all went through. I think it was the version four of Digg. Can you just tell that story and what happened? How much of a mess it ended up being?",
+      "zh": "(01:02:11):\n好，最后一个问题。我想聊聊\"失败角\"（Failure Corner），这是我最近在这个播客里新加的环节，请嘉宾分享一个失败的故事。你写过一篇很棒的文章，讲你在 Digg 的经历，以及你们那次重写。我记得是 Digg 的第四版。能讲讲那个故事吗？发生了什么？最后到底有多一团糟？"
+    },
+    {
+      "en": "Will Larson (01:02:33):\nYeah, Dig V4 is... I mean, it's still something I have a lot of fond memories for. There's one picture that I've kept and there's a picture of a lot of the engineers around this table in the middle of this giant office and they're serving sushi. We had waiters, caterers come in that day. They're serving sushi. They have plates with champagne flutes on it. There was a full bar and we're all around this table because the site is not up.",
+      "zh": "Will Larson (01:02:33):\n嗯，Digg V4……说实话，我对它还是有很多美好的回忆。我一直留着一张照片：一群工程师围坐在一间巨大办公室中央的一张桌子旁，有人在给他们上寿司。那天我们请了服务员、请了餐饮团队进来，端上寿司，托盘上还摆着香槟杯。旁边有个完整的吧台。我们全都围着那张桌子，因为网站起不来。"
+    },
+    {
+      "en": "(01:03:03):\nAnd so Digg before essentially what Kevin Rose or the board or some combination there realized is that Digg was losing to the social networks and that this idea of aggregated news was going to be outcompeted by the Twitters, the Facebooks, et cetera, if we didn't find a way to move to have a social component for it. It even outcompeted by Reddit longterm was kind of the fear. Although at the time that that was far from obvious. And so we needed to move to support social functionality and the previous version we simply couldn't get it to work.",
+      "zh": "(01:03:03):\n在那之前，Digg 的情况大致是这样：Kevin Rose、董事会，或者是他们两者共同意识到，Digg 正在输给社交网络。新闻聚合这个思路，会被 Twitter、Facebook 之类的产品打败，除非我们找到办法给它加上社交属性。大家还担心，长远来看甚至会被 Reddit 超过——尽管在当时这一点还远不明显。所以我们必须转向支持社交功能，而在上一个版本里，我们根本没法把它跑通。"
+    },
+    {
+      "en": "(01:03:39):\nSo the decision that was done, I think two and a half years before I joined, and the shift about six months after I joined was they needed to do a complete rewrite in order to get there. This is a decision that never works out for anyone. So I think as someone with more experience, I could have predicted this wasn't going to work out. But I was earlier in my career. My PM counterpart at Yahoo, Das Kofinovsky. He went to Yahoo and he's like, \"Come to Digg.\"",
+      "zh": "(01:03:39):\n于是就有了那个决定——大概在我加入前两年半做出的，而真正的切换发生在我加入约六个月之后：他们需要做一次彻底的重写才能实现目标。这种决定，从来没有人成功过。所以我想，如果换成经验更丰富的我，应该能预料到这条路走不通。但那时我还处在职业生涯早期。我在 Yahoo 的产品经理搭档 Das Kofinovsky，他去了 Yahoo，然后跟我说：\"来 Digg 吧。\""
+    },
+    {
+      "en": "(01:04:10):\nWorst case you'll make a couple hundred thousand in a year. Worst case. Probably really great outcome. Anyway, that's not what happened. The worst case was a little bit optimistic. So we go and the CEO got fired two days before I joined. So the current CEO left and then Kevin Rose came back for about six months, something like that. And we're just on the death march trying to get this thing out.",
+      "zh": "(01:04:10):\n\"最差的情况，你一年也能挣个几十万美元。最差情况啊。大概率结果会非常好。\"总之，事情并不是这样发展的。那个\"最差情况\"有点太乐观了。我们过去之后，CEO 在我入职前两天被开掉了。当时的 CEO 走了，然后 Kevin Rose 回来接手了大概六个月，差不多是这样。而我们就在一场\"死亡行军\"里，拼命想把这东西发出去。"
+    },
+    {
+      "en": "(01:04:37):\nSo we pushed really hard. This was before the cloud for the most part. So we wiped pretty much all of our existing servers to re-image them to the new software. We try to bring the site up and just keeps crashing. And so it basically takes us a month to get it fully functional again. And so that day sitting around that table with champagne and sushi, that's just like day one. And by 30 days in, most people aren't even trying to get the site back up anymore.",
+      "zh": "(01:04:37):\n我们非常拼。那时候基本上还没有云。所以我们几乎把现有服务器全部清空，重新装上新软件的镜像。我们试着把网站拉起来，结果它一直崩。最后花了整整一个月，才让它完全恢复功能。所以那天围着桌子喝香槟、吃寿司，其实只是第一天。到了第 30 天，大多数人已经不再尝试把网站救回来了。"
+    },
+    {
+      "en": "(01:05:08):\nThere's maybe five of us who are still trying. And we did. I think that was a really powerful moment for me. I think in the first two days myself and Rich Schumacher, one of the other engineers, we had to write a caching system from scratch, which got us half the way up. Really a terrible way to do software on a side note. I'm not recommending this to anyone. This was a series of anti-patterns kludged into a launch. But we got it partially up, but we had to restart it every 12 months.",
+      "zh": "(01:05:08):\n大概只剩五个人还在试。而我们真的做到了。我觉得那对我来说是个非常有力量的时刻。头两天里，我和另一位工程师 Rich Schumacher 不得不从零写了一套缓存系统，这让网站恢复了一半。顺便说一句，这真是做软件的糟糕方式，我不推荐任何人这么干。那就是一堆反模式硬凑出来的上线。但我们确实让它部分跑起来了，只是每 12 个月就得重启一次。"
+    },
+    {
+      "en": "(01:05:41):\nEvery 12 hours, every server had to be restarted even with the caching mechanism. And then about three weeks after that, I finally figured out what the core bug was, that was bringing us down every 12 hours. It was this incredibly simple issue that had just been hard to debug, basically related to the way that Python initiates variables used as default parameters. It's something super silly and we just had someone who hadn't written Python before who was working on the API code, so they didn't realize it's gotcha.",
+      "zh": "(01:05:41):\n是每 12 小时——即便有了缓存机制，每台服务器每 12 小时都得重启一次。大约三周之后，我终于找到了那个核心 bug，就是它让我们每 12 小时挂一次。那是个极其简单的问题，只是很难调试，基本上跟 Python 初始化用作默认参数的变量的方式有关。特别蠢的一个坑，而我们当时有位没写过 Python 的人在写 API 代码，所以他不知道这是个陷阱。"
+    },
+    {
+      "en": "(01:06:15):\nThen no one else caught it when it was reviewed and it just took a long time to debug. It was such a non-obvious. It didn't break anything, it was just doing a lot of extra load on the servers. We finally figured it out and it was just really remarkable experience pulling through. And you know what? The company still went to zero. So we had this at launch. I think we did this heroic, heroic stretch to get it working.",
+      "zh": "(01:06:15):\n代码评审时也没人发现，然后就调试了很久。它太不显眼了：它不会让任何东西报错，只是给服务器增加了大量额外负载。我们最终把它找出来了，那段熬过来的经历真的很难忘。可你知道吗？公司最后还是归零了。我们在上线时经历了这一切，我觉得我们是为了让它跑起来，做了一次英雄式的、极其艰苦的冲刺。"
+    },
+    {
+      "en": "(01:06:43):\nA couple weeks after that, a new CEO came in, did a round of layoffs. This is back I think 2012. The team nine months after I started was down to 30 people from about a hundred and it went downhill from there, from a business perspective. But we launched a lot of functionality, has really learned just a tremendous amount. And it kind of shaped what I think about in terms of early in your career, getting learning and going into a company that is maybe having a rough time.",
+      "zh": "(01:06:43):\n几周之后，新 CEO 上任，做了一轮裁员。我记得那是 2012 年。我入职九个月后，团队从大约一百人缩到了三十人，之后从业务角度看就一路下坡。但我们上线了很多功能，也真的学到了海量的东西。这在很大程度上塑造了我现在的看法：在职业生涯早期，最重要的是获得学习，哪怕进的是一家处境艰难的公司。"
+    },
+    {
+      "en": "(01:07:15):\nI became a manager two and a half years into my career. Basically running the entire engineering team there because everyone who had a lick of sense quit or got laid off, and it was just complete idiot me trying to be the manager for the engineering org, wasn't qualified and no one would've given me that job, but I was the only one dumb enough to take it at that point. I learned so much and I really the kernel that turned into my entire career where it was that opportunity, even though at the time it was pretty grim.",
+      "zh": "(01:07:15):\n我在工作两年半时就当了经理，基本上是在管整个工程团队——因为凡是有点脑子的人都辞职了或者被裁了，剩下就是我这个彻头彻尾的傻子，去当工程组织的经理。我并不够格，正常情况下没人会给我这个职位，但当时只有我傻到愿意接下来。我学到了太多东西，那其实就是后来长成我整个职业生涯的那颗种子——就是那个机会，尽管当时看起来相当灰暗。"
+    },
+    {
+      "en": "Lenny (01:07:49):\nThat's an amazing story. I feel like a lot of these experiences were in the moment, it's just like, \"What is going on? This is so bad and hard,\" end up being the most interesting and looking back end up being the most biggest teaching experiences. The ones you like bond over with people you work with like Apple. It always comes to mind where it's just like Steve Jobs's joke, people like crazy and then they look back and that was the best moment in my career.",
+      "zh": "Lenny (01:07:49):\n这个故事太精彩了。我感觉很多这类经历，在当下只会觉得：\"这到底怎么回事？太糟了、太难了。\"但回头看，它们往往最有意思，也是最大的成长来源。就是那种你会和同事一起反复回味、彼此结下情谊的经历，比如 Apple。我总会想到 Steve Jobs 那个说法：当时觉得要疯了，回头看却是我职业生涯里最好的时刻。"
+    },
+    {
+      "en": "Will Larson (01:08:12):\nYou would never voluntarily take on a lot of these really challenging things, but sometimes when they show up, you're with a group of people you really respect, you love working with and you want to overcome together. And that's really powerful experience. Even if Uber China was similar where if someone had been like, \"Hey, do you want to go work on this Uber China migration?\" I would've been like, \"Absolutely not.\" But no one asked. They're just like, \"Get this done,\" and so we did. I think these things are pretty remarkable.",
+      "zh": "Will Larson (01:08:12):\n这些极具挑战的事情，你绝不会主动去揽。但有时候它们就那么出现了，而你身边是一群你真正敬重、真心喜欢共事的人，你们想一起把它扛过去。那是非常有力量的体验。Uber 中国那次也类似：如果有人问我\"嘿，你想去做 Uber 中国的迁移吗？\"我一定会说\"绝对不干\"。但没人问我，他们只是说\"把这事搞定\"，于是我们就搞定了。我觉得这类经历都挺了不起的。"
+    },
+    {
+      "en": "Lenny (01:08:39):\nAnd just to be clear, so Digg was down for a month basically during this period? Is that...",
+      "zh": "Lenny (01:08:39):\n我确认一下，所以那段时间 Digg 基本上是宕机了一个月？是这样吗……"
+    },
+    {
+      "en": "Will Larson (01:08:43):\nSo it basically didn't work properly for much of the month. It was like read only was back up in about three days, but the vast majority of the actual user functionality just wasn't working properly for pretty much an entire month and it was not that good. I mean not great, but that wasn't the biggest problem Digg had at that point. But it was one of the biggest problems that had at that point and it wasn't a real sign of things likely to go well for us. But like I said, you learn from those and I'm really proud that we and the team got it working, got it running even if ultimately we still went to zero and ran out of money and kind of sold for parts.",
+      "zh": "Will Larson (01:08:43):\n准确说，是那一个月里大部分时间它都没法正常工作。只读模式大概三天就恢复了，但绝大多数真正的用户功能，几乎整整一个月都不能正常用，体验很不好。我是说，不算好——但那还不是 Digg 当时最大的问题。不过它确实是当时最大的问题之一，也不是个预示我们后面会顺利的信号。但就像我说的，你能从这些事里学到东西。我很自豪我们、整个团队最终把它跑通了、跑起来了，即使最后我们还是归零、钱烧光了，算是被拆开卖掉了。"
+    },
+    {
+      "en": "Lenny (01:09:32):\nDo you think Digg could have made it? There was a world where Digg would've been a hugely successful business or do you think it was just way too late and it's the wrong product?",
+      "zh": "Lenny (01:09:32):\n你觉得 Digg 本来有机会成吗？是否存在某个平行世界，Digg 会成为一家极其成功的企业？还是说你觉得已经太晚了，产品方向本身就错了？"
+    },
+    {
+      "en": "Will Larson (01:09:39):\nThe thing that really killed Digg is the change. It wasn't SEO driven. So monetization was from ads. Well, many companies including Digg claimed that it was the first in kind of stream, in feed like advertising company where Twitter has ads within the tweets or Facebook does. But Digg did that before Facebook or Twitter really innovated the ad format. But the vast majority of monetization was on these... We call them permalink pages, which is page 40. Then article we crawled and the vast majority of traffic for that was driven by Google search. And so there was an SEO change, which really is the thing that started creating the urgency for us to launch this migration.",
+      "zh": "Will Larson (01:09:39):\n真正杀死 Digg 的是那次改动。它不是 SEO 驱动的——收入来自广告。很多公司，包括 Digg，都声称自己是第一个做信息流内嵌广告的公司，就像 Twitter 把广告插在推文之间、Facebook 那样。Digg 做这件事的时候，Facebook 和 Twitter 还没真正在广告形式上做出创新。但绝大部分变现其实来自那些……我们叫 permalink 页面（固定链接页），也就是第 40 号页面，然后是我们抓取来的文章，而这些页面的绝大多数流量都由 Google 搜索带来。后来 SEO 规则变了，这才是真正让我们急着上线这次迁移的原因。"
+    },
+    {
+      "en": "(01:10:20):\nSEO changed, traffic started going down, monetization was driven by that. And so we were already on fire by the time we tried to launch this. But I do think that I still want something like what Digg was trying to become today. Social news based on like what my friends are actually reading and liking merged with a global index of similar users who are interested in similar topics. It's still a product that I think Google Reader has some kind of similar components to it.",
+      "zh": "(01:10:20):\nSEO 一变，流量开始下滑，而变现又依赖这些流量。所以我们尝试上线新版本的时候，公司其实已经在着火了。但我确实觉得，直到今天，我依然想要一个类似 Digg 当年想成为的那种产品：基于朋友们真正在读、真正喜欢的内容做社交新闻，再融合一个由兴趣相近的相似用户构成的全局索引。这仍然是我认为有价值的产品，Google Reader 也有某些类似的组成部分。"
+    },
+    {
+      "en": "(01:10:49):\nThese are both interesting products solving interesting problems that have not for whatever reason been successful as businesses. And I do think there's a gap there still, but there's a lot of people trying unsuccessfully to fill it and there must be a reason why people struggle to fill it despite so many people trying.",
+      "zh": "(01:10:49):\n这两个都是有意思的产品，解决的是有意思的问题，但不知为何都没能成为成功的生意。我确实认为那个空白还在，只是有很多人在尝试填补却都没成功——既然这么多人试过还是填不上，背后一定有原因。"
+    },
+    {
+      "en": "Lenny (01:11:06):\nAwesome. Will, is there anything else you want to share or leave people with before we get to our very fast lightning round because I know you have to run in about five minutes?",
+      "zh": "Lenny (01:11:06):\n太棒了。Will，在我们进入非常快的闪电问答之前，你还有什么想分享或者留给听众的吗？我知道你大概五分钟后就得走了。"
+    },
+    {
+      "en": "Will Larson (01:11:16):\nI think we've covered a lot of it. New book coming out. New book coming out in February, Engineering Executive's Primer, O'Reilly. But that's probably it.",
+      "zh": "Will Larson (01:11:16):\n我觉得该聊的都聊得差不多了。新书要出了，二月上市，《Engineering Executive's Primer》，O'Reilly 出版。大概就这些。"
+    },
+    {
+      "en": "Lenny (01:11:25):\nAwesome. Where do people find that? I know it's on O'Reilly. You can look at a preview of it even today, right?",
+      "zh": "Lenny (01:11:25):\n太好了。大家在哪儿能找到？我知道 O'Reilly 上有，现在就能看预览版，对吧？"
+    },
+    {
+      "en": "Will Larson (01:11:29):\nYeah. O'Reilly, you can see the early copy. You can order it on Amazon as well, but it won't be shipping until February.",
+      "zh": "Will Larson (01:11:29):\n对。O'Reilly 上能看到早期版本。你也可以在 Amazon 上下单，但要到二月才会发货。"
+    },
+    {
+      "en": "Lenny (01:11:37):\nOkay. And then just to be clear, who's this for? It's for engineering executives by the sound of it.",
+      "zh": "Lenny (01:11:37):\n好的。再确认一下，这本书是写给谁的？听书名像是写给工程高管的。"
+    },
+    {
+      "en": "Will Larson (01:11:42):\nIt's for engineering executives, but more so like anyone who wants to be one, anyone who's trying to figure out how to work with an engineering executive. So I think if you are struggling to understand why your CTO keeps doing boneheaded things, or if you want to side manage them, you're the head of product and you can't get the CTO to stop complaining about the engineers need more interesting projects to work on, this might be useful for you too.",
+      "zh": "Will Larson (01:11:42):\n是写给工程高管的，但更多是写给任何想成为工程高管的人，以及任何想搞清楚怎么跟工程高管打交道的人。所以如果你一直搞不懂自己的 CTO 为什么老干蠢事，或者你想“横向管理”他——比如你是产品负责人，却没法让 CTO 停止抱怨工程师需要更有意思的项目——这本书可能对你也有用。"
+    },
+    {
+      "en": "Lenny (01:12:04):\nAmazing. Okay. Ready for the lightning round?",
+      "zh": "Lenny (01:12:04):\n太好了。好，准备好进入闪电问答了吗？"
+    },
+    {
+      "en": "Will Larson (01:12:07):\nLet's do it.",
+      "zh": "Will Larson (01:12:07):\n来吧。"
+    },
+    {
+      "en": "Lenny (01:12:08):\nWhat are two or three books you've recommended most to other people?",
+      "zh": "Lenny (01:12:08):\n你最常推荐给别人的两三本书是什么？"
+    },
+    {
+      "en": "Will Larson (01:12:11):\nSo I talked about Thinking in Systems and Primer. I talked about Good Strategy, Bad Strategy, but I'll give you a third one, which is Don't Think of an Elephant by George Lakoff. It's a really interesting book about framing things in conversations that has really changed how I communicate.",
+      "zh": "Will Larson (01:12:11):\n我提过《Thinking in Systems》（系统之美）和《Primer》，也提过《Good Strategy, Bad Strategy》（好战略，坏战略）。我再给你第三本：George Lakoff 的《Don't Think of an Elephant》（别想那只大象）。这是一本非常有意思的书，讲的是如何在对话中设定框架，它真的改变了我的沟通方式。"
+    },
+    {
+      "en": "Lenny (01:12:24):\nAmazing. Favorite recent movie or TV show you've really enjoyed?",
+      "zh": "Lenny (01:12:24):\n太棒了。最近有没有特别喜欢的电影或电视剧？"
+    },
+    {
+      "en": "Will Larson (01:12:28):\nI don't watch much TV or many movies anymore, but something I do still watch is Top Chef with my wife. She's a Top Chef, super fan. And there's something just very relaxing from these formulaic structured shows where you kind of know what's going to happen. There's no real consequences that matter too much and just escaping from real life to these formulas can be pretty peaceful.",
+      "zh": "Will Larson (01:12:28):\n我现在不怎么看电视和电影了，但有一档还在看，就是和我太太一起看《Top Chef》（顶级大厨）。她是《Top Chef》的超级粉丝。这种套路化、结构固定的节目有种让人放松的东西——你大概知道接下来会发生什么，没有什么真正要紧的后果，从现实生活里逃进这些套路里，其实挺安宁的。"
+    },
+    {
+      "en": "Lenny (01:12:50):\nNo one has ever mentioned Top Chef before, so that's fun. Do you have a favorite interview question that you like to ask candidates that you're interviewing for a job?",
+      "zh": "Lenny (01:12:50):\n从来没有人提过《Top Chef》，挺有意思。面试候选人的时候，你有没有特别喜欢问的问题？"
+    },
+    {
+      "en": "Will Larson (01:12:58):\nA lot of my interviews now are trying to help people decide if they actually want to join a company. And so my favorite question I ask now is like, \"Hey, we've really loved you. You're going to come through. I think you're going to get a lot of offers from other companies too. I bet you'll have three or four really compelling offers because you're a fantastic candidate. How are you going to figure out really specifically which of those options are right for you?\"",
+      "zh": "Will Larson (01:12:58):\n我现在很多面试其实是在帮对方判断他们到底要不要加入这家公司。所以我最喜欢问的问题是：“嘿，我们非常喜欢你，你会通过的。我觉得你也会拿到很多其他公司的 offer。我猜你会有三四个很有吸引力的 offer，因为你是个非常出色的候选人。那你打算怎么具体判断，这些选项里哪一个才真正适合你？”"
+    },
+    {
+      "en": "(01:13:22):\nI think it forces people to tell you what they want and then you tell them why you have that more than anyone else, and then you can actually pitch them on what matters versus pitching on things that don't.",
+      "zh": "(01:13:22):\n我觉得这个问题会迫使对方告诉你他们想要什么，然后你就能告诉他们，为什么你这里比别处更能满足这一点。这样你就能针对真正重要的东西去说服他们，而不是在无关紧要的事情上白费口舌。"
+    },
+    {
+      "en": "Lenny (01:13:31):\nLove that. Do you have a favorite life motto that you often come back to share with friends, find useful either in work or in life?",
+      "zh": "Lenny (01:13:31):\n很喜欢这个。你有没有一句常拿出来跟朋友分享的人生格言，在工作或生活里觉得特别有用的？"
+    },
+    {
+      "en": "Will Larson (01:13:40):\nNo mottos, but I can think of two things I thought about a lot. At Uber is something I talk to people a lot because it was a challenging time for much of it. It was there's no way around, just through.And that was like, \"Hey, we're not going to dodge around this. We're going to gut through it and we're going to get to the other side and then we're going to be there.\" What I think about a lot more now is, will anyone remember what we decided in six months? Because I think people stress out about a lot of decisions, but I increasingly believe most decisions people stress out about just aren't that important.",
+      "zh": "Will Larson (01:13:40):\n没有格言，但我能想到两句我经常琢磨的话。在 Uber 时的那句我常跟人讲，因为那段时间大部分都很难熬。那句话是：没有绕过去的路，只有穿过去的路。意思就是：“嘿，我们不躲，我们硬扛过去，走到另一头，然后我们就到了。”而现在我想得更多的是：六个月后，还有人记得我们今天的决定吗？因为我觉得人们会为很多决策焦虑，但我越来越相信，大多数让人焦虑的决策其实没那么重要。"
+    },
+    {
+      "en": "(01:14:11):\nSo I'm like, \"Will anyone care in six months what we did here?\" And the answer is no. Just do something reasonable and let's move on to the next more important thing.",
+      "zh": "(01:14:11):\n所以我会问：“六个月后，还有人在乎我们在这儿做了什么吗？”答案是不在乎。那就做个合理的选择，然后去处理下一件更重要的事。"
+    },
+    {
+      "en": "Lenny (01:14:17):\nI love that. You've done a lot of writing. Is there a piece that you've written that you feel like is underappreciated that no one really totally got and hasn't spread and you're like, \"Ah, I'm so proud of that one\"?",
+      "zh": "Lenny (01:14:17):\n我很喜欢这个。你写了大量文章。有没有哪一篇你觉得被低估了——没什么人真正读懂，也没传播开，而你自己心里想着“啊，我真为这篇骄傲”？"
+    },
+    {
+      "en": "Will Larson (01:14:30):\nMaybe the piece I'm most proud of from last year was Hard To Work With. So Hard To Work With is basically I see a lot of people who are incredibly talented, but they try to hold their peers to a high standard and then they're viewed as combative or difficult to work with. And this one comes from a core struggle of my early career where I kept trying. I thought I was holding people accountable and people were just like, \"You suck to work with.\"",
+      "zh": "Will Larson (01:14:30):\n去年我最自豪的一篇可能是《Hard To Work With》（难以共事）。这篇的核心是：我看到很多极有才华的人，他们试图用高标准要求同事，结果被视为好斗、难以共事。这来自我职业生涯早期的一个核心困境：我一直在努力，我以为自己是在让大家负起责任，而别人的反应是“跟你共事真难受”。"
+    },
+    {
+      "en": "(01:14:58):\nAnd I was like, \"But I'm just trying to have a high standard. Isn't that what we want?\" And talk about honest values. Every company is like, \"We have high standards,\" and you're like, \"Well, let's do it.\" And then they're like, \"We don't have high standards here. You suck.\" So that one is one that really is so transformational to me, and I think it really hits some people hard because I think a lot of people really go their entire career without figuring this one out.",
+      "zh": "(01:14:58):\n我当时想：“可我只是想坚持高标准啊，这不正是我们想要的吗？”说到真实的价值观——每家公司都说“我们有高标准”，你说“那我们就这么做吧”，然后他们说“我们这儿没有高标准，你这人真讨厌”。所以这篇文章对我来说是真正具有转变意义的，我觉得它也狠狠击中了一些人，因为很多人可能整个职业生涯都没想明白这件事。"
+    },
+    {
+      "en": "(01:15:20):\nAnd they're some of the most talented, hardest working people you'll ever work with and can't quite land this one idea that's holding them back. And they care so much and they are often despised because they care so much. I think this is one that I hope more people will read over times and there's a really important lesson for me in there.",
+      "zh": "(01:15:20):\n他们往往是你能遇到的最有才华、最勤奋的一批人，却始终没能落地这一个卡住他们的想法。他们那么在意，却常常正因为太在意而被厌恶。我希望随着时间推移有更多人读到这篇，里面有一个对我极其重要的教训。"
+    },
+    {
+      "en": "Lenny (01:15:42):\nWell, we will link to it in the show notes and help more people discover it. Two last questions. Where can folks find you online if they want to reach out and maybe follow up on questions? And how can listeners be useful to you?",
+      "zh": "Lenny (01:15:42):\n我们会在节目笔记里放上链接，让更多人发现它。最后两个问题。如果大家想联系你、追问一些问题，在网上哪里能找到你？以及听众能怎么帮到你？"
+    },
+    {
+      "en": "Will Larson (01:15:51):\nSo find me online, lethain.com, lethain.com. All my writing, my books, everything links linked there. And the biggest thing that I'm thinking about right now is just strategy. So really curious for folks who are thinking about strategy, who think they've done product, business, or engineering strategy well. Would love to hear from folks what they're thinking about, what's actually worked and maybe what are the lies that have not turned out to work that they thought might work earlier in their journey.",
+      "zh": "Will Larson (01:15:51):\n网上找我：lethain.com，lethain.com。我所有的文章、书，所有东西都在那儿有链接。我现在最关心的一件事就是战略。所以我特别想听听那些正在思考战略、觉得自己把产品战略、业务战略或工程战略做得不错的人的想法。很想知道他们在思考什么、什么真的奏效了，以及有哪些他们早年以为会有效、后来发现根本行不通的“谎言”。"
+    },
+    {
+      "en": "Lenny (01:16:19):\nAmazing. Will, thank you so much for being here.",
+      "zh": "Lenny (01:16:19):\n太棒了。Will，非常感谢你来参加节目。"
+    },
+    {
+      "en": "Will Larson (01:16:23):\nThank you so much. This is really fantastic.",
+      "zh": "Will Larson (01:16:23):\n非常感谢。这次聊得真的很棒。"
+    },
+    {
+      "en": "Lenny (01:16:25):\nSame for me. Bye, everyone. Thank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com. See you in the next episode.",
+      "zh": "Lenny (01:16:25):\n我也一样。各位再见。非常感谢收听。如果你觉得这期有价值，可以在 Apple Podcasts、Spotify 或你常用的播客应用上订阅本节目。也请考虑给我们打分或留下评论，这能帮助更多听众找到这个播客。你可以在 lennyspodcast.com 找到所有往期节目，或了解更多关于本节目的信息。下期见。"
+    }
+  ]
+}

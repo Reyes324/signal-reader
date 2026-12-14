@@ -1,0 +1,645 @@
+{
+  "id": "lenny-aparna-chennapragada",
+  "title": "Aparna Chennapragada (Microsoft AI VP): Designing AI products & copilot UX",
+  "author": "Aparna Chennapragada × Lenny Rachitsky",
+  "org": "Microsoft AI",
+  "category": "AI 工具与编程",
+  "type": "podcast",
+  "url": "https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/aparna-chennapragada/transcript.md",
+  "wordCount": 11091,
+  "zhCharCount": 23883,
+  "audioFile": "/data/audio/lenny-aparna-chennapragada.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:36:49.060Z",
+  "summaryData": {
+    "title_zh": "微软AI首席产品官：NLX是新的UX，不做原型就是方法错了",
+    "one_liner": "自然语言界面正在重塑产品设计，先做原型才是AI时代的正确姿势。",
+    "summary": "微软首席产品官Aparna Chennapragada在Lenny的播客中系统阐述了她对AI产品设计的核心判断。她提出「NLX就是新的UX」——当自然语言成为界面，prompt、可编辑计划、思考过程展示都成了需要精心设计的新构件，对话并非无需设计，而是设计变成了隐形的。她旗帜鲜明地主张「先做原型再汇报」，将提示词集视为新一代PRD，认为demo优先于备忘录是AI时代产品开发的基本节奏。她还分享了微软内部Frontier项目的实践：虚构一家活在未来的公司，让早期采用者率先体验最前沿的Agent能力，而非等整个组织完成变革管理。关于Agent，她给出三个产品原则——自主性、复杂度与自然交互，强调Agent不只是省时间，而是赋予人原本没有的洞察与超能力。从Google Now的失败教训到企业级产品的双重用例思维，这场对话为产品人在AI浪潮中如何定位自己提供了极具操作性的框架。",
+    "key_points": [
+      "NLX（自然语言界面）是新的UX：prompt、可编辑计划、进度展示、追问引导都是需要显式设计的新构件，对话式产品绝非「模型吃掉产品」。",
+      "AI时代产品开发必须原型先行：提示词集取代PRD成为沟通载体，内循环被极度压缩但规模化门槛反而抬高，品味与领域判断力变得更加关键。",
+      "Agent的三个产品原则是自主性、复杂度与自然交互，其价值不止于节省时间，而在于连接原本不存在的神经突触、赋予用户新洞察。",
+      "企业AI落地需要「尚格·云顿式劈叉」：一边推进长期变革管理，一边用Frontier项目让早期采用者提前活在未来，两条腿不能偏废。"
+    ],
+    "quotes": [
+      "如果你不是先做原型、先动手搭一搭，看看自己到底想做出什么，我觉得你的方法就错了。",
+      "太早，等于错。界面很棒，智能却跟不上——今天问题正好反过来：智能已经惊人，但主流界面还停留在拨号上网时代的聊天机器人。"
+    ],
+    "tags": [
+      "AI产品设计",
+      "自然语言界面",
+      "Agent",
+      "产品开发方法论"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# Microsoft CPO: If you aren’t prototyping with AI you’re doing it wrong | Aparna Chennapragada",
+      "zh": "# 微软 CPO：如果你还没用 AI 做原型，那你的做法就错了 | Aparna Chennapragada"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 访谈逐字稿"
+    },
+    {
+      "en": "Aparna Chennapragada (00:00:00):\nI have a cheesy Chrome extension. Literally whenever I open a new tab, it just says, how can you use AI to do what you're going to do right now?",
+      "zh": "Aparna Chennapragada (00:00:00):\n我装了一个挺土的 Chrome 扩展。真的，每次我打开一个新标签页，它就问我一句：你眼下要做的这件事，能不能用 AI 来做？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:06):\nHow do you see the future of product development being different?",
+      "zh": "Lenny Rachitsky (00:00:06):\n你觉得未来的产品开发会有什么不一样？"
+    },
+    {
+      "en": "Aparna Chennapragada (00:00:09):\nIf you're not prototyping and building to see what you want to build, I think you're doing it wrong. It becomes even more important to have that territorial and taste-making at the heart of it because, otherwise, you just have a Frankenstein product.",
+      "zh": "Aparna Chennapragada (00:00:09):\n如果你不是先做原型、先动手搭一搭，看看自己到底想做出什么，我觉得你的方法就错了。把那种对领域的把握和品味放在核心位置，反而变得更重要了，否则你做出来的就是个弗兰肯斯坦式的缝合怪产品。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:23):\nThere's this acronym that you taught me, NLX. What is that?",
+      "zh": "Lenny Rachitsky (00:00:23):\n你教过我一个缩写，NLX。那是什么？"
+    },
+    {
+      "en": "Aparna Chennapragada (00:00:26):\nNatural language interface. NLX is the new UX. Often I hear a product builders say, \"Oh, yeah. With AI, the model eats the products.\" That doesn't mean it's not designed. You and I are having a conversation. It's a podcast. I'll have another conversation at Microsoft and that's a meeting. Conversations also have grammars. They have structures. They have UI elements. They're invisible. What are the new principles, new constructs in natural language as an interface?",
+      "zh": "Aparna Chennapragada (00:00:26):\n自然语言界面（Natural language interface）。NLX 就是新的 UX。我经常听到做产品的人说：\"哦，是啊，有了 AI，模型就把产品吃掉了。\"但这并不意味着产品不需要设计。你和我现在在对话，这是一档播客；我在微软还会有另一场对话，那是一场会议。对话也有语法，有结构，有 UI 元素，只不过它们是隐形的。当自然语言成为界面时，新的原则、新的构造是什么？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:00:52):\nI just saw that Cursor hit 300 million ARR in two years. Interestingly, you guys were very well positioned to do really well in this AI coding tool space. You guys had Copilot, the first tool in the world at this stuff. So ahead of everyone, what happened?",
+      "zh": "Lenny Rachitsky (00:00:52):\n我刚看到 Cursor 两年就做到了 3 亿美元 ARR。有意思的是，你们本来在 AI 编程工具这个领域占据了非常好的位置。你们有 Copilot，那是全世界第一个做这件事的工具，领先所有人一大截。后来发生了什么？"
+    },
+    {
+      "en": "Aparna Chennapragada (00:01:06):\nI would say...",
+      "zh": "Aparna Chennapragada (00:01:06):\n我会说……"
+    },
+    {
+      "en": "Lenny Rachitsky (00:01:08):\nToday my guest is Aparna Chennapragada. Aparna is chief product officer at Microsoft where she oversees AI product strategy for their productivity tools and their work on agents. Previously, she was chief product officer at Robinhood, vice president at Google, where she worked on Google lens, search, shopping, augmented reality, AI assistant, and a lot more. She was also a long-time engineering leader at Akamai, and on the board of eBay and Capital One.",
+      "zh": "Lenny Rachitsky (00:01:08):\n今天的嘉宾是 Aparna Chennapragada。Aparna 是微软的首席产品官，负责生产力工具的 AI 产品战略，以及他们在 Agent 方向上的工作。此前她担任 Robinhood 的首席产品官，也做过 Google 的副总裁，参与过 Google Lens、搜索、购物、增强现实、AI 助手等一大批项目。她还曾在 Akamai 长期担任工程负责人，并且是 eBay 和 Capital One 的董事会成员。"
+    },
+    {
+      "en": "(00:01:32):\nIn our conversation, we chat about how working in B2B is like being Jean-Claude Van Damme doing the splits across two moving trucks, how she's operationalizing her team living in the future so that they're building towards where things are going, why people still need to learn to code, why the PM role isn't going anywhere, why NLX is the new UX, and so much more. If you enjoy this podcast, don't forget to subscribe and follow it in your favorite podcasting app or YouTube. Also, if you become an annual subscriber of my newsletter, you get a year free of a bunch of products including Linear, Superhuman, Notion, Perplexity, and Granola. Check it out at lennysnewsletter.com and click bundle. With that, I bring you Aparna Chennapragada.",
+      "zh": "(00:01:32):\n在这次对话里，我们聊到：做 B2B 就像尚格·云顿在两辆行驶中的卡车之间劈叉；她如何把\"活在未来\"这件事在团队里落地，让大家朝着趋势将去的方向做产品；为什么人们仍然需要学编程；为什么 PM 这个角色不会消失；为什么 NLX 是新的 UX，等等。如果你喜欢这档播客，别忘了在你常用的播客应用或 YouTube 上订阅关注。另外，如果你成为我 newsletter 的年度订阅用户，就能免费用一年的一批产品，包括 Linear、Superhuman、Notion、Perplexity 和 Granola。去 lennysnewsletter.com 点击 bundle 了解详情。接下来，有请 Aparna Chennapragada。"
+    },
+    {
+      "en": "(00:02:11):\nThis episode is brought to you by Eppo. Eppo is a next-generation AB testing and feature management platform built by alums of Airbnb and Snowflake for modern growth teams. Companies like Twitch, Miro, ClickUp, and DraftKings rely on Eppo to power their experiments. Experimentation is increasingly essential for driving growth and for understanding the performance of new features, and Eppo helps you increase experimentation velocity while unlocking rigorous deep analysis in a way that no other commercial tool does.",
+      "zh": "(00:02:11):\n本期节目由 Eppo 赞助播出。Eppo 是新一代 A/B 测试与功能管理平台，由 Airbnb 和 Snowflake 的前员工打造，面向现代增长团队。Twitch、Miro、ClickUp、DraftKings 等公司都靠 Eppo 来支撑自己的实验。实验对于驱动增长、理解新功能的表现越来越关键，而 Eppo 能帮你提升实验速度，同时提供其他商业工具做不到的严谨深度分析。"
+    },
+    {
+      "en": "(00:02:41):\nWhen I was at Airbnb, one of the things that I left most was our experimentation platform, break it, set up experiments, easily troubleshoot issues, and analyze performance all on my own. Eppo does all that and more with advanced statistical methods that can help you shave weeks off experiment time and accessible UI for diving deeper into performance and out-of-the-box reporting that helps you avoid annoying prolonged analytic cycles. Eppo also makes it easy for you to share experiment insights with your team, sparking new ideas for the AB testing flywheel. Eppo powers experimentation across every use case, including product growth, machine learning, monetization, and email marketing. Check out Eppo at geteppo.com/Lenny and 10x your experiment velocity. That's get E-P-P-O .com/Lenny.",
+      "zh": "(00:02:41):\n我在 Airbnb 的时候，最舍不得的东西之一就是我们的实验平台：搭实验、排查问题、分析表现，全都能自己搞定。Eppo 不仅能做到这些，还更进一步——先进的统计方法能帮你把实验周期缩短好几周；易用的 UI 让你深入挖掘表现数据；开箱即用的报表帮你摆脱冗长烦人的分析流程。Eppo 还让你很容易把实验洞察分享给团队，为 A/B 测试飞轮激发新想法。Eppo 支持各类场景的实验，包括产品增长、机器学习、变现和邮件营销。访问 geteppo.com/Lenny，把你的实验速度提升十倍。网址是 get E-P-P-O .com/Lenny。"
+    },
+    {
+      "en": "(00:03:28):\nThis episode is brought to you by Pragmatic Institute, the trusted leader in product expertise. Pragmatic Institute helps product professionals turn ideas into impact through proven courses, workshops, and certifications designed for real-world success. For over 30 years, they've trained more than 250,000 product leaders at companies like Google, Microsoft, and Salesforce equipping them with practical strategies to build and scale market-winning products. Pragmatic's full-time instructors each bring over 25 years of hands-on leadership experience, teaching strategies proven to deliver real-world results. And it's not just about what you learn, it's also about who you learn it with. Completing a course connects you to an active community of over 40,000 product professionals. You'll engage in meaningful conversations, collaborate with peers and mentors, and gain direct instructor access to refine your strategies and stay ahead of trends. Get 20% off with code LENNY20 at PragmaticInstitute.com/Lenny. Aparna, thank you so much for being here and welcome to the podcast.",
+      "zh": "(00:03:28):\n本期节目由 Pragmatic Institute 赞助播出，它是产品专业领域值得信赖的领导者。Pragmatic Institute 通过经过验证的课程、工作坊和认证，帮助产品人把想法变成实际影响力，这些内容都是为真实世界的成功而设计的。三十多年来，他们培训了超过 25 万名产品负责人，来自 Google、微软、Salesforce 等公司，赋予他们打造并规模化市场制胜产品的实用策略。Pragmatic 的全职讲师每一位都有超过 25 年的一线管理经验，教授的都是被证明能带来实际成果的方法。而且重要的不只是你学到什么，还有你和谁一起学。完成一门课程，你就接入了一个由 4 万多名产品人组成的活跃社群。你可以参与有价值的讨论，与同行和导师协作，还能直接接触讲师，打磨自己的策略、走在趋势前面。访问 PragmaticInstitute.com/Lenny，使用优惠码 LENNY20 可享八折。Aparna，非常感谢你来，欢迎来到这档播客。"
+    },
+    {
+      "en": "Aparna Chennapragada (00:04:35):\nThank you, Lenny. Thanks for having me.",
+      "zh": "Aparna Chennapragada (00:04:35):\n谢谢你，Lenny。谢谢邀请。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:04:37):\nWhen I asked a lot of people that work with you, what I should ask you about and what I should know about you, something that came up again and again, it's something that I think most people don't know about you, which is that you're big into stand-up comedy, and you take it semi-seriously. Just how serious are you about this? How much of your life is this and most importantly, how does this help you build better products?",
+      "zh": "Lenny Rachitsky (00:04:37):\n我问了很多和你共事过的人，该问你些什么、该了解你哪些方面。有一件事被反复提到，我想大多数人都不知道：你非常热衷于脱口秀，而且是半认真地在做。你到底有多认真？它占了你生活的多少比重？最重要的是，它怎么帮你做出更好的产品？"
+    },
+    {
+      "en": "Aparna Chennapragada (00:04:59):\nIt's hard to say I'm serious about a funny business, but I do watch and do stand-up comedy. I do open mics. I've done a few shows.",
+      "zh": "Aparna Chennapragada (00:04:59):\n很难说自己\"严肃对待\"一门搞笑的行当，但我确实会看脱口秀，也会上台讲。我去开放麦，也演过几场。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:05:09):\nWow.",
+      "zh": "Lenny Rachitsky (00:05:09):\n哇。"
+    },
+    {
+      "en": "Aparna Chennapragada (00:05:09):\nI have one set brewing that is around AI, unsurprisingly AI and tech and Silicon Valley. It's really interesting for me. This was an accidental discovery. I had always been an SNL fan and Discovery fan, but I went to an open mic because my son sings, and he went to the open mic for singing and he is like, \"Mom, you should go do this.\" And I was like, \"Oh, let me go give it a try,\" and I found that I enjoyed it and was good at it. To your question though, about building better products, I'd say both have PMF, I mean, product market fit, punchline market fit.",
+      "zh": "Aparna Chennapragada (00:05:09):\n我正在攒一套段子，主题不出意外就是 AI——AI、科技和硅谷。这对我来说特别有意思，完全是个偶然的发现。我一直是 SNL（《周六夜现场》）的粉丝，也是 Discovery 的粉丝，但我去开放麦是因为我儿子唱歌，他去开放麦是为了唱歌，然后他说：\"妈，你也该上去试试。\"我就想：\"行，那我去试试。\"结果发现自己既喜欢，又还挺擅长。不过回到你关于做更好产品的问题，我想说这两件事都讲究 PMF——我是说 product market fit（产品市场匹配），也是 punchline market fit（包袱市场匹配）。"
+    },
+    {
+      "en": "(00:05:49):\nActually, there are a couple of things that I do find really powerful and useful because in open mics or even when you're testing these things, it's a very tight cycle of iteration, and you get live... Open mics are the real live experiments. You put something out there, you get very clear micro feedback from users, and then you get tough feedback sometimes. And I think as product builders, that's actually one of the great skills to have, which is you sometimes launch stuff that have a fantastic vision, but the first version is not quite there. And Reid Hoffman says this, \"Hey, if you don't launch the first version and are not embedded, you're doing it too slow.\" Just that gap in closing that, it's good resilience.",
+      "zh": "(00:05:49):\n其实有几点我觉得特别有用、特别有力量。因为在开放麦上，或者你在试这些段子的时候，迭代周期非常短，而且你能拿到现场的……开放麦就是真正的实时实验。你把东西抛出去，立刻从观众那里得到非常清晰的微反馈，有时候还是很不客气的反馈。我觉得作为产品人，这恰恰是一项很重要的能力：有时候你发布的东西愿景很棒，但第一版还差得远。Reid Hoffman 说过：\"如果你对发布的第一个版本不感到难堪，那你就是发得太晚了。\"就是要不断弥合那个差距，这很锻炼韧性。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:06:30):\nYeah. I never saw these corollaries between these two things. I didn't realize you actually did shows, and you're working on a set. I wasn't going to ask you for a joke, but if you're working on a whole thing about AI, is there something that you can share from that set?",
+      "zh": "Lenny Rachitsky (00:06:30):\n是啊，我从没看出这两件事之间的这层对应关系。我也不知道你真的上台演出过，还在攒一整套段子。我本来没打算让你讲个笑话，但既然你正在写一整套关于 AI 的内容，能不能分享其中一段？"
+    },
+    {
+      "en": "Aparna Chennapragada (00:06:43):\nOne joke I'd maybe share is people think about these AI chat products as women because you don't know what's going on. It's a black box, and you don't know what they're thinking. There's an entire set around that, but obviously on the flip side too, that they're probably more like men in the sense that they hallucinate a lot. They kind of are not yet reliable.",
+      "zh": "Aparna Chennapragada (00:06:43):\n可以分享的一个段子是：人们把这些 AI 聊天产品当成女人，因为你搞不懂里面发生了什么。它是个黑箱，你不知道它们在想什么。围绕这个能写一整套。但反过来显然也成立——它们可能更像男人，因为它们经常产生幻觉，还不太靠谱。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:07:12):\nI'm afraid to laugh with this a little bit. This is great.",
+      "zh": "Lenny Rachitsky (00:07:12):\n我笑得有点心虚。这段太棒了。"
+    },
+    {
+      "en": "Aparna Chennapragada (00:07:16):\nAnd even when they don't know the answer, they make up stuff. They're very confident.",
+      "zh": "Aparna Chennapragada (00:07:16):\n而且就算不知道答案，它们也会编，还编得特别自信。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:07:21):\nThis is good. Where are we going to be seeing the show by the way?",
+      "zh": "Lenny Rachitsky (00:07:21):\n太好了。对了，我们将来能在哪儿看到你的演出？"
+    },
+    {
+      "en": "Aparna Chennapragada (00:07:22):\nTBD.",
+      "zh": "Aparna Chennapragada (00:07:22):\n待定。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:07:24):\nOkay. This is great. Okay, let's get serious again. So you worked at most of your career at a lot of consumer internet companies. You worked at Google, Robinhood, you're on the board of eBay, you're on the board of Capital One. Now, you're at Microsoft. I'm curious just what is most different about working at a company like Microsoft and building product at a company like Microsoft?",
+      "zh": "Lenny Rachitsky (00:07:24):\n好，这个话题很棒。行，我们再聊点正经的。你职业生涯的大部分时间都在消费互联网公司度过——待过 Google、Robinhood，还是 eBay 和 Capital One 的董事会成员。现在你到了微软。我很好奇，在微软这样的公司工作、做产品，最大的不同是什么？"
+    },
+    {
+      "en": "Aparna Chennapragada (00:07:46):\nI think intellectually I knew that, hey, enterprise, particularly the area that I look at most at Microsoft is focused on enterprise and productivity and transforming companies through AI. And to me, I think two things really strike as very different. One, in fact, I just posted about this the other day saying, in consumer, you're kind of like, \"Oh, we have a playbook for make the product work or make the feature work and make it delightful,\" but I think in the enterprise, you almost have... Every time you think you have one use case, you have really two, which is how do you make sure that the feature works well and there's governance of the feature.",
+      "zh": "Aparna Chennapragada (00:07:46):\n理智上我早就知道，企业级市场——尤其是我在微软主要负责的这块——关注的是企业、生产力，以及用 AI 改造公司。但真正让我感到截然不同的有两点。第一点，前几天我还发帖说过：在消费领域，你会觉得\"我们有一套成熟的打法，把产品做好、把功能做好、做得让人喜欢\"；但在企业领域，每当你以为只有一个用例时，其实有两个——既要把功能做好用，还要把这个功能管得住。"
+    },
+    {
+      "en": "(00:08:25):\nIf you think about even something as simple as sharing a link to a document, you want it to be easy, frictionless, but at the same time, you want that to be secure and safe and being able to have auditability and all of those things. And often, I find that when you go from a consumer enterprise, you fall into a trap of either disregarding that and say, \"Oh, we'll just focus on one side of the house,\" or overly crippling the user experience side and leaning on the other side. So I think there's an art and science and nuance and playbook there too, so that's one big learning for me. The other learning, and especially in the AI era for me has been about this... I think there's a famous trailer from the 2000s on Van Damme on these two buses [inaudible 00:09:13] splits.",
+      "zh": "(00:08:25):\n就拿分享一个文档链接这么简单的事来说，你希望它轻松、无摩擦，但同时又希望它安全可控、可审计，诸如此类。我发现从消费领域转到企业领域的人，常常掉进两个陷阱：要么无视这一面，说\"我们只管其中一头就行\"；要么过度牺牲用户体验，一味倒向另一头。所以这里面同样有艺术、有科学、有分寸，也有一套打法。这是我的第一个大收获。第二个收获，尤其在 AI 时代，是关于……我记得 2000 年代有个很有名的广告片，尚格·云顿站在两辆巴士之间 [听不清 00:09:13] 劈叉。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:09:14):\nLike doing the splits.",
+      "zh": "Lenny Rachitsky (00:09:14):\n就是那个劈叉的动作。"
+    },
+    {
+      "en": "Aparna Chennapragada (00:09:14):\nYeah, doing the splits, exactly. I feel like a lot of the companies, including the tech companies, but certainly the enterprises that I talk to are in these two modes where one hand, this is the most compressed tech cycle that we've ever experienced. It's in the order of weeks and months versus years and decades. If you think about mobile and cloud and internet, and there's just so much happening, the intelligence overhang. On the other hand, there's also humans and habits that... Productivity habits change. It's hard to change and change management through the company is also hard. You don't want to be rash on that. So it's like the future is unevenly distributed but even within the companies.",
+      "zh": "Aparna Chennapragada (00:09:14):\n对，就是劈叉，没错。我觉得很多公司——包括科技公司，尤其是我接触的那些传统企业——都处在这种两头拉扯的状态。一方面，这是我们经历过的最压缩的技术周期，尺度是几周、几个月，而不是几年、几十年。想想移动互联网、云、互联网当年的节奏，现在发生的事情实在太多，智能供给严重过剩（intelligence overhang）。另一方面，人和习惯却……生产力的习惯是会变，但很难改，公司内部的变革管理同样很难，你不能在这件事上冒进。所以说未来分布不均，甚至在同一家公司内部也是如此。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:09:59):\nOn the second bucket of the bus that Van Damme's riding on of governance and adoption and changing behavior and stuff, is there something you've learned about how to get past that, help that along more?",
+      "zh": "Lenny Rachitsky (00:09:59):\n尚格·云顿踩的另一辆巴士，也就是治理、落地采纳、改变行为那一头，你有没有总结出什么办法，能跨过这道坎、推动它更快一些？"
+    },
+    {
+      "en": "Aparna Chennapragada (00:10:10):\nThe thing not to do is hold back folks who are early adopters. I think that's the other one learning. In fact, I think that's one of the reasons why recently... I've been working with folks to say, \"Can we have both,\" which is the longer-term change management, being able to do it in a trusted way, at the same time do this program we are calling Frontier program and roll out cutting edge experimental features. We just built this world's first deep research agent made for work, post-trained for work. And of course, it has all sorts of edges, rough edges, but if there are only adopters in an enterprise or outside, how can we put that in the hands of those folks without insisting that all of the company be completely developing different muscles?",
+      "zh": "Aparna Chennapragada (00:10:10):\n最不该做的，就是拖住那些早期采用者。我想这是另一条经验。事实上，这也是最近我一直在推动的一件事的原因之一——我跟团队说：\"能不能两者兼得？\"一边是长期的变革管理，以稳妥可信的方式推进；另一边同时做一个我们称为 Frontier 的项目，把最前沿的实验性功能放出去。我们刚做出了全球第一个专为工作场景打造、针对工作场景做过后训练的 deep research agent。当然它还有各种毛边，但如果企业内部或外部本来就有一批愿意尝鲜的人，我们为什么不能把东西直接交到他们手里，而非要等整家公司都练出一套全新的肌肉才行？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:11:04):\nThis program Frontier you're talking about, I wanted to spend a little time on it. So what is the idea? The idea here is people are working in this futuristic environment. How does that actually work?",
+      "zh": "Lenny Rachitsky (00:11:04):\n你说的这个 Frontier 项目，我想多聊一会儿。它的核心想法是什么？是让大家在一个\"未来态\"的环境里工作吗？具体怎么运作？"
+    },
+    {
+      "en": "Aparna Chennapragada (00:11:14):\nYeah, I think the idea is exactly this, which is I want to kind of institutionalize and operationalize my personal model of living one year in the future and say, \"What does this...\" Imagine a company or a setup like Frontier Consulting Group or Frontier Inc., right? And if you did live in that environment where you had all the AI tools and really advanced deep research intelligence on tap, what are the kinds of questions you'd be asking? What's the kind of work you'd be doing? How would you change how you're going about your work day? So that's the premise and you'd say, \"Hey, how does it change an individual?\" But also down the lane, we want to think about what does a Frontier team look like. We talk a lot about Frontier labs and models. I think models layer is amazing and obviously that's what empowers all these product building to happen, but I want to push us to think about what does a Frontier product look like? And more importantly, how does a Frontier way of working like? What does a team with three people and tons of compute and AI tools look like?",
+      "zh": "Aparna Chennapragada (00:11:14):\n对，就是这个意思。我想把自己\"活在未来一年\"的个人做法制度化、可操作化。设想有一家公司叫 Frontier Consulting Group 或者 Frontier Inc.，如果你真的生活在那样的环境里，所有 AI 工具随手可得，最先进的深度研究智能随时调用，你会问什么样的问题？会做什么样的工作？会怎么改变自己一天的工作方式？这就是前提。你会问\"这对个人有什么改变\"，但再往后，我们还想思考：一个 Frontier 团队长什么样？大家谈了很多 Frontier 实验室、Frontier 模型。模型层当然很了不起，也正是它让这一切产品成为可能，但我想推着大家去想：一个 Frontier 产品长什么样？更重要的是，一种 Frontier 的工作方式长什么样？三个人加上大量算力和 AI 工具的团队，会是什么样子？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:12:20):\nSo how exactly does this work? There's a team within Microsoft that's like your job is to use all of our latest tools and build product using that. Does that work?",
+      "zh": "Lenny Rachitsky (00:12:20):\n那具体是怎么运作的？微软内部有一个团队，任务就是用我们最新的工具、用这些工具来做产品，是这样吗？"
+    },
+    {
+      "en": "Aparna Chennapragada (00:12:29):\nThat is the setup. We are just a few weeks into that setup, but meanwhile what we have done is we've actually set up a fake company and said, \"Hey, if you are somebody who wants to come play with some of the cutting edge science projects and deep research agents and agents at work, come party here.\"",
+      "zh": "Aparna Chennapragada (00:12:29):\n就是这么设置的。我们才启动几周，但与此同时，我们实际上还虚构了一家公司，对外说：\"如果你想玩玩这些最前沿的科学项目、deep research agent、工作场景里的 agent，欢迎来这儿一起折腾。\""
+    },
+    {
+      "en": "Lenny Rachitsky (00:12:51):\nWow. And it's only a few weeks in. Okay, so TBD how it all goes.",
+      "zh": "Lenny Rachitsky (00:12:51):\n哇。而且才几周。好吧，那结果如何还有待观察。"
+    },
+    {
+      "en": "Aparna Chennapragada (00:12:54):\nYeah. And again, these are micro... Let's see. The meta point here also is that in the traditional way, we've kind of always thought about across the companies, across industries, really thinking about roll-outs in these macro ways. You build something and you kind of roll it out, you have a general availability for, and then you take the time. And that's really important too because, again, we are talking about pharma companies, legal companies relying on this. So we do want to have that. But at the same time, given the compressed cycles of AI, how do we start to have people experience what's the one year in the future?",
+      "zh": "Aparna Chennapragada (00:12:54):\n是的。这些都是微观层面的……我想想。这里还有个更本质的点：传统做法上，无论跨公司还是跨行业，我们一直是用宏观的方式来考虑推广的——你先做出东西，然后正式发布（GA），再慢慢铺开。这也很重要，毕竟我们说的是制药公司、律所在依赖这些系统，所以这一套必须保留。但同时，考虑到 AI 周期被压缩成这样，我们该怎么让人提前体验\"未来一年\"是什么感觉？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:13:29):\nLet's follow this thread in a few different directions. There's how product development changes, there's how engineering changes. There's also just agents. I know you're spending a lot of time in agents, feels like you're not an AI company these days if you're not working on agents or building an agent.",
+      "zh": "Lenny Rachitsky (00:13:29):\n我们顺着这条线往几个方向聊聊。一是产品开发怎么变，二是工程怎么变，还有就是 agent。我知道你在 agent 上花了很多时间——如今你要是不做 agent、不造 agent，好像都不好意思说自己是 AI 公司。"
+    },
+    {
+      "en": "Aparna Chennapragada (00:13:42):\nLenny, you're doing this wrong. You didn't use the word agents so far into the conversation.",
+      "zh": "Aparna Chennapragada (00:13:42):\nLenny，你这就不对了。聊到现在你都还没提过 agent 这个词。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:13:51):\nI try hard to push it out as far as I can. It's like every conversation in San Francisco, it's just like how long until I start talking about AI? It's like three minutes. Average, I bet. Oh, man. Okay, so with agents, I know that you're leading a lot of this work at Microsoft and a lot of people are wondering what the hell does this mean? What is going to change? Give us just a glimpse into how you see the world being different in a world of agents being around more.",
+      "zh": "Lenny Rachitsky (00:13:51):\n我是拼命往后拖。就像在旧金山的每一场对话，大家都在比多久会开始聊 AI，我猜平均三分钟吧。天哪。好，说到 agent，我知道微软这块很多工作是你在牵头，很多人都在纳闷：这到底意味着什么？会带来什么改变？给我们透露一点，你眼中 agent 遍地开花之后，世界会有什么不一样。"
+    },
+    {
+      "en": "Aparna Chennapragada (00:14:18):\nThere's a short term and there's a long term, right? There's a lot of hyperventilated, excited talk about the eventual future and all of that. I take a much more practical product building lens on this, and I think about these. At the end of the day, there are tools. Yes, underneath it, there's stochastic models versus very deterministic programming models. You can tell I'm a computer scientist like the way that worldview definitely shapes how I think about this. To me, the short term is there's an evolution. We had apps, and now I think we are firmly in the assistance era where there's human driving the... That's what we think of as co-pilot, right? I think the human driving in the driver's seat but having a lot of assistance from AI.",
+      "zh": "Aparna Chennapragada (00:14:18):\n有短期，也有长期，对吧？关于终极未来的那种亢奋到喘不上气的讨论已经很多了。我更倾向于用一个务实的、做产品的视角来看这件事。说到底，它们是工具。没错，底层是随机性模型，而不是高度确定性的编程模型——你听得出来我是计算机科学出身，这套世界观确实塑造了我看问题的方式。在我看来，短期是一个演进过程：我们先有了 app，现在我认为已经牢牢进入了\"助手时代\"，由人来主导……这就是我们说的 copilot，对吧？人坐在驾驶位上，但从 AI 那里获得大量协助。"
+    },
+    {
+      "en": "(00:15:07):\nSo I think of this as then you look at the dimension of almost autonomy and delegation and intelligence. As the intelligence, for example, when deep reasoning unlock happened, of course, then you can delegate more to the agent. So I think, to me, there's one dimension where you say, \"Hey, agents are somewhat independent software processes that can kind of run tasks,\" and you're not just thinking about handholding and fine motor stuff. You're saying, \"Hey, here's my goal. Go make this happen.\" I'll give you an example. So we are working on this researcher agent for work. And last night, I said, \"Hey, I have an important meeting coming up with the leadership team. I really want to present these frameworks here and this is the roadmap here. Go back and look at all the people that are in the meeting. What are their views on this topic and come up with how I should I be thinking about the right persuasion pitch here?\"",
+      "zh": "(00:15:07):\n所以我会从自主性、委托程度和智能水平这几个维度来看这件事。比如当深度推理能力被解锁之后，你自然就能把更多事情委托给 agent。在我看来，有一个维度是这样的：agent 是某种相对独立的软件进程，能自己跑任务，你要做的不再只是手把手引导、处理那些精细操作，而是说：\"这是我的目标，去把它实现。\"举个例子。我们正在做一个面向工作场景的 researcher agent。昨晚我说：\"我马上要跟领导团队开一个重要的会，我很想在这里展示这些框架，这是路线图。你去看看参会的所有人，他们在这个话题上各自是什么观点，然后告诉我该怎么组织一套有说服力的说辞。\""
+    },
+    {
+      "en": "(00:16:07):\nAnd what's magical about this is not just that it's saving time. Typically, we think about the, so far, AI as summarizing a document or saving time. This is like fighting synapses that I didn't quite have and actually giving me new insights and giving me, dare I say, superpowers. So that's a natural evolution of AI, I would say. So when I think about agents, I think about three things. One is an increasing level of autonomy and kind of independence that you can delegate higher and higher order tasks. Second thing I think of it is complexity. So it's not just a one-shot, \"Hey, create this image or do this thing or summarize the document,\" it's build me this prototype that expresses my idea of, say, an augmented reality app. It's a complex task. And then the third thing I would say is asynchronous. It works when you are not working. I think that's the other big thing about these things that you don't have to sit in front of it.",
+      "zh": "(00:16:07):\n这件事神奇的地方不只是省时间。到目前为止，我们对 AI 的认知通常还停留在总结文档、节省时间这一层。而这更像是帮我接上了原本没有的神经突触，真正给了我新的洞察，甚至可以说给了我超能力。我觉得这就是 AI 的自然演进。所以谈到 agent，我会想到三件事。第一是自主性和独立性不断提升，你可以把越来越高阶的任务委托出去。第二是复杂度。它不是一次性的\"帮我生成这张图\"\"做这件事\"\"总结这份文档\"，而是\"帮我做出这个原型，把我关于增强现实应用的想法表达出来\"——这是个复杂任务。第三是异步。你不工作的时候它也在工作。我觉得这是另一件重要的事：你不必坐在它面前盯着。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:17:05):\nThis answers the question of what is an agent essentially, these three bullet points. So what are the three again?",
+      "zh": "Lenny Rachitsky (00:17:05):\n这三条其实就回答了\"agent 到底是什么\"这个问题。再说一遍是哪三条？"
+    },
+    {
+      "en": "Aparna Chennapragada (00:17:10):\nWhen I think about agents, I think about these three things. So one, it's autonomy like being... And it's a spectrum, it's not a zero-one, it's how do I actually delegate things that it can do. Second, I think of as complexity. It's not a one-shot, \"Hey, summarize this document, generate this image, but it's build me this prototype or help me knock this meeting out of the park.\" And then the third one I think of is it's a much more natural interaction. That doesn't just mean chat, but it may be actually jumping on a meeting with the agent and being able to talk through all of it or point it to things that I wanted done differently. So I think all three things, the autonomy, the complexity, and the natural interaction are at least product principles that will shape really good ones, good agents.",
+      "zh": "Aparna Chennapragada (00:17:10):\n我想到 agent 时会想到这三件事。第一是自主性……而且它是一个连续谱，不是非零即一，关键在于我怎么把事情真正委托出去、让它去做。第二是复杂度。不是一次性的\"总结这份文档\"\"生成这张图\"，而是\"帮我做出这个原型\"或者\"帮我把这场会开得漂亮\"。第三是更自然的交互。这不只意味着聊天，也可能是真的跟 agent 一起开个会，把整件事聊透，或者指出哪些地方我希望换个做法。所以我认为自主性、复杂度和自然交互这三点，至少是塑造优秀 agent 的产品原则。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:17:58):\nThat is really helpful. Along this line of agents, there's this acronym that you taught me as we were chatting ahead of this podcast, NLX, what is that and how does that relate to agents and why are people not thinking about this enough?",
+      "zh": "Lenny Rachitsky (00:17:58):\n这很有帮助。顺着 agent 这条线，还有个缩写是你在这次播客录制前聊天时教我的——NLX。它是什么？跟 agent 有什么关系？为什么大家对它的关注还不够？"
+    },
+    {
+      "en": "Aparna Chennapragada (00:18:10):\nOh, that's one of my Roman empires these days. The natural language interface. NLX is the new UX. Here's the deal. To me, I think traditionally we've thought very consciously about GUI because the graphical interfaces are not something natural, and so they have had to be explicitly designed, but they're rigid interfaces. What we have with conversational interface and natural language is it's a much more elastic, right? That doesn't mean it's not designed. Often, I hear a product builders say, \"Oh, yeah. With AI, the model leads to the product. So it's just you chat with it.\" You and I are having a conversation, it's a podcast. I'll have another conversation at Microsoft and that's a meeting.",
+      "zh": "Aparna Chennapragada (00:18:10):\n哦，这是我最近念念不忘的话题之一。自然语言界面。NLX 就是新的 UX。事情是这样的：传统上我们会有意识地认真设计 GUI，因为图形界面并不是天然存在的东西，必须被显式地设计出来，但它们是刚性的界面。而对话式界面和自然语言带来的东西要有弹性得多，对吧？但这不代表它不需要设计。我经常听到做产品的人说：\"有了 AI，模型本身就决定了产品形态，你就是跟它聊天嘛。\"可你我现在的对话是一档播客，我在微软的另一场对话则是一次会议。"
+    },
+    {
+      "en": "(00:18:59):\nSo conversations also have grammars, they have structures, they have UI elements, they're invisible. And so one of the things that I see and I'm really excited about is what are the new principles, new constructs in natural language as an interface? I'll give you a few examples. And actually a lot of startups as well as big companies are really experimenting with this stuff. One is if you think about it, prompt itself is a new construct and that's a new UI element just like a dropdown was or a menu was. But others that are emerging, especially for agents, I think are plans. So when you give a high level goal, what we are seeing is that when the agent comes back with a plan, preferably an editable plan, that's a new construct.",
+      "zh": "(00:18:59):\n所以对话也有语法、有结构、有 UI 元素，只不过这些元素是隐形的。我看到并且特别兴奋的一点是：把自然语言当作界面，会产生哪些新原则、新构件？我举几个例子。事实上很多创业公司和大公司都在认真试验这些东西。第一个，你想想看，prompt 本身就是一个新构件，是一个新的 UI 元素，就像当年的下拉框或菜单一样。而其他正在浮现的构件，尤其是针对 agent 的，我认为是\"计划\"（plan）。当你给出一个高层目标时，我们看到的是：agent 回来时带着一份计划，最好是可编辑的计划——这就是一个新构件。"
+    },
+    {
+      "en": "(00:19:44):\nThe other one that I think about a lot is showing the work, progress. You see this with different products. You see with the Copilot, you see with ChatGPT, DeepSeek, this idea of thinking aloud and it's kind of showing the work, but how much do you do it? If it's too verbose, it feels like I'm running some cron job and scripts, but if it's too terse, then I don't know if it's going in the right path, and I don't have the confidence yet. So there are all these new elements. So if you are a product whittler, this is a fun new space to be digging in for product design.",
+      "zh": "(00:19:44):\n另一个我经常思考的是展示过程、展示进度。你在不同产品里都能看到：Copilot 里有，ChatGPT、DeepSeek 里也有，就是这种\"边想边说\"、把思考过程摊开给你看的做法。但要展示到什么程度？太啰嗦，感觉像在跑某个 cron job 和脚本；太简略，我又不知道它是不是走在正确的路上，还没建立起信心。所以这里有一大堆新元素。如果你是做产品的人，这是一片值得深挖的、很有意思的产品设计新领域。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:20:22):\nThis is really interesting because I think people chat with all these chat bots and it just feels like this is just the way it is, but you actually are designing every element of the interaction, how much to share, but how much you're thinking, here's my plan, what do you think. So I think this will surprise a lot of people, just realizing there's so much that goes into just designing even these what seemingly are simple conversations.",
+      "zh": "Lenny Rachitsky (00:20:22):\n这真的很有意思。因为大家跟这些聊天机器人对话时，会觉得\"本来就该是这样\"，但实际上交互中的每一个元素都是被设计出来的：分享多少信息、暴露多少思考过程、\"这是我的计划，你觉得怎么样\"。我想这会让很多人吃惊——原来即便是看起来这么简单的对话，背后也有这么多设计工作。"
+    },
+    {
+      "en": "Aparna Chennapragada (00:20:47):\nYeah. Another good example is follow-ups, right? You could say, \"Look, you asked me a question,\" and then I could ask a follow-up set of things, and that's explicitly should be designed for success. So for example, if I said, \"Hey, create an image,\" and it created a black and white like a clip art version of something. What are the next obvious follow-ups that it should be suggesting proactively? Now, too much and you are kind of annoying me, but too little in some sense, you've lost an opportunity to direct me or guide me into a happy path here.",
+      "zh": "Aparna Chennapragada (00:20:47):\n是的。另一个好例子是追问，对吧？你可以说\"你问了我一个问题\"，然后我可以接着抛出一组后续问题，而这需要被明确地设计好才能奏效。举个例子，如果我说\"帮我生成一张图\"，结果它生成了一张黑白的、类似剪贴画风格的东西。那么接下来它应该主动建议哪些显而易见的后续动作？给太多，你会觉得烦；给太少，某种意义上又错失了引导我走上顺畅路径的机会。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:21:25):\nThis resonates a lot with when we had Kevin Weil on the podcast, he talked about this question of just how much to show about what you're saying. And it's interesting that DeepSeek went the extreme of just showing everything and people liked it too. I think that was interesting.",
+      "zh": "Lenny Rachitsky (00:21:25):\n这让我想起 Kevin Weil 来上我们播客时讲的那件事，他也谈到\"到底该展示多少你正在说的内容\"这个问题。有意思的是 DeepSeek 走了另一个极端，把所有东西都摊出来，而人们居然也很喜欢。我觉得这点挺有意思。"
+    },
+    {
+      "en": "Aparna Chennapragada (00:21:39):\nYeah, and I think it's a point in time thing too, Lenny, because in some sense right now these things are such black boxes. They're almost like peeking under the hood for anything. Even if it's verbose feels like, \"Oh, I know what's happening,\" especially because the compute inference time, it's taking long to think. So it just feels like if you just went silent, I'd be very uncomfortable, I think.",
+      "zh": "Aparna Chennapragada (00:21:39):\n是的，而且 Lenny，我觉得这也是个阶段性的现象。因为现在这些东西在某种意义上还是黑箱，能看到引擎盖底下的任何一点动静都算是窥探。哪怕啰嗦一点，也会让人觉得\"哦，我知道它在干什么\"，尤其是推理算力这块，它思考的时间本来就长。所以如果你什么都不显示、直接沉默，我想我会非常不安。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:22:02):\nI know.",
+      "zh": "Lenny Rachitsky (00:22:02):\n我懂。"
+    },
+    {
+      "en": "Aparna Chennapragada (00:22:05):\nExactly. So I do feel like there's that point in time, but over time, I also feel like this is an area ripe for personalization. For example, again in human, my API would be very different from somewhere. My interface is probably different from others, and I might just want the direct, \"Hey, give me the TLDR,\" versus the, \"Oh, so I went here and then I went there,\" and I'm like...",
+      "zh": "Aparna Chennapragada (00:22:05):\n没错。所以我确实觉得这有阶段性的一面，但长远看，我也认为这是一个非常适合做个性化的领域。比如说，还是拿人来说，我的 API 会跟别人的很不一样，我的界面大概也和别人不同。我可能只想要一句直给的\"给我 TLDR（太长不看版）\"，而不是\"我先去了这儿，然后又去了那儿\"，那样我就会……"
+    },
+    {
+      "en": "Lenny Rachitsky (00:22:28):\nFollowing the start a little bit. We're talking about just how the future is going to be different. There's designing for these chat experiences, there's agents, kind of zooming out to just product development in general, it feels like you're at the forefront of a lot of the tools that are going to change the way we build products and also your teams are working with a lot of these tools that no one else has access to. So let me just ask, how do you see the future of product development being different from today most, and what do you think product builders should be preparing for doing to succeed in that future?",
+      "zh": "Lenny Rachitsky (00:22:28):\n有点跟不上节奏了。我们一直在聊未来会有哪些不同：为这些聊天体验做设计、agent 等等。把视角拉远一点，回到产品开发本身——感觉你正站在很多工具的最前沿，这些工具会改变我们构建产品的方式，而且你的团队在用很多外人还接触不到的工具。所以我想问：你认为未来的产品开发跟今天最大的不同会在哪里？做产品的人应该为此做哪些准备、做些什么，才能在那个未来里取得成功？"
+    },
+    {
+      "en": "Aparna Chennapragada (00:22:59):\nI'll start with one stark statement that I say internally and externally, and I am trying to live it is that in this day and age, if you're not prototyping and building to see what you want to build, I think you're doing it wrong. I call it the prompt sets of the new PRDs. I really insist on folks saying if you're building new projects, new features of course come with prototypes and prompt sets. And I think the notion is not to say, \"Hey, now everybody's just a biggest version of a software engineer.\" It is to say you have the fastest path to seeing and experiencing what's in your mind to be able to communicate, right? It's a much more high bandwidth way of communication. I think about that as a really a loop accelerator in terms of product building. That's number one. When in doubt, as someone put it, demos before memos, right? I think that's really number one.",
+      "zh": "Aparna Chennapragada (00:22:59):\n我先抛一个很鲜明的判断，这话我在公司内部和外部都讲过，自己也在努力践行：在今天这个时代，如果你不是先做原型、先动手搭出来看看自己到底想做什么，那你多半是做错了。我把 prompt set（提示词集）称为新一代的 PRD。我一直坚持要求大家：如果你在做新项目、新功能，来汇报的时候当然得带上原型和提示词集。我的意思并不是说\"现在人人都成了软件工程师的加强版\"，而是说，你有了最快的路径，把脑子里的东西看见、体验到，然后才能把它讲清楚，对吧？这是一种带宽高得多的沟通方式。我把它看作产品构建过程中真正的循环加速器。这是第一点。拿不准的时候，就像有人说的：demo 优先于备忘录（demos before memos），对吧？我觉得这就是第一条。"
+    },
+    {
+      "en": "(00:24:04):\nI would say number two, this one is a little bit tricky I'd say, is that what I'm seeing is that the time to first demo is much shorter, but the time to a full deployment is going to take longer. So I think that there's going to be an uneven cadence. So typically, I think there was much more of a you've been this thing, you take a few weeks and then you can iterate and so on. But that inner loop of prototyping and iterating and getting even user research through AI conversations, all of that gets shortened. But I think the bar for scale, therefore becomes much high. In some sense, if you look at it, there's going to be a supply of ideas, a massive increase in supply of ideas in prototypes which is great. It raises the floor, but it raises the ceiling as well. In some sense, how do you break out in these times that you have to make sure that this is something that rises above the noise? So I would say that it's simultaneously thinking about not chasing after every idea. I think is the second one.",
+      "zh": "(00:24:04):\n第二点稍微有点微妙。我看到的现象是：做出第一个 demo 的时间大大缩短了，但走到完整部署上线的时间反而会更长。所以节奏会变得不均匀。以往通常是你花几周把东西做出来，然后再迭代，如此往复。但现在，做原型、迭代、甚至通过 AI 对话来做用户调研，这个内循环全都被压缩了。可与此同时，规模化的门槛就抬高了很多。某种意义上你看，想法的供给、原型的供给会大幅增加，这是好事。它抬高了地板，但也抬高了天花板。所以在这样的时代，你要怎么脱颖而出？你得确保自己做的东西能盖过噪音。因此第二点是：同时要学会不追着每一个想法跑。"
+    },
+    {
+      "en": "(00:25:14):\nI'd say the third thing is there's a lot of conversation around full stack builders. What does the team of the future look like? A product building team. What I think about is I think that is inevitable in terms of there will be a few folks that are, especially at the prototyping early idea discovery stage that the lines of blurred, there'll be a few taste makers at the same time. I think you can still have a lot of people experimenting. It becomes even more important to have that editorial and taste making in a Frontier, one or a few at the heart of it because otherwise you just have Frankenstein product. That definitely doesn't change.",
+      "zh": "(00:25:14):\n第三点，现在关于\"全栈构建者\"的讨论很多。未来的团队会是什么样？一个做产品的团队。我的看法是，这在某种程度上是必然的：尤其在原型阶段、早期想法探索阶段，角色边界会模糊，会同时出现少数几个把关品味的人。我认为仍然可以让很多人去做实验，但正因如此，在前沿位置、在核心处安排一个或几个负责编辑取舍和品味把关的人，就变得更加重要——否则你做出来的就是个弗兰肯斯坦式的缝合怪产品。这一点绝对不会变。"
+    },
+    {
+      "en": "(00:25:58):\nI have one other additional bonus thing, which is a lot of folks think about, \"Oh, don't bother studying computer science or the coding is dead,\" and I just fundamentally disagree. If anything, I think we've always had higher and higher layers of abstraction in programming. We don't program in assembly anymore. Most of us don't even program in C, and then you're kind of higher and higher layers of abstraction. So to me, they will be ways that you will tell the computer what to do, right? It'll just be at a much higher level of abstraction, which is great. It democratizes. There'll be an order of magnitude more software operators. Instead of Cs, maybe we'll have SOs, but that doesn't mean you don't understand computer science and it's a way of thinking and it's a mental model. So I strongly disagree with the whole coding is dead.",
+      "zh": "(00:25:58):\n我还有一条额外的补充。很多人会说：\"别费劲学计算机科学了\"，或者\"写代码已经死了\"，我从根本上不同意。恰恰相反，编程一直在往越来越高的抽象层走。我们不再用汇编编程了，大多数人甚至连 C 都不写了，抽象层一层层往上抬。所以在我看来，未来仍然会有各种方式去告诉计算机该做什么，只不过是在更高的抽象层级上，这很好，它让技术平民化了。软件操作员（software operator）的数量会多出一个数量级。以前我们有 CEO，也许以后会有 SO。但这并不意味着你可以不懂计算机科学——它是一种思维方式，是一套心智模型。所以我强烈反对\"写代码已死\"这套说法。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:26:54):\nThat's awesome. I love that. And SO is a software operator, what is that? What that stands for?",
+      "zh": "Lenny Rachitsky (00:26:54):\n太棒了，我很喜欢这个说法。SO 是 software operator，那是什么？这个缩写代表什么？"
+    },
+    {
+      "en": "Aparna Chennapragada (00:27:00):\nYeah, I just made it up but yes.",
+      "zh": "Aparna Chennapragada (00:27:00):\n对，就是我随口编的，不过没错。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:27:04):\nOkay, cool. This idea of prototyping as being kind of core to building these days, is there anything you do within Microsoft to operationalize that and make that just a thing everyone has to do? Is it just culturally do it or is it like you must show me a prototype before you show me it.",
+      "zh": "Lenny Rachitsky (00:27:04):\n好，酷。说到\"做原型是当下构建产品的核心\"这件事，微软内部有没有把它制度化，变成每个人都必须做的动作？是靠文化自觉，还是硬性规定\"给我看方案之前，先给我看原型\"？"
+    },
+    {
+      "en": "Aparna Chennapragada (00:27:20):\nAgain, the future is here, unevenly distributed, even in Microsoft I would say, but there is certainly a strong cultural momentum and shift and desire to say, \"Hey, let's actually look at live demos, live prototypes, and to even communicate the ideas. And to me, I mean, it's not always possible because obviously there are things that are deeply... If you're trying to change something in the bowels of Excel, you probably don't. There's even enough depth in the product that what you need to do, and you don't need to prototype that. But if you're especially thinking about new things and new products, new features, absolutely.",
+      "zh": "Aparna Chennapragada (00:27:20):\n还是那句话，未来已来，只是分布不均——即便在微软内部也是如此。但确实有一股很强的文化势能、转变和意愿：大家会说\"来，我们直接看现场 demo、看活的原型\"，甚至用原型来沟通想法。对我来说，这也不是永远都行得通，因为显然有些事情非常底层……如果你要改的是 Excel 内核深处的东西，那大概就不必了。产品本身有足够的纵深，你知道该做什么，不需要为那个做原型。但如果你做的是新东西、新产品、新功能，那绝对要做。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:28:01):\nOkay, let's talk about product management. There's this fear that emerged as soon as all these AI coding tools came out of just like PMs are dead, we don't need PMs. We could just build things ourselves. What are these people hanging around for? And what I found is it's actually the opposite that now that coding is easy. Now, the question is more and more, what should we be building? Why should we be building it? Is this right? Is this the right solution? Then getting adoption for it, which is what PMs are really good at. I feel like it's the opposite. PMs are the most important role. It'll change too, but let me get your take. Just what do you think the future of product management looks like? Do you think it's dead? Do you think it's going to thrive? Do you think it's going to change?",
+      "zh": "Lenny Rachitsky (00:28:01):\n好，我们聊聊产品管理。这些 AI 编程工具一出来，就冒出一种恐慌：PM 要完蛋了，我们不需要 PM 了，自己就能把东西做出来，这些人还留着干嘛？但我发现事实恰恰相反：正因为写代码变容易了，问题才越来越多地变成——我们该做什么？为什么要做？这个方向对吗？这是正确的解法吗？然后还要让它被真正采用，而这恰恰是 PM 最擅长的。我感觉是反过来的，PM 成了最重要的角色。当然它也会变。想听听你的看法：你觉得产品管理的未来是什么样？会消亡？会更繁荣？还是会变形？"
+    },
+    {
+      "en": "Aparna Chennapragada (00:28:41):\nYes. Look, if you are a TPS report, mostly process person, and a lot of companies do get confused about product management and process and project management, I think then you do have a question of, \"Hey, what is the value add here,\" especially if AI can read and write 50,000 meeting notes and track things and send emails and so on, but what I do think on the flip side is the taste making and the editing function becomes really, really important. In a world where the supply of ideas, supply of prototypes becomes even more like an order of magnitude higher, you'd have to think about what is the editing function here.",
+      "zh": "Aparna Chennapragada (00:28:41):\n是这样。如果你是那种主要写 TPS 报告、走流程的人——很多公司确实分不清产品管理、流程管理和项目管理——那你就真得问一句\"我的增量价值在哪儿\"，尤其当 AI 能读能写五万条会议记录、能追踪事项、能发邮件等等的时候。但反过来，我确实认为，品味把关和编辑取舍的职能会变得非常非常重要。在一个想法供给、原型供给都高出一个数量级的世界里，你必须想清楚：这里的编辑职能是什么。"
+    },
+    {
+      "en": "(00:29:34):\nSo that does mean that the bar is higher for product folks, but I think there's an interesting side effect I am observing in startups that I'm advising, companies and even within the companies that there used to be more gatekeeping I would say, in terms of like, \"Oh, we should ask the product leader what they think.\" And again, there is a role for that editing function, but you have to earn it now. You just don't get it because of this title, but there's also just unlock of latent really good ideas from smart engineers, smart user researchers, smart designers who now have this expert in their pocket to kind of round out all the other things that they're not typically skilled at to bring forward their ideas and that's amazing, I think.",
+      "zh": "(00:29:34):\n这确实意味着对产品人的要求更高了。但我还观察到一个有意思的副作用，在我做顾问的创业公司、在其他公司、甚至在我们内部都有：过去的\"守门\"要多得多，比如\"这事儿得先问问产品负责人怎么看\"。编辑把关这个角色依然有它的位置，但现在你得靠本事挣来，不能光凭一个头衔就自动获得。而另一面是，那些聪明的工程师、聪明的用户研究员、聪明的设计师，他们身上潜藏的好想法被释放出来了——他们现在口袋里揣着一位专家，帮他们补齐平时不擅长的那些环节，把自己的想法推出来。我觉得这太棒了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:30:25):\nAnd I think that expert, it's interesting, I'm working with an engineer on some stuff and he uses ChatGPT to even communicate to me in a more effective ways like, \"Turn his pitch into something that will convince Lenny, this is a good idea.\"",
+      "zh": "Lenny Rachitsky (00:30:25):\n你说的这位\"口袋里的专家\"很有意思。我最近在跟一位工程师合作一些事情，他连跟我沟通都要用 ChatGPT，比如\"把我的这套说辞改写成能说服 Lenny 相信这是个好点子的版本\"。"
+    },
+    {
+      "en": "Aparna Chennapragada (00:30:39):\nBy the way, that is actually one of my common use cases, which is the WWXD I call it. What would X do? I use it to say, \"Hey, what would Satya think about this particular set of conversations or ideas that we are pitching and so on.\" This is the power of, I think deep reasoning plus relevant context, right? This engineer you're talking about has that context about you and so it's kind of very interesting.",
+      "zh": "Aparna Chennapragada (00:30:39):\n顺便说一句，这其实是我最常用的场景之一，我管它叫 WWXD——What would X do，X 会怎么做。我会用它来问：\"Satya 会怎么看我们正在推销的这一组对话或想法？\"这就是深度推理加上相关上下文的力量，对吧？你说的那位工程师手里有关于你的上下文，所以这事就特别有意思。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:31:06):\nIf only everyone was as famous as Satya and had so much information out there, but I guess you can import all their emails or whatever tools exist to just understand from the conversations you've had with that person.",
+      "zh": "Lenny Rachitsky (00:31:06):\n要是每个人都像 Satya 那么有名、公开信息那么多就好了。不过我猜你可以把这个人的邮件全导进去，或者用现有的什么工具，从你和他的对话里去理解他。"
+    },
+    {
+      "en": "Aparna Chennapragada (00:31:17):\nYeah. And I think this goes back to actually what you were saying too, which is I think this idea of what is the... There's like a coil spring. There's an intelligence overhang that I just see across the board. And I think the part of product development has to almost rewire ourselves to, I think, Tobi from Shopify calls it the reflexive AI usage. And that's not as easy, and I've been thinking about why. Basically, I mean, I have a cheesy Chrome extension. Literally whenever I open a new tab, it just says, \"How can you use AI to do what you're going to do right now?\" It's very cheesy, but it kind of helps to pause and think, \"Oh, what am I trying to do here?\"",
+      "zh": "Aparna Chennapragada (00:31:17):\n是的。我觉得这也回到你刚才说的那点上：这就像一根盘簧，存在一种\"智能过剩\"（intelligence overhang），我在各个领域都能看到。产品开发这部分工作，几乎要求我们把自己重新接线。Shopify 的 Tobi 把这叫做\"反射式地使用 AI\"（reflexive AI usage）。这并不容易，我一直在想为什么。说白了，我装了一个挺土的 Chrome 扩展：每次打开新标签页，它就弹一句\"你接下来要做的这件事，能不能用 AI 来做？\"很土，但它确实能让你停下来想一想：\"我这儿到底想干什么？\""
+    },
+    {
+      "en": "(00:31:56):\nBut the reason I find it hard, and when I talk even people who are living and breathing in this space, they find it hard is that the updating of the priors is really hard. The models couldn't do some things one year ago. I mean, image generation was full of spellings or reasoning. You just couldn't have deeper and smarter answers. You couldn't do data analysis. So my impression of it from change, trying it a few months ago, that prior needs to be updated. And it's hard to do that, right? You have to do something almost counterintuitive and against the grain to say, \"No, no, ignore what you learned about what this can or cannot do.\" The baby just grew up to be a 15-year-old in a month.",
+      "zh": "(00:31:56)：\n但我觉得这件事难，甚至跟那些整天泡在这个领域里的人聊，他们也觉得难，原因在于更新自己的先验认知真的很难。一年前模型有些事就是做不了。我是说，图像生成满是拼写错误，推理也是——你根本得不到更深入、更聪明的答案，也做不了数据分析。所以我几个月前试用后留下的印象，那个先验是需要更新的。而这很难做到，对吧？你得做一件近乎反直觉、逆着本能的事，告诉自己：\"不不，把你对它能做什么、不能做什么的认知统统忘掉。\"这个婴儿在一个月里就长成了十五岁的少年。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:32:40):\nI think that last point is so important that we've tried these tools over the years. And so far, it hasn't been amazing and then all of a sudden it is, and you kind of don't know that and you've given up almost and things change.",
+      "zh": "Lenny Rachitsky (00:32:40)：\n我觉得最后这点太重要了。这些年我们一直在试这些工具，到目前为止体验都算不上惊艳，然后突然之间它就变得很厉害了，而你并不知情，几乎已经放弃了，结果事情变了。"
+    },
+    {
+      "en": "Aparna Chennapragada (00:32:53):\nI think that's actually... If you are a product builder listening to it, that's a really interesting arbitrage thing for you. If you can kind of cut against the grain and say, \"No, I won't have that scar tissue around.\" This didn't work a few months ago and keep setting high expectations and demand more of the AI today, I think you can unlock more.",
+      "zh": "Aparna Chennapragada (00:32:53)：\n我觉得这其实……如果你是个正在听这期节目的产品开发者，这对你来说是个很有意思的套利机会。如果你能逆着惯性来，告诉自己：\"不，我不会带着那层疤痕组织。\"——就是\"这东西几个月前还不行\"留下的心理阴影——继续设定高预期，对今天的 AI 提出更高要求，我觉得你能释放出更多价值。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:33:15):\nThere's a lot of alpha in doing that.",
+      "zh": "Lenny Rachitsky (00:33:15)：\n这么做里面有很多 alpha（超额收益）。"
+    },
+    {
+      "en": "Aparna Chennapragada (00:33:18):\nThat's right.",
+      "zh": "Aparna Chennapragada (00:33:18)：\n没错。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:33:19):\nToday's episode is brought to you by Coda. I personally use Coda every single day to manage my podcast and also to manage my community. It's where I put the questions that I plan to ask every guest that's coming on the podcast, it's where I put my community resources, it's how I manage my workflows. Here's how Coda can help you imagine starting a project at work and your vision is clear, you know exactly who's doing what and where to find the data that you need to do your part. In fact, you don't have to waste time searching for anything because everything your team needs from project trackers and OKRs to documents and spreadsheets lives in one tab all in Coda.",
+      "zh": "Lenny Rachitsky (00:33:19)：\n本期节目由 Coda 赞助。我个人每天都在用 Coda 管理我的播客，也用它管理我的社区。我会把准备问每位上节目嘉宾的问题放在里面，把社区资源放在里面，也用它来管理我的工作流程。Coda 能怎么帮到你？想象一下，你在工作中启动一个项目，愿景清晰，你清楚知道谁在做什么，也知道去哪儿找完成自己那部分工作所需的数据。事实上，你完全不必浪费时间到处找东西，因为团队需要的一切——从项目跟踪表、OKR 到文档和电子表格——都在同一个标签页里，全在 Coda 中。"
+    },
+    {
+      "en": "(00:33:54):\nWith Coda's collaborative all in one workspace, you get the flexibility of docs, the structure of spreadsheets, the power of applications, and the intelligence of AI all in one easy to organize tab. Like I mentioned earlier, I use Coda every single day and more than 50,000 teams trust Coda to keep them more aligned and focused. If you're a startup team looking to increase alignment and agility, Coda can help you move from planning to execution in record time. To try it for yourself, go to coda.io/Lenny today and get six months free of the team plan for startups. That's C-O-D-A .io/Lenny to get started for free and get six months of the team plan, coda.io/Lenny. I'm going to come back to this cheesy plugin, say more about this. So this is a plugin that just lets you put a custom message on every new tab, and you have it say, how can you use AI to do this?",
+      "zh": "(00:33:54)：\n有了 Coda 这个协作式的一体化工作空间，你可以在一个易于组织的标签页里同时获得文档的灵活性、电子表格的结构化、应用程序的强大能力，以及 AI 的智能。就像我前面说的，我每天都在用 Coda，而且有超过 50,000 个团队信赖 Coda 来保持步调一致、专注推进。如果你是一个希望提升协同性和敏捷度的创业团队，Coda 能帮你以创纪录的速度从规划走向执行。想亲自试试，今天就访问 coda.io/Lenny，可以免费获得六个月的创业团队版 Team 套餐。也就是 C-O-D-A .io/Lenny，免费开始使用，并获得六个月的 Team 套餐，coda.io/Lenny。我想回到那个土味插件，再多聊聊。所以这是一个能让你在每个新标签页上放一句自定义提示语的插件，你让它显示的是：你能怎么用 AI 来做这件事？"
+    },
+    {
+      "en": "Aparna Chennapragada (00:34:45):\nYeah, it's as cheesy as that. And it's interesting because it works. In the last few weeks alone, I've been doing this experiment to say, \"Hey, how much more AI pill can I get?\" Both at work and in personal life to say, \"When I'm trying to do anything manual, should I be demanding the AI to do this?\"",
+      "zh": "Aparna Chennapragada (00:34:45)：\n对，就是这么土。有意思的是它真管用。就在过去这几周，我一直在做这个实验，问自己：\"嘿，我还能多吃多少 AI 药丸？\"工作上和生活里都是——\"当我打算手动做某件事时，我是不是应该要求 AI 来做？\""
+    },
+    {
+      "en": "Lenny Rachitsky (00:35:08):\nThat's so cool. Do you know the name of this Chrome extension by any chance otherwise?",
+      "zh": "Lenny Rachitsky (00:35:08)：\n太酷了。你知道这个 Chrome 扩展叫什么名字吗？还是说……"
+    },
+    {
+      "en": "Aparna Chennapragada (00:35:12):\nNo. No. I built it.",
+      "zh": "Aparna Chennapragada (00:35:12)：\n不知道。没有名字。是我自己写的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:35:13):\nYou built a Chrome extension. That's so cool. Okay. Did you use AI to build it?",
+      "zh": "Lenny Rachitsky (00:35:13)：\n你自己写了个 Chrome 扩展。太酷了。好，那你是用 AI 写的吗？"
+    },
+    {
+      "en": "Aparna Chennapragada (00:35:20):\nOf course.",
+      "zh": "Aparna Chennapragada (00:35:20)：\n当然。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:35:21):\nWow. Which tool did you use to do that? Some kind of Microsoft tool I imagine.",
+      "zh": "Lenny Rachitsky (00:35:21)：\n哇。你用的什么工具？我猜是微软的某个工具吧。"
+    },
+    {
+      "en": "Aparna Chennapragada (00:35:25):\nYes. No, actually, it was just like, I mean, I live in GitHub and GitHub Copilot, so I just was like, \"Okay, let's go build this Chrome extension.\"",
+      "zh": "Aparna Chennapragada (00:35:25)：\n是的。不，其实很简单，我是说，我基本就活在 GitHub 和 GitHub Copilot 里，所以我就想：\"行，咱们来把这个 Chrome 扩展写出来。\""
+    },
+    {
+      "en": "Lenny Rachitsky (00:35:33):\nAre you releasing this for the general public?",
+      "zh": "Lenny Rachitsky (00:35:33)：\n你会把它发布给大众用吗？"
+    },
+    {
+      "en": "Aparna Chennapragada (00:35:36):\nNo, I mean, that's the amazing thing. It took me like 10 minutes to do this.",
+      "zh": "Aparna Chennapragada (00:35:36)：\n不会吧，我是说，神奇的地方在于，我做这个只花了大概十分钟。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:35:43):\nOkay, let's link to it. Let's get it out there, open source this thing. Okay. You mentioned Satya, I have a question about this. So you're one of the very few people that have worked very closely with both Satya and Sundar at Google. Let me ask you this. How do their leadership styles differ, and is there just a fun story you could share about each of them?",
+      "zh": "Lenny Rachitsky (00:35:43)：\n好吧，那我们放个链接。把它放出去，开源了吧。好，你提到了 Satya，我有个相关问题。你是极少数既跟 Satya 密切共事过、又在 Google 跟 Sundar 密切共事过的人之一。我想问你：他们的领导风格有什么不同？关于他们各自，有没有什么有趣的故事可以分享？"
+    },
+    {
+      "en": "Aparna Chennapragada (00:36:02):\nYeah. I do feel lucky to have a window into these two amazing leaders of this generation. I would say, I mean, again, no surprise as you'd expect from CEOs of multi-trillion dollar market cap tech companies, they are 99.99 percentile in almost every dimension you'd think of intellect, empathy, leadership, product, strategy. There are, of course, flavors of differences. I was the technical advisor for Sundar for the first... At Google and set up the office of the CEO there. And they're, again, a matter of time and context because there's a lot more consumer-oriented focus there. So what I did find Sundar great at it is being really calm and measured and thoughtful in terms of making sure that things have... Dealing with the complex ecosystems.",
+      "zh": "Aparna Chennapragada (00:36:02)：\n嗯。我确实觉得自己很幸运，能有一扇窗口去观察这一代两位了不起的领导者。我会说——这也不意外，正如你对市值数万亿美元科技公司 CEO 的预期——他们在你几乎能想到的每个维度上都处于 99.99 百分位：智力、共情力、领导力、产品、战略。当然，风格上还是有差别的。我在 Google 最初那段时间担任 Sundar 的技术顾问，并在那里组建了 CEO 办公室。这些差别同样是时间和情境的产物，因为那边有更多面向消费者的业务重心。所以我发现 Sundar 特别擅长的一点是：在处理复杂生态系统时，始终保持非常冷静、有分寸、深思熟虑。"
+    },
+    {
+      "en": "(00:36:57):\nIf you think about the phone ecosystem or even the search and publisher and advertiser ecosystem, it's a very complex ecosystem. He was a master at that. He's a master at that. And I think on Satya, I find it amazing the appetite he has for learning and fine tuning his mental models and just the zoom levels that he can operate at. The macro, the strategy, what's the game? Also the micro, \"Hey, why are we not...\" Here's a specific insight that I saw on Twitter, and you can count on the fact that he's ahead of pretty much everybody else in terms of spotting those early things too. So it's just been learning from the firehose as they put it.",
+      "zh": "(00:36:57)：\n你想想手机生态，或者搜索、出版商与广告主的生态，那是非常复杂的生态系统。他是这方面的大师。他就是大师。至于 Satya，我觉得令人惊叹的是他对学习的胃口，不断微调自己的心智模型，还有他能在不同的缩放层级之间自如切换的能力。宏观层面，战略是什么？这盘棋怎么下？微观层面也一样：\"嘿，我们为什么没有……这是我在 Twitter 上看到的一个具体洞察。\"而且你可以确信，在捕捉这类早期信号上，他几乎比所有人都更早。所以就像他们说的，这是在对着消防水管喝水式地学习。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:37:39):\nWhat a cool opportunity to work with two incredible folks. Okay, let's go in a whole different direction. Let me just ask you this question that I've been asking people more and more. What's the most counterintuitive lesson that you've learned about building products that goes against common startup wisdom, common product building wisdom.",
+      "zh": "Lenny Rachitsky (00:37:39)：\n能跟两位如此杰出的人共事，真是难得的机会。好，我们换个完全不同的方向。我想问你一个我越来越多地在问大家的问题：关于做产品，你学到的最反直觉、与常见的创业智慧或产品方法论相悖的一课是什么？"
+    },
+    {
+      "en": "Aparna Chennapragada (00:37:57):\nI don't know if it's as common as it should be, and it's like a counterintuitive thing, but I've repeatedly learned that when you're doing something new, zero-to-one, the temptation is to kind of think about... It's like that South Park episode. Step one, think about the problem. Step two, question-",
+      "zh": "Aparna Chennapragada (00:37:57)：\n我不确定它是不是像它本该的那样普及，也算不上多反直觉，但我反复学到的一点是：当你在做一件全新的事、从零到一时，人会忍不住去想……就像《南方公园》那一集：第一步，思考问题；第二步，问号——"
+    },
+    {
+      "en": "Lenny Rachitsky (00:37:57):\nUnderpants. I think it's Underpants, step one.",
+      "zh": "Lenny Rachitsky (00:37:57)：\n内裤。我记得第一步是收集内裤。"
+    },
+    {
+      "en": "Aparna Chennapragada (00:38:19):\nUnderpants. Exactly, right? So I do feel like there's a temptation to rush and say to go to scale before solve. So I've always said to my teams solve before scale. So what that does mean is there's a different posture and different mode when you're trying to solve a problem versus scaling something that's either post-product market fit or even at least in roughly in the ballpark. So to give you a couple of examples, I think when you look at the solved stage, there are wide lurches. You got to be very comfortable with the fact that you're day one thinking about, \"Hey, a plant detection tool.\" And then day 15, you're like, \"Oh, actually, the tech is really good for translating foreign language.\" By the way, this is not hypothetical. This is what we kind of looked at in Google Lens back then and said, \"Okay, what is the intersection and so on?\"",
+      "zh": "Aparna Chennapragada (00:38:19)：\n内裤。没错，对吧？所以我确实觉得，人们有一种冲动，急着在\"解决\"之前就去\"规模化\"。我一直跟团队讲：先解决，再规模化（solve before scale）。这意味着，当你试图解决一个问题时，和当你把一个已经找到产品市场契合点、或者至少大致接近的东西规模化时，姿态和模式是完全不同的。举几个例子：在\"解决\"阶段，会有大幅度的急转弯。你必须非常坦然地接受这样的事实——第一天你想的是\"嘿，做个植物识别工具\"，到了第十五天你却发现\"哦，其实这技术特别适合翻译外语\"。顺便说一句，这不是假设。这就是我们当年在 Google Lens 上实际探索过的路径，然后问：\"好，交集在哪儿？\"等等。"
+    },
+    {
+      "en": "(00:39:17):\nSo from the outside, it looks like chaos, but actually, in the... And you should be very comfortable... Not only tolerant, I think you should have an appetite for that because the last thing you want is prematurely fix on one local hill. And then you're climbing that in start-ups and entire product areas and companies, big companies make that mistake and three years later you're like, \"Oh, how do I get off this hill?\" So I'd say that's one big counterintuitive. When you're trying to think about what mode you're in, are you in the solved mode? Are you in the scale mode? One example is kind of making sure that you're comfortable with the chaos. I think the other lesson I've learned is the danger of metrics. And I think again, if you have worked on Google Search or if you worked on Office products, you really have a very fine-grained sense of what are the metrics for this product?",
+      "zh": "(00:39:17):\n所以从外面看，这像是混乱，但实际上……而且你应该对此非常适应——不只是容忍，我觉得你得对这种状态有胃口。因为你最不想看到的，就是过早锁定在某一座局部的小山头上，然后一路往上爬。创业公司、整条产品线、乃至大公司都会犯这个错，三年之后你才发现：\"糟了，我怎么从这座山上下来？\"所以我觉得这是第一个反直觉的地方。当你在判断自己处在哪个模式时——是 solved（把问题解出来）模式，还是 scale（规模化）模式？其中一个例子就是要确保你能坦然接受这种混乱。我学到的另一课，是指标的危险。同样，如果你做过 Google 搜索，或者做过 Office 系列产品，你对\"这个产品该看哪些指标\"会有一种非常精细的直觉。"
+    },
+    {
+      "en": "(00:40:11):\nYou have the input metrics out, you have the whole shebang, but when you're looking at something zero-to-one. If you decide on a metric two prematurely, that's false precision first of all, right? I mean, CTR. When you have a thousand people, it doesn't mean anything. Retention also may not mean anything. So really being very wary of this big guy, big girl of grownup metrics as I call it, right? You are looking for more qualitative, the sound of click, and what is your... The other kind of the handler uses, what is your set timer and play music? So if you look at Alexa and Siri and Google Assistant and all these things, they had a very promising broad interface. You could say anything, but I think there was one or two things that it was really good at. You could set a timer, you could play music, and you could play trivia. And so you've got to nail those things before you say, \"Oh yeah, here you can do anything with it,\" which is not a good recipe.",
+      "zh": "(00:40:11):\n输入指标、整套体系，你全都门儿清。但当你在做一件从零到一的事情时，如果过早定下某个指标，首先那就是虚假的精确，对吧？比如 CTR（点击率），你只有一千个用户的时候，它什么都说明不了。留存率可能也一样毫无意义。所以要特别警惕我称之为\"成年人指标\"的那套东西。你要找的其实是更定性的信号：那种\"咔哒一下就对上了\"的感觉，以及你的……另一个抓手是看用户到底拿它干什么——比如\"设个定时器\"\"放首歌\"。你看 Alexa、Siri、Google Assistant 这些产品，它们都有一个前景很诱人的宽泛界面，你什么都能说；但我觉得真正做得好的其实就那么一两件事：设定时器、放音乐、玩问答游戏。你得先把这几件事做扎实，才能说\"来吧，你用它干什么都行\"——后者不是一个好配方。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:41:11):\nNot so funny. That's exactly what I use my Google Home for, so basic. I don't do the trivia thing now maybe I got to give this shot.",
+      "zh": "Lenny Rachitsky (00:41:11):\n说来有点尴尬，我的 Google Home 就正好只用来干这些，太基础了。问答游戏我还真没试过，也许该玩玩看。"
+    },
+    {
+      "en": "Aparna Chennapragada (00:41:20):\nGot to try that. Yeah.",
+      "zh": "Aparna Chennapragada (00:41:20):\n得试试。真的。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:41:21):\nThere's something along these lines that I've also seen you talk about, which is how to go zero-to-one with something, just a little framework for helping you know if this is the right time for this idea. How do you think about that?",
+      "zh": "Lenny Rachitsky (00:41:21):\n沿着这个思路，我还见你讲过一个相关的话题：怎么把一个东西从零做到一，你有个小框架，帮你判断现在是不是做这个 idea 的正确时机。你是怎么想的？"
+    },
+    {
+      "en": "Aparna Chennapragada (00:41:33):\nYeah. And when you think about the solved mode, and this is again sticking with my whole living in one year in the future, I gravitated towards the zero-to-one and solved mode products completely thinking about new category of products. And what I've found, both the hard way I would say, is that you do want to look for at least two out of these three factors, inflection points here if you want to make a really good product. Number one is there a... Shift is a step function in the tech. That's somewhat obvious I would say. Deep learning was one for Google lens. Back then, speech recognition was a step function for conversational search. I would say for Robinhood, the generational shift was very clearly, and the fact that phones were a primary means for you could actually have mobile app for finance that you could use. So look for that inflection. What is the tech inflection? And right now, of course, like LLMs and reasoning models are that step function, but that's not enough.",
+      "zh": "Aparna Chennapragada (00:41:33):\n嗯。说到 solved 模式——还是接着我那个\"活在未来一年里\"的思路——我完全被从零到一、solved 模式的产品吸引，脑子里想的全是全新品类。而我发现的一点（可以说是吃了苦头才明白的）是：如果你想做出一个真正好的产品，下面这三个拐点里，你至少得占上两个。第一，技术上有没有出现阶跃式的变化。这一点我觉得比较显而易见。深度学习对 Google Lens 来说就是这样一次跃迁；当年语音识别对对话式搜索也是一次阶跃。至于 Robinhood，那次代际切换非常明显：手机成了人们的主要设备，你终于能做出一个真正可用的金融类移动 App。所以要去找那个拐点——技术上的拐点是什么？当然，眼下 LLM 和推理模型就是这个阶跃函数，但光有它还远远不够。"
+    },
+    {
+      "en": "(00:42:35):\nI would say the second factor that we should look for is, what is the consumer behavior shift? So to give you an example, when we started working on Google Lens, what we said is, \"Look, people were taking mostly pictures for sharing, selfies and sunsets and so on. And suddenly, when storage became free, mostly free, and everybody had phones everywhere all the time, you took pictures of everything. And then you had enough of pictures or you use the camera as the keyboard for your world, for the real world. And so how do you then say, \"Oh, this consumer shift is big, and so therefore, as you go order of magnitude more photos, then you want more to come out of them and you can apply AI to that.\"",
+      "zh": "(00:42:35):\n我认为第二个要找的因素是：消费者行为发生了什么变化？举个例子，我们刚开始做 Google Lens 的时候是这样判断的：\"你看，过去人们拍照主要是为了分享——自拍、日落之类。可突然之间，存储变得免费、或者说基本免费了，每个人随时随地手里都有手机，于是你什么都拍。照片多到一定程度之后，摄像头就变成了你面向真实世界的键盘。\"那么你就可以说：\"这次消费者行为的转变足够大——照片数量涨了一个数量级，人们自然希望从照片里得到更多东西，而你可以把 AI 用在上面。\""
+    },
+    {
+      "en": "(00:43:24):\nAnd I'd say the third inflection point, particularly I would say in enterprise but also in consumer, is the business model shift. Is there an inflection natural inflection point in the business model? So any great products, if you think about all the way from search, again, the second price option and the fact that you had CPCs, same thing with SaaS and the fact that you could actually charge or monetize enterprise products in a different way. And with AI, of course the monetization is a whole different... We've just barely scratched the surface of whether you do seat monetization, usage like on tap, and then of course outcome-based stuff, outcome-based monetization. Hey, have you solved the problem for me and then I will pay you some fees. So all three to me are kind of like, great, but at least two out of three for a good product.",
+      "zh": "(00:43:24):\n第三个拐点，我觉得在企业级尤其明显，消费端也一样，就是商业模式的转变：商业模式上有没有出现一个天然的拐点？回想那些伟大的产品，从搜索开始——二价拍卖，以及 CPC（按点击付费）的存在；SaaS 也是同理，你终于可以用一种不同的方式给企业级产品定价、变现。而到了 AI，变现完全是另一回事……我们才刚刚触及皮毛：是按席位收费，还是像 API 那样按用量计费，当然还有按结果付费——\"你帮我把问题解决了吗？解决了我就付你一笔钱。\"所以这三条在我看来都很棒，但要做出一个好产品，三条里至少得占两条。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:44:21):\nSo this essentially... When investors look at startups, they're always asking, why now? Why is this the time to start this thing? And so your advice here is there's three ways to look at it. Two of these three should be true. There should be a shift in technology, some new technology that has enabled this now recently. There's a shift in consumer behavior, and then there's maybe a new sort of... Or you've invented a new business model, any way to monetize something that it gives you an advantage over folks trying to do it today.",
+      "zh": "Lenny Rachitsky (00:44:21):\n所以这本质上就是……投资人看创业公司时总会问的那个问题：为什么是现在？为什么此刻是做这件事的时机？你的建议是，可以从三个角度来看，而且三者中至少要成立两条：一是技术发生了转变，出现了某种新技术，让这件事在最近变得可行；二是消费者行为发生了转变；三是也许出现了一种新的……或者说你发明了一种新的商业模式、某种新的变现方式，让你相比今天同样在做这件事的人拥有优势。"
+    },
+    {
+      "en": "Aparna Chennapragada (00:44:51):\nYep, absolutely.",
+      "zh": "Aparna Chennapragada (00:44:51):\n对，完全正确。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:44:52):\nAwesome. You did mention Robinhood, I think in that example. That was another good example of phones-",
+      "zh": "Lenny Rachitsky (00:44:52):\n太好了。你刚才提到了 Robinhood，那也是个好例子，手机——"
+    },
+    {
+      "en": "Aparna Chennapragada (00:44:56):\nYeah, I mean, talk about the business model of, again, not having a zero fees. And again, that combination of all of these things is what can unlock it. You can't just say, \"Oh, we'll just have a much more better intuitive interface and hope that people will switch to it.\"",
+      "zh": "Aparna Chennapragada (00:44:56):\n是的，我是说商业模式那块，零佣金。还是那句话，正是这些因素的组合才把事情打开了。你不能只是说：\"我们做一个更好、更直观的界面，然后指望大家会切过来。\""
+    },
+    {
+      "en": "Lenny Rachitsky (00:45:16):\nOkay, so speaking of zero-to-one products, I'm going to take us to a occasional segment on this podcast that I call Hot Seat Corner. And I have a question for you that is on my mind and it's come up in a couple recent podcasts actually. So there's these companies like Cursor, VZero, Lovable, Bolt, Replit that are the fastest growing company's history. I just saw that Cursor hit 300 million ARR in two years. Interestingly, you guys were very well positioned to do really well in this space, this AI coding tool space. You guys had Copilot, the first tool in the world at this stuff, so ahead of everyone. You build VS Code, which is what all these companies are forking to build on. You have incredible AI infrastructure, incredible AI talent. So this could have been your market. What happened? What happened, Aparna?",
+      "zh": "Lenny Rachitsky (00:45:16):\n好，既然说到从零到一的产品，我要把话题带到本播客的一个不定期环节，我叫它 Hot Seat Corner（拷问角）。我有个一直放在心上的问题要问你，最近几期节目里其实也被提到过。现在有 Cursor、v0、Lovable、Bolt、Replit 这些公司，是史上增长最快的一批公司。我刚看到 Cursor 两年就做到了 3 亿美元 ARR。有意思的是，你们本来在这个领域——AI 编程工具这个领域——占位极好，完全有条件做得非常出色。你们有 Copilot，全世界第一个这类工具，领先所有人；VS Code 是你们做的，而这些公司全都是在 fork 它、在它基础上构建；你们有极强的 AI 基础设施，极强的 AI 人才。这本该是你们的市场。到底发生了什么？怎么回事啊，Aparna？"
+    },
+    {
+      "en": "Aparna Chennapragada (00:46:01):\nIt's interesting, the framing... So I'm a dead user of GitHub Copilot, and I would say, \"Look, if you unpack...\" I think the beauty of this is that code generation has become an amazing tool that LLMs have unlocked. So it is actually really good excitement and action that now code generation has just opened up all of these things that... We talked about the whole idea of prototyping, goes from idea to marks and idea to a clickable prototype in a few minutes. Those are the kinds of things that, of course, we should expect code generation to enable. The way I think about how we are positioned and what we do with GitHub is... So it's a system, not just a product or a set of features.",
+      "zh": "Aparna Chennapragada (00:46:01):\n这个提法挺有意思……我是 GitHub Copilot 的重度用户。我想说，如果你把这件事拆开看……我觉得美妙之处在于，代码生成已经成了 LLM 解锁出来的一件了不起的工具。所以现在代码生成打开了这么多可能性，带来的兴奋和动能是实实在在的好事。我们前面聊过原型这件事——从想法到 mockup，从想法到一个几分钟就能做出来的可点击原型。这些正是我们理应期待代码生成去实现的东西。至于我们的定位、以及我们在 GitHub 上做的事，我是这么看的：它是一个系统，而不只是一个产品或一组功能。"
+    },
+    {
+      "en": "(00:46:52):\nIf I think about GitHub, it's for folks who have the repo there and you have... Of course, you have the assistance in terms of autocomplete and you can chat, but now we have the agent board. It's one of the fastest loops that we are seeing, really strong positive feedback. So in some sense, when you have a system, what you are looking for in terms of building and designing it is not just a single product that can grow, but what is the repository? What is your context? What are the set of features that grow from your expertise? If you're a really expert coder, you want the assistance this product needs to scale for that. If you're a wide coder, you should still be able to do that and so on. So that I think is the way that GitHub is positioned to build on and growing honestly really well.",
+      "zh": "(00:46:52):\n在我看来，GitHub 面向的是那些把 repo 放在上面的人。当然，你有自动补全这样的辅助能力，也可以对话，但现在我们还有了 agent board。这是我们看到的最快形成闭环的能力之一，正向反馈非常强。所以在某种意义上，当你手里是一个系统时，你在构建和设计它时追求的就不只是某个能增长的单品，而是：仓库是什么？你的上下文是什么？哪一组功能是从你的专业程度生长出来的？如果你是真正的资深程序员，你需要的辅助不一样，产品必须能向上扩展到那个层次；如果你是个水平一般的 coder，你也照样能用起来，等等。我觉得这就是 GitHub 的定位所在——在此基础上继续构建，而且说实话，增长得相当不错。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:47:46):\nThat's so interesting. So the core of this is everyone ends up in GitHub anyway, no matter what tool they use and that's kind of the-",
+      "zh": "Lenny Rachitsky (00:47:46):\n这太有意思了。所以核心在于，不管用什么工具，大家最终都会回到 GitHub，这算是——"
+    },
+    {
+      "en": "Aparna Chennapragada (00:47:53):\nYeah. The idea again is that code generation as a tool will unlock lot more products. I mean, they're not all competitors to the fact of... They're not all kind of doing the same job. I think when you are... At the end of the day, you are building code for companies to run on, you need to have a system. You need to have kind of the ability, an entire Swiss Army toolkit, not just the autocomplete, not just a chat, not just like a software agent that runs and you kind of hand hold. You need all of this to work together, and that's what the GitHub product is going after.",
+      "zh": "Aparna Chennapragada (00:47:53):\n对。还是那个思路：代码生成作为一种工具，会催生出更多产品。我是说，它们并不都是竞争关系……它们做的并不是同一件事。我觉得，当你……说到底，你是在为企业赖以运转的系统写代码，你需要一整套体系。你需要的是一整套瑞士军刀式的能力，而不只是自动补全，不只是聊天，也不只是一个跑起来、还得你在旁边手把手盯着的软件 Agent。你需要这些东西协同工作，而这正是 GitHub 这个产品要做的事。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:48:30):\nAll roads lead to GitHub. On the flip side of this question, there have been probably 5,000 startups that have tried to disrupt Excel and you guys just keep winning, so something there is working really well.",
+      "zh": "Lenny Rachitsky (00:48:30):\n条条大路通 GitHub。这个问题的另一面是：大概有 5,000 家创业公司试图颠覆 Excel，而你们一直在赢，说明这里面有些东西确实做得非常好。"
+    },
+    {
+      "en": "Aparna Chennapragada (00:48:46):\nThat is so interesting you say that. So when I came to Microsoft, and I'm an Excel fan, so I actually had a conversation with one of the OG Excel product folks. I was like, \"an, what is it about this product?\" And he said a couple things that were really interesting for me that just stuck with me. One is and I said, \"Hey, Excel is a proof that non-coders also have to program.\" Programming is really powerful and it's the tool that gives all of the non-coders a really powerful programming ability, and I thought that was just really striking.",
+      "zh": "Aparna Chennapragada (00:48:46):\n你这么说太有意思了。我刚来微软的时候——我是个 Excel 迷——曾和一位元老级的 Excel 产品人聊过。我问他：\"欸，这个产品到底特别在哪儿？\"他说了几点，对我来说非常有意思，一直记到现在。第一点，我当时说：\"嘿，Excel 证明了不会写代码的人也需要编程。\"编程的力量非常强大，而 Excel 正是把所有不会写代码的人都赋予了强大编程能力的工具，我觉得这个说法特别打动我。"
+    },
+    {
+      "en": "(00:49:22):\nAnd then the second thing that I found out super cool, I don't know if you know this, but I didn't know at least before two years ago that there are these amazing Excel championships like World Excel championships where you see folks who can do just magic. And to me, I think the insight here is also that some tools are harder to learn. Perhaps in the beginning there's friction in terms of learning, but great to use. So it's a very good case of, hey, the learning curve initially, the one-time learning curve might be tricky, but it is because there's so much power and depth in the tool.",
+      "zh": "(00:49:22):\n第二件让我觉得超酷的事，不知道你了不了解，反正至少两年前我还不知道：居然有那种很厉害的 Excel 锦标赛，像世界 Excel 锦标赛，你能看到一些人简直像在变魔术。对我来说，这里的洞察还在于：有些工具更难学。也许一开始学习上有摩擦，但用起来极好。所以这是个很好的例子——前期那条一次性的学习曲线可能有点难啃，但那是因为工具本身蕴含着巨大的能力和深度。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:50:02):\nThat's so interesting. I never thought of Excel as a programming language, but it makes sense and I feel like once you get used to it and this is just the way things work, you're kind of stuck there and everything else has to basically copy that model, which is hard to be as good.",
+      "zh": "Lenny Rachitsky (00:50:02):\n太有意思了。我从没把 Excel 当成一门编程语言，但这么一说确实说得通。而且我感觉，一旦你习惯了它、觉得事情本来就该这么运作，你就基本被锁在那儿了，其他所有产品都得照搬这套模式，而要做得一样好又很难。"
+    },
+    {
+      "en": "Aparna Chennapragada (00:50:13):\nYeah. And I think the depth then the attention that the team has given, and again, that's the compounding effect over decades of working on deep, deep signal from people who depend on it day in and day out.",
+      "zh": "Aparna Chennapragada (00:50:13):\n是的。我觉得还有那份深度，以及团队投入的专注度。再说一次，这是几十年积累的复利效应——来自那些日复一日依赖它的人的、极其深入的反馈信号。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:50:29):\nOkay. To kind of start to close out our conversation, I want to ask this question around your career. I find that most people have one moment in their career that changes the trajectory of their career. It could be a manager they had, it could be a project they worked on, it could be just the job they landed. What would you say is the most pivotal moment in your career that eventually led you to becoming chief product officer at Microsoft?",
+      "zh": "Lenny Rachitsky (00:50:29):\n好。我们这场对话差不多要收尾了，我想问一个关于你职业生涯的问题。我发现大多数人的职业生涯里都有那么一个时刻，改变了整个职业轨迹。可能是遇到的某位上司，可能是做过的某个项目，也可能就是拿到的某份工作。你觉得，最终让你成为微软首席产品官的那个最关键的转折点是什么？"
+    },
+    {
+      "en": "Aparna Chennapragada (00:50:54):\nActually, there is one moment where it was a turning point for me. I was in Google Search, I was working on this idea that I thought should just work and it didn't. I said, \"Hey, these phones are becoming a thing. Personalization has to be important.\" So I probably banged my head against the wall for a year or so trying to make personalization work. And it turns out when you have a query that you put into Google Search, the personalization didn't matter as much. And so we disbanded the team, but then I think I started working on this product called Google Now, which was a twist on that, which said, \"Hey, actually on the phone, we should be able to push content. It's not about searching with personalization.\" For example, if you have a flight coming up, we should be able to say, \"Hey,\" connect the dots and say, \"you should leave now given the traffic and where you need to go,\" and so on or if you're deeply interested in stand-up comedy with deadpan artists, you should check out Mitch Hedberg.",
+      "zh": "Aparna Chennapragada (00:50:54):\n确实有那么一个时刻，是我的转折点。当时我在 Google 搜索，在做一个我觉得理所当然应该成立的想法，结果它不成立。我说：\"嘿，手机正在变成一件大事，个性化肯定很重要。\"于是我大概撞了一年的墙，想让个性化跑通。结果发现，当你在 Google 搜索里输入一个查询时，个性化其实没那么重要。后来团队解散了，但我接着开始做一个叫 Google Now 的产品，它是对那个想法的一次转向：其实在手机上，我们应该能主动推送内容，而不是围绕个性化去做搜索。比如你马上有一趟航班，我们就应该能把线索串起来告诉你：\"考虑到路况和你要去的地方，你现在该出发了\"；或者如果你对那种冷面风格的单口喜剧特别感兴趣，我们就该推荐你去看看 Mitch Hedberg。"
+    },
+    {
+      "en": "(00:52:00):\nThese are kind of these really moments that the smartphone should be smarter. So I let that product through the initial zero-to-one phase, and that was a pivotal moment. It made me realize two things. One, I really love seeing around the corner and kind of seeing where things go and building the product rise to the occasion way more than the scaling and sustaining products. Second, it's harsh, but being early is the same as being wrong. This is pre-LLMs, pre-deep learning a lot of the really amazing ideas in terms of next token predictor, et cetera. We'd been thinking of it but didn't have the horsepower to go... The interface was great, the intelligence wasn't there. And I'd say the third thing that stuck with me is I got to work with some really smart... They talk about talent density now, and I think really smart people who have gone on to do amazing things, and so it gave me a taste of what a small group of people can do.",
+      "zh": "(00:52:00):\n这些都是智能手机本该更聪明的那些时刻。我带着这个产品走过了最初的从 0 到 1 阶段，那是个关键时刻。它让我意识到两件事。第一，比起把产品规模化和长期维护，我更热爱的是提前看到拐角之后的东西、看清事情的走向，并把产品做到配得上那个时机。第二，这话有点残酷：太早，等于错。那还是 LLM 之前、深度学习之前的年代，很多真正惊艳的想法，比如 next token predictor（下一个 token 预测）之类的，我们当时已经在想了，但没有足够的算力去实现……界面很棒，智能却跟不上。第三件让我印象深刻的事是，我有机会和一批非常聪明的人共事……现在大家讲\"人才密度\"，我觉得就是那批后来都做出了了不起事情的聪明人，这让我第一次尝到了一小群人能爆发出多大能量。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:53:02):\nIt's such a great story because it didn't work out in the end. Google Now kind of went away. And by the way, I super remember that product. It was very cool. I remember looking at it was very delightful and happy. And so I also have this segment on the podcast called Failure Corner, where people share a story of failure and how that helped them. And I love this as a combination of those two.",
+      "zh": "Lenny Rachitsky (00:53:02):\n这个故事太好了，因为它最后并没有成。Google Now 后来慢慢消失了。顺便说一句，我对那个产品印象特别深，它非常酷。我记得看着它的时候，感觉特别愉悦、特别开心。我在播客里还有个环节叫\"失败角落\"（Failure Corner），让大家分享一个失败的故事，以及它如何帮到了自己。我特别喜欢你这个故事，因为它把这两件事合在了一起。"
+    },
+    {
+      "en": "Aparna Chennapragada (00:53:20):\nYeah. I mean, I'm not going to lie. I think it was painful when you do that because you see the vision of what can be and what is, and sometimes it's hard limitations. Sometimes, in this case, it takes five years or 10 years to really unlock the intelligence, but sometimes it's one or two key click stops away from the product being great and part of figuring out is knowing when you're in what situation.",
+      "zh": "Aparna Chennapragada (00:53:20):\n是啊。我不骗你，做这种事的时候是很痛苦的，因为你既看到了\"本可以是什么样\"，也看到了\"现实是什么样\"。有时候是硬性的限制。比如这次，要真正释放出那份智能得等上五年、十年；但有时候，离产品变得出色只差一两个关键的小改动。而搞清楚状况的一部分，就是判断自己当下究竟处在哪种情形里。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:53:50):\nHow long was that period from starting out until just moving on and it's not working?",
+      "zh": "Lenny Rachitsky (00:53:50):\n从开始做，到最后放下、承认它跑不通，中间隔了多久？"
+    },
+    {
+      "en": "Aparna Chennapragada (00:53:54):\nYeah, I would say in that case, one of the good things is, again, it led the foundation of... It was one of the foundations of the Google Assistant. And of course, as the LLMs step function happened now with Gemini, it kind of works out. And I think it's the same thing across the board, which is sometimes you want to figure out the invariance that do work that then go on to the next version of the product. And other times, you just have to start over.",
+      "zh": "Aparna Chennapragada (00:53:54):\n嗯，就这件事来说，好的一面是，它还是打下了基础……它是 Google Assistant 的基础之一。当然，随着 LLM 带来了阶跃式的变化，如今有了 Gemini，这事儿算是成了。我觉得这在各个领域都一样：有时候你要找出那些确实成立、可以延续到产品下一个版本的不变量；另一些时候，你就只能从头再来。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:54:26):\nIs Google Now the first agent before agents? That's what it feels like.",
+      "zh": "Lenny Rachitsky (00:54:26):\nGoogle Now 是不是 Agent 出现之前的第一个 Agent？给我的感觉就是这样。"
+    },
+    {
+      "en": "Aparna Chennapragada (00:54:27):\nThat was certainly the idea, but it is fascinating to me that the interface, that there, we had the opposite problem. Whether you think about all the voice assistants, the interface is like we overshot and the intelligence wasn't there. Today, I feel like there's an opposite problem. I think these things have amazing intelligence and the interface we have largely is like the AOL Dial-Up Modem Chatbot.",
+      "zh": "Aparna Chennapragada (00:54:27):\n当时的想法确实如此。但让我觉得很有意思的是界面这件事：那时候我们遇到的是相反的问题。你想想所有的语音助手，界面是我们冲过头了，而智能没跟上。今天我感觉问题正好反过来：这些东西的智能已经惊人，但我们主流的界面，还停留在 AOL 拨号上网时代的聊天机器人。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:54:55):\nWe've covered a lot of ground. Is there anything that you wanted to chat about or leave listeners with, maybe a last nugget of wisdom before we get to a very exciting lightning round?",
+      "zh": "Lenny Rachitsky (00:54:55):\n我们聊了很多。在进入非常精彩的快问快答环节之前，还有什么你想聊的，或者想留给听众的、最后一点智慧吗？"
+    },
+    {
+      "en": "Aparna Chennapragada (00:55:06):\nI think I would say one thing that I'm really excited about is this idea of figuring out how we as people and agents collaborate together. I think there's some great set of products and experiences to be reimagined. That's my other Roman empire, which is how do we actually have this co-working space where you have the humans and agents and how do you actually have an output that's much, much more significant than what any one of us or any few of us can produce?",
+      "zh": "Aparna Chennapragada (00:55:06):\n我想说一件让我特别兴奋的事：搞清楚人和 Agent 该如何协作。我觉得有一大批产品和体验值得被重新想象。这是我另一个念念不忘的\"罗马帝国\"——我们怎么才能真正拥有这样一个协同工作空间，里面既有人也有 Agent，并且产出的成果远远超过我们任何一个人、或少数几个人所能做到的？"
+    },
+    {
+      "en": "Lenny Rachitsky (00:55:40):\nWell, I need to hear more about this. When do you imagine a co-working space of humans and agents? What does this look like? Is this Microsoft teams or is this a physical place with little robots?",
+      "zh": "Lenny Rachitsky (00:55:40):\n这个我得多听听。你设想中人与 Agent 的协同工作空间会在什么时候出现？它会是什么样子？是 Microsoft Teams，还是一个摆着小机器人的实体空间？"
+    },
+    {
+      "en": "Aparna Chennapragada (00:55:51):\nOh, I had a thought of the physical place, but I am thinking a lot about... Right now, all of these experiences are very civil player, and I do think there's an opportunity to think about how do we... Again, I'm living one year in the future, how do we actually have collaborate with each other, but also with agents and really figure out, for example, what tasks can we delegate? What can we inspect? How do we actually have information that flows between people that agents can mediate, and so on.",
+      "zh": "Aparna Chennapragada (00:55:51):\n哦，我脑子里想的是实体空间，但我最近一直在琢磨……现在这些体验都还非常\"单人模式\"。我确实觉得有个机会值得想一想：我们该怎么……我还是把自己放在一年后的未来来看——我们怎么真正做到人与人协作，同时也与 Agent 协作，并且搞清楚，比如哪些任务可以委派出去？哪些环节需要我们检查？信息如何在人与人之间流动，而 Agent 又能在中间起到什么中介作用，等等。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:56:24):\nAll right, I'm curious to see what you guys got cooking. With that, we've reached our very exciting lightning round. Are you ready?",
+      "zh": "Lenny Rachitsky (00:56:24):\n好，我很期待看看你们在酝酿什么。说到这里，我们就进入激动人心的快问快答环节了。准备好了吗？"
+    },
+    {
+      "en": "Aparna Chennapragada (00:56:32):\nLet's do it.",
+      "zh": "Aparna Chennapragada (00:56:32):\n来吧。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:56:32):\nLet's do it. First question, what two or three books that you find yourself recommending most to other people?",
+      "zh": "Lenny Rachitsky (00:56:32):\n开始。第一个问题：有哪两三本书是你最常推荐给别人的？"
+    },
+    {
+      "en": "Aparna Chennapragada (00:56:38):\nOh, I have recency bias, but I've been reading this book called The Brief History of Intelligence, phenomenal book and like lots of underlining from me. And I think it kind of... The premises too, it looks at the evolution of intelligence like human intelligence and the brain development and connects that to what we are seeing with AI.",
+      "zh": "Aparna Chennapragada (00:56:38):\n哦，我可能有\"近因偏差\"，但我最近在读一本叫《智能简史》（The Brief History of Intelligence）的书，非常精彩，我在上面划了好多线。我觉得它……它的立意也很妙：它考察智能的演化，比如人类智能和大脑的发育过程，然后把这些和我们今天在 AI 上看到的东西联系起来。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:57:02):\nDo you have a favorite recent movie or TV show that you've really enjoyed?",
+      "zh": "Lenny Rachitsky (00:57:02):\n最近有没有哪部电影或剧集是你特别喜欢的？"
+    },
+    {
+      "en": "Aparna Chennapragada (00:57:05):\nHacks. I've been watching this. It's about a woman who's a great standup comedian of... I think it's set in the fact that she grew up in the '70s and '80s and really tried to break through in an industry that hasn't traditionally been very friendly to women, so really fun and quirky.",
+      "zh": "Aparna Chennapragada (00:57:05):\n《绝望写手》（Hacks）。我一直在追。讲的是一个非常出色的女性单口喜剧演员，故事设定在她成长于七八十年代，努力在一个历来对女性并不友好的行业里闯出名堂。特别有趣，也特别古灵精怪。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:57:31):\nDo you have a favorite product that you've recently discovered that you really love, could be an app, could be some physical?",
+      "zh": "Lenny Rachitsky (00:57:31):\n最近有没有发现什么让你特别喜欢的产品？可以是 App，也可以是实物。"
+    },
+    {
+      "en": "Aparna Chennapragada (00:57:36):\nI do use a lot of Microsoft products, GitHub Copilot being one of them, but I think the one that maybe I'll pick is Granola, I think, is the name of the app. I found it really useful. I just gave it a spin the other day and I'm like, \"Oh, this is really useful in terms of being able to, again, without being intrusive, just capture the thoughts, notes, and structure it, put some...\" It felt like one of those things where, yep, the confidence of a few things like we were talking about like the transcription, real-time transcription tech has gotten really good. Voice recognition is great, and then enough of the LLM magic on top of it to make it structured and contextual.",
+      "zh": "Aparna Chennapragada (00:57:36):\n我确实用了很多微软的产品，GitHub Copilot 就是其中之一。但要挑一个的话，我可能会选 Granola，我记得这个 App 是叫这个名字。我觉得它真的很好用。前几天刚试了一下，我就想：\"哇，这东西真有用。\"还是那句话，它不打扰你，就能把想法、笔记记录下来，再帮你结构化，加上一些……它属于那种让我觉得\"对，就是这样\"的产品：我们前面聊到的几项技术，比如转录、实时转录已经做得非常好了，语音识别也很棒，然后在上面叠加足够的 LLM 魔法，让内容变得结构化、有上下文。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:58:18):\nI am a huge fan of Granola. I'll give a quick picture here. If you become an annual subscriber of my newsletter, you get a year free of Granola for your entire company.",
+      "zh": "Lenny Rachitsky (01:00:42) 之前——\nLenny Rachitsky (00:58:18):\n我是 Granola 的超级粉丝。这里快速打个广告：如果你成为我 newsletter 的年度订阅用户，你整个公司都能免费用一年 Granola。"
+    },
+    {
+      "en": "Aparna Chennapragada (00:58:28):\nDid not know that.",
+      "zh": "Aparna Chennapragada (00:58:28):\n这我还真不知道。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:58:29):\nThere we go, and then just check that out, lennysnewsletter.com, and you click the word bundle and you'll see how to do that.",
+      "zh": "Lenny Rachitsky (00:58:29):\n就是这样。大家可以去 lennysnewsletter.com 看看，点\"bundle\"那个词，就能看到具体怎么操作。"
+    },
+    {
+      "en": "Aparna Chennapragada (00:58:29):\nVery cool.",
+      "zh": "Aparna Chennapragada (00:58:29):\n很酷。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:58:34):\nVery cool. Two more questions. Do you have a favorite life motto that you often come back to when you're dealing with something maybe you share with folks that they find useful as well in work or in life?",
+      "zh": "Lenny Rachitsky (00:58:34):\n很酷。还有两个问题。你有没有一句常用的人生格言，遇到事情时总会回到它？也许你也分享给别人，他们在工作或生活中同样觉得受用。"
+    },
+    {
+      "en": "Aparna Chennapragada (00:58:46):\nI have one. In fact, actually, this is my email signature for, I don't know, for the last 20 years or so. It says the best way to predict the future is to invent it. I think it's a quote by Alan Kay. I find it useful for two things. One is no one knows anything. When you think about all the folks who think about, \"Hey, this is exactly how everything's going to look and this is exactly the sequence,\" and so on, I think there's no substitute to experientially building it. I think the second part is if you think there's something that should exist, go build it.",
+      "zh": "Aparna Chennapragada (00:58:46):\n有一句。事实上，这句话大概在过去二十年里一直是我的邮件签名：**预测未来的最好方式，就是去创造它。**我记得是 Alan Kay 说的。我觉得它在两件事上很有用。第一，没人真的知道答案。当你看到那些人说\"嘿，一切就会是这样，顺序就一定是这样\"之类的，我认为没有什么能替代亲手去做、亲身体验。第二，如果你觉得某样东西应该存在，那就去把它造出来。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:59:24):\nI love that. Final question. We've talked about standup comedy a bit. Is there a favorite under the radar standup comedian that you think people should go check out?",
+      "zh": "Lenny Rachitsky (00:59:24):\n我很喜欢这句。最后一个问题。我们前面聊了一点单口喜剧。有没有哪位比较小众、但你觉得大家应该去看看的单口喜剧演员？"
+    },
+    {
+      "en": "Aparna Chennapragada (00:59:34):\nOh, there's a couple of them. So one, I think, there's an Indian American or I think a British Indian standup comedian. Her name is Sindhu Vee, super smart, mom comedy, and I think the other one that... This is definitely not under the radar, but I just love his stick is Nate Bargatze. He's just so good.",
+      "zh": "Aparna Chennapragada (00:59:34):\n哦，有几位。一位是印度裔美国人，或者说是英籍印度裔的单口喜剧演员，她叫 Sindhu Vee，特别聪明，讲的是妈妈视角的喜剧。另一位……这位绝对不算小众，但我就是喜欢他的风格，是 Nate Bargatze。他真的太棒了。"
+    },
+    {
+      "en": "Lenny Rachitsky (00:59:59):\nAparna, this was amazing. Two final questions. Where can folks find you online if they want to reach out maybe and follow up on anything you shared and how can listeners be useful to you?",
+      "zh": "Lenny Rachitsky (00:59:59):\nAparna，这次聊得太精彩了。最后两个问题：如果大家想联系你、就你分享的内容继续交流，可以在网上哪里找到你？以及听众能怎么帮到你？"
+    },
+    {
+      "en": "Aparna Chennapragada (01:00:08):\nYou can find me on LinkedIn and Twitter. Aparna CD is the handle. I do post stuff a lot more on LinkedIn these days, so would love to hear thoughts, comments, conversations there. I'd say one thing that would be super interesting is if any of this stuff spark conversations, particularly around this, what can a small team with a lot of AI tools do or new products that folks are really excited about, saying that they should exist, hit me up.",
+      "zh": "Aparna Chennapragada (01:00:08):\n你可以在 LinkedIn 和 Twitter 上找到我，账号都是 Aparna CD。这段时间我在 LinkedIn 上发得更多，所以很欢迎在那边听到大家的想法、评论，一起聊聊。有一件事我会特别感兴趣：如果今天聊的这些激发了什么讨论，尤其是围绕\"一个小团队配上大量 AI 工具能做出什么\"，或者有人特别兴奋地说某个新产品就该存在——来找我。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:00:42):\nAmazing. Aparna, thank you so much for being here.",
+      "zh": "Lenny Rachitsky (01:00:42):\n太好了。Aparna，非常感谢你来参加。"
+    },
+    {
+      "en": "Aparna Chennapragada (01:00:45):\nThank you.",
+      "zh": "Aparna Chennapragada (01:00:45):\n谢谢你。"
+    },
+    {
+      "en": "Lenny Rachitsky (01:00:46):\nBye, everyone. Thank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com. See you in the next episode.",
+      "zh": "Lenny Rachitsky (01:00:46):\n再见，各位。非常感谢收听。如果你觉得这期内容有价值，可以在 Apple Podcasts、Spotify 或你常用的播客 App 上订阅本节目。也请考虑给我们打分或留下评论，这能帮助更多听众发现这档播客。你可以在 lennyspodcast.com 找到所有往期节目，或了解更多关于本节目的信息。下期见。"
+    }
+  ]
+}

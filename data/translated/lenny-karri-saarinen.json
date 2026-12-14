@@ -1,0 +1,940 @@
+{
+  "id": "lenny-karri-saarinen",
+  "title": "Karri Saarinen (Linear CEO): Craft, opinionated software & building product",
+  "author": "Karri Saarinen × Lenny Rachitsky",
+  "org": "Linear / Lenny Podcast",
+  "category": "Figma & 产品设计",
+  "type": "podcast",
+  "url": "https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/karri-saarinen/transcript.md",
+  "wordCount": 17891,
+  "zhCharCount": 33180,
+  "audioFile": "/data/audio/lenny-karri-saarinen.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:22:26.311Z",
+  "summaryData": {
+    "title_zh": "Linear CEO Karri Saarinen：用品味、匠心与专注打造产品",
+    "one_liner": "不做AB测试、不设指标目标，Linear用极致品味与匠心打造出最受开发者喜爱的项目管理工具。",
+    "summary": "Linear联合创始人兼CEO Karri Saarinen曾是Coinbase创始设计师、Airbnb首席设计师，他与两位工程师背景的联合创始人于2019年创立Linear，旨在为现代软件开发打造最流畅的项目管理工具。在Lenny的深度访谈中，Karri分享了Linear独特的产品哲学：以品味和观点驱动而非数据指标驱动，不做AB测试，全公司仅一位产品经理。他揭示了\"匠心\"并非慢工出细活的完美主义，而是快速内部发布、小范围客户共创、正式发布前精打细磨的迭代节奏。团队围绕项目临时组建、完成后解散，赋予工程师和设计师充分的主人翁意识。Linear已连续两年盈利，银行账户现金甚至超过融资总额，实现了罕见的\"净负燃烧率\"。这场对话为产品和设计从业者提供了关于如何在商业成功与产品品质之间找到平衡的深刻启发。",
+    "key_points": [
+      "Linear采用\"快速内部上线→小范围客户共创→正式发布前打磨\"的三阶段发布流程，打破了外界对其\"慢工出细活\"的误解，将匠心与速度有机结合。",
+      "全公司仅一位产品经理（Head of Product），项目团队由工程师和设计师组成并拥有完整决策权，让真正动手构建的人直接把控细节品质。",
+      "Linear已连续两年盈利，实现\"净负终身燃烧率\"——银行现金超过累计融资额，证明了以品质驱动的产品策略同样可以带来健康的商业模式。",
+      "招聘采用付费工作试验制，候选人带薪与团队共事数天而非仅面试；创始人团队必须在品质文化上高度对齐，不能混合来自不同公司文化的标准。"
+    ],
+    "quotes": [
+      "匠心不是把东西打磨到完美才敢发布——那样你永远发不出任何东西。我们的做法是尽快推出去，然后尽快修复和改进它。",
+      "慢就是快。人们总急于冲进事情里，结果匆忙做完又得回头返工。花时间想清楚再动手，最终反而更快。"
+    ],
+    "tags": [
+      "产品设计与匠心",
+      "Linear方法论",
+      "创业与产品市场契合"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# Inside Linear: Building with taste, craft, and focus | Karri Saarinen (co-founder, designer, CEO)",
+      "zh": "# 走进 Linear：以品味、匠心与专注打造产品 | Karri Saarinen（联合创始人、设计师、CEO）"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 访谈实录"
+    },
+    {
+      "en": "Karri Saarinen (00:00:00):\nMy belief is that, like any domain or industry, the more it matters, the more the design matters. What happens is whenever there's a new paradigm, I don't know, like the mobile or the web or something the first iterations of those products existing there, they don't have to be super well designed necessarily because they are the first.",
+      "zh": "Karri Saarinen (00:00:00):\n我的信念是，就像任何领域或行业一样，一件事越重要，设计就越重要。实际情况是，每当出现一种新范式——比如移动端、Web 之类的——最早出现在那个领域的那几代产品，未必需要设计得特别好，因为它们是第一批。"
+    },
+    {
+      "en": "(00:00:19):\nThen, as you build the 100,000 different email clients, any email client now has to be pretty good to be even considered an email client. It's like the bar is so high. I think today it's almost a very basic thing now. Pretty much from the very beginning, you need pretty high level design for people to even pay attention or consider you seriously.",
+      "zh": "(00:00:19):\n但等到你做出十万个不同的邮件客户端时，任何一个邮件客户端都得做得相当不错，才配被当作一个邮件客户端来看待。门槛已经高到这个程度了。我觉得今天这几乎已经是最基本的要求。基本上从一开始，你就得有相当高水准的设计，人们才会注意到你，或者认真考虑你。"
+    },
+    {
+      "en": "Lenny (00:00:46):\nToday my guest is Karri Saarinen. Karri was the founding designer at Coinbase, principal designer at Airbnb, co-founder of two previous startups, and most recently is the co-founder and CEO of Linear, which I'm fairly confident is the fastest growing and most beloved issue tracking tool in the world and something that a growing number of product teams are using to build their own product.",
+      "zh": "Lenny (00:00:46):\n今天我的嘉宾是 Karri Saarinen。Karri 曾是 Coinbase 的创始设计师、Airbnb 的首席设计师（principal designer），此前联合创办过两家创业公司，最近的身份是 Linear 的联合创始人兼 CEO。我相当确信，Linear 是全球增长最快、也最受喜爱的问题追踪（issue tracking）工具，越来越多的产品团队正在用它来构建自己的产品。"
+    },
+    {
+      "en": "(00:01:07):\nKarri and his team are building their company and their product in a really unique way with a huge focus on craft and quality, no AB tests, no metrics-based goals, instead a focus on taste and opinions. Also, no durable cross-functional teams, instead teams assemble around a project and then disperse once it's done. Also, they have just one product manager as the head of product and that's it. In our conversation, Karri shares how he built a culture around quality and craft, how he makes trade-offs, and how he operationalizes quality and thoughtfulness where design can be a differentiator in competing against incumbents.",
+      "zh": "(00:01:07):\nKarri 和他的团队用一种非常独特的方式打造公司和产品，极度重视匠心与质量：不做 A/B 测试，不设基于指标的目标，而是聚焦于品味和主张。他们也没有长期固定的跨职能团队，而是围绕一个项目组建团队，项目做完就解散。此外，他们只有一位产品经理，就是产品负责人，仅此而已。在这次对话中，Karri 分享了他如何围绕质量与匠心建立文化，如何做取舍，以及如何把质量和用心落到日常运作中——在与老牌厂商竞争时，设计可以成为差异化的关键。"
+    },
+    {
+      "en": "(00:01:42):\nWe talk about something called the linear method of building product, which is big on building opinionated software, working in consistent cycles amongst other principles. We also get into Linear's unique hiring approach, which involves a paid work trial where candidates work alongside the team for a number of days instead of just having an interview, also a glimpse into how Linear got their first 10 customers, found product market fit, and scaled their growth engine.",
+      "zh": "(00:01:42):\n我们聊到了所谓的「Linear 方法」（Linear Method），它非常强调打造有主张的软件、按固定节奏的周期工作等原则。我们还谈到了 Linear 独特的招聘方式：候选人不是只参加一场面试，而是要经历一段带薪的工作试用，和团队一起干上几天。此外，我们也一窥 Linear 是如何拿下最初 10 个客户、找到产品市场契合（PMF），并把增长引擎规模化的。"
+    },
+    {
+      "en": "(00:02:06):\nThere is so much gold in this episode. I'm very excited for you to hear it. With that, I bring you Karri Saarinen after a short word from our sponsors. This episode is brought to you by Mercury who I also happen to use for my business checking account. I've tried a lot of business banks and there's nothing even close to the experience you get with Mercury. I moved cash over from another bank and it literally took less than half an hour to set up the account and wire money over at no cost.",
+      "zh": "(00:02:06):\n这期节目里有太多干货，我特别期待你听到它。接下来，在简短的赞助商介绍之后，就为你带来 Karri Saarinen。本期节目由 Mercury 赞助，我自己的企业支票账户也在用它。我试过很多企业银行，没有哪家的体验能和 Mercury 相提并论。我把资金从另一家银行转过来，开户加电汇整个过程真的不到半小时，而且完全免费。"
+    },
+    {
+      "en": "(00:02:34):\nThey make you want to use the site more often, which I've never felt with another banking site. Mercury is banking engineered for the startup journey, a modern solution to help your company become the best version of itself. Mercury isn't just a place to hold and send money. It's software built to help you scale with safety and stability whether you're a team of two or team of 1,000. Mercury also goes beyond banking to provide you with access to the foremost investors, operators, and tools.",
+      "zh": "(00:02:34):\n他们会让你想更频繁地使用这个网站——这是我在其他银行网站上从未有过的感觉。Mercury 是为创业旅程量身打造的银行服务，是一套现代化解决方案，帮助你的公司成为最好的自己。Mercury 不只是存钱和汇款的地方，它是一款帮你安全、稳健地扩张的软件，无论你的团队是两个人还是一千个人。Mercury 还超越了银行业务本身，让你能接触到顶尖的投资人、运营者和工具。"
+    },
+    {
+      "en": "(00:03:01):\nVisit Mercury.com to join over 100,000 startups on Mercury, the powerful and intuitive way for ambitious companies to bank. Mercury is a financial technology company, not a bank. Banking service is provided by Choice Financial Group and Evolve Bank & Trust, members of FDIC. This episode is brought to you by Composer, the AI powered trading platform now with retirement accounts. Algorithmic trading has historically been reserved for the hedge fund elite.",
+      "zh": "(00:03:01):\n访问 Mercury.com，加入已在 Mercury 上的超过 10 万家创业公司——这是有雄心的公司进行银行业务的强大而直观的方式。Mercury 是一家金融科技公司，不是银行。银行服务由 Choice Financial Group 和 Evolve Bank & Trust 提供，二者均为 FDIC（美国联邦存款保险公司）成员。本期节目还由 Composer 赞助，这是一个 AI 驱动的交易平台，现在支持退休账户。算法交易过去一直是精英对冲基金的专属。"
+    },
+    {
+      "en": "(00:03:28):\nNow with Composer you can automate your trading with a library of over 1,000 strategies that are easy to understand and tweak using an AI assistant and visual editor. Composer is the first ever algorithmic trading platform where you don't need any coding experience and includes a full range of trading indicators for you to get creative and a Discord community of 2,500 traders to discuss your ideas with. Composer also has a powerful back tester to see the historical performance of your strategies and you can then invest with a single click.",
+      "zh": "(00:03:28):\n现在有了 Composer，你可以用一个包含 1,000 多种策略的策略库来自动化自己的交易，借助 AI 助手和可视化编辑器，这些策略很容易理解，也很容易调整。Composer 是史上第一个不需要任何编程经验的算法交易平台，内置全套交易指标供你发挥创意，还有一个 2,500 名交易者组成的 Discord 社区，可以和大家讨论你的想法。Composer 还有强大的回测工具，让你查看策略的历史表现，然后一键就能投入实盘。"
+    },
+    {
+      "en": "(00:03:59):\nOnce you invest, Composer will automatically trade for you based on the logic of your strategy. With $1 billion in trading volume and over 1 million trades executed, Composer already has many big-time investors using the platform regularly. Head to Composer.Trade and use the code Lenny for an extra week of free trial on your Composer membership. That's Composer.Trade. Karri, thank you so much for being here. Welcome to the podcast.",
+      "zh": "(00:03:59):\n一旦投入资金，Composer 就会按照你策略的逻辑自动为你交易。凭借 10 亿美元的交易额和超过 100 万笔已执行交易，Composer 已经有不少重量级投资者在长期使用这个平台。前往 Composer.Trade，使用优惠码 Lenny，可在你的 Composer 会员资格上额外获得一周免费试用。网址是 Composer.Trade。Karri，非常感谢你来这里，欢迎来到播客。"
+    },
+    {
+      "en": "Karri Saarinen (00:04:29):\nThanks, Lenny. It's great to be here.",
+      "zh": "Karri Saarinen (00:04:29):\n谢谢你，Lenny。很高兴来到这里。"
+    },
+    {
+      "en": "Lenny (00:04:31):\nMaybe to start, set a little context, can you just explain what is Linear? What does Linear do? Then, share maybe a few stats of just the scale of Linear at this point.",
+      "zh": "Lenny (00:04:31):\n也许我们先做点背景铺垫：你能解释一下 Linear 是什么吗？Linear 是做什么的？然后再分享几个数据，说说 Linear 目前的规模。"
+    },
+    {
+      "en": "Karri Saarinen (00:04:41):\nLinear is the project and issue tracking system that software companies and technical teams love to use. We help software companies to build software. We started 2019. Today some of the top growth companies like Block, Vercel, Ramp, Retool, Mercury, and Softstack are building with Linear. We also additionally have lots of other companies, thousands of other companies using Linear. These companies can be a very early stage team like some companies just graduated from YC or a public company.",
+      "zh": "Karri Saarinen (00:04:41):\nLinear 是软件公司和技术团队喜欢用的项目与问题追踪系统。我们帮助软件公司构建软件。我们从 2019 年开始做。今天，一些顶尖的高增长公司，比如 Block、Vercel、Ramp、Retool、Mercury 和 Softstack，都在用 Linear 构建产品。除此之外，还有成千上万家其他公司在使用 Linear。这些公司可能是非常早期的团队，比如刚从 YC 毕业的公司，也可能是上市公司。"
+    },
+    {
+      "en": "(00:05:17):\nJust briefly, why we created Linear is that, like you said, I worked with you at Airbnb and before that I worked at Coinbase. Before that, I had my own startup. All of us founders, there's three of us, we had a similar path where we worked in multiple different companies in different stages. What we saw often is that the tools available for managing software projects weren't really cutting it. I think a lot of them felt very clunky or complex or just like they had this legacy way of thinking about software development. We just felt like we should do something about it. With Linear, we set out to build this most frictionless and streamlined system for modern software development. I'm also happy to share that we've been profitable the last two years. We also have this thing where we actually have this net negative lifetime burn rate, which means that we just have more cash in the bank today than we have raised. I think with a lot of startups usually the normal way is that you raise money and then you need to spend it to build it. I think since we were able to build a business pretty early on, we've been able to be in this position that actually we haven't spent any money on building the business.",
+      "zh": "(00:05:17):\n简单说一下我们为什么创建 Linear。就像你说的，我和你在 Airbnb 共事过，在那之前我在 Coinbase 工作，再往前我自己创过业。我们三位创始人的路径都很相似，都在不同阶段的多家公司待过。我们经常看到的一点是，用来管理软件项目的工具其实都不太够用。我觉得其中很多都让人感觉很笨重、很复杂，或者带着一种关于软件开发的陈旧思维方式。我们就觉得应该做点什么。做 Linear，我们的目标是打造一套面向现代软件开发、最无摩擦、最精简流畅的系统。我也很高兴地分享，过去两年我们一直是盈利的。我们还有一个情况：我们的生命周期净烧钱率其实是负的，也就是说，我们今天银行账户里的现金比我们融到的钱还多。我想对大多数创业公司来说，通常的路径是先融资，然后花钱把东西做出来。而因为我们很早就把生意做起来了，所以我们能处在这样一个位置：实际上我们没花掉任何钱就把这门生意建起来了。"
+    },
+    {
+      "en": "Lenny (00:06:43):\nThat is insane. I didn't even know that. For all those reasons, a lot of founders and a lot of product leaders look up to the way Linear builds product and the way you think about product. To frame this conversation, there's three areas I want to dive into. One is just how you approach building product. Two is how you go about building the team and the business in general and then three is just how you grow Linear. To start, I want to talk about craft.",
+      "zh": "Lenny (00:06:43):\n这太夸张了，我都不知道这一点。正因为这些原因，很多创始人和产品负责人都很推崇 Linear 打造产品的方式，以及你们思考产品的方式。为了给这次对话搭个框架，我想深入聊三个方面：一是你们如何打造产品；二是你们如何搭建团队、经营整个公司；三是你们如何让 Linear 增长。先从匠心（craft）说起。"
+    },
+    {
+      "en": "(00:07:11):\nClearly, one of the biggest reasons that people look up to Linear and use Linear is the quality of the user experience and the product. I know your team puts a lot of emphasis on craft and user experience. I imagine that also comes at the cost of some trade-offs like it takes probably longer to get stuff out the door. You're probably losing sales because people are waiting for a feature and you're not ready to launch it yet. You want to make it better. What have you learned about creating space for craft and building product that is really, really great?",
+      "zh": "(00:07:11):\n显然，人们推崇 Linear、使用 Linear 的最大原因之一，就是用户体验和产品的质量。我知道你们团队非常强调匠心和用户体验。我想这也伴随着一些取舍：比如东西可能要更久才能发布出去；可能会丢掉一些销售机会，因为客户在等某个功能，而你们还没准备好上线，还想把它做得更好。关于如何为匠心留出空间、打造出真正出色的产品，你有哪些心得？"
+    },
+    {
+      "en": "Karri Saarinen (00:07:40):\nI think it's interesting that those things you mentioned like hiring, building business, and building product and craft, I think that all of those are somewhat related to each other. What I can say about the product craft per se is it definitely starts with the people. On the hiring front, we always look for people that care about it. As a business, why we really care about it is that we see that cooperation only happens if people use the product and our product, which is supposed to help the cooperation, coordination.",
+      "zh": "Karri Saarinen (00:07:40):\n我觉得有意思的是，你提到的这几件事——招聘、经营公司、打造产品和匠心——它们彼此之间其实都有关联。单就产品匠心而言，它肯定是从人开始的。在招聘上，我们始终寻找那些真正在意这件事的人。而从公司的角度，我们之所以这么在意，是因为我们看到：只有人们真正使用产品，协作才会发生；而我们的产品，本来就是要帮助协作、帮助协调的。"
+    },
+    {
+      "en": "(00:08:14):\nIf there's friction or the experience isn't that great or there's little paper cuts, I think it gets really annoying for people to use. We think for the business to be successful the quality and the craft is very important. There's definitely trade-offs sometimes. There can be for example timelines like we are about to launch something and then for example I or someone else goes to look at it and sees, \"Oh, this doesn't feel right and we should fix it so I don't think we should launch this now.\"",
+      "zh": "(00:08:14)：\n如果产品有摩擦感，或者体验不够好，或者存在一些小的割裂感，我觉得用户用起来就会很烦。我们认为，要让业务成功，质量和工艺非常重要。当然有时候确实要做取舍。比如时间线上的取舍——我们马上要发布某个东西了，然后我或者别人去看了一眼，发现\"哦，这感觉不对，得改一改，所以我觉得现在不该发\"。"
+    },
+    {
+      "en": "(00:08:43):\nSometimes it does definitely push the timelines, but this might be days. It's not like we need to redo everything. The other way we think about it is we are actually very okay pushing things out to ourselves and for a small group of customers if they opt into that. Whenever we build a new feature one of the things is we don't want to spend tons of time upfront just designing it, then polishing it perfectly.",
+      "zh": "(00:08:43)：\n有时候这确实会推迟发布时间，但可能也就几天，并不是说要把所有东西重做一遍。另一种思路是，我们其实很愿意先把东西推给自己用，或者推给一小群主动选择加入的客户。每次做新功能时，有一点是我们不想在前期花大量时间去设计它、把它打磨到完美。"
+    },
+    {
+      "en": "(00:09:13):\nWe actually believe that when you start building the thing you actually start realizing more how it should work and how it should be better. A lot of times with the teams we tell them, \"Just put it there in, I don't know, the first week almost. After you have some designs in place or some design ideas, just put it into the app and ship it to production.\" It's only visible to us so we internally can test it out.",
+      "zh": "(00:09:13)：\n我们其实相信，当你真正开始动手做这个东西的时候，你才会更清楚它应该怎么运作、怎么才能更好。很多时候我们会跟团队说：\"差不多第一周就把它放进去吧。等你有了一些设计方案或者设计想法，就直接放进应用里，发到生产环境。\"这时候只有我们自己能看到，方便内部先试用。"
+    },
+    {
+      "en": "(00:09:40):\nThen, I think the next stage is we look for a customer that could be interested in this feature or we just ask people to opt in to some better program. In those stages, the experience can be a little janky or it's not that polished, but we're okay with it because we are saying, \"It's not finished. We just want to get your feedback early so we can make it better.\" Once we get to the full general release, then we pay more attention to the actual polish or the craft.",
+      "zh": "(00:09:40)：\n接下来这个阶段，我们会去找可能对这个功能感兴趣的客户，或者直接邀请大家加入某种 beta 计划。在这些阶段，体验可能有点糙，或者没那么精致，但我们能接受，因为我们会说明：\"这还没做完，我们只是想早点拿到你的反馈，好把它做得更好。\"等到正式全面发布的时候，我们才会更关注真正的打磨和工艺。"
+    },
+    {
+      "en": "Lenny (00:10:11):\nThat is so interesting. I didn't know you do that. You actually go ahead and launch things really early to a select group of people that want the early stuff. Then, did you say that you find one customer to co-create and help evolve the feature and change it?",
+      "zh": "Lenny (00:10:11)：\n这太有意思了，我之前不知道你们这么做。你们真的会很早就把东西发布给一小群愿意尝鲜的人。然后你刚才是说，你们会找一个客户来共创，帮着把这个功能演进、改进？"
+    },
+    {
+      "en": "Karri Saarinen (00:10:26):\nUsually it can be one or it's three or five or 10. Often, especially with the larger company facing features, we usually do try to find a large company because sometimes it's hard to imagine these things, how they should work. It's better if someone is willing to work with us to explain, \"Okay, this is how we do something.\" For example, we work this way with Vercel in that there was some changes they wanted to see in the roadmap feature. We worked with them to improve it and then they could give us feedback along the way.",
+      "zh": "Karri Saarinen (00:10:26)：\n通常是一个，也可能是三个、五个或者十个。尤其是面向大公司的功能，我们一般会尽量找一家大公司，因为有时候很难凭空想象这些东西该怎么运作。如果有人愿意跟我们一起，解释\"好，我们是这么做的\"，那就好办多了。比如我们跟 Vercel 就是这样合作的，他们希望 roadmap（路线图）功能做一些改动，我们就跟他们一起改进，过程中他们随时给我们反馈。"
+    },
+    {
+      "en": "Lenny (00:11:02):\nThat is so interesting because I think people seeing Linear from the outside, it feels like you just take the time you need to build something awesome. Then, it launches and it's amazing and it's great, but it turns out that isn't exactly how you build. You actually do launch things really early and people don't necessarily see it until it's done, but there's this whole process behind the scenes.",
+      "zh": "Lenny (00:11:02)：\n这太有意思了。因为我觉得从外部看 Linear 的人，会以为你们就是花足够的时间把一个很棒的东西做出来，然后一发布就很惊艳、很出色。但结果发现你们并不完全是这么做的。你们其实很早就把东西发出去了，只是大家在它做完之前不一定看得到，背后有这么一整套流程。"
+    },
+    {
+      "en": "Karri Saarinen (00:11:21):\nI think sometimes people think that craft is about perfecting things and perfecting them in a very organized way or very early on. The downside with this perfection mindset is that it can be sometimes hard to put anything out because nothing is ever fully perfect. We try to balance this thinking with the fact that we should be always pushing things out very quickly, but then also fixing them, improving them very quickly.",
+      "zh": "Karri Saarinen (00:11:21)：\n我觉得有时候人们以为，工艺就是把东西做到完美，而且是用一种非常有条理的方式、在很早的阶段就做到完美。这种完美主义心态的坏处在于，有时候你什么都发不出去，因为没有东西是真正完美的。我们试着平衡这种想法：一方面要始终很快地把东西推出去，另一方面也要很快地修它、改进它。"
+    },
+    {
+      "en": "(00:11:51):\nIt's almost like the opposite idea, but then we try to combine that and I think it's been working well. Generally, in the company there's not necessarily a lot of reviews or something that we always review everything that gets shipped this way because we do want people to feel that they can put something in the app and then we can try it out. It's more like let's just try it out, but then we do need to look at it again before we release it to everyone.",
+      "zh": "(00:11:51)：\n这几乎是个相反的思路，但我们试着把两者结合起来，我觉得效果一直不错。总体来说，公司内部并没有很多评审之类的环节，不是每个要发布的东西我们都得过一遍，因为我们确实希望大家觉得自己可以往应用里放点东西，然后我们就能试用。更像是\"先试试看\"，但在向所有人发布之前，我们确实需要再看一遍。"
+    },
+    {
+      "en": "Lenny (00:12:25):\nA lot of founders, a lot of product leaders, a lot of designers definitely want to create space for craft and making products really great, something they're really proud of, but in practice it's really hard. Very few teams and companies do this. Is there anything else you've learned about creating space for this sort of thing and prioritizing it for founders that are listening that are trying to instill more and more of this or do you have to be a designer CO like Karri and really it's hard to do otherwise?",
+      "zh": "Lenny (00:12:25)：\n很多创始人、很多产品负责人、很多设计师，肯定都想为工艺留出空间，把产品做得真正出色、做成让自己自豪的东西，但实际操作起来非常难。真正这么做的团队和公司很少。关于如何为这类事情创造空间、把它放在优先级上，你还学到了什么别的经验，可以分享给正在收听、想越来越多地注入这种理念的创始人吗？还是说必须得像你这样是个设计师 CEO，否则真的很难做到？"
+    },
+    {
+      "en": "Karri Saarinen (00:12:53):\nI don't think actually. It's not purely coming from me. I think all of us founders like Jori and Tuomas additionally, their background is engineering, but I would say I think they spend even more time on the details than sometimes I do. I think very early on when it was the three of us I would be the one doing the broad strokes designs like this is how the UI works and this is how some of the things work. They were the ones that were like, \"Oh, there should be animation here and there should be this kind of thing here.\"",
+      "zh": "Karri Saarinen (00:12:53)：\n我倒不这么认为。这并不是纯粹来自我一个人。我觉得我们几个创始人都是这样，比如 Jori 和 Tuomas，他们的背景是工程，但我得说，他们有时候在细节上花的时间比我还多。我想很早的时候，就我们三个人那会儿，我是负责画大方向的那个人——UI 怎么运作、某些东西怎么运作。而他们会说：\"哦，这里应该有个动画，这里应该有这类东西。\""
+    },
+    {
+      "en": "(00:13:27):\nI think it's like that DNA I think comes from all of us. I think with the craft it always starts with people need to care about it. If it's not valued in the company, then it's very hard for anyone to do because people don't feel like it's valued. I gave this advice to some founder. He was asking me about it and in their case their founders were coming from different companies. Maybe this one founder came from Airbnb and then the other ones came from Facebook and Amazon. For example, I think Facebook and Amazon have a very different culture on quality or craft or shipping. I think it's what I said to them. You need to align on it. It's like you cannot run a company with multiple different kinds of cultures. I think I made some points like why the quality is important for certain products and you should all believe in that and then instill that with everyone you hire. The other thing I would say that we like to do is we actually don't have much PMs in the company.",
+      "zh": "(00:13:27)：\n我觉得这种 DNA 是来自我们所有人的。说到工艺，起点永远是得有人在乎它。如果公司里不重视它，那谁都很难做，因为大家感觉不到它被重视。我给一位创始人提过这个建议。他问我这个问题，他们的情况是几位创始人来自不同的公司。可能这位创始人来自 Airbnb，另外几位来自 Facebook 和 Amazon。比如说，我觉得 Facebook 和 Amazon 在质量、工艺、发布这件事上的文化就非常不一样。我跟他们说的就是这个：你们得在这件事上达成一致。你不可能用几种不同的文化去经营一家公司。我记得我讲了一些观点，比如为什么质量对某些产品很重要，你们所有人都应该相信这一点，然后把它传递给每一个你招进来的人。另一件我想说的是我们喜欢做的：我们公司其实没多少 PM（产品经理）。"
+    },
+    {
+      "en": "(00:14:32):\nWe only have one and we can talk about more about it. One of the things I think that happens is when you build a team and you start creating these very specific roles for everything I think that often the PM can be the ones figuring things out and making decisions and guiding the team, but they're not the ones building the feature. They're not there looking at it the whole day like where does this button go or how does it work? I think a lot of that, this craft for us happens when we give the project team this ownership and the project team is just engineering and design.",
+      "zh": "(00:14:32)：\n我们只有一个，这个可以再细聊。我觉得会出现的一个问题是，当你组建团队、开始为每件事设立非常具体的角色时，往往 PM 成了那个搞清楚状况、做决策、引导团队的人，但他们并不是真正动手做这个功能的人。他们不会整天盯着它看——这个按钮该放哪儿？它是怎么运作的？我觉得对我们来说，很多工艺恰恰是在我们把项目的所有权交给项目团队时产生的，而项目团队就只有工程和设计。"
+    },
+    {
+      "en": "(00:15:11):\nThen, when they start building that feature they start seeing these opportunities that this thing could be better. A good example of this is one of our engineers, Andreas. When we were building this right click menu in the app so you can click different things and under that you have sub-menus. Mac OS does this well where it's when you open that menu you hover on the menu and then you want to go to the sub-menu. You hover to the right. You don't have to go exactly horizontally to get into that menu.",
+      "zh": "(00:15:11)：\n然后当他们开始做这个功能时，就会看到那些\"这东西还能更好\"的机会。一个很好的例子是我们的一位工程师 Andreas。当时我们在做应用里的右键菜单，你可以点不同的东西，下面还有子菜单。macOS 这块做得很好：你打开菜单，鼠标悬停在某一项上，然后想进子菜单，就往右移。你不必严格水平移动才能进到那个子菜单里。"
+    },
+    {
+      "en": "(00:15:44):\nYou can actually go diagonally or you don't actually have to hit the menu exactly. There's this safe zone, but a lot of software just implements like, \"Hey, let's do this menu. Let's make the sub-menu.\" It only works if you exactly hover over the menu. Then, what happens is the user often misses with few pixels what they were trying to do. What Andreas did, which we didn't tell him to do, is like, \"Yeah, this kind of sucks and we should make this better.\"",
+      "zh": "(00:15:44)：\n你其实可以斜着走，也不必精确地命中那个菜单项。这里有一个安全区。但很多软件的做法就是：\"嘿，我们做个菜单吧，再做个子菜单。\"结果只有你精确悬停在菜单项上才有效。于是用户常常差那么几个像素，就没点到想去的地方。Andreas 做的事——我们并没有让他这么做——就是：\"嗯，这体验挺糟的，我们应该做得更好。\""
+    },
+    {
+      "en": "(00:16:12):\nHe figured out a way to create those safe areas that are dynamic based on the sub-menu positioning and everything. It's much easier now. You can go diagonally to the actual thing you want to go to. I think these things happen when you give people more of the ownership of the project and also the space to do that and then you also have leadership or generally the company culture that values the quality or the craft.",
+      "zh": "(00:16:12)：\n他想出了一个办法，根据子菜单的位置等因素动态生成那些安全区。现在容易多了，你可以斜着直接移到你想去的那一项。我觉得这类事情之所以会发生，是因为你给了人们更多项目所有权，也给了他们做这件事的空间，同时领导层或者说整个公司文化都重视质量和工艺。"
+    },
+    {
+      "en": "Lenny (00:16:42):\nI got to follow this thread. There's a couple of questions I want to ask. You have one product manager. Would you call him the head of product?",
+      "zh": "Lenny (00:16:42)：\n我得顺着这条线追问一下，有几个问题想问。你们有一位产品经理，你会称他为产品负责人（head of product）吗？"
+    },
+    {
+      "en": "Karri Saarinen (00:16:48):\nYeah, Nan Yu, he is the head of product.",
+      "zh": "Karri Saarinen (00:16:48)：\n是的，Nan Yu，他是我们的 head of product。"
+    },
+    {
+      "en": "Lenny (00:16:52):\nAwesome, what made you decide to hire him and even have any PMs?",
+      "zh": "Lenny (00:16:52)：\n太好了，是什么让你们决定招他，甚至决定要有 PM 这个角色？"
+    },
+    {
+      "en": "Karri Saarinen (00:16:56):\nWe started to see that we have enough features and areas of the product and also the team speaker that it's hard to keep aligned on all of these things or even keep track of things. Initially, we actually hired Nan as a contractor to help us with this insights data tool. We have this data tool feature built in Linear so you can get data on what's happening in the workspace. For us founders, we realized none of us, we are not super experienced in data tools. We need someone to help out.",
+      "zh": "Karri Saarinen (00:16:56):\n我们开始发现，产品的功能和涉及的领域已经足够多，团队也大到一定程度，很难在所有这些事情上保持一致，甚至连跟踪进展都变得困难。最初我们其实是以合同工的形式招了 Nan，让他帮我们做洞察数据工具。Linear 里内置了一个数据工具功能，你可以看到工作区里正在发生什么。对我们几个创始人来说，我们意识到自己在数据工具这块都没什么经验，需要有人来帮忙。"
+    },
+    {
+      "en": "(00:17:34):\nLuckily, Nan, we knew him and he actually worked at Mode, which is a data tool. We initially hired him like, \"Can you help us figure out what exactly should this data tool and how should it work?\" I think there's different ways of doing that. I think always the easiest way is let's just copy what some other company is doing, but we didn't want to do that. We wanted to figure out what is actually a useful way to use this data or get this data?",
+      "zh": "(00:17:34):\n幸运的是，我们认识 Nan，他之前在 Mode 工作过，那就是一款数据工具。我们最初找他来是想问：\"你能帮我们想清楚这个数据工具到底应该是什么、应该怎么运作吗？\"我觉得做这件事有不同的路径。最省事的办法永远是照抄别家公司的做法，但我们不想那样。我们想搞清楚，究竟怎样使用这些数据、获取这些数据才是真正有用的？"
+    },
+    {
+      "en": "(00:18:01):\nHe helped us with that and then we saw this could be useful in other larger areas or overall with the whole product it's like we might have these kind of questions. What should we exactly be thinking around here and why and how would we define this direction and then help the teams to also align on it? To us, it's more like he figures out the direction of the product and steers some of the efforts and not like he's there in every meeting and making every decision or writing every spec or something like that.",
+      "zh": "(00:18:01):\n他帮我们解决了这个问题，然后我们发现这套思路在其他更大的领域、乃至整个产品上都可能有用——我们总会遇到这类问题：这块到底该怎么想、为什么这么想、怎么定义方向，然后再帮团队在这个方向上对齐？对我们来说，他更像是确定产品方向、把控一部分工作的推进，而不是每场会都在、每个决定都由他拍板、每份 spec 都由他来写。"
+    },
+    {
+      "en": "Lenny (00:18:38):\nAnother question along this line, because there's a lot of PMs listening that are going to be like, \"Oh, shit, these guys don't need PMs or PM is over, product management dead.\" Just another question along these lines, somebody needs to do the work that a PM does basically, right? There's all these things that is on the plate of a product manager when they're at a company and if they're not there, other people have to do those things. What I'm hearing is basically you give those responsibilities to the engineers, designer, and maybe other functions within the team. Is that right?",
+      "zh": "Lenny (00:18:38):\n顺着这个话题再问一个，因为有很多 PM 在听，他们可能会想：\"完了，这帮人不需要 PM，PM 要完蛋了，产品管理已死。\"就沿着这条线再问一句：总得有人来做 PM 该做的那些事，对吧？产品经理在公司里手上有一大摊子事，如果没有这个人，就得由别人来做。我听下来的理解是，你们把这些职责分给了工程师、设计师，也许还有团队里的其他职能。是这样吗？"
+    },
+    {
+      "en": "Karri Saarinen (00:19:06):\nYeah, I mean definitely I think what it means is, and there's definitely a trade-off. I think sometimes when companies specialize roles a lot it's because it's more efficient. If the engineer spends 100% of their time coding something, then it's like they're using their skillset to the max. Then, we just think that in order to build quality things or build things in a certain way it's actually better if people actually also spend some time thinking about things and not just executing.",
+      "zh": "Karri Saarinen (00:19:06):\n是的，我觉得确实如此，而且这里肯定有取舍。有时候公司把角色分得很细，是因为这样效率更高。如果工程师 100% 的时间都在写代码，那他的技能就被用到了极致。但我们认为，要做出高质量的东西、或者按某种方式去做东西，其实更好的做法是让大家也花些时间去思考，而不只是执行。"
+    },
+    {
+      "en": "(00:19:35):\nYes, for every project there's a project lead. That lead can be engineer or designer. It's not a formal role or it's not based on your whatever level or it's just like you need to be certain title that you can be that. It's more like an assignment that now you are responsible getting the project started and working together with the team, figuring it out, and then communicating changes or communicating how that progress happens.",
+      "zh": "(00:19:35):\n是的，每个项目都有一个项目负责人。这个负责人可以是工程师，也可以是设计师。它不是一个正式的职位，也不看你的级别，不是说你必须挂某个头衔才能当。它更像是一种任务分配：现在由你负责把项目启动起来，和团队一起协作、把事情想清楚，然后同步变更、同步进展情况。"
+    },
+    {
+      "en": "(00:20:06):\nDefinitely it means that the engineers or designers also have to do these things and they do need to communicate and they do need to think about the scope or things. It's a different way of doing things. Also, not everyone wants to do that, which is fine, but we on the hiring front try to hire people that are interested in the broader scope than just the specific skillset that they have.",
+      "zh": "(00:20:06):\n这确实意味着工程师或设计师也得做这些事，他们得沟通，得考虑范围之类的问题。这是一种不同的做事方式。而且也不是每个人都愿意这么做，这没问题，但我们在招聘时会尽量找那些兴趣不局限于自己那项具体技能、而是关注更大范围的人。"
+    },
+    {
+      "en": "Lenny (00:20:36):\nI think those last two points are really essential. One, people often don't want to do this work and they are happy to offload it to a potential product manager. The fact that say engineers have to do all these boring PM things like communicate timelines and keep PR specs aligned and make sure timelines are hit and all that stuff and run meetings, a lot of people don't want to do that.",
+      "zh": "Lenny (00:20:36):\n我觉得最后这两点特别关键。第一，很多人并不想做这些工作，他们很乐意把它甩给一个潜在的产品经理。让工程师去做那些枯燥的 PM 活儿——同步时间线、保持 PR 和 spec 一致、确保按时交付、组织会议等等——很多人是不愿意干的。"
+    },
+    {
+      "en": "(00:20:57):\nA lot of times they do and I think in this case people seem to really want to be doing that. The other is I think you need a really high caliber team that's very product-minded and the hiring bar needs to be very, very high for say engineers and designers to want to do all these things and be good at them. I think those are two necessary ingredients for this to work out.",
+      "zh": "(00:20:57):\n很多时候确实如此，但我觉得在你们这儿，大家似乎是真的愿意做这些。第二点是，你需要一支水准非常高、非常有产品意识的团队，招聘门槛必须非常非常高，才能让工程师和设计师既愿意做这些事，又能做好。我觉得这是让这套模式跑通的两个必要条件。"
+    },
+    {
+      "en": "Karri Saarinen (00:21:16):\nSure.",
+      "zh": "Karri Saarinen (00:21:16):\n没错。"
+    },
+    {
+      "en": "Lenny (00:21:16):\nFor teams that want to try this approach, especially startups that are starting out and maybe not excited about hiring product managers, is there anything else that you think is essential or important to functioning well without any product managers? You're at around 50 people at this point?",
+      "zh": "Lenny (00:21:16):\n对于那些想尝试这种做法的团队，尤其是刚起步、可能也不太想招产品经理的创业公司，你觉得还有什么是必不可少的、或者说对\"没有产品经理也能运转良好\"很重要的？你们现在大概 50 人左右？"
+    },
+    {
+      "en": "Karri Saarinen (00:21:32):\nWe're around 50. Probably the only thing I would say is it's the hiring front that you really need to spend more time on it. Basically, you cannot really interview engineers only for the engineering skills. You also have to interview them for the product skills. Obviously, you cannot I think expect that people have some. If you do some PM interview for them, they're not going to have the same skillset or the same understanding of the concepts or something.",
+      "zh": "Karri Saarinen (00:21:32):\n差不多 50 人。我唯一想说的可能就是招聘这块，你真的得多花时间。基本上，你不能只考察工程师的工程能力，还得考察他们的产品能力。当然，我觉得你不能指望他们具备……如果你拿 PM 的面试题去考他们，他们不会有同样的技能组合，或者对相关概念有同样的理解。"
+    },
+    {
+      "en": "(00:21:59):\nThe way we have done it in the past is basically I might interview them about the product. I'm not a technical person per se. I will just ask them questions about how did they do something or how do they think about something? It's similar to other roles too. We just look for does this person have opinions about products and how they work? Can they form opinions and can they use their own judgment at times? Then, can they communicate or articulate those things as well?",
+      "zh": "(00:21:59):\n我们过去的做法基本上是，由我来面产品这部分。我本身不算技术出身，我就问他们某件事是怎么做的、或者怎么看待某个问题。其他岗位也类似。我们就看这个人对自己的产品、对产品的运作方式有没有观点？能不能形成自己的判断，有时候能不能靠自己的判断力做决定？以及，能不能把这些东西清楚地表达出来？"
+    },
+    {
+      "en": "Lenny (00:22:30):\nAwesome, I was just thinking it's interesting that a tool that, I don't think it's designed specifically for product managers, but essentially for building products like the infrastructure for building product in a team is built by a company that has one PM and very few PMs.",
+      "zh": "Lenny (00:22:30):\n太好了。我刚在想，这事儿挺有意思的：一款工具——我不觉得它是专门为产品经理设计的，本质上是服务于打造产品的，是团队做产品的基础设施——却是由一家只有一个 PM、PM 极少的公司做出来的。"
+    },
+    {
+      "en": "Karri Saarinen (00:22:43):\nI mean I think in some ways I would say that with Linear we're trying to help the whole company and I think engineers is probably the largest user group of the product. I think in some ways we want to make the PM's job easier in that they have to spend less time managing everything or the day-to-day because the engineers are actually using the product and they're updating the things. For the PMs, it would be much more easier to get what is the state of things and maybe trust that much more because people actually use the product.",
+      "zh": "Karri Saarinen (00:22:43):\n我觉得从某些方面说，Linear 是想帮到整个公司，而工程师大概是这个产品最大的用户群体。某种意义上我们也想让 PM 的工作更轻松：他们不用花那么多时间去管理各种事情、盯日常，因为工程师真的在用这个产品，真的在更新里面的内容。对 PM 来说，了解事情进展到什么状态会容易得多，也可以更信任这些信息，因为大家确实在用这个产品。"
+    },
+    {
+      "en": "(00:23:18):\nIn some ways, I think we are trying to make it easier for everyone, easier for the engineers. They can focus more on their work. Then, for PMs I think we're trying to make it so that they can also focus more on other things than just, I don't know, managing the tool that they use. I think that's not the most important job of a PM. I think they should be thinking more of the, I don't know, bigger picture or the other problems or figuring out the next features or something.",
+      "zh": "(00:23:18):\n某种程度上，我们是想让所有人都更轻松。工程师可以更专注于自己的工作；而对 PM，我们希望他们能把精力放在别的事情上，而不是……怎么说呢，维护自己用的那个工具。我觉得那不是 PM 最重要的工作。他们应该更多地去想大局、想其他问题、想接下来该做什么功能之类的。"
+    },
+    {
+      "en": "Lenny (00:23:47):\nJust one more question along these lines, there's other companies like Stripe I think waited until 200 employees to hire I think their first product manager. Snapchat I think is famous for something around that. Do you have any sense of if you think this might change, when you think you might hire more product managers? Is there a plan here or is it just see how it goes as you grow?",
+      "zh": "Lenny (00:23:47):\n沿着这条线再问最后一个问题。还有别的公司，比如 Stripe，我记得他们一直到 200 人的时候才招了第一位产品经理。Snapchat 好像也有类似的名声。你有没有想过这种情况会不会变、什么时候会招更多产品经理？是有计划的，还是就随着公司成长走一步看一步？"
+    },
+    {
+      "en": "Karri Saarinen (00:24:05):\nI think we'll definitely hire more. It's I think like what I said before. I think we like to see the PM's smarts operating on a higher level. The whole company, I think the way we are trying to build it is we have less people, but people who are more high caliber and can think about larger scope than what their current role is.",
+      "zh": "Karri Saarinen (00:24:05):\n我觉得我们肯定会招更多。就像我之前说的，我们希望看到 PM 的智慧在更高的层面上发挥作用。整个公司，我们的构建思路是人更少，但每个人的水准更高，能思考超出自己当前岗位范围的事情。"
+    },
+    {
+      "en": "(00:24:29):\nI think we're just trying to build smaller units, but more effective units, which is I think where the PMs go. There would be also less of them and they're not there at every level. I think in the future as the company grows and the team grows and the product grows, we might have several PMs that are focusing on or looking at specific areas or specific types of things of the product or specific customers or something like that.",
+      "zh": "(00:24:29):\n我们想打造的是更小、但更高效的单元，我觉得 PM 也会往这个方向走。他们的人数也会更少，不会每个层级都配一个。我想未来随着公司、团队和产品变大，我们可能会有好几位 PM，各自聚焦或关注产品的某个特定领域、某类特定事项、某类特定客户之类的。"
+    },
+    {
+      "en": "Lenny (00:24:57):\nAwesome, that was a tangent because I could not go in that direction, but I want to come back to design again and craft.",
+      "zh": "Lenny (00:24:57):\n太好了，这算是个岔开的话题，因为我本来没法往那个方向聊。不过我想再回到设计和匠心上来。"
+    },
+    {
+      "en": "Lenny (00:25:00):\n... not go in that direction, but I want to come back to design again and craft. So it feels like Linear, one of the reasons you guys have been successful is design and experience is basically a huge differentiator from other products and there's always this question of can design be enough of a differentiator in specific markets? Is there always an opportunity to build a significantly better product experience and have a real shot at disrupting an incumbent? Do you have any sense of when design can be enough of a differentiator? And this is coming from a founder trend aside, should we go big on design and experience or should we invest in distribution or new technology or something along those lines? Any thoughts there?",
+      "zh": "Lenny (00:25:00):\n……刚才跑题了，没能往那个方向聊下去，但我想再回到设计和匠心这个话题。感觉 Linear 之所以成功，原因之一就是设计和体验基本上成了你们区别于其他产品的巨大差异化优势。这里一直有个问题：在某些特定市场里，设计能不能构成足够强的差异化？是不是总有机会做出明显更好的产品体验，从而真正有机会颠覆在位者？你有没有什么判断，什么时候设计足以成为差异化优势？这个问题是从创始人的角度出发的——我们该在设计和体验上重投入，还是该投在分发、新技术或者类似的方向上？你怎么看？"
+    },
+    {
+      "en": "Karri Saarinen (00:25:41):\nMy belief is that any domain or industry, the more it matters, the more the design matters. I think it's fairly easy to see in different, even in software or in other industries. It's like what happens is whenever there's a new paradigm, I don't know, it's the mobile or the web or something, the first iterations of those products existing there, they don't have to be super well-designed necessarily because they're the first. But then as you build the hundreds, thousand different email clients, any email client now has to be pretty good to be even considered an email client. The bar is so high.",
+      "zh": "Karri Saarinen (00:25:41):\n我的信念是，任何领域或行业，这件事越重要，设计就越重要。我觉得这一点在不同领域都挺容易看出来，哪怕是软件业或者其他行业。情况是这样的：每当出现一个新范式，比如移动端、Web 或者别的什么，最早出现在那里的那批产品，未必需要设计得特别好，因为它们是第一批。但等到你做出了几百上千个不同的邮件客户端之后，如今任何一个邮件客户端都得做得相当不错，才配被当作一个邮件客户端来看待。门槛已经非常高了。"
+    },
+    {
+      "en": "(00:26:23):\nI think today the startups, I don't know if you look at the webpage Google launched with or the webpage YouTube launched with or some of these older companies, they were very basic. If you launch that website today, no one would really pay attention. So I think the design is, it's almost like a very basic thing now, that from pretty much from the very beginning you need pretty high level design for people to even pay attention or consider you seriously.",
+      "zh": "(00:26:23):\n我觉得今天的创业公司……你可以去看看 Google 上线时的网页，或者 YouTube 上线时的网页，还有那些更早的公司，它们都非常简陋。如果你今天上线那样一个网站，根本没人会多看一眼。所以我认为设计现在已经几乎是个最基本的东西了，差不多从一开始你就得有相当高水准的设计，人们才会注意到你，或者认真考虑你。"
+    },
+    {
+      "en": "(00:26:56):\nAnd I think it's not necessarily fair because sometimes it's like maybe the product is really good but they didn't have a designer or they didn't have time to do it and then people just dismiss it because it doesn't seem like something that they interest them. So I think that's the first thing is I think it is, and it's going to be more and more important. But I would also say design is never going to be the reason why a company is successful. It's like the company still has to have some other things. The product still needs to be something, it needs to be better in some ways or it needs to be different in some ways.",
+      "zh": "(00:26:56):\n我觉得这未必公平，因为有时候可能产品真的很好，只是他们没有设计师，或者没时间做设计，结果人们就因为它看起来不像自己感兴趣的东西而直接把它否掉了。所以这是第一点：设计确实重要，而且会越来越重要。但我也要说，设计永远不会是一家公司成功的原因。公司还得有别的东西。产品本身得是点什么，得在某些方面更好，或者在某些方面不一样。"
+    },
+    {
+      "en": "(00:27:36):\nAnd then a design is just enabling some of these things, enable and similar to technology, it's like if you have good technology, it's easier to do certain things and the product works better in some ways than you having a bad technology or bad infrastructure.",
+      "zh": "(00:27:36):\n而设计只是让其中一些东西成为可能，是一种赋能，跟技术类似——如果你技术好，某些事情就更容易做到，产品在某些方面就会比技术差、基础设施差的时候运转得更好。"
+    },
+    {
+      "en": "(00:27:53):\nSo similar to design, I think if you have a good design or even a good brand, people are drawn into it and then it makes some user acquisition or user retention or just even people perception of the product better. I think an example is packaging and products, is like Apple or a lot of companies spend a lot of time effort into the packaging because it's kind of already sets the expectations for the user who is receiving the product. It's like even before you use the product, you start thinking that this is a high quality product and I'm going to love it. And then when you actually have it, then you actually might feel that way, unless the product is really bad and then you wouldn't feel that way.",
+      "zh": "(00:27:53):\n设计也是一样。我觉得如果你有好的设计，甚至好的品牌，人们就会被吸引过来，这会让获客、留存，哪怕只是人们对产品的观感变得更好。举个例子就是包装和实物产品：像 Apple 或者很多公司，会在包装上投入大量时间和心力，因为它已经在为收到产品的用户设定预期了。甚至在你还没用产品之前，你就开始觉得这是个高品质的产品，我肯定会喜欢它。等你真正拿到手，你可能真的会有这种感觉——除非产品实在很糟，那你就不会这么想了。"
+    },
+    {
+      "en": "(00:28:40):\nSo I think similarly, with startups or SaaS, it's like your landing page or some of the other things. It's like they are already communicating something to the user and they're setting the expectations and then I think that that can be very useful thing, especially early on when no one really knows you or knows the product or cares about you. So I think especially, I feel like design can be very good leverage in the beginning.",
+      "zh": "(00:28:40):\n所以我觉得创业公司或者 SaaS 也是类似的道理，比如你的落地页或者其他一些东西，它们已经在向用户传递某种信息，在设定预期。我觉得这会非常有用，尤其是在早期，没人认识你、没人知道你的产品、也没人在乎你的时候。所以我特别觉得，设计在起步阶段可以是很好的杠杆。"
+    },
+    {
+      "en": "Lenny (00:29:08):\nI think that's such an interesting insight, especially that first thing you said around how the more often and the more crowded the spaces, the more opportunity there is for design to be a differentiator. Is that roughly how you think about it?",
+      "zh": "Lenny (00:29:08):\n我觉得这个洞察很有意思，尤其是你最开始说的那点：一个领域越成熟、越拥挤，设计成为差异化优势的机会就越大。大致是这个意思吗？"
+    },
+    {
+      "en": "Karri Saarinen (00:29:21):\nYeah. So I mean just think about, I don't know, any product category, basically people have then a lot of choices and then they how do they make choices? Maybe there's a specific thing they want, but a lot of people don't necessarily know what is the specific feature I want from this software. So it's more like, well what is the best one? What is the highest quality one? And if you put things side by side and people see things, people are visual. So then the design can be one of those things, it stands out, it's like, \"Well, that looks the best or that looks the most quality product to me, so I'm going to use that one.\" When people have a lot of choices, they probably will pick the one that looks most interesting.",
+      "zh": "Karri Saarinen (00:29:21):\n对。你就想想，随便哪个产品品类，人们面前有一大堆选择，那他们怎么做选择？也许有人有明确想要的东西，但很多人并不清楚自己到底想要这款软件里的哪个具体功能。所以更多是：哪个最好？哪个品质最高？如果你把东西并排摆出来让人看——人是视觉动物——设计就能成为让人脱颖而出的因素之一，人们会想：\"嗯，这个看起来最好，或者在我看来品质最高，那我就用它。\"当人们有很多选择时，他们大概率会挑看起来最有意思的那个。"
+    },
+    {
+      "en": "(00:30:04):\nThen I think there is, the second part is the brand, which is something that if you can build a brand, then I think it's even the product almost doesn't matter, it becomes this kind of default. I don't know again, like Apple or Nike, it's like yeah, there's all kinds of shoes you can buy, but there's a reason for someone to buy Nike shoes other than some random brand. Even if the random brand would be actually a better shoe, they still buy Nike because they, I don't know, like the brand. So then I think both the design of the product but also the design of the brand can be very strong things that pull people to your company or to the product.",
+      "zh": "(00:30:04):\n然后第二部分是品牌。如果你能把品牌做起来，我觉得产品本身几乎都不重要了，它会变成一种默认选项。还是拿 Apple 或者 Nike 举例：市面上什么鞋都能买到，但人们买 Nike 而不是某个不知名品牌，是有原因的。哪怕那个不知名品牌的鞋实际上更好，他们还是会买 Nike，因为他们……说不上来，就是喜欢这个牌子。所以我认为，产品的设计和品牌的设计，都可以是非常强大的力量，把人们吸引到你的公司或产品上来。"
+    },
+    {
+      "en": "Lenny (00:30:48):\nIs there anything you've learned about just building a brand over the course of building Linear, something you find to be really important in actually building that perception that Linear is really great and amazing",
+      "zh": "Lenny (00:30:48):\n在做 Linear 的过程中，关于打造品牌你有没有学到什么？有没有哪些你觉得特别重要的做法，真正建立起了\"Linear 非常棒、非常了不起\"这种认知？"
+    },
+    {
+      "en": "Karri Saarinen (00:30:59):\nTo me, I think the brand should be always authentic and it should, I think even if people can't articulate it, if people start to feel like something is off, I think there can be companies or startups, they think about brands like, oh brand is the logo or the colors of the website or something. And then they do the same thing and some other company does and then they think, \"Okay, now we have a brand.\" But you actually didn't think about what's your brand, what is the message or voice you want to talk about? And it doesn't also, the brand doesn't happen overnight.",
+      "zh": "Karri Saarinen (00:30:59):\n对我来说，品牌首先必须是真实的。而且我觉得，哪怕人们说不清楚哪里不对，一旦他们开始感觉有点不对劲……有些公司或创业者会把品牌理解成：哦，品牌就是 logo，或者网站的配色之类的。然后他们照着别的公司的做法做一遍，就觉得\"好了，我们有品牌了\"。但你其实根本没想过自己的品牌是什么，你想传达的信息或声音是什么。而且品牌也不是一夜之间就有的。"
+    },
+    {
+      "en": "(00:31:34):\nSo it's basically just you start in the beginning and when you start a company you don't have no brand and so you have to create it and you create it over time by the things you do, the things you say, how you say them and how do you approach things, how do you treat customers, how do you build the website or the product? All of these things starts to build this idea, what does this company mean to me in people's heads?",
+      "zh": "(00:31:34):\n基本上就是从头开始。你创办一家公司的时候是没有品牌的，你得去创造它，而且是靠时间慢慢积累出来的：你做的事、你说的话、你说话的方式、你处理事情的方式、你怎么对待客户、你怎么做网站或产品。所有这些一点一滴地在人们脑子里构建出一个概念——这家公司对我意味着什么。"
+    },
+    {
+      "en": "(00:32:02):\nI know we both worked at Airbnb and I think Brian Chesky is, I think the brand was probably the most important thing for him. And I don't know how many hours or meetings or conversations there was about the brand and the brand was always, it's part of everything the company does. Because it's true. It's like, yeah, you could book things like places to stay in a lot of places on the web, but when people think about, \"Oh, I want to stay in some cool place,\" they're going to think about Airbnb. It's like they're not going to think about those other places. So that's the power of the brand, people stop thinking about the other things or they start understanding, okay, this is the thing for this.",
+      "zh": "(00:32:02):\n我们俩都在 Airbnb 待过，我觉得对 Brian Chesky 来说，品牌大概是最重要的事。我不知道围绕品牌开过多少小时的会、有过多少次讨论，品牌始终是贯穿公司所有事情的一部分。因为事实就是如此：网上确实有很多地方可以订住宿，但当人们想\"我要住个很酷的地方\"时，他们想到的就是 Airbnb，不会想到别的那些平台。这就是品牌的力量——人们不再去想其他选项，或者说他们开始明白：这件事就该找它。"
+    },
+    {
+      "en": "Lenny (00:32:43):\nAnd it's part of the reason Airbnb's been able to build a direct destination where people aren't Googling, I want to stay in a home. They're like airbnb.com, which gives Airbnb such a massive advantage not having to run ads on Facebook and Google or SEO. It's just like people know Airbnb and they just go straight there. And there's very few sites where people go, \"I'm going to go straight there and look for some,\" knowing that they can also compare hotels on all these other sites.",
+      "zh": "Lenny (00:32:43):\n这也是 Airbnb 能建成一个\"直接目的地\"的部分原因：人们不是去 Google 搜\"我想住民宿\"，而是直接打开 airbnb.com。这给了 Airbnb 巨大的优势，不用在 Facebook 和 Google 上投广告，也不用做 SEO。人们就是知道 Airbnb，然后直接去那儿。这样的网站非常少——人们会说\"我直接去那儿找\"，哪怕他们明知在其他一堆网站上也能比价酒店。"
+    },
+    {
+      "en": "(00:33:08):\nComing back to design briefly, just very practically, how do you guys do design reviews? Just how do you actually go about reviewing what's going at, and then this may be too big a question, but just whatever you can share here, is just how do you know when it's done? How do you know when it's ready and approved? Karri sealed, checkbox, ready to go.",
+      "zh": "(00:33:08):\n再简短回到设计上，问点很实际的：你们是怎么做设计评审的？具体怎么审你们正在做的东西？还有个可能太大的问题，你能分享多少算多少：你怎么知道它做完了？怎么判断它已经就绪、可以通过了？盖上 Karri 认证章，打个勾，可以发布了。"
+    },
+    {
+      "en": "Karri Saarinen (00:33:26):\nWe've been exploring different ways of doing this. I think today, I still run the design team, so I do see some of the designs on a weekly basis and then, or one of the other co-founders or head of product, we are basically the sponsors for the projects. So then we are responsible reviewing the work. And so we might just have a meeting where we go through, okay, well let's go through the demo and people can explain what's going on and how they think about it and why. And then we might have feedback, okay, this seems strange or something, and then just after that I might just go into the product myself and try it out. And then what happens sometimes, it's in the initial stages, obviously we're not going to start fixing everything, it's just more like let's try to get the main concept there and figure out how it works.",
+      "zh": "Karri Saarinen (00:33:26):\n我们一直在尝试不同的做法。目前设计团队还是我在带，所以每周我都会看一部分设计；另外几位联合创始人或者产品负责人也一样——我们基本上是各个项目的发起人（sponsor），所以评审工作由我们负责。可能就是开个会，过一遍 demo，让大家讲讲现在做到哪一步、他们是怎么想的、为什么这么做。然后我们可能会给反馈，比如\"这里看着有点奇怪\"之类的。会后我可能自己进产品里试一试。有时候在早期阶段，显然我们不会一上来就把所有问题都修掉，更多是先把核心概念立住，搞清楚它到底怎么运作。"
+    },
+    {
+      "en": "(00:34:27):\nBut then before we are launching it, I might just go in and try it out and try the different states and click it around. And sometimes I find things, like we were building this threading to comments and then when it looked all good in the demos and stuff, and then I went to try it and try different lengths of messages and stuff and then I start to see, oh, sometimes the animations are kind of janky or it's just off. They don't go the right way, the screen doesn't scroll exactly right. So then I just captured those things and send it to the team. And so we had to pull back the release a little bit until those things were fixed. That one was, it's very, I think a simple concept and it's very known concept like, okay, this is how threading comments works. So that was mostly about, okay, what's the execution of this?",
+      "zh": "(00:34:27):\n但在正式发布之前，我会进去实际用一用，试试各种状态，到处点一点。有时候就能发现问题。比如我们在做评论的线程回复（threading），demo 里看着都挺好，结果我去试了试不同长度的消息，就开始发现：哦，有些动画有点卡顿，或者干脆不对——方向走反了，屏幕滚动也不对。我就把这些问题记录下来发给团队。所以我们把发布往后推了一点，等这些问题修好再说。那个功能其实是个很简单、也很成熟的概念，大家都知道评论线程该怎么运作。所以那次主要是在看：执行得怎么样？"
+    },
+    {
+      "en": "(00:35:22):\nBut then we have projects where we are not sure exactly how this should work and we can try it ourselves. We also have to see how companies use it. So something like we built this feature project updates and it's a common thing companies do. It's like you need to write an update on a project. Is it yellow, green, red? And companies have very different ways of doing this in different tools and we just thought, well, I think it would be really nice if it's inside Linear and the team, when they work on a project, they can write the update, Linear can also capture some of the stats, what actually happened. I think with that feature it's been working well, but then also now it'd be exploring. It's like after using it a while we think, oh actually, if there could be more robust way of following these updates. Maybe the leadership could just get these updates over email or maybe when you have a lot of updates you should have a search or a filtering system or something. So I think a lot of times we just think, okay, this is the scope of it for now and we are okay launching this and the execution is good. But we know that this is not the fully figured out version and we just need to see people trying it out and see the feedback.",
+      "zh": "(00:35:22):\n但也有一些项目，我们自己也不确定它到底该怎么运作，光靠自己试还不够，还得看公司实际怎么用。比如我们做过一个\"项目进展更新\"（project updates）的功能，这是很多公司都会做的事：你得给项目写一份进展更新，标成黄、绿、红。各家公司的做法差别很大，用的工具也各不相同。我们就想，如果这件事能在 Linear 里完成就太好了——团队在做项目的时候顺手把更新写了，Linear 还能自动抓取一些数据，反映实际发生了什么。这个功能目前用得不错，但我们也在继续探索。用了一段时间之后我们会想：哦，其实跟踪这些更新还可以有更完善的方式。也许管理层可以直接通过邮件收到更新；也许更新多了以后，就该有个搜索或者筛选系统之类的。所以很多时候我们的判断是：好，现阶段范围就到这儿，执行质量也过关，可以发了。但我们清楚这还不是完全想透的版本，需要让用户先用起来，再看反馈。"
+    },
+    {
+      "en": "Lenny (00:36:36):\nSo it sounds like on the decision of whether it goes out or not, it's kind of this intuitive feeling from your actual experience trying it out, feeling gut level, this is ready or this needs a little work?",
+      "zh": "Lenny (00:36:36):\n所以听起来，在\"发不发\"这个决定上，靠的是你亲自试用之后的直觉感受——凭感觉判断\"这个可以了\"或者\"这个还得再打磨一下\"？"
+    },
+    {
+      "en": "Karri Saarinen (00:36:46):\nYeah, I would say a lot of things that we do is more like that but we don't do AP testing or we don't do specific, go follow certain metrics or something. Sometimes we do have telemetry or we can look at how people use certain things and we sometimes do that, but that's not usually the goal we have in mind, like, yeah, we should move this number this much. So it's more about based on the understanding of the problem we have and based on the [inaudible 00:37:16], what we think is right, is this the right solution and is this a good enough solution to be released to the customers?",
+      "zh": "Karri Saarinen (00:36:46):\n对，我们做的很多事情基本都是这样。我们不做 A/B 测试，也不会专门盯着某个指标去追。有时候我们会有埋点数据（telemetry），可以看用户怎么用某个功能，偶尔也会看一下，但那通常不是我们心里的目标，不是\"我们要把这个数字提升多少\"。更多是基于我们对问题的理解，以及基于[听不清 00:37:16]，判断我们认为对的东西：这是不是正确的解法？这个解法是不是已经足够好，可以交付给客户了？"
+    },
+    {
+      "en": "Lenny (00:37:24):\nOne more question along this thread is how do you actually structure these reviews? It sounds like you go straight to a prototype. Is there a design review phase? Is it all kind of informal and people just review, here's what we need your feedback on?",
+      "zh": "Lenny (00:37:24):\n顺着这条线再问一个问题：这些评审具体是怎么组织的？听起来你们是直接上手原型。有没有一个专门的设计评审阶段？还是说都比较随意，大家就说\"这块想听听你的意见\"？"
+    },
+    {
+      "en": "Karri Saarinen (00:37:38):\nSo projects don't necessarily have specific states to them, but I would say roughly, usually we do start with design. So there's some explorations on the design, there's different ways that we could approach this or sometimes there's just one way because pretty clear. But then what I said before, is that we do try to get into the building phase as quickly as possible because then we can also see is this direction actually reasonable and is there some problems it causes or how does it just generally feel here? So I think that there isn't specific review stages. It's more like, yeah, let's check on this project every week or every two weeks and then before releasing, let's also make a review of it and really test it out, is it the quality we want?",
+      "zh": "Karri Saarinen (00:37:38):\n项目并不一定有明确的阶段划分，但大体上，我们通常确实是从设计开始的。先做一些设计上的探索，看看有哪几种可能的切入方式；有时候方向很清楚，那就只有一种。但就像我前面说的，我们会尽量快地进入开发阶段，因为那样才能看出这个方向到底合不合理、会不会引出什么问题、整体用起来是什么感觉。所以并没有特定的评审节点，更像是：好，这个项目我们每周或者每两周过一次；发布之前再评审一遍，认真测一测，质量是不是达到了我们想要的水平。"
+    },
+    {
+      "en": "Lenny (00:38:34):\nAwesome. So that's a good segue to another area I wanted to spend some time, which is the Linear Method. You espouse this way of building product that you call the Linear Method, which you publish online and willing to in the show notes. And I just want to ask a few questions around this way of building product. One is, you are big on this idea of building opinionated software. Can you talk about just what does that mean and then maybe give an example or two of how you actually have done that at Linear?",
+      "zh": "Lenny (00:38:34):\n太好了。这正好引到我想多聊一会儿的另一个话题：Linear Method。你们提倡一套构建产品的方法，叫 Linear Method，还公开发布在网上，我们会在节目笔记里放上链接。我想围绕这套方法问几个问题。第一个是，你们非常强调\"做有主张的软件\"（opinionated software）这个理念。能讲讲这具体是什么意思吗？最好再举一两个 Linear 实际这么做的例子。"
+    },
+    {
+      "en": "Karri Saarinen (00:39:02):\nSo first with the Linear Method, why did we create it in the first place? Is we just believe that there is more of this modern ways of building software and thinking about it. And we wanted to share some of our thinking on it. And that's also, it relates to how we built Linear as well. So you might understand why we make some choices because this is the way we think about making these choices. So we are trying to share our thinking behind the product and also just like, here's the product and figure it out.",
+      "zh": "Karri Saarinen (00:39:02):\n先说 Linear Method，我们当初为什么要做这个东西？因为我们相信，构建软件、思考软件应该有更现代的方式，而我们想把其中的一些思考分享出来。这也和我们怎么做 Linear 有关——你可能会因此理解我们为什么做出某些选择，因为我们就是这么思考、这么取舍的。所以我们想分享产品背后的思路，而不是丢给你一个产品，让你自己去琢磨。"
+    },
+    {
+      "en": "(00:39:33):\nSo the opinionated piece, I personally have this belief that productivity software should be, and especially company software should be opinionated. I think that what the productivity software is trying to do is make people productive. And I think what productive means is you actually do something that matters for the company, which is, I don't know, build some new feature or fix something or design something.",
+      "zh": "(00:39:33):\n再说\"有主张\"这一点。我个人有个信念：生产力软件，尤其是面向公司的软件，就应该是有主张的。我觉得生产力软件要做的事，就是让人变得高效。而所谓高效，意思是你真的做出了对公司有价值的事情——比如开发一个新功能、修复某个问题、设计某个东西。"
+    },
+    {
+      "en": "(00:40:02):\nAll of those things are eventually, they provide some kind of value for the customer. I think there is this ideas or notions in the world that flexible software is great. I'm like, I think it can be great sometimes. But what happens is people start spending a lot of time figuring things out. Like, how does this feature work? You can use it in 10 different ways and then every team or everyone figures out the different way of doing it.",
+      "zh": "(00:40:02):\n这些事情最终都会以某种形式为客户创造价值。现在业界有一种观念，觉得灵活的软件就是好软件。我的看法是：有时候确实好。但随之而来的是，人们开始花大量时间去琢磨：这个功能到底怎么用？它有十种用法，于是每个团队、每个人都各自摸索出一套自己的用法。"
+    },
+    {
+      "en": "(00:40:27):\nSo our thinking is we like to provide this good default or good opinions. Like, this is how the feature works and this is how the workflow works. So you, as a user or as a team don't have to think about it and you can focus on the work you do. And the other thing is, my design mantra is always design something for someone. It is very hard to design everything for everyone because you just end up with a very generalized solution. So then what we are trying to do with the opinionated solution is that that's the best solution or at the most optimized solution we think of.",
+      "zh": "(00:40:27):\n所以我们的想法是，我们更愿意提供好的默认设置、好的主张：这个功能就是这么用的，这个工作流就是这么走的。这样你作为用户、作为团队，就不必再去操心这些，可以把精力放在真正的工作上。还有一点，我的设计信条一直是：为特定的人设计特定的东西。要为所有人设计所有东西非常难，因为你最后只会得到一个极其笼统的方案。所以我们做\"有主张的方案\"，追求的就是我们认为最好的、或者说最优化的那个解法。"
+    },
+    {
+      "en": "(00:41:06):\nAnd then when you use it, hopefully you agree and you can feel that it's most optimized. So being opinionated, I think the value it provides people is you don't have to think too much or spend more time on the tool than you do on your actual work.",
+      "zh": "(00:41:06):\n然后当你用起来，希望你也能认同，能感受到它确实是最优的。所以在我看来，\"有主张\"给用户带来的价值就是：你不用想太多，也不会在工具上花比实际工作更多的时间。"
+    },
+    {
+      "en": "Lenny (00:41:23):\nAnd then another core element of the Linear Method is something you call cycles. I know Linear is all around this idea of creating cycles and working in cycles. Can you talk about what is a cycle and how it works at Linear?",
+      "zh": "Lenny (00:41:23):\nLinear Method 的另一个核心要素，是你们所说的 cycles。我知道 Linear 整个产品都是围绕\"创建 cycle、按 cycle 工作\"这个理念展开的。能讲讲什么是 cycle，以及它在 Linear 内部是怎么运作的吗？"
+    },
+    {
+      "en": "Karri Saarinen (00:41:35):\nSo for example, the cycles, it's optional, not that the whole team has to use it or not that the whole company has to use it, but it's there as you can turn it on or off. But basically, I think why we created cycles is that I think any team that works on software or some other products, you always have almost infinite list of things to do and that list gets longer every day. And it can be sometimes very distracting for the individual or for the team to decide, there's a new thing coming in, should we work on that or should we work on this other thing we decided in the past? So the cycles is just a way to say that for the next week or the next two weeks or whatever timeframe, we are going to work on these things and these other things we think are the priority or the focus for this timeframe.",
+      "zh": "Karri Saarinen (00:41:35):\n比如说 cycles，它是可选的，不是整个团队必须用，也不是整个公司必须用，它就在那儿，你可以打开或关掉。但基本上，我觉得我们之所以做 cycles，是因为任何做软件或其他产品的团队，手头总有一份几乎无穷无尽的待办清单，而且这份清单每天都在变长。有时候这对个人或团队来说很干扰：来了个新东西，我们该去做那个，还是继续做之前定下来的另一件事？所以 cycles 就是一种方式，用来宣布：接下来一周、两周，或者随便什么时间范围，我们就做这几件事，其他事情我们认为在这个时间段里是优先级或者说重点。"
+    },
+    {
+      "en": "(00:42:27):\nAnd then the team can try to focus on those things. Now if something happens, like I don't know, we really need to jump on this other thing. At least there was some kind of initial state that we decided before we want to do these things and then now something else happened and so now we have to go on this thing. So you have an answer when someone comes to you to ask, \"Why didn't you do this other thing before?\" Then you can say, \"Well, we did decide to do that, but then something happened and we had to do this other thing.\"",
+      "zh": "(00:42:27):\n然后团队就可以专注在这些事上。如果中间出了什么状况，比如\"我们真的得赶紧去处理另一件事\"，那至少我们事先有一个初始状态——我们本来决定要做这些事，现在发生了别的情况，所以我们得转去做那件事。这样当有人来问你\"你们之前为什么没做另一件事\"时，你就有答案了。你可以说：\"我们确实决定要做那个，但后来出了点事，我们不得不先做这件。\""
+    },
+    {
+      "en": "(00:42:56):\nSo the cycles, it's very similar to sprints, but we like to call it cycles because we are not really sprinting anywhere. The cycles also run on automated schedule. So it's like you don't have to think about which day does it start? Or every time, set it up manually so it just runs automatically. And so it's just meant to help the team to focus on, let's just focus on this few things and forget about the infinite list of other things that are in the background.",
+      "zh": "(00:42:56):\n所以 cycles 跟 sprint（冲刺）很像，但我们更愿意叫它 cycles，因为我们其实并没有在冲刺去哪儿。cycles 还按自动排期运行，你不用去想它哪天开始，也不用每次手动设置，它自己就跑起来了。它的用意就是帮团队聚焦：我们就专注这几件事，把背景里那份无穷无尽的清单先忘掉。"
+    },
+    {
+      "en": "Lenny (00:43:27):\nYou mentioned earlier that you don't set metrics goals and so let me dig into that a little bit. Is that true? You don't really have number goals for features for launches and things like that? And so let me start there and then I have a follow-up question.",
+      "zh": "Lenny (00:43:27):\n你前面提到你们不设指标目标，我想稍微深挖一下。这是真的吗？你们对功能、发布之类的事情，真的没有数字目标？我先从这儿问起，后面还有个追问。"
+    },
+    {
+      "en": "Karri Saarinen (00:43:41):\nSo we might have a company level goal sometimes, for example, weekly active users, that's a metric we want to increase or something. But in terms of specific features, we don't have goals for those. And the reason is that I think a product like us or a system that is used by different kinds of companies, and it's like a system made of multiple different parts and it's not necessarily like you want to optimize any specific thing about it. Also, companies are a little bit different, so their usage of different features can differ because they just operate slightly differently or their team size is different or the setup of the team is different or the culture is different.",
+      "zh": "Karri Saarinen (00:43:41):\n公司层面我们有时会有目标，比如周活跃用户，这是我们想提升的一个指标。但具体到某个功能，我们没有目标。原因在于，像我们这样的产品，或者说一个被各种不同类型公司使用的系统，它是由多个不同部分组成的系统，你并不一定想去优化其中某个特定的点。而且各家公司的情况也不太一样，他们对不同功能的使用会有差异，因为运作方式略有不同，或者团队规模不同，或者团队的组织方式不同，或者文化不同。"
+    },
+    {
+      "en": "(00:44:27):\nSo I think for example, I don't know, some Instagram or some of these apps, it's like, yeah, we need to drive engagement and that's the main feature. That's the main metric for every feature. We don't actually have that. We just think that there should be features that help companies and sometimes we can look at the metrics before we start working on it, like let's see what this state of things are, but we don't necessarily want to set, oh, we need to increase this specific metric by X. It's more like we want to solve this problem. And ideally, the success what it looks like customers agree that the problem is solved or they enjoy the solution and it's not like that the metrics went up.",
+      "zh": "(00:44:27):\n所以我觉得，比如 Instagram 或者这类应用，那就是\"对，我们要拉动互动量\"，那是核心，是每个功能的主要指标。我们其实没有这样一个东西。我们只是认为，应该有一些能帮到客户的功能。有时候在动手之前我们会看看数据，比如先看看现状是什么样，但我们并不一定要设定\"我们要把这个特定指标提高 X\"。更像是：我们想解决这个问题。而理想中的成功，是客户认可问题被解决了，或者他们喜欢这个解决方案，而不是指标涨了。"
+    },
+    {
+      "en": "Lenny (00:45:08):\nSo just to summarize so far, you have no metrics, you have no experiments, you have essentially no PMs, just one product leader. You spend a lot of time on design and craft and making things awesome. I'm curious just what you think it takes to make a company work in that way? Because this is pretty different from how a lot of other founders think and a lot of other product teams work.",
+      "zh": "Lenny (00:45:08):\n那我总结一下到目前为止：你们没有指标，没有实验，基本没有 PM，只有一位产品负责人。你们花大量时间在设计和打磨上，把东西做到极致。我很好奇，你觉得要让一家公司以这种方式运转，需要什么条件？因为这跟很多其他创始人的想法、很多其他产品团队的做法都相当不一样。"
+    },
+    {
+      "en": "Karri Saarinen (00:45:32):\nWe like to talk about this internally, I like this mixture of magic and science and how we described, there's always some level of science that we do. And I think some companies are very scientific on their product management that they like to measure everything and they do a lot of tests and things, but we just decided we don't think that's necessary or that's good for us. So the science for us, means that we do talk to users a lot and any project we start with, we do some level of user research and as founders, different people on the team, we might have weekly calls with customers or users. We also encourage everyone in the team, go to the customer Slack, they answer people questions. We have shared Slack channels with customers. Anyone, I sometimes go answer the questions there. I also see when they complain about something. I think the first part is the whole team has to be really understanding the product and the customers and the problems people are facing and have that empathy and as well as the understanding what is the state of things today.",
+      "zh": "Karri Saarinen (00:45:32):\n我们在内部喜欢聊这个，我喜欢\"魔法与科学\"的这种混合。我们的说法是，我们总会做一定程度的科学。有些公司在产品管理上非常科学化，什么都要量化，做大量测试之类的事情，但我们认定那对我们没必要，或者说对我们不合适。所以对我们来说，\"科学\"意味着我们会大量跟用户交流，任何项目启动时都会做一定程度的用户研究；作为创始人，团队里不同的人可能每周都会跟客户或用户通话。我们也鼓励团队里每个人都去客户的 Slack 里回答问题。我们跟客户有共享的 Slack 频道，任何人——我自己有时也会去那儿回答问题。我也能看到他们在抱怨什么。我觉得第一部分就是，整个团队都必须真正理解产品、理解客户、理解人们面临的问题，要有那种共情，同时也要了解今天的现状是什么。"
+    },
+    {
+      "en": "(00:46:47):\nAnd then we talk about that. And then sometimes we might pull up stats and see, oh, wonder, is there some kind of patterns we see, okay, these kind of companies are using this thing more and what do we think about it? But usually we have some kind of question we want to answer. It's like, I wonder what is going on. And then we look at it versus let's pull some metrics and then decide that we should increase this metric. And then the magic part is what happens when you build this understanding, everyone in the company builds. It's not like everyone has the same understanding, but everyone builds more of that customer and product understanding. Then we have discussions like what should we be doing or what decision we want to make here? Then everyone is much more informed of actual reality of the customers or the product.",
+      "zh": "(00:46:47):\n然后我们会讨论这些。有时候我们可能会调出统计数据看看，\"哦，不知道有没有什么规律——好，这类公司更多地在用这个功能，那我们怎么看？\"但通常我们是带着某个想回答的问题去看，就像\"我想知道到底怎么回事\"，然后再去看数据；而不是\"我们先拉一些指标出来，然后决定要把这个指标提上去\"。至于\"魔法\"的部分，就是当公司里每个人都建立起这种理解之后会发生的事。不是说每个人的理解都一样，而是每个人都在积累更多关于客户和产品的理解。然后我们讨论\"我们该做什么\"\"这里我们想做什么决定\"时，每个人都对客户或产品的真实情况了解得多得多。"
+    },
+    {
+      "en": "(00:47:40):\nAnd then we think you can much more use your intuition or thinking to do those decisions so you don't have to use data or metrics to back those things up. So I think the main thing is the whole company has to be with the customers or talk to them and then understand where the product might work well or where it might fall short.",
+      "zh": "(00:47:40):\n这样一来，我们认为你就可以更多地靠直觉或思考来做这些决定，不必用数据或指标来给它们背书。所以我觉得最关键的是，整个公司都要跟客户在一起，或者跟他们交流，然后理解产品哪里可能做得好、哪里可能不到位。"
+    },
+    {
+      "en": "Lenny (00:48:05):\nThat's what I imagined you were going to say, and I love hearing that. For someone that wants to create a similar culture, is there tactically anything you find, just understand if your employees and engineers, designers have enough of that context and really understand the problem?",
+      "zh": "Lenny (00:48:05):\n这正是我猜你会说的，我很喜欢听这个。对于想建立类似文化的人，在具体做法上你有没有发现什么办法，能判断你的员工、工程师、设计师是否掌握了足够的上下文，是否真正理解了问题？"
+    },
+    {
+      "en": "Karri Saarinen (00:48:20):\nI think it's always, different people in a company will have different understandings. It's not like you can expect everyone will every day go to see everything and has this. But we do sometimes sessions with the team or we do record videos with the customers, we write notes and we share this with people. I feel like again, it's fairly apparent, if you know your customers or the product, it's a very different way you can talk about it versus if you don't have any idea. I think if you don't have any idea, you probably don't even know what to say.",
+      "zh": "Karri Saarinen (00:48:20):\n我觉得公司里不同的人永远会有不同的理解。你不能指望每个人每天都去看遍所有东西、全都掌握。但我们有时会跟团队做一些分享会，或者录下跟客户的对话视频，写笔记，然后分享给大家。我还是觉得，这一点相当明显：你了解客户或产品，谈起它的方式跟你完全不了解时是很不一样的。我觉得如果你什么都不了解，你大概连该说什么都不知道。"
+    },
+    {
+      "en": "(00:48:59):\nSo I think it's apparent if people have that then, it's not like every project's like we need everyone to have this understanding. Probably, usually enough if one or two people have that understanding or have different understanding of different things. So I think again, I feel like it's a culture thing. I think the other thing is you just have to kind of believe in it.",
+      "zh": "(00:48:59):\n所以我觉得，一个人有没有这种理解是看得出来的。也不是每个项目都需要每个人都具备这种理解，通常有一两个人有，或者不同的人对不同方面有不同的理解，大概就够了。所以我还是觉得，这是个文化问题。另外一点是，你得真的相信它。"
+    },
+    {
+      "en": "(00:49:26):\nI think sometimes people use data a lot or too much because they're worrying or they're afraid that, will I make the wrong choice? And I'm using data to make the choice for me. But then you might still feel like this is not the right choice, but the data is telling me is the right choice and then turns out maybe it was the right choice or not. But it's more like, again, like a practice thing. I think the company and you need to be okay that sometimes we make mistakes and we made the wrong choice and then we just can fix it. But at least we made that choice and the data didn't make that choice for us.",
+      "zh": "(00:49:26):\n我觉得有时候人们大量用数据、或者用得过多，是因为他们担心、害怕：我会不会选错？于是我用数据来替我做选择。但你可能仍然觉得这不是对的选择，可数据告诉我这是对的选择，最后结果也许对也许不对。但这更像是一种需要练习的事。我觉得公司和你都得接受：有时候我们会犯错，会做出错误的选择，那我们改掉就好。但至少这个选择是我们做的，不是数据替我们做的。"
+    },
+    {
+      "en": "Lenny (00:50:03):\nWhat's interesting about-",
+      "zh": "Lenny (00:50:03):\n有意思的是——"
+    },
+    {
+      "en": "Karri Saarinen (00:50:00):\nThe data didn't make that choice for us.",
+      "zh": "Karri Saarinen (00:50:00):\n不是数据替我们做的选择。"
+    },
+    {
+      "en": "Lenny (00:50:03):\nWhat's interesting about this is if you've heard the episode on RAMP and how Ramp builds product with Geoff Charles, there's such different ways of building product. Ramp is all about velocity, shipping all the time, metrics, measuring everything. And your approach is almost the opposite. And I think what's interesting there, as a takeaway, is just there's many ways to do it. You just have to do it almost fully and you have to have really specific people. It feels like the people want to work in a certain way. And a lot of it I think also is the founder has to be natural to the way the founder operates and thinks about building and building a company.",
+      "zh": "Lenny (00:50:03):\n有意思的是，如果你听过和 Geoff Charles 聊 Ramp 如何做产品的那一期，就会发现做产品的方式差别可以非常大。Ramp 讲的是速度，不停地发布、看指标、什么都要量化。而你的做法几乎是反过来的。我觉得这里最值得带走的一点是：做成一件事的路径有很多条，但你得几乎彻底地走其中一条，而且得有非常特定的一群人。感觉上是这些人本身就想用某种方式工作。另外我觉得很大一部分在于，这种方式必须契合创始人本人的行事风格，以及他思考做产品、做公司的方式。"
+    },
+    {
+      "en": "Karri Saarinen (00:50:39):\nYeah, and for sure. And then if you look at successful companies and Amazon is very different than Apple in how they operate. And I think both of them are successful, but not in the same way.",
+      "zh": "Karri Saarinen (00:50:39):\n对，确实如此。你看那些成功的公司，亚马逊和苹果的运作方式就非常不一样。我觉得两家都成功了，但不是以同一种方式成功的。"
+    },
+    {
+      "en": "(00:50:50):\nSo I think it's, again, it's like... Yeah, it's a decision you make as a company or as a founder, what kind company you want to build. I do think there is some aspects of the domain that you're in. What does that domain and the problem space require from that company? And for us, I think it's... I think we are in the retention business. And the trust business that ideally we have a company starting use Linear very early on and then they stay with us forever. And I think the only way we can do that is we need to continuously deliver them good quality product and maintain that trust that we are... That we don't fail them more or somehow otherwise mistreat them.",
+      "zh": "(00:50:50):\n所以我觉得，这又回到……嗯，这是你作为一家公司、作为创始人要做的决定：你想做一家什么样的公司。我确实认为，你所处的领域也有影响——这个领域、这个问题空间，对这家公司提出了什么要求？对我们来说，我觉得……我觉得我们做的是留存的生意，也是信任的生意：理想情况下，一家公司很早就开始用 Linear，然后永远留在我们这里。而我认为要做到这一点，唯一的办法就是持续交付高质量的产品，守住那份信任——我们不会让他们失望，也不会以别的方式亏待他们。"
+    },
+    {
+      "en": "(00:51:36):\nAnd I think some businesses are much more transactional where it's like, yeah, we just need to make this e-commerce sale. And then once it's done, we don't care what happens.",
+      "zh": "(00:51:36):\n而有些生意要交易化得多，就是：我们只要把这单电商成交做成就行，成交之后发生什么，我们不关心。"
+    },
+    {
+      "en": "(00:51:47):\nSo our case, it's more like we really need to build this relationship over time. And then that's why I think some of the choices we make are also more about respecting the customer versus we're just wanting to drive the revenue of the company.",
+      "zh": "(00:51:47):\n我们的情况更像是，真的需要长期把这段关系经营起来。所以我觉得，我们做的一些选择，更多是出于对客户的尊重，而不是只想着把公司的营收拉上去。"
+    },
+    {
+      "en": "Lenny (00:52:02):\nAwesome. Such an important point.",
+      "zh": "Lenny (00:52:02):\n太棒了。这一点非常重要。"
+    },
+    {
+      "en": "(00:52:05):\nThis episode is brought to you by Pendo, the all-in-one platform for product-led companies building breakthrough digital experiences. With all the tools you need, all in one simple-to-use platform, Pendo makes it easy to answer critical questions about how users are engaging with your product and then turn those insights into action. With product analytics, low-code in-app guides, user feedback, and session replay, customizable roadmaps, and AI generated insights and campaigns, Pendo is the only solution you need to build, ship and optimize a successful product-led motion.",
+      "zh": "(00:52:05):\n本期节目由 Pendo 赞助。Pendo 是为产品驱动型公司打造的一体化平台，帮助你做出突破性的数字体验。你需要的所有工具都在一个简单易用的平台里，Pendo 让你轻松回答那些关键问题：用户到底是怎么使用你的产品的？然后再把这些洞察转化为行动。产品分析、低代码的应用内引导、用户反馈、会话回放、可定制的路线图，以及 AI 生成的洞察与营销活动——要构建、发布并优化一套成功的产品驱动增长机制，Pendo 是你唯一需要的解决方案。"
+    },
+    {
+      "en": "(00:52:38):\nBut don't take my word for it. Create your free Pendo account today and start building better experiences across every corner of your product.",
+      "zh": "(00:52:38):\n别只听我说。今天就去创建一个免费的 Pendo 账号，开始在你产品的每一个角落打造更好的体验。"
+    },
+    {
+      "en": "(00:52:45):\nPS, want to take your product led knowhow a step further? Check out Pendo's lineup of certification courses led by top PLG experts and designed to help you grow and advance in your career.",
+      "zh": "(00:52:45):\n另外，想让你的产品驱动增长（PLG）功力再上一层？看看 Pendo 的系列认证课程，由顶尖 PLG 专家主讲，专为帮助你在职业上成长和进阶而设计。"
+    },
+    {
+      "en": "(00:52:55):\nLearn more and experience the power of the Pendo platform today at pendo. io/lenny. That's pendo.io/lenny.",
+      "zh": "(00:52:55):\n今天就访问 pendo.io/lenny，了解更多，亲身体验 Pendo 平台的力量。网址是 pendo.io/lenny。"
+    },
+    {
+      "en": "(00:53:06):\nSomething you're really good at personally is focus. I find that just trying to get you on this podcast was a lot of like, \"Hey Karri. Hey, have you thought about this yet?\" And I know that a lot of VCs are just reaching out to you all the time, all these really fan CVCs that are just trying to talk to you and get close to you. And I just know you're really good at avoiding shiny objects and staying really focused and really heads down. And I've always wanted to just ask you, how do you do that? Do you have any tricks, systems, processes, approaches to staying focused other than just ignore the inbox mostly?",
+      "zh": "(00:53:06):\n你个人特别擅长的一件事是专注。我发现光是把你请上这档播客，就基本是一路\"嘿 Karri\"\"嘿，这事你考虑了吗？\"这样催过来的。而且我知道很多 VC 一直在找你，都是些特别大牌的 VC，就想跟你聊上、跟你走近一点。我就是知道你很擅长避开那些花里胡哨的诱惑，保持专注、埋头做事。我一直想问你：你是怎么做到的？除了基本上无视收件箱之外，你有没有什么诀窍、系统、流程或者方法，来保持专注？"
+    },
+    {
+      "en": "Karri Saarinen (00:53:39):\nYeah. I don't think there's any complicated processes. And so I think one of the things, I was in YC in 2012 and one of the main things they say there is what you should be focusing on when you build a startup is talk to customers, build the product, exercise. And if you find yourself doing something else, then those three things, it's probably the wrong thing to do.",
+      "zh": "Karri Saarinen (00:53:39):\n嗯，我觉得没有什么复杂的流程。有一件事是，我 2012 年参加了 YC，他们在那里反复强调的一点是：做创业公司，你应该专注的就是三件事——跟客户聊、做产品、锻炼身体。如果你发现自己在做这三件事之外的事情，那大概就是在做不该做的事。"
+    },
+    {
+      "en": "Lenny (00:54:02):\nAnd the third one you said exercise or...",
+      "zh": "Lenny (00:54:02):\n你说的第三件是锻炼身体，还是……"
+    },
+    {
+      "en": "Karri Saarinen (00:54:03):\nYeah, yeah. And the exercise is that it's important for you to be healthy or not just burn yourself out. So I think it was a balance [inaudible 00:54:17] to that.",
+      "zh": "Karri Saarinen (00:54:03):\n对，对。锻炼的意思是，保持健康很重要，别把自己烧干了。所以我觉得这是一种平衡 [听不清 00:54:17]。"
+    },
+    {
+      "en": "Lenny (00:54:17):\nLove it.",
+      "zh": "Lenny (00:54:17):\n喜欢这个说法。"
+    },
+    {
+      "en": "Karri Saarinen (00:54:19):\nSo I'm doing those three things.",
+      "zh": "Karri Saarinen (00:54:19):\n所以我就是在做这三件事。"
+    },
+    {
+      "en": "(00:54:23):\nI think the thinking there is, I think we often as a company also talk about this, and very early on. And I use this the same way and I think the company can use it the same way. I think there's always things that you're supposed to do or it sounds like a good idea to do. And it could be like, yeah, come to this podcast. And I actually think before it wasn't like...",
+      "zh": "(00:54:23):\n我觉得背后的思路是——我们公司也很早就经常聊这个。我自己用的是同一套逻辑，我觉得公司也可以用同一套逻辑。总会有一些事，是你\"应该\"做的，或者听起来是个不错的主意。比如，来参加这档播客。其实我以前并不觉得……"
+    },
+    {
+      "en": "(00:54:47):\nOr I always have this question, is this important to do now or is it important to maybe do later? So I think, for example, the question on this podcast is I didn't feel like it was important to do it earlier because we weren't at the stage or a scale or something that I think it'd be as interesting or something. So I think it was a better timing to do it later.",
+      "zh": "(00:54:47):\n或者说，我心里一直有个问题：这件事现在做重要，还是也许以后做更重要？比如上这档播客这件事，我之前不觉得早做有多重要，因为我们还没到那个阶段、那个规模，我觉得那时候聊也没那么有意思。所以我觉得晚一点做，时机更好。"
+    },
+    {
+      "en": "(00:55:09):\nSimilarly, when we built the product, initially we were just very focused on is this really important thing to do? There's always like, yeah, you could get SOC 2 security certificate. And we know that eventually we need to get it, but we don't need it today. So we just say no to that. And if customer asks for it, so we say we don't have it. And we'll have it one day but not now. And see, a lot of times people are like, \"Okay, that's fine.\"",
+      "zh": "(00:55:09):\n做产品的时候也一样，一开始我们就非常聚焦在一个问题上：这件事真的重要吗？总会有各种选项，比如你可以去拿 SOC 2 安全认证。我们知道最终肯定得拿，但今天不需要。所以我们就对它说不。如果客户问起，我们就说我们没有，将来会有，但现在没有。你会发现，很多时候人们的反应是：\"行，没问题。\""
+    },
+    {
+      "en": "(00:55:38):\nAnd then internally, we also talk about this, you knowing RPG games, you have the main quest lines and then you have the side quest lines. And we often talk about the companies avoid the side quests. There's always ideas people have and it's a good thing and it's like people have ideas, but then it might be like, \"Yeah, let's make this T-shirt, so let's make this thing.\" And then we're like, \"Well, does it help the customers? Does it help the product?\" This sounds like a side quest to me, and basically means we shouldn't do it. This doesn't progress the main quest line, which is building this product and making it awesome for these customers.",
+      "zh": "(00:55:38):\n内部我们也这么聊：你玩过 RPG 游戏就知道，有主线任务，也有支线任务。我们经常说，公司要避开支线任务。大家总会有各种想法，有想法是好事，但可能就变成了\"我们来做件 T 恤吧\"\"我们来搞这个东西吧\"。然后我们就会问：\"这对客户有帮助吗？对产品有帮助吗？在我看来这就是个支线任务\"，而这基本上意味着我们不该做。它推进不了主线任务——也就是把这个产品做出来，让它对这些客户来说足够出色。"
+    },
+    {
+      "en": "(00:56:17):\nSo it's similar to me. It's like I operate this way personally too, that I think about \"Is this important for the main quest line in building this company for me? Or is this something that I can ignore for now, or something that I can do later and it makes more sense then?\"",
+      "zh": "(00:56:17):\n对我来说是一样的，我个人也是这么运作的：我会想，\"这件事对我打造这家公司的主线任务重要吗？还是说它是我现在可以先忽略的，或者以后再做更合适的事？\""
+    },
+    {
+      "en": "Lenny (00:56:35):\nThat is such incredibly good advice. Basically ask yourself, \"How important is this to do now? And is this the main quest or is this a side quest?\" Amazing.",
+      "zh": "Lenny (00:56:35):\n这建议实在太好了。基本上就是问自己：\"这件事现在做有多重要？它是主线任务，还是支线任务？\"太棒了。"
+    },
+    {
+      "en": "(00:56:47):\nOkay, so let's talk about hiring. As with most areas, you're very, very, very deliberate about hiring. The bar is so insanely high at Linear, and you also hire very few people. So just a few questions along these lines, just one is when you're hiring people, what do you look for that you think maybe other people are not looking for enough? And where do you spend a lot of time?",
+      "zh": "(00:56:47):\n好，那我们聊聊招聘。跟大多数方面一样，你在招聘上也非常非常非常审慎。Linear 的门槛高得离谱，而且你们招的人也很少。围绕这个我有几个问题。第一个是：招人的时候，你会看重哪些别人可能不够看重的东西？你会在哪些地方花很多时间？"
+    },
+    {
+      "en": "Karri Saarinen (00:57:09):\nI think one of the things all of us founders saw in this high-growth company is that sometimes the high growth, especially on the employee side, is not that great. It can create a lot of chaos or just messiness. Or just generally in my past and working in companies, it's almost never... It was always easier to work with a smaller team, very high quality people than with a very large team of more average people. It's almost like it's always faster and better output when you have a much more smaller team.",
+      "zh": "Karri Saarinen (00:57:09):\n我觉得我们这些创始人都见过一点：在高速增长的公司里，有时候那种高增长——尤其是员工人数上的高增长——并不是什么好事。它会带来大量混乱，或者只是一团乱麻。或者说，从我过去在这些公司工作的经历来看，几乎从来没有例外：跟一个小而精、素质极高的团队共事，总是比跟一个很大但成员水平更平均的团队共事更容易。几乎总是这样，团队小得多，反而更快、产出更好。"
+    },
+    {
+      "en": "(00:57:43):\nThat was the thing with Linear too, is we just believe that you can actually build better with less people than you can with more people. So that's the basic belief we have. So then when it goes to hiring, we've been taking very slow steps on it that in almost the first year we didn't hire anyone. Then the second year we hired a couple people, and then the second year we hired a few more. We never more than doubled in a year. And that's been our guideline that we shouldn't more than double. And this might be something we change in the future that we actually might do less than that.",
+      "zh": "(00:57:43):\nLinear 也是这样，我们就是相信：用更少的人，其实能比用更多的人做出更好的东西。这是我们最基本的信念。所以在招聘上，我们一直走得很慢：差不多第一年我们没招任何人，第二年招了几个人，再一年又多招了几个。我们从来没有在一年里把人数翻倍以上。这一直是我们的准则：不应该超过翻倍。未来这一点可能会变，我们实际上可能会比这更保守。"
+    },
+    {
+      "en": "(00:58:20):\nBut when we look into hiring, it is a couple things. One is also that it obviously depends on the role, but basically I would say with every role, we often talk about there needs to be some taste or some this kind of understanding of how things are done or what's the... People have more a broader perspective than whatever their role is.",
+      "zh": "(00:58:20):\n但说到招聘，我们会看几件事。一是这显然取决于具体岗位，但基本上我会说，每个岗位我们都会谈到：这个人得有某种品味，或者说对事情该怎么做有一种理解……他们的视野要比自己那个岗位更宽一些。"
+    },
+    {
+      "en": "(00:58:46):\nSo we talked about the engineering before that they do need to do some of this BM type of stuff. And so what we look for in them is that if they have some of this skill set or product thinking, or they can articulate why some choices are better than some others, or in their past did they disagree with some of the company's choices or the team's choices, or... So we want to have this... Obviously they need to be good developers, but also do they have this a product sensibility, or do they have a judgment around that?",
+      "zh": "(00:58:46):\n前面聊到工程师时说过，他们也得做一些 BM（业务/产品）层面的事。所以我们看的是：他们有没有这类技能或产品思维，能不能讲清楚为什么某些选择比另一些更好；或者在过去，他们有没有反对过公司或团队的某些决定，等等。我们想要的是这种……当然，他们首先得是优秀的开发者，但同时，他们有没有这种产品敏感度？在这方面有没有判断力？"
+    },
+    {
+      "en": "(00:59:22):\nAnd this goes similar to, for example, a marketing hire is... We think about, yeah, we do need the marketing skill sets, but then we also want to see that this person also maybe is a good storyteller or they have this appreciation for writing or stories or they have a taste of what's interesting and what's not.",
+      "zh": "(00:59:22):\n这一点在其他岗位上也类似。比如招市场营销的人，我们会想：是的，营销的技能是必须的，但我们也希望看到这个人也许是个好的讲故事的人，或者他对写作、对故事有鉴赏力，或者他能分辨什么有意思、什么没意思。"
+    },
+    {
+      "en": "(00:59:46):\nSo I think, or when we hire operations person, we also like to see that they maybe have understanding on HR and maybe it's not their role, but they understand it. And what happens is when you have these people that are a little bit more than their title, it's like the company is, I think, much more easier to manage because it's like people can pick up things more easily or they can work together more easily because everyone has more like a shared areas or you rarely get to the point people say it's not my job. It's more like people understand, okay, yeah, I'm kind of in operations, but today I need to help on this HR thing, which is okay. And so that's what we look for people is they are more than their... They can take more scope than their skill set would assume, or what normally is expected from them.",
+      "zh": "(00:59:46):\n所以我觉得，或者说，当我们招运营的人时，也希望看到他们对 HR 有所了解——哪怕那不是他们的职责，但他们懂。当你招到的这些人比他们的头衔多做一点时，公司管理起来就容易得多，因为大家能更容易地接手事情，也更容易协作，因为彼此有更多重叠的领域，你很少会碰到有人说\"这不是我的活儿\"。更多的时候是，大家明白：好吧，我是做运营的，但今天我得帮一下这件 HR 的事，这没问题。这就是我们对人的要求：他们要超出自己的……他们能承担的范围，要比其技能组合通常对应的、或者别人通常期待他们做的更大。"
+    },
+    {
+      "en": "Lenny (01:00:45):\nSo essentially you're looking for these Venn diagram overlappings across different functions and teammates.",
+      "zh": "Lenny (01:00:45):\n所以本质上，你是在找不同职能、不同队友之间那种维恩图式的重叠部分。"
+    },
+    {
+      "en": "Karri Saarinen (01:00:51):\nYeah. I think the other thing is, like I said before, is we want to build much... I think a company that has less employees, which means that it's... Like I said before, we don't want that many specialized roles or too specific areas of ownership or something. We just think that we could build this... We could have less people and those people can take on more scope and they can own more scope.",
+      "zh": "Karri Saarinen (01:00:51):\n对。另一件事，就像我前面说的，我们想做一个员工更少的公司。这意味着——还是前面那句话——我们不想要太多高度专门化的岗位，或者划分得过细的职责范围。我们就是觉得，我们可以用更少的人，而这些人能承担更大的范围，也能真正拥有更大的范围。"
+    },
+    {
+      "en": "(01:01:19):\nI think traditionally, I feel like in companies, how do you get more scope is that you advance in the levels of the company because there's a lot of different teams and different levels. And then to get any kind of scope, you need to rise into this higher levels. And what we try to do is you don't actually have to have that many levels, but people can just already, when they start, they can start owning more areas.",
+      "zh": "(01:01:19):\n我觉得传统上，在公司里你要怎么获得更大的职责范围？就是往公司的层级上爬，因为有很多不同的团队、不同的级别。你想拿到任何一点更大的范围，就得升到更高的层级。而我们想做的是：其实不需要那么多层级，人一开始进来，就可以开始负责更多的领域。"
+    },
+    {
+      "en": "(01:01:45):\nAnd I think that can be much more also interesting, not to everyone, but I think interesting to many people. And it's kind of like how I also always felt about us being a designer is I didn't feel like my job is purely just looking at the designs. I also thought I actually need to be helping this business or helping this other area as well. So I think it's just also natural to me.",
+      "zh": "(01:01:45):\n我觉得这样也有意思得多——不是对所有人都如此，但我认为对很多人是有吸引力的。这也跟我一直以来对自己作为设计师的看法一致：我不觉得我的工作纯粹只是看设计稿，我也认为自己需要去帮这门生意，或者帮别的领域一把。所以这对我来说是很自然的事。"
+    },
+    {
+      "en": "Lenny (01:02:10):\nAwesome. So one thing you didn't mention is you have a really unique way of interviewing, which is a paid work trial. Can you just talk about what that is? And also just while you're in that area, you talked about testing for product sensibility, so whatever you can share how you actually do that would be awesome.",
+      "zh": "Lenny (01:02:10):\n太棒了。有件事你还没提到：你们有一种非常独特的面试方式，就是付费的工作试用。能讲讲那是什么吗？另外既然聊到这儿了，你前面说要考察产品敏感度，你能分享的部分，讲讲你们具体怎么做就太好了。"
+    },
+    {
+      "en": "Karri Saarinen (01:02:27):\nYeah. So we do with all of the employees, we've done a paid work trial and depends on the role, what it looks like, how long it is and depends on also sometimes on the person. But basically we do fairly standard interview loops where we test... We have some hiring manager interviews and then skill interviews or tests. And then the last step of the process is the work trial.",
+      "zh": "Karri Saarinen (01:02:27):\n好。所有员工我们都做过付费工作试用，具体形式、时长取决于岗位，有时也取决于人。但基本上，我们走的是相当标准的面试流程：先有招聘经理的面试，然后是技能面试或测试，流程的最后一步就是工作试用。"
+    },
+    {
+      "en": "(01:02:53):\nAnd basically, they basically come as a mini contractor to the company, and we give them a very usually fairly vague problem statements. If you're an engineer, it's like, hey, there's this feature that needs to be built. How would you build it? Then go build it. And so basically they need to first understand the problem. Then they need to scope it down to something that they can do in the timeframe that they have. And then they actually go... They get the access to a code base. They can actually go and go and build a version of it. And then at the end they can present the work they did.",
+      "zh": "(01:02:53):\n基本上，他们相当于以一个小合同工的身份加入公司，我们给的问题描述通常相当模糊。如果你是工程师，就是：\"嘿，有这么个功能需要做出来，你会怎么做？那就去做吧。\"所以他们首先得理解问题，然后把范围收窄到在规定时间内能做完的程度。接着他们真的会拿到代码库的访问权限，可以动手做出一个版本来。最后，他们可以展示自己完成的成果。"
+    },
+    {
+      "en": "(01:03:29):\nAnd why we do this is that we just seeing that it's a very good way to see for both of us, both for the company and the candidates to see how we work together. And I think for the candidate, what they can see is, what kind of company are you joining, what is it like to work here, and what is [inaudible 01:03:53] ownership or how do I approach this?",
+      "zh": "(01:03:29):\n我们之所以这么做，是因为发现这对双方——公司和候选人——都是很好的方式，能看到彼此是怎么合作的。对候选人来说，他们能看到：我要加入的是一家什么样的公司，在这儿工作是什么感觉，以及 [听不清 01:03:53] 职责归属，或者我该怎么切入这件事？"
+    },
+    {
+      "en": "(01:03:55):\nI think a lot of engineers also like that they see the code base and they're like, oh wow, this is really clean and it's not some kind of spaghetti code type of thing situation. So I think it helps the candidates as well understand what are they signing off for, which I think can be very risky sometimes. Especially with startups, it's really hard to tell how the startup is operating just from the interviews. And in large companies, I think things are more standardized. So I think they're more similar and it's easier to make that choice. But with startups, it can be very different how companies operate.",
+      "zh": "(01:03:55):\n我觉得很多工程师也很喜欢能看到代码库，他们会想：\"哇，真干净，不是那种意大利面式的乱码。\"所以我认为这也帮助候选人搞清楚自己到底签的是什么，而这有时候风险很大。尤其是创业公司，光靠面试很难判断它到底是怎么运转的。大公司我觉得更标准化，彼此更像，做选择也更容易。但创业公司之间，运作方式可能差别非常大。"
+    },
+    {
+      "en": "Lenny (01:04:32):\nYeah. That is so unique and I rarely hear of a company being able to hire that way. I imagine one of the reasons you can get away with that where people don't have a full-time job for a while, while we're doing a paid trial is because Linear is such an enticing place to work. I imagine for a lot of companies they can't really do that. But I guess any thoughts on just maybe more companies can actually pull this off?",
+      "zh": "Lenny (01:04:32):\n是啊，这太独特了，我很少听说有公司能这么招人。我猜你们能这么做——让人在一段时间里没有全职工作的情况下参加付费试用——原因之一是 Linear 是个太有吸引力的工作场所。我想很多公司做不到这一点。不过你有没有想过，也许更多公司其实是能做到的？"
+    },
+    {
+      "en": "Karri Saarinen (01:04:51):\nYeah, I think it's always like if you don't ask, you don't know. I think in our case that's just been the standard and we try to work with the candidate. Let's figure out maybe we do it on the weekend or maybe we do it some other vacation holiday or something. So there can be ways we can schedule it so that it causes as little kind of problems to the candidate as possible.",
+      "zh": "Karri Saarinen (01:04:51):\n嗯，我觉得永远是那句话：你不问，就不知道。在我们这儿这就是标准做法，而且我们会尽量配合候选人。我们一起想办法，也许安排在周末，也许安排在某个假期之类的。总能找到一种排期方式，让候选人尽量少受影响。"
+    },
+    {
+      "en": "(01:05:16):\nAnd I think we only had only a few people probably have ever declined it. It's not like I think everyone else has been, at least after the fact, they've been happy that they did it because they felt like they had a much better sense of the company they're joining. And then also during that workshop, they can actually join our meetings, they get access to our Slack and Notion, and they also have one-on-one chats with some of the other people on the team.",
+      "zh": "(01:05:16):\n而且我想，大概只有极少数人拒绝过。其他所有人，至少事后都觉得庆幸自己做了这个试用，因为他们对要加入的公司有了清晰得多的认识。而且在试用期间，他们真的可以参加我们的会议，拿到 Slack 和 Notion 的访问权限，还会跟团队里的其他人做一对一交流。"
+    },
+    {
+      "en": "(01:05:43):\nSo they already get to know people. So it's a good way for them to evaluate us as well. And then for us, it's obviously we can see... What is important for us to see is how does this person operate in this kind of environment and how do they approach problems? How do they think and are they able to make progress in a very short timeframe, which I always think it's very important for startups. In large companies, you have maybe all the time in the world to do stuff. But I think any kind of startup, even with us when we take our time doing things sometimes, it's still important. We can do things quickly if we have to.",
+      "zh": "(01:05:43):\n所以他们提前就认识了这些人。这对他们评估我们也是个好办法。而对我们来说，显然我们能看到……对我们重要的是：这个人在这样的环境里是怎么做事的？他怎么切入问题？怎么思考？能不能在很短的时间内推进出进展？我一直觉得这对创业公司非常重要。在大公司，你也许有大把时间去做事。但我觉得任何创业公司——包括我们自己，虽然有时候我们会慢慢来——这一点仍然重要：必要时我们能很快把事情做出来。"
+    },
+    {
+      "en": "Lenny (01:06:21):\nSuper cool. Just to close the thread on product sensibility, is there anything you could share of just how you actually help understand someone's strength and ability there?",
+      "zh": "Lenny (01:06:21):\n太酷了。回到产品敏感度这条线收个尾：关于你们具体怎么判断一个人在这方面的实力和能力，有什么可以分享的吗？"
+    },
+    {
+      "en": "Karri Saarinen (01:06:30):\nYeah. I wouldn't say we have some kind of very scientific or some special way figure it out for this. So I think a lot of it, it's like a discussion of... And I often think ask people that... Ask about their projects and I try to go deeper. It's like why was this decision made? Why do you think the decision was made? And I might ask, \"Do you think it was the right decision or did you agree on it?\" Or ask about what you think you would have done differently or something.",
+      "zh": "Karri Saarinen (01:06:30):\n有。我不会说我们有什么很科学的方法或者特别的套路来判断这个。所以我觉得很大一部分就是聊……我常常会问他们做过的项目，然后往深里挖。比如：这个决定为什么这么做？你觉得当时为什么会这么决定？我可能会问：\"你觉得这是对的决定吗？你当时同意吗？\"或者问，如果换作你，会有什么不一样的做法，之类的。"
+    },
+    {
+      "en": "(01:07:04):\nSo I think it's more like I'm trying to... In this area and what their answers is. And people's answers can be very different levels. Some people might be, \"Yeah, I didn't like it. Which yeah, it's not opinion, but it's not based on anything. It's just like you didn't like it. You should be able to expand on it saying well, I don't like it because in this case it would not work well for this kind of users or in this kind of context or for this kind of purposes.",
+      "zh": "(01:07:04):\n所以我觉得，我更像是在试着……在这个领域里探究他们的答案是什么。而人们的回答水平差别很大。有的人可能就是：\"嗯，我不喜欢。\"这算不上观点，因为它没有任何依据，只是你不喜欢而已。你应该能把它展开说清楚：我不喜欢，是因为在这种情况下，它对这类用户、这种场景或这种用途来说效果不好。"
+    },
+    {
+      "en": "(01:07:33):\nSo they have more of this reasoning or some kind of rational why they think this way and they can articulate that. So I think that's what we often testing for is can they do this and how well they can do it. Then there can be very wide ranges of how people do it. And when you see someone who really thinks about this stuff, it's very clear to see that they can just talk about it forever and they can go deeper and deeper. And then some people that maybe haven't had the experience or don't think this way, they're like, yeah, I don't really know. I just built it and then seemed fine.",
+      "zh": "(01:07:33):\n所以他们得有更多的推理，或者某种说得通的道理来解释自己为什么这么想，而且能把这些讲明白。我觉得这就是我们常常在考察的：他们能不能做到这一点，做得有多好。而人们的表现差异可以非常大。当你遇到一个真正思考过这些问题的人，一眼就能看出来——他能一直聊下去，而且越挖越深。而有些人可能没这方面的经验，或者不习惯这样思考，他们就是：\"嗯，我也说不清。我就那么做出来了，看着还行。\""
+    },
+    {
+      "en": "Lenny (01:08:18):\nLet's transition to the third area I wanted to spend some time on, which is growth. And basically I'd love to just understand how Linear grows and what you figured out around growth, especially in B2B SaaS.",
+      "zh": "Lenny (01:08:18):\n我们转到我想聊的第三个话题吧，就是增长。我 basically 很想搞清楚 Linear 是怎么增长的，以及你在增长上摸索出了什么，尤其是在 B2B SaaS 这个领域。"
+    },
+    {
+      "en": "(01:08:29):\nSo our first question here is just how long did it take from starting to work on Linear to launching, say, V1, something that a number of people can use?",
+      "zh": "(01:08:29):\n那第一个问题就是：从开始做 Linear 到发布 V1，也就是一个能让一批人真正用起来的版本，花了多长时间？"
+    },
+    {
+      "en": "Karri Saarinen (01:08:38):\nSo we started officially in 2019. Some, I think, months before that we were already exploring and prototyping the product. So I think we prototyped different kinds of designs a little bit.",
+      "zh": "Karri Saarinen (01:08:38):\n我们是 2019 年正式开始的。在那之前大概几个月，我们其实已经在探索产品、做原型了。我记得我们试过几种不同的设计方案。"
+    },
+    {
+      "en": "(01:08:52):\nAnd then we also, one of the things we really wanted to solve is we wanted to make the application really fast. And the way we figured out we do that is we have more of this local-based data structure where all the data lives in the client, and then it gets synced on the backends with this delta [inaudible 01:09:13].",
+      "zh": "(01:08:52):\n另外，我们特别想解决的一件事是让应用真的很快。我们想到的办法是采用一种更偏本地的数据结构：所有数据都存在客户端，然后通过增量（delta）的方式与后端同步 [听不清 01:09:13]。"
+    },
+    {
+      "en": "(01:09:13):\nAnd back then, we were just exploring different off-the-shelf solutions and systems, but there was nothing really there, so we ended up building our own. And so we spent some time prototyping that. And then once we officially, I think, started working on the company in April 2019, and then we announced the company roughly mid-April, and we had this little website up with the wait list. And then I think by May we could use it ourselves. And then we started inviting some friends to try it out.",
+      "zh": "(01:09:13):\n当时我们也调研过各种现成的方案和系统，但确实没有合适的，所以最后只能自己做。我们花了一些时间做这部分的原型。然后我记得是 2019 年 4 月正式开始做这家公司，大概在 4 月中旬对外宣布，同时上线了一个小网站，挂了个等候名单。到 5 月我们自己就能用了，接着开始邀请一些朋友来试用。"
+    },
+    {
+      "en": "(01:09:49):\nBut then I think in June, I think we started more inviting people from the wait list. And around June, July, I think we had about, I don't know, 100, 200 users on it and maybe about 10 companies or something. And then we were in this private beta stage for almost a year. And the way we did it was just like we had this wait list of people on the wait list. There was few survey questions, like what kind of tools you use today and then why do you want to use Linear and what's the company size?",
+      "zh": "(01:09:49):\n到了 6 月，我们开始更多地从等候名单里邀请人。大概 6、7 月的时候，上面差不多有——我也说不准——一两百个用户，大概十家公司左右。然后我们就在这个私有 beta 阶段待了将近一年。做法很简单：我们有一个等候名单，名单上有几个问卷问题，比如你现在用什么工具、为什么想用 Linear、公司规模多大。"
+    },
+    {
+      "en": "(01:10:23):\nAnd we invited people based on... We invited more smaller companies using the tools we currently supported. And then also I was trying to see who is more interested versus just, I don't know, I just want to try it out type of people. And then a year later, in June, we launched it publicly. And back then maybe we already had, I don't know, several hundred of companies using it. And then we also launched the pricing and I think almost all of them... Maybe one company didn't subscribe, but everyone else subscribed to that paid plan.",
+      "zh": "(01:10:23):\n我们邀请人的依据是……优先邀请那些规模较小、并且正在用我们当时已支持的工具的公司。同时我也会看谁是真的感兴趣，而不是那种\"我就是想试试看\"的人。一年后，也就是 6 月，我们公开发布了。那时候可能已经有几百家公司在用了。我们同时也上线了定价，我记得几乎所有人……可能只有一家没订阅，其他人都订阅了付费方案。"
+    },
+    {
+      "en": "Lenny (01:11:01):\nOkay. There's a number of really interesting things here. So one is you're in private beta for a year and then a year later, you launched. How long was that period between starting to incubate and starting to build to that private beta milestone?",
+      "zh": "Lenny (01:11:01):\n好，这里面有好几个特别有意思的点。一个是你们在私有 beta 待了一年，一年后才正式发布。那从开始孵化、开始动手做，到达到私有 beta 这个节点，中间隔了多久？"
+    },
+    {
+      "en": "Karri Saarinen (01:11:16):\nYeah, I think it's just a few months. I think just-",
+      "zh": "Karri Saarinen (01:11:16):\n嗯，我觉得就几个月吧。我觉得就——"
+    },
+    {
+      "en": "Lenny (01:11:19):\nJust a few months of building the V1?",
+      "zh": "Lenny (01:11:19):\n就几个月就把 V1 做出来了？"
+    },
+    {
+      "en": "Karri Saarinen (01:11:21):\nYeah.",
+      "zh": "Karri Saarinen (01:11:21):\n对。"
+    },
+    {
+      "en": "Lenny (01:11:22):\nWow, okay. I thought it was a lot longer. That is so interesting. Okay. What a team you've got over there.",
+      "zh": "Lenny (01:11:22):\n哇，好吧。我以为要长得多。太有意思了。行，你们这团队真厉害。"
+    },
+    {
+      "en": "(01:11:27):\nOkay. And then this survey piece is really interesting. I've heard a little bit about this story. So essentially you launched it on Twitter. You had kind of a following. Your founders had a bit of a following, so I think that helped build up the initial wait list.",
+      "zh": "(01:11:27):\n好，然后问卷这块也很有意思。这个故事我听说过一点。基本上你们是在 Twitter 上发布的。你们本来就有一些关注者，几位创始人也有一定粉丝基础，我觉得这对积累最初的等候名单有帮助。"
+    },
+    {
+      "en": "(01:11:39):\nBut what you did there wasn't just like, hey, go sign up for a wait list and you just add email addresses. It's a survey asking them what tools they use, whether it's GitHub or something else, and then also the size of the company and their interest. And that helped you basically prioritize who to go after and who to onboard. Is that right?",
+      "zh": "(01:11:39):\n但你们做的不只是\"来登记一下等候名单\"、收一堆邮箱地址那么简单。那是一份问卷，问他们用什么工具，是 GitHub 还是别的，还问公司规模和兴趣程度。这帮你们基本上排出了该先找谁、先让谁上手的优先级。是这样吗？"
+    },
+    {
+      "en": "Karri Saarinen (01:11:56):\nYeah. And the reason we did it, because we know that we didn't support everything and what I said before and the focus is we want to also be focused on let's just build a version that can work for some people or some companies. We don't have to try to address everyone in the world in the first months of the business. And even before, after that. So it was very selective process. And I think we were fortunate that we were able to get people sign up on a wait list and I think after a month or so we had maybe 4,000 people on the wait list.",
+      "zh": "Karri Saarinen (01:11:56):\n对。我们这么做的原因是，我们知道自己不可能什么都支持——就像我前面说的，重点是聚焦：先做一个能让一部分人、一部分公司用得起来的版本就好。没必要在创业的头几个月就去满足全世界所有人，之后也一样。所以这是个筛选性很强的过程。我觉得我们挺幸运，能让人愿意来登记等候名单，大概一个月后名单上就有差不多 4,000 人了。"
+    },
+    {
+      "en": "(01:12:34):\nAnd then we had this internal... I think initially it was just a very manual process, but eventually we built this invite tool that we could just send invites. But in the beginning, I would go read the actual surveys in a spreadsheet, then I copied the email, and then I emailed them the invite link from my personal email. And then I would just email them after a few days or a week and it's like, \"Hey, what do you think?\"",
+      "zh": "(01:12:34):\n然后我们内部有个……一开始完全是手工流程，后来才做了个邀请工具，可以直接发邀请。但最开始，我是在表格里一条条读真实的问卷回答，然后把邮箱复制出来，用我自己的私人邮箱把邀请链接发给他们。过几天或一周，我再发邮件问一句：\"嘿，你觉得怎么样？\""
+    },
+    {
+      "en": "(01:13:01):\nAnd the reason we... And so we would invite only like... In the beginning, we maybe invited like 10 people a week. And eventually we increased those amounts. But the reason we did it that way was that we thought that if you just invite everyone at once or a lot of people at once, all of those people are going to probably hit the same problems in this kind of software that is very early stage. So I don't know. They hit the same bug or the same problem in the software. So then they will all send us feedback like, hey, there's this problem. And then we felt like it was a wasted effort.",
+      "zh": "(01:13:01):\n我们之所以……所以我们每次只邀请很少的人。刚开始一周可能就邀请十个人，后来才慢慢加量。这么做的原因是，我们觉得如果一次性把所有人、或者一大批人都放进来，在这种非常早期的软件里，这些人很可能都会撞上同样的问题。比如都碰到同一个 bug、同一个毛病，然后所有人都给我们发反馈说\"嘿，这儿有个问题\"。我们觉得那是白费功夫。"
+    },
+    {
+      "en": "(01:13:36):\nSo we would just do these cohorts. Let's invite these people and then they say, hey, this is a problem. This doesn't work, or something. Then we go fix that. Then after we fix that, we invite the next cohort of people. Then they say, well, there's this thing that is needed or this doesn't work, then we fix that.",
+      "zh": "(01:13:36):\n所以我们就分批来。先邀请这批人，他们说\"嘿，这里有问题\"\"这个用不了\"之类的，我们就去修。修完之后，再邀请下一批人。他们又说\"缺了这个功能\"或者\"这个不行\"，我们再修。"
+    },
+    {
+      "en": "(01:13:54):\nSo for that year, we did these cohorts and then always get the feedback from the cohort saying this is wrong or this doesn't work, and then we'll fix that. So eventually, I think it was much more... I think an effective way of doing the initial development than just inviting or letting everyone to use the product right at the beginning.",
+      "zh": "(01:13:54):\n那一年我们就是这么一批批地做，每批都拿到反馈说哪里不对、哪里用不了，然后去修。所以最后我觉得，这比一开始就邀请所有人、让所有人都来用产品，是一种有效得多的早期开发方式。"
+    },
+    {
+      "en": "Lenny (01:14:16):\nThere's so many interesting lessons from this. I wanted to ask how you got your first 10 customers. And what I'm hearing essentially was from this wait list, you launched it on Twitter, people signed up, you picked people to let onboard, you worked with them over the course of a year to make it what they needed, and then eventually you started charging.",
+      "zh": "Lenny (01:14:16):\n这里面有太多值得学的东西了。我本来想问你们是怎么拿到前 10 个客户的。而我听到的基本上就是：靠这个等候名单——你们在 Twitter 上发布，大家来登记，你们挑人放进来，用一年时间和他们一起打磨，把产品做成他们需要的样子，最后才开始收费。"
+    },
+    {
+      "en": "Karri Saarinen (01:14:33):\nYeah. I think the first 10 companies using it, I think maybe a little over half. Maybe there was three friends that have startups and they used it. And then I think the majority of them were just from this wait list. But they didn't pay us anything. We didn't have pricing in the beginning or during the private beta. At some point we started building the payments function, so we just added a page in the settings that you can optionally pay.",
+      "zh": "Karri Saarinen (01:14:33):\n对。最早用它的那 10 家公司，我觉得可能一半多一点……其中有三个是有创业公司的朋友，他们在用。剩下大部分应该就是来自等候名单。但他们没付我们钱。一开始、包括整个私有 beta 期间，我们都没有定价。后来某个时间点我们开始做支付功能，就在设置里加了一个页面，你可以自愿付费。"
+    },
+    {
+      "en": "Karri Saarinen (01:15:00):\nThe page in the settings that you can optionally pay and then we just give you a slider that's, how much do you want to pay per seat? Then we just see if... I know some people paid $28 per seat and some people pay $1, but it doesn't matter, we just wanted to test the functionality and see what people think. After a year, when we launched, we already had... In the, I don't know, first week of launching, we had probably some hundreds of customers.",
+      "zh": "Karri Saarinen (01:15:00):\n设置里那个可以自愿付费的页面，我们就给你一个滑块：你想按每个席位付多少钱？然后我们就看看……我知道有人付了每席位 28 美元，也有人只付 1 美元，但这不重要，我们只是想测一下功能能不能跑通，看看大家怎么想。一年后正式发布时，我们已经有……我记得发布的第一周，大概就有了几百家客户。"
+    },
+    {
+      "en": "Lenny (01:15:34):\nI have never heard of the approach to pricing as just an actual sliding scale where people can slide the scale themselves on how much they want to pay. Did that help you figure out what to charge, or is it mostly just an experiment?",
+      "zh": "Lenny (01:15:34):\n我从来没听说过这种定价方式——直接给一个滑动条，让用户自己拖动决定愿意付多少钱。这帮你们搞清楚该收多少钱了吗？还是说它主要就是个实验？"
+    },
+    {
+      "en": "Karri Saarinen (01:15:46):\nI don't think it gave enough data to decide, but I think it was good to see that there was some people that went... I think that 20 was probably the maximum that people could pay, so I think there was some people that went to it and they felt like, \"Actually, yeah, I really love the products. I'm happy to pay $20.\" I think at least it gave us some confidence that, if we charge for this and it's something under $20, there's going to be market for it.",
+      "zh": "Karri Saarinen (01:15:46):\n我觉得数据量还不够做决策，但能看到确实有人这么做，挺好的。我记得 20 美元大概是上限，所以有些人拖到了顶，他们的感觉是：\"说真的，我很喜欢这个产品，我愿意付 20 美元。\"至少这给了我们一点信心：只要我们收费，而且价格在 20 美元以下，就一定有市场。"
+    },
+    {
+      "en": "Lenny (01:16:16):\nI want to hear about the story of how you've started to feel product market fit, whatever that means to you. When did you start to feel like, \"Wow, this is actually going to work and maybe this is going to be a real business\"?",
+      "zh": "Lenny (01:16:16):\n我想听听你们是怎么开始感受到 product market fit（产品市场契合）的——不管这个词对你意味着什么。你是什么时候开始觉得：\"哇，这事儿真能成，说不定能做成一门真正的生意\"？"
+    },
+    {
+      "en": "Karri Saarinen (01:16:31):\nYeah, I think we've always been, I don't know, some paranoid or... I guess maybe a paranoid is a good way about the product market fit. I think it's paranoid in a way, we are always wondering, \"Do we really have it?\" And, \"With who do we have it?\" I think it's true in our business, that... I think we started feeling it very early on, and when people first started using it and we could see, \"Now the whole company is using it and they seem happier using it and the feedback is good and they might have some additional asks for us,\" but we started feeling like there was definitely a product market fit with certain customer and these were more smaller, early-stage companies maybe where the founder is still running the product and they care about the speed of the shipping or they have certain values in a way, so it was a good fit with them.",
+      "zh": "Karri Saarinen (01:16:31):\n嗯，我觉得我们一直有点……偏执吧，或者说对产品市场契合这件事保持警惕。说是偏执可能挺贴切的，我们总在问自己：\"我们真的有吗？\"\"是在哪群人身上有的？\"就我们的业务而言，确实是这样……我觉得我们很早就开始有这种感觉了。当人们刚开始用的时候，我们能看到：\"现在整个公司都在用，他们用起来更开心，反馈也不错，可能还会给我们提一些额外需求。\"于是我们开始感觉到，在某类客户身上肯定是有产品市场契合的——这些通常是规模更小、更早期的公司，创始人还在亲自管产品，他们在意交付速度，或者说他们有某种特定的价值观，所以跟我们很合拍。"
+    },
+    {
+      "en": "(01:17:27):\nThen I think we always know that we want to address the whole market and also just these early-stage customers, but we knew that if a Fortune 500 company came to us then, or even today, we might not be... I don't think we can provide them the solution today that works for them, so I don't think the fit is there. For us, the way we think about is, \"Do we have the fit in the specific segments?\" And how strong that fit is. In the company's journey, the first year, we just focused on, \"Can we get the fit...\" In the first two years, we focused on, \"Can we get the fit in the early stage startup segment?\" Basically, the goal was, \"We want to be the default for startups, the default tool that the startups pick, and I think we were able to accomplish that, but we just purely focused on that segment and getting the product market fit there.",
+      "zh": "(01:17:27):\n当然，我们一直知道自己想覆盖整个市场，而不只是这些早期客户。但我们清楚，如果一家财富 500 强公司当时找上门来——甚至放到今天——我们可能也……我不认为我们今天能给他们提供真正适用的方案，所以那个契合还不存在。我们的思考方式是：\"我们在特定细分市场里有契合吗？\"以及这个契合有多强。公司发展的第一年，我们就专注于\"能不能拿到契合\"……头两年，我们聚焦在\"能不能在早期创业公司这个细分市场里拿到契合\"。基本上目标就是：\"我们要成为创业公司的默认选择，成为创业公司会挑的那款默认工具。\"我觉得我们做到了，因为我们就是纯粹聚焦在这个细分市场上，在那里拿到产品市场契合。"
+    },
+    {
+      "en": "(01:18:28):\nAt the same time, we started getting some larger companies and we saw, \"Yeah, it's not really great for you right now, but let's work on it, making it better,\" so I think the last two years we've been focusing on that. It's like, \"How do we make the software work better? How do we get the product market fit stronger in this larger company segments that are hundreds of people or 1000 people?\"",
+      "zh": "(01:18:28):\n与此同时，也开始有一些更大的公司找过来，我们会说：\"是的，现在对你们来说还不够好，但我们一起来改进它。\"所以我觉得过去两年我们一直在做这件事：怎么让软件更好用？怎么在几百人、上千人这种更大规模的公司细分市场里，把产品市场契合做得更强？"
+    },
+    {
+      "en": "Lenny (01:18:53):\nI think this is such a good way and smart way of thinking about product market fit. A lot of people see product market fit as this binary, \"I have it or I don't,\" and, \"When am I going to really feel product market fit?\" What you're describing is what I often hear, it's more of this spectrum of more and more confidence that there's product market fit and, even more specifically, it's product market fit with segments of the market. It's this map of the world and you're just slowly acquiring territory in the market with specific elements and then, over time, it grows and grows.",
+      "zh": "Lenny (01:18:53):\n我觉得这是理解产品市场契合的一个特别好、特别聪明的方式。很多人把它看成非黑即白的事——\"我要么有，要么没有\"，然后纠结\"我到底什么时候才能真正感受到产品市场契合？\"你描述的，也正是我经常听到的：它更像一条光谱，信心一点点累积；更具体地说，是在市场的某些细分领域里的产品市场契合。就像一张世界地图，你带着特定的要素，一点点在市场上攻城略地，随着时间推移，版图越来越大。"
+    },
+    {
+      "en": "Karri Saarinen (01:19:23):\nYeah, I think a spectrum is a good way to think about it, too. I feel like there's this blog post written in the past where you know when you have product market fit and I think it probably... It's like that for some, I don't know, social consumer apps. If it's taking off or not, then you don't really have a lot of different segments, or you don't really think about it, you have millions of users and then you see it's taking off, so you have a product market fit. I think in more like a B2B world. I think there's always... You can have different sizes of customers, you can have different domains the customers are in, or there's different categories where you might be doing really well in one category and then not that well another.",
+      "zh": "Karri Saarinen (01:19:23):\n对，用光谱来理解也挺好。我记得以前有篇博客文章说，你有了产品市场契合你自己就知道。我觉得那种情况大概适用于……某些社交类的消费级应用吧。起飞没起飞一目了然，你也不太需要区分什么细分市场，也不会去想这个——你有几百万用户，看到它在起飞，那就是有产品市场契合了。但在 B2B 的世界里，我觉得总是……客户规模有大有小，客户所处的行业各不相同，或者说品类不同，你可能在某个品类里做得非常好，在另一个里就没那么好。"
+    },
+    {
+      "en": "(01:20:14):\nI think maybe the countering to do things is that, actually, if you're doing really well in some category, just double down on that. This is something I talked to the Zoom founder, Eric, at some point in the company's lifecycle, and this is also what he said. When they were building Zoom in the early days, they would get this one type of customer. I don't know, maybe it's a university and then it worked really well for them. Then they're like, \"How do we get more of the universities?\" They would always focus on a certain customer rather than, \"Let's just try to get everyone, so let's focus on everything,\" which is not possible. Again, it's about the focus. If you see that something is working really well, then it's almost like you should focus on doing that more until you hit some point. It's like, \"Okay, now we do have that category captured or handled as much as we want,\" and we should expand to new area.",
+      "zh": "(01:20:14):\n我觉得反直觉的做法其实是：如果你在某个品类里做得特别好，那就加倍押注它。这一点我在公司某个发展阶段跟 Zoom 的创始人 Eric 聊过，他也是这么说的。他们早期做 Zoom 的时候，会拿到某一类客户，比如大学，然后发现产品对这类客户特别好用。接着他们就想：\"怎么拿下更多大学？\"他们总是聚焦在某一类客户上，而不是\"我们干脆把所有人都拿下吧，什么都做\"——那是不可能的。所以说到底还是聚焦。如果你看到某件事效果特别好，那你几乎就应该专注把它做得更多，直到某个节点：\"好了，这个品类我们已经拿下了，或者说已经吃到我们想吃的程度了\"，然后再往新领域扩张。"
+    },
+    {
+      "en": "Lenny (01:21:12):\nEssentially, look for pull and just follow that and pay attention to that.",
+      "zh": "Lenny (01:21:12):\n本质上就是寻找拉力（pull），顺着它走，并且密切关注它。"
+    },
+    {
+      "en": "Karri Saarinen (01:21:17):\nYeah. I think, for us, there can be sometimes... For example, now we have... Most of the AI companies are using us, so I think it's always... Before that, it was a crypto company, so I think there's... When we see these kinds of things happening, then we start to think like, \"Could we do something differently or could we get more of these AI companies on board?\"",
+      "zh": "Karri Saarinen (01:21:17):\n对。我觉得对我们来说，有时候会出现这种情况……比如现在，大部分 AI 公司都在用我们；在那之前，是加密货币公司。所以当我们看到这类现象发生时，就会开始想：\"我们是不是可以做点不一样的事？或者能不能让更多 AI 公司用起来？\""
+    },
+    {
+      "en": "Lenny (01:21:42):\nSuch a great lesson. Just a few more questions, you mentioned that you launched on Twitter and that led to a large wait list and a growing wait list. Is there anything you did before that to build this following? That sounds really amazing, \"Cool, we just announced it on Twitter and we have this large wait list and then we grow and we get all these customers.\" Is there anything you did ahead of time in anticipation of this launch? Would you recommend people work on building some kind of following online before they work in a startup? Was it just like, \"Hey, we happen to have this following,\" and it worked out? Anything along those lines you would recommend to founders these days?",
+      "zh": "Lenny (01:21:42):\n这一课太有价值了。再问几个问题。你提到你们在 Twitter 上发布，结果带来了一个很长、而且还在不断变长的等待名单。在那之前，你做过什么来积累这批关注者吗？听起来太美好了——\"酷，我们就在 Twitter 上宣布了一下，就有了这么长的等待名单，然后不断增长，拿到了这么多客户。\"你有没有为这次发布提前做过什么铺垫？你会建议大家在做创业公司之前，先在网上经营一些关注者吗？还是说就是\"嘿，我们碰巧有这批粉丝\"，然后就成了？对今天的创始人，你有什么类似的建议？"
+    },
+    {
+      "en": "Karri Saarinen (01:22:16):\nYeah. I think definitely if you have a following and, obviously, depends on what kind of following, but I think my background as a designer, I would say at Airbnb and Coinbase and other places, and I did some talks in conferences and write some blog posts. I was definitely out there and had some of that following, which was helpful, but it wasn't like I have hundreds of thousands of followers or millions, or something. I had maybe 10,000 or something, which is a significant number, but then I think the other thing is... I think with the announcement, one of the things we did, I think, well is I think sometimes startups do try to emulate successful, large companies too much and you do this fancy announcements where it's like, \"Hey, now we are doing this fancy thing and it sounds very corporate or something.\"",
+      "zh": "Karri Saarinen (01:22:16):\n嗯。我觉得有关注者肯定是好事，当然也要看是什么样的关注者。以我的背景来说，我是设计师，在 Airbnb、Coinbase 等地方待过，也在一些大会上做过分享、写过一些博客文章。我确实是活跃在外面的，也积累了一些关注者，这有帮助，但并不是说有几十万、上百万粉丝那种量级。我大概有一万左右吧，这个数字已经不小了。但我觉得另一点是……在这次发布公告上，我们有件事做得挺好：我觉得创业公司有时候太想去模仿那些成功的大公司了，搞一些花哨的发布，说什么\"嘿，我们现在要做这件很炫的事\"，听起来特别官方、特别企业腔。"
+    },
+    {
+      "en": "(01:23:17):\nWith our announcement, we wrote it more direct or authentic to us like, \"This is what we're going to do and this is why, and these are some of the things we're going to do.\" On a Twitter, we did the same thing. All of us founders, we wrote our own reasons why we're doing this, and I think it was just much more... I think people like us could resonate more with it, so we were writing to the right audience. I think that's probably the first thing when you're announcing your company, you think about, \"Who is my first audience? Who would be the best early users for this product and where are they?\" And then, \"How do they think about things and what kind of language do they use?\" For us, it came very naturally, because we are these people.",
+      "zh": "(01:23:17):\n我们的公告写得更直接，也更像我们自己：\"这就是我们要做的事，这是为什么，这些是我们打算做的一些事情。\"在 Twitter 上也是一样，我们几位创始人各自写了自己做这件事的理由。我觉得这样就……跟我们同类的人更容易产生共鸣，也就是说我们是在对着正确的受众说话。我觉得这可能就是你宣布公司成立时要想的第一件事：\"谁是我的第一批受众？谁会是这个产品最好的早期用户？他们在哪里？\"然后是\"他们怎么看待事物？他们用什么样的语言？\"对我们来说，这一切都很自然，因为我们自己就是这群人。"
+    },
+    {
+      "en": "(01:24:09):\nWe are in building software and these companies, and other people have seen similar things we have seen, so I think the way we announced it resonated with a lot of people. Then I think we did have some friends... I said we got some angel round where we got some friends involved. The main reason we did it was that we just felt like, in the early days, it's good to have... You feel like a real company in a way, that you have someone to answer for in a way. Even though the investors normally run your company or they don't have that much power, it's more like, \"I took someone's money so I now need to make it worth it,\" kind of. With the announcement, again, we could use some of those people to spread the message as well.",
+      "zh": "(01:24:09):\n我们做的就是软件、就是这类公司，别人也见过我们见过的东西，所以我觉得我们宣布创业的那种方式，引起了很多人共鸣。另外我们确实也有一些朋友……我说过我们拿了一轮天使投资，让一些朋友参与进来。这么做的主要原因是，我们觉得在早期，有人可以交代是件好事——某种意义上你会觉得自己是家真正的公司了。虽然投资人通常并不经营你的公司，也没那么大权力，但更像是\"我拿了别人的钱，所以现在得让这笔钱值回来\"这种感觉。而对外宣布的时候，我们同样可以借助这些人把消息传出去。"
+    },
+    {
+      "en": "Lenny (01:24:57):\nTo close out our conversation, just a couple more broad questions. You have a pretty unique culture at Linear, and I know one fun thing that you do is you have this baking competition. Can you talk about that and what it is you do there?",
+      "zh": "Lenny (01:24:57):\n在结束这次对话之前，再问几个比较宽泛的问题。Linear 的文化挺独特的，我知道你们有个很有意思的活动，就是烘焙比赛。能聊聊这个吗？具体是怎么玩的？"
+    },
+    {
+      "en": "Karri Saarinen (01:25:12):\nYeah. Since we are a fully remote and distributed company, so we have people in Europe and US, a lot of group gatherings are challenging. Remote group sessions are challenging, because the time zones are so different, so some of the basic things, like happy hours, don't really work that well. Also, Zoom happy hours is probably not that fun anyway. I think a lot of people in the company watch The Great British Baking Show, so we decided, \"Maybe we do something like that,\" where basically, we would just pick a recipe. Firstly, it was baking, now we expanded to cooking recipes, too. We just pick a recipe that is somewhat reasonable to do in a few hours, in a couple of hours, and it doesn't require tons of equipment or skill, or something. Then we just tell people, \"Go buy the ingredients, use the company card,\" everyone has a company card, \"And then hop on Zoom on this day.\"",
+      "zh": "Karri Saarinen (01:25:12):\n好。因为我们是完全远程、分布式的公司，人在欧洲和美国，所以大规模的线下聚会很难办。远程的集体活动也难，时区差太多，像 happy hour 这种最基本的形式其实都不太行得通。而且 Zoom 上的 happy hour 大概本来也没什么乐趣。公司里很多人都看《英国烘焙大赛》（The Great British Baking Show），所以我们想：\"要不我们也搞个类似的？\"基本玩法就是选一个食谱。最早是烘焙，现在也扩展到了做菜的食谱。我们就挑一个几小时内、两小时左右能做完，又不需要一大堆设备或高超技巧的食谱。然后告诉大家：\"去买食材，用公司的卡刷\"——每个人都有公司卡——\"然后这一天准时上 Zoom。\""
+    },
+    {
+      "en": "(01:26:18):\nFor me, since I'm in California, it's like 8:00 AM, so we started the baking or cooking then. We've made things like roll cake and lemon meringue pie, and we made some [Portuguese 01:26:35], which is Portuguese pastry. Then we just hop on the Zoom, everyone's doing their thing, following the recipe, and then sometimes people have questions like, \"Hey,\" I don't know, \"I'm stuck with this,\" or, \"My dough looks weird, does your dough look like this?\" People can help each other and then also chitchat about whatever random things at the same time. Then we do the thing and then everyone takes pictures and posts on the Slack channel, it's what they achieved. I think we have friendly competitions like who did it best, so people sometimes put a lot of effort into the decorations and visuals.",
+      "zh": "(01:26:18):\n我在加州，所以对我来说是早上八点，我们就那个时候开始烘焙或者做菜。我们做过瑞士卷、柠檬蛋白霜派，还做过一种 [Portuguese 01:26:35]，是葡萄牙的点心。然后大家上 Zoom，各做各的，照着食谱来，有时候会有人提问，比如\"哎，我这一步卡住了\"，或者\"我的面团看着怪怪的，你们的面团是这样吗？\"大家可以互相帮忙，同时也随便聊点别的。做完之后每个人拍照发到 Slack 频道，展示自己的成果。我们也有那种友好的评比，看谁做得最好，所以有时候大家会在装饰和外观上下很大功夫。"
+    },
+    {
+      "en": "(01:27:17):\nIn a way, it's, again, a craft thing that we do. I think baking and cooking and these kinds of things are also a craft, so we liked it that way. Yeah, we've been basically doing it quarterly since the beginning of the company. Yeah, the latest thing, we were a little bit... I think didn't have that much time, because we decided to do an easier thing, which is a summer drink recipe, so I think people made matcha drinks and some coconut drinks or white iced tea, or something. Yeah, that was interesting to do.",
+      "zh": "(01:27:17):\n某种意义上，这又是一件跟\"手艺\"有关的事。我觉得烘焙、烹饪这类事情本身也是手艺，所以我们喜欢这种方式。从公司成立开始，我们基本上每季度做一次。最近这一次，我们有点……时间不太够，所以决定做个简单点的，选了夏日饮品的食谱，我记得大家做了抹茶饮品、椰子饮品，还有白茶冰饮之类的。挺有意思的。"
+    },
+    {
+      "en": "Lenny (01:27:55):\nHave you ever won one of these competitions yourself?",
+      "zh": "Lenny (01:27:55):\n你自己赢过这些比赛吗？"
+    },
+    {
+      "en": "Karri Saarinen (01:27:59):\nI don't know if we declare winners that much, but I do think I do... Since I'm a designer, I do have some advantages on the visual presentation, so I think that I generally do well on that. Obviously, with this remote competition, that's the only thing you can really look for. It's not necessarily about the taste or the texture, because you can't really taste it through the Zoom.",
+      "zh": "Karri Saarinen (01:27:59):\n我不确定我们是不是经常评出获胜者，但我觉得我确实……因为我是设计师，在视觉呈现上有优势，所以这方面我一般表现不错。显然，在这种远程比赛里，你能看的也就只有这个了。不一定是味道或者口感，因为你没法隔着 Zoom 尝到。"
+    },
+    {
+      "en": "Lenny (01:28:27):\nMaybe as a last question, just again broadly, you've gone from being an IC designer, manager of designers, to the CEO of very fast-growing company. What's something that you've learned about leadership over the journey of Linear that maybe you didn't expect?",
+      "zh": "Lenny (01:28:27):\n最后一个问题，还是比较宽泛的：你从一线设计师，到带设计团队的管理者，再到一家高速增长公司的 CEO。在 Linear 这一路上，关于领导力，有什么是你学到但当初没预料到的？"
+    },
+    {
+      "en": "Karri Saarinen (01:28:43):\nFor some reason, it was surprising to me, I think, that being a CEO or some of these leadership roles is that you end up doing so many different things. When I was a designer, even if I would be some high-level designer in some company, you're just mostly focusing on the design and that's your job, but then when you're a CEO, then every week or every day, there's some different thing going on. Sometimes there can be problems, but a lot of times, it's like, \"Hey, we need to figure out how we're going to do this. How are we going to do this compensation?\" Or, \"How are we going to do this marketing plan?\" Or, \"How are we going to do this offsite thing?\" What's definitely challenging for me is handling that different kinds of things that come to you and staying somewhat focused, still, on something.",
+      "zh": "Karri Saarinen (01:28:43):\n不知为什么，让我意外的一点是，做 CEO 或者这类领导岗位，你最后要处理的事情种类特别多。当设计师的时候，哪怕是在某家公司做到很高层级的设计师，你基本上还是专注在设计上，那就是你的工作。但当 CEO，每周甚至每天都有不一样的事。有时候是出了问题，但更多时候是：\"嘿，我们得想清楚这事怎么办。薪酬方案怎么定？\"\"这个营销计划怎么做？\"\"这次 offsite 怎么安排？\"对我来说真正有挑战的，是应付这些扑面而来的各种事情，同时还能在某种程度上保持专注。"
+    },
+    {
+      "en": "(01:29:42):\nI think I haven't necessarily fully figured it out, but I also figured it out, that hiring and delegation helps with this, that if you can find other leaders that can take on certain areas, that's helpful. That's the main thing, that it's a very wide range of things that you maybe didn't have experience before, but also, I think it's interesting for me to learn about these things. You learn about the financials and you learn about legal things, and then you start to feel like, \"Actually, I know something about this thing,\" over time.",
+      "zh": "(01:29:42):\n我觉得我还没有完全想明白，但也算想明白了一点：招人和授权对此有帮助。如果你能找到其他领导者接手某些领域，那就轻松很多。核心就在于，你要面对的事情范围非常广，很多是你以前没接触过的。不过我也觉得，学这些东西对我而言挺有意思。你会了解财务，会了解法律，慢慢地就会觉得：\"其实这方面我还真懂一点了。\""
+    },
+    {
+      "en": "Lenny (01:30:18):\nFor the actual final question, before we get to very exciting lightning round, what's just the future of Linear? What's coming? What's happening in the future? Anything you can share?",
+      "zh": "Lenny (01:30:18):\n真正的最后一个问题，在进入激动人心的快问快答之前：Linear 的未来是什么？接下来会有什么？有什么可以透露的吗？"
+    },
+    {
+      "en": "Karri Saarinen (01:30:27):\nYeah, I think there's always things we're working on and improving. One, a newer thing we're working on is this feature called Asks. Basically, what it is is that... We see that, in a company, there can be a lot of different people that need to interact with the product team or different people that need to interact with this team, but they're not necessarily in Linear or part of this team. We'd be building this an Ask feature, which is an integration to Slack where you can very easily go to a Slack channel and then ask your question. You need something from this team, maybe it's the IT team, that you need a laptop, or maybe it's the infrastructure team and you need something from them, then the team that is handling the request, they can very easily send it to Linear, into this triage that we have, and then they can start doing stuff with it.",
+      "zh": "Karri Saarinen (01:30:27):\n嗯，我们手上一直有在做和打磨的东西。其中一个比较新的功能叫 Asks。它 basically 是这样的……我们发现，一家公司里会有很多不同的人需要跟产品团队打交道，或者需要跟某个团队打交道，但他们不一定在用 Linear，也不属于那个团队。所以我们在做这个 Ask 功能，它是一个 Slack 集成：你可以很方便地去一个 Slack 频道里提问。你需要某个团队帮你做点什么，可能是 IT 团队，你要一台笔记本电脑；也可能是基础设施团队，你需要他们提供什么。然后负责处理请求的团队，可以很方便地把它转到 Linear，进入我们的 triage（待分诊）列表，接着就可以开始处理了。"
+    },
+    {
+      "en": "(01:31:26):\nIf they have questions or additional questions to the actual person who requested it, we can send those messages back to the person through Slack, so they don't actually have to go to Linear or they don't have to be a Linear user to use it. We think this is just a good way for the company, or the whole company, to be more potentially involved in the product operations without having to be a power user of Linear, because not every function really uses it or needs to use it.",
+      "zh": "(01:31:26):\n如果他们对提出请求的人还有疑问或者需要追问，我们可以通过 Slack 把消息发回给那个人，所以对方根本不用打开 Linear，也不需要成为 Linear 用户。我们觉得这是个不错的办法，让全公司更多人有可能参与到产品运作中来，而不必成为 Linear 的重度用户——毕竟不是每个职能都真的在用它，或者需要用它。"
+    },
+    {
+      "en": "Lenny (01:32:01):\nAwesome. What a cool peek at something coming out soon, or maybe out by the time this comes out. With that, we've reached our very exciting lightning round. I've got a bunch of questions for you. Are you ready?",
+      "zh": "Lenny (01:32:01):\n太棒了。提前窥见一个即将发布的功能，说不定等这期节目上线时它已经发布了。那么，我们进入激动人心的快问快答环节。我准备了一堆问题，你准备好了吗？"
+    },
+    {
+      "en": "Karri Saarinen (01:32:13):\nYeah, I'm ready.",
+      "zh": "Karri Saarinen (01:32:13):\n嗯，准备好了。"
+    },
+    {
+      "en": "Lenny (01:32:14):\nAll right. What are two or three books that you've recommended most to other people?",
+      "zh": "Lenny (01:32:14):\n好。你最常推荐给别人的两三本书是什么？"
+    },
+    {
+      "en": "Karri Saarinen (01:32:20):\nTimeless Way of Building by Christopher Alexander. He wasn't really an architect, but he, I think, taught in Berkeley. He has these interesting thoughts about building things and he focuses on buildings and towns and these kinds of spaces, but I think there's a lot of things that are also interesting for building software. The other book that I like is the Zen and the Art of Motorcycle Maintenance, because it also talks about the quality of things and I think that's one of the main themes of the book. The thing is also that quality is so hard to define. If you actually start thinking about it, it's like, how do you define it? It's really hard to pin down, but it's like when you try something or see it, then you know if it's quality or not.",
+      "zh": "Karri Saarinen (01:32:20):\nChristopher Alexander 的《建筑的永恒之道》（The Timeless Way of Building）。他其实不算建筑师，但我记得他在伯克利教过书。他对\"建造东西\"有很多有意思的思考，关注的是建筑、城镇这类空间，但我觉得里面有很多东西对做软件也很有启发。另一本我喜欢的是《禅与摩托车维修艺术》（Zen and the Art of Motorcycle Maintenance），因为它也在谈\"品质\"，我觉得这是全书的主题之一。而且品质这东西太难定义了。你真要去想的话，就会问：到底怎么定义它？很难说清楚。但当你尝试某个东西、或者看到它的时候，你就知道它有没有品质。"
+    },
+    {
+      "en": "Lenny (01:33:13):\nWhat are some recent movies or TV shows you've really enjoyed?",
+      "zh": "Lenny (01:33:13):\n最近有哪些电影或剧集是你特别喜欢的？"
+    },
+    {
+      "en": "Karri Saarinen (01:33:17):\nI think that the movie is probably John Wick 4. Obviously, there's no story in that movie, but I think it's very true to its nature, so I like that fact. Also, recently, I started watching the Silo on Apple TV, and I think I like it. It's like a good mystery and then, also, it reminds me of the Fallout games, so I like it that way, too.",
+      "zh": "Karri Saarinen (01:33:17):\n电影的话，大概是《疾速追杀4》。显然那部电影没什么剧情，但我觉得它非常忠于自己的本色，我喜欢这一点。另外最近我开始看 Apple TV 上的《羊毛战记》（Silo），感觉挺喜欢的。它是个不错的悬疑故事，而且还让我想起《辐射》（Fallout）系列游戏，所以我也喜欢这种感觉。"
+    },
+    {
+      "en": "Lenny (01:33:46):\nI actually read the Silo books and I was really excited for the show to come out, but I mentioned this on a previous podcast, the show is so little to do with actual books. The core ideas are the same, but there's all these stories that they're just making up on the show, so I stopped watching, because that's not what I was hoping for, but-",
+      "zh": "Lenny (01:33:46):\n我其实读过《羊毛战记》的原著小说，剧集要播的时候我特别兴奋。但我在之前一期播客里也提过，这部剧跟原著关系实在不大。核心设定是一样的，但剧里有一大堆自己编出来的故事线，所以我就不看了，因为那不是我想看的东西，不过——"
+    },
+    {
+      "en": "Karri Saarinen (01:34:02):\nOkay, interesting. Maybe I need to check the books later, once I watch the show.",
+      "zh": "Karri Saarinen (01:34:02):\n好吧，有意思。也许等我看完剧，得去找书来看看。"
+    },
+    {
+      "en": "Lenny (01:34:08):\nYeah. Definitely, read the books, but there's three of them and only the first one is actually good. The other ones are not actually very good and I should not have read them, because it just went off the rails a little bit. Anyway, next question. What is a favorite interview question that you'd like to ask candidates when you're interviewing them?",
+      "zh": "Lenny (01:34:08):\n对，一定要读原著。不过一共三本，只有第一本真的好。后面两本其实不怎么样，我真不该读，因为剧情有点跑偏了。总之，下一个问题。面试候选人的时候，你最喜欢问的一个问题是什么？"
+    },
+    {
+      "en": "Karri Saarinen (01:34:22):\nI think, usually, I like to ask, what is the candidate most proud of and why? On their professional life or otherwise, what they're most proud of and why. Then I think we can go deeper on that, but I think it gives you a little bit of indication, what the person values and how they think about things. Also, I think it's always nice that people can share something they think they did really well and we can spend time on it versus just asking something more like negative things.",
+      "zh": "Karri Saarinen (01:34:22):\n我通常喜欢问：你最自豪的事情是什么，为什么？可以是职业生涯里的，也可以是别的方面的——最让你自豪的是什么，为什么。然后我们可以顺着这个往深聊。我觉得这能给你一点线索，看出这个人重视什么、怎么思考问题。而且我觉得，让人分享一件他们自认为做得很出色的事，我们花时间聊聊这个，总比只问一些偏负面的东西要好。"
+    },
+    {
+      "en": "Lenny (01:34:52):\nWhat are some favorite products you've recently discovered that you really, really like?",
+      "zh": "Lenny (01:34:52):\n最近有没有发现什么你特别特别喜欢的产品？"
+    },
+    {
+      "en": "Karri Saarinen (01:34:58):\nI'm not sure if I discovered them recently, but recently in this home office, I've been installing some of these hue lights and I really like them, because throughout the day, I can have more harsh lighting, because I'm in meetings or something, and then in the evening, I can change the temperature. I make it much more red or orange, or something. I think it's nice that you can transition the space. It's like, \"Okay, now I'm working and now I'm doing something else.\" You can use the lights to indicate that.",
+      "zh": "Karri Saarinen (01:34:58):\n不确定算不算最近才发现的，但最近我在家里的办公室装了一些 Hue 智能灯，我很喜欢。因为白天开会之类的时候，我可以用比较冷、比较强的光；到了晚上就换个色温，调得更偏红或偏橙一些。我觉得能把空间的氛围切换过来挺好的。就像是：\"好，现在我在 work，现在我要做别的事了。\"你可以用灯光来标记这种切换。"
+    },
+    {
+      "en": "Lenny (01:35:31):\nThat is so cool. Do you automate the schedule or you manually change the color?",
+      "zh": "Lenny (01:35:31):\n太酷了。你是设了自动定时，还是手动改颜色？"
+    },
+    {
+      "en": "Karri Saarinen (01:35:35):\nYeah, I just manually change it. On my home app, I have scenes that... There's the night scene and then there's the day scene, or the morning scene, so I just click that button and then it changes the lights.",
+      "zh": "Karri Saarinen (01:35:35):\n我就是手动改。在家庭 App 里我设了几个场景……有夜间场景，还有白天场景，或者说早晨场景，我点一下那个按钮，灯就变了。"
+    },
+    {
+      "en": "Lenny (01:35:50):\nThat is extremely cool, I'm going to try that myself. What is a favorite life motto that you like to repeat yourself or share with people? Something you come back to a lot.",
+      "zh": "Lenny (01:35:50):\n这也太酷了，我自己也要试试。有没有哪句人生格言，是你经常对自己重复、或者愿意分享给别人的？那种你会反复回到的话。"
+    },
+    {
+      "en": "Karri Saarinen (01:36:02):\nGo slow to go fast. I think, for me, it's about that. Sometimes people have a tendency to rushing into things and especially, I think, in startups, but other places too, you have this like... I think urgency is important, but then sometimes you have too much urgency and you are rushing things, and what happens is that you rushed it and now you need to come back to fix it. I think sometimes I like to think that you should take some time to actually think about it and, \"What are you going to do?\" And then do it. In the end, it's going to be faster that way than going back and forth and fixing things.",
+      "zh": "Karri Saarinen (01:36:02):\n慢即是快（Go slow to go fast）。对我来说就是这个意思。有时候人容易一头扎进去急着动手，尤其在创业公司，当然别的地方也一样，会有那种……我觉得紧迫感很重要，但有时紧迫感过头了，你就在赶事情，结果是赶完之后还得回头返工。我有时更愿意这么想：你应该花点时间真正想清楚，\"你到底要做什么？\"然后再去做。最后算下来，这样反而比来回折腾、修修补补更快。"
+    },
+    {
+      "en": "Lenny (01:36:42):\nWhat is the most valuable lesson that your mom or your dad taught you?",
+      "zh": "Lenny (01:36:42):\n你妈妈或爸爸教给你的最有价值的一课是什么？"
+    },
+    {
+      "en": "Karri Saarinen (01:36:45):\nI think it's respecting people and things. I think the people respect is pretty obvious, but I think with the things you have, also, I think you should take good care of them when you use them. I don't know, clean them or put them away, and then they're ready for the next time. I think I like that, though. Rather than you treating things like they're trash or not that valuable, you should treat things that they are valuable.",
+      "zh": "Karri Saarinen (01:36:45):\n我想是尊重人，也尊重物品。尊重人这点很好理解，但对你拥有的东西，我觉得用的时候也该好好爱护。比如擦干净、收好，下次就能直接用。我挺喜欢这种态度的。与其把东西当垃圾、觉得它们不值钱，不如把它们当作有价值的东西来对待。"
+    },
+    {
+      "en": "Lenny (01:37:16):\nFinal question. You were born in Finland, I think you grew up in Finland. What is a Finnish food that people should definitely try to get as soon as they can?",
+      "zh": "Lenny (01:37:16):\n最后一个问题。你出生在芬兰，我想你也是在芬兰长大的。有什么芬兰食物，是大家有机会一定要尽快尝一尝的？"
+    },
+    {
+      "en": "Karri Saarinen (01:37:25):\nOne is this salmon soup, and it might sound weird, a fish soup, maybe it's not going to be that interesting. It's a creamy soup, it's on potatoes, carrots, and other things, and it's almost like a little bit of sweet flavor to it. You can make it yourself at home or you can... If you go to Finland, there's probably always a few restaurants that offer it.",
+      "zh": "Karri Saarinen (01:37:25):\n一个是三文鱼汤。听起来可能有点怪，鱼汤嘛，好像没什么意思。它是奶油底的浓汤，里面有土豆、胡萝卜之类的，味道还带一点点甜。你可以在家自己做，或者……如果去芬兰，基本上总能找到几家餐厅供应这道汤。"
+    },
+    {
+      "en": "Lenny (01:37:52):\nOkay, amazing. Is that something we could get here or you have to go to Finland to get it?",
+      "zh": "Lenny (01:37:52):\n好，太棒了。这个在我们这边能吃到吗，还是必须去芬兰才有？"
+    },
+    {
+      "en": "Karri Saarinen (01:37:56):\nI don't think I've ever seen it here in the US in any restaurant, but it's not very hard to make it yourself. You can probably Google a recipe. Basically, you just need some salmon, some basic spices and some cream and some fruit, vegetables.",
+      "zh": "Karri Saarinen (01:37:56):\n我在美国的餐厅里好像从来没见过，但自己做并不难。Google 一下应该就能找到菜谱。基本上你只需要一些三文鱼、几样基础香料、一些奶油，还有一些果蔬。"
+    },
+    {
+      "en": "Lenny (01:38:13):\nAll right. Next episode, we're going to do a cooking show with Karri. Karri, thank you so much for being here. You're building a very special company in a really unique way, and I think many founders and many product builders can learn a ton from watching you operate in the business that you're building. Again, thank you so much for being here. Two final questions. Where can folks find you online if they want to reach out, maybe ask you some more questions, and how can listeners be useful to you?",
+      "zh": "Lenny (01:38:13):\n好，下一期我们就跟 Karri 一起做一档烹饪节目。Karri，非常感谢你来这里。你在用一种非常独特的方式打造一家很特别的公司，我觉得很多创始人、很多做产品的人，都能从观察你怎么经营这门生意里学到大量东西。再次感谢你的到来。最后两个问题：如果大家想联系你、再多问你一些问题，在网上哪里能找到你？以及听众可以怎么帮到你？"
+    },
+    {
+      "en": "Karri Saarinen (01:38:38):\nYeah. I'm on Twitter, my name, Karri Saarinen. We also have the Linear account, which I think is interesting. That's just @Linear. I hope everyone can check out Linear and see if it could work for them in their company, and figure out if there's a pilot. I think we are always happy to assist on those things, if you just want to try it out and try it with the team, we can help you to set it up and help you to understand how to use the product.",
+      "zh": "Karri Saarinen (01:38:38):\n好。我在 Twitter 上，就用我的名字 Karri Saarinen。我们还有 Linear 的账号，我觉得那个也挺有意思，就是 @Linear。希望大家都去看看 Linear，看看它在你们公司能不能用起来，看看能不能先做个试点。这类事情我们一向乐意帮忙——如果你只是想试用一下、和团队一起试试，我们可以帮你把它配置起来，帮你搞清楚怎么用这个产品。"
+    },
+    {
+      "en": "Lenny (01:39:09):\nAwesome. It's just Linear, the app, right? Is that the URL?",
+      "zh": "Lenny (01:39:09):\n太好了。就是 Linear 这个应用本身，对吧？网址就是那个？"
+    },
+    {
+      "en": "Karri Saarinen (01:39:13):\nYes.",
+      "zh": "Karri Saarinen (01:39:13):\n是的。"
+    },
+    {
+      "en": "Lenny (01:39:14):\nAwesome. Okay, easy-peasy. Amazing. Karri, again, thank you so much for being here. Bye, everyone. Thank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review, as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com. See you in the next episode.",
+      "zh": "Lenny (01:39:14):\n太好了，简单明了。很棒。Karri，再次感谢你来这里。各位再见，非常感谢收听。如果你觉得这期内容有价值，可以在 Apple Podcasts、Spotify 或你常用的播客 App 上订阅本节目。也请考虑给我们打个分或留个评论，这真的能帮助更多听众找到这档播客。你可以在 lennyspodcast.com 找到所有往期节目，或者了解更多关于本节目的信息。下期见。"
+    }
+  ]
+}

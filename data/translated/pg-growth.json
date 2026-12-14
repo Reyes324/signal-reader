@@ -1,0 +1,358 @@
+{
+  "id": "pg-growth",
+  "title": "Startup = Growth",
+  "author": "Paul Graham",
+  "org": "Y Combinator",
+  "category": "Paul Graham",
+  "type": "essay",
+  "url": "https://paulgraham.com/growth.html",
+  "wordCount": 5336,
+  "zhCharCount": 10194,
+  "audioFile": "/data/audio/pg-growth.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:50:57.638Z",
+  "summaryData": {
+    "title_zh": "创业即增长：Paul Graham 论初创公司的唯一本质",
+    "one_liner": "初创公司不是新成立的公司，而是为高速增长而生的公司——增长率就是它的定义、罗盘与命运。",
+    "summary": "这是 Paul Graham 在 Y Combinator 实践中提炼出的经典长文。他先做减法：新成立、做技术、拿风投、追求退出，都不是初创公司的必要条件；唯一的本质是「被设计成快速增长」。理发店与 Google 的差别不在运气或勤奋，而在 DNA——能否同时满足「很多人想要」与「能触达并服务所有这些人」。普通生意被地域或小众市场约束，约束既限制了它，也保护并定义了它；初创公司放弃了这层保护，就必须去找别人视而不见的新想法，而这类想法往往源于创始人自身与技术变革交汇处的独特问题（Wozniak 想要一台自己的电脑，Page 和 Brin 想搜好整个网络）。文章后半段给出可操作的方法论：把创业化简为一个优化问题，盯住每周增长率，用它替你做几乎所有决策，并让增长像进化压力一样反过来打磨创意。对产品、技术与设计从业者的启发是：与其守护最初的愿景，不如诚实地跟随增长的指引——你要找的不是一个伟大想法，而是一个能演化成伟大想法的想法。",
+    "key_points": [
+      "定义先行：初创公司=为快速增长而设计的公司。美国每年新开数百万家公司，绝大多数是餐馆、理发店这类服务业，它们不具备可扩展性；Google 从第一天起就与理发店不同，而非「运气好的理发店」。",
+      "两个约束决定天花板：(a) 做出很多人想要的东西，(b) 触达并服务所有这些人。教匈牙利人藏语的软件解决了 (b) 却卡在 (a)；教中国人英语才进入 startup 领域。约束同时是护城河——开酒吧只需与本地竞争，做搜索引擎要与全世界竞争。",
+      "增长率是唯一必须随时知道的数字，且是比率而非绝对值。「每月新增约一百个客户」不是增长率——恒定的新增意味着增长率在下降。YC 以周为单位衡量：5–7% 属良好，10% 极为出色，1% 说明你还没搞清自己在做什么；首选指标是收入，其次是活跃用户。",
+      "复利的残酷分岔：月入 1000 美元起步，周增 1% 四年后月入约 7900 美元（还不如硅谷一个好程序员的薪水），周增 5% 四年后月入 2500 万美元。微小的增长率差异导致性质完全不同的结局，这也解释了融资、被收购与高失败率。",
+      "把增长当罗盘与进化压力：任何能带来目标增长的事「ipso facto」就是对的（但买用户、虚计活跃、刷邀请等作弊会毁掉你自己的罗盘）。九成的「坐下来做战略」只是拖延；好想法通常紧邻更好的想法，持续追增长常会把公司带到比原计划更好的地方。"
+    ],
+    "quotes": [
+      "初创公司是一家被设计成快速增长的公司。新近成立本身并不使一家公司成为初创公司……唯一 essential 的东西是增长，我们联想到初创公司的一切，都是从增长派生出来的。",
+      "如果有一个数字是每位创始人都应该时刻知道的，那就是公司的增长率。那是衡量一家初创公司的标准。如果你不知道这个数字，你甚至不知道自己做得是好是坏。",
+      "十次里有九次，坐在那里做战略只是拖延的一种形式。",
+      "你最初要找的，与其说是一个伟大的想法，不如说是一个能演化成伟大想法的想法。",
+      "创业者实际上是经济学领域的研究科学家。多数人发现不了什么了不起的东西，但有些人发现了相对论。"
+    ],
+    "tags": [
+      "创业方法论",
+      "增长",
+      "Paul Graham",
+      "Y Combinator",
+      "产品与市场"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "Want to start a startup? Get funded by\nY Combinator.",
+      "zh": "想创业？来 Y Combinator 拿投资。"
+    },
+    {
+      "en": "A startup is a company designed to grow fast. Being newly founded\ndoes not in itself make a company a startup. Nor is it necessary\nfor a startup to work on technology, or take venture funding, or\nhave some sort of \"exit.\" The only essential thing is growth.\nEverything else we associate with startups follows from growth.",
+      "zh": "创业公司是为快速增长而设计的公司。刚成立本身并不足以让一家公司成为创业公司。创业公司也不一定要做技术、拿风险投资，或者实现某种\"退出\"。唯一不可或缺的要素是增长。我们与创业公司联系在一起的其他一切，都是从增长衍生出来的。"
+    },
+    {
+      "en": "If you want to start one it's important to understand that. Startups\nare so hard that you can't be pointed off to the side and hope to\nsucceed. You have to know that growth is what you're after. The\ngood news is, if you get growth, everything else tends to fall into\nplace. Which means you can use growth like a compass to make almost\nevery decision you face.",
+      "zh": "如果你想创办一家创业公司，理解这一点很重要。创业如此之难，你不能把方向偏到一边还指望成功。你必须清楚，你追求的是增长。好消息是，一旦实现了增长，其他事情往往就水到渠成。这意味着你可以把增长当作指南针，用它来做几乎每一个决策。"
+    },
+    {
+      "en": "Let's start with a distinction that should be obvious but is often\noverlooked: not every newly founded company is a startup. Millions\nof companies are started every year in the US. Only a tiny fraction\nare startups. Most are service businesses &mdash; restaurants, barbershops,\nplumbers, and so on. These are not startups, except in a few unusual\ncases. A barbershop isn't designed to grow fast. Whereas a search\nengine, for example, is.",
+      "zh": "先说一个本该显而易见却常被忽略的区别：并非每家新成立的公司都是创业公司。美国每年有数百万家公司成立，其中只有极小一部分是创业公司。大多数是服务型企业——餐馆、理发店、水管工之类。除少数特殊情况外，这些都不是创业公司。理发店不是为快速增长而设计的，而搜索引擎是。"
+    },
+    {
+      "en": "When I say startups are designed to grow fast, I mean it in two\nsenses. Partly I mean designed in the sense of intended, because\nmost startups fail. But I also mean startups are different by\nnature, in the same way a redwood seedling has a different destiny\nfrom a bean sprout.",
+      "zh": "我说创业公司是为快速增长而设计的，这有两层含义。一层是\"设计\"指意图，因为大多数创业公司都会失败。另一层是创业公司在本质上就与众不同，就像红杉树苗和豆芽有着不同的命运。"
+    },
+    {
+      "en": "That difference is why there's a distinct word, \"startup,\" for\ncompanies designed to grow fast. If all companies were essentially\nsimilar, but some through luck or the efforts of their founders\nended up growing very fast, we wouldn't need a separate word. We\ncould just talk about super-successful companies and less successful\nones. But in fact startups do have a different sort of DNA from\nother businesses. Google is not just a barbershop whose founders\nwere unusually lucky and hard-working. Google was different from\nthe beginning.",
+      "zh": "正是这种差异，让我们需要一个专门的词——\"startup\"——来指称那些为快速增长而设计的公司。如果所有公司本质上都差不多，只是有些靠运气或创始人的努力最终长得特别快，我们就不需要一个单独的词了，只需区分超级成功的公司和不那么成功的公司即可。但事实上，创业公司的 DNA 确实和其他企业不同。Google 不只是一家创始人格外幸运、格外勤奋的理发店。Google 从一开始就不一样。"
+    },
+    {
+      "en": "To grow rapidly, you need to make something you can sell to a big\nmarket. That's the difference between Google and a barbershop. A\nbarbershop doesn't scale.",
+      "zh": "要快速增长，你得做出能卖给大市场的东西。这就是 Google 和理发店的区别。理发店无法规模化。"
+    },
+    {
+      "en": "For a company to grow really big, it must (a) make something lots\nof people want, and (b) reach and serve all those people. Barbershops\nare doing fine in the (a) department. Almost everyone needs their\nhair cut. The problem for a barbershop, as for any retail\nestablishment, is (b). A barbershop serves customers in person,\nand few will travel far for a haircut. And even if they did, the\nbarbershop couldn't accommodate them. \n[1]",
+      "zh": "一家公司要真正做大，必须做到两点：(a) 做出很多人想要的东西；(b) 触达并服务所有这些人。理发店在 (a) 上没问题，几乎每个人都需要理发。理发店的问题——也是所有实体零售店的问题——在于 (b)。理发店要当面服务顾客，很少有人会为了理发跑很远的路。就算他们愿意跑远路，理发店也接待不了那么多人。[1]"
+    },
+    {
+      "en": "Writing software is a great way to solve (b), but you can still end\nup constrained in (a). If you write software to teach Tibetan to\nHungarian speakers, you'll be able to reach most of the people who\nwant it, but there won't be many of them. If you make software\nto teach English to Chinese speakers, however, you're in startup\nterritory.",
+      "zh": "写软件是解决 (b) 的好办法，但你仍可能受制于 (a)。如果你写一款教匈牙利语使用者学藏语的软件，你能触达几乎所有想要它的人，但这样的人不会太多。可如果你做的是教中文使用者学英语的软件，那就进入创业公司的领地了。"
+    },
+    {
+      "en": "Most businesses are tightly constrained in (a) or (b). The distinctive\nfeature of successful startups is that they're not.",
+      "zh": "大多数企业都在 (a) 或 (b) 上受到严格限制。成功创业公司的独特之处在于，它们不受这些限制。"
+    },
+    {
+      "en": "It might seem that it would always be better to start a startup\nthan an ordinary business. If you're going to start a company, why\nnot start the type with the most potential? The catch is that this\nis a (fairly) efficient market. If you write software to teach\nTibetan to Hungarians, you won't have much competition. If you\nwrite software to teach English to Chinese speakers, you'll face\nferocious competition, precisely because that's such a larger prize.\n[2]",
+      "zh": "看起来，创办创业公司似乎总比做普通生意更好。既然要开公司，为什么不选潜力最大的那种？问题在于，这是一个（相当）有效的市场。如果你写软件教匈牙利人学藏语，竞争不会太激烈。如果你写软件教中国人学英语，你将面临惨烈的竞争——恰恰因为那块蛋糕大得多。[2]"
+    },
+    {
+      "en": "The constraints that limit ordinary companies also protect them.\nThat's the tradeoff. If you start a barbershop, you only have to\ncompete with other local barbers. If you start a search engine you\nhave to compete with the whole world.",
+      "zh": "限制普通公司的约束同时也在保护它们。这就是一种取舍。开理发店，你只需和本地其他理发师竞争；做搜索引擎，你要和全世界竞争。"
+    },
+    {
+      "en": "The most important thing that the constraints on a normal business\nprotect it from is not competition, however, but the difficulty of\ncoming up with new ideas. If you open a bar in a particular\nneighborhood, as well as limiting your potential and protecting you\nfrom competitors, that geographic constraint also helps define your\ncompany. Bar + neighborhood is a sufficient idea for a small\nbusiness. Similarly for companies constrained in (a). Your niche\nboth protects and defines you.",
+      "zh": "不过，普通生意所受的约束最重要的保护作用，不是挡住竞争，而是免去构思新点子的难题。如果你在某个街区开一家酒吧，地理上的限制既压缩了你的潜力、挡住了竞争者，也帮你定义了公司本身。\"酒吧 + 街区\"对一门小生意来说就是一个足够完整的点子。受限于 (a) 的公司也一样：你的细分市场既保护你，也定义你。"
+    },
+    {
+      "en": "Whereas if you want to start a startup, you're probably going to\nhave to think of something fairly novel. A startup has to make\nsomething it can deliver to a large market, and ideas of that type\nare so valuable that all the obvious ones are already taken.",
+      "zh": "而如果你想创办一家创业公司，你多半得想出相当新颖的东西。创业公司必须做出能交付给大市场的产品，而这类点子如此有价值，以至于所有显而易见的都已经被人占了。"
+    },
+    {
+      "en": "That space of ideas has been so thoroughly picked over that a startup\ngenerally has to work on something everyone else has overlooked.\nI was going to write that one has to make a conscious effort to\nfind ideas everyone else has overlooked. But that's not how most\nstartups get started. Usually successful startups happen because\nthe founders are sufficiently different from other people that ideas\nfew others can see seem obvious to them. Perhaps later they step\nback and notice they've found an idea in everyone else's blind spot,\nand from that point make a deliberate effort to stay there. \n[3]\nBut at the moment when successful startups get started, much of the\ninnovation is unconscious.",
+      "zh": "这片点子空间已经被翻拣得如此彻底，创业公司通常只能去做别人忽略的东西。我本来想写，人必须有意识地努力去寻找别人忽略的点子。但大多数创业公司并不是这样起步的。成功的创业公司之所以出现，通常是因为创始人与常人足够不同，别人几乎看不到的点子在他们眼里却显而易见。也许后来他们退一步审视，发现自己找到了一个位于所有人盲区的点子，并从那时起刻意留在那里。[3] 但在成功创业公司起步的那一刻，大部分创新是无意识的。"
+    },
+    {
+      "en": "What's different about successful founders is that they can see\ndifferent problems. It's a particularly good combination both to\nbe good at technology and to face problems that can be solved by\nit, because technology changes so rapidly that formerly bad ideas\noften become good without anyone noticing. Steve Wozniak's problem\nwas that he wanted his own computer. That was an unusual problem\nto have in 1975. But technological change was about to make it a\nmuch more common one. Because he not only wanted a computer but\nknew how to build them, Wozniak was able to make himself one. And\nthe problem he solved for himself became one that Apple solved for\nmillions of people in the coming years. But by the time it was\nobvious to ordinary people that this was a big market, Apple was\nalready established.",
+      "zh": "成功创始人的不同之处，在于他们能看到不一样的问题。既擅长技术、又恰好面临技术能解决的问题，是一种特别好的组合，因为技术变化太快，以前的坏点子常常在无人察觉时就变成了好点子。Steve Wozniak 的问题是他想要一台自己的电脑。在 1975 年，这是个不寻常的需求。但技术变革即将让它变得普遍得多。Wozniak 不仅想要电脑，还知道怎么造，所以他给自己造了一台。他为自己解决的这个问题，后来成了 Apple 在接下来几年里为数百万人解决的问题。但等到普通人也看出这是个大市场时，Apple 早已站稳脚跟。"
+    },
+    {
+      "en": "Google has similar origins. Larry Page and Sergey Brin wanted to\nsearch the web. But unlike most people they had the technical\nexpertise both to notice that existing search engines were not as\ngood as they could be, and to know how to improve them. Over the\nnext few years their problem became everyone's problem, as the web\ngrew to a size where you didn't have to be a picky search expert\nto notice the old algorithms weren't good enough. But as happened\nwith Apple, by the time everyone else realized how important search\nwas, Google was entrenched.",
+      "zh": "Google 的起源类似。Larry Page 和 Sergey Brin 想搜索网页。但与大多数人不同，他们的技术功底让他们既能注意到现有搜索引擎还不够好，也知道如何改进。接下来几年，随着网络规模大到不必是挑剔的搜索专家也能看出旧算法不够用，他们的问题变成了所有人的问题。但和 Apple 一样，等到其他人意识到搜索有多重要时，Google 的地位已经稳固。"
+    },
+    {
+      "en": "That's one connection between startup ideas and technology. Rapid\nchange in one area uncovers big, soluble problems in other areas.\nSometimes the changes are advances, and what they change is solubility.\nThat was the kind of change that yielded Apple; advances in chip\ntechnology finally let Steve Wozniak design a computer he could\nafford. But in Google's case the most important change was the\ngrowth of the web. What changed there was not solubility but bigness.",
+      "zh": "这是创业点子与技术之间的一种联系：一个领域的快速变化，会在其他领域暴露出巨大且可解的问题。有时变化是技术进步，改变的是问题的可解性。催生 Apple 的就是这种变化：芯片技术的进步终于让 Steve Wozniak 能设计出一台自己买得起的电脑。但在 Google 的案例中，最重要的变化是网络的膨胀。那里改变的不是可解性，而是规模。"
+    },
+    {
+      "en": "The other connection between startups and technology is that startups\ncreate new ways of doing things, and new ways of doing things are,\nin the broader sense of the word, new technology. \nWhen a startup both begins with an\nidea exposed by technological change and makes a product consisting\nof technology in the narrower sense (what used to be called \"high\ntechnology\"), it's easy to conflate the two. But the two connections\nare distinct and in principle one could start a startup that was\nneither driven by technological change, nor whose product consisted\nof technology except in the broader sense. \n[4]",
+      "zh": "创业公司与技术的另一种联系在于：创业公司创造做事的新方式，而做事的新方式，从这个词的广义上说，就是新技术。当一家创业公司既始于技术变革所暴露的点子，产品又由狭义的技术（过去所谓的\"高科技\"）构成时，人们很容易把两者混为一谈。但这两种联系是不同的，原则上完全可以有这样一家创业公司：它既不由技术变革驱动，产品也不含技术——除非取\"技术\"的广义。[4]"
+    },
+    {
+      "en": "How fast does a company have to grow to be considered a startup?\nThere's no precise answer to that. \"Startup\" is a pole, not a\nthreshold. Starting one is at first no more than a declaration of\none's ambitions. You're committing not just to starting a company,\nbut to starting a fast growing one, and you're thus committing to\nsearch for one of the rare ideas of that type. But at first you\nhave no more than commitment. Starting a startup is like being an\nactor in that respect. \"Actor\" too is a pole rather than a threshold.\nAt the beginning of his career, an actor is a waiter who goes to\nauditions. Getting work makes him a successful actor, but he doesn't\nonly become an actor when he's successful.",
+      "zh": "一家公司要增长多快才算创业公司？这没有精确答案。\"Startup\"是一个极点，而不是一条门槛线。创办创业公司起初不过是宣告自己的雄心。你承诺的不只是开一家公司，而是开一家快速增长的公司，因此你也就承诺了去寻找那类稀有的点子。但一开始，你拥有的只是这份承诺。在这一点上，创业就像当演员。\"演员\"同样是一个极点，而非门槛。职业生涯之初，演员就是一个去试镜的服务员。接到戏让他成为成功的演员，但他并不是等到成功那一刻才成为演员的。"
+    },
+    {
+      "en": "So the real question is not what growth rate makes a company a\nstartup, but what growth rate successful startups tend to have.\nFor founders that's more than a theoretical question, because it's\nequivalent to asking if they're on the right path.",
+      "zh": "所以真正的问题不是多高的增长率能让一家公司成为创业公司，而是成功的创业公司通常有多高的增长率。对创始人来说，这不只是一个理论问题，因为它等同于在问：他们走的路对不对。"
+    },
+    {
+      "en": "The growth of a successful startup usually has three phases:",
+      "zh": "一家成功的创业公司，其增长通常经历三个阶段："
+    },
+    {
+      "en": "There's an initial period of slow or no growth while the startup\n tries to figure out what it's doing.",
+      "zh": "最初有一段增长缓慢甚至没有增长的时期，此时创业公司还在摸索自己到底要做什么。"
+    },
+    {
+      "en": "As the startup figures out how to make something lots of people\n want and how to reach those people, there's a period of rapid\n growth.",
+      "zh": "当创业公司弄清楚如何做出很多人想要的东西、以及如何触达这些人之后，就会进入一段快速增长期。"
+    },
+    {
+      "en": "Eventually a successful startup will grow into a big company.\n Growth will slow, partly due to internal limits and partly because\n the company is starting to bump up against the limits of the\n markets it serves. \n [5]",
+      "zh": "最终，一家成功的创业公司会长成大公司。增长会放缓，一部分是因为内部的限制，一部分是因为公司开始触到它所服务的市场的天花板。[5]"
+    },
+    {
+      "en": "Together these three phases produce an S-curve. The phase whose\ngrowth defines the startup is the second one, the ascent. Its\nlength and slope determine how big the company will be.",
+      "zh": "这三个阶段合起来构成一条 S 形曲线。其中定义创业公司的那个增长阶段是第二个，也就是上升段。它的长度和斜率决定了这家公司最终能有多大。"
+    },
+    {
+      "en": "The slope is the company's growth rate. If there's one number every\nfounder should always know, it's the company's growth rate. That's\nthe measure of a startup. If you don't know that number, you don't\neven know if you're doing well or badly.",
+      "zh": "斜率就是公司的增长率。如果有一个数字是每位创始人都应该时刻知道的，那就是公司的增长率。这是衡量一家创业公司的标准。如果你不知道这个数字，你连自己做得好还是不好都不知道。"
+    },
+    {
+      "en": "When I first meet founders and ask what their growth rate is,\nsometimes they tell me \"we get about a hundred new customers a\nmonth.\" That's not a rate. What matters is not the absolute number\nof new customers, but the ratio of new customers to existing ones.\nIf you're really getting a constant number of new customers every\nmonth, you're in trouble, because that means your growth rate is\ndecreasing.",
+      "zh": "我第一次见创始人、问他们增长率是多少时，有时他们会说\"我们每个月大概新增一百个客户\"。那不是增长率。重要的不是新客户的绝对数量，而是新客户与现有客户的比例。如果你真的每个月新增的客户数都是固定的，那你就有麻烦了，因为这意味着你的增长率在下降。"
+    },
+    {
+      "en": "During Y Combinator we measure growth rate per week, partly because\nthere is so little time before Demo Day, and partly because startups\nearly on need frequent feedback from their users to tweak what\nthey're doing. \n[6]",
+      "zh": "在 Y Combinator 期间，我们按周来衡量增长率，一方面是因为距离 Demo Day 的时间太短，另一方面是因为早期的创业公司需要频繁地从用户那里获得反馈，来调整自己在做的事。[6]"
+    },
+    {
+      "en": "A good growth rate during YC is 5-7% a week. If you can hit 10% a\nweek you're doing exceptionally well. If you can only manage 1%,\nit's a sign you haven't yet figured out what you're doing.",
+      "zh": "在 YC 期间，每周 5-7% 是一个不错的增长率。如果能做到每周 10%，那就是表现极为出色。如果只能做到 1%，说明你还没搞清楚自己在做什么。"
+    },
+    {
+      "en": "The best thing to measure the growth rate of is revenue. The next\nbest, for startups that aren't charging initially, is active users.\nThat's a reasonable proxy for revenue growth because whenever the\nstartup does start trying to make money, their revenues will probably\nbe a constant multiple of active users. \n[7]",
+      "zh": "衡量增长率最好的指标是收入。其次是活跃用户数，适用于那些一开始还不收费的创业公司。这是收入增长的一个合理替代指标，因为无论创业公司什么时候开始尝试赚钱，它的收入很可能都是活跃用户数的一个固定倍数。[7]"
+    },
+    {
+      "en": "We usually advise startups to pick a growth rate they think they\ncan hit, and then just try to hit it every week. The key word here\nis \"just.\" If they decide to grow at 7% a week and they hit that\nnumber, they're successful for that week. There's nothing more\nthey need to do. But if they don't hit it, they've failed in the\nonly thing that mattered, and should be correspondingly alarmed.",
+      "zh": "我们通常建议创业公司选一个自己认为能达到的增长率，然后就只管每周去达到它。这里的关键词是\"只管\"。如果他们决定每周增长 7%，并且达到了这个数字，那这一周他们就是成功的，不需要再做别的什么。但如果没达到，他们就是在唯一重要的事情上失败了，理应相应地感到警觉。"
+    },
+    {
+      "en": "Programmers will recognize what we're doing here. We're turning\nstarting a startup into an optimization problem. And anyone who\nhas tried optimizing code knows how wonderfully effective that sort\nof narrow focus can be. Optimizing code means taking an existing\nprogram and changing it to use less of something, usually time or\nmemory. You don't have to think about what the program should do,\njust make it faster. For most programmers this is very satisfying\nwork. The narrow focus makes it a sort of puzzle, and you're\ngenerally surprised how fast you can solve it.",
+      "zh": "程序员会认出我们在做什么：我们把创办一家创业公司变成了一个优化问题。任何试过优化代码的人都知道，这种狭窄的聚焦有多么惊人的效果。优化代码意味着拿一个已有的程序，改造它，让它少消耗某种资源，通常是时间或内存。你不必去想这个程序应该做什么，只要让它更快就行。对大多数程序员来说，这是非常令人满足的工作。狭窄的聚焦让它变成一种解谜，而你通常会惊讶于自己能多快解开它。"
+    },
+    {
+      "en": "Focusing on hitting a growth rate reduces the otherwise bewilderingly\nmultifarious problem of starting a startup to a single problem.\nYou can use that target growth rate to make all your decisions for\nyou; anything that gets you the growth you need is ipso facto right.\nShould you spend two days at a conference? Should you hire another\nprogrammer? Should you focus more on marketing? Should you spend\ntime courting some big customer? Should you add x feature? Whatever\ngets you your target growth rate. \n[8]",
+      "zh": "专注于达到某个增长率，把原本纷繁复杂到令人茫然的创业问题，简化成了一个单一的问题。你可以用那个目标增长率来替你做所有决定：任何能带来你所需增长的做法，本身就（ipso facto）是对的。该不该花两天去参加一个会议？该不该再招一个程序员？该不该更侧重市场营销？该不该花时间去讨好某个大客户？该不该加上 x 功能？看哪个能让你达到目标增长率。[8]"
+    },
+    {
+      "en": "Judging yourself by weekly growth doesn't mean you can look no more\nthan a week ahead. Once you experience the pain of missing your\ntarget one week (it was the only thing that mattered, and you failed\nat it), you become interested in anything that could spare you such\npain in the future. So you'll be willing for example to hire another\nprogrammer, who won't contribute to this week's growth but perhaps\nin a month will have implemented some new feature that will get you\nmore users. But only if (a) the distraction of hiring someone\nwon't make you miss your numbers in the short term, and (b) you're\nsufficiently worried about whether you can keep hitting your numbers\nwithout hiring someone new.",
+      "zh": "用每周增长来评判自己，并不意味着你只能往前看一周。一旦你体验过某一周没达到目标的痛苦（那是唯一重要的事，而你失败了），你就会对任何能让你将来免受这种痛苦的事情产生兴趣。所以你会愿意比如再招一个程序员——他对本周的增长没有贡献，但也许一个月后就能实现某个新功能，带来更多用户。但前提是：(a) 招人带来的分心不会让你短期内达不到数字；(b) 你足够担心，如果不招新人，自己还能不能持续达到这些数字。"
+    },
+    {
+      "en": "It's not that you don't think about the future, just that you think\nabout it no more than necessary.",
+      "zh": "不是不去想未来，只是对未来的考虑不超过必要的程度。"
+    },
+    {
+      "en": "In theory this sort of hill-climbing could get a startup into\ntrouble. They could end up on a local maximum. But in practice\nthat never happens. Having to hit a growth number every week forces\nfounders to act, and acting versus not acting is the high bit of\nsucceeding. Nine times out of ten, sitting around strategizing is\njust a form of procrastination. Whereas founders' intuitions about\nwhich hill to climb are usually better than they realize. Plus the\nmaxima in the space of startup ideas are not spiky and isolated.\nMost fairly good ideas are adjacent to even better ones.",
+      "zh": "理论上，这种爬山式的做法可能让创业公司陷入麻烦，它们可能停在一个局部最大值上。但实践中这从未发生过。每周都必须达到一个增长数字，会迫使创始人行动，而行动与否才是成功与否的最高位。十次里有九次，坐在那里空谈战略只是一种拖延。相反，创始人对于该爬哪座山的直觉，通常比他们自己以为的要好。此外，创业想法这个空间里的各个极大值并不是尖峭孤立的，大多数还不错的想法旁边，就挨着更好的想法。"
+    },
+    {
+      "en": "The fascinating thing about optimizing for growth is that it can\nactually discover startup ideas. You can use the need for growth\nas a form of evolutionary pressure. If you start out with some\ninitial plan and modify it as necessary to keep hitting, say, 10%\nweekly growth, you may end up with a quite different company than\nyou meant to start. But anything that grows consistently at 10% a\nweek is almost certainly a better idea than you started with.",
+      "zh": "为增长做优化，最迷人的地方在于它真的能发现创业想法。你可以把增长的需求当作一种进化压力。如果你从某个初始计划出发，为了持续达到比如每周 10% 的增长而不断修改它，最后你可能得到一家与你原本打算创办的公司相当不同的公司。但任何能持续以每周 10% 的速度增长的东西，几乎肯定比你最初的想法更好。"
+    },
+    {
+      "en": "There's a parallel here to small businesses. Just as the constraint\nof being located in a particular neighborhood helps define a bar,\nthe constraint of growing at a certain rate can help define a\nstartup.",
+      "zh": "这里和小生意有个相似之处。正如\"必须开在某个特定街区\"这个约束有助于定义一家酒吧，\"必须以某个速度增长\"这个约束也有助于定义一家创业公司。"
+    },
+    {
+      "en": "You'll generally do best to follow that constraint wherever it leads\nrather than being influenced by some initial vision, just as a\nscientist is better off following the truth wherever it leads rather\nthan being influenced by what he wishes were the case. When Richard\nFeynman said that the imagination of nature was greater than the\nimagination of man, he meant that if you just keep following the\ntruth you'll discover cooler things than you could ever have made\nup. For startups, growth is a constraint much like truth. Every\nsuccessful startup is at least partly a product of the imagination\nof growth. \n[9]",
+      "zh": "一般来说，你最好顺着这个约束走，它把你带到哪里就去哪里，而不是受某个最初愿景的影响；就像科学家最好追随真相，真相把他带到哪里就去哪里，而不是受他希望事情是什么样子的影响。理查德·费曼说自然的想象力胜过人的想象力，他的意思是：只要你一直追随真相，你会发现比你所能凭空编造出来的更酷的东西。对创业公司来说，增长就是一种很像真相的约束。每一家成功的创业公司，至少有一部分是增长之想象力的产物。[9]"
+    },
+    {
+      "en": "It's hard to find something that grows consistently at several\npercent a week, but if you do you may have found something surprisingly\nvaluable. If we project forward we see why.",
+      "zh": "要找到能持续每周增长几个百分点的东西很难，但如果你找到了，你可能就发现了某种价值惊人的东西。往前推算一下，就能明白为什么。"
+    },
+    {
+      "en": "A company that grows at 1% a week will grow 1.7x a year, whereas a\ncompany that grows at 5% a week will grow 12.6x. A company making\n$1000 a month (a typical number early in YC) and growing at 1% a\nweek will 4 years later be making $7900 a month, which is less than\na good programmer makes in salary in Silicon Valley. A startup\nthat grows at 5% a week will in 4 years be making $25 million a\nmonth. \n[10]",
+      "zh": "一家每周增长 1% 的公司，一年会增长 1.7 倍；而每周增长 5% 的公司，一年会增长 12.6 倍。一家月收入 1000 美元（YC 早期常见的数字）、每周增长 1% 的公司，四年后月收入是 7900 美元，还不如硅谷一个好程序员的工资。而一家每周增长 5% 的创业公司，四年后月收入会是 2500 万美元。[10]"
+    },
+    {
+      "en": "Our ancestors must rarely have encountered cases of exponential\ngrowth, because our intuitions are no guide here. What happens\nto fast growing startups tends to surprise even the founders.",
+      "zh": "我们的祖先一定很少遇到指数增长的情形，因为在这方面我们的直觉完全靠不住。快速增长的创业公司身上发生的事，往往连创始人自己都感到意外。"
+    },
+    {
+      "en": "Small variations in growth rate produce qualitatively different\noutcomes. That's why there's a separate word for startups, and why\nstartups do things that ordinary companies don't, like raising money\nand getting acquired. And, strangely enough, it's also why they\nfail so frequently.",
+      "zh": "增长率上的微小差异，会带来性质上截然不同的结果。这就是为什么要有一个专门的词来称呼创业公司，也是为什么创业公司会做普通公司不做的事，比如融资和被收购。而且，说来奇怪，这也是它们为什么如此频繁地失败。"
+    },
+    {
+      "en": "Considering how valuable a successful startup can become, anyone\nfamiliar with the concept of expected value would be surprised if\nthe failure rate weren't high. If a successful startup could make\na founder $100 million, then even if the chance of succeeding were\nonly 1%, the expected value of starting one would be $1 million.\nAnd the probability of a group of sufficiently smart and determined\nfounders succeeding on that scale might be significantly over 1%.\nFor the right people &mdash; e.g. the young Bill Gates &mdash; the probability\nmight be 20% or even 50%. So it's not surprising that so many want\nto take a shot at it. In an efficient market, the number of failed\nstartups should be proportionate to the size of the successes. And\nsince the latter is huge the former should be too. \n[11]",
+      "zh": "考虑到一家成功的创业公司能变得多么值钱，任何熟悉期望值概念的人，如果听到失败率不高，反倒会觉得惊讶。如果一家成功的创业公司能让创始人赚到 1 亿美元，那么即便成功的概率只有 1%，创办一家创业公司的期望值也有 100 万美元。而一群足够聪明、足够坚定的创始人取得那种量级成功的概率，可能显著高于 1%。对合适的人来说——比如年轻时的比尔·盖茨——这个概率可能是 20%，甚至 50%。所以有这么多人想试一把，并不奇怪。在一个有效市场里，失败的创业公司数量应该与成功的规模成比例。既然后者巨大，前者也应该巨大。[11]"
+    },
+    {
+      "en": "What this means is that at any given time, the great majority of\nstartups will be working on something that's never going to go\nanywhere, and yet glorifying their doomed efforts with the grandiose\ntitle of \"startup.\"",
+      "zh": "这意味着，在任何给定的时刻，绝大多数创业公司都在做一件永远不会有出路的事，却还用\"创业公司\"这个宏大的名号，为自己注定失败的努力贴金。"
+    },
+    {
+      "en": "This doesn't bother me. It's the same with other high-beta vocations,\nlike being an actor or a novelist. I've long since gotten used to\nit. But it seems to bother a lot of people, particularly those\nwho've started ordinary businesses. Many are annoyed that these\nso-called startups get all the attention, when hardly any of them\nwill amount to anything.",
+      "zh": "这并不让我困扰。其他高风险高回报的行当也一样，比如当演员或写小说。我早就习惯了。但这似乎让很多人不舒服，尤其是那些做普通生意的人。不少人愤愤不平：这些所谓的创业公司凭什么占尽风头，明明其中几乎没几家能成事。"
+    },
+    {
+      "en": "If they stepped back and looked at the whole picture they might be\nless indignant. The mistake they're making is that by basing their\nopinions on anecdotal evidence they're implicitly judging by the\nmedian rather than the average. If you judge by the median startup,\nthe whole concept of a startup seems like a fraud. You have to\ninvent a bubble to explain why founders want to start them or\ninvestors want to fund them. But it's a mistake to use the median\nin a domain with so much variation. If you look at the average\noutcome rather than the median, you can understand why investors\nlike them, and why, if they aren't median people, it's a rational\nchoice for founders to start them.",
+      "zh": "如果他们退一步看全局，或许就不会这么义愤填膺。他们的错误在于：凭个别见闻下判断，实际上是在用中位数而不是平均数来衡量。如果以中位数的那家创业公司为准，\"创业公司\"这个概念简直像一场骗局——你只能虚构出一个泡沫，才能解释为什么创始人想创办它们、投资人愿意投钱给它们。但在一个差异如此悬殊的领域里用中位数，本身就是错的。如果你看的是平均结果而非中位数，就能明白投资人为什么青睐它们，也能明白：只要创始人不是那种平庸之辈，创办创业公司对他们来说就是理性的选择。"
+    },
+    {
+      "en": "Why do investors like startups so much? Why are they so hot to\ninvest in photo-sharing apps, rather than solid money-making\nbusinesses? Not only for the obvious reason.",
+      "zh": "投资人为什么这么喜欢创业公司？为什么他们热衷于投照片分享应用，而不是那些稳稳赚钱的生意？原因不只是那个显而易见的理由。"
+    },
+    {
+      "en": "The test of any investment is the ratio of return to risk. Startups\npass that test because although they're appallingly risky, the\nreturns when they do succeed are so high. But that's not the only\nreason investors like startups. An ordinary slower-growing business\nmight have just as good a ratio of return to risk, if both were\nlower. So why are VCs interested only in high-growth companies?\nThe reason is that they get paid by getting their capital back,\nideally after the startup IPOs, or failing that when it's acquired.",
+      "zh": "衡量任何投资的标准，都是回报与风险之比。创业公司能通过这项检验，因为尽管它们风险高得吓人，一旦成功，回报也高得惊人。但这并不是投资人偏爱创业公司的唯一原因。一家增长较慢的普通生意，如果回报和风险都更低一些，回报风险比也可能同样出色。那为什么 VC 只对高增长公司感兴趣？原因在于，他们的收益来自把本金拿回来——最理想的情况是创业公司 IPO，退而求其次是被收购。"
+    },
+    {
+      "en": "The other way to get returns from an investment is in the form of\ndividends. Why isn't there a parallel VC industry that invests in\nordinary companies in return for a percentage of their profits?\nBecause it's too easy for people who control a private company to\nfunnel its revenues to themselves (e.g. by buying overpriced\ncomponents from a supplier they control) while making it look like\nthe company is making little profit. Anyone who invested in private\ncompanies in return for dividends would have to pay close attention\nto their books.",
+      "zh": "从投资中获取回报的另一条路是分红。为什么没有一个与之平行的 VC 行业，专门投资普通公司、换取其利润的一定比例？因为控制一家非上市公司的人，太容易把营收悄悄输送给自己（比如向自己控制的供应商高价采购零部件），同时把账面做得像是几乎不赚钱。任何靠分红从非上市公司获取回报的投资人，都得死死盯住它们的账本。"
+    },
+    {
+      "en": "The reason VCs like to invest in startups is not simply the returns,\nbut also because such investments are so easy to oversee. The\nfounders can't enrich themselves without also enriching the investors.\n[12]",
+      "zh": "VC 之所以愿意投创业公司，不只是因为回报，还因为这类投资极易监督。创始人没法在让自己发财的同时不让投资人一起发财。[12]"
+    },
+    {
+      "en": "Why do founders want to take the VCs' money? Growth, again. The\nconstraint between good ideas and growth operates in both directions.\nIt's not merely that you need a scalable idea to grow. If you have\nsuch an idea and don't grow fast enough, competitors will. Growing\ntoo slowly is particularly dangerous in a business with network\neffects, which the best startups usually have to some degree.",
+      "zh": "创始人为什么要拿 VC 的钱？还是因为增长。好想法与增长之间的约束是双向的。不只是说你需要一个可规模化的想法才能增长；如果你有了这样的想法却增长得不够快，竞争对手就会替你增长。在有网络效应的生意里，增长过慢尤其危险——而最好的创业公司通常多少都带有网络效应。"
+    },
+    {
+      "en": "Almost every company needs some amount of funding to get started.\nBut startups often raise money even when they are or could be\nprofitable. It might seem foolish to sell stock in a profitable\ncompany for less than you think it will later be worth, but it's\nno more foolish than buying insurance. Fundamentally that's how\nthe most successful startups view fundraising. They could grow the\ncompany on its own revenues, but the extra money and help supplied\nby VCs will let them grow even faster. Raising money lets you\nchoose your growth rate.",
+      "zh": "几乎每家公司起步时都需要一笔资金。但创业公司常常在自己已经盈利、或者本可以盈利的情况下仍然融资。把一家盈利公司的股份，以低于你预期它未来价值的价格卖掉，看起来似乎很傻，但这跟买保险一样并不傻。最成功的创业公司基本上就是这么看待融资的：靠自身营收也能把公司做大，但 VC 提供的额外资金和帮助能让它们长得更快。融资让你可以自己选择增长速度。"
+    },
+    {
+      "en": "Money to grow faster is always at the command of the most successful\nstartups, because the VCs need them more than they need the VCs.\nA profitable startup could if it wanted just grow on its own revenues.\nGrowing slower might be slightly dangerous, but chances are it\nwouldn't kill them. Whereas VCs need to invest in startups, and\nin particular the most successful startups, or they'll be out of\nbusiness. Which means that any sufficiently promising startup will\nbe offered money on terms they'd be crazy to refuse. And yet because\nof the scale of the successes in the startup business, VCs can still\nmake money from such investments. You'd have to be crazy to believe\nyour company was going to become as valuable as a high growth rate\ncan make it, but some do.",
+      "zh": "最成功的创业公司随时都能拿到加速增长所需的钱，因为 VC 需要它们，胜过它们需要 VC。一家盈利的创业公司如果愿意，完全可以只靠自身营收增长。长得慢一点也许略有风险，但大概率不至于要了它的命。反过来，VC 必须投创业公司，尤其是那些最成功的创业公司，否则就得关门。这意味着，任何足够有前景的创业公司，都会收到条件好到拒绝就是犯傻的投资报价。而由于创业这一行成功案例的体量之大，VC 即便按这样的条件投进去，仍然能赚到钱。要相信自己的公司真能值到高增长率所允许的那个上限，你得是个疯子——但确实有人这么相信。"
+    },
+    {
+      "en": "Pretty much every successful startup will get acquisition offers\ntoo. Why? What is it about startups that makes other companies\nwant to buy them? \n[13]",
+      "zh": "几乎每一家成功的创业公司也都会收到收购报价。为什么？创业公司身上有什么东西，让别的公司想买下它们？[13]"
+    },
+    {
+      "en": "Fundamentally the same thing that makes everyone else want the stock\nof successful startups: a rapidly growing company is valuable. It's\na good thing eBay bought Paypal, for example, because Paypal is now\nresponsible for 43% of their sales and probably more of their growth.",
+      "zh": "根本上，跟所有人想买成功创业公司股票的理由是一样的：一家快速增长的公司很值钱。比如 eBay 收购 PayPal 就是件好事，因为如今 PayPal 贡献了 eBay 43% 的销售额，对增长的贡献恐怕还要更高。"
+    },
+    {
+      "en": "But acquirers have an additional reason to want startups. A rapidly\ngrowing company is not merely valuable, but dangerous. If it keeps\nexpanding, it might expand into the acquirer's own territory. Most\nproduct acquisitions have some component of fear. Even if an\nacquirer isn't threatened by the startup itself, they might be\nalarmed at the thought of what a competitor could do with it. And\nbecause startups are in this sense doubly valuable to acquirers,\nacquirers will often pay more than an ordinary investor would. \n[14]",
+      "zh": "但收购方还有一层额外的理由想要创业公司。一家快速增长的公司不只值钱，还很危险。如果它继续扩张，就可能扩到收购方自己的地盘上。大多数产品收购里都掺着几分恐惧。即便收购方本身并未受到这家创业公司的威胁，一想到竞争对手拿下它之后会做什么，也会心里发慌。正因为创业公司对收购方而言具有这种双重价值，收购方往往愿意付出比普通投资人更高的价钱。[14]"
+    },
+    {
+      "en": "The combination of founders, investors, and acquirers forms a natural\necosystem. It works so well that those who don't understand it are\ndriven to invent conspiracy theories to explain how neatly things\nsometimes turn out. Just as our ancestors did to explain the\napparently too neat workings of the natural world. But there is\nno secret cabal making it all work.",
+      "zh": "创始人、投资人和收购方的组合，构成了一个天然的生态系统。它运转得如此顺畅，以至于看不懂它的人只好编出阴谋论，来解释事情有时怎么会配合得这么严丝合缝——就像我们的祖先为了解释自然界那些看似过于精巧的运作机制所做的那样。但其实并没有什么秘密集团在幕后操盘。"
+    },
+    {
+      "en": "If you start from the mistaken assumption that Instagram was\nworthless, you have to invent a secret boss to force Mark Zuckerberg\nto buy it. To anyone who knows Mark Zuckerberg, that is the reductio\nad absurdum of the initial assumption. The reason he bought Instagram\nwas that it was valuable and dangerous, and what made it so was\ngrowth.",
+      "zh": "如果你一开始就错误地假定 Instagram 一文不值，那你就不得不虚构出一个幕后大佬，逼着马克·扎克伯格把它买下来。对任何了解扎克伯格的人来说，这恰恰是对最初那个假设的归谬。他买下 Instagram，是因为它既值钱又危险，而让它兼具这两点的，正是增长。"
+    },
+    {
+      "en": "If you want to understand startups, understand growth. Growth\ndrives everything in this world. Growth is why startups usually\nwork on technology &mdash; because ideas for fast growing companies are\nso rare that the best way to find new ones is to discover those\nrecently made viable by change, and technology is the best source\nof rapid change. Growth is why it's a rational choice economically\nfor so many founders to try starting a startup: growth makes the\nsuccessful companies so valuable that the expected value is high\neven though the risk is too. Growth is why VCs want to invest in\nstartups: not just because the returns are high but also because\ngenerating returns from capital gains is easier to manage than\ngenerating returns from dividends. Growth explains why the most\nsuccessful startups take VC money even if they don't need to: it\nlets them choose their growth rate. And growth explains why\nsuccessful startups almost invariably get acquisition offers. To\nacquirers a fast-growing company is not merely valuable but dangerous\ntoo.",
+      "zh": "想理解创业公司，就去理解增长。这个世界里的一切都由增长驱动。增长解释了为什么创业公司通常做技术——因为能支撑快速增长的想法极其稀缺，找到新想法的最佳途径，就是去发现那些因变化而刚刚变得可行的机会，而技术是剧烈变化最好的来源。增长解释了为什么这么多创始人选择创业在经济上是理性的：增长让成功的公司价值极高，因此即便风险同样很高，期望值依然可观。增长解释了为什么 VC 想投创业公司：不只因为回报高，还因为靠资本增值获取回报，比靠分红获取回报更容易管理。增长解释了为什么最成功的创业公司即便不缺钱也要拿 VC 的钱：这让它们能自己选择增长速度。增长也解释了为什么成功的创业公司几乎无一例外会收到收购报价——对收购方来说，一家快速增长的公司不只值钱，而且危险。"
+    },
+    {
+      "en": "It's not just that if you want to succeed in some domain, you have\nto understand the forces driving it. Understanding growth is what\nstarting a startup consists of. What you're really doing (and\nto the dismay of some observers, all you're really doing) when you\nstart a startup is committing to solve a harder type of problem\nthan ordinary businesses do. You're committing to search for one\nof the rare ideas that generates rapid growth. Because these ideas\nare so valuable, finding one is hard. The startup is the embodiment\nof your discoveries so far. Starting a startup is thus very much\nlike deciding to be a research scientist: you're not committing to\nsolve any specific problem; you don't know for sure which problems\nare soluble; but you're committing to try to discover something no\none knew before. A startup founder is in effect an economic research\nscientist. Most don't discover anything that remarkable, but some\ndiscover relativity.",
+      "zh": "问题不只在于：想在某个领域成功，你就得理解驱动它的力量。理解增长，本身就是创业的全部内容。当你创办一家创业公司时，你真正在做的事（而在某些旁观者看来沮丧的是，你唯一在做的事）就是承诺去解决一类比普通生意更难的问题。你承诺去寻找那些能催生快速增长的稀有想法之一。正因为这些想法如此值钱，找到一个才如此之难。这家创业公司，就是你迄今为止所有发现的化身。因此，创办创业公司很像决定去做一名科研工作者：你并没有承诺解决某个具体问题；你也不确定哪些问题是有解的；但你承诺要去尝试发现前人未知的东西。创业者实际上就是经济学领域的科研工作者。大多数人发现不了什么了不起的东西，但有些人发现了相对论。"
+    },
+    {
+      "en": "[1]\nStrictly speaking it's not lots of customers you need but a big\nmarket, meaning a high product of number of customers times how\nmuch they'll pay. But it's dangerous to have too few customers\neven if they pay a lot, or the power that individual customers have\nover you could turn you into a de facto consulting firm. So whatever\nmarket you're in, you'll usually do best to err on the side of\nmaking the broadest type of product for it.",
+      "zh": "[1]\n严格来说，你需要的不是大量客户，而是一个大市场，也就是客户数量乘以他们愿意支付的金额，这个乘积要足够大。但客户太少也很危险，哪怕他们付得起高价——单个客户对你拥有的话语权，可能把你变成一家事实上的咨询公司。所以无论身处哪个市场，通常最稳妥的做法都是宁可偏向为该市场做覆盖面最广的那类产品。"
+    },
+    {
+      "en": "[2]\nOne year at Startup School David Heinemeier Hansson encouraged\nprogrammers who wanted to start businesses to use a restaurant as\na model. What he meant, I believe, is that it's fine to start\nsoftware companies constrained in (a) in the same way a restaurant\nis constrained in (b). I agree. Most people should not try to\nstart startups.",
+      "zh": "[2]\n有一年在 Startup School 上，David Heinemeier Hansson 鼓励想创业的程序员把餐馆当作参照模型。我想他的意思是：软件公司受到 (a) 的限制，就像餐馆受到 (b) 的限制一样，这没什么问题，可以这样起步。我同意。大多数人都不该去尝试创办 startup。"
+    },
+    {
+      "en": "[3]\nThat sort of stepping back is one of the things we focus on at\nY Combinator. It's common for founders to have discovered something\nintuitively without understanding all its implications. That's\nprobably true of the biggest discoveries in any field.",
+      "zh": "[3]\n这种退后一步、把道理想透的工作，正是我们在 Y Combinator 重点做的事情之一。创始人常常凭直觉发现了某样东西，却并不理解它的全部含义。任何领域里最重大的发现，大概都是如此。"
+    },
+    {
+      "en": "[4]\nI got it wrong in \"How to Make Wealth\" when I said that a\nstartup was a small company that takes on a hard technical\nproblem. That is the most common recipe but not the only one.",
+      "zh": "[4]\n我在《How to Make Wealth》里说错了一点：我把 startup 定义为一家攻克某个技术难题的小公司。那是最常见的配方，但不是唯一的配方。"
+    },
+    {
+      "en": "[5]\nIn principle companies aren't limited by the size of the markets\nthey serve, because they could just expand into new markets. But\nthere seem to be limits on the ability of big companies to do that.\nWhich means the slowdown that comes from bumping up against the\nlimits of one's markets is ultimately just another way in which\ninternal limits are expressed.",
+      "zh": "[5]\n原则上，公司并不受它所服务的市场规模的限制，因为它完全可以扩张到新市场去。但大公司这么做的能力似乎是有上限的。这意味着，撞上自身市场天花板而带来的增速放缓，归根结底只是内部局限的另一种表现形式。"
+    },
+    {
+      "en": "It may be that some of these limits could be overcome by changing\nthe shape of the organization &mdash; specifically by sharding it.",
+      "zh": "这些局限中，有一些或许可以通过改变组织形态来克服——具体来说，就是把它拆分成多个独立单元（sharding）。"
+    },
+    {
+      "en": "[6]\nThis is, obviously, only for startups that have already launched\nor can launch during YC. A startup building a new database will\nprobably not do that. On the other hand, launching something small\nand then using growth rate as evolutionary pressure is such a\nvaluable technique that any company that could start this way\nprobably should.",
+      "zh": "[6]\n显然，这只适用于已经发布产品、或者能在 YC 期间发布产品的 startup。一家做新数据库的 startup 大概做不到这一点。但另一方面，先推出一个小东西，再把增长率当作进化压力，这个技巧实在太有价值了，任何能这样起步的公司恐怕都应该这么做。"
+    },
+    {
+      "en": "[7]\nIf the startup is taking the Facebook/Twitter route and building\nsomething they hope will be very popular but from which they don't\nyet have a definite plan to make money, the growth rate has to be\nhigher, even though it's a proxy for revenue growth, because such\ncompanies need huge numbers of users to succeed at all.",
+      "zh": "[7]\n如果这家 startup 走的是 Facebook/Twitter 那条路——做一个他们希望会非常流行、但还没有明确赚钱计划的东西——那么增长率的要求就得更高，尽管它只是营收增长的替代指标，因为这类公司需要海量用户才有可能成功。"
+    },
+    {
+      "en": "Beware too of the edge case where something spreads rapidly but the\nchurn is high as well, so that you have good net growth till you run\nthrough all the potential users, at which point it suddenly stops.",
+      "zh": "还要警惕一种边缘情况：东西传播得很快，但流失率也很高，于是你在耗尽所有潜在用户之前一直有不错的净增长，等到那一刻，增长就突然停了。"
+    },
+    {
+      "en": "[8]\nWithin YC when we say it's ipso facto right to do whatever gets\nyou growth, it's implicit that this excludes trickery like buying\nusers for more than their lifetime value, counting users as active\nwhen they're really not, bleeding out invites at a regularly\nincreasing rate to manufacture a perfect growth curve, etc. Even\nif you were able to fool investors with such tricks, you'd ultimately\nbe hurting yourself, because you're throwing off your own compass.",
+      "zh": "[8]\n在 YC 内部，当我们说凡是能带来增长的做法本身就理所当然正确时，隐含的前提是这不包括各种花招：比如用高于用户终身价值的成本去买用户，把实际上并不活跃的用户算作活跃用户，按稳步递增的节奏放出邀请码来伪造一条完美的增长曲线，等等。就算你能用这些手段骗过投资人，最终受损的还是你自己，因为你把自己的指南针搞乱了。"
+    },
+    {
+      "en": "[9]\nWhich is why it's such a dangerous mistake to believe that\nsuccessful startups are simply the embodiment of some brilliant\ninitial idea. What you're looking for initially is not so much a\ngreat idea as an idea that could evolve into a great one. The\ndanger is that promising ideas are not merely blurry versions of\ngreat ones. They're often different in kind, because the early\nadopters you evolve the idea upon have different needs from the\nrest of the market. For example, the idea that evolves into Facebook\nisn't merely a subset of Facebook; the idea that evolves into\nFacebook is a site for Harvard undergrads.",
+      "zh": "[9]\n这也正是为什么，认为成功的 startup 不过是某个绝妙初始想法的化身，是一个如此危险的错误。你最初要找的，与其说是一个好想法，不如说是一个能进化成好想法的想法。危险之处在于，有潜力的想法并不只是伟大想法的模糊版本。它们往往在性质上就不一样，因为你用来打磨想法的那些早期用户，需求和市场上其余的人并不相同。举例来说，最终进化成 Facebook 的那个想法，并不只是 Facebook 的一个子集；那个想法是一个面向哈佛本科生的网站。"
+    },
+    {
+      "en": "[10]\nWhat if a company grew at 1.7x a year for a really long time?\nCould it not grow just as big as any successful startup? In principle\nyes, of course. If our hypothetical company making $1000 a month\ngrew at 1% a week for 19 years, it would grow as big as a company\ngrowing at 5% a week for 4 years. But while such trajectories may\nbe common in, say, real estate development, you don't see them much\nin the technology business. In technology, companies that grow\nslowly tend not to grow as big.",
+      "zh": "[10]\n要是一家公司以每年 1.7 倍的速度增长，而且持续很久呢？它难道不能长得和任何成功的 startup 一样大吗？原则上当然可以。假设我们那家月入 1000 美元的公司以每周 1% 的速度增长 19 年，它的规模就会和一家以每周 5% 的速度增长 4 年的公司相当。但这种轨迹在房地产开发之类的行业也许很常见，在科技行业却很少见。在科技行业，增长慢的公司往往长不大。"
+    },
+    {
+      "en": "[11]\nAny expected value calculation varies from person to person\ndepending on their utility function for money. I.e. the first\nmillion is worth more to most people than subsequent millions. How\nmuch more depends on the person. For founders who are younger or\nmore ambitious the utility function is flatter. Which is probably\npart of the reason the founders of the most successful startups of\nall tend to be on the young side.",
+      "zh": "[11]\n任何期望值的计算都因人而异，取决于各人对金钱的效用函数。也就是说，对大多数人而言，第一个一百万比之后的几个一百万更值钱。至于值钱多少，因人而异。对更年轻或更有野心的创始人来说，这条效用函数曲线更平缓。这大概也是为什么，有史以来最成功的那些 startup，创始人往往偏年轻。"
+    },
+    {
+      "en": "[12]\nMore precisely, this is the case in the biggest winners, which\nis where all the returns come from. A startup founder could pull\nthe same trick of enriching himself at the company's expense by\nselling them overpriced components. But it wouldn't be worth it\nfor the founders of Google to do that. Only founders of failing\nstartups would even be tempted, but those are writeoffs from the\nVCs' point of view anyway.",
+      "zh": "[12]\n更准确地说，这种情况出现在最大的赢家身上，而所有回报都来自这些赢家。startup 创始人也可以玩同样的把戏，向公司高价出售零部件，牺牲公司利益来让自己发财。但对 Google 的创始人来说，这么做不值得。只有失败的 startup 的创始人才会动这个念头，而从 VC 的角度看，那些公司反正都已经算作损失了。"
+    },
+    {
+      "en": "[13]\nAcquisitions fall into two categories: those where the acquirer\nwants the business, and those where the acquirer just wants the\nemployees. The latter type is sometimes called an HR acquisition.\nThough nominally acquisitions and sometimes on a scale that has a\nsignificant effect on the expected value calculation for potential\nfounders, HR acquisitions are viewed by acquirers as more akin to\nhiring bonuses.",
+      "zh": "[13]\n收购分两类：一类是收购方想要这门生意，另一类是收购方只想要这些人。后一类有时被称为 HR 收购（HR acquisition）。虽然名义上是收购，有时规模还大到足以显著影响潜在创始人的期望值计算，但在收购方看来，HR 收购更接近于招聘奖金。"
+    },
+    {
+      "en": "[14]\nI once explained this to some founders who had recently arrived\nfrom Russia. They found it novel that if you threatened a company\nthey'd pay a premium for you. \"In Russia they just kill you,\" they\nsaid, and they were only partly joking. Economically, the fact\nthat established companies can't simply eliminate new competitors\nmay be one of the most valuable aspects of the rule of law. And\nso to the extent we see incumbents suppressing competitors via\nregulations or patent suits, we should worry, not because it's a\ndeparture from the rule of law per se but from what the rule of law\nis aiming at.",
+      "zh": "[14]\n我曾把这件事解释给几位刚从俄罗斯来的创始人听。他们觉得很新奇：如果你威胁到一家公司，它反而会溢价把你买下来。\"在俄罗斯，他们直接把你干掉，\"他们说，而这只是半开玩笑。从经济角度看，成熟企业不能简单地消灭新竞争者，这一点或许是法治最有价值的方面之一。因此，当我们看到在位者通过监管或专利诉讼来压制竞争者时，就该警惕——不是因为这种做法本身背离了法治，而是因为它背离了法治所要达成的目标。"
+    },
+    {
+      "en": "Thanks to Sam Altman, Marc Andreessen, Paul Buchheit, Patrick\nCollison, Jessica Livingston, Geoff Ralston, and Harj Taggar for\nreading drafts of this.",
+      "zh": "感谢 Sam Altman、Marc Andreessen、Paul Buchheit、Patrick Collison、Jessica Livingston、Geoff Ralston 和 Harj Taggar 阅读本文草稿。"
+    }
+  ]
+}

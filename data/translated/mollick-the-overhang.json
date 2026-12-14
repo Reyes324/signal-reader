@@ -1,0 +1,114 @@
+{
+  "id": "mollick-the-overhang",
+  "title": "The Overhang",
+  "author": "Ethan Mollick",
+  "org": "沃顿商学院 / One Useful Thing",
+  "category": "AI 使用与未来",
+  "type": "essay",
+  "url": "https://www.oneusefulthing.org/p/the-overhang",
+  "wordCount": 2074,
+  "zhCharCount": 4029,
+  "audioFile": "/data/audio/mollick-the-overhang.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:48:00.053Z",
+  "summaryData": {
+    "title_zh": "The Overhang",
+    "one_liner": "",
+    "summary": "{\"title_zh\":\"能力过剩：AI 早已够用，是我们还没跟上\",\"one_liner\":\"真正的鸿沟不在未来模型有多强，而在现有 AI 的能力与人们实际用法之间的巨大落差。\",\"summary\":\"沃顿商学院教授 Ethan Mollick 指出，关于 AI 的焦虑大多聚焦于未来模型能否被控制，却忽略了一个更紧迫的事实：当下的 GPT-6 Astra 与 Fable 5.1 已足以重塑经济的大片版图，在恰当引导下能可靠完成人类数周的工作量。他用三个实验佐证：把 1977 年纯文字冒险游戏 Zork 变成可玩的 3D 动作游戏；从视频、照片和两份书目中逐帧辨认书脊，重建翁贝托·埃科藏书约 5000 册于 27000 个书架位，并把无法确认之处标注为猜测或未知、把镜头未及的书架画成迷雾；45 分钟内自主调用 Blender、配音、音乐与视频生成器，做出新书预告片。他将模型能力与实际使用之间的落差称为\"能力过剩\"（capability overhang），并提出四项人类优势——深度知识、广度知识、品味、能动性——作为人机协作的支点。对产品、技术与设计从业者的启发是：别在产出速度上与 A",
+    "key_points": [],
+    "quotes": [],
+    "tags": [
+      "AI 使用与未来"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "We are still on an exponential curve of AI development. I try to put out a Substack post every couple weeks or so, yet, as the pace speeds up, that sometimes feels too slow. In the weeks since my last post, we had the apparent cracking of one of the most famous problems in math by an AI (accompanied by controversy) and widespread discussions about the risks posed by AI and what to do about it (also accompanied by controversy). I think these concerns, along with a mounting set of other worries, come down to the same problem I have with my posts: how slowly our very human systems and processes work to keep up with the pace of AI development.",
+      "zh": "AI 的发展仍然处在一条指数曲线上。我尽量每隔两周左右在 Substack 上发一篇文章，但随着节奏越来越快，这个频率有时都显得太慢了。上一篇文章之后的这几周里，我们见证了 AI 看似攻克了数学界最著名的难题之一（伴随着争议），也看到了关于 AI 风险以及该如何应对的广泛讨论（同样伴随着争议）。我觉得这些担忧，加上不断累积的其他种种忧虑，归根结底和我写文章遇到的是同一个问题：我们那些非常\"人类\"的系统和流程，运转得太慢，跟不上 AI 发展的速度。"
+    },
+    {
+      "en": "I don't think the people worried about this are wrong, but I also think a sole focus on future AIs, as important as that is, ignores the fact that AI, right now, is already incredibly capable. In fact, the new GPT-6 Astra and Fable 5.1 are already enough for transformative impact in large sections of the economy and they can reliably do weeks worth of human work when properly guided and harnessed.",
+      "zh": "我不认为为此担忧的人错了，但我也觉得，只盯着未来的 AI——尽管这件事很重要——会忽略一个事实：眼下的 AI 已经强得惊人。事实上，新出的 GPT-6 Astra 和 Fable 5.1 已经足以在经济的大片领域带来变革性影响，只要引导和使用得当，它们能可靠地完成人类好几周的工作量。"
+    },
+    {
+      "en": "A few fun examples of that: I had GPT-6 Astra turn a 1977 text adventure game called Zork into a full 3D action-adventure game you can play. Zork has no graphics and each location is a paragraph of prose, so the AI had to decide what the white house looks like, what a grue looks like (the original only tells you that you are likely to be eaten by one in the dark), and how to turn &#8220;fight the troll&#8221; into an action sequence. I also had Fable 5.1 try to reconstruct Italian author Umberto Eco’s library in 3D. Eco kept tens of thousands of books in his Milan apartment and the AI could not find a floor plan, so it instead decided to work from a dozen videos, the foundation's photographs of each bookcase, and two library catalogues. It read spines frame by frame, inferred the rooms, and placed the 5,000 or so books it could identify among 27,000 shelf slots. It marked every book certain, guess, or unknown, and drew the bookcases the cameras never reached in fog. This task, like the Zork game and a lot of real-world work I have had the AI do recently, would have taken weeks of human work involving researchers, coders, and designers. But here we are.",
+      "zh": "举几个有意思的例子：我让 GPT-6 Astra 把 1977 年的一款文字冒险游戏 Zork 变成了一个可以直接玩的完整 3D 动作冒险游戏。Zork 没有任何画面，每个场景就是一段文字描述，所以 AI 得自己决定那栋白房子长什么样、grue 长什么样（原作只告诉你，在黑暗中你很可能被它吃掉），以及怎么把\"与巨魔战斗\"变成一段动作场面。我还让 Fable 5.1 试着用 3D 重建意大利作家翁贝托·埃科（Umberto Eco）的书房。埃科在米兰的公寓里藏了几万册书，AI 找不到户型图，于是改用十几段视频、基金会为每个书架拍的照片，以及两份藏书目录来做。它逐帧读取书脊，推断出房间布局，把能辨认出来的约 5,000 本书放进 27,000 个书架格位中。每本书它都标注为确定、猜测或未知，摄像机没拍到的书架则用迷雾画出来。这项任务，和 Zork 那个游戏、以及我最近让 AI 做的许多真实工作一样，换成人类要耗费数周，还得动用研究者、程序员和设计师。但现在，事情就这么做成了。"
+    },
+    {
+      "en": "My point is that, while there is a lot of debate over what future models will do, the current capabilities of existing models are barely being used, and are often not even well understood. For example, I did not know GPT-6 Astra could operate Blender (a sophisticated piece of 3D modelling software) until it did.",
+      "zh": "我想说的是：关于未来模型能做什么，争论很多；而现有模型当下的能力几乎没被用起来，甚至常常连了解都谈不上。比如，直到 GPT-6 Astra 真的动手之前，我都不知道它能操作 Blender（一款相当复杂的 3D 建模软件）。"
+    },
+    {
+      "en": "I gave it a copy of my upcoming book, Co-Existence, and asked it to create a trailer for the book from the perspective of an AI. Without clear instructions from me, it proceeded to use Blender and build out an entire animated 3D scene (not an easy task), along with a script with some jokes and reveals (I did reject the first joke it added, but the second was quite good). It then figured out how to generate voices and music and sound effects and gave me this film 45 minutes later. The final product feels a little more ominous than I would like, but that was the AI’s decision, not mine.",
+      "zh": "我把我即将出版的新书《Co-Existence》给了它一份，让它从一个 AI 的视角为这本书做个预告片。我没有给出明确指令，它就自行用 Blender 搭出了一整个 3D 动画场景（这可不是件轻松的活），还写了脚本，里面有些笑点和反转（它加的第一个笑话被我否掉了，第二个倒是相当不错）。接着它自己搞定了配音、音乐和音效的生成，45 分钟后把成片交给了我。最终成品比我想要的更阴森一点，但那是 AI 的决定，不是我的。"
+    },
+    {
+      "en": "To see how much further it could go, I prompted: &#8220;That’s good, but I actually want you to make an action movie trailer based on Co-Existence. Have fun with it. No more than 30 seconds.&#8221; Again, it wrote a script and made a 3D prototype in Blender. After I asked for a more cinematic version, it used the Blender animation as a storyboard, operated a video generator through my browser, and edited the generated shots into the final trailer. I gave some minor creative feedback, but never touched any production decision or even knew exactly how it was accomplishing its tasks. You can see the results here.",
+      "zh": "为了看看它还能走多远，我又提示道：\"不错，但我其实想要你基于《Co-Existence》做一个动作片预告片。放开玩。不超过 30 秒。\"它又一次写了脚本，并在 Blender 里做了个 3D 原型。在我要求更有电影感的版本之后，它把 Blender 动画当作分镜脚本，通过我的浏览器操作一个视频生成器，再把生成的镜头剪成最终的预告片。我只提了些小的创意反馈，从没插手任何制作决策，甚至不清楚它究竟是怎么完成这些任务的。成果可以在这里看到。"
+    },
+    {
+      "en": "There are plenty of flaws in these efforts that you can spot. But they are also examples of the AI exercising a kind of judgement and creativity, things that not long ago were considered uniquely human traits. And they were all done with just a fraction of the token budget of the ChatGPT account I pay for. I think these are fun demonstrations, but they are also a bit scary because AI is getting better at things that were once purely human. Still, none of these projects happened on their own. I chose them, I knew enough about Zork and Eco and my own book to see where the AI went wrong, and to ask for a second version when the first wasn't right. The capability overhang, the gap between what these models can do and what almost anyone is doing with them, is an opportunity because most people don't bring their own advantages to AI, and those who do get much more out of it.",
+      "zh": "这些尝试里有不少你能挑出来的毛病。但它们也展示了 AI 在运用某种判断力和创造力——不久之前，这些还被认为是人类独有的特质。而且这一切只用掉了我付费的 ChatGPT 账户 token 额度的一小部分。我觉得这些演示很好玩，但也有点吓人，因为 AI 在那些曾经纯属人类的领域越来越强。不过，这些项目没有一个是自己冒出来的。是我选了它们；我对 Zork、对埃科、对我自己的书了解足够多，才能看出 AI 哪里做错了，才能在第一版不对时要求再来一版。所谓\"能力过剩\"（capability overhang），指的是这些模型能做的事与几乎所有人实际用它们做的事之间的落差。这是一个机会，因为大多数人并没有把自己的优势带进 AI，而那些带进去的人，收获要多得多。"
+    },
+    {
+      "en": "That is why I think we will need to focus on the individual traits we have that remain useful even as AI abilities improve. You are not trying to compete with AI in producing outputs, that is a losing game. Instead, you want to use your human advantages as basis of working with AI to do things that neither of you could do alone. In my book, I outline four particular personal advantages that matter a lot if you want to use AI in unique and enhancing ways: deep knowledge, wide knowledge, taste, and agency.",
+      "zh": "正因如此，我认为我们需要关注自身那些即便在 AI 能力不断提升后依然有用的个人特质。你不是要和 AI 比谁产出得多，那是一场必输的游戏。相反，你要把自己的人类优势作为与 AI 协作的基础，去做你们任何一方单独都做不到的事。在我的书里，我列出了四种个人优势，如果你想以独特且能放大自身的方式使用 AI，它们至关重要：深度知识、广度知识、品味，以及能动性（agency）。"
+    },
+    {
+      "en": "# The Four Advantages",
+      "zh": "# 四种优势"
+    },
+    {
+      "en": "The first two advantages come from what you know. Deep knowledge is the expertise that comes from understanding a field or subject so well that you build intuition around it to quickly and accurately make decisions. It is how an experienced accountant can glance at a spreadsheet and know something is wrong, or how a golf pro can watch a swing and instantly understand the mistake the golfer is making. It is also why I could tell within seconds that the first trailer was more ominous than the book actually is. Deep knowledge is the realm of the specialist, and it is the only way to truly understand the shape of the Jagged Frontier, because only experts can understand the patterns of where AI succeeds or fails, at least in their area of expertise. It also helps you adapt to change because deep knowledge makes it easier to switch from being someone who does the work to someone who manages it. And recent work from Anthropic suggests that expertise also shapes the quality of what AI gives back. Experts not only get better work out of AI, they get more work out of it.",
+      "zh": "前两种优势来自你知道什么。深度知识是指你对某个领域或主题理解得足够透彻，以至于形成了直觉，能快速而准确地做出判断。这就是为什么一位资深会计扫一眼表格就知道哪里不对，或者一位高尔夫教练看一眼挥杆就能立刻明白球员错在哪。这也是为什么我几秒钟内就能判断出，第一版预告片比书本身更阴森。深度知识是专家的领地，也是真正理解\"锯齿状前沿\"（Jagged Frontier）形态的唯一途径，因为只有专家才能看懂 AI 在哪里成功、在哪里失败的模式——至少在他们自己的专业领域内是如此。它还能帮你适应变化，因为深度知识让你更容易从\"干活的人\"转变为\"管活的人\"。Anthropic 最近的研究还表明，专业程度也会影响 AI 回馈给你的东西的质量。专家不仅能从 AI 那里拿到更好的成果，还能拿到更多的成果。"
+    },
+    {
+      "en": "But you don’t just need deep knowledge, you also want wide knowledge. The training data for LLMs is a large swath of humanity’s vast output. The AI has learned something of design thinking and Bayesian reasoning and the Toyota Production System and Rogerian therapy and Marxist literary criticism. But AI tends not to volunteer any of these patterns unless you know to ask.",
+      "zh": "但你需要的不只是深度知识，还有广度知识。LLM 的训练数据涵盖了人类海量产出中的一大片。AI 学过一些设计思维、贝叶斯推理、丰田生产方式、罗杰斯疗法和马克思主义文学批评。但除非你知道该问，否则 AI 通常不会主动把这些套路端出来。"
+    },
+    {
+      "en": "This is where wide knowledge comes in. Lets take one example: the way AI handles design work. If you ever ask AI to create a webpage, it will have certain preferences, including a very annoying habit of adding little headlines on top of your headlines. If you don’t have any grounding in design, you may not realize that you need to ask the AI to stop &#8220;adding eyebrows&#8221; to the work. It is also how I knew that using a Blender animation as a storyboard for a video generator was a sensible way to make a film, and not the AI wandering off. If you do know the right terms, asking for changes is easy. To gain wide knowledge you need to read and study widely, across fields and formats and traditions. This is valuable in and of itself (the return of the liberal arts!) but doubly so in the age of AI",
+      "zh": "这就是广度知识派上用场的地方。举个例子：AI 处理设计工作的方式。如果你让 AI 做一个网页，它会有某些偏好，包括一个特别烦人的习惯——在你的大标题上面再加一行小标题。如果你没有一点设计基础，你可能根本意识不到，需要让 AI 别再给作品\"加眉毛\"了。同样，正因为我有这方面的知识，我才知道把 Blender 动画当作视频生成器的分镜脚本是拍片的一个合理做法，而不是 AI 跑偏了。如果你懂正确的术语，提出修改就很容易。要获得广度知识，你得广泛阅读和学习，跨越不同领域、不同形式、不同传统。这件事本身就有价值（博雅教育的回归！），而在 AI 时代，价值更是翻倍。"
+    },
+    {
+      "en": "Now let’s go back the videos and projects I demonstrated above... You may have reacted viscerally to one or another, or hated them all. You may have found a theme or idea you would like to see more of. In doing this, you are using the third human differentiator in the age of AI, taste. Before AI, making things was hard and slow. Writing a draft took hours. Generating twenty product concepts took a team a week. An academic paper could take years. The constraint was always making enough stuff. Now making is fast and cheap. The scarce resource is your ability to select among stuff using your own taste. Again, in the trailers, I rejected the first joke and kept the second. I asked for a more cinematic version. Those were the only decisions I made on the trailer, but they were based on my taste.",
+      "zh": "现在回到我上面展示的那些视频和项目……你可能对其中某一个产生了本能反应，也可能全都讨厌。你也可能发现了某个希望看到更多的主题或想法。在这个过程中，你用的正是 AI 时代的第三种人类差异化能力：品味。在 AI 之前，做东西又难又慢。写一稿要几个小时，产出二十个产品概念要一个团队忙一周，一篇学术论文可能要耗上数年。瓶颈永远是\"做出足够多的东西\"。如今制作又快又便宜，稀缺的资源变成了你凭自己的品味在众多成品中做选择的能力。还是拿预告片来说，我否掉了第一个笑话，留下了第二个；我要求了一个更有电影感的版本。关于这支预告片，我只做了这两个决定，但它们都基于我的品味。"
+    },
+    {
+      "en": "Some people have a taste for things that many people will find popular, others have a taste that is unique to them, and still others have a taste for what is novel and new. Yes, generative AI leads mostly to slop: a flood of work that is very similar to each other. But slop can be defeated by taste. Making great things with AI means knowing which AI outputs to keep, which to discard, and which to use as raw material for something the AI would never have generated on its own.",
+      "zh": "有些人的品味恰好迎合大众喜好，有些人的品味独属于自己，还有些人偏爱新奇独特的东西。没错，生成式 AI 产出的大多是\"垃圾内容\"（slop）：大量彼此雷同的作品蜂拥而至。但品味可以战胜这些垃圾内容。用 AI 做出好东西，意味着你知道哪些输出该留下、哪些该丢掉、哪些可以当作原材料，加工成 AI 自己永远生成不出来的东西。"
+    },
+    {
+      "en": "The final human advantage, agency, might be the most important and the hardest to talk about, because it is difficult to define and the subject of a lot of debate. But in the context of AI, I think it is a willingness to test the boundaries of what’s possible when everybody is equally confused about what AI can do. The jagged frontier is unmapped in your field, so agency is about becoming an explorer. It’s the difference between waiting for someone to tell you that AI can now do something, and discovering it yourself by trying. That is part of why I do so many weird AI experiments &#8212; like trying to get the AI to play games &#8212; it teaches me a lot about what AI can do.",
+      "zh": "人类的最后一项优势——能动性（agency）——也许最重要，却也最难说清楚，因为它难以定义，而且争议颇多。但在 AI 的语境下，我认为它是一种意愿：当所有人都同样搞不清 AI 能做什么时，你愿意去试探可能性的边界。在你自己的领域里，那道锯齿状的能力边界还没有被绘制出来，所以能动性意味着成为一名探险者。区别在于：是等着别人告诉你 AI 现在能做某件事了，还是自己动手尝试、亲自发现。这也是我做那么多古怪 AI 实验的原因之一——比如试着让 AI 玩游戏——这些实验让我对 AI 的能力有了很多了解。"
+    },
+    {
+      "en": "### An interlude about the pre-order bonus for my book",
+      "zh": "### 插播一段：我新书的预购福利"
+    },
+    {
+      "en": "I discuss these four advantages, and a lot more, in Co-Existence, which comes out October 20. If you pre-order it and let me know at co-existence.ai (pre-ordering really helps authors), we will send you a link to a free voice interview with an AI within a day or two. It asks you about what you know, what you like, and what you have tried, and then gives you a report on your own deep knowledge, wide knowledge, taste, and agency, along with use cases and prompts built around them.",
+      "zh": "我在《Co-Existence》一书中讨论了这四项优势，以及更多内容。这本书将于 10 月 20 日出版。如果你预购了这本书，并在 co-existence.ai 上告诉我（预购对作者真的帮助很大），我们会在一两天内给你发一个链接，让你免费体验一次与 AI 的语音访谈。它会询问你知道什么、喜欢什么、尝试过什么，然后给你一份报告，分析你自己的深度知识、广度知识、品味和能动性，并附上围绕这些特质设计的使用场景和提示词。"
+    },
+    {
+      "en": "# Where this all leaves us",
+      "zh": "# 这一切把我们带向何方"
+    },
+    {
+      "en": "Most of the anxiety about AI right now is about future models and whether we will be able to control them. It seems reasonable for governments and AI labs to be arguing about how to manage the speed of development to mitigate these risks. But a slowdown does not undo what already exists. If every lab stopped training new models tomorrow, that wouldn’t change the fact that GPT-6 Astra and Fable 5.1 are already enough to change how large parts of the economy work. The capability overhang between what those models can do today and what most folks are using them for is massive.",
+      "zh": "当下人们对 AI 的焦虑，大多集中在未来的模型上，担心我们能否控制它们。政府和 AI 实验室争论如何管控开发速度以降低这些风险，看起来合情合理。但放慢速度并不能撤销已经存在的东西。就算所有实验室明天都停止训练新模型，也改变不了一个事实：GPT-6 Astra 和 Fable 5.1 已经足以改变经济中很大一部分领域的运作方式。这些模型今天能做的事，与大多数人实际用它们做的事之间，存在着巨大的能力悬置（capability overhang）。"
+    },
+    {
+      "en": "So change is coming no matter how the frontier is paced. It will not happen all at once and it will be uneven, but it is inevitable. Yet inevitable change does not mean the type of change is inevitable. It is increasingly important that we, as a society, develop and share models of AI-human work that enhance, rather than only replace, human labor. And it is equally important that we, as individuals, use AI in ways that enhance, rather than only replace, our own efforts. I don’t think there are bright lines we can point to and say AI will never cross them (see above). But your four advantages are a place to start today.",
+      "zh": "所以，无论前沿进展的节奏如何，变化都会到来。它不会一夜之间发生，也不会均匀铺开，但它不可避免。然而，变化不可避免，并不意味着变化的类型也不可避免。对整个社会而言，越来越重要的是：我们要发展并分享这样的人机协作模式——增强人类劳动，而不只是取代它。对个人而言，同样重要的是：我们使用 AI 的方式应当增强自己的努力，而不只是取代它。我不认为存在一条清晰的界线，让我们可以指着它说 AI 永远不会越过（见上文）。但你的这四项优势，是今天就可以着手的地方。"
+    },
+    {
+      "en": "Subscribe now",
+      "zh": "立即订阅"
+    },
+    {
+      "en": "The Zork project and Library project are both open source, feel free to modify them if you want (Zork is itself open source).",
+      "zh": "Zork 项目和 Library 项目都是开源的，想改就尽管改（Zork 本身就是开源的）。"
+    }
+  ]
+}

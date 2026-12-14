@@ -1,0 +1,354 @@
+{
+  "id": "pg-ds",
+  "title": "Do Things that Don't Scale",
+  "author": "Paul Graham",
+  "org": "Y Combinator",
+  "category": "Paul Graham",
+  "type": "essay",
+  "url": "https://paulgraham.com/ds.html",
+  "wordCount": 4371,
+  "zhCharCount": 8715,
+  "audioFile": "/data/audio/pg-ds.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:17:23.698Z",
+  "summaryData": {
+    "title_zh": "做那些无法规模化的事：创业公司起飞的真正秘密",
+    "one_liner": "创业不是造好产品等人上门，而是创始人亲手把用户一个个拉进来、宠到极致。",
+    "summary": "这是 Paul Graham 2013 年为 Y Combinator 写下的经典檄文，直指创业者最普遍的幻觉：只要做出\"更好的捕鼠器\"，用户自会踏破门槛。Graham 用老式汽车的手摇曲柄作比——引擎一旦转起来就能自持，但点火必须靠人力。他给出的处方是\"做无法规模化的事\"：Stripe 的 Collison 兄弟不说\"给你发个链接\"，而是\"把笔记本给我\"，当场装好（YC 内部称之为\"Collison 安装\"）；Airbnb 挨家挨户在纽约敲门、替房东拍专业照片，那三十天的线下苦活决定了生死；Wufoo 给每位新用户手写感谢卡；Pebble 手工组装前几百块手表，才换来 Kickstarter 上千万美元的成绩。文章还拆穿两个迷思：盛大发布会与大公司合作几乎从不奏效，因为二者都试图省掉\"努力\"这一项。最后他提出把创业点子看作向量而非标量——\"做什么\"加上\"初期用什么笨办法把它推起来\"。对产品、技术与设计从业者的启发在于：早期该追求的不是产品完美，而是\"成为你的用户\"这段体验的极致；小是优势，Tim Cook 做不到手写卡片，你可以。",
+    "key_points": [
+      "手动招募用户是几乎所有创业公司的必修课：Stripe 发明了\"Collison 安装\"——对方一说愿意试用，就当场拿过笔记本装好，而不是发个链接等着。",
+      "别小看绝对数字，要盯周增长率：100 个用户每周增长 10%，一年后是 1.4 万，两年后是 200 万；复利才是早期唯一值得信仰的东西。",
+      "早期公司都极其脆弱，Airbnb 约 30 天的面对面走访就是成败分界；最大的危险不是记者或投资人看衰你，而是你自己看衰自己（比尔·盖茨创办微软后还回哈佛上了秋季学期）。",
+      "\"insanely great\"在初创期指的不是产品，而是\"成为你的用户\"的整体体验——用过度 attentive 的服务补足产品的粗糙与 bug，同时拿到你这辈子最好的一手反馈。",
+      "聚焦窄市场先烧旺再扩：Facebook 从哈佛几千人起步，逐校建课程列表；硬件可\"pull a Meraki\"自己组装（Pebble 手工做了前几百块表，学到\"好螺丝有多重要\"）；B2B 可先当单一客户的咨询顾问，但别收咨询费。",
+      "盛大发布和大公司合作通常无效，因为它们都想跳过\"努力\"；把创业点子当向量看：要造什么 + 初期做什么不可规模化的苦活，后者若为空，这个点子对你多半就是坏点子。"
+    ],
+    "quotes": [
+      "创业公司之所以起飞，是因为创始人让它起飞。",
+      "蒂姆·库克不会在你买了笔记本后给你寄一张手写卡片。他做不到。但你可以。这就是小的优势：你能提供大公司永远给不了的服务水准。",
+      "我从未见过一家创业公司，因为太努力让最初的用户满意而被引入死胡同。",
+      "关于早期创业公司，该问的不是\"这家公司正在征服世界吗？\"，而是\"如果创始人做对了事，这家公司能长到多大？\"",
+      "完美主义常常只是拖延的借口，而且无论如何，你最初对用户的想象永远是错的——哪怕你自己就是用户之一。",
+      "仅仅在初期做一件非凡的事还不够，你必须在初期付出非凡的努力。任何省略了努力的策略——无论是指望一场盛大发布带来用户，还是指望一个大合作伙伴——本身就值得怀疑。"
+    ],
+    "tags": [
+      "创业方法论",
+      "Paul Graham",
+      "Y Combinator",
+      "用户增长",
+      "产品冷启动",
+      "用户体验",
+      "早期客户开发"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "Do Things that Don't Scale",
+      "zh": "做那些无法规模化的事"
+    },
+    {
+      "en": "Want to start a startup? Get funded by\nY Combinator.",
+      "zh": "想创业？来拿 Y Combinator 的投资。"
+    },
+    {
+      "en": "July 2013",
+      "zh": "2013 年 7 月"
+    },
+    {
+      "en": "One of the most common types of advice we give at Y Combinator is\nto do things that don't scale. A lot of would-be founders believe\nthat startups either take off or don't. You build something, make\nit available, and if you've made a better mousetrap, people beat a\npath to your door as promised. Or they don't, in which case the\nmarket must not exist.\n[1]",
+      "zh": "我们在 Y Combinator 给出的建议中，最常见的一类就是：去做那些无法规模化的事。很多想创业的人以为，创业公司要么一飞冲天，要么根本飞不起来。你做出个东西，把它放出去，如果你真做出了更好的捕鼠器，人们就会像俗话说的踏破你家的门槛。要是没踏破，那一定是市场不存在。[1]"
+    },
+    {
+      "en": "Actually startups take off because the founders make them take off.\nThere may be a handful that just grew by themselves, but usually\nit takes some sort of push to get them going. A good metaphor would\nbe the cranks that car engines had before they got electric starters.\nOnce the engine was going, it would keep going, but there was a\nseparate and laborious process to get it going.",
+      "zh": "事实上，创业公司之所以能起飞，是因为创始人推着它起飞。也许有极少数是自己长起来的，但通常都需要某种推力才能启动。一个好比喻是电启动器出现之前汽车发动机上的手摇曲柄：发动机一旦转起来就能一直转下去，但要让它转起来，得先经过一道独立而费力的工序。"
+    },
+    {
+      "en": "Recruit",
+      "zh": "招募用户"
+    },
+    {
+      "en": "The most common unscalable thing founders have to do at the start\nis to recruit users manually. Nearly all startups have to. You\ncan't wait for users to come to you. You have to go out and get\nthem.",
+      "zh": "创始人在起步阶段最常做的、无法规模化的事，就是手动一个个去招募用户。几乎所有创业公司都得这么干。你不能坐等用户上门，你得出去把他们找回来。"
+    },
+    {
+      "en": "Stripe is one of the most successful startups we've funded, and the\nproblem they solved was an urgent one. If anyone could have sat\nback and waited for users, it was Stripe. But in fact they're\nfamous within YC for aggressive early user acquisition.",
+      "zh": "Stripe 是我们投过的最成功的创业公司之一，而它解决的问题相当紧迫。要说谁能坐着等用户上门，那就是 Stripe 了。但事实上，他们在 YC 内部出名的恰恰是早期极其激进的用户获取方式。"
+    },
+    {
+      "en": "Startups building things for other startups have a big pool of\npotential users in the other companies we've funded, and none took\nbetter advantage of it than Stripe. At YC we use the term \"Collison\ninstallation\" for the technique they invented. More diffident\nfounders ask \"Will you try our beta?\" and if the answer is yes,\nthey say \"Great, we'll send you a link.\" But the Collison brothers\nweren't going to wait. When anyone agreed to try Stripe they'd say\n\"Right then, give me your laptop\" and set them up on the spot.",
+      "zh": "为其他创业公司做产品的团队，在我们投过的公司里有一大池潜在用户，而把这一优势用得最好的莫过于 Stripe。在 YC，我们把他们发明的这套做法叫做\"Collison 式安装\"。比较腼腆的创始人会问：\"愿意试试我们的 beta 版吗？\"对方说愿意，他们就回一句\"太好了，我们给你发个链接\"。但 Collison 兄弟不打算等。只要有人答应试用 Stripe，他们就说：\"那好，把你笔记本给我。\"然后当场帮对方装好。"
+    },
+    {
+      "en": "There are two reasons founders resist going out and recruiting users\nindividually. One is a combination of shyness and laziness. They'd\nrather sit at home writing code than go out and talk to a bunch of\nstrangers and probably be rejected by most of them. But for a\nstartup to succeed, at least one founder (usually the CEO) will\nhave to spend a lot of time on sales and marketing.\n[2]",
+      "zh": "创始人不愿意出门一个个去拉用户，有两个原因。一是害羞加懒惰的混合体：他们宁愿坐在家里写代码，也不想出去跟一堆陌生人搭话，而且多半还会被其中大多数人拒绝。但一家创业公司要成功，至少有一位创始人（通常是 CEO）必须花大量时间在销售和市场营销上。[2]"
+    },
+    {
+      "en": "The other reason founders ignore this path is that the absolute\nnumbers seem so small at first. This can't be how the big, famous\nstartups got started, they think. The mistake they make is to\nunderestimate the power of compound growth. We encourage every\nstartup to measure their progress by weekly growth\nrate. If you have 100 users, you need to get 10 more next week\nto grow 10% a week. And while 110 may not seem much better than\n100, if you keep growing at 10% a week you'll be surprised how big\nthe numbers get. After a year you'll have 14,000 users, and after\n2 years you'll have 2 million.",
+      "zh": "另一个原因是，一开始的绝对数字看起来太小了。他们会想：那些大名鼎鼎的创业公司，起步时肯定不是这样的吧。他们犯的错是低估了复利增长的威力。我们鼓励每家创业公司用周增长率来衡量自己的进展。如果你有 100 个用户，下周就得再拉来 10 个，才能实现每周 10% 的增长。110 看上去并不比 100 好多少，但只要你能保持每周 10% 的增长，最终的数字会大到让你吃惊：一年后你会有 14,000 个用户，两年后会有 200 万。"
+    },
+    {
+      "en": "You'll be doing different things when you're acquiring users a\nthousand at a time, and growth has to slow down eventually. But\nif the market exists you can usually start by recruiting users\nmanually and then gradually switch to less manual methods. \n[3]",
+      "zh": "当你一次能获取上千个用户时，做的事情自然会不一样，而且增长最终一定会放缓。但只要市场存在，你通常都可以先靠手动招募用户起步，再逐步转向不那么依赖人力的方式。[3]"
+    },
+    {
+      "en": "Airbnb is a classic example of this technique. Marketplaces are\nso hard to get rolling that you should expect to take heroic measures\nat first. In Airbnb's case, these consisted of going door to door\nin New York, recruiting new users and helping existing ones improve\ntheir listings. When I remember the Airbnbs during YC, I picture\nthem with rolly bags, because when they showed up for tuesday dinners\nthey'd always just flown back from somewhere.",
+      "zh": "Airbnb 是这套打法的经典案例。双边市场极难启动，所以一开始你就该做好使出浑身解数的准备。对 Airbnb 来说，这意味着在纽约挨家挨户敲门，招募新用户，并帮老用户改进房源信息。回想起 YC 时期的 Airbnb 团队，我脑子里浮现的画面是他们拖着拉杆箱——因为每次来参加周二晚餐时，他们总是刚从某个地方飞回来。"
+    },
+    {
+      "en": "Fragile",
+      "zh": "脆弱"
+    },
+    {
+      "en": "Airbnb now seems like an unstoppable juggernaut, but early on it\nwas so fragile that about 30 days of going out and engaging in\nperson with users made the difference between success and failure.",
+      "zh": "如今的 Airbnb 看起来像一台势不可挡的巨型战车，但在早期它脆弱得很：大约 30 天走出去、面对面和用户打交道的时间，就决定了它的成败。"
+    },
+    {
+      "en": "That initial fragility was not a unique feature of Airbnb. Almost\nall startups are fragile initially. And that's one of the biggest\nthings inexperienced founders and investors (and reporters and\nknow-it-alls on forums) get wrong about them. They unconsciously\njudge larval startups by the standards of established ones. They're\nlike someone looking at a newborn baby and concluding \"there's no\nway this tiny creature could ever accomplish anything.\"",
+      "zh": "这种最初的脆弱并非 Airbnb 独有。几乎所有创业公司在初期都很脆弱。而这正是缺乏经验的创始人和投资人（还有记者，以及论坛上那些自以为无所不知的人）对创业公司最大的误解之一：他们下意识地用成熟公司的标准去评判还在幼虫期的创业公司。这就像有人看着一个新生儿，得出结论：\"这么小的家伙，将来不可能做成任何事。\""
+    },
+    {
+      "en": "It's harmless if reporters and know-it-alls dismiss your startup.\nThey always get things wrong. It's even ok if investors dismiss\nyour startup; they'll change their minds when they see growth. The\nbig danger is that you'll dismiss your startup yourself. I've seen\nit happen. I often have to encourage founders who don't see the\nfull potential of what they're building. Even Bill Gates made that\nmistake. He returned to Harvard for the fall semester after starting\nMicrosoft. He didn't stay long, but he wouldn't have returned at\nall if he'd realized Microsoft was going to be even a fraction of\nthe size it turned out to be. \n[4]",
+      "zh": "记者和论坛上的万事通看不上你的公司，没什么危害，他们本来就总是判断错。投资人看不上你也还行，等他们看到增长就会改主意。真正危险的是你自己看不上自己的公司。这种事我见过。我经常得去鼓励那些看不到自己所做之事全部潜力的创始人。连比尔·盖茨都犯过这个错：创办微软之后，他还回哈佛上了秋季学期的课。他没待多久，但如果他当时意识到微软日后哪怕只做到实际规模的零头，他也根本不会回去。[4]"
+    },
+    {
+      "en": "The question to ask about an early stage startup is not \"is this\ncompany taking over the world?\" but \"how big could this company\nget if the founders did the right things?\" And the right things\noften seem both laborious and inconsequential at the time. Microsoft\ncan't have seemed very impressive when it was just a couple guys\nin Albuquerque writing Basic interpreters for a market of a few\nthousand hobbyists (as they were then called), but in retrospect\nthat was the optimal path to dominating microcomputer software.\nAnd I know Brian Chesky and Joe Gebbia didn't feel like they were\nen route to the big time as they were taking \"professional\" photos\nof their first hosts' apartments. They were just trying to survive.\nBut in retrospect that too was the optimal path to dominating a big\nmarket.",
+      "zh": "对一家早期创业公司，该问的问题不是\"这家公司正在征服世界吗？\"，而是\"如果创始人做对了事情，这家公司能长到多大？\"而那些正确的事情，在当时往往既费力又显得无关紧要。当微软还只是两个待在阿尔伯克基的家伙、为几千名\"爱好者\"（当时的叫法）写 Basic 解释器时，它看上去一定不怎么起眼；但回头看，那正是通往主宰微机软件市场的最优路径。我也知道，Brian Chesky 和 Joe Gebbia 在给最早那批房东的公寓拍\"专业级\"照片时，绝不会觉得自己正走在通往大场面的路上——他们只是在想办法活下去。但回头看，那同样是通往主宰一个大市场的最优路径。"
+    },
+    {
+      "en": "How do you find users to recruit manually? If you build something\nto solve your own problems, then\nyou only have to find your peers, which is usually straightforward.\nOtherwise you'll have to make a more deliberate effort to locate\nthe most promising vein of users. The usual way to do that is to\nget some initial set of users by doing a comparatively untargeted\nlaunch, and then to observe which kind seem most enthusiastic, and\nseek out more like them. For example, Ben Silbermann noticed that\na lot of the earliest Pinterest users were interested in design,\nso he went to a conference of design bloggers to recruit users, and\nthat worked well. \n[5]",
+      "zh": "怎么找到可以手动招募的用户？如果你做的东西是为了解决自己的问题，那你只需要找到和你同类的人，这通常不难。否则你就得更用心地去寻找最有希望的那条用户矿脉。常见做法是：先做一次相对不那么定向的发布，拿到一批初始用户，然后观察哪一类人最热情，再去寻找更多这样的人。比如 Ben Silbermann 注意到，Pinterest 最早的一批用户里有不少人对设计感兴趣，于是他去参加了一个设计博主的大会招募用户，效果很好。[5]"
+    },
+    {
+      "en": "Delight",
+      "zh": "让用户惊喜"
+    },
+    {
+      "en": "You should take extraordinary measures not just to acquire users,\nbut also to make them happy. For as long as they could (which\nturned out to be surprisingly long), Wufoo sent each new user a\nhand-written thank you note. Your first users should feel that\nsigning up with you was one of the best choices they ever made.\nAnd you in turn should be racking your brains to think of new ways\nto delight them.",
+      "zh": "你不光要在获取用户上采取非常手段，还要在让他们开心上采取非常手段。Wufoo 给每一位新用户手写一张感谢卡，一直坚持到实在坚持不下去为止（而这个时间长得惊人）。你的第一批用户应该觉得，注册你的产品是他们这辈子做过的最好的决定之一。而你则应该绞尽脑汁，想出新的办法让他们惊喜。"
+    },
+    {
+      "en": "Why do we have to teach startups this? Why is it counterintuitive\nfor founders? Three reasons, I think.",
+      "zh": "为什么这件事我们还得教创业公司？为什么它对创始人来说是反直觉的？我想有三个原因。"
+    },
+    {
+      "en": "One is that a lot of startup founders are trained as engineers,\nand customer service is not part of the training of engineers.\nYou're supposed to build things that are robust and elegant, not\nbe slavishly attentive to individual users like some kind of\nsalesperson. Ironically, part of the reason engineering is\ntraditionally averse to handholding is that its traditions date\nfrom a time when engineers were less powerful — when they were\nonly in charge of their narrow domain of building things, rather\nthan running the whole show. You can be ornery when you're Scotty,\nbut not when you're Kirk.",
+      "zh": "一是很多创始人受的是工程师训练，而客户服务不在工程师的训练范围之内。你该做的是造出健壮而优雅的东西，而不是像某种推销员那样对个别用户殷勤备至。讽刺的是，工程传统之所以反感这种手把手的服务，部分原因在于这些传统形成于工程师权力较小的年代——那时他们只负责\"造东西\"这一小块地盘，而不是掌管全局。当你是 Scotty 时，你可以耍脾气；当你是 Kirk 时就不行了。"
+    },
+    {
+      "en": "Another reason founders don't focus enough on individual customers\nis that they worry it won't scale. But when founders of larval\nstartups worry about this, I point out that in their current state\nthey have nothing to lose. Maybe if they go out of their way to\nmake existing users super happy, they'll one day have too many to\ndo so much for. That would be a great problem to have. See if you\ncan make it happen. And incidentally, when it does, you'll find\nthat delighting customers scales better than you expected. Partly\nbecause you can usually find ways to make anything scale more than\nyou would have predicted, and partly because delighting customers\nwill by then have permeated your culture.",
+      "zh": "创始人不够重视单个客户的另一个原因，是担心这么做无法规模化。但当还在幼虫期的创业公司创始人为此发愁时，我会指出：以他们目前的状态，根本没什么可失去的。也许他们费尽心思让现有用户超级满意，结果有一天用户多到没法再这么伺候了——那可是个求之不得的烦恼。先看看你能不能把它变成现实吧。顺带说一句，等真到了那一天，你会发现\"让用户惊喜\"这件事比你想象的更能规模化。一方面，任何事情你通常都能找到办法让它比自己预想的更规模化；另一方面，到那时，让用户惊喜已经渗进了你的公司文化。"
+    },
+    {
+      "en": "I have never once seen a startup lured down a blind alley by trying\ntoo hard to make their initial users happy.",
+      "zh": "我从未见过哪家创业公司，是因为太努力想让最初的用户满意而被引进死胡同的。"
+    },
+    {
+      "en": "But perhaps the biggest thing preventing founders from realizing\nhow attentive they could be to their users is that they've never\nexperienced such attention themselves. Their standards for customer\nservice have been set by the companies they've been customers of,\nwhich are mostly big ones. Tim Cook doesn't send you a hand-written\nnote after you buy a laptop. He can't. But you can. That's one\nadvantage of being small: you can provide a level of service no big\ncompany can. \n[6]",
+      "zh": "但也许，阻碍创始人意识到自己可以对用户多么体贴的最大原因，是他们自己从未体验过这样的体贴。他们对客户服务的标准，是由那些他们作为顾客光顾过的公司设定的，而那些公司大多是大公司。你买了一台笔记本电脑之后，Tim Cook 不会给你手写一张便条。他做不到。但你可以。这就是小公司的一个优势：你能提供大公司无法提供的服务水平。\n[6]"
+    },
+    {
+      "en": "Once you realize that existing conventions are not the upper bound\non user experience, it's interesting in a very pleasant way to think\nabout how far you could go to delight your users.",
+      "zh": "一旦你意识到现有的行业惯例并不是用户体验的上限，去思考自己究竟能走多远来取悦用户，就成了一件非常愉快的事。"
+    },
+    {
+      "en": "Experience",
+      "zh": "体验"
+    },
+    {
+      "en": "I was trying to think of a phrase to convey how extreme your attention\nto users should be, and I realized Steve Jobs had already done it:\ninsanely great. Steve wasn't just using \"insanely\" as a synonym\nfor \"very.\" He meant it more literally — that one should focus\non quality of execution to a degree that in everyday life would be\nconsidered pathological.",
+      "zh": "我一直想找一个词来形容你对用户的关注应该极端到什么程度，后来发现 Steve Jobs 早就说过了：insanely great（疯狂地卓越）。Steve 用\"insanely\"并不只是\"非常\"的同义词。他的意思更接近字面——一个人对执行质量的专注，应该达到在日常生活中会被视为病态的程度。"
+    },
+    {
+      "en": "All the most successful startups we've funded have, and that probably\ndoesn't surprise would-be founders. What novice founders don't get\nis what insanely great translates to in a larval startup. When\nSteve Jobs started using that phrase, Apple was already an established\ncompany. He meant the Mac (and its documentation and even\npackaging — such is the nature of obsession) should be insanely\nwell designed and manufactured. That's not hard for engineers to\ngrasp. It's just a more extreme version of designing a robust and\nelegant product.",
+      "zh": "我们投资过的所有最成功的创业公司都做到了这一点，这大概不会让想创业的人感到意外。新手创始人不明白的是，在一家还处于雏形阶段的创业公司里，\"insanely great\"具体意味着什么。Steve Jobs 开始用这个说法时，苹果已经是一家成熟的公司了。他的意思是 Mac（以及它的说明书，甚至包装——痴迷就是这个样子）的设计和制造都应该好到疯狂的程度。这一点对工程师来说不难理解，无非是把\"设计一个稳健而优雅的产品\"推向更极端的版本。"
+    },
+    {
+      "en": "What founders have a hard time grasping (and Steve himself might\nhave had a hard time grasping) is what insanely great morphs into\nas you roll the time slider back to the first couple months of a\nstartup's life. It's not the product that should be insanely great,\nbut the experience of being your user. The product is just one\ncomponent of that. For a big company it's necessarily the dominant\none. But you can and should give users an insanely great experience\nwith an early, incomplete, buggy product, if you make up the\ndifference with attentiveness.",
+      "zh": "创始人难以理解的（Steve 本人可能也难以理解）是：当你把时间轴往回拨到一家创业公司诞生后的头几个月，\"insanely great\"会变成什么。该做到疯狂卓越的并不是产品，而是成为你的用户的那种体验。产品只是其中一个组成部分。对大公司来说，它必然是最主要的那一部分。但你完全可以、也应该让用户在使用一个早期、不完整、还有 bug 的产品时，获得疯狂卓越的体验——只要你用体贴入微的服务把差距补上。"
+    },
+    {
+      "en": "Can, perhaps, but should? Yes. Over-engaging with early users is\nnot just a permissible technique for getting growth rolling. For\nmost successful startups it's a necessary part of the feedback loop\nthat makes the product good. Making a better mousetrap is not an\natomic operation. Even if you start the way most successful startups\nhave, by building something you yourself need, the first thing you\nbuild is never quite right. And except in domains with big penalties\nfor making mistakes, it's often better not to aim for perfection\ninitially. In software, especially, it usually works best to get\nsomething in front of users as soon as it has a quantum of utility,\nand then see what they do with it. Perfectionism is often an excuse\nfor procrastination, and in any case your initial model of users\nis always inaccurate, even if you're one of them. \n[7]",
+      "zh": "也许可以，但应该吗？应该。与早期用户过度互动，不只是一种可以用来启动增长的、被允许的技巧。对大多数成功的创业公司来说，它是让产品变好的那个反馈循环中不可或缺的一环。做出一个更好的捕鼠器，并不是一次性的原子操作。即便你像大多数成功的创业公司那样起步，去做一个你自己需要的东西，你最初做出来的东西也从来不会完全对路。而且，除了那些犯错代价极高的领域，一开始就不追求完美往往更好。尤其在软件领域，通常最有效的做法是：只要东西具备了一丁点实用价值，就尽快把它摆到用户面前，然后看他们会拿它做什么。完美主义常常是拖延的借口；而且无论如何，你最初对用户的设想总是不准确的，哪怕你自己就是用户之一。\n[7]"
+    },
+    {
+      "en": "The feedback you get from engaging directly with your earliest users\nwill be the best you ever get. When you're so big you have to\nresort to focus groups, you'll wish you could go over to your users'\nhomes and offices and watch them use your stuff like you did when\nthere were only a handful of them.",
+      "zh": "通过与最早的用户直接接触所获得的反馈，将是你这辈子能得到的最好的反馈。等到公司规模大到不得不求助于焦点小组时，你会怀念当初只有寥寥几个用户的日子——那时你可以直接跑到用户的家里和办公室，看着他们怎么用你的东西。"
+    },
+    {
+      "en": "Fire",
+      "zh": "火"
+    },
+    {
+      "en": "Sometimes the right unscalable trick is to focus on a deliberately\nnarrow market. It's like keeping a fire contained at first to get\nit really hot before adding more logs.",
+      "zh": "有时候，正确的不可规模化的招数是刻意聚焦于一个狭窄的市场。这就像生火时先把火控制在一小块地方，让它烧得足够旺，再往里添柴。"
+    },
+    {
+      "en": "That's what Facebook did. At first it was just for Harvard students.\nIn that form it only had a potential market of a few thousand people,\nbut because they felt it was really for them, a critical mass of\nthem signed up. After Facebook stopped being for Harvard students,\nit remained for students at specific colleges for quite a while.\nWhen I interviewed Mark Zuckerberg at Startup School, he said that\nwhile it was a lot of work creating course lists for each school,\ndoing that made students feel the site was their natural home.",
+      "zh": "Facebook 就是这么做的。起初它只面向哈佛学生。在那个形态下，它的潜在市场只有几千人，但因为这些人觉得这个网站真的是为他们而做的，其中达到了临界数量的人注册了进来。在 Facebook 不再只属于哈佛学生之后，它在相当长一段时间里仍然是面向特定高校学生的。我在 Startup School 上采访 Mark Zuckerberg 时，他说为每所学校建立课程列表虽然工作量很大，但正是这件事让学生们觉得这个网站就是他们天然的归属地。"
+    },
+    {
+      "en": "Any startup that could be described as a marketplace usually has\nto start in a subset of the market, but this can work for other\nstartups as well. It's always worth asking if there's a subset of\nthe market in which you can get a critical mass of users quickly.\n[8]",
+      "zh": "任何可以被称作\"交易市场\"（marketplace）的创业公司，通常都必须从市场的一个子集起步，但这个办法对其他类型的创业公司同样有效。永远值得问一句：有没有某个市场子集，能让你迅速积累起临界数量的用户？\n[8]"
+    },
+    {
+      "en": "Most startups that use the contained fire strategy do it unconsciously.\nThey build something for themselves and their friends, who happen\nto be the early adopters, and only realize later that they could\noffer it to a broader market. The strategy works just as well if\nyou do it unconsciously. The biggest danger of not being consciously\naware of this pattern is for those who naively discard part of it.\nE.g. if you don't build something for yourself and your friends,\nor even if you do, but you come from the corporate world and your\nfriends are not early adopters, you'll no longer have a perfect\ninitial market handed to you on a platter.",
+      "zh": "大多数采用这种\"控火\"策略的创业公司，都是无意识地这么做的。他们为自己和朋友做点东西，而这些朋友恰好是早期尝鲜者，直到后来才意识到可以把它推向更广的市场。无意识地这么做，效果一样好。没有清醒意识到这个模式，最大的危险在于有人会天真地丢掉其中的一部分。比如，如果你不是为自己和朋友做东西；或者即便是，但你来自大企业界，你的朋友们并不是早期尝鲜者——那你就不再有一个现成送到手边的完美初始市场了。"
+    },
+    {
+      "en": "Among companies, the best early adopters are usually other startups.\nThey're more open to new things both by nature and because, having\njust been started, they haven't made all their choices yet. Plus\nwhen they succeed they grow fast, and you with them. It was one\nof many unforeseen advantages of the YC model (and specifically of\nmaking YC big) that B2B startups now have an instant market of\nhundreds of other startups ready at hand.",
+      "zh": "在所有公司当中，最好的早期尝鲜者通常是其他创业公司。它们天性上更愿意接受新事物，而且因为刚刚成立，很多选择还没定下来。再加上它们一旦成功就会快速增长，你也跟着一起增长。YC 模式（尤其是把 YC 做大这件事）带来了许多当初没预料到的好处，其中之一就是：如今做 B2B 的创业公司，手边立刻就有了一个由数百家创业公司组成的现成市场。"
+    },
+    {
+      "en": "Meraki",
+      "zh": "Meraki"
+    },
+    {
+      "en": "For hardware startups there's a variant of\ndoing things that don't scale that we call \"pulling a Meraki.\"\nAlthough we didn't fund Meraki, the founders were Robert Morris's\ngrad students, so we know their history. They got started by doing\nsomething that really doesn't scale: assembling their routers\nthemselves.",
+      "zh": "对硬件创业公司来说，\"做不可规模化的事\"有一个变体，我们称之为\"来一次 Meraki\"（pulling a Meraki）。虽然我们并没有投资 Meraki，但它的创始人是 Robert Morris 的研究生，所以我们了解他们的经历。他们的起步方式是一件彻底不可规模化的事：自己动手组装路由器。"
+    },
+    {
+      "en": "Hardware startups face an obstacle that software startups don't.\nThe minimum order for a factory production run is usually several\nhundred thousand dollars. Which can put you in a catch-22: without\na product you can't generate the growth you need to raise the money\nto manufacture your product. Back when hardware startups had to\nrely on investors for money, you had to be pretty convincing to\novercome this. The arrival of crowdfunding (or more precisely,\npreorders) has helped a lot. But even so I'd advise startups to\npull a Meraki initially if they can. That's what Pebble did. The\nPebbles \nassembled\nthe first several hundred watches themselves. If\nthey hadn't gone through that phase, they probably wouldn't have\nsold $10 million worth of watches when they did go on Kickstarter.",
+      "zh": "硬件创业公司面临着一个软件创业公司没有的障碍：工厂一次量产的最小订单额通常要几十万美元。这可能让你陷入一个死循环：没有产品，你就无法产生增长；没有增长，你就融不到钱去制造产品。在硬件创业公司只能靠投资人拿钱的年代，你得非常有说服力才能跨过这道坎。众筹（更准确地说是预售）的出现帮了大忙。但即便如此，我还是建议创业公司只要条件允许，一开始就先\"来一次 Meraki\"。Pebble 就是这么干的。最初的几百块手表是 Pebble 团队自己组装的。如果没有经历过那个阶段，他们后来上 Kickstarter 时，大概卖不出 1000 万美元的手表。"
+    },
+    {
+      "en": "Like paying excessive attention to early customers, fabricating\nthings yourself turns out to be valuable for hardware startups.\nYou can tweak the design faster when you're the factory, and you\nlearn things you'd never have known otherwise. Eric Migicovsky of\nPebble said one of the things he learned was \"how valuable it was to\nsource good screws.\" Who knew?",
+      "zh": "和对早期客户过度关注一样，自己动手制造东西，对硬件创业公司来说也被证明很有价值。当你自己就是工厂时，你能更快地调整设计，还能学到一些否则永远不会知道的东西。Pebble 的 Eric Migicovsky 说，他学到的其中一件事是\"找到好的螺丝供应商有多重要\"。谁能想到呢？"
+    },
+    {
+      "en": "Consult",
+      "zh": "咨询"
+    },
+    {
+      "en": "Sometimes we advise founders of B2B startups to take over-engagement\nto an extreme, and to pick a single user and act as if they were\nconsultants building something just for that one user. The initial\nuser serves as the form for your mold; keep tweaking till you fit\ntheir needs perfectly, and you'll usually find you've made something\nother users want too. Even if there aren't many of them, there are\nprobably adjacent territories that have more. As long as you can\nfind just one user who really needs something and can act on that\nneed, you've got a toehold in making something people want, and\nthat's as much as any startup needs initially. \n[9]",
+      "zh": "有时我们会建议 B2B 创业公司的创始人把\"过度投入\"推到极致：挑一个用户，然后像顾问一样行事，仿佛你是在专门为这一个用户打造东西。这个最初的用户就是你模具的模子；不断调整，直到完全贴合他们的需求，你通常会发现，自己做出来的东西也是其他用户想要的。即便这样的用户不多，很可能还有一些相邻领域藏着更多这样的用户。只要你能找到哪怕一个真正需要某样东西、并且能为这个需求采取行动的用户，你就在\"做人们想要的东西\"这件事上有了立足点——而对任何创业公司来说，起步阶段需要的也就是这么多。\n[9]"
+    },
+    {
+      "en": "Consulting is the canonical example of work that doesn't scale.\nBut (like other ways of bestowing one's favors liberally) it's safe\nto do it so long as you're not being paid to. That's where companies\ncross the line. So long as you're a product company that's merely\nbeing extra attentive to a customer, they're very grateful even if\nyou don't solve all their problems. But when they start paying you\nspecifically for that attentiveness — when they start paying\nyou by the hour — they expect you to do everything.",
+      "zh": "咨询是不可规模化工作的典型例子。但（就像其他慷慨施予恩惠的方式一样）只要你不为此收钱，这么做就是安全的。公司越界的地方就在这里。只要你仍然是一家产品公司，只是对某个客户格外用心，那么即便你没有解决他们所有的问题，他们也会非常感激。可一旦他们开始专门为你这份用心付费——一旦他们开始按小时给你付钱——他们就会期待你把所有事情都做完。"
+    },
+    {
+      "en": "Another consulting-like technique for recruiting initially lukewarm\nusers is to use your software yourselves on their behalf. We\ndid that at Viaweb. When we approached merchants asking if they\nwanted to use our software to make online stores, some said no, but\nthey'd let us make one for them. Since we would do anything to get\nusers, we did. We felt pretty lame at the time. Instead of\norganizing big strategic e-commerce partnerships, we were trying\nto sell luggage and pens and men's shirts. But in retrospect it\nwas exactly the right thing to do, because it taught us how it would\nfeel to merchants to use our software. Sometimes the feedback loop\nwas near instantaneous: in the middle of building some merchant's\nsite I'd find I needed a feature we didn't have, so I'd spend a\ncouple hours implementing it and then resume building the site.",
+      "zh": "还有一种类似咨询的做法，可以把最初态度冷淡的用户拉进来：你们自己上手，替他们用你们的软件。我们在 Viaweb 就这么干过。我们去找商家，问他们愿不愿意用我们的软件开网店，有些人说不愿意，但可以让我们替他们做一个。为了拉到用户，我们什么都肯干，于是就做了。当时我们觉得自己挺没出息的：本该去谈什么重大的电商战略合作，结果却在卖箱包、卖笔、卖男士衬衫。但回头看，这恰恰是最该做的事，因为它让我们真切体会到商家用我们的软件是什么感受。有时反馈快得几乎是即时的：给某个商家搭网站搭到一半，我发现需要一个我们还没有的功能，就花两小时把它做出来，然后接着搭网站。"
+    },
+    {
+      "en": "Manual",
+      "zh": "人肉顶上"
+    },
+    {
+      "en": "There's a more extreme variant where you don't just use your software,\nbut are your software. When you only have a small number of users,\nyou can sometimes get away with doing by hand things that you plan\nto automate later. This lets you launch faster, and when you do\nfinally automate yourself out of the loop, you'll know exactly what\nto build because you'll have muscle memory from doing it yourself.",
+      "zh": "还有一种更极端的变体：你不只是使用自己的软件，你就是那个软件。用户还很少的时候，有些你打算日后自动化的事情，完全可以先手工做，而且不会露馅。这样你能更快上线；等到最终把自己从流程里自动化掉时，你会非常清楚该做什么，因为亲手做过一遍，已经形成了肌肉记忆。"
+    },
+    {
+      "en": "When manual components look to the user like software, this technique\nstarts to have aspects of a practical joke. For example, the way\nStripe delivered \"instant\" merchant accounts to its first users was\nthat the founders manually signed them up for traditional merchant\naccounts behind the scenes.",
+      "zh": "当这些人工环节在用户眼里看起来就是软件时，这套做法就有点像恶作剧了。比如 Stripe 给最早那批用户提供\"即时\"开通的商户账户，靠的是创始人在幕后手动替他们申请传统的商户账户。"
+    },
+    {
+      "en": "Some startups could be entirely manual at first. If you can find\nsomeone with a problem that needs solving and you can solve it\nmanually, go ahead and do that for as long as you can, and then\ngradually automate the bottlenecks. It would be a little frightening\nto be solving users' problems in a way that wasn't yet automatic,\nbut less frightening than the far more common case of having something\nautomatic that doesn't yet solve anyone's problems.",
+      "zh": "有些创业公司一开始可以完全靠人工。如果你能找到某个有待解决问题的人，而你能手工把这个问题解决掉，那就先这么做，能做多久做多久，然后再逐步把瓶颈自动化。用一种还没自动化的方式去解决用户的问题，听起来有点让人心里发毛，但比起另一种常见得多的情形——东西倒是自动化了，却还没解决任何人的问题——还是要好受些。"
+    },
+    {
+      "en": "I should mention one sort of initial tactic that usually doesn't\nwork: the Big Launch. I occasionally meet founders who seem to\nbelieve startups are projectiles rather than powered aircraft, and\nthat they'll make it big if and only if they're launched with\nsufficient initial velocity. They want to launch simultaneously\nin 8 different publications, with embargoes. And on a tuesday, of\ncourse, since they read somewhere that's the optimum day to launch\nsomething.",
+      "zh": "有一种常见的开局战术我得提一下，它通常不管用：盛大发布。我偶尔会遇到一些创始人，他们似乎认为创业公司是抛射物而不是有动力的飞机，只要发射时的初速度够大就能一飞冲天。他们想在 8 家不同的媒体上同时发布，还要设禁发期（embargo）。当然，还得挑周二，因为他们在哪儿读到过，周二是发布东西的最佳日子。"
+    },
+    {
+      "en": "It's easy to see how little launches matter. Think of some successful\nstartups. How many of their launches do you remember?\nAll you need from a launch is some initial core of users. How well\nyou're doing a few months later will depend more on how happy you\nmade those users than how many there were of them.\n[10]",
+      "zh": "很容易看出发布其实没那么重要。想几家成功的创业公司，你还记得它们当初是怎么发布的吗？发布唯一需要给你的，就是一小批最初的核心用户。几个月后你做得怎么样，更多取决于你把这批用户伺候得多满意，而不是他们有多少人。[10]"
+    },
+    {
+      "en": "So why do founders think launches matter? A combination of solipsism\nand laziness. They think what they're building is so great that\neveryone who hears about it will immediately sign up. Plus it would\nbe so much less work if you could get users merely by broadcasting\nyour existence, rather than recruiting them one at a time. But\neven if what you're building really is great, getting users will\nalways be a gradual process — partly because great things\nare usually also novel, but mainly because users have other things\nto think about.",
+      "zh": "那为什么创始人还是觉得发布很重要？一是自我中心，二是懒。他们觉得自己做的东西太棒了，凡是听说的人都会立刻注册。再加上，如果只要昭告天下\"我们存在\"就能获得用户，而不必一个一个去拉，那该省多少事。但即便你做的东西真的很棒，获取用户也永远是个渐进的过程——一部分原因是好东西往往也是新东西，但更主要的原因是，用户还有别的事要操心。"
+    },
+    {
+      "en": "Partnerships too usually don't work. They don't work for startups\nin general, but they especially don't work as a way to get growth\nstarted. It's a common mistake among inexperienced founders to\nbelieve that a partnership with a big company will be their big\nbreak. Six months later they're all saying the same thing: that\nwas way more work than we expected, and we ended up getting practically\nnothing out of it. \n[11]",
+      "zh": "合作通常也不管用。对创业公司来说合作普遍不管用，尤其是想靠它启动增长的时候。缺乏经验的创始人常犯一个错误：以为跟一家大公司合作就是自己的重大转机。六个月后他们说的都是同一句话：这事比我们预想的费劲多了，最后几乎什么也没捞着。[11]"
+    },
+    {
+      "en": "It's not enough just to do something extraordinary initially. You\nhave to make an extraordinary effort initially. Any strategy\nthat omits the effort — whether it's expecting a big launch to\nget you users, or a big partner — is ipso facto suspect.",
+      "zh": "光在开头做点非同寻常的事还不够，你得在开头付出非同寻常的努力。任何省掉了这份努力的策略——不管是指望一场盛大的发布给你带来用户，还是指望一个大合作伙伴——本身就值得怀疑。"
+    },
+    {
+      "en": "Vector",
+      "zh": "向量"
+    },
+    {
+      "en": "The need to do something unscalably laborious to get started is so\nnearly universal that it might be a good idea to stop thinking of\nstartup ideas as scalars. Instead we should try thinking of them\nas pairs of what you're going to build, plus the unscalable thing(s)\nyou're going to do initially to get the company going.",
+      "zh": "起步时必须做些无法规模化的苦活，这一点几乎放之四海而皆准，所以也许我们不该再把创业点子看成标量。我们应该试着把它看成一对组合：你要做什么东西，加上为了让公司转起来，你起初要做的那些无法规模化的事。"
+    },
+    {
+      "en": "It could be interesting to start viewing startup ideas this way,\nbecause now that there are two components you can try to be imaginative\nabout the second as well as the first. But in most cases the second\ncomponent will be what it usually is — recruit users manually\nand give them an overwhelmingly good experience — and the main\nbenefit of treating startups as vectors will be to remind founders\nthey need to work hard in two dimensions.\n[12]",
+      "zh": "用这种方式看创业点子可能挺有意思，因为既然有两个分量，你就不光可以在第一个上发挥想象力，第二个也可以。不过多数情况下，第二个分量还是老样子——手动招募用户，给他们好到无可挑剔的体验——把创业公司当成向量的主要好处，是提醒创始人：你得在两个维度上都下苦功。[12]"
+    },
+    {
+      "en": "In the best case, both components of the vector contribute to your\ncompany's DNA: the unscalable things you have to do to get started\nare not merely a necessary evil, but change the company permanently\nfor the better. If you have to be aggressive about user acquisition\nwhen you're small, you'll probably still be aggressive when you're\nbig. If you have to manufacture your own hardware, or use your\nsoftware on users's behalf, you'll learn things you couldn't have\nlearned otherwise. And most importantly, if you have to work hard\nto delight users when you only have a handful of them, you'll keep\ndoing it when you have a lot.",
+      "zh": "最理想的情况是，向量的两个分量都写进公司的 DNA：那些为了起步不得不做的、无法规模化的事，不只是必要的权宜之计，而是永久地把公司变得更好。如果你在很小的时候就得 aggressively 去抢用户，那么做大之后你多半还是会这么 aggressive。如果你不得不自己造硬件，或者替用户操作你的软件，你会学到一些别的途径学不到的东西。而最重要的是，如果你在只有寥寥几个用户时就得费尽心力让他们惊喜，那么等用户多起来，你还会继续这么做。"
+    },
+    {
+      "en": "Notes",
+      "zh": "注释"
+    },
+    {
+      "en": "[1]\nActually Emerson never mentioned mousetraps specifically. He\nwrote \"If a man has good corn or wood, or boards, or pigs, to sell,\nor can make better chairs or knives, crucibles or church organs,\nthan anybody else, you will find a broad hard-beaten road to his\nhouse, though it be in the woods.\"",
+      "zh": "[1]\n其实爱默生从没专门提过捕鼠器。他写的是：\"如果一个人有好的玉米、木材、木板或猪要卖，或者能做出比别人更好的椅子、刀具、坩埚或教堂管风琴，你会发现一条宽阔而踩得坚实的路通向他家门口，哪怕他家住在林子里。\""
+    },
+    {
+      "en": "[2]\nThanks to Sam Altman for suggesting I make this explicit.\nAnd no, you can't avoid doing sales by hiring someone to do it for\nyou. You have to do sales yourself initially. Later you can hire\na real salesperson to replace you.",
+      "zh": "[2]\n感谢 Sam Altman 建议我把这一点讲明白。另外，不行，你没法靠雇个人替你做销售来躲开销售这件事。一开始你必须自己做销售。之后你可以雇一个真正的销售来替代你。"
+    },
+    {
+      "en": "[3]\nThe reason this works is that as you get bigger, your size\nhelps you grow. Patrick Collison wrote \"At some point, there was\na very noticeable change in how Stripe felt. It tipped from being\nthis boulder we had to push to being a train car that in fact had\nits own momentum.\"",
+      "zh": "[3]\n之所以会这样，是因为随着你变大，体量本身会帮你增长。Patrick Collison 写道：\"到了某个时刻，Stripe 给人的感觉发生了非常明显的变化。它从一块我们必须使劲推的巨石，变成了一节自带惯性的火车车厢。\""
+    },
+    {
+      "en": "[4]\nOne of the more subtle ways in which YC can help founders\nis by calibrating their ambitions, because we know exactly how a\nlot of successful startups looked when they were just getting\nstarted.",
+      "zh": "[4]\nYC 能帮到创始人的一种比较微妙的方式，是校准他们的野心，因为我们清楚地知道，很多成功的创业公司刚起步时是什么样子。"
+    },
+    {
+      "en": "[5]\nIf you're building something for which you can't easily get\na small set of users to observe — e.g. enterprise software — and\nin a domain where you have no connections, you'll have to rely on\ncold calls and introductions. But should you even be working on\nsuch an idea?",
+      "zh": "[5]\n如果你做的东西很难找到一小批用户来观察——比如企业软件——而且你在这个领域又没有任何人脉，那你就只能靠陌生电访和别人引荐了。但你真的该做这样一个点子吗？"
+    },
+    {
+      "en": "[6]\nGarry Tan pointed out an interesting trap founders fall into\nin the beginning. They want so much to seem big that they imitate\neven the flaws of big companies, like indifference to individual\nusers. This seems to them more \"professional.\" Actually it's\nbetter to embrace the fact that you're small and use whatever\nadvantages that brings.",
+      "zh": "[6]\nGarry Tan 指出了创始人在早期容易掉进去的一个有趣的陷阱。他们太想显得像家大公司，以至于连大公司的毛病也一并模仿，比如对单个用户的漠不关心。在他们看来这才更\"专业\"。其实更好的做法是坦然接受自己很小这个事实，并利用它带来的一切优势。"
+    },
+    {
+      "en": "[7]\nYour user model almost couldn't be perfectly accurate, because\nusers' needs often change in response to what you build for them.\nBuild them a microcomputer, and suddenly they need to run spreadsheets\non it, because the arrival of your new microcomputer causes someone\nto invent the spreadsheet.",
+      "zh": "[7]\n你对用户的建模几乎不可能完全准确，因为用户的需求常常会随着你为他们做出的东西而改变。你给他们造一台微型计算机，他们突然就需要在上面跑电子表格了，因为正是你这台新的微型计算机的出现，促使某个人发明了电子表格。"
+    },
+    {
+      "en": "[8]\nIf you have to choose between the subset that will sign up\nquickest and those that will pay the most, it's usually best to\npick the former, because those are probably the early adopters.\nThey'll have a better influence on your product, and they won't\nmake you expend as much effort on sales. And though they have less\nmoney, you don't need that much to maintain your target growth rate\nearly on.",
+      "zh": "[8]\n如果你必须在\"最快注册的那批人\"和\"付钱最多的那批人\"之间做选择，通常最好选前者，因为他们很可能就是早期采用者。他们对你的产品会有更好的影响，也不会让你在销售上花那么多力气。虽然他们钱少，但在早期，维持你的目标增长率并不需要那么多钱。"
+    },
+    {
+      "en": "[9]\nYes, I can imagine cases where you could end up making\nsomething that was really only useful for one user. But those are\nusually obvious, even to inexperienced founders. So if it's not\nobvious you'd be making something for a market of one, don't worry\nabout that danger.",
+      "zh": "[9]\n是的，我能想象出某些情况，你最后做出来的东西真的只对一个用户有用。但这种情况通常很明显，连没经验的创始人都看得出来。所以，如果你并不明显是在为一个只有一个人的市场做东西，就别担心这个风险。"
+    },
+    {
+      "en": "[10]\nThere may even be an inverse correlation between launch\nmagnitude and success. The only launches I remember are famous\nflops like the Segway and Google Wave. Wave is a particularly\nalarming example, because I think it was actually a great idea that\nwas killed partly by its overdone launch.",
+      "zh": "[10]\n发布的声势和成功之间甚至可能是负相关的。我唯一记得住的几次发布，都是像 Segway 和 Google Wave 那样著名的失败案例。Wave 尤其令人警醒，因为我觉得它其实是个很棒的点子，却被过度铺张的发布 partly 害死了。"
+    },
+    {
+      "en": "[11]\nGoogle grew big on the back of Yahoo, but that wasn't a\npartnership. Yahoo was their customer.",
+      "zh": "[11]\nGoogle 是靠 Yahoo 做大的，但那不是合作。Yahoo 是他们的客户。"
+    },
+    {
+      "en": "[12]\nIt will also remind founders that an idea where the second\ncomponent is empty — an idea where there is nothing you can do\nto get going, e.g. because you have no way to find users to recruit\nmanually — is probably a bad idea, at least for those founders.",
+      "zh": "[12]\n这也会提醒创业者：如果一个想法的第二个组成部分是空的——也就是说，你没有任何办法让它启动起来，比如你根本找不到可以手动去招募的用户——那它多半是个糟糕的想法，至少对这些创业者而言是如此。"
+    },
+    {
+      "en": "Thanks to Sam Altman, Paul Buchheit, Patrick Collison, Kevin\nHale, Steven Levy, Jessica Livingston, Geoff Ralston, and Garry Tan for reading\ndrafts of this.",
+      "zh": "感谢 Sam Altman、Paul Buchheit、Patrick Collison、Kevin Hale、Steven Levy、Jessica Livingston、Geoff Ralston 和 Garry Tan 阅读本文草稿。"
+    },
+    {
+      "en": "Japanese Translation\nRussian Translation",
+      "zh": "日文译本\n俄文译本"
+    },
+    {
+      "en": "French Translation\nArabic Translation",
+      "zh": "法文译本\n阿拉伯文译本"
+    },
+    {
+      "en": "Italian Translation\nKorean Translation",
+      "zh": "意大利文译本\n韩文译本"
+    }
+  ]
+}

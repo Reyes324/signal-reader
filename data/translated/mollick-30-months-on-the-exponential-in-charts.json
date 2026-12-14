@@ -1,0 +1,129 @@
+{
+  "id": "mollick-30-months-on-the-exponential-in-charts",
+  "title": "30 Months on the Exponential (in Charts)",
+  "author": "Ethan Mollick",
+  "org": "沃顿商学院 / One Useful Thing",
+  "category": "AI 使用与未来",
+  "type": "essay",
+  "url": "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts",
+  "wordCount": 1267,
+  "zhCharCount": 3054,
+  "audioFile": "/data/audio/mollick-30-months-on-the-exponential-in-charts.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:48:00.330Z",
+  "summaryData": {
+    "title_zh": "指数曲线上的30个月：从聊天机器人到智能体，AI进步的全景图表",
+    "one_liner": "30个月里AI可完成的人类工作量翻了八番，人机协作正从对话走向召唤智能体的「魔术师」模式。",
+    "summary": "沃顿商学院教授Ethan Mollick在新书《Co-Existence》出版之际，回望距上一本《Co-Intelligence》的30个月，用一组由AI自主生成的图表量化了这段指数级跃迁。他的核心论点是：AI能力在飞速但不均匀地提升，而人类使用它的方式必须随之改变——从聊天窗口里的来回引导，转向把整段工作委派给智能体。论证脉络清晰：GPT-4曾独霸王座，如今已有20个模型轮流领先、180个模型超越当年的GPT-4；METR长时程基准显示AI单次提示可完成的人类工作量翻倍八次，从4分钟任务涨到17小时，直到基准本身失效；同时推理成本暴跌。但能力前沿依旧「参差」，长文写作仍弱，数学却已超人。由此他提出第三种协作范式「魔术师」：召唤智能体、分派任务、评估产出——威力最大，也最易失控。对从业者而言，真正的护城河不再是操作技巧，而是深度知识、广度知识、品味与主动性。",
+    "key_points": [
+      "王座更替极快：2023初至2024初GPT-4是唯一无可争议的最强模型，此后来自Anthropic、Google、OpenAI的20个模型先后登顶；如今180个模型已超越发布时的GPT-4，其中19个可在现代智能手机上运行，不少为开放权重。",
+      "METR长时程基准上，AI以50%成功率单次提示可完成的人类工作量翻倍了8次：2024年只能做4分钟的任务，到2026年4月交稿时已达17小时人类工作量，随后基准「用尽」——METR承认现有方法无法再准确测量，其他研究推测可能相当于17周甚至更多。",
+      "能力提升的同时价格崩塌：在能难倒研究生的Google Proof问答基准上，过去获得一个正确答案需花费30美分的AI用量，如今只需0.04美分（万分之四美元量级），成本下降约750倍。",
+      "协作范式升级为「魔术师」（conjurer）：继半人马式（人机分工）与赛博格式（人机融合）之后，新增召唤智能体、分派工作、评估结果的模式。本文全部图表由Opus 5.5在Claude Projects中通过编排者智能体自动完成研究、绘图、排版与引用，甚至纠正了作者的算术错误（原拟标题「28个月」）。",
+      "能力前沿仍是「锯齿状」：长文写作依旧糟糕，数学解题却在同期从很差变为超人；著名的「水獭测试」（Otter on an Airplane Using Wifi）已被攻克——AI独立完成脚本、画面、概念、配乐与技术实现，作者只给了几句含错别字的模糊指令。"
+    ],
+    "quotes": [
+      "这是你这辈子将用到的最差的AI——从我写下这句话至今，它在每一个时刻都字面成立。",
+      "我们生活在一个指数曲线之中：AI能完成的工作量翻倍了八次，然后，基准本身用尽了。",
+      "我给出的是那种会把人类团队逼疯的含糊反馈——『让它更好一点』。",
+      "这是我们对AI谈论得最少的时刻，此后的讨论只会越来越多。"
+    ],
+    "tags": [
+      "AI智能体",
+      "指数级进步",
+      "人机协作",
+      "Ethan Mollick",
+      "AI基准测试"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "My second book on AI, Co-Existence, is out today (and you can get it here), 30 months after the release of Co-Intelligence in early 2024. Looking back across the gap between these books is a good way to get a sense of AI progress. And, thanks to AI, I can describe this progress with some quite lovely charts.",
+      "zh": "我的第二本 AI 著作《Co-Existence》今天上市了（你可以在这里买到），距上一本《Co-Intelligence》在 2024 年初出版，正好过去 30 个月。回头看看这两本书之间的这段间隔，是感受 AI 进展的好办法。而且多亏了 AI，我还能用一些相当漂亮的图表来描述这些进展。"
+    },
+    {
+      "en": "Making the charts is itself a good indicator of how far things have come. In the era of chatbots, the era of Co-Intelligence, I would have had to work back-and-forth with an AI in a chat window, guiding it through each new step. In the current era of agentic AI that I cover in Co-Existence, I delegated the work and let the AI handle it. In this case, I used Opus 5.5 in Claude Projects, which allows you to talk to a single &#8220;orchestrator&#8221; agent that then spins off additional agents as needed, giving them instructions and relaying information back to you. Getting the work done was straightforward. I gave the AI a couple sentences of suggestions and it did what would have taken me hours of work (all the research, all the graphing, all the layouts, all the images, all the citations&#8230;) in minutes. And since I didn’t have to do the work, I had the AI make many options for me. I picked some and gave handwavy reactions to others that would drive a human team mad (&#8220;make it better&#8221;). It even caught that I’d gotten the math wrong. I was going to call this post &#8220;28 months on the exponential.&#8221;",
+      "zh": "做这些图表的过程本身，就很能说明事情已经走到了哪一步。在聊天机器人的时代，也就是《Co-Intelligence》的时代，我得在聊天窗口里跟 AI 来回拉扯，一步步引导它往下走。而在《Co-Existence》所讲的当下这个 agentic AI（智能体式 AI）时代，我把活儿交出去，让 AI 自己搞定。这次我用的是 Claude Projects 里的 Opus 5.5，你可以只跟一个“编排者”（orchestrator）agent 对话，它会按需派生出更多 agent，给它们下指令，再把信息汇总回来给你。整件事做起来很轻松。我只给了 AI 两三句建议，它就在几分钟内完成了原本要花我好几个小时的活儿（所有资料检索、所有绘图、所有排版、所有配图、所有引用……）。既然不用自己动手，我就让 AI 做了很多个版本供我挑。我选中了一些，对另一些则给出含糊的反馈——那种能把人类团队逼疯的反馈（“再好一点”）。它甚至发现我算错了数：这篇文章我本来打算叫《指数曲线上的 28 个月》。"
+    },
+    {
+      "en": "# &#8220;This is the worst AI you will ever use&#8221;",
+      "zh": "# “这是你这辈子会用到的最差的 AI”"
+    },
+    {
+      "en": "I wrote this in my last book on AI, and it has continued to be literally true at every moment since. From early 2023 through early 2024, there was a single AI model that was undeniably the best in the world: GPT-4 from OpenAI. This was the AI model that most people remember from the first couple years of AI use, it was the one I thought about while writing Co-Intelligence, and it was the one that gave ChatGPT its status as the default AI for many people. Since then, twenty different AI models have held the lead at one time or another, all from Anthropic, Google, or OpenAI.",
+      "zh": "这句话我在上一本 AI 著作里写过，而从那之后的每一刻，它都依然字面成立。从 2023 年初到 2024 年初，世界上有一个无可争议的最强 AI 模型：OpenAI 的 GPT-4。大多数人回想最初那两年的 AI 使用经历，记住的就是它；我写《Co-Intelligence》时脑子里想的也是它；正是它让 ChatGPT 成了许多人心目中默认的 AI。此后，先后有二十个不同的 AI 模型登顶过，全部来自 Anthropic、Google 或 OpenAI。"
+    },
+    {
+      "en": "But the changing lead alone hides an even bigger change. A total of 180 AI models are now better than GPT-4 was at its release, many of which are open weights models, which anyone is free to use or modify. Nineteen of them can run on a modern smartphone.",
+      "zh": "但光是“榜首易主”这件事，还掩盖了一个更大的变化。如今共有 180 个 AI 模型比 GPT-4 刚发布时更强，其中不少是开放权重（open weights）模型，任何人都可以自由使用或修改。其中有十九个能在一部现代智能手机上运行。"
+    },
+    {
+      "en": "# We are living in an exponential",
+      "zh": "# 我们正生活在一条指数曲线上"
+    },
+    {
+      "en": "The data below draws on the METR Long Horizon Benchmark, which used to be the most famous chart in AI. The benchmark measured the amount of human work that an AI can do with at least a 50% chance of success from a single prompt. Gains on this benchmark have been startlingly regular. From the release of GPT-4 to the end of the METR measure, the amount of work AI could do doubled eight times. In 2024, an AI could do a four minute task. At the moment I turned in my draft of Co-Existence in April of 2026, an AI could do 17 hours of human work.",
+      "zh": "下面这些数据来自 METR 长时程基准（METR Long Horizon Benchmark），它一度是 AI 领域最有名的那张图。这个基准衡量的是：只给一条提示词，AI 能以至少 50% 的成功率完成多少人类工作量。它的增长规律得惊人。从 GPT-4 发布到 METR 这套测量走到尽头，AI 能完成的工作量翻了一番又一番，一共翻了八次。2024 年，AI 能做四分钟的任务。而到 2026 年 4 月我交出《Co-Existence》书稿的那一刻，AI 已经能完成相当于人类 17 小时的工作。"
+    },
+    {
+      "en": "And then the benchmark ran out.",
+      "zh": "然后，这个基准就不够用了。"
+    },
+    {
+      "en": "METR said they could no longer accurately measure the amount of work an AI could do using their current methods. Other studies suggest that number might be 17 weeks of work, or more.",
+      "zh": "METR 表示，用他们现有的方法，已经无法准确测量 AI 能完成的工作量。其他研究给出的数字可能是 17 周的工作量，甚至更多。"
+    },
+    {
+      "en": "And, even as ability has increased, prices have dropped. My old favorite AI benchmark, the Google Proof Question and Answer Exam, which gives the AI problems that regularly stump graduate students, used to cost 30 cents in AI usage to get a single correct answer. Now, it costs four hundredths of a cent to get the same result.",
+      "zh": "而且，能力在涨，价格却在跌。我以前最喜欢的 AI 基准是 Google Proof Question and Answer Exam（GPQA），它出的题连研究生都常常被难住。过去要让 AI 答对一道题，得花 30 美分的算力费用。现在，同样的结果只要百分之四美分。"
+    },
+    {
+      "en": "# How humans work with AI is changing",
+      "zh": "# 人与 AI 的协作方式正在改变"
+    },
+    {
+      "en": "Despite all the progress, the frontier of AI ability is still jagged, just as it was 30 months ago. Some areas have stayed stubbornly weak (AI is still quite a bad long-form writer), while others, like solving math problems, went from terrible to superhuman in the same period. And, as I discuss in the book, even where AI is excellent, small gaps create large needs for humans, at least for now.",
+      "zh": "尽管进步如此之大，AI 能力的前沿依然是参差不齐的，和 30 个月前一样。有些领域顽固地弱（AI 写长文仍然相当糟糕），而另一些领域，比如解数学题，在同一时期里从一塌糊涂变成了超越人类。而且正如我在书中讨论的，即便在 AI 表现出色的地方，细小的缺口也会带来对人的大量需求——至少目前如此。"
+    },
+    {
+      "en": "But AI’s gains have been so large that how we work with it has to change. In Co-Intelligence, I wrote about centaur work (divided between AI and humans) and cyborg work (blended between AI and humans). Both keep you in the loop&#8230; but you can only be in so many loops at once. Now that we have real agents, I added a third way to work with AI: the conjurer. Conjurers summon agents when needed, assign them work, and evaluates what comes back. The charts in this post were made that way: I summoned agents, gave some general guidance, and I said &#8220;make it better&#8221; a lot. It is the most powerful way to use AI, and it carries new risks as we lose control over what, exactly, the AI is doing to get us those results.",
+      "zh": "但 AI 的进步幅度已经大到，我们与它协作的方式必须改变。在《Co-Intelligence》里，我写过“半人马式工作”（centaur work，人和 AI 分工）和“赛博格式工作”（cyborg work，人和 AI 融合）。这两种方式都让你留在回路里……可一个人同时能进的回路是有限的。既然现在我们有了真正的 agent，我又加上了第三种与 AI 协作的方式：召唤师（conjurer）。召唤师在需要时召来 agent，给它们派活，再评估交回来的东西。这篇文章里的图表就是这么做出来的：我召来 agent，给了一些大方向的指引，然后反复说“再好一点”。这是使用 AI 最强大的方式，也带来了新的风险——为了拿到这些结果，AI 究竟做了什么，我们越来越失去掌控。"
+    },
+    {
+      "en": "# The Otter Test has fallen",
+      "zh": "# 水獭测试已被攻破"
+    },
+    {
+      "en": "Regular readers will know that I have been testing AI image generation and movie tools with the prompt &#8220;Otter on an Airplane Using Wifi&#8221; for the past few years. This is what the best image generator, Midjourney, produced 30 months ago.",
+      "zh": "老读者都知道，过去这几年我一直在用同一个提示词测试 AI 图像生成和视频工具：“Otter on an Airplane Using Wifi”（飞机上用 Wi-Fi 的水獭）。这是 30 个月前最好的图像生成器 Midjourney 给出的结果。"
+    },
+    {
+      "en": "So today I asked Opus 5.5 the following (typos and all, prompting has become much less important as AIs get better): &#8220;I have a post showing the what happened over the past 30 months of AI in honor of my new book (published 30 months after the origina). i want you to make the ultimate otter on an airplane using wifi video. just something fantastic, i know you are creative, give it a go.&#8221; Using my subscriptions to various online services from Google and ElevenLabs, it produced the following. (Turn the sound on)",
+      "zh": "所以今天我这样问 Opus 5.5（错别字照旧保留——随着 AI 越来越强，提示词已经没那么重要了）：“I have a post showing the what happened over the past 30 months of AI in honor of my new book (published 30 months after the origina). i want you to make the ultimate otter on an airplane using wifi video. just something fantastic, i know you are creative, give it a go.”（我要发一篇帖子，讲讲过去 30 个月 AI 发生了什么，庆祝我的新书出版——距上一本正好 30 个月。我想要你做出终极版的“飞机上用 Wi-Fi 的水獭”视频。就要那种惊艳的东西，我知道你有创意，放手试试。）它用我在 Google、ElevenLabs 等各家在线服务上的订阅账号，做出了下面这个作品。（记得打开声音）"
+    },
+    {
+      "en": "The video has a few flaws. But the AI figured out how to make it, from the script to the images to the concept to the music to the technical aspects of creating all of this, without any help from me. That is what has changed.",
+      "zh": "这段视频有几处瑕疵。但从脚本到画面，从概念到配乐，再到把这一切做出来的技术环节，AI 全都自己搞定了，没要我帮一点忙。这就是变化所在。"
+    },
+    {
+      "en": "# This is the least we will ever talk about AI",
+      "zh": "# 今后我们谈论 AI 只会越来越多"
+    },
+    {
+      "en": "As a result of all of these gains, AI is only becoming a bigger issue in the world. This timeline of achievements and controversies since Co-Intelligence came out gives you some idea of how much is happening (I am leaving out hundreds of important events, but, even with the power of AI, we are all having trouble keeping up).",
+      "zh": "由于这些进步，AI 在这个世界上只会变成一个越来越大的议题。下面这条时间线记录了《Co-Intelligence》出版以来的各项成就与争议，能让你大致感受到发生了多少事（我省掉了几百件重要事件——不过话说回来，即便有 AI 帮忙，我们所有人也都跟不上节奏）。"
+    },
+    {
+      "en": "Of course, the speed of AI advancement is a problem for an author like me, which is why my new book does not try to keep up with the news or the latest model releases. Rather, it focuses on trends like the ones in this post: AI is improving exponentially but unevenly, and the way we use it is shifting from chatbots to agents that do real work. The book is about what that means for the humans who have to co-exist with these systems: where we still have an advantage (I argue it comes down to deep knowledge, wide knowledge, taste, and agency), when to hand work to AI, and when to avoid it entirely. If you understand the trends, the present (and near future) becomes much less surprising.",
+      "zh": "当然，AI 进步的速度对我这样的作者是个难题，这也是为什么我的新书不打算追着新闻或最新模型发布跑。它关注的是本文呈现的这类趋势：AI 在以指数级速度进步，但并不均衡；而我们使用它的方式，正从聊天机器人转向能干实际工作的 agent。这本书讲的是，这一切对那些不得不与这些系统共存的人意味着什么：我们在哪些地方仍有优势（我认为归结为深度知识、广度知识、品味和主动性）、什么时候该把工作交给 AI、什么时候该彻底避开它。理解了这些趋势，当下（以及不远的将来）就不会那么让人意外了。"
+    },
+    {
+      "en": "Co-Existence is out today. You can get it here, on a website Opus 5.5 redesigned. I told it to make it better.",
+      "zh": "《Co-Existence》今天上市。你可以在这里买到——这个网站是 Opus 5.5 重新设计的。我跟它说，再好一点。"
+    },
+    {
+      "en": "Subscribe now",
+      "zh": "立即订阅"
+    }
+  ]
+}

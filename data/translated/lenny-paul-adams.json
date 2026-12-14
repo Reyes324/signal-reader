@@ -1,0 +1,896 @@
+{
+  "id": "lenny-paul-adams",
+  "title": "Paul Adams (Intercom CPO): Rebuilding an entire company around AI",
+  "author": "Paul Adams × Lenny Rachitsky",
+  "org": "Intercom",
+  "category": "AI 工具与编程",
+  "type": "podcast",
+  "url": "https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/paul-adams/transcript.md",
+  "wordCount": 15457,
+  "zhCharCount": 32848,
+  "audioFile": "/data/audio/lenny-paul-adams.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:33:46.521Z",
+  "summaryData": {
+    "title_zh": "Intercom CPO Paul Adams：把整家公司围绕 AI 重建，而不是给产品加个聊天框",
+    "one_liner": "AI 不是功能而是迎面而来的陨石：回到产品第一性原理，判断哪些该被替代、哪些只需增强。",
+    "summary": "Paul Adams 在 Intercom 担任首席产品官已逾十年，此前做过 Dyson 产品设计师、Google 用户研究员、Facebook 全球品牌设计负责人。这场与 Lenny Rachitsky 的对谈从两段\"失败史\"切入：他在戛纳广告节的 Facebook 主题演讲上因逐字背稿而当场僵住、走下舞台；以及 Google Buzz、Google+ 等社交项目的溃败——他给出的诊断是\"这些项目源于对 Facebook 的恐惧，而不是想为用户做一件好东西\"。由此引出他的产品观：拥抱大赌注、Ship fast, ship early, ship often，在工艺标准与快速试错之间承受张力。落到 AI，他把这一轮变化称为\"一颗正朝你飞来的陨石\"，并给出可操作的推演路径：先回到产品的核心前提——用户为什么用它、它解决什么问题——再逐项追问\"AI 能不能做这件事\"，答案分为完全替代、部分增强、暂时做不到三类，然后才决定组织与路线图怎么改。对产品、技术与设计从业者而言，真正的启发不在模型选型，而在于敢于用第一性原理重审自家产品存在的理由，并把失败成本前置到可以快速学习的节奏里。",
+    "key_points": [
+      "AI 的定位判断：Adams 把它形容为\"一颗朝你飞来的陨石\"，会彻底重塑社会；不认真探索 AI 的人会被甩在后面——这不是可选的功能增量，而是产品战略层面的生存问题。",
+      "一套可复用的推演框架：先回到 basics，问清产品的核心前提、用户为何使用、解决什么问题；再问\"AI 能做吗\"，把结果分成替代（replacement）、增强（augmentation）、暂时做不到三档，最后才回答\"我们要做什么\"。",
+      "失败是产品领导力的必修课：他复盘 Google Buzz / Google+ 的根因是\"出于竞争恐惧而非为用户做好产品\"；当年 18 个月、数十人的社交网络研究反复指向同一结论——人们需要与少数家人朋友沟通的更好方式，事后看答案就是 WhatsApp 或 iMessage。",
+      "组织与文化配套：Intercom 的原则从 Ship to Learn 改为 Ship fast, ship early, ship often，鼓励高风险高回报的大赌注，同时与设计创始人背景带来的工艺高标准形成真实张力；他的显示器便利贴写着\"只做最重要的事\"和\"别为你控制不了的事焦虑\"。"
+    ],
+    "quotes": [
+      "这是一颗正朝你飞来的陨石。它将彻底改变社会。我认为如果人们不认真探索 AI，就会被它甩在身后。",
+      "在 Facebook，你可以设计产品；但在 Intercom，你可以设计公司。"
+    ],
+    "tags": [
+      "AI产品战略",
+      "Intercom",
+      "产品领导力"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# What AI means for your product strategy | Paul Adams (CPO of Intercom)",
+      "zh": "# AI 对你的产品战略意味着什么 | Paul Adams（Intercom 首席产品官）"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 访谈实录"
+    },
+    {
+      "en": "Paul Adams (00:00:00):\nThis is a meteor coming towards you. This is going to radically transform society. And I think if people don't explore AI properly, it will leave them behind. I'd start with the thing your product does. \"What's the core premise behind it? Why do people use it? What problem does it solve for them?\" That kind of thing. So, go back to basics. And then ask, \"Can AI do that?\" And for a lot, the answer is going to be, \"Yes, it can.\" For some it might be, \"It can partially do it.\" And then, maybe for others, \"It can't do that, at least not yet.\" And then, for some of it'll be replacement, AI would replace, it'll just do it. And, in other places, it'll be augmentation. It'll augment. It'll help people. But yeah, I think that you've got to match your product, and what AI can do, and what it will be able to do, and then ask yourself, \"Okay, what are we going to do?\"",
+      "zh": "Paul Adams (00:00:00):\n这是一颗正朝你飞来的流星。它将彻底改变整个社会。我认为，如果人们不去认真探索 AI，就会被甩在后面。我会从你的产品本身在做的事情入手：\"它背后的核心前提是什么？人们为什么用它？它替他们解决了什么问题？\"诸如此类。也就是说，回到最根本的地方。然后问一句：\"AI 能做这件事吗？\"对很多产品来说，答案是\"能\"。有些可能是\"能部分做到\"。还有一些也许是\"做不到，至少现在还做不到\"。再往下，有些情况是替代——AI 会取代它，直接把这件事做了。而在另一些地方，则是增强。它会起到辅助作用，帮助人把事情做得更好。总之，我认为你得把自己的产品、AI 现在能做什么、以及它将来能做什么对上号，然后问自己：\"好，那我们打算怎么办？\""
+    },
+    {
+      "en": "Lenny (00:00:52):\nToday my guest is Paul Adams. Paul is chief product officer at Intercom, a role that he's held for over 10 years. Prior to this role, he was global head of brand design at Facebook, a user researcher at Google, a product designer at Dyson, and his first job was an automotive interior designer. In our conversation, Paul shares some amazing stories of failure, including the story of him giving a huge presentation where he froze on stage and had to walk off. And what he learned from these experiences of failure. We then get deep into how to think about AI as a part of your product strategy, including a ton of great examples from Intercom's experience going all in on AI. Paul also shares some of his favorite frameworks, and product lessons, and so much more.",
+      "zh": "Lenny (00:00:52):\n今天我的嘉宾是 Paul Adams。Paul 是 Intercom 的首席产品官，这个职位他已经担任了十多年。在此之前，他是 Facebook 的全球品牌设计负责人、Google 的用户研究员、Dyson 的产品设计师，而他的第一份工作是汽车内饰设计师。在这次对话中，Paul 分享了一些非常精彩的失败故事，包括他在一次大型演讲中僵在台上、不得不走下台的经历，以及他从这些失败中学到了什么。接着我们深入探讨了如何把 AI 纳入产品战略来思考，其中有大量来自 Intercom 全力押注 AI 过程中的精彩案例。Paul 还分享了他最喜欢的一些框架、产品经验，以及更多内容。"
+    },
+    {
+      "en": "(00:01:34):\nThis is the first recording I've ever done not from my home studio, instead from a hotel room. So, this is a fun experiment for us all. With that, I bring you Paul Adams after a short word from our sponsors. This episode is brought to you by Eppo. Eppo is a next generation A/B testing and feature management platform built by alums of Airbnb and Snowflake for modern growth teams. Companies like Twitch, Miro, ClickUp and DraftKings rely on Eppo to power their experiments. Experimentation is increasingly essential for driving growth and for understanding the performance of new features. And Eppo helps you increase experimentation velocity while unlocking rigorous deep analysis in a way that no other commercial tool does. When I was at Airbnb, one of the things that I loved most was our experimentation platform, where I could set up experiments easily, troubleshoot issues, and analyze performance all on my own. Eppo does all that and more with advanced statistical methods that can help you shave weeks off experiment time and accessible UI for diving deeper into performance and out-of-the box reporting that helps you avoid annoying prolonged analytic cycles.",
+      "zh": "(00:01:34):\n这是我第一次不在家里的录音棚、而是在酒店房间里录制节目。所以对我们所有人来说，这都是一次有趣的尝试。接下来，在简短的赞助商介绍之后，就为大家带来 Paul Adams。本期节目由 Eppo 赞助。Eppo 是新一代 A/B 测试与功能管理平台，由 Airbnb 和 Snowflake 的前员工打造，面向现代增长团队。Twitch、Miro、ClickUp 和 DraftKings 等公司都依靠 Eppo 来驱动它们的实验。实验对于推动增长、理解新功能的表现越来越不可或缺。Eppo 能帮你提升实验速度，同时提供其他商业工具做不到的严谨深度分析。我在 Airbnb 时，最喜欢的东西之一就是我们的实验平台：我可以自己轻松搭建实验、排查问题、分析表现。Eppo 把这些全都做到了，而且做得更多——先进的统计方法能帮你把实验周期缩短数周，易用的 UI 让你更深入地挖掘表现数据，开箱即用的报表则帮你避开那些烦人的、拖得很长的分析周期。"
+    },
+    {
+      "en": "(00:02:40):\nEppo also makes it easy for you to share experiment insights with your team, sparking new ideas for the A/B testing flywheel. Eppo powers experimentation across every use case, including product, growth, machine learning, monetization, and email marketing. Check out Eppo at geteppo.com/lenny and 10X your experiment velocity. That's getE-P-P-O.com/lenny. This episode is brought to you by Hex. If you're a data person, you probably have to jump between different tools to run queries, build visualizations, write Python, and send around a lot of screenshots and CSV files. Hex brings everything together. Its powerful notebook UI lets you analyze data in SQL, Python, or no-code in any combination and work together with live multiplayer and version control.",
+      "zh": "(00:02:40):\nEppo 还让你能轻松地把实验洞察分享给团队，为 A/B 测试的飞轮激发新想法。Eppo 支持各类场景下的实验，包括产品、增长、机器学习、变现和邮件营销。访问 geteppo.com/lenny 了解 Eppo，把你的实验速度提升十倍。网址是 getE-P-P-O.com/lenny。本期节目由 Hex 赞助。如果你是做数据的，大概免不了在各种工具之间来回切换：跑查询、做可视化、写 Python，还要到处发截图和 CSV 文件。Hex 把这些都整合到了一起。它强大的 notebook UI 让你可以用 SQL、Python 或无代码方式，任意组合地分析数据，并通过实时多人协作和版本控制一起工作。"
+    },
+    {
+      "en": "(00:03:29):\nAnd now, Hex's AI tools can generate queries and code, create visualizations, and even kickstart a whole analysis for you all from natural language prompts. It's like having an analytics copilot built right into where you're already doing your work. Then, when you're ready to share, you can use Hex's drag and drop app builder to configure beautiful reports or dashboards that anyone can use. Join the hundreds of data teams like Notion, AllTrails, Loom, Mixpanel, and Algolia using Hex every day to make their work more impactful. Sign up today at hex.tech/lenny to get a 60-day free trial of the Hex team plan. That's hex.tech/lenny. Paul, thank you so much for being here and welcome to the podcast.",
+      "zh": "(00:03:29):\n而现在，Hex 的 AI 工具还能生成查询和代码、创建可视化图表，甚至只用自然语言提示就能帮你启动一整套分析。这就像在你本来就在干活的地方，内置了一个分析副驾。等你准备好分享时，还可以用 Hex 的拖拽式应用搭建器，配置出任何人都能上手的漂亮报表或仪表盘。Notion、AllTrails、Loom、Mixpanel 和 Algolia 等数百个数据团队每天都在用 Hex，让自己的工作更有影响力。今天就到 hex.tech/lenny 注册，即可获得 Hex 团队版 60 天免费试用。网址是 hex.tech/lenny。Paul，非常感谢你来做客，欢迎来到这档播客。"
+    },
+    {
+      "en": "Paul Adams (00:04:14):\nThanks, Lenny. Nice to be here.",
+      "zh": "Paul Adams (00:04:14):\n谢谢你，Lenny。很高兴来到这里。"
+    },
+    {
+      "en": "Lenny (00:04:15):\nIt's nice to have you here. I've heard so many good things about you from so many different people, so I'm really happy that we're finally doing this. Also, you have an Irish accent, which is always a boost for ratings in my experience, so thank you for bringing that with you here.",
+      "zh": "Lenny (00:04:15):\n很高兴你能来。我从很多人那里听到过关于你的各种好评，所以我们终于把这期做成了，我真的很开心。另外，你有爱尔兰口音，按我的经验，这对收听率总是个加分项，谢谢你把它一起带过来了。"
+    },
+    {
+      "en": "Paul Adams (00:04:26):\nYeah, that's nice to hear.",
+      "zh": "Paul Adams (00:04:26):\n是啊，听你这么说挺高兴的。"
+    },
+    {
+      "en": "Lenny (00:04:28):\nI wanted to start with a couple stories. So the first is your story of giving a keynote at Cannes. Can you share what happened there?",
+      "zh": "Lenny (00:04:28):\n我想先从几个故事聊起。第一个是你在戛纳做主题演讲的那次经历。能讲讲当时发生了什么吗？"
+    },
+    {
+      "en": "Paul Adams (00:04:38):\nYeah, some things that happened in work are very memorable at the time and they don't really scar you. This goes in the book that have scarred for life. Yeah, it's good. Long story short, I was at Facebook just over a decade ago. Loved it at the time. I think it was a great place to be at the time. And, basically San Francisco, I did a lot of talks for Facebook internally and externally. Facebook had a keynote slot, always had a keynote slot at Cannes, the world's biggest advertising festival. And, the year prior, Zuck had been interviewed. He was the speaker, he'd been interviewed. He'd gotten a hard time on privacy. It didn't go well as well as they'd hoped.",
+      "zh": "Paul Adams (00:04:38):\n好。工作中有些事情当时印象特别深，但并不会真的给你留下伤疤。而这件事属于另一类——那种一辈子都留疤的。是的，挺好的。长话短说，十多年前我在 Facebook。当时我很喜欢那儿，我觉得那时候它是个很好的去处。基本上在旧金山，我为 Facebook 做过很多内部和外部的演讲。Facebook 在戛纳——全球最大的广告节——一直有一个主题演讲的名额。前一年，扎克伯格去接受了访谈。他是那次的讲者，被人当面提问。他在隐私问题上被追问得很厉害，效果没有他们期望的那么好。"
+    },
+    {
+      "en": "(00:05:14):\nSo, the next year they asked me to do it. Maybe it was the Irish accent that made the offer come my way. And, yeah, I got out and spun a stage, the world's biggest advertising stage. And, I'd say, I was three, four minutes into the talk, a very similar talk when I'd given lots of times. And, I just froze. I couldn't remember what I was supposed to say. It was the first ever time in my life I'd rehearsed the talk word for word. Usually, I have talking points, and things get mixed around, and it's informal. This was media trained, \"Do not say the wrong thing.\" Kind of talk. And I just could not remember what to say. I had some version of a panic attack, walked off-stage, I was still mic'd up, cursed. Everyone started laughing. I was like, \"Geez, are they laughing at me? Oh my God, this is...\"",
+      "zh": "(00:05:14):\n于是第二年，他们让我去。也许正是爱尔兰口音让这个差事落到了我头上。总之，我上了台，全球最大的广告舞台。我记得大概讲到三四分钟的时候——那套演讲我已经讲过很多次，内容非常相似——我突然就僵住了。我想不起来自己该说什么。那是我这辈子第一次逐字逐句地排练一场演讲。平时我只准备几个要点，顺序打乱一点也没关系，比较随意。但这次是经过媒体培训的、\"千万别说错话\"那种演讲。而我就是想不起该说什么。我算是经历了某种恐慌发作，走下了台，麦克风还开着，我骂了一句脏话。全场开始笑。我当时想：\"天啊，他们是在笑我吗？我的天，这也太……\""
+    },
+    {
+      "en": "(00:06:06):\nBut, I managed to turn it around, I walked back out. I'd been disarmed internally in my head. And, the most of it went well. And I was famous that night. Out in Cannes afterwards on whatever the sea front, it's just like rose everywhere. And yeah, I was famous and infamous for my performance.",
+      "zh": "(00:06:06):\n不过我还是把局面扭转过来了，我又走回了台上。我心里那道防线已经被卸掉了。后面的大部分都进行得挺顺利。那天晚上我出了名。之后在戛纳的海滨大道之类的地方闲逛，感觉这事儿已经传遍了各处。是的，我因为那场表现既出名又\"臭名远扬\"。"
+    },
+    {
+      "en": "Lenny (00:06:26):\nI feel like you lived the worst nightmare that everybody has when they're thinking about giving a talk. And, I think what's interesting is you survived. And, I think that's a really interesting lesson is you could freeze in front of thousands of people, walk off-stage, and then it works out okay.",
+      "zh": "Lenny (00:06:26):\n我觉得你是把每个人想到要上台演讲时最害怕的那个噩梦，真实地经历了一遍。而有意思的是，你活下来了。我觉得这是个特别有价值的启示：你可以在几千人面前僵住、走下台，然后事情最后还是没出问题。"
+    },
+    {
+      "en": "Paul Adams (00:06:43):\nYeah. And it all happened organically, I guess, or very naturally. But yeah, ever since then, every time I walk out onto a conference talk stage, still today, I have this tiny doubt in the back of my head. It's never happened since. But yeah, I think you have to go with it with these things, when life throws you these, whatever, curveballs you have got to adapt and it's not that big a deal. None of these things are that big a deal, at the end of the day. You move on and live and learn. So yeah, but I still hope it doesn't happen again.",
+      "zh": "Paul Adams (00:06:43):\n是啊。而且整个过程都很自然，或者说顺其自然地就发生了。但从那以后，每次走上会议演讲的舞台，直到今天，我脑子深处都还会有一丝疑虑。后来再没发生过那种事。不过我觉得，遇到这种事你就得顺着它走。生活给你抛来这种曲线球，你必须适应，而且这没什么大不了的。说到底，这些事都没那么要紧。你继续往前走，活着，学着。所以，是的，但我还是希望别再发生一次。"
+    },
+    {
+      "en": "Lenny (00:07:15):\nI also hate public speaking and I always fear this is exactly what's going to happen to me. And so, I think this is nice to hear, that even when the worst possible thing basically happens, things can survive.",
+      "zh": "Lenny (00:07:15):\n我也讨厌公开演讲，而且总担心这种事恰好会发生在我身上。所以听你这么说挺好的：即便最糟糕的情况真的发生了，人也还是能挺过去。"
+    },
+    {
+      "en": "Paul Adams (00:07:27):\nYou can turn it around. Yeah.",
+      "zh": "Paul Adams (00:07:27):\n你能把它扭转回来。是的。"
+    },
+    {
+      "en": "Lenny (00:07:29):\nA second area I wanted to hear from is your time at Google. And, there's a couple products you worked on at Google. Both of them were not what you'd call big successes. And then, there's a transition to Facebook, which was also messy. Can you just share a couple stories from that time?",
+      "zh": "Lenny (00:07:29):\n第二个我想听的是你在 Google 的那段时间。你在 Google 参与过几个产品，两个都算不上你所说的大成功。然后是从那里转到 Facebook，那个过程也挺混乱的。能分享几个当时的故事吗？"
+    },
+    {
+      "en": "Paul Adams (00:07:45):\nYeah. Similar to the walking on stage thing, you live and learn. And, I was at Google for four years now and I was at Facebook for two and a half years or so. And, in both of those companies, this is at the height of... The social tech wave was at its peak. Google were very afraid of the existential threat posed by Facebook. Facebook were very confident they could pull off some new social advertising unit that would be an AdWords or something like that, that would destroy Google's revenue, eat them from the inside out. And so, being there at the time was fascinating and moving to the new companies. At Google, I worked on a lot of failed social projects, like you mentioned. Google Buzz, Google Ventilator, Google Plus. I think, a lot of the motivation for those projects came from a place of fear. It didn't come from a place of, \"Let's make a great product for people. Let's really understand the things people struggle with when communicating with family and friends. Let's really, really try and create something wonderful.\" It came from a place of fear.",
+      "zh": "Paul Adams (00:07:45):\n是的。就像走上台那件事一样，人都是在经历中学习的。我在 Google 待了四年，在 Facebook 待了大概两年半。在这两家公司的时候，正好赶上……社交科技浪潮的顶峰。Google 非常害怕 Facebook 带来的生存威胁。Facebook 则非常自信，觉得自己能搞出某种新的社交广告形式，成为下一个 AdWords 之类的东西，摧毁 Google 的收入，从内部把它吃掉。所以在那个时间点身处其中，非常有意思，然后再跳到新的公司。在 Google，我参与了很多失败的社交项目，就像你说的：Google Buzz、Google Ventilator、Google Plus。我觉得这些项目的动机，很大程度上来自恐惧。它不是来自\"我们给人们做一款好产品吧。我们真正去理解人们在和家人朋友沟通时的困扰吧。我们真的、真的努力去创造一些美好的东西吧\"。它来自恐惧。"
+    },
+    {
+      "en": "(00:08:47):\nAnd so, during those times, I learned I think how not to lead in places. And by the way, I should say, at the time in Google, there was other things happening that were amazing, like Google were building Google Maps, an incredible product. One of my favorite products. I think one of the best products ever made. They were building Android. I was in the mobile team and the mobile apps team at the time, the Android came out. So, they can make an incredibly good product. So, I just happened to be in the social side, which wasn't as good. And, yeah, Google Buzz is a privacy disaster, and Google Plus is similar.",
+      "zh": "(00:08:47):\n所以在那段时间里，我想我学到的是在某些场合不该怎么做领导。顺便说一句，我得说明，当时 Google 也在做一些非常了不起的事情，比如他们在做 Google Maps，一款不可思议的产品，我最喜欢的产品之一，我认为是有史以来最好的产品之一。他们还在做 Android。我当时在移动团队、移动应用团队，Android 就是那时候出来的。所以他们完全有能力做出极好的产品。只是我恰好在社交这条线上，而这条线做得没那么好。是的，Google Buzz 是一场隐私灾难，Google Plus 也差不多。"
+    },
+    {
+      "en": "(00:09:24):\nAnd so, halfway through I'd published research about groups and I'd done a ton of research. An interesting side note there is, at the time, I was working in the UX team as a researcher, I was been asked to do a lot of tactical research, like usability study type stuff, like can people use these products? And, I ended up doing a lot of formative research as well in the same session. So, I'd say to the team, \"Hey, I'll do the research. I'll answer your questions. But also, I'm going to do this other thing, and I'm going to take 20 minutes doing that.\" And so, what we used to do is, what I used to do with people was map out their social network, all the people in it, their family, their friends, how they communicate. We'd map on all the channels, we'd talk about what worked well, what didn't. And, we did this with dozens and dozens of people over the course of maybe 18 months. And the same pattern emerged every single time, which was, people need way better ways to communicate with small groups of family and friends.",
+      "zh": "(00:09:24):\n做到一半的时候，我发表了关于群组的研究，我做了大量研究。这里有个有意思的插曲：当时我在 UX 团队做研究员，被要求做很多战术性的研究，比如可用性测试那类事情——人们能不能用起来这些产品？结果我在同一场访谈里还顺带做了很多形成性研究（formative research）。我会跟团队说：\"嘿，研究我来做，你们的问题我来回答。但同时我还要做另一件事，我要花 20 分钟做那个。\"我们当时的做法，或者说我和受访者做的，是把他们的社交网络画出来：里面所有的人、他们的家人、朋友，以及他们怎么沟通。我们会把各种渠道都标出来，聊哪些方式好用、哪些不好用。我们在大概 18 个月里，对几十上百人做了这件事。每一次浮现出来的模式都一模一样：人们需要好得多的方式，来和小圈子的家人朋友沟通。"
+    },
+    {
+      "en": "(00:10:17):\nAnd I look back now and go like, \"WhatsApp.\" Or it may be iMessage if everyone's on Apple. But, really obvious in hindsight. But at the time, not obvious. And so, we tried to build a product around that called Google Plus. But, again, it came from the wrong place. And so, halfway through, the research that I've done, all this research had been made public through a conference talk. And, Facebook noticed, got in touch, one thing led to another, and I left and joined Facebook, which was an amazing thing for me, personally.",
+      "zh": "(00:10:17):\n现在回头看，我会说：\"WhatsApp 啊。\"或者如果大家都用苹果，那就是 iMessage。事后看再明显不过，但在当时并不明显。于是我们试着围绕这一点做一款产品，叫 Google Plus。但同样，它的出发点错了。做到一半时，我做的这些研究通过一次会议演讲公开了。Facebook 注意到了，联系了我，一来二去，我就离开去了 Facebook——这对我个人来说是件很棒的事。"
+    },
+    {
+      "en": "(00:10:51):\nFacebook was an amazing place at the time and exciting. And they were trying to do things for the other reasons, the good reasons. \"Okay, let's build an amazing product for people.\"",
+      "zh": "(00:10:51):\n当时的 Facebook 是个了不起的地方，令人兴奋。他们做事是出于另外的理由，好的理由：\"好，我们来给人们做一款了不起的产品。\""
+    },
+    {
+      "en": "Lenny (00:11:01):\nAnd this was during Google Plus being built, you basically shifted.",
+      "zh": "Lenny (00:11:01):\n而这正是 Google Plus 还在开发的时候，你基本上就换阵营了。"
+    },
+    {
+      "en": "Paul Adams (00:11:04):\nYeah, midway, I'm stressed to even tell you about it. The project hadn't been launched, it was still under wraps. It was highly confidential. Google had done a lot of things at the time that were the first for them. I don't know if they've done them since. But things like, everyone worked in Google Plus was sent to a different building. That building had a different key card. If you didn't work in Google Plus you could not get in. All sorts of counter-cultural things at the time. And, as a result, there was a lot of antagonism internally for Google Plus. And so, when I left in the middle of the project, leaving with all of the plans in my head to the enemy, some people saw me as a traitor, understandably. Other people thought I was enlightened, too fancy you talked to. But it was the right thing for me to do. But at the time, it was a hard thing to do.",
+      "zh": "Paul Adams (00:11:04):\n对，做到一半的时候，我都不太敢跟你讲这事。项目还没发布，仍在保密中，高度机密。Google 当时做了很多对他们来说属于头一遭的事，我不知道后来他们还做没做过。比如，所有做 Google Plus 的人都被搬到另一栋楼，那栋楼用的是不同的门禁卡。如果你不做 Google Plus，你就进不去。当时各种反公司文化的做法。结果就是，内部对 Google Plus 有很多敌意。所以当我在项目中途离开，带着脑子里所有的计划投奔\"敌方\"，有些人把我看作叛徒，这也可以理解。另一些人觉得我是想通了、觉悟了。但对我来说，那是正确的选择。只是在当时，这是个很难做的决定。"
+    },
+    {
+      "en": "Lenny (00:11:56):\nI know there's also a lot of scrutiny in what you took with you and the process.",
+      "zh": "Lenny (00:11:56):\n我知道，你带走了什么、以及离职的流程，也被严格审查过。"
+    },
+    {
+      "en": "Paul Adams (00:12:01):\nYeah, when I left, Google assumed that I was one of the spies. I was quarantined. I told them I was leaving. They forensically analyzed my laptop, all sorts of stuff like that. So, it was pretty intense. Looking back, I can understand why that happened. But the root cause for me is that the project has been run from a place of competitive fear, which I don't think leads to good things.",
+      "zh": "Paul Adams (00:12:01):\n是的，我走的时候，Google 认定我是间谍之一。我被隔离了。我告诉他们我要离职，他们对他的笔记本电脑做了取证分析，诸如此类的各种事情。所以过程相当紧张。回头看，我能理解为什么会这样。但对我来说，根本原因在于这个项目是由竞争性的恐惧驱动的，而我不认为这能带来好结果。"
+    },
+    {
+      "en": "Lenny (00:12:32):\nSo one of the themes through the stories you just shared is, let's say, failure is... I don't want to make it that harsh, but just things not working out. And, I'm curious as a product leader, how important you think that is for people to go through, if you think that's something that is almost a good thing? And, I guess just is there anything there that you find helpful as a coach, as a mentor, as two people that are trying to become basically you?",
+      "zh": "Lenny (00:12:32):\n你刚才分享的这些故事里有一条主线，可以说是失败……我不想说得那么重，就是事情没成。我很好奇，作为一位产品负责人，你觉得让人经历这些有多重要？你是不是觉得这几乎是件好事？还有，作为教练、作为导师，面对那些想成为你的人，这里面有没有什么你觉得有用的东西？"
+    },
+    {
+      "en": "Paul Adams (00:12:58):\nVery, very. It still is. It still is. I've personally failed so many times. There are two stories and the Google one is long deep tentacles. They're two stories. I failed a ton of times. I remember, when I was at Facebook I was very happy. And, I knew Eoghan and Des, the co-founders of Intercom. And, they were trying to persuade me to join Intercom. We were like, it was a 10-person company at the time. But, Eoghan said something to me at that time which has stuck with me ever since. He said, \"At Facebook, you can design the product. But at Intercom, you can design the company.\" And, that was extremely appealing to me, a great pitch. He's like, \"Just design the company with us that you want to work in.\"",
+      "zh": "Paul Adams (00:12:58):\n非常非常重要。现在依然如此，依然如此。我个人失败过太多次了。有两个故事，Google 那个牵连甚广。就是这两个故事。我失败过无数次。我记得在 Facebook 的时候我很开心。我认识 Eoghan 和 Des，Intercom 的两位联合创始人，他们一直想说服我加入 Intercom。当时公司才 10 个人。但 Eoghan 那时跟我说的一句话，从此一直留在我心里。他说：\"在 Facebook，你可以设计产品。但在 Intercom，你可以设计公司。\"这对我极具吸引力，是个很棒的说服理由。他说：\"来和我们一起，设计出你自己想在其中工作的那家公司。\""
+    },
+    {
+      "en": "(00:13:41):\nAnd so, part of that was a company that embraces failure, that says it's okay to try things. I'm a big believer in big bets, high risk, high reward. I don't get as excited about incremental things. No, I haven't said that. There's of course a place for that too, especially as companies get bigger. But, I get excited about big bets. And if you make big bets, you're going to get a lot of it wrong. So a lot of the principles that we built here at Intercom are in building software.",
+      "zh": "(00:13:41):\n所以其中一部分，就是要做一家拥抱失败的公司，一家会说\"尝试是可以的\"的公司。我非常相信下大注，高风险、高回报。渐进式的改进不太能让我兴奋。不，我这话说过头了，那当然也有它的位置，尤其当公司规模变大之后。但让我兴奋的是下大注。而如果你下大注，你就会在很多地方判断错。所以我们在 Intercom 建立的很多原则，都是关于怎么做软件的。"
+    },
+    {
+      "en": "(00:14:09):\nWe have a principle called Ship to Learn. And, we've actually changed it since. It's over on the wall here. Ship fast, ship early, ship often is what it says now. You say Ship to Learn. Ship fast, ship early, ship often. So, in that idea is the idea of failure. It's not going to go right. And, it's going to go wrong more often than not. But if you ship early, and fast, and learn fast, you can change fast, and you can improve fast. And, that's the culture that we, as much as possible, try to embrace and teach people. But it's much easier said than done.",
+      "zh": "(00:14:09):\n我们有一条原则叫 Ship to Learn（发布是为了学习）。后来我们其实改过了，就写在这边的墙上，现在写的是：Ship fast, ship early, ship often（快速发布、尽早发布、频繁发布）。以前叫 Ship to Learn，现在是 Ship fast, ship early, ship often。这个理念里本身就包含了失败：事情不会顺利，而且多半会出错。但如果你尽早发布、快速发布、快速学习，你就能快速调整、快速改进。这就是我们尽可能去拥抱、并教给所有人的文化。不过说起来容易，做起来难。"
+    },
+    {
+      "en": "Lenny (00:14:43):\nYeah. Especially when you're in the moment like, \"God dammit. Everything's going to fall apart. I really messed this one up.\"",
+      "zh": "Lenny (00:14:43):\n是啊。尤其是身处其中的时候，你会想：\"该死，一切都要崩了，这次我真的搞砸了。\""
+    },
+    {
+      "en": "Paul Adams (00:14:48):\nYeah. And there's a trade-off with quality that people really struggle with. We've high standards of ourselves. A lot of Intercom comes from a design founder background. We value the craft a lot. We never want to be embarrassed by what we ship. So there's a real tension there, a real trade-off, where people have these high standards, which we encourage. We encourage them to ship fast, and learn, and make mistakes. It's a constant tension that we're navigating.",
+      "zh": "Paul Adams (00:14:48):\n是的。而且这里还有一个和质量之间的取舍，大家真的很难处理。我们对自己要求很高。Intercom 很多人出身于设计师创始人那种背景，我们非常看重手艺。我们绝不希望自己发布的东西让自己难堪。所以这里存在真实的张力、真实的取舍：一方面大家有很高的标准，这是我们鼓励的；另一方面我们又鼓励他们快速发布、快速学习、犯错。这是我们要不断去权衡的一种持续张力。"
+    },
+    {
+      "en": "Lenny (00:15:17):\nSpeaking of taking big bets and going all in, I know there's been a huge shift at Intercom to move towards AI and embrace AI. And so, maybe just to start broadly, I'm curious just what are some of your broader insights or surprises so far in how you've thought about AI and how you think AI will integrate into product and product strategy?",
+      "zh": "Lenny (00:15:17):\n说到下大注、全力押注，我知道 Intercom 发生了一次巨大的转向，全面拥抱 AI。也许可以先从大处聊起：到目前为止，在你如何思考 AI、以及你认为 AI 会怎样融入产品和产品战略这件事上，有哪些更宏观的洞察或意外发现？"
+    },
+    {
+      "en": "Paul Adams (00:15:39):\nWhat day that ChatGPT launch? November 29th, I think, last year. Ever since that day, I literally wake up every day thinking about AI pretty much. And, I read as much as possible and still feel like I'm way behind in it. I think, for me, when I talk to you about AI, people typically fall into one of two camps. You're either all in, really truly all in. This is a meteor coming towards you. This is bigger than mobile as a technology shift, as big as the internet. Maybe it's bigger than the internet itself as a technology shift, the way it'll shape society. So I'm all in. I've gone over the hill or whatever. I'm over the other side. And so, there's people in that camp.",
+      "zh": "Paul Adams (00:15:39):\nChatGPT 是哪天发布的？我记得是去年 11 月 29 日。从那天起，我几乎每天一睁眼就在想 AI。我尽可能多地读相关内容，但还是觉得自己远远落后。我觉得，跟人聊 AI 的时候，人们通常分成两个阵营。要么你全力投入，真正彻底地投入。这是一颗朝你飞来的陨石。作为一次技术变革，它比移动互联网更大，和互联网一样大。从它塑造社会的方式来看，也许比互联网本身还要大。所以我是全力投入的那一派。我已经翻过那座山了，或者说，我已经在山的另一边了。这是其中一个阵营的人。"
+    },
+    {
+      "en": "(00:16:23):\nAnd then, I think there's people in another camp, which is, \"I've heard this before. It's hype. Last year was crypto. It was Web3. None of those things worked out. There was the metaverse.\" So, there's definitely I think a lot of skepticism or maybe cynicism around it. And I don't understand why. The other things didn't really pan out. The metaverse is coming back. And, I'm trying to remember, there's the law where you have the hype, and then the trough of disillusionment, and then you come out the other side.",
+      "zh": "(00:16:23):\n然后我觉得还有另一个阵营，他们的想法是：\"这套说辞我以前听过。都是炒作。去年是加密货币，是 Web3，那些东西一个都没成。还有元宇宙。\"所以围绕 AI 确实有很多怀疑，甚至是冷嘲热讽。我不理解为什么。之前那些东西本来就没真正落地。元宇宙现在又回来了。我在努力回想，有那么一条定律：先是狂热期，然后是幻灭低谷期，接着你会从另一边走出来。"
+    },
+    {
+      "en": "Lenny (00:16:54):\nYeah, that little curve.",
+      "zh": "Lenny (00:16:54):\n对，就是那条小曲线。"
+    },
+    {
+      "en": "Paul Adams (00:16:55):\nYeah. And I think that's where a lot of people might be, where there was so much hype, it was so noisy, and still is a little bit so noisy that you tune it out a little bit. And, I think, some people have fallen into that camp. I'm all in in the other camp. This is going to radically transform society and it blows my mind even seeing new types of things that come out, like ChatGPT Vision just came out recently, and just seeing the things that people can do with it. And we're just scratching the surface still. So, we're all in, for sure.",
+      "zh": "Paul Adams (00:16:55):\n对。我觉得很多人可能就卡在那儿——噪音太多了，炒作太猛了，现在也还是有点吵，于是你就把它屏蔽掉了。有些人就落进了那个阵营。我在另一个阵营，全力投入。这会彻底改变社会，而且每次看到新东西出来我都震撼不已，比如最近刚发布的 ChatGPT Vision，看看人们能用它做出什么。而我们现在还只是刚刚触及表面。所以我们绝对是全力投入。"
+    },
+    {
+      "en": "Lenny (00:17:31):\nAwesome. I want to unpack that. But, I think there's also this camp of people that like, \"Yes, something big is happening. I just don't have the time to understand, to build, to play around.\" What have you found and/or what advice would you share to people that are just like, \"I want to go deeper down this rabbit hole. I just don't know where to start, because I have so much work to do already and this isn't a side thing.\"",
+      "zh": "Lenny (00:17:31):\n太好了。这个我想展开聊聊。但我觉得还有第三个阵营的人，他们会说：\"没错，是有大事在发生。可我就是没时间去理解、去动手做、去玩一玩。\"对于那种\"我想更深入地钻进这个兔子洞，但不知道从哪儿开始，因为我手头工作已经一大堆，这又不是个业余爱好\"的人，你有什么发现，或者会给出什么建议？"
+    },
+    {
+      "en": "Paul Adams (00:17:53):\nThe advice I have for people, and the advice I have for myself, I'm in that too, I wake up every day to too many emails, and Slack chats, and people knocking on my door, and my desk, and all things. So, this is a challenge for me too. You just have to take the time. There's just no other way for me. And that to me doesn't mean... It's about priorities. It doesn't mean that you need to work crazy hours. I don't believe in working crazy hours. I don't know what hours I work. I don't know, 50 hours a week maybe. I think, beyond that, you start to make bad decisions and things like that. You get tired. And you need to live the rest of your life. You got to put it into your day. Whether that's setting aside dedicated time to read.",
+      "zh": "Paul Adams (00:17:53):\n我给别人的建议，也是给我自己的建议——我自己也在这个处境里。我每天醒来面对的都是堆积如山的邮件、Slack 消息，还有人来敲我的门、拍我的桌子，各种事情。所以这对我也一样是个挑战。你就是得挤出时间。对我来说没有别的办法。而这在我看来并不意味着……这是优先级的问题。不是说你得疯狂加班。我不信奉疯狂加班。我都不知道自己工作多少小时，大概一周 50 小时吧。我觉得超过这个数，你就开始做出糟糕的决策之类的事情了。你会累。而且你还得过日子。你得把它塞进你的一天里。哪怕是专门划出一段时间来阅读。"
+    },
+    {
+      "en": "(00:18:33):\nReading is the thing. You got to read. You got to stay up to date, and you got to play with things, and try things. If you don't have ChatGPT... If you don't have a... I can't remember if it's a pro licenser, whatever, but if you haven't upgraded to get access to things like GPT for Vision, where you can take photos and you have the mobile app. And I was going out for dinner last Friday night with my wife. I try not to take work to dinner with my wife. But, I wanted to try it. And, I took some photos of her food. And, you can do all sorts of crazy stuff, like tell you how healthy the meal is or whatever.",
+      "zh": "(00:18:33):\n阅读是关键。你必须读，必须跟上最新进展，还必须动手玩、动手试。如果你还没用 ChatGPT……如果你还没有那个……我记不清是不是叫 Pro 订阅了，总之如果你还没升级、还没用上 GPT 的视觉功能这类能力——你可以拍照，而且有移动端 App。上周五晚上我和太太出去吃饭。我尽量不在和太太吃饭时谈工作。但我就是想试试。于是我拍了几张她那份食物的照片。你能让它干各种离谱的事，比如告诉你这顿饭有多健康之类的。"
+    },
+    {
+      "en": "Lenny (00:19:07):\nOh, wow.",
+      "zh": "Lenny (00:19:07):\n哇哦。"
+    },
+    {
+      "en": "Paul Adams (00:19:07):\nAnyway. You got to try it. You just got to try it. So, my advice people is, you've got to try it. You've got to set aside the time, or it'll pass you by. It does remind me the mobile wave about a decade ago. Again, I was at Google at the time, I was working on the mobile team. So I guess, it was my job to stay on top of things. But, at that time, some companies like Facebook went all in on it, maybe a bit late, but they eventually made the brave decision. I think if people don't explore AI properly, it will leave them behind.",
+      "zh": "Paul Adams (00:19:07):\n总之，你得去试。你就是得去试。所以我给人们的建议就是：你得去试，得腾出时间，否则它会把你甩在后面。这让我想起大约十年前的移动互联网浪潮。当时我也在 Google，在移动团队工作，所以跟上进展算是我的本职工作。但那时候，有些公司比如 Facebook 全力押注了移动端，也许起步稍晚，但他们最终做出了那个勇敢的决定。我觉得如果人们不好好探索 AI，就会被它抛下。"
+    },
+    {
+      "en": "Lenny (00:19:38):\nIt reminds me, I think, at Facebook, Zuck, and also Airbnb, Brian did this, is he said, \"Any mocks you show me for new product designs have to be in a mobile app or on a mobile web. They can no longer be desktop for now.\"",
+      "zh": "Lenny (00:19:38):\n这让我想起来，我记得 Facebook 的扎克伯格，还有 Airbnb 的 Brian 都这么干过，他说：\"你们给我看的任何新产品设计稿，都必须是移动 App 或移动网页版的。从现在起不能再是桌面端了。\""
+    },
+    {
+      "en": "Paul Adams (00:19:50):\nRight. Yeah. Same with Facebook. Yeah, that's right.",
+      "zh": "Paul Adams (00:19:50):\n对，是的。Facebook 也一样。没错，就是这样。"
+    },
+    {
+      "en": "Lenny (00:19:54):\nI guess, do you think that that's the way to approach this is as a leader, just, \"Everything you bring me needs to have some AI component.\" That sounds probably not like a good idea, but is there something that you're thinking about, or have done of just convincing people this is where you want to spend your time?",
+      "zh": "Lenny (00:19:54):\n那我想问，你觉得作为领导者，是不是也该用这种方式来推进——\"你们拿给我的每样东西都得带点 AI 成分\"？这听起来大概不是个好主意，但你有没有在考虑、或者已经做过什么事情，来说服大家这就是你希望他们投入时间的方向？"
+    },
+    {
+      "en": "Paul Adams (00:20:05):\nYeah, it's harder, for sure. It's harder, because-",
+      "zh": "Paul Adams (00:20:05):\n是啊，这确实更难。难就难在——"
+    },
+    {
+      "en": "Lenny (00:20:08):\nYou don't want to force it.",
+      "zh": "Lenny (00:20:08):\n你不想强行硬塞。"
+    },
+    {
+      "en": "Paul Adams (00:20:09):\n... Yeah, a lot of the tech is invisible. We have a machine learning team we've had on here for a long time, so we've been working in this space for quite some time. But, it's funny, even if you go back 18 months, I think if I was on your podcast 18 months ago and you said to me like, \"Hey, what do you think about AI?\" I would've said something like, \"It's not real. Machine learning's real, let's talk about that.\" So, things change, and my perception of it's changed. But a lot of the improvements are behind the scenes. They're with large language models or different types of things people are building in the background of infrastructure.",
+      "zh": "Paul Adams (00:20:09):\n……对，很多技术是看不见的。我们有一个机器学习团队，已经存在很久了，所以我们在这个领域其实做了相当长时间。但有意思的是，哪怕往回倒 18 个月，如果 18 个月前我上你的播客，你问我\"嘿，你怎么看 AI？\"，我大概会说：\"那不是真的东西。机器学习才是真的，我们聊那个吧。\"所以事情变了，我对它的看法也变了。但很多改进都发生在幕后，是大语言模型，或者人们在基础设施后台搭建的各种东西。"
+    },
+    {
+      "en": "(00:20:43):\nSo I don't know what it looks like to design mobile mock-ups that are AI mock-ups. But I do think that people need to start really thinking strategically. Maybe it's just not a mock-up stage, but start to think really strategically about their product and whether it's in the line of the media, or it's coming or not. It's not everything is. And if so, for some I think they require a foundational strategic change. Others, it might be less so. But, I think that's actually the head space that I think people need to be in.",
+      "zh": "(00:20:43):\n所以我不知道把移动端设计稿换成\"AI 设计稿\"该是什么样子。但我确实认为，人们需要开始真正从战略层面思考。也许这不是设计稿阶段的事，而是要开始认真地从战略上审视自己的产品：它是否处在那颗陨石的飞行路径上。并不是所有产品都在。如果在，那么对有些产品来说，我认为需要一次根本性的战略转变；对另一些来说，可能没那么剧烈。但我觉得这才是人们需要进入的思维状态。"
+    },
+    {
+      "en": "Lenny (00:21:17):\nCan you impact that further? What does that look like to really think deeply about whether your product is in the way of the meteor?",
+      "zh": "Lenny (00:21:17):\n能再展开讲讲吗？真正深入思考\"你的产品是否挡在陨石的路径上\"，具体是什么样子？"
+    },
+    {
+      "en": "Paul Adams (00:21:25):\nYou can get sidetracked by the technology, for sure. And I do. I just mentioned, hey, going out for dinner and taking a photo of my food. You can get sidetracked by the tech and some of it's really cool. I wouldn't start there. I'd start with the thing your product does. What's the core premise behind it? Why do people use it? What problem does it solve for them? That kind of thing. And then, ask the question. So go back to basics. \"Okay, what is my product for? And why do people love it?' And then ask, \"Can AI do that?\" And for a lot the answer's going to be, \"Yes, it can.\" For some, it might be, \"It can partially do it.\" And then, maybe for others, \"It can't do that, at least not yet.\"",
+      "zh": "Paul Adams (00:21:25):\n你确实很容易被技术本身带偏。我就这样。我刚还提到出去吃饭拍食物照片的事。你会被技术分心，有些东西真的很酷。但我不会从那儿开始。我会从你的产品到底做什么开始。它背后的核心前提是什么？人们为什么用它？它替他们解决了什么问题？诸如此类。然后再提出问题。也就是回到本源：\"好，我的产品是干什么的？人们为什么喜欢它？\"接着问：\"AI 能做这件事吗？\"对很多产品来说，答案会是\"能，它可以\"。对一些来说，可能是\"它能做一部分\"。而对另一些，也许是\"它做不了，至少现在还做不了\"。"
+    },
+    {
+      "en": "(00:22:07):\nSo you're going to need to map what your product does against what AI can do. And AI can do a lot. It can write. I'll give you a list. It can write, it can summarize, it can summarize text, it can write text, it can answer queries, it can find facts, it can scan text, it can scan images. It can listen to your voice and repeat it. It can take actions. That's the next big thing coming. It can take actions, actually do things. It could like, I mean, \"Hey AI. Whatever the AI is called. \"Change my flight to Tuesday.\" Right? It can do things like that.",
+      "zh": "(00:22:07):\n所以你需要把你的产品做什么，和 AI 能做什么，做一个对照映射。而 AI 能做的事很多。它能写作。我给你列一串：它能写作，能总结，能总结文本，能撰写文本，能回答问题，能查找事实，能扫描文本，能扫描图像。它能听你的声音并复述出来。它还能采取行动。这是下一件即将到来的大事。它能采取行动，真正去做事。比如，我是说，\"嘿 AI，不管那个 AI 叫什么名字，把我的航班改到周二。\"对吧？它能做这类事情。"
+    },
+    {
+      "en": "(00:22:46):\nAnd so, it can do a lot of things. It can build rules. So, I think any product that has any workflow in it, which is almost all B2B SaaS products, any product that has multimedia in it, they're in the media line or whatever. I don't don't know if this metaphor is working. But, the media is coming and they're in its path. And so, for a lot of these products that you just need to look at what AI can do. And then, for some of it'll be replacement. AI would replace, it'll just do it. And, in other places it'll be augmentation. It'll augment. It'll help people as the copilot ideas that are going around. But yeah, I think that you've got to map your product, and what AI can do, and what it will be able to do, and then ask yourself, \"Okay, what are we going to do?\"",
+      "zh": "(00:22:46):\n所以它能做很多事情。它能建立规则。因此我认为，任何包含工作流的产品——几乎所有 B2B SaaS 产品都是——以及任何包含多媒体的产品，它们都在那颗陨石的路径上，或者随便怎么形容。我不知道这个比喻还成不成立。但陨石正在飞来，而它们就在它的轨道上。所以对很多这类产品，你只需要看看 AI 能做什么。其中一部分会是替代：AI 会取代它，直接把这事干了。而在另一些地方则是增强：它会增强人的能力，就像现在到处在讲的 copilot（副驾驶）概念，帮人做事。但总之，我认为你必须把自己的产品、AI 现在能做什么、以及它将来能做什么，做一个映射，然后问自己：\"好，那我们打算怎么办？\""
+    },
+    {
+      "en": "Lenny (00:23:33):\nIs there an example of that at Intercom or a different company of, \"Here's a problem we're trying to solve? Oh, AI can actually do this fully for us.\"",
+      "zh": "Lenny (00:23:33):\n在 Intercom 或者别的公司，有没有这样的例子——\"这是我们想解决的问题。哦，AI 其实可以完全替我们搞定。\""
+    },
+    {
+      "en": "Paul Adams (00:23:40):\nOh, yeah. I'll give you Intercom first. Again, this date, I think it was November 29th, etched in our head. We have Fergal who was our head of machine learning. And, Fergal just turns around that day and he's like... Okay, I think he tweeted something actually. He had a tweet that day that was like, \"This is it. This is the time. This is the moment. This is the before after.\" I actually often talk about people... because this is a framework I have, before, after moments. This is a before after moment. That was before. And that is after. And everything has changed. So, we literally ripped up our strategy almost entirely, and started again, from first principles and said, \"Okay, why do people use Intercom?\" Intercom is a customer support product. And then, very soon after that, Sam Altman, who's the founder and head of OpenAI, said, \"Hey, one of the first industries that's going to be disrupted is customer service.\" We're like, \"Yep.\"",
+      "zh": "Paul Adams (00:23:40):\n有啊。先说 Intercom。还是那个日期，我记得是 11 月 29 日，刻在我们脑子里了。我们有位机器学习负责人叫 Fergal。那天 Fergal 转过身来，他说……对了，我想他其实发了条推文。他那天有条推文大意是：\"就是它了。时候到了。就是这个时刻。这是分水岭。\"我经常跟人讲……因为我有一个思维框架，叫\"之前/之后\"时刻。这就是一个分水岭时刻。那是之前，这是之后，一切都变了。所以我们几乎把整个战略推倒重来，从第一性原理重新开始，问自己：\"好，人们为什么要用 Intercom？\"Intercom 是一款客户支持产品。紧接着没多久，OpenAI 的创始人兼负责人 Sam Altman 就说：\"嘿，最先被颠覆的行业之一就是客户服务。\"我们心想：\"没错。\""
+    },
+    {
+      "en": "(00:24:35):\nSo we did. We totally changed how we think, how we work, and we just went heads down and built a product called Fin. We built other things first actually. Fin came later, now that I think about it. But we went all in on it. It was a little bit of a bet the farm mindset. So we've done it. I think other companies like Google and Bard have to do it, and maybe they're a little bit slow, but it's so early in this tech cycle that, I think, they're fine. So yeah, we did. It was hard, but we had to do it.",
+      "zh": "(00:24:35):\n于是我们就干了。我们彻底改变了思考方式和工作方式，一头扎进去做了一款叫 Fin 的产品。其实我们先做的是别的东西。现在回想起来，Fin 是后来才有的。但我们全力押注在上面，有点破釜沉舟、押上全部身家的意思。我们做到了。我觉得像 Google 和 Bard 这样的公司也必须这么做，也许他们动作稍慢了一点，但这轮技术周期还处在非常早期，所以我觉得他们没问题。总之，我们做了。很难，但必须做。"
+    },
+    {
+      "en": "Lenny (00:25:13):\nCan you share briefly what Finn is just for folks that aren't familiar?",
+      "zh": "Lenny (00:25:13):\n能简单介绍一下 Fin 是什么吗？给不太熟悉的听众。"
+    },
+    {
+      "en": "Paul Adams (00:25:16):\nFin, first and foremost, is an AI chatbot. So, if you think about customer service, people have questions for a business, and historically, that was mostly email, and phone, and mostly ticketing based. You'd file a ticket, a lot of do not reply email, and so on. And then, came along conversational customer support, which is just basic messaging, like WhatsApp or iMessage, like I mentioned earlier. Now, there's bot first experiences and Fin is an AI chatbot, AI first, chatbot first. So the first line of defense for a customer support team is Finn, not a person. And so, it fundamentally changes. The results we've seen with Fin are mind blowing. Our biggest challenge is actually trying to help customer support teams think about organizational change.",
+      "zh": "Paul Adams (00:25:16):\nFin 首先是一个 AI 聊天机器人。想想客户服务这件事：人们对一家企业有疑问，过去主要靠邮件和电话，基本是工单制的。你提交一张工单，收到一堆\"请勿回复\"的邮件，诸如此类。后来出现了对话式客户支持，其实就是基础的消息沟通，像我前面提到的 WhatsApp 或 iMessage。现在则是\"机器人优先\"的体验，而 Fin 就是一个 AI 聊天机器人——AI 优先，机器人优先。也就是说，客户支持团队的第一道防线是 Fin，而不是人。这从根本上改变了一切。我们用 Fin 看到的效果令人震惊。我们最大的挑战其实是帮助客户支持团队思考组织层面的变革。"
+    },
+    {
+      "en": "(00:26:05):\nThe tech is way ahead. It's actually people wrapping their heads around what this means for the role, the teams, loads of cool stuff, like new types of jobs for people, like conversation designers, a job we have where you design the conversations that Fin does or managers. So anyway, that's what Fin is. Fin has expanded. So, Fin is now also in our Intercom inbox. They've placed a people answer queries, customers support queries, and now Fin's in there too, helping the support reps. Suggesting answers for them to use, or helping them rephrase things. So, it's now augmenting people as well as answering questions by itself.",
+      "zh": "(00:26:05):\n技术远远跑在前面。真正难的是让人们理解这对岗位、对团队意味着什么，还有一大堆很酷的东西，比如给人创造的新工种——对话设计师，我们就有这么个岗位，负责设计 Fin 的对话；还有管理者。总之，这就是 Fin。Fin 还在不断扩展。现在 Fin 也进入了我们 Intercom 的收件箱。原本那里是人工回答客户咨询的地方，现在 Fin 也在里面，辅助客服人员：给他们建议答案，或者帮他们重新措辞。所以它现在既能自己回答问题，也能增强人的能力。"
+    },
+    {
+      "en": "Lenny (00:26:46):\nI think you're one of the few companies that has pivoted fully into AI. And, I think there's a lot of lessons here about how team structures might change, product strategy, priorities, things like that. So I'm curious just to unpack a couple more things here. First of all, what impact have you seen after going all in and going in this direction?",
+      "zh": "Lenny (00:26:46):\n我觉得你们是少数几家彻底转向 AI 的公司之一。这里面有很多值得借鉴的经验，比如团队结构可能怎么变、产品战略、优先级等等。所以我想再多挖几个点。首先，全力押注、朝这个方向走之后，你看到了什么影响？"
+    },
+    {
+      "en": "Paul Adams (00:27:05):\nIt's very early, honestly, to be able to answer that properly. And it depends what you measure as success. So, again, there's a lot of hype and buzz with AI. So, if you're measuring it by interest, it's a huge success. Our target customer is customer support. Our customer support manager leader. And so, they're very curious. They're like, \"Does it actually work?\" Again, back to the earlier thing of there's so much hype, there's a bit of skepticism around it. \"Does it actually work? Is it as good as a person?\" And in customer support, people who tend to work in that role are typically very high empathy, care a lot about people. And so, they're like, \"But is it as good as a person? Is it nice, friendly? Does it understand humanity?\" And so, a lot of curiosity, and a lot of interests, and a lot of people trying it.",
+      "zh": "Paul Adams (00:27:05):\n说实话，现在还太早，没法给出一个恰当的回答。而且这取决于你用什么来衡量成功。还是那句话，AI 领域炒作和喧嚣很多。如果按关注度来衡量，那是巨大的成功。我们的目标客户是客户支持人员，是客户支持经理、负责人。他们非常好奇，会问：\"它真的管用吗？\"又回到前面说的，炒作太多，大家难免有点怀疑。\"它真的管用吗？它有真人那么好吗？\"而在客户支持这个岗位上，从业者通常共情能力很强，非常在意人。所以他们会问：\"可它有真人那么好吗？它友善、亲切吗？它懂人性吗？\"于是就有了大量的好奇、大量的关注，以及大量的人在试用。"
+    },
+    {
+      "en": "(00:27:57):\nWe have some customers who are hugely successful with it. They can answer up to 50, 60, 70% of their inbound questions with Fin. So we've some customers who see huge success. But it's early. And so, has it transformed our business financially? Not yet. I think, all fast-growing startups... If you think of AI Intercom as, I guess, a new startup, even though we're 900 people, the growth curve, you're looking for this exponential curve, as opposed to big public company linear growth curve. With the exponential one, it takes a while. The first year or two years is the bottom of that. And so, I think we're still in the trying to figure out exactly what's going on, trying to talk to educate people. But, we have enough evidence to believe it's the future for sure.",
+      "zh": "(00:27:57):\n我们有一些客户用得极其成功。他们能用 Fin 回答多达 50%、60%、70% 的 incoming 问题。所以确实有客户取得了巨大成功。但还早。那它在财务上改变了我们的业务吗？还没有。我觉得所有高速增长的创业公司……如果你把\"AI 时代的 Intercom\"看作一家新创业公司——尽管我们已经有 900 人——你要看的增长曲线是指数型的，而不是大型上市公司那种线性增长曲线。指数曲线需要时间，头一两年都还在曲线底部。所以我觉得我们仍处在摸索阶段，搞清楚到底发生了什么，努力去跟人们沟通、教育市场。但我们已经有足够的证据相信，这毫无疑问就是未来。"
+    },
+    {
+      "en": "Lenny (00:28:53):\nAre there any examples of either this product or other instances of AI just blowing your mind where you're just like, \"Wow, I never imagined it would be this good\"?",
+      "zh": "Lenny (00:28:53):\n有没有什么例子，无论是这款产品还是其他 AI 的应用，让你彻底震撼，心想\"哇，我从没想过它能好到这个程度\"？"
+    },
+    {
+      "en": "Paul Adams (00:29:02):\nI go back to that before after thing. So, the first version of ChatGPT was a before, after, where we we've been working, like I said, in this space, we've had a machine learning team for a long time. The way our machine learning thing worked before ChatGPT was that there was not a manual setup. A customer support manager would have to orchestrate the bot, and teach it what to say, and just a lot of orchestration, a lot of teaching it. And then, ChatGPT showed up and it's like, \"Oh, it can do it by itself.\" It gets it wrong sometimes. So, do people get the question wrong too? It's as good as a person nearly for a lot of these basic things. So that blew my mind. And then, that was, \"Oh, it can answer questions.\" But then, you're like, it can reason.",
+      "zh": "Paul Adams (00:29:02):\n我还是回到那个\"之前/之后\"的说法。第一版 ChatGPT 就是一个分水岭。就像我说的，我们一直在这个领域深耕，很早就有机器学习团队。在 ChatGPT 出现之前，我们的机器学习是这么运作的：需要人工配置。客户支持经理得去编排机器人，教它该说什么，大量的编排、大量的训练。然后 ChatGPT 出现了，感觉就是：\"哦，它自己就能做。\"它有时会答错。可人不也会答错吗？在很多这类基础问题上，它已经接近真人水平。这让我震撼。当时的感受是：\"哦，它能回答问题了。\"但接着你会意识到，它还能推理。"
+    },
+    {
+      "en": "(00:29:45):\nThere's actually a debate about whether is this reasoning or deduction. But, it can work things out. And, I'm not one for going down into these really philosophical things. I'm like, \"We just need to build. Let's go back, build the product.\" Or whatever. But it can work things out. And that blew my mind. And, we fed ChatGPT and other companies too, we played with other LLMs, like Entropik and so on, it can work things out. And that was mind-blowing. Then you can see it doing things, like writing code. And I was like, \"Wow, it's really good at writing code. What does that mean?\" And then, you start thinking, here at Intercom we have a one to five ratio. So a PM has about five engineers on a team. And you're looking at this thing writing code and you're like, \"What happens next? Do we need as many engineers or will their role change? And they'll start doing different types of things like reviewing code instead of writing code?\"",
+      "zh": "(00:29:45):\n关于这到底是推理还是演绎，其实存在争论。但它确实能把事情想明白。我不太喜欢钻进这些特别哲学的问题里，我的态度是：\"我们只管去做产品。回去把产品做出来。\"诸如此类。但它确实能把事情想明白，这让我震撼。我们把东西喂给 ChatGPT，也试过其他公司的模型，玩过别的 LLM，比如 Entropik 之类的，它都能把事情想明白。这太震撼了。然后你又看到它能干别的事，比如写代码。我当时就想：\"哇，它写代码真厉害。这意味着什么？\"接着你开始琢磨：在 Intercom，我们的人员配比是一比五，也就是一位 PM 对应团队里大约五位工程师。你看着这东西写代码，就会想：\"接下来会怎样？我们还需要那么多工程师吗？还是他们的角色会变，开始做不一样的事，比如审代码而不是写代码？\""
+    },
+    {
+      "en": "(00:30:41):\nSo that blew my mind. And then, the visual stuff, like I mentioned earlier, I think the visual thing was bigger than the original one. It can parse imagery, and it can help you see the world. You take a photo of your bike and say, \"Hey, what's wrong?\" And It'll tell you what's wrong, how to fix it. You can be traveling, take photos of stuff. It's in a different language. It's etched in stone on a 12th century cathedral. You're like, \"What does that say?\" And it'll tell you what it says. It's just like how to do that. This is what I'm actually repeating most to people these days, here in Ireland, if you want to be a radiologist, so study X-rays and tell people what's wrong, and so on, and forth, it's seven years training to learn that skill. So, seven years to be a radiologist, and then you're just into the job. AI, it seems it's already better at it. So, it's already better at it, and it can ingest every X-ray ever made. No human can ever read, and think about, and synthesize every X-ray ever made.",
+      "zh": "(00:30:41):\n这让我震撼。然后是视觉方面的能力，就像我前面提到的，我觉得视觉这块的冲击比最初那一波更大。它能解析图像，能帮你看懂世界。你给自己的自行车拍张照，问：\"嘿，哪儿出问题了？\"它会告诉你问题在哪、怎么修。你出门旅行，拍下一些东西，上面是另一种语言，刻在一座 12 世纪大教堂的石头上，你问：\"这写的什么？\"它就告诉你写的是什么。简直不可思议，它是怎么做到的。这也是我最近在爱尔兰这边反复跟人讲的一件事：如果你想当放射科医生，也就是看 X 光片、告诉别人哪里出了问题等等，学会这项技能要培训七年。七年才能成为放射科医生，然后你才刚开始上岗。而 AI 看起来已经比人做得更好了。它已经更强，而且它能吸收有史以来所有的 X 光片。没有任何人类能读完、思考并综合有史以来的每一张 X 光片。"
+    },
+    {
+      "en": "(00:31:45):\nSo, of course it's better. And then, you're like, \"Okay, what happens now?\" I guess, the whole job changes. Radiologists will not take x-ray. Well, I guess they might take them. But, they won't analyze them, for sure. They'll look at what AI says, check that it's right, and then it's bedside manner time. Tell the patient, maybe tell them what course. So the job just fundamentally changes. And by the way, that could be amazing. Here in Ireland, we have long queues for hospitals, epic waiting lists for people getting X-rays. So, this is a really good thing possibly for people. Here's the craziest one I have. AI can listen to your voice and copy it, so it can say things and it sounds exactly like you and it's really, really good. Almost in distinguishable. You're like, \"That sounds like Paul.\" And so, I mentioned the Metaverse earlier. I don't know if you saw Zuck talks to Lex [inaudible 00:32:35]. See that?",
+      "zh": "(00:31:45)：\n所以它当然更强。然后你就会想：\"好吧，那接下来会怎样？\"我猜整个职业都会变。放射科医生不会再去看片子了——嗯，也许还是会拍片，但肯定不会再去分析片子。他们会看 AI 给出的结论，核对一下对不对，然后就进入医患沟通环节：告诉病人情况，也许再讲讲治疗方案。这份工作的本质就变了。顺便说一句，这可能是件大好事。在爱尔兰，我们医院排长队，等着拍 X 光的人名单长得离谱。所以对普通人来说，这很可能是件非常好的事。我还有一个最疯狂的例子：AI 能听你的声音并复制出来，说出来的话跟你一模一样，效果真的非常非常好，几乎分辨不出来。你会觉得：\"这听着就是 Paul 啊。\"我前面提到过元宇宙。不知道你有没有看过扎克伯格和 Lex 的那次对话[听不清 00:32:35]。看到了吗？"
+    },
+    {
+      "en": "Lenny (00:32:35):\nYep.",
+      "zh": "Lenny (00:32:35)：\n看过。"
+    },
+    {
+      "en": "Paul Adams (00:32:35):\nSo that was my first, \"Oh.\" For people who haven't seen it, they met in the Metaverse, I think, or some virtual world.",
+      "zh": "Paul Adams (00:32:35)：\n那是我第一次\"哦\"了一下。没看过的人我解释一下：他们是在元宇宙里见面的，我记得是，或者说是某个虚拟世界。"
+    },
+    {
+      "en": "Lenny (00:32:42):\nIt was a black room.",
+      "zh": "Lenny (00:32:42)：\n是一个黑色的房间。"
+    },
+    {
+      "en": "Paul Adams (00:32:44):\nIn a black room. Yeah. And, the tech has come on so they can analyze your face and build a 3D model. It's really good, really, really close. So, you can imagine, that's going to get better. Based on the trajectory of that technology, it's going to get better. And so, the voice thing and the face thing means both of those things are almost indistinguishable from a real person. And, AI will be able to ingest all the things people say and do. And, when people die, it'll be able to replicate that person. And so, there's an afterlife, hey, your parent dies and you can still talk to them. And, that could be the weirdest thing. Maybe it's not good for people. I don't know. But, that tech is just around the corner. And the AI can answer your questions, mind-blowing. It's mind-blowing.",
+      "zh": "Paul Adams (00:32:44)：\n在一个黑色房间里，对。而且技术已经进步到可以分析你的脸、建出一个 3D 模型，效果非常好，非常非常接近真人。你可以想象，它还会变得更好——按照这项技术的发展轨迹，它一定会更好。所以，声音这件事加上面部这件事，意味着这两样都已经几乎和真人无法区分。而 AI 还能吸收一个人说过的所有话、做过的所有事。等人去世之后，它就能把这个人复刻出来。于是就有了一种\"来世\"：你的父母去世了，你还能跟他们说话。这可能是最诡异的一件事。也许这对人并不是好事，我不知道。但这项技术就在眼前了。而且 AI 还能回答你的问题，太震撼了，真的震撼。"
+    },
+    {
+      "en": "Lenny (00:33:35):\nThere's actually a Black Mirror episode with that same premise, where-",
+      "zh": "Lenny (00:33:35)：\n《黑镜》里其实有一集就是这个设定，里面——"
+    },
+    {
+      "en": "Paul Adams (00:33:38):\nThat's right.",
+      "zh": "Paul Adams (00:33:38)：\n没错。"
+    },
+    {
+      "en": "Lenny (00:33:39):\n... Yeah. And I don't think it ended well.",
+      "zh": "Lenny (00:33:39)：\n……是啊。而且我记得结局并不好。"
+    },
+    {
+      "en": "Paul Adams (00:33:41):\nNo.",
+      "zh": "Paul Adams (00:33:41)：\n是不好。"
+    },
+    {
+      "en": "Lenny (00:33:43):\nBe careful.",
+      "zh": "Lenny (00:33:43)：\n得小心点。"
+    },
+    {
+      "en": "Paul Adams (00:33:44):\nFor sure. For sure. Yeah, I think, the [inaudible 00:33:48] and the voice translation thing is another one. I can't remember. Maybe it's in Mission Impossible, where it can take a voice, translate it, and translate it in real-time. And this tech is, again, just here, where if I was a native Spanish speaker and couldn't speak English, you and I could still have this podcast. Your voice would be translated in Spanish in real-time for me. It's, again, mind-blowing.",
+      "zh": "Paul Adams (00:33:44)：\n当然，当然。是的，我觉得那个[听不清 00:33:48]，还有语音翻译也是一个例子。我记不清了，可能是在《碟中谍》里，它能拿到一个人的声音，翻译出来，而且是实时翻译。这项技术同样已经近在眼前：假如我是母语为西班牙语、不会说英语的人，你我照样能录这期播客。你的声音会被实时翻译成西班牙语给我听。同样，太震撼了。"
+    },
+    {
+      "en": "Lenny (00:34:10):\nWe're actually working on dubbing/translating podcast episodes, which is all done through AI, where it figures out what you're saying, makes it Spanish, and then also changes your lips to match. And, we're trying to launch a couple of those. And that's actually very AI-based. Yeah.",
+      "zh": "Lenny (00:34:10)：\n我们其实正在做播客节目的配音／翻译，全部由 AI 完成：它先搞清楚你在说什么，转成西班牙语，然后还会把你的口型改成匹配的。我们打算先上线几期试试。这确实是非常依赖 AI 的做法。是的。"
+    },
+    {
+      "en": "Paul Adams (00:34:25):\nThat's cool. That's really cool.",
+      "zh": "Paul Adams (00:34:25)：\n挺酷的，真的很酷。"
+    },
+    {
+      "en": "Lenny (00:34:27):\nYou mentioned that your ENG team might change your thinking, because AI can make them much more efficient and work differently. I'm curious what you've seen actually change on your team, either using AI-ish tools, or just building AI products. What do you think is most different? And I'm curious from the perspective of a team that's trying to think about integrating AI and starting to lean into AI, what have you seen most change and should change?",
+      "zh": "Lenny (00:34:27)：\n你提到你们的工程团队的思路可能会变，因为 AI 能让他们效率高得多、工作方式也不一样。我很好奇，在你团队里实际发生了什么变化——无论是用带 AI 性质的工具，还是单纯在做 AI 产品。你觉得最大的不同是什么？我也很想从一个正在考虑引入 AI、开始往 AI 上倾斜的团队的角度问：你看到哪些变化最大、也最应该发生？"
+    },
+    {
+      "en": "Paul Adams (00:34:52):\nUltimately, you need really great machine learning engineers. That's where it starts. And if you don't have that, then you're going to find it hard to build truly, really, truly great things. So, what OpenAI provide, and what Entropik provide, and Claude, they provide an amazing technology, but you got to build on top of it. If you really want something brilliant, you got to build on top of it. So, we adapted what they build for customer support. Maybe someday we need to go build our own LLM that's just for customer support. Maybe. I don't know where that will all go. And maybe everyone will have their own LLM for every single business. I don't really know, to be honest. Maybe these companies will provide specialized LLMs. But anyway, that's the first thing. And, of course, these people are in high demand. So, you need to invest in building out that function, I think. Really invest in building out the function.",
+      "zh": "Paul Adams (00:34:52)：\n归根结底，你需要真正出色的机器学习工程师。这是一切的起点。如果没有这样的人，你就很难做出真正、真正伟大的东西。OpenAI 提供的东西、Entropik（Anthropic）提供的东西、Claude，他们提供的是了不起的技术，但你必须在它之上再构建。如果你真想要出类拔萃的产品，就得在上面继续搭建。所以我们把他们做的东西改造成了适用于客户支持的版本。也许有一天我们需要自己造一个专门用于客户支持的 LLM。也许吧。我不知道这一切最终会走向哪里。也许每家企业都会有自己的 LLM。说实话我真不知道。也许这些公司会提供专门化的 LLM。总之，这是第一件事。当然，这类人才需求极高。所以我认为你得投入资源把这个职能建起来，认认真真地投入去建。"
+    },
+    {
+      "en": "(00:35:46):\nSo that's what we've been doing. Our ML team's way bigger than it was and way bigger than it ever has been at Intercom. And then, it forks. So, some projects are very heavy on that ML team and it needs them. But other projects are more front end, like the inbox stuff I mentioned earlier, where we have Fin and Fin is working, we've built the underlying technology. Now it's a question of if you have a human support person answering questions in the inbox, that's a natural chat conversational interface, pretty straightforward. What happens when there's now an AI assistant in there? How do they talk? And what do they do? And when do they interject? And how do you represent that in the user experience that feels natural? So that's a really hard design problem.",
+      "zh": "(00:35:46)：\n这就是我们一直在做的事。我们的 ML 团队比过去大得多，是 Intercom 有史以来规模最大的。然后路径就分岔了。有些项目非常依赖这个 ML 团队，离不开他们。但另一些项目更偏前端，比如我前面提到的收件箱（inbox）相关的东西：我们有 Fin，Fin 已经在跑了，底层技术我们已经建好了。现在的问题是，如果收件箱里回答问题的是一个人类客服，那天然就是一个聊天式的对话界面，很直接。可当里面多了一个 AI 助手时会怎样？他们之间怎么对话？各自做什么？AI 什么时候该插话？你要怎么在用户体验里呈现这一切，让它感觉自然？这是个非常难的设计问题。"
+    },
+    {
+      "en": "(00:36:32):\nSo, saying back into like, okay, we've a product team that's a product manager, a product designer, maybe three, four, maybe five engineers, and they're getting help from the machine learning team. So, we now have both setups. And increasingly, we can do more with the latter, more teams who can build on the foundational technology that we've been building over the last 12 months or so. So that's one thing. I think a second thing that comes to mind is not to think about it as bolted on. I think some people are still in that camp.",
+      "zh": "(00:36:32)：\n所以回到刚才说的：我们有一个产品团队，配一名产品经理、一名产品设计师，也许三四个、可能五个工程师，然后由机器学习团队提供支持。现在我们两种配置都有。而且越来越多地，我们能靠后一种模式做更多事——更多团队可以在我们过去大约 12 个月里搭建的基础技术之上做开发。这是一点。我想到的第二点是：不要把它当成外挂上去的东西。我觉得有些人还停留在那种思路里。"
+    },
+    {
+      "en": "(00:37:08):\nAgain, I'll go back to the mobile thing. There's just so many direct parallels with it. Like I said earlier, at Google, I worked in the mobile apps team. I worked on mobile Gmail, mobile docs, and it was the mobile team. And we were in London. We're like, \"Hey, we're the mobile team in London.\" And meanwhile, over in Mountainview in California, no one cared. It's was like, \"You're 20 people. We're 200. No one uses this stuff on a phone.\" And again, a lot of skepticism. \"No one's going to write docs on the phone. Seriously? They're going to write a full document on a phone, are you crazy?\" So, don't do that. We're trying not to do that. Don't bolt it on. Don't be like, \"Oh, we'll have a bunch of AI people...\" And we do have some specialists. But generally speaking, we're trying to have everyone learn about it.",
+      "zh": "(00:37:08)：\n我还是拿移动端来类比，两者的相似之处实在太多了。就像我前面说的，我在 Google 时是在移动应用团队，做的是移动版 Gmail、移动版 Docs，那就是\"移动团队\"。我们在伦敦，会说：\"嘿，我们是伦敦的移动团队。\"而在加州山景城那边，没人在乎。他们的态度是：\"你们才 20 个人，我们有 200 人。没人在手机上用这些东西。\"同样是一堆质疑：\"没人会在手机上写文档。认真的？他们要在手机上写一整篇文档，你疯了吧？\"所以别这么干。我们正努力避免这样。别把它外挂上去。别搞成\"哦，我们招一批 AI 的人……\"我们确实有一些专才，但总体来说，我们希望每个人都去了解它。"
+    },
+    {
+      "en": "Lenny (00:37:57):\nInteresting. So, I'm curious just specifically what that looks like, don't bolt it on. The idea there is don't just have a site team that's like, \"They're the AI team. They're going to add AI to all this stuff.\" You're finding and lesson is integrated into every product team.",
+      "zh": "Lenny (00:37:57)：\n有意思。我很好奇\"别外挂上去\"具体是什么样子。这里的意思是，不要单独设一个团队，说\"他们是 AI 团队，负责给所有东西加上 AI\"。你摸索出的经验是，要把它融进每一个产品团队。"
+    },
+    {
+      "en": "Paul Adams (00:38:10):\nAnd we're still early there. We're still early. So, what we're trying not to do is have the AI inbox team, and they're the only people who work on AI features in the inbox. I think it's much better to have everyone learn about it. By the way, I'm a big believer in generalists, a big, big believer in... I guess, my background is jack of all trades master of none. That's probably how I describe myself. I've worked as a researcher, designer, PM. And so, I believe in generalists, and so I believe in setting teams up that way. And, yes, specialists matters at times. Machine learning for sure is a deep specialism. And in Intercom, we generally, in engineering too, much prefer people who learn new things, whether it's a new coding language, or framework, or how to design AI interfaces, or whatever, get more people being able to do it.",
+      "zh": "Paul Adams (00:38:10)：\n这方面我们也还很早期，还很早期。我们努力避免的，是搞出一个\"AI 收件箱团队\"，然后只有他们在做收件箱里的 AI 功能。我认为让每个人都去了解它要好得多。顺便说，我非常信奉通才，非常非常信奉……我想我自己的背景就是\"样样都懂一点，样样都不精\"，大概可以这么形容我自己。我做过研究员、设计师、产品经理。所以我信通才，也因此倾向于按这个思路组建团队。当然，专才在某些时候很重要，机器学习无疑是一门很深的专业。但在 Intercom，包括工程团队在内，我们通常更青睐那些愿意学新东西的人——不管是新的编程语言、新框架，还是怎么设计 AI 界面，等等——让更多人有能力去做这些事。"
+    },
+    {
+      "en": "Lenny (00:39:05):\nI feel like, again, your company is a little bit of living in the future, where a lot of companies are going to get to once they realize, \"Oh shit. We really need to get big here.\" Or they're already working on it. I'm curious if there's other maybe pitfalls you ran into that you think people should try to avoid and something you could share there, or just any other lessons about making this transition that you think might be useful to other people.",
+      "zh": "Lenny (00:39:05)：\n我觉得你们公司又一次有点\"活在未来\"了，很多公司迟早也会走到这一步，等他们意识到\"糟糕，我们真得在这块下重注\"的时候；或者他们已经在做了。我想知道，你们有没有踩过别的坑，是你觉得大家应该尽量避开、可以分享出来的？或者关于完成这种转型，还有什么你认为对别人有用的经验？"
+    },
+    {
+      "en": "Paul Adams (00:39:27):\nYeah, what I've mentioned so far, don't bolt it on. Stay up-to-date. I mentioned earlier, read, read. I feel like I'm behind all the time. It's moving so fast.",
+      "zh": "Paul Adams (00:39:27)：\n嗯，我到目前为止提到的：别外挂上去；保持信息更新。我前面说过，读，不停地读。我总觉得自己是落后的，因为它跑得太快了。"
+    },
+    {
+      "en": "Lenny (00:39:36):\nWhat are you reading? What do you find is most interesting and informative for reading about what's happening in AI?",
+      "zh": "Lenny (00:39:36):\n你都在读些什么？想了解 AI 领域正在发生什么，你觉得哪些内容最有意思、信息量最大？"
+    },
+    {
+      "en": "Paul Adams (00:39:42):\nI'd love to tell you that it's incredibly structured. I have a great reading list that I got to read every Sunday morning. It's pretty random. I'm on Twitter, which is now called X, of course, a lot. I follow some people on Twitter. I actually use the recommended feed in Twitter a lot. I think, because I interact and look at a lot of AI, I get to see a lot more. So I do that and I do it deliberately to try and generate more stuff. I'll search Twitter as well. There's loads of cool stuff there. There's some newsletters as well and some people I follow.",
+      "zh": "Paul Adams (00:39:42):\n我倒希望自己能说，我的阅读特别有章法，有一份很棒的清单，每个周日早上照着读一遍。实际上挺随机的。我花很多时间刷 Twitter——当然现在叫 X 了。我在上面关注了一些人，而且我经常用 Twitter 的推荐信息流。我想是因为我互动、浏览了大量 AI 相关内容，所以它推给我的也越来越多。我就是这么做的，而且是刻意为之，好让它给我推更多东西。我也会在 Twitter 上搜索，上面有一堆很酷的内容。另外还有一些 newsletter，以及我关注的一些人。"
+    },
+    {
+      "en": "Lenny (00:40:12):\nAny newsletters you could call out that you think are most interesting?",
+      "zh": "Lenny (00:40:12):\n有没有哪几份 newsletter 你觉得最有意思，可以点名推荐一下？"
+    },
+    {
+      "en": "Paul Adams (00:40:16):\nYeah, Matt Rickard is one guy who talks a lot about AI. The blogs of companies too. OpenAI have a pretty good blog, and they write papers, and summarize them.",
+      "zh": "Paul Adams (00:40:16):\n有，Matt Rickard 是一个经常聊 AI 的人。还有各家公司的博客。OpenAI 的博客就相当不错，他们会写论文，也会做摘要。"
+    },
+    {
+      "en": "Lenny (00:40:27):\nCool. If there's any other ones you think of, either people on Twitter to follow or newsletters, email me after, and then we'll add them to the show notes.",
+      "zh": "Lenny (00:40:27):\n不错。如果你还想到别的，不管是值得关注的 Twitter 账号还是 newsletter，节目结束后发邮件给我，我们加到节目笔记里。"
+    },
+    {
+      "en": "Paul Adams (00:40:34):\nYeah, perfect. Yeah, yeah, there definitely is. I'll dig them out. Your question earlier, how do you do it? You just try. Try book out half an hour and just go deep for half an hour, and then bookmark a few things, come back to them. Like everyone, you could be so busy, so many distractions, you just got to have to set aside time.",
+      "zh": "Paul Adams (00:40:34):\n好，没问题。肯定还有，我回头翻出来。回到你刚才那个问题：具体怎么做？就是去试。腾出半小时，专注深挖半小时，然后收藏几样东西，之后再回来看。跟所有人一样，你可能忙得不可开交，干扰一大堆，所以你必须专门留出时间。"
+    },
+    {
+      "en": "Lenny (00:40:50):\nAre there any other tools or apps that you find really helpful? Sounds like ChatGPT is at the center of how you play around with it. Is there anything else that you find really interesting?",
+      "zh": "Lenny (00:40:50):\n还有别的工具或应用是你觉得特别好用的吗？听起来 ChatGPT 是你折腾这些东西的核心。还有什么你觉得特别有意思的？"
+    },
+    {
+      "en": "Paul Adams (00:40:59):\nI'll try other things like Bard. For example, Bard is Google's AI search engine. Rewind is another fascinating company. I think it's rewind.ai. Rewind is basically augmented AI for your memory. So, install it on your local machine, and it captures everything, and remembers everything. It's all local, so there's no privacy issues. And, you got to try these things to understand whether it's any good, or useful, or where's the boundaries, and how does it work, and so on. So, I'm a believer in that type of thing.",
+      "zh": "Paul Adams (00:40:59):\n我也会试试别的，比如 Bard。Bard 是 Google 的 AI 搜索引擎。Rewind 是另一家很有意思的公司，网址应该是 rewind.ai。Rewind  basically 就是给你的记忆做 AI 增强：装在本地机器上，它会记录一切、记住一切。全部存在本地，所以不存在隐私问题。这类东西你得亲自试过，才知道它到底好不好、有没有用、边界在哪儿、怎么运作，等等。所以我是相信这类产品的。"
+    },
+    {
+      "en": "Lenny (00:41:35):\nThis episode is brought to you by HelpBar by Chameleon, the free in-app universal search solution built for SaaS. Your help content lives outside your app and is scattered in many places forcing users to waste time hunting for answers. HelpBar solves this, it delivers answers directly inside your app and eliminates context switching. Users can search or ask questions to get AI generated answers and lists of the most relevant documentation from all of your help sources, including your knowledge base, docs, blog, and video libraries. You can also use HelpBar to navigate your app and launch actions, such as scheduling a meeting or viewing an interactive demo.",
+      "zh": "Lenny (00:41:35):\n本期节目由 Chameleon 旗下的 HelpBar 赞助播出，这是一款专为 SaaS 打造、免费的应用内通用搜索方案。你的帮助内容散落在产品之外的各个地方，用户不得不浪费时间四处找答案。HelpBar 解决了这个问题：它把答案直接送到你的应用内部，省去了来回切换的麻烦。用户可以搜索或提问，获得 AI 生成的答案，以及来自你所有帮助来源的最相关文档列表，包括知识库、文档、博客和视频库。你还可以用 HelpBar 在应用内导航、触发操作，比如安排一场会议或查看一个交互式演示。"
+    },
+    {
+      "en": "(00:42:13):\nThe best products today use Command K for in-app search and navigation. HelpBar makes that readily available within your app without engineering or new code. Give users a faster and more delightful self-serve experience that reduces friction and increases in-app engagement. Upgrade your user experience with this modern component and supercharge your product-LED motion. Sign up for HelpBar today. It's free and easy to set up in minutes. Check it out at helpbar.ai/lenny, that's helpbar.ai/lenny. When you started rolling out AI and leaning into this direction, did you run into any big challenges or hurdles organizationally, or personal interests, or opinions? I don't know. Is there anything you ran into that was a big stumbling block and something you had to get over?",
+      "zh": "(00:42:13):\n如今最好的产品都用 Command K 来做应用内搜索和导航。HelpBar 让你无需工程投入、不用写新代码，就能在自己的应用里用上这套能力。给用户更快、更愉悦的自助体验，减少摩擦，提升应用内的参与度。用这个现代化组件升级你的用户体验，为你的产品驱动增长（product-led）加码。现在就去注册 HelpBar，免费，几分钟就能配置好。访问 helpbar.ai/lenny 了解详情，也就是 helpbar.ai/lenny。回到访谈：当你们开始推出 AI 功能、朝这个方向发力时，在组织层面，或者个人的立场、看法上，遇到过什么大的挑战或阻力吗？我也说不好。有没有碰到过什么大的绊脚石，是你必须跨过去的？"
+    },
+    {
+      "en": "Paul Adams (00:43:00):\nYeah, Intercom is full of diverse opinions about things. And, I think with AI, I'm all in. I'm leaning forward. The media is coming. I'm sold. I'm way past that point. Also, no one knows. No one knows. And so, a lot of the time, when we talk internally, the strong buy-in from Eoghan, our co-founder and CEO, Des co-founder, like me, like a lot of the senior leadership team we're in all in camp. And so, that helps a lot. Of course, if you're senior leadership team in the company are all in, of course, then it trickles down. But equally, some of the hurdles have been like, \"Why are you all in?\" And I'm like, \"An educated guess. A hunch.\"",
+      "zh": "Paul Adams (00:43:00):\n有。Intercom 内部对各种事情的看法非常多元。而在 AI 这件事上，我是全力押注的，我在往前倾。媒体浪潮要来了，我被说服了，我早就过了那个阶段。但同时，没人知道答案，真的没人知道。所以我们内部讨论时，很多时候……我们的联合创始人兼 CEO Eoghan、另一位联合创始人 Des、我自己，还有高管团队里的很多人，都坚定支持，我们都在\"全力押注\"这一派。这帮了大忙。当然，如果公司高管团队都全力投入，这种态度自然会往下传导。但同样，有些阻力是这样的：\"你们凭什么全力押注？\"我的回答是：\"一个有依据的猜测，一种直觉。\""
+    },
+    {
+      "en": "(00:43:51):\nThe part of business strategy and product strategy that, it's just hard. It's like taste. People talk about product taste, \"Who has product taste?\" And a lot of it is, it's judgment based on experience. That's all I can say. I don't know. For me, personally, I don't know, I lived through the mobile thing pretty closely, having worked at Google on mobile. I lived through that phase. So, I can see the same type of thing happening now with bigger. So I'm using that experience to go all in.",
+      "zh": "(00:43:51):\n商业战略和产品战略里就是有这种很难讲清的部分。就像品味。大家常说产品品味，\"谁有产品品味？\"很大程度上，它是基于经验的判断力。我只能这么说，我也说不清。就我个人而言，我不知道该怎么解释，但我算是近距离经历过移动互联网那一波——我在 Google 做过移动业务，完整经历了那个阶段。所以我能看出，现在正在发生同一类事情，而且规模更大。我就是拿那段经验来支撑自己全力押注的判断。"
+    },
+    {
+      "en": "(00:44:23):\nBut it's a challenge for some people, because they don't have that context, or they disagree with it. We have a lot of debate here about the future. Fergal, I mentioned earlier, gave myself and a few other product leaders and Des he gave us a... I don't know, is it a pitch or what? A play? I don't know, about how maybe all of our roadmap with AI is wrong. I don't know if you are familiar with the Horizons framework of Horizon 1, 2, and 3.",
+      "zh": "(00:44:23):\n但对有些人来说这是个挑战，因为他们没有那样的背景，或者不认同这个判断。我们内部关于未来有很多争论。我前面提到的 Fergal，给我、另外几位产品负责人还有 Des 做了一场……我不知道该叫提案还是什么？一场推演？我也说不好，主题是：也许我们整个 AI 路线图都是错的。不知道你熟不熟悉 Horizons 框架，也就是第一、第二、第三 horizon。"
+    },
+    {
+      "en": "Lenny (00:44:54):\nMm-hmm. Yeah. Amazon.",
+      "zh": "Lenny (00:44:54):\n嗯，知道。亚马逊那套。"
+    },
+    {
+      "en": "Paul Adams (00:44:56):\nYeah. So, Horizon 1 is the medium short to medium term, next 12 months, 12 to 18 months. Horizon 2 being like, \"Hey, what's happening?\" Whatever, 18 to 36 months out. Or, I think, people use different timeframes, different Horizons. Anyway. We're in Horizon 1 land. We're like, \"Yeah, and the next year we're going to do this.\" And he's like, \"Yeah, but two years from now, if this path plays out, everything we're doing now is going to be irrelevant and useless.\" And you're like, \"Oh, okay.\" And so, those discussions happen. And, the level of ambiguity is off the charts. So, a lot of the challenges have been navigating that ambiguity and helping people get the conviction I have without drying out voices of alternative voices and opinions, which are often valid too.",
+      "zh": "Paul Adams (00:44:56):\n对。Horizon 1 是中短期，未来 12 个月、12 到 18 个月。Horizon 2 就是\"嘿，接下来会发生什么？\"大概 18 到 36 个月之后。不过我想不同人用的时间跨度不一样，对各个 Horizon 的定义也不同。总之，我们待在 Horizon 1 的地盘上，说的是\"对，明年我们要做这些\"。而他说：\"没错，但如果两年后这条路径成真，我们现在做的一切都会变得无关紧要、毫无用处。\"你听完只能\"哦，好吧\"。这类讨论确实会发生。而且不确定性高得离谱。所以很多挑战就在于如何在这种模糊中前行，如何让别人也建立起我这样的信念，同时又不至于压制那些不同的声音和意见——它们往往也是有道理的。"
+    },
+    {
+      "en": "Lenny (00:45:53):\nWhat does help people get that conviction? Is it just showing them examples of, \"Here's something.\" \"Wow, look at this thing. This is unreal.\" And, I think, partly what helps, I imagine, is the market you're in seems like such a clear opportunity for AI, feels like an easier pitch than maybe a lot of other markets.",
+      "zh": "Lenny (00:45:53):\n什么才能让人建立起这种信念？是不是就是给他们看例子——\"你看这个东西\"\"哇，看看这个，太不可思议了\"。我想还有一点也起了作用：你们所处的市场，看起来是 AI 机会特别明确的领域，比起其他很多市场，这个故事应该更好讲。"
+    },
+    {
+      "en": "Paul Adams (00:46:09):\nYeah, that's true. For sure. That's true. Yeah, showing people is definitely the easiest way. I think customer support is definitely... Like I said, [inaudible 00:46:20], number one, customer support. So you're like, \"Okay, I guess we should adapt.\" Adapt or die is our mantra. Adapt or die. I think that there are other industries where they're on the same journey, it's just not as obvious. So for example, reporting software, Tableau or any reporting product, how do they work? Well, they're the typical read, write app, build dashboards, filtering, querying, hardcore querying, query database, get some numbers, show it in a UI. A lot of thought and care goes into how you present that data to people. The different types of charts that are appropriate help people make good decisions ultimately.",
+      "zh": "Paul Adams (00:46:09):\n对，确实如此，没错。给人看实物绝对是最简单的办法。我觉得客服绝对是……就像我说的，[听不清 00:46:20]，排第一的就是客服。所以你会想：\"好吧，看来我们得变。\"适应，否则就死，这是我们的信条。适应，否则就死。我觉得还有一些行业也在走同样的路，只是没那么显而易见。比如报表软件，Tableau 或者任何报表类产品，它们是怎么运作的？典型的读写型应用：搭仪表盘、筛选、查询，重度查询，查数据库，拿到一堆数字，再用 UI 展示出来。人们会花大量心思去琢磨怎么把数据呈现给用户，用哪些合适的图表类型，最终帮人做出更好的决策。"
+    },
+    {
+      "en": "(00:47:04):\nI think, again, this is hand wave, who knows. Maybe that's all done dead now. And, the reporting product of the future is just a box, and the box just goes to the database, and the box is just, \"Who was our best salesman last year January? Okay. Who was our top performing representative in January? Lenny.\" The report product to the future might look like that. And so, project management tools is another one. There's a bunch of products that I think are just outside the most obvious customer support one. And yet, equally ripe for a newcomer to come with a completely different paradigm and potentially take over.",
+      "zh": "(00:47:04):\n我再强调一次，这只是随口一说，谁知道呢。也许这一整套现在都已经过时了。未来的报表产品可能就是一个输入框，这个框直连数据库，你问它：\"去年一月我们最厉害的销售是谁？好，一月份业绩最好的销售代表是谁？Lenny。\"未来的报表产品可能就长这样。项目管理工具是另一个例子。除了客服这个最显而易见的领域之外，还有一大批产品，同样 ripe——同样适合某个新玩家带着完全不同的范式闯进来，甚至取而代之。"
+    },
+    {
+      "en": "Lenny (00:47:45):\nI like that this connects back to your very first point about trying to think about where AI integrates is. Think about what problem are you solving as a company. For example, Tableau, helping people visualize data. And then, the question is, can AI just do this for you? And in that case, oh, and maybe you can. And that gives you basically a whole strategy of like, \"Okay, how do we actually do that with AI?\"",
+      "zh": "Lenny (00:47:45):\n我喜欢这一点，它正好呼应了你最开始讲的那个观点：思考 AI 该嵌在哪里，先想清楚你作为公司在解决什么问题。比如 Tableau，是帮人把数据可视化。那么问题就变成：AI 能不能直接替你把这件事做了？在这个例子里，哦，也许还真能。这就给了你一整套战略思路：\"好，那我们到底怎么用 AI 把这件事做成？\""
+    },
+    {
+      "en": "Paul Adams (00:48:06):\nYeah. And, I don't know if the reporting thing will play out that way. But, if you're a Tableau type company, you've tons of designers who design dashboards, and filters, and querying type workflow. What do they do? The UI is the box. So, it's really hard to get into your head like, \"We must...\" If you have conviction that we must change really hard.",
+      "zh": "Paul Adams (00:48:06):\n是的。我不知道报表这件事最后会不会真的按那个方向发展。但如果你是 Tableau 这类公司，你有一大堆设计师在设计仪表盘、筛选器，以及查询类的工作流。那他们做什么？UI 就是那个框。所以你真的很难在脑子里转过这个弯：“我们必须……”如果你坚信我们必须改变，那就非常难。"
+    },
+    {
+      "en": "Lenny (00:48:33):\nMaybe one last question here. For team members learning and starting to work within this realm, is there anything you find helpful to get them ramped up, other than the advice you've already shared, which is just read a lot of stuff, watch Twitter/X, subscribe to these newsletters, and then just try it?",
+      "zh": "Lenny (00:48:33):\n也许这里再问最后一个问题。对于正在学习、开始在这个领域工作的团队成员，除了你已经分享的建议——多读东西、看 Twitter/X、订阅这些 newsletter，然后动手试——你觉得还有什么能帮他们更快上手？"
+    },
+    {
+      "en": "Paul Adams (00:48:49):\nI also try and read things that say it's all a load of crap. So, it's very easy... I've been guilty of this many times. Back to the mistakes you've made. I've been guilty of this many times, where I've jumped on a bandwagon and it was all wrong. And the older I get... The Web3 thing, I'm like, \"I don't even know what Web3 is.\" Crypto, I never bought crypto. Maybe I'm wrong about that. But, I'm not a bandwagon jumper. But, maybe might've been when I was earlier. And I try these days to read the alternative opinion. People who are skeptical or think it's bad. A lot of people think this is terrible for humanity. This technology is going to eat us alive. So, I try and balance my optimism. I'm a delusively optimistic thinker, so I try and balance that with a negativity, I guess.",
+      "zh": "Paul Adams (00:48:49):\n我也会试着去读那些说这一切全是胡扯的东西。因为这很容易……我自己也犯过很多次。回到你问的“犯过哪些错误”，我犯过很多次这种错：跟风上了某辆车，结果全错了。年纪越大……Web3 那件事，我当时想：“我甚至不知道 Web3 是什么。”加密货币，我从没买过加密货币。也许我在这件事上是错的。但我不是那种爱跟风的人。不过早些年可能是。现在我会试着读相反的观点，读那些怀疑它、认为它不好的人。很多人觉得这对人类是灾难，这项技术会把我们活活吞掉。所以我会试着平衡自己的乐观。我是那种乐观到近乎妄想的人，所以我想用一点负面视角来平衡它吧。"
+    },
+    {
+      "en": "Lenny (00:49:50):\nThat's really good advice.",
+      "zh": "Lenny (00:49:50):\n这真是很好的建议。"
+    },
+    {
+      "en": "Paul Adams (00:49:51):\nYeah.",
+      "zh": "Paul Adams (00:49:51):\n嗯。"
+    },
+    {
+      "en": "Lenny (00:49:52):\nIs there anything else in this realm that you think might be useful to share before we shift to a different topic?",
+      "zh": "Lenny (00:49:52):\n在我们转到另一个话题之前，这个领域里还有什么你觉得值得分享的吗？"
+    },
+    {
+      "en": "Paul Adams (00:49:58):\nOh, yeah. The other thing is, don't be afraid. I think people are a bit afraid of it. And, for example, if I started walking around our office here saying, \"Hey, I think we need two engineers per team going forward.\" That's probably not really a good idea to do that. And I think in reality that's not going to be how it plays out. I just feel like there's loads of great studies over the years about how people don't end up losing jobs, the jobs get moved around. And also, for customer support, for example, it's a high attrition job. So, people saying, \"Hey, everyone's going to lose their job. A bot's going to take over.\" It's like, maybe some of that will happen. But probably to attrition, as in someone quit and just didn't get back-filled. So, the doomsday scenarios that I don't think would play out as much. But, for sure, it's easy to be afraid of it. And, I think you have to lean into it.",
+      "zh": "Paul Adams (00:49:58):\n哦，有。另一件事是，别害怕。我觉得人们有点怕它。比如，如果我现在在办公室里到处说：“嘿，我觉得以后每个团队只需要两个工程师。”这么做大概不是什么好主意。而且我觉得现实中也不会那样发展。我只是觉得，这些年有很多很棒的研究都表明，人们最终并不会丢掉工作，而是工作岗位发生了转移。再比如客服，这是一个人员流失率很高的岗位。所以有人说：“嘿，所有人都要失业了，机器人会接管一切。”也许其中一部分会发生。但更可能是通过自然流失发生的，也就是有人离职了，然后不再补招。所以那些末日场景，我不觉得会那么大规模地上演。但确实，人很容易害怕它。而我认为你必须主动迎上去。"
+    },
+    {
+      "en": "Lenny (00:50:54):\nI love that. Okay, I want to chat about frameworks. You have a lot of interesting frameworks you've put out there. So, maybe we do a rapid fire through a number of frameworks that you've worked with and find useful. And, you actually mentioned this before and after, which I hadn't heard about. What's the general idea to that concept?",
+      "zh": "Lenny (00:50:54):\n我很喜欢这一点。好，我想聊聊框架。你提出过很多有意思的框架。也许我们可以快速过一遍你用过的、觉得有用的几个框架。你前面和后面都提到过一个我之前没听过的：before and after。这个概念大致是什么意思？"
+    },
+    {
+      "en": "Paul Adams (00:51:14):\nBefore, after is literally that simple, I think. We've a rebrand at the moment happening, and that'll be a before, after moment. We're redesigning our pricing. And then, the day that pricing goes live, that would be a before, after, because nothing's the same. And so, we need to go back out and talk to people again. I'm a big believer in talking. You got to talk to customers, it's the only way. You've got to talk, talk, talk, learn, learn, learn. Don't take with the safe face value, go deeper. And so, a lot of these before, after moments, once you've passed, yeah, into the after you got to start learning, \"Were we right? Were we wrong? What happened? What do people think?\"",
+      "zh": "Paul Adams (00:51:14):\nBefore / after（之前 / 之后）我觉得就是这么简单。我们现在正在做品牌重塑，那就会是一个 before / after 的时刻。我们也在重新设计定价。等新定价上线那天，那就是一个 before / after，因为一切都不一样了。所以我们得重新出去跟人聊。我非常相信“聊”这件事。你必须和客户聊，这是唯一的办法。你得聊、聊、聊，学、学、学。不要只看表面就照单全收，要往深处挖。所以很多这样的 before / after 时刻，一旦你跨过去了，进入“之后”，你就得重新开始学习：“我们对了吗？错了吗？发生了什么？大家怎么想？”"
+    },
+    {
+      "en": "Lenny (00:51:54):\nCan you talk more about this pricing learning/mistake you shared? What do you think you did wrong? What happened there?",
+      "zh": "Lenny (00:51:54):\n你能再多讲讲你提到的定价方面的教训或错误吗？你觉得自己哪里做错了？当时发生了什么？"
+    },
+    {
+      "en": "Paul Adams (00:52:00):\nWe had a principle called align price to value. By the way, I think, pricing is incredibly difficult. A lot of the design team who work in pricing here, I say to them, it's one of the hardest design problems I know. I think onboarding is another one. Onboarding people into a product is also. People are like, \"Oh hey, you just design a few steps and it's pretty easy. People will follow the steps.\" Again, deceptively difficult to design great onboarding.",
+      "zh": "Paul Adams (00:52:00):\n我们有一条原则，叫“让价格与价值对齐”。顺便说一句，我觉得定价难得离谱。这里很多参与定价工作的设计团队成员，我都会跟他们说，这是我知道的最难的设计问题之一。我觉得 onboarding（新用户引导）也是另一个。把用户引导进产品里也很难。大家会说：“哦，不就是设计几个步骤嘛，挺简单的，用户会跟着步骤走。”但同样，设计出优秀的 onboarding，看似简单，其实难得多。"
+    },
+    {
+      "en": "(00:52:30):\nSo, I think pricing is deceptively difficult. But we had a principle around allowing price to value. People should pay based on the amount of value they get in the product, easy to say and incredibly hard to do. Value is subjective. The price, for some person they get 10 units of value. I think that's about $5. Someone else is like, \"I'd pay $5,000 for those 10 units of value.\" So, the biggest mistake was a lot of mistakes compounded. And, this is an area where I think we were risk averse. We've ended up with too many pricing models. We've built on top of old competitive mistakes. And, it took a brave decision to say, \"We're going to start again.\"",
+      "zh": "(00:52:30):\n所以我觉得定价也是看似简单，其实很难。但我们当时有一条围绕“让价格与价值对齐”的原则。用户应该根据他们从产品中获得的价值多少来付费，说起来容易，做起来难得离谱。价值是主观的。对某个人来说，他获得了 10 个单位的价值，我觉得大概值 5 美元。另一个人却说：“这 10 个单位的价值，我愿意付 5,000 美元。”所以最大的错误，其实是很多错误叠加在一起。而且在这个领域，我觉得我们太规避风险了。最后我们搞出了太多定价模型。我们是在过去竞争中的错误之上继续往上叠。最后需要一个勇敢的决定：“我们要从头再来。”"
+    },
+    {
+      "en": "Lenny (00:53:18):\nWow, this feels like it could be a solo episode, just talking through your pricing lessons and journey. Maybe just is there a nugget of wisdom you could share for someone that's trying to think about pricing right now based on your experience?",
+      "zh": "Lenny (00:53:18):\n哇，这感觉都可以单独做一期节目了，专门讲你的定价教训和历程。基于你的经验，对于现在正在思考定价的人，有没有一条小小的智慧可以分享？"
+    },
+    {
+      "en": "Paul Adams (00:53:31):\nNumber one thing I would say is keep it simple. Keep it simple. It's so tempting to... With us, for example, a lot of SaaS products have add-ons, where you're like, \"Hey, we built X and that's 10 bucks.\" Or 100,000, depends on what product you're selling. \"We built X and that's the price of X. Hey, we've just built Y. Y is awesome and it's a new thing you can do, and it unlocks all these new capabilities. People shouldn't get that for free, because it's a new thing that didn't have. So let's charge more for Y, but that doesn't really work with the other... Okay, let's look at an add-on. Oh yeah, cool. People just add on.\" But then, later, now you've got people who have the add-on, and people who don't, and then you're like, \"Add another thing.\" And so, we've added tiers, with products, tears, add-ons, tearing in the add-on. Oh my god. People can't understand their bill. So, my advice is keep it simple. Fight so hard to resist the temptation to add extra ways in which you price.",
+      "zh": "Paul Adams (00:53:31):\n我第一条要说的是：保持简单。保持简单。诱惑太大了……拿我们来说，很多 SaaS 产品都有 add-on（附加模块），你会想：“嘿，我们做了 X，那就收 10 美元。”或者 100,000 美元，取决于你卖的是什么产品。“我们做了 X，这就是 X 的价格。嘿，我们刚做了 Y。Y 很棒，是你能做的一件新事情，解锁了所有这些新能力。用户不该免费拿到它，因为这是以前没有的新东西。所以我们对 Y 多收点钱吧。”但这跟其他东西并不真正兼容……“好吧，那我们做成 add-on。哦对，酷，用户自己加购就行。”可是后来，你就有了买了 add-on 的用户，也有了没买的用户，然后你又想：“再加一个东西。”于是我们加了层级，产品里有层级，还有 add-on，add-on 里又分层级。天哪。用户根本看不懂自己的账单。所以我的建议是保持简单。拼命抵抗那种诱惑，不要增加更多收费方式。"
+    },
+    {
+      "en": "Lenny (00:54:43):\nAmazing. I didn't think about going into this topic, but I'm glad that we touched on it.",
+      "zh": "Lenny (00:54:43):\n太棒了。我原本没想到会聊到这个话题，但很高兴我们聊到了。"
+    },
+    {
+      "en": "Paul Adams (00:54:49):\nThink I was talking about scars for life earlier. That's another scar for life.",
+      "zh": "Paul Adams (00:54:49):\n我记得前面说过“一辈子留下的伤疤”。这也是一道一辈子的伤疤。"
+    },
+    {
+      "en": "Lenny (00:54:54):\nAll right. Let's keep talking about some frameworks. Another that I found that I loved is something that you call differentiation versus table stakes. What's that about?",
+      "zh": "Lenny (00:54:54):\n好。我们继续聊一些框架。另一个我特别喜欢的是你所说的 differentiation versus table stakes（差异化 vs. 入场门槛）。这是什么意思？"
+    },
+    {
+      "en": "Paul Adams (00:55:03):\nIt's like the Kano model, if you're familiar with that. But, it's very simple. I guess, we took the Kano model and just tried to make this really crazy simple version of it. Again, I'm a little bit allergic to things like this. I even hate myself for bringing up the Kano model. I'm allergic to people over intellectualizing frameworks. And like, \"Oh, well if you've seen the new different law...\" Of whatever. I'm like, \"Keep things simple, practical, and pragmatic. And then, let's all, again, go back to work and start building the product, so that customers can benefit, because that's actually all that matters.\" And so, difference versus table stakes, very simple. I think people who adopt a product, or buy a product, or switch to a product, there's two driving forces. One is the attraction of the new solution, and that's basically differentiation. So what's different and better? But critically, what's different and better in ways that customers care about?",
+      "zh": "Paul Adams (00:55:03):\n如果你熟悉 Kano 模型，它有点像那个。但它非常简单。我想我们就是拿了 Kano 模型，然后试着做出一个极其简单的版本。再说一次，我对这类东西有点过敏。我甚至讨厌自己提起 Kano 模型。我受不了人们把框架过度知识化。比如，“哦，如果你看过那个新的差异化定律……”之类的。我会想：“把事情保持简单、实用、务实。然后大家还是回去干活，开始做产品，让客户受益，因为这才是真正唯一重要的事。”所以，差异化 vs. 入场门槛，非常简单。我觉得人们采用一个产品、购买一个产品，或者切换到一个产品，背后有两股驱动力。一股是新方案的吸引力，这基本就是差异化。也就是说，有什么不同、有什么更好？但关键是：要在客户在乎的方面不同且更好。"
+    },
+    {
+      "en": "(00:56:00):\nAgain, back to all the failed projects, my lesson for a lot of these was, we were different and better in these Google projects in ways people didn't care about. All sorts of Google projects, like Google Wave was an amazingly innovative product that no one really cared about. So, be different and better in ways people care about. So that's the attraction that's like, \"Oh, I want to check out that. That looks cool. I want to check that out. That looks better than what I have today.\" But, on the other side, there's a entry requirement or table stakes. To play the game, you got to have a certain amount of things. And so, they're table stake features. They're often very boring. They're real basic stuff, boring stuff, and easy to ignore, and easy to not build.",
+      "zh": "(00:56:00):\n再回到那些失败的项目，我从很多项目里学到的教训是：我们在 Google 的那些项目里，做到了不同且更好，但那是在人们不在乎的方面。各种 Google 项目都是这样，比如 Google Wave 是一个创新得惊人的产品，但没人真正关心。所以，要在人们在乎的方面做到不同且更好。这就是吸引力，像是：“哦，我想看看那个。看起来挺酷。我想试试。看起来比我现在用的更好。”但另一边，还有入场要求，或者说 table stakes。要参与这场游戏，你必须具备一定数量的东西。所以那些就是入场门槛功能。它们通常很无聊，都是非常基础、很乏味的东西，也很容易被忽略，很容易不去做。"
+    },
+    {
+      "en": "(00:56:44):\nAnd again, a mistake with Intercom maybe over the years is that we were much more attracted to the differentiation and built a lot of that. So we went through different iterations of our roadmap, sometimes changing over the course of a year or two, where we were all the differentiation to realize that everyone loved it and really wanted to buy, but they couldn't, because we didn't have the basic report that they needed or we didn't have the basic permission feature that they needed. And then, the robot is built based on those... Trading off why do we need more differentiation or trading off why do we need to invest more table stakes? And so, these days, the basic Intercom today is we're 50/50 probably in terms of resources, but it has swung 70/30 in both directions at times.",
+      "zh": "(00:56:44):\n再说一次，Intercom 这些年可能犯的一个错误是，我们对差异化的兴趣要大得多，也在这上面投入了很多。所以我们的路线图经历过好几轮迭代，有时一两年就变一次方向——有一阵子全押差异化，结果发现大家都很喜欢、也很想买，但买不了，因为我们没有他们需要的基础报表，或者没有他们需要的基础权限功能。后来机器人（robot）也是在这些基础上搭起来的……于是要不断权衡：我们为什么还需要更多差异化？还是说该在基础功能上多投一些？所以现在 Intercom 的资源分配大概是五五开，但历史上也曾往两个方向摆到过七三开。"
+    },
+    {
+      "en": "(00:57:26):\nThe last piece about it is, I think it's really powerful to look at a roadmap or look at a proposed roadmap and ask yourself, which of these do things matters more to us, not to us actually to our customers right now? The other thing that we've talked a lot about here internally is if you're a startup and you're entering any established category, customer support for us, big established category, massive, a lot of table stakes, built up over years, decades. ServiceNow, Service Cloud, Salesforce, Zendesk, decades of table stake feature building. So to play the game, you need a lot of the table stakes, unless you have incredible differentiation. So from the early years of Intercom, people just buy us alongside Service Cloud or Zendesk. They just buy us alongside. They're like, \"This Intercom thing...\" We were like first modern messaging and modern UX. They were like, \"We want that for our customers, alongside the big giant bag of table stakes.\" Because Intercom doesn't have any of those.",
+      "zh": "(00:57:26):\n关于这一点，最后一部分是：我觉得看一份路线图，或者一份路线图提案时，问自己一个问题特别有用——这里面哪些事情更重要？不是对我们更重要，而是对当下的客户更重要。我们内部还经常讨论另一件事：如果你是一家创业公司，要进入任何一个已经成熟的品类——对我们来说是客户支持，一个巨大而成熟的品类，里面积累了大量基础功能，是多年、几十年攒下来的。ServiceNow、Service Cloud、Salesforce、Zendesk，几十年的基础功能建设。所以要参与这场游戏，你得具备大量基础功能，除非你的差异化强到不可思议。所以在 Intercom 早期，客户是把我们和 Service Cloud 或 Zendesk 一起买的。他们就是顺带买上我们，说：\"这个 Intercom 嘛……\"我们当时是最早做现代消息式交互和现代 UX 的。他们说：\"我们希望客户能用到这个，同时那一大包基础功能也得有。\"因为那些东西 Intercom 一个都没有。"
+    },
+    {
+      "en": "(00:58:26):\nThen over the years, we've built the table stakes to a point where, okay, now we can fully play the game and people can switch, so they can swap Zendesk for Intercom. But it took us years to get there. And then hence, if you're a startup, you need to invest a lot more in differentiation. And then, over the years, I think you start to balance the books a bit.",
+      "zh": "(00:58:26):\n后来这些年，我们把基础功能补到了一个程度：好，现在我们可以完整地参与这场游戏了，客户可以真正切换过来，把 Zendesk 换成 Intercom。但这花了好几年。所以，如果你是创业公司，就得在差异化上投入更多。然后随着时间推移，我觉得你会开始慢慢把这本账做平。"
+    },
+    {
+      "en": "Lenny (00:58:47):\nI think what's interesting about this is one, it just gives you a way to think about looking at your roadmap. How much are we actually doing? And are we doing too much table stakes? Are we doing too much differentiation? So it gives you a awareness of what's happening. And I think, it's an interesting strategy as a startup like, \"Do we spend years doing table stakes and then launch? Or is it go the way Intercom went, like differentiate first we'll build everything else later?\" Wonder when it makes sense to go one or the other.",
+      "zh": "Lenny (00:58:47):\n我觉得这里面有意思的地方在于，第一，它给了你一个审视自己路线图的思路：我们实际上在做多少？基础功能是不是做太多了？差异化是不是做太多了？它让你意识到正在发生什么。第二，作为创业公司，这是个有意思的战略选择：\"我们是先花几年把基础功能做完再发布？还是走 Intercom 那条路，先做差异化，其他的以后再说？\"我很好奇什么时候该选哪一条。"
+    },
+    {
+      "en": "Paul Adams (00:59:13):\nYeah. And it probably depends on the market, different categories, and all sorts of things. Yeah.",
+      "zh": "Paul Adams (00:59:13):\n是啊。这大概取决于市场、不同的品类，以及各种各样的因素。是的。"
+    },
+    {
+      "en": "Lenny (00:59:20):\nYeah. Awesome. Okay. The next framework is something that you call swinging the pendulum. What is that about?",
+      "zh": "Lenny (00:59:20):\n嗯，很棒。好，下一个框架是你说的\"摆动钟摆\"（swinging the pendulum）。这是讲什么的？"
+    },
+    {
+      "en": "Paul Adams (00:59:28):\nI actually mentioned an example a bit earlier. Differentiation in table stakes was swinging the pendulum. So, swinging the pendulum means, you take a step back from everyday work life, and you make the observation that something's in an undesirable state. So, maybe it's, \"Whoa, we've all the differentiation in the world, but people can't adopt the product, because we've never built any of these table stakes. It's undesirable.\" Or, \"Oh, we've now built all these table stakes and we've not been investing in differentiation. And actually, we're not that attractive to people, because switching product is a pain. And we're not just attractive to people. Okay, so this undesirable state.\"",
+      "zh": "Paul Adams (00:59:28):\n其实我前面稍微提到过一个例子。差异化和基础功能之间的取舍，就是在摆动钟摆。所谓摆动钟摆，是指你从日常工作中退后一步，观察到某件事处在一个不理想的状态。比如：\"哇，我们有全世界最强的差异化，但客户根本用不起来，因为我们从来没做过那些基础功能。这不理想。\"或者：\"哦，我们现在把所有基础功能都做完了，却一直没在差异化上投入。结果我们对客户其实没那么有吸引力，因为换产品是件痛苦的事，而我们不够有吸引力。好，这也是个不理想的状态。\""
+    },
+    {
+      "en": "(01:00:08):\nAnd then, so you go and fix it, but the temptation is that you over-correct. And we've done this so many times in so many domains, everything from, \"Okay, we don't have enough differentiation.\" A year later, \"Oh, wait a minute, we're missing all the table stakes. Okay, we're over there.\" So, product building is one, people is another one. Building out teams and people. Another big one was, I don't know, maybe five years into Intercom, we were on this high growth trajectory, really good classic startup before our pricing problems. And, we looked around and said, \"None of us have done this before. I don't think that's good. Undesirable state. Do we even know what we're doing? We're just a bunch of random people. Do we know what we're doing? We need to hire some experts. We need to hire some experts. If we're going to go up market, we need market people who've done it before.\"",
+      "zh": "(01:00:08):\n然后你就去修它，但诱惑在于你会矫正过度。我们在太多领域这么干过太多次了，比如：\"好，我们差异化不够。\"一年后：\"等等，我们所有基础功能都缺了。好吧，我们又跑到那一头去了。\"产品开发是一个，人是另一个——搭建团队、招人。还有一个大例子：大概是 Intercom 成立五年左右的时候，我们处在高速增长轨道上，在定价出问题之前，是一家非常典型的优秀创业公司。我们环顾四周，说：\"我们这里没一个人干过这种事。我觉得这不太好。不理想的状态。我们到底知不知道自己在干什么？我们就是一群随便凑起来的人。我们知道自己在干什么吗？我们得招些专家。我们得招些专家。如果要往上走、做更大的客户，就需要做过这件事的市场老手。\""
+    },
+    {
+      "en": "(01:01:07):\nSo, that was undesirable state, fix it by hiring people who've done it before. And then, we hired loads of people who've done it before, and what they did was brought the culture and ways of working of their prior company to Intercom. And so, we totally over-corrected, didn't work out in a lot of cases. In most cases, it didn't work out. Because, we weren't trying to be a bigger company, that already exists. We're trying to be us. So, I think, hiring and building teams is another where we really over-corrected to find out, \"Okay, it's a balance here.\"",
+      "zh": "(01:01:07):\n所以那是个不理想的状态，解决办法就是招做过这件事的人。于是我们招了一大堆有经验的人，而他们做的事，是把前一家公司的文化和工作方式带到了 Intercom。我们彻底矫正过度了，很多情况下都行不通。大多数情况下都没成。因为我们并不是想变成某家已经存在的大公司，我们想成为我们自己。所以我觉得，招人和搭团队是另一个我们严重矫正过度的领域，最后才发现：\"好吧，这里需要一个平衡。\""
+    },
+    {
+      "en": "(01:01:43):\nRelated to hiring, one is generalists and specialists, similar theme. People who've done it before, or people who are specialized. And, we hired a bunch of specialists only to realize that they're not adaptable. And, in Intercom, we have a lot of ambiguity, and we lean into the ambiguity, and people who are highly specialized can thrive in big companies, really thrive. They're invaluable employees. But in a fluid startup-y culture with a lot of ambiguity, they can really drown, really struggle. Maybe the middle of this pendulum, landing in the middle is, \"Let's hire someone who has done a bit of it and have a bit of specialism, not much, but enough to try and figure it out.\" So, we hire a lot of those people today.",
+      "zh": "(01:01:43):\n跟招聘相关的还有一个：通才和专才，主题类似。做过这件事的人，或者说高度专业化的人。我们招了一批专才，结果发现他们适应不了。Intercom 内部有大量模糊性，而且我们是主动拥抱这种模糊性的。高度专业化的人在大公司可以如鱼得水，真的能发展得很好，他们是极其宝贵的员工。但在一个流动的、创业式的、充满模糊性的文化里，他们可能真的会被淹没，非常挣扎。也许这个钟摆的中间点、落在中间的做法是：\"我们招一个做过一点这类事、有一点专长的人——不用太多，但足够让他试着摸索出来。\"所以我们今天招了很多这样的人。"
+    },
+    {
+      "en": "Lenny (01:02:34):\nFirst of all, I love all these stories of things that don't work out, because a lot of people don't like sharing these. And, this is what people want to hear, like, \"Here's not everything was perfect. Here's a lot of mistakes that are made along the way.\" And, it feels like this framework is a result of just doing this too many times. Is the main lesson here generally avoid swinging the pendulum too far? Because sometimes, it's worth it, like in this case of AI, is like, \"No, we're going all in.\" Or in mobile, it was worth going all in. I guess, yeah, what do you think of when I say that?",
+      "zh": "Lenny (01:02:34):\n首先，我特别喜欢这些没做成的故事，因为很多人不愿意分享这类事。而这恰恰是大家想听的：\"看，并不是一切都完美，一路上犯了很多错。\"感觉这个框架就是同一件事做了太多次之后总结出来的。这里最主要的教训，是不是大体上要避免钟摆摆得太远？因为有时候值得摆到底，比如 AI 这件事，就是\"不，我们要全力押上\"。或者当年做移动端，全力押上是值得的。我这么说，你怎么看？"
+    },
+    {
+      "en": "Paul Adams (01:03:04):\nIn talking to people about this before, sometimes the conclusion of the conversation is something like, it's the only way to do it. You actually can't do it a different way.\" And so, maybe the question is really, how high does the pendulum go? Versus, you got to swing it, and then it's like, how far do you swing it? And for sure, you're right. With AI, we are swinging it pretty high. Maybe I overestimated earlier, if AI is in the differentiation camp to mix the frameworks, we're still building a lot of table stakes features too, building depth into the product. And that's 50/50, I think I mentioned 50/50 earlier, so that's 50/50. So, we're not totally swinging it. It's swung, but we're also doing the other thing and balancing things out. So, I think you probably have to swing it. It reminds me to know where the boundary is, is what I was going to say.",
+      "zh": "Paul Adams (01:03:04):\n以前跟别人聊这个的时候，有时聊到最后得出的结论是：这是唯一的办法，你其实没法用别的方式做到。所以也许真正的问题是：钟摆能摆多高？而不是要不要摆——你必须摆，然后是摆多远的问题。你说得没错，AI 这件事我们确实摆得挺高。可能我前面说得有点过头了：如果把两个框架混在一起看，AI 属于差异化那一栏，但我们同时也在做大量基础功能，把产品做深。这部分是五五开，我前面提过五五开，就是五五开。所以我们并没有完全摆到一头。摆是摆了，但我们也在做另一件事，把整体拉平衡。所以我觉得你大概必须得摆。这让我想到——我本来想说的是，你得知道边界在哪里。"
+    },
+    {
+      "en": "(01:04:01):\nIt reminds me back to the olden days stories. I remember, at Google, privacy was really top of mind, to the point that it would block decisions, block product progress, just privacy circular conversations, so many circular conversations, and nothing ever got built or shipped. I worked on a project for a year at Google and we shipped nothing in the year, just circular conversations, which killed me at the time. So, when I went to Facebook, I realized they have a different approach to privacy. And again, I'm not advocating it's necessarily good, it certainly didn't help their brand. But, there was an idea that to know where the boundary is, you got to across it. And crossing it is painful. But, if you don't cross it, you'll never know. So if you think you're going up to the boundary and you stop before it, turns out it's actually miles over there.",
+      "zh": "(01:04:01):\n这让我想起早年的一些故事。我记得在 Google，隐私是头等大事，到了会卡住决策、卡住产品进展的程度，全是关于隐私的循环讨论，无数场原地打转的对话，最后什么都没做出来、什么都没上线。我在 Google 做一个项目做了一年，那一年我们什么都没发布，只有原地打转的讨论，当时真把我折磨死了。后来我去了 Facebook，发现他们对隐私的做法完全不同。再强调一次，我不是说那种做法一定就好，它显然也没帮到他们的品牌。但那里有一种观念：要想知道边界在哪，你得越过它。越过去是痛苦的。但如果你不越过去，你永远不知道。所以如果你以为自己正走到边界跟前，然后在它之前停下了——结果发现真正的边界还在几英里之外。"
+    },
+    {
+      "en": "(01:04:54):\nSo I think with a lot of this stuff, you don't really have a choice. You got to cross the boundary, feel the pain, be humble enough to realize you didn't get it right, and go again or whatever the corrective course is.",
+      "zh": "(01:04:54):\n所以我觉得，这类事情很多时候你其实没得选。你必须越过边界，感受那份痛苦，然后足够谦逊地承认自己没做对，再来一次，或者采取 whatever 的纠偏措施。"
+    },
+    {
+      "en": "Lenny (01:05:12):\nYeah, get that pendulum off the even pivot thing that it's on. And then, let's fix that pendulum. Let's put it back.",
+      "zh": "Lenny (01:05:12):\n对，把那个钟摆从它现在卡住的支点上拿下来。然后我们来修好它，把它放回去。"
+    },
+    {
+      "en": "Paul Adams (01:05:18):\nYeah.",
+      "zh": "Paul Adams (01:05:18):\n是的。"
+    },
+    {
+      "en": "Lenny (01:05:20):\nOkay. Another framework that I read about briefly, and I love the general idea of it already, which is something that I think you call product market story fit.",
+      "zh": "Lenny (01:05:20):\n好。还有一个框架我简单读到过，光是这个想法本身我就已经很喜欢了，我想你把它叫做\"产品—市场—故事契合\"（product market story fit）。"
+    },
+    {
+      "en": "Paul Adams (01:05:31):\nYeah.",
+      "zh": "Paul Adams (01:05:31):\n对。"
+    },
+    {
+      "en": "Lenny (01:05:31):\nWhat is that?",
+      "zh": "Lenny (01:05:31):\n那是什么？"
+    },
+    {
+      "en": "Paul Adams (01:05:33):\nSo yeah, with product market fit, pretty basic, well understood, very important. The way I describe product market fit is, you've got to build the right product for the right market. I think, by the way, as an aside, not enough people think about the market side of that equation. A lot of product people don't think about the market side. But for me, it's very simple. The market is the people, the problems they have, and how important the problems are to them. To have a good market, you need a lot of people with the same problem, and they need to care a lot about it. Going back to the Google social stuff, we found a lot of people with the same problem, but they didn't really care. They didn't really care. What they had was fine. So a lot of people with the same problem and a lot of energy around the problem and the product is the solution to that. The market's the who, the product's the what.",
+      "zh": "Paul Adams (01:05:33):\n是这样，产品市场契合（product market fit）这个概念很基础，大家也都理解得很透，非常重要。我描述产品市场契合的方式是：你得为正确的市场做出正确的产品。顺便说一句，我觉得思考这个等式里\"市场\"那一侧的人还不够多。很多做产品的人不去想市场这一侧。但对我来说这很简单：市场就是人、他们遇到的问题，以及这些问题对他们有多重要。要有一个好市场，你需要很多人有同一个问题，而且他们得非常在意这个问题。回到 Google 社交那段经历，我们找到了很多人有同一个问题，但他们其实并不在意。真的不在意。他们现有的东西已经够用了。所以，很多人有同一个问题，围绕这个问题有很强的能量，而产品就是这个问题的解法。市场回答的是\"谁\"，产品回答的是\"什么\"。"
+    },
+    {
+      "en": "(01:06:21):\nAnd, I don't know, in my career again, so a bunch of products that were built, there were good products in good markets, and they failed and I couldn't work it out. And eventually, I came back to this idea that... And maybe someone might say, \"Paul, it's marketing. You're talking about marketing.\" But story, the story's wrong or the story's missing. And so, sometimes, it would be a great product in a great market explained in a convoluted way. I see that a lot. I used to see that a lot at Google again, just explained in a very complicated way over intellectualized. And, as a result, people are like, \"What? What are you talking about?\" You don't get their attention. And so, the story is really important, as important. And actually, sometimes you'll see not great products, certainly worse on paper... I'm trying to remember the Spotify competitor back in the day, people were like... What was the name of it?",
+      "zh": "(01:06:21):\n还有，我不知道，还是说我的职业生涯——有一批做出来的产品，是好产品，也在好市场里，但它们失败了，我一直想不通。最后我回到了这样一个想法上……也许有人会说：\"Paul，这就是营销啊，你说的就是营销。\"但故事——故事讲错了，或者故事根本缺失。所以有时候，一个很好的产品在一个很好的市场里，却被用一种绕来绕去的方式解释。这种情况我见得很多。还是在 Google，我以前经常见到，解释得极其复杂，过度智识化。结果人们的反应是：\"啥？你在说什么？\"你抓不住他们的注意力。所以故事真的很重要，一样重要。而且实际上，有时你会看到并不那么好的产品，纸面上明显更差……我在努力回想当年那个 Spotify 的竞品，大家都说……它叫什么名字来着？"
+    },
+    {
+      "en": "Lenny (01:07:19):\nOrdio?",
+      "zh": "Lenny (01:07:19):\nOrdio？"
+    },
+    {
+      "en": "Paul Adams (01:07:20):\nYeah, Ordio. Ordio was one of these where-",
+      "zh": "Paul Adams (01:07:20):\n对，Ordio。Ordio 就属于这一类——"
+    },
+    {
+      "en": "Lenny (01:07:20):\nI like Ordio a lot.",
+      "zh": "Lenny (01:07:20):\n我很喜欢 Ordio。"
+    },
+    {
+      "en": "Paul Adams (01:07:26):\n... Yeah, all I've ever heard about Ordio was, \"Amazing product.\"",
+      "zh": "Paul Adams (01:07:26):\n……是啊，我听到的关于 Ordio 的所有评价都是：\"产品太棒了。\""
+    },
+    {
+      "en": "Lenny (01:07:29):\nMm-hmm.",
+      "zh": "Lenny (01:07:29):\n嗯哼。"
+    },
+    {
+      "en": "Paul Adams (01:07:30):\nIt's failed. And why did it fail? Spotify and Ordio had the same market. They were solving the same set of problems. Ordio was arguably the better product at the time. I don't know if that's true, but arguably the better. I also think Spotify's an incredible product. But, they got the story wrong. And so, again, I think, all product people, whether you're a designer, product manager, people in research, data science, need to think about the story all the time. Work of marketing, work of product marketing, and learn about how to explain the product, as much as how to build the product.",
+      "zh": "Paul Adams (01:07:30):\n但它失败了。为什么会失败？Spotify 和 Ordio 面对的是同一个市场，解决的是同一组问题。当时 Ordio 可以说是更好的产品。我不确定这是不是事实，但可以说更好。我也认为 Spotify 是个了不起的产品。但他们把故事讲错了。所以我还是那句话，我觉得所有做产品的人，不管你是设计师、产品经理，还是做研究、做数据科学的，都需要时刻想着故事。去做营销的工作、产品营销的工作，去学习怎么解释产品，投入的精力要和学习怎么打造产品一样多。"
+    },
+    {
+      "en": "Lenny (01:08:03):\nMm-hmm. Makes me think about positioning and how important that is. And, we had April Dunford on the podcast very recently talking a lot about that.",
+      "zh": "Lenny (01:08:03):\n嗯哼。这让我想到定位（positioning），以及它有多重要。我们前不久刚请 April Dunford 上过播客，她讲了很多这方面的内容。"
+    },
+    {
+      "en": "Paul Adams (01:08:12):\nYeah. Yeah, she's excellent. Yeah, it is really, \"Why are you better and can you explain why you're better?\"",
+      "zh": "Paul Adams (01:08:12):\n对，对，她非常厉害。是的，本质上就是：\"你为什么更好，以及你能不能把为什么更好讲清楚？\""
+    },
+    {
+      "en": "Lenny (01:08:21):\nThat's such an important point. A final area I wanted to touch on is jobs to be done. So we had the co-creator of Jobs to be Done on the podcast. We had Shyam Krishnan on the podcast. They very much disagree about how effective Jobs to be Done is. I know you guys are big on Jobs to be Done. So, what are your just general thoughts on the Jobs to be Done framework? How effective was it for you all? How do you use it? What do you find work? Doesn't work? Whatever comes up.",
+      "zh": "Lenny (01:08:21):\n这一点太重要了。最后一个我想聊的领域是 Jobs to be Done（待办任务理论）。我们请过 Jobs to be Done 的共同提出者上播客，也请过 Shyam Krishnan。他们对 Jobs to be Done 到底有多有效，看法分歧很大。我知道你们非常推崇 Jobs to be Done。所以，你对 Jobs to be Done 这个框架的总体看法是什么？它对你们的效果如何？你们怎么用？你觉得哪些地方管用、哪些不管用？想到什么都可以聊。"
+    },
+    {
+      "en": "Paul Adams (01:08:47):\nYeah. I'll be totally honest, at the risk of finding people do this, we worked with Bob West years ago. I think Bob's a great guy. And we followed that model of Jobs to be Done more than the ODI, I think, is the other skill of thought. Anyway. I'll try say this in a simple way. We found Jobs to be Done really good. Very, very useful. But, in a very simple way... Again, back to this idea of simple frameworks, in a simple way, separately, there's so many people who spend so much of their energy debating the nuances and peculiarities of one version. Who cares? No one cares. Oh well, I don't care. They care obviously. But your customers don't care. People you're trying to build a product for don't care,. No one cares. That's a cool intellectual debate. But, for me, maybe this is too extreme. It doesn't really have any place in the work we do. We're just trying to build a great product.",
+      "zh": "Paul Adams (01:08:47):\n好。我完全坦白说，冒着得罪人的风险——我们多年前和 Bob West 合作过。我觉得 Bob 是个很好的人。我们遵循的是他那一派的 Jobs to be Done 模型，而不是 ODI，我记得那是另一个思想流派。总之，我尽量说得简单点。我们觉得 Jobs to be Done 非常好，非常非常有用。但要用一种很简单的方式……又回到简单框架这个想法上，用简单的方式。另外，有太多人把大量精力花在争论某个版本的细枝末节和特殊之处上。谁在乎？没人在乎。好吧，我不在乎。他们显然在乎。但你的客户不在乎。你想为之做产品的那些人不在乎。没人在乎。那是场挺酷的智识辩论。但对我来说——也许这么说太极端了——它在我们做的工作里其实没什么位置。我们只是想做出一款好产品。"
+    },
+    {
+      "en": "(01:09:50):\nAnd so, for us with Jobs to be Done, it was a really good way of us centering on the customer problem, focusing on not getting distracted, basing it in good solid research informed insight, that told us the thing people are trying to do. What is the thing people are trying to do? Again, energy. Do they have a lot of energy around it? Maybe the energy thing might've come from talking to Bob actually, now that I think about it. I think it did actually. I think, the idea of this idea that you need people who have a lot of energy around the problem. And you have to interview them for that most of the time to feel the energy they have. It's very easy to see if someone's apathetic versus into it.",
+      "zh": "(01:09:50):\n所以对我们来说，Jobs to be Done 是一个非常好的方式，让我们以客户的问题为中心，专注、不被带偏，把它建立在扎实的研究和由此得出的洞察之上，这些洞察告诉我们人们到底想完成什么事。人们想完成的那件事是什么？再说一次，能量。他们围绕这件事有没有很强的能量？现在想想，\"能量\"这个说法可能还真是跟 Bob 聊出来的。我觉得确实是。就是那个想法：你需要找到那些围绕问题有很强能量的人。而且大多数时候你必须去访谈他们，才能感受到他们身上的那股能量。一个人是漠不关心还是很投入，非常容易看出来。"
+    },
+    {
+      "en": "(01:10:30):\nSo, we've had it pretty good. And, we invented this job stories thing by accident. I can't remember exactly what happened. But, I wrote out this way of writing a job story basically. Well, we didn't call it job stories, someone else called it that. We just, at the time, were like... I can't even remember. It was a trigger. And, anyway, we didn't even give it the thing a name, someone else named it, I think. And, I'm just like, \"We're just trying to build a great product.\" So, we've had it really good in that way, really simple. And then, the other one that we use a lot still here is the four forces, which is this framework of Jobs to be Done. The four forces being... There's different forces when people try and switch product. And some of it's the differentiation, table stake stuff, like the attraction of the new solution, the reasons that you might not adopt it. Habits. People have anxieties.",
+      "zh": "(01:10:30):\n所以我们用得挺顺。而且我们还意外发明了 job stories 这个东西。我记不清具体是怎么发生的了。但我 basically 写出了一种撰写 job story 的方式。呃，我们当时没叫它 job stories，是别人这么叫的。我们当时只是……我都记不得了。它是一个触发条件。总之，我们甚至都没给这东西起名字，我想是别人给它命名的。而我当时的想法就是：\"我们只是想做出一款好产品。\"所以我们在这方面用得很好，非常简单。然后另一个我们到现在还经常用的，是\"四力模型\"（four forces），它是 Jobs to be Done 里的一个框架。四种力量是指……人们在尝试切换产品时会受到不同的力。有些是差异化、基本门槛之类的东西，比如新方案的吸引力，还有你可能不采用它的理由。习惯。人们会有焦虑。"
+    },
+    {
+      "en": "(01:11:26):\nHere's another funny story to tell you how much... The four forces is really good. Here's a funny story, I was saying earlier that Eoghan and Des were trying to convince me to leave Facebook, which I loved at the time, join and to come. They wrote out the four forces for me to join. And then, secretly, over a few beers, talked to me and fed me my anxieties. And basically worked me on the four forces. And I was like, \"That is genius. That is ingenious. Maybe it's a bit... But it's ingenious.\" And so, the four forces is incredibly good at helping understand why people make decisions.",
+      "zh": "(01:11:26):\n再给你讲个有意思的故事，说明四力模型有多好用。这是个好玩的故事：我前面说过，Eoghan 和 Des 当时想说服我离开 Facebook——我那会儿很爱 Facebook——加入 Intercom。他们把我加入 Intercom 这件事的四种力量写了出来。然后私下里，借着几杯啤酒跟我聊，把我的焦虑一条条喂给我。基本上就是用四力模型在我身上做功课。我当时就想：\"这也太天才了。太巧妙了。也许有点……但确实巧妙。\"所以四力模型在帮你理解人们为什么做决定这件事上，极其好用。"
+    },
+    {
+      "en": "Lenny (01:12:07):\nI love that a lot of your advice just continues to come back to, keep it simple, cut away anything that isn't necessary. And, I find the same exact thing with Jobs to be Done. I find it really useful as a framework for the podcast, the newsletter, but I think there's this endless set of processes and ways of optimizing that gets people distracted. And, often just slows everything down.",
+      "zh": "Lenny (01:12:07):\n我很喜欢的一点是，你的很多建议最后都回到同一件事：保持简单，砍掉一切不必要的东西。我对 Jobs to be Done 的感受完全一样。我觉得它作为一个框架，对播客、对 newsletter 都非常有用，但我认为围绕它衍生出了无穷无尽的流程和优化方法，让人分心，而且往往只会拖慢一切。"
+    },
+    {
+      "en": "Paul Adams (01:12:28):\nYeah, yeah. And it's interesting and fun to talk about sometimes, really fascinating, unless you're an academic. But if you're working in a company that you're trying to build a software product for people to improve their lives in some small meaningful way, it doesn't matter. Just use the thing that helps you do that. That's the goal. And use the thing that helps you do that. And that's it.",
+      "zh": "Paul Adams (01:12:28):\n对，对。有时候聊这些确实挺有意思、挺好玩的，真的很引人入胜——除非你是个学者。但如果你在一家公司里，想做一款软件产品，让人们的生活在某个小小的、有意义的方面变得更好，那这些争论就不重要。就用那个能帮你做到这件事的东西。这才是目标。用能帮你达成目标的工具，就这样。"
+    },
+    {
+      "en": "Lenny (01:12:55):\nWith that, we've reached our very exciting lightning round. Are you ready?",
+      "zh": "Lenny (01:12:55):\n说到这里，我们就进入了激动人心的快问快答环节。准备好了吗？"
+    },
+    {
+      "en": "Paul Adams (01:12:58):\nI'm ready, yeah.",
+      "zh": "Paul Adams (01:12:58):\n准备好了。"
+    },
+    {
+      "en": "Lenny (01:13:00):\nWhat are two or three books that you've recommended most to other people?",
+      "zh": "Lenny (01:13:00):\n你最常推荐给别人的两三本书是什么？"
+    },
+    {
+      "en": "Paul Adams (01:13:04):\nYeah, the two books I recommend to everyone always, I have copies in my office here, It's Not How Good You Are, It's How Good You Want to Be. It's a book by Paul Arden who worked in advertising a long time ago. It's an excellent book. It shows people that you feel an unlimited potential if you think about it the right way, everyone does. The second book I recommend to everyone and buy for people and give to them is Principles by Ray Dalio. I'm a big fan of Ray Dalio. I think he's incredible. I'm a big believer in principles. A lot of us at Intercom are... I always get those two books. And they're totally different. The Paul Arden book, you can read it in 20 minutes. Principles is that thick.",
+      "zh": "Paul Adams (01:13:04):\n嗯，有两本书我一直推荐给所有人，我办公室里就放着。一本是《It's Not How Good You Are, It's How Good You Want to Be》（重要的不是你有多好，而是你想有多好），作者是 Paul Arden，他很久以前是做广告的。这本书非常棒。它让人明白，只要换个思路去想，你会发现自己有无限的潜力——每个人都有。第二本我推荐给所有人、还会买来送人的书，是 Ray Dalio 的《原则》。我是 Ray Dalio 的忠实粉丝，觉得他了不起。我非常信奉\"原则\"这套东西，Intercom 很多人也是……这两本书我总是备着。它们完全是两种风格：Paul Arden 那本二十分钟就能读完，《原则》有这么厚。"
+    },
+    {
+      "en": "Lenny (01:13:38):\nWhat is a favorite recent movie or TV show that you really enjoyed?",
+      "zh": "Lenny (01:13:38):\n最近有没有哪部电影或剧集是你特别喜欢、看得很过瘾的？"
+    },
+    {
+      "en": "Paul Adams (01:13:42):\nMost recent is The Bear, which I came to late. The reason I love the show is because I think it somewhat celebrates the grind. And I think that's important. I worked in coffee shops a lot when I was younger, when I put myself through college and stuff. And, the grind is part of life, and the grind is a necessity to get things done, and make great things happen sometimes. And I like that about it. I really like that about it.",
+      "zh": "Paul Adams (01:13:42):\n最近的是《熊家餐馆》（The Bear），我看得比较晚。我喜欢这部剧，是因为我觉得它在某种程度上是在赞美\"埋头苦干\"这件事。我觉得这很重要。我年轻时在咖啡店打过很多工，靠自己挣钱念完大学之类的。苦干是生活的一部分，要把事情做成、有时候要做出伟大的东西，苦干是必需的。我喜欢这一点，非常喜欢。"
+    },
+    {
+      "en": "Lenny (01:14:09):\nWhat is a favorite interview question you'd like to ask candidates?",
+      "zh": "Lenny (01:14:09):\n面试候选人时，你最喜欢问的问题是什么？"
+    },
+    {
+      "en": "Paul Adams (01:14:13):\nYeah, I'll give you a slightly different answer. I don't really have certain few questions for candidates. And I don't like answer question diversity. I don't like questions that rely on memory. Like, \"Tell me about the last time you did X.\" Here's an amazing question I got given recently by Alyssa who used to work here. I had to do referral calls. So, you're interviewing someone, you want to give them the job and they've got referees, and of course, the referees they have are the best people that they've ever worked with and their favorite managers. So this question is, \"What feedback will I be giving this person in their first performance review?\" It's an amazing question, because the person can't dodge it. There's an answer. And, it's incredibly enlightening.",
+      "zh": "Paul Adams (01:14:13):\n嗯，我给你一个稍微不一样的答案。我其实没有固定的几个面试题。我也不喜欢那种靠记忆回答的问题，比如\"说说你上一次做某件事的经历\"。这里有个特别妙的问题，是以前在这儿工作的 Alyssa 最近给我的。我得做背景调查电话（referral call）——就是你面试了一个人，想录用他，他有推荐人，当然，他给的推荐人都是跟他共事过的最好的人、他最喜欢的经理。这个问题是：\"在他的第一次绩效评估里，我会给他什么反馈？\"这是个绝妙的问题，因为对方躲不掉，一定有个答案。而且它能让你了解到极多的信息。"
+    },
+    {
+      "en": "Lenny (01:14:55):\nAnd that's a question you ask on reference calls?",
+      "zh": "Lenny (01:14:55):\n这是你在背景调查电话里问的问题？"
+    },
+    {
+      "en": "Paul Adams (01:14:57):\nYeah, on reference calls.",
+      "zh": "Paul Adams (01:14:57):\n对，在背景调查电话里问。"
+    },
+    {
+      "en": "Lenny (01:14:58):\nThat is such a good question. I love it.",
+      "zh": "Lenny (01:14:58):\n这问题太好了。我很喜欢。"
+    },
+    {
+      "en": "Paul Adams (01:15:00):\nYeah, it's a amazing question. Yeah.",
+      "zh": "Paul Adams (01:15:00):\n是啊，是个绝妙的问题。是的。"
+    },
+    {
+      "en": "Lenny (01:15:02):\nAll right, what a gem. Thank you for sharing that. What is a favorite product you've recently discovered that you really love?",
+      "zh": "Lenny (01:15:02):\n好，真是个好东西。谢谢你分享。最近有没有发现什么特别喜欢的产品？"
+    },
+    {
+      "en": "Paul Adams (01:15:09):\nThis is maybe cheating, but I go back to a lot of the AI products. I think ChatGPT Vision is mind-blowing. I've been playing with Rewind lately. I was a bit late to it. Des, and Kiran, and a bunch of people here, founders of Intercom, love Rewind, use it and love it. Thing's amazing. So I'm a bit late to that. But, it's just augmented memory. It's mind-blowing. So, Rewind's been fun.",
+      "zh": "Paul Adams (01:15:09):\n这可能算作弊，但我还是要回到那些 AI 产品上。我觉得 ChatGPT 的视觉功能（Vision）令人震撼。我最近在玩 Rewind，接触得有点晚。Des、Kiran，还有这儿的一堆人、Intercom 的几位创始人，都很爱 Rewind，一直在用，特别喜欢。这东西太神了。所以我算是后知后觉。但它本质上就是\"增强记忆\"，令人震撼。所以玩 Rewind 挺有意思的。"
+    },
+    {
+      "en": "Lenny (01:15:32):\nAnd they just came out with a little audio thing that can record your actual day.",
+      "zh": "Lenny (01:15:32):\n他们刚出了一个小音频设备，能把你一整天的真实对话录下来。"
+    },
+    {
+      "en": "Paul Adams (01:15:36):\nYeah, I'm not so sure about that.",
+      "zh": "Paul Adams (01:15:36):\n嗯，那个我不太确定。"
+    },
+    {
+      "en": "Lenny (01:15:39):\nYeah, got some flack.",
+      "zh": "Lenny (01:15:39):\n是啊，招了不少批评。"
+    },
+    {
+      "en": "Paul Adams (01:15:42):\nYeah.",
+      "zh": "Paul Adams (01:15:42):\n嗯。"
+    },
+    {
+      "en": "Lenny (01:15:43):\nI'm not so sure. I don't know. I don't know if it's real. It looked like not a real product when they launched in, but I think it's real.",
+      "zh": "Lenny (01:15:43):\n我也说不准。我不知道。我不确定那是不是真的。他们发布的时候看着不像个真产品，但我觉得是真的。"
+    },
+    {
+      "en": "Paul Adams (01:15:47):\nAnd it tippy-toes into what's okay and not okay with AI. And, yeah. Yeah, it's a cool theory though, for sure.",
+      "zh": "Paul Adams (01:15:47):\n而且它小心翼翼地试探着 AI 的边界——什么可以，什么不可以。嗯，是啊。不过这个想法确实挺酷的，这点毫无疑问。"
+    },
+    {
+      "en": "Lenny (01:15:57):\nWhat is a favorite life motto that you often come back to share with people, find helpful for yourself?",
+      "zh": "Lenny (01:15:57):\n有没有哪句人生格言，是你经常拿出来跟人分享、自己也觉得很受用的？"
+    },
+    {
+      "en": "Paul Adams (01:16:04):\nYeah, I have a post-it on my monitor that says, \"Only work on what matters most.\" It's on my monitor, a post-it. And it sometimes falls off, and I have to write it again. Only work on what matters most. And, it's amazing. I go into work, someone emails me, and I'm like, \"Oh, God.\" I'm like, \"Only work on what matters most.\" The second one related is, stop worrying about things you can't control. And so, I have two of those. And so, only working what matters most. Stop worrying about things you can't control. It just reduces the temperature. Again, life lessons learned. I sent a lot of dumb emails in my past, like, \"Red Energy, oh my God, what are they thinking?\" You wake up in Dublin to a San Francisco email. And you're like, \"Oh god. Keyboard.\" And, if your monitor says these two things, you just don't do that. You just take a breath, get a coffee, come back. Does it really matter?",
+      "zh": "Paul Adams (01:16:04):\n有，我显示器上贴着一张便利贴，写着：\"只做最重要的事。\"就贴在显示器上，一张便利贴。有时候它会掉下来，我就得再写一张。只做最重要的事。这招特别管用。我去上班，有人给我发邮件，我心想\"天哪\"，然后就提醒自己：\"只做最重要的事。\"第二条跟它相关：别为你控制不了的事操心。所以我有这两条。只做最重要的事，别为控制不了的事操心。它能让你的火气降下来。还是那句话，都是生活教给我的。我过去发过很多蠢邮件，比如\"Red Energy，我的天，他们在想什么？\"你在都柏林一觉醒来，看到一封来自旧金山的邮件，然后就想\"天哪，键盘拿来\"。但如果你的显示器上写着这两句话，你就不会那么干了。你会先深呼吸，去倒杯咖啡，回来再想：这事真的重要吗？"
+    },
+    {
+      "en": "Lenny (01:17:02):\nBeautiful. The second one, I think, I learned first from Seven Habits of Highly Effective People. Have you read that?",
+      "zh": "Lenny (01:17:02):\n说得好。第二条我记得最早是从《高效能人士的七个习惯》里读到的。你看过那本书吗？"
+    },
+    {
+      "en": "Paul Adams (01:17:02):\nOh, yeah.",
+      "zh": "Paul Adams (01:17:02):\n哦，看过。"
+    },
+    {
+      "en": "Lenny (01:17:10):\nJust think about the focus, the circle of things you can control, and then there's the circle of things you can influence, and then there's the things you have no control over. And, I find that really helpful myself. I love that you have it as a post-its. I feel like, I need to make post-its of all these lessons people share as their little mottos.",
+      "zh": "Lenny (01:17:10):\n就是关注点的问题：有一个圈是你能控制的事，外面一个圈是你能影响的事，再外面就是你完全无法控制的事。我自己觉得这个框架特别有用。我很喜欢你把它写成便利贴的做法。我觉得我该把大家分享的这些小格言都做成便利贴。"
+    },
+    {
+      "en": "Paul Adams (01:17:26):\nYeah, the post-it on the monitor is a real life hack, I found a few years ago. Because it's dumb in a way. The posts on the monitor, it's in the way.",
+      "zh": "Paul Adams (01:17:26):\n是啊，把便利贴贴在显示器上，是我几年前发现的一个真正的生活小窍门。因为它某种意义上挺蠢的——贴在显示器上，它挡视线。"
+    },
+    {
+      "en": "Lenny (01:17:34):\nWait, you actually put it on the monitor in the way of your screen?",
+      "zh": "Lenny (01:17:34):\n等等，你是真的贴在显示器上、挡住屏幕的那种？"
+    },
+    {
+      "en": "Paul Adams (01:17:34):\nYeah, yeah.",
+      "zh": "Paul Adams (01:17:34):\n对，对。"
+    },
+    {
+      "en": "Lenny (01:17:34):\nOh, wow.",
+      "zh": "Lenny (01:17:34):\n哇哦。"
+    },
+    {
+      "en": "Paul Adams (01:17:38):\nIt's in the bottom left, just covering the bottom. Because otherwise, if it wasn't there, I wouldn't look at. I make myself look at it.",
+      "zh": "Paul Adams (01:17:38):\n贴在左下角，就盖住底部一点。因为如果不贴在那儿，我根本不会去看它。我是逼着自己看。"
+    },
+    {
+      "en": "Lenny (01:17:47):\nYeah. Wow. I haven't heard of people putting it over precious real estate on their monitor.",
+      "zh": "Lenny (01:17:47):\n是啊。哇。我还从没听说有人把它贴在显示器上那么宝贵的地方。"
+    },
+    {
+      "en": "Paul Adams (01:17:53):\nYeah.",
+      "zh": "Paul Adams (01:17:53):\n嗯。"
+    },
+    {
+      "en": "Lenny (01:17:53):\nThat works. What's the most valuable lesson your mom or your dad taught you?",
+      "zh": "Lenny (01:17:53):\n这招管用。你父母教给你的最有价值的一课是什么？"
+    },
+    {
+      "en": "Paul Adams (01:17:58):\nThe biggest one, again, so reductive and simple is to be nice to people. I think, being nice goes way further than people really realize. One thing that I've learned, again, the hard way through life is you have no idea what's going on in people's lives. You've no idea. People could have all sorts of really stressful, all sorts of personal stuff going on, and the reason they did the thing at work that you didn't like is because of that. And so, I try and think, \"Be nice. You don't know what's going on. You might learn later. Don't act in a way you would regret.\" I think, being nice in life goes far further than most people give a credit for, because it's too much of a, I don't know, fluffy truism or whatever.",
+      "zh": "Paul Adams (01:17:58):\n最重要的一条，还是那么简单到近乎化约：对人友善。我觉得，友善的作用远比人们意识到的要大。我在生活中吃过硬亏才明白的一件事是：你根本不知道别人生活里正在发生什么。完全不知道。别人可能正承受着各种巨大的压力、各种私人的麻烦，而他在工作中做了让你不爽的事，原因可能就在那儿。所以我会试着提醒自己：\"友善一点。你不知道发生了什么。也许以后你会知道。别做出让自己后悔的举动。\"我觉得，与人为善在人生中的作用远超大多数人的估计，只是因为它听起来太像一句软绵绵的老生常谈之类的。"
+    },
+    {
+      "en": "Lenny (01:18:54):\nI 1000% resonate with that. I've been told I'm too nice and I had to become a little less nice. But, I still can't lose that. So I fully buy into that. My parents taught me a similar lesson.",
+      "zh": "Lenny (01:18:54):\n我百分之一千地共鸣。有人说我太nice了，我得变得没那么nice一点。但我还是丢不掉这个。所以我完全认同。我父母教过我类似的一课。"
+    },
+    {
+      "en": "Paul Adams (01:19:08):\nYeah. And sometimes it's hard. I'd never fired anyone before I joined Intercom, for example. I really did not like doing it. And, since then, I've done it quite a few times in a bunch of different circumstances, and realized it always works out for both sides. And the nicest thing to do is to do the harder thing. It's actually the nicer thing to do. People are relieved in this example. It's a nicer thing to do. So, it can be a complicated one.",
+      "zh": "Paul Adams (01:19:08):\n是啊。而且有时候这很难。比如说，加入 Intercom 之前我从没开除过任何人。我真的很不喜欢做这件事。后来在各种不同的情形下做过好几次，才发现结果对双方总是好的。最友善的做法，往往是去做那件更难的事。那其实才是更善意的选择。就拿这个例子说，对方其实是松了一口气的。这是更善意的做法。所以这事可以挺复杂的。"
+    },
+    {
+      "en": "Lenny (01:19:37):\nI love it. Final question. You're Irish, you're based in Ireland. What is an Irish food you think people should definitely try out if they ever visit Ireland?",
+      "zh": "Lenny (01:19:37):\n我很喜欢这个说法。最后一个问题。你是爱尔兰人，也住在爱尔兰。如果有人去爱尔兰，你觉得有什么爱尔兰食物是一定要尝的？"
+    },
+    {
+      "en": "Paul Adams (01:19:50):\nCan I cheat and say Guinness? Is that food?",
+      "zh": "Paul Adams (01:19:50):\n我能作弊说健力士（Guinness）吗？那算食物吗？"
+    },
+    {
+      "en": "Lenny (01:19:54):\nAbsolutely.",
+      "zh": "Lenny (01:19:54):\n当然算。"
+    },
+    {
+      "en": "Paul Adams (01:19:56):\nThe Guinness in Ireland. People talk about this and it's true. The Guinness in Ireland is much, much better for a whole bunch of reasons. It's basically a fresh product and it's brewed here. It's the way they think about, it's like milk. Milk goes off, Guinness goes off. Guinness is older than a few days old, tends to start deteriorating. So, Guinness Ireland is amazing, because it's made here. The other thing I think that Ireland does really well is fish. Ireland has not had, by the way, the greatest reputation for culinary excellence over the years. I think Irish food in the States in particular is not good. But, the fish here is incredible. You can get incredible fish. And Ireland's obviously an island, so there's a lot of fish.",
+      "zh": "Paul Adams (01:19:56):\n爱尔兰的健力士。大家都这么说，而且是真的。爱尔兰的健力士要好喝得多得多，原因有一大堆。它本质上是个生鲜产品，就在本地酿造。他们的思路是——把它当牛奶看。牛奶会坏，健力士也会坏。放超过几天的健力士就开始变味了。所以爱尔兰的健力士特别棒，因为它就是在这儿酿的。另一样我觉得爱尔兰做得特别好的是鱼。顺便说一句，爱尔兰这些年在美食上的名声一直不算好。我觉得尤其在美国，爱尔兰菜并不怎么样。但这里的鱼好得惊人，你能吃到极好的鱼。爱尔兰毕竟是个岛，所以鱼很多。"
+    },
+    {
+      "en": "Lenny (01:20:37):\nOn the Guinness front, is there any way to get the good stuff not in Ireland? Or is that just you got to go?",
+      "zh": "Lenny (01:20:37):\n说到健力士，有没有办法在爱尔兰之外喝到好的？还是说只能亲自去一趟？"
+    },
+    {
+      "en": "Paul Adams (01:20:43):\nNo, there is actually. You just need to be near a brewery. So Guinness is brewed in Nigeria. There's a huge Guinness market in Nigeria.",
+      "zh": "Paul Adams (01:20:43):\n不，其实有办法。你只要离酿酒厂近就行。健力士在尼日利亚也有酿造，尼日利亚有个巨大的健力士市场。"
+    },
+    {
+      "en": "Lenny (01:20:43):\nI did not know that.",
+      "zh": "Lenny (01:20:43):\n这我还真不知道。"
+    },
+    {
+      "en": "Paul Adams (01:20:53):\nI think they actually use a different recipe, but it's brewed there. I think the brewery in the U.S. is somewhere in the east coast between New York and Eastern Canada. So, it's somewhere there. So, often, the Guinness in New York can be actually pretty good. The Guinness in San Francisco tends to be really bad. I remember talking to someone about this that works in Guinness. One of my friends, does a lot of work in Guinness. I think the boat carried the Guinness goes down through the Panama Canal back up to San Francisco. So, it's 12-weeks-old or something.",
+      "zh": "Paul Adams (01:20:53):\n我觉得他们其实用的是不同的配方，但确实是在那里酿造的。美国那家酒厂应该在东海岸，纽约到加拿大东部之间的某个地方。所以，纽约的健力士往往还挺好喝的。旧金山的健力士通常就很糟糕。我记得跟一个在健力士工作的人聊过这事。我一个朋友，在健力士做了很多工作。我想运健力士的船是走巴拿马运河绕过去，再北上到旧金山的。所以到那儿的时候，酒已经放了十二周之类的。"
+    },
+    {
+      "en": "Lenny (01:21:25):\nWow. Did not think we would be learning about the travel path of Guinness from-",
+      "zh": "Lenny (01:21:25):\n哇。真没想到我们还能从这儿了解到健力士的运输路线——"
+    },
+    {
+      "en": "Paul Adams (01:21:31):\nAt least this is what I've heard. The Guinness has so many myths, you just don't really know what's true. But, these are the stories I've been told.",
+      "zh": "Paul Adams (01:21:31):\n至少我是这么听说的。关于健力士的传说太多了，你根本分不清哪些是真的。不过，这些都是别人讲给我听的故事。"
+    },
+    {
+      "en": "Lenny (01:21:38):\n... Amazing. Paul, you are awesome. Thank you so much for being here. Two final questions. Where can folks find you online if they want to reach out? And how can listeners be useful to you?",
+      "zh": "Lenny (01:21:38):\n……太有意思了。Paul，你太棒了。非常感谢你来参加节目。最后两个问题：如果大家想联系你，在网上哪里能找到你？还有，听众能帮你做点什么？"
+    },
+    {
+      "en": "Paul Adams (01:21:46):\nI have a handle, it's everywhere. Basically, P-A-D-D-A-Y. It's Paddy with an extra A. So, P-A-D-D-A-Y. That's everywhere. So, paddy@gmail, @Paddy. It's my handle everywhere. So, that's where you can find me. I'd love people to reach out to me, right, genuinely learn. I'd love to hear from people who think my AI talk is nonsense and it's more a crypto Web3. Or, I'd love to hear people who have alternative opinions and challenge mine. That's how I like to learn and get better. So, if people have those opinions, I'd love to hear them. I'd love to talk to them.",
+      "zh": "Paul Adams (01:21:46):\n我有一个用户名，各平台都一样。基本上就是 P-A-D-D-A-Y。就是 Paddy 多加一个 A。所以是 P-A-D-D-A-Y。哪儿都是这个。比如 paddy@gmail、@Paddy。我在所有平台的用户名都是这个。所以你在那儿就能找到我。我很欢迎大家来联系我，真的，能学到东西。我很想听听那些觉得我讲的 AI 全是胡说、更像是加密货币和 Web3 那一套的人怎么说。或者，我也很想听听持不同观点、愿意挑战我的人。我就是靠这种方式学习和进步的。所以如果大家有这类看法，我很乐意听，也很乐意跟他们聊聊。"
+    },
+    {
+      "en": "Lenny (01:22:25):\nBe careful what you wish for. The YouTube comments are always a spicy place. We'll see what we see. Awesome, Paul. Thank you again so much for being here.",
+      "zh": "Lenny (01:22:25):\n许愿要小心啊。YouTube 评论区向来是个火药味十足的地方。到时候看看会怎样吧。太棒了，Paul。再次非常感谢你来参加节目。"
+    },
+    {
+      "en": "Paul Adams (01:22:33):\nYeah, thanks Lenny. I really appreciate it.",
+      "zh": "Paul Adams (01:22:33):\n好的，谢谢你，Lenny。真的很感谢。"
+    },
+    {
+      "en": "Lenny (01:22:35):\nBye, everyone. Thank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com. See you in the next episode.",
+      "zh": "Lenny (01:22:35):\n各位再见。非常感谢收听。如果你觉得这期内容有价值，可以在 Apple Podcasts、Spotify 或你常用的播客应用上订阅本节目。也请考虑给我们打个分或留个评论，这能帮助更多听众发现这档播客。你可以在 lennyspodcast.com 上找到往期所有节目，或了解更多关于本节目的信息。下期再见。"
+    }
+  ]
+}

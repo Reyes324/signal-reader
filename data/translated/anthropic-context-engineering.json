@@ -1,0 +1,311 @@
+{
+  "id": "anthropic-context-engineering",
+  "title": "Effective Context Engineering for AI Agents",
+  "author": "Anthropic Engineering",
+  "org": "Anthropic",
+  "category": "Claude / Anthropic",
+  "type": "essay",
+  "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+  "wordCount": 3119,
+  "zhCharCount": 7373,
+  "audioFile": "/data/audio/anthropic-context-engineering.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:11:16.287Z",
+  "summaryData": {
+    "title_zh": "为 AI Agent 做好上下文工程：从提示词到注意力预算的管理",
+    "one_liner": "Agent 的瓶颈不在措辞，而在每一步喂给模型的上下文——用最小的高信号 token 集合换取最大确定性。",
+    "summary": "Anthropic Applied AI 团队在这篇文章中提出：随着应用从一次性问答走向多轮、长时程的 Agent，工程重心正从「写好提示词」转向「管理整个上下文状态」。核心论据是 context rot（上下文腐化）——Transformer 中 n 个 token 会产生 n² 对注意力关系，加上训练数据以短序列为主，模型存在有限的「注意力预算」，token 越多召回与长程推理精度越低。因此上下文应被视为边际收益递减的稀缺资源，目标是找到最小的高信号 token 集合。文章依次拆解系统提示的「恰当海拔」（既不硬编码 if-else，也不空泛假设共识）、精简无歧义的工具集、少而典型的示例；再介绍运行时「即时检索」与渐进式披露（Claude Code 用 glob/grep 与 head/tail 绕开陈旧索引），以及长任务的三件套：压缩摘要、结构化笔记（记忆工具）、子 Agent 分工。对产品与技术从业者的启发是：把上下文当预算来做取舍与度量，先跑最简方案，再按失败模式补指令。",
+    "key_points": [
+      "上下文工程是提示词工程的自然演进：不再只优化 system prompt 的措辞，而是在每次推理前循环策展系统指令、工具、MCP、外部数据与消息历史等全部上下文状态。",
+      "context rot 有架构性根源：n 个 token 产生 n² 对注意力关系，且训练分布中短序列更常见，模型对长程依赖经验不足；表现是性能梯度而非断崖，所以要把上下文当作有「注意力预算」的有限资源。",
+      "静态部分讲究「恰当海拔」与精简：系统提示要具体到能指导行为、又灵活到留下启发式；工具集不能臃肿——如果人类工程师都说不清该用哪个工具，Agent 更不可能选对；示例要少而典型，而非堆砌边缘案例。",
+      "长时程任务靠三种技术组合：compaction（摘要重启，保留架构决策与未解 bug，最安全的轻量做法是清理历史工具结果）、结构化笔记（NOTES.md、Sonnet 4.5 随附的记忆工具，Claude 玩 Pokémon 可跨数千步记账）、子 Agent 架构（子 Agent 消耗数万 token 探索，只回传约 1000–2000 token 的浓缩结论）。"
+    ],
+    "quotes": [
+      "好的上下文工程，意味着找到尽可能小的一组高信号 token，最大化达成期望结果的可能性。",
+      "和人类有限的工作记忆一样，LLM 也有一份「注意力预算」；每引入一个新 token，都会消耗掉其中一部分。",
+      "如果一个人类工程师都无法明确判断某种情形下该用哪个工具，就不能指望 AI Agent 做得更好。"
+    ],
+    "tags": [
+      "上下文工程",
+      "AI Agent",
+      "Anthropic",
+      "Claude Code",
+      "长时程任务与记忆"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "### 01Context engineering vs. prompt engineering",
+      "zh": "### 01上下文工程 vs. 提示词工程"
+    },
+    {
+      "en": "Related articles",
+      "zh": "相关文章"
+    },
+    {
+      "en": "- Code execution with MCP: Building more efficient agents",
+      "zh": "- 用 MCP 执行代码：构建更高效的 Agent"
+    },
+    {
+      "en": "View more",
+      "zh": "查看更多"
+    },
+    {
+      "en": "After a few years of prompt engineering being the focus of attention in applied AI, a new term has come to prominence: context engineering. Building with language models is becoming less about finding the right words and phrases for your prompts, and more about answering the broader question of “what configuration of context is most likely to generate our model’s desired behavior?\"",
+      "zh": "在应用 AI 领域，提示词工程（prompt engineering）当了几年焦点之后，一个新术语开始崭露头角：上下文工程（context engineering）。用语言模型做开发，重心正从\"为提示词找到恰当的措辞\"转向一个更宏观的问题——\"什么样的上下文配置，最有可能让模型产生我们想要的行为？\""
+    },
+    {
+      "en": "Context refers to the set of tokens included when sampling from a large-language model (LLM). The engineering problem at hand is optimizing the utility of those tokens against the inherent constraints of LLMs in order to consistently achieve a desired outcome. Effectively wrangling LLMs often requires thinking in context — in other words: considering the holistic state available to the LLM at any given time and what potential behaviors that state might yield.",
+      "zh": "上下文指的是从大语言模型（LLM）采样时所纳入的那组 token。眼下的工程难题是：在 LLM 固有约束之下优化这些 token 的效用，从而稳定地得到期望的结果。要有效地驾驭 LLM，往往需要以上下文的方式思考——换句话说，就是考虑在任一时刻 LLM 所能获取的整体状态，以及这个状态可能引发哪些行为。"
+    },
+    {
+      "en": "In this post, we’ll explore the emerging art of context engineering and offer a refined mental model for building steerable, effective agents.",
+      "zh": "在这篇文章里，我们会探讨上下文工程这门新兴的手艺，并给出一套更精细的心智模型，用于构建可控、有效的 Agent。"
+    },
+    {
+      "en": "## Context engineering vs. prompt engineering",
+      "zh": "## 上下文工程 vs. 提示词工程"
+    },
+    {
+      "en": "At Anthropic, we view context engineering as the natural progression of prompt engineering. Prompt engineering refers to methods for writing and organizing LLM instructions for optimal outcomes (see our docs for an overview and useful prompt engineering strategies). Context engineering refers to the set of strategies for curating and maintaining the optimal set of tokens (information) during LLM inference, including all the other information that may land there outside of the prompts.",
+      "zh": "在 Anthropic，我们把上下文工程看作提示词工程的自然演进。提示词工程指的是为了获得最佳结果而撰写和组织 LLM 指令的方法（概览和实用的提示词工程策略见我们的文档）。上下文工程则是指在 LLM 推理过程中，筛选并维护最优 token（信息）集合的一整套策略，其中也包括提示词之外可能进入上下文的所有其他信息。"
+    },
+    {
+      "en": "In the early days of engineering with LLMs, prompting was the biggest component of AI engineering work, as the majority of use cases outside of everyday chat interactions required prompts optimized for one-shot classification or text generation tasks. As the term implies, the primary focus of prompt engineering is how to write effective prompts, particularly system prompts. However, as we move towards engineering more capable agents that operate over multiple turns of inference and longer time horizons, we need strategies for managing the entire context state (system instructions, tools, Model Context Protocol (MCP), external data, message history, etc).",
+      "zh": "在用 LLM 做开发的早期，写提示词是 AI 工程工作中最大的一块，因为除了日常聊天交互之外，大多数用例都需要针对一次性分类或文本生成任务优化的提示词。顾名思义，提示词工程主要关注如何写出有效的提示词，尤其是系统提示词。然而，当我们转向构建能力更强、需要跨多轮推理、时间跨度更长的 Agent 时，就需要一整套策略来管理整个上下文状态（系统指令、工具、Model Context Protocol（MCP）、外部数据、消息历史等等）。"
+    },
+    {
+      "en": "An agent running in a loop generates more and more data that could be relevant for the next turn of inference, and this information must be cyclically refined. Context engineering is the art and science of curating what will go into the limited context window from that constantly evolving universe of possible information.",
+      "zh": "一个在循环中运行的 Agent 会不断产生新数据，这些数据可能与下一轮推理相关，因此必须周期性地加以提炼。上下文工程就是这样一门手艺兼科学：从不断演化的海量候选信息中，挑选出该放进有限上下文窗口的内容。"
+    },
+    {
+      "en": "In contrast to the discrete task of writing a prompt, context engineering is iterative and the curation phase happens each time we decide what to pass to the model.",
+      "zh": "与写提示词这种一次性任务不同，上下文工程是迭代的——每次决定要传给模型什么内容时，都要重新做一轮筛选。"
+    },
+    {
+      "en": "## Why context engineering is important to building capable agents",
+      "zh": "## 为什么上下文工程对构建强大的 Agent 至关重要"
+    },
+    {
+      "en": "Despite their speed and ability to manage larger and larger volumes of data, we’ve observed that LLMs, like humans, lose focus or experience confusion at a certain point. Studies on needle-in-a-haystack style benchmarking have uncovered the concept of context rot: as the number of tokens in the context window increases, the model’s ability to accurately recall information from that context decreases.",
+      "zh": "尽管 LLM 速度快、能处理的数据量也越来越大，但我们观察到，它和人一样，到了某个程度就会失去专注、陷入混乱。\"大海捞针\"式基准测试的研究揭示了一个概念：上下文腐化（context rot）——随着上下文窗口中 token 数量增加，模型从上下文中准确回忆信息的能力会下降。"
+    },
+    {
+      "en": "While some models exhibit more gentle degradation than others, this characteristic emerges across all models. Context, therefore, must be treated as a finite resource with diminishing marginal returns. Like humans, who have limited working memory capacity, LLMs have an “attention budget” that they draw on when parsing large volumes of context. Every new token introduced depletes this budget by some amount, increasing the need to carefully curate the tokens available to the LLM.",
+      "zh": "有些模型的衰减比另一些更平缓，但这一特性在所有模型上都会出现。因此，上下文必须被当作一种边际收益递减的有限资源来对待。就像人的工作记忆容量有限一样，LLM 在解析大量上下文时也有一份可供支取的\"注意力预算\"。每引入一个新 token，都会消耗掉一部分预算，这就更需要我们仔细筛选提供给 LLM 的 token。"
+    },
+    {
+      "en": "This attention scarcity stems from architectural constraints of LLMs. LLMs are based on the transformer architecture, which enables every token to attend to every other token across the entire context. This results in n² pairwise relationships for n tokens.",
+      "zh": "这种注意力稀缺源于 LLM 的架构约束。LLM 基于 transformer 架构，该架构让每个 token 都能关注到整个上下文中的其他所有 token。于是 n 个 token 就产生了 n² 组两两关系。"
+    },
+    {
+      "en": "As its context length increases, a model's ability to capture these pairwise relationships gets stretched thin, creating a natural tension between context size and attention focus. Additionally, models develop their attention patterns from training data distributions where shorter sequences are typically more common than longer ones. This means models have less experience with, and fewer specialized parameters for, context-wide dependencies.",
+      "zh": "随着上下文长度增加，模型捕捉这些两两关系的能力会被摊薄，上下文大小与注意力集中度之间由此产生天然的张力。此外，模型的注意力模式是从训练数据分布中习得的，而训练数据里短序列通常比长序列更常见。这意味着模型在处理跨越整个上下文的依赖关系时经验更少，专门用于此的参数也更少。"
+    },
+    {
+      "en": "Techniques like position encoding interpolation allow models to handle longer sequences by adapting them to the originally trained smaller context, though with some degradation in token position understanding. These factors create a performance gradient rather than a hard cliff: models remain highly capable at longer contexts but may show reduced precision for information retrieval and long-range reasoning compared to their performance on shorter contexts.",
+      "zh": "位置编码插值之类的技术，可以把更长的序列适配到模型最初训练时的较小上下文上，从而让模型处理更长的序列，代价是对 token 位置的理解会有所退化。这些因素造成的是一条性能渐变曲线，而不是一道断崖：模型在长上下文下依然很有能力，但相比短上下文，其信息检索和长程推理的精度可能会有所下降。"
+    },
+    {
+      "en": "These realities mean that thoughtful context engineering is essential for building capable agents.",
+      "zh": "这些现实意味着，要构建强大的 Agent，深思熟虑的上下文工程必不可少。"
+    },
+    {
+      "en": "## The anatomy of effective context",
+      "zh": "## 有效上下文的构成"
+    },
+    {
+      "en": "Given that LLMs are constrained by a finite attention budget, good context engineering means finding the smallest possible set of high-signal tokens that maximize the likelihood of some desired outcome. Implementing this practice is much easier said than done, but in the following section, we outline what this guiding principle means in practice across the different components of context.",
+      "zh": "既然 LLM 受限于有限的注意力预算，好的上下文工程就意味着找出尽可能小的一组高信号 token，最大化达成预期结果的可能性。这件事说起来容易做起来难，不过在接下来的部分，我们会说明这条指导原则在上下文的各个组成部分中具体意味着什么。"
+    },
+    {
+      "en": "System prompts should be extremely clear and use simple, direct language that presents ideas at the right altitude for the agent. The right altitude is the Goldilocks zone between two common failure modes. At one extreme, we see engineers hardcoding complex, brittle logic in their prompts to elicit exact agentic behavior. This approach creates fragility and increases maintenance complexity over time. At the other extreme, engineers sometimes provide vague, high-level guidance that fails to give the LLM concrete signals for desired outputs or falsely assumes shared context. The optimal altitude strikes a balance: specific enough to guide behavior effectively, yet flexible enough to provide the model with strong heuristics to guide behavior.",
+      "zh": "系统提示词应当极其清晰，用简单直接的语言，在合适的\"高度\"上向 Agent 表达想法。所谓合适的高度，是两种常见失败模式之间的\"金发姑娘区间\"。一个极端是，工程师在提示词里硬编码复杂而脆弱的逻辑，以求精确控制 Agent 的行为。这种做法带来脆弱性，也让维护成本随时间不断上升。另一个极端是，工程师有时给出含糊、笼统的高层指引，既没有为 LLM 提供关于期望输出的具体信号，又错误地假定双方共享某些上下文。最优的高度是一种平衡：足够具体，能有效引导行为；又足够灵活，能给模型提供强有力的启发式规则来指导行为。"
+    },
+    {
+      "en": "At one end of the spectrum, we see brittle if-else hardcoded prompts, and at the other end we see prompts that are overly general or falsely assume shared context.",
+      "zh": "光谱的一端是硬编码 if-else 的脆弱提示词，另一端则是过于笼统、或错误假定共享上下文的提示词。"
+    },
+    {
+      "en": "We recommend organizing prompts into distinct sections (like <background_information>, <instructions>, ## Tool guidance, ## Output description, etc) and using techniques like XML tagging or Markdown headers to delineate these sections, although the exact formatting of prompts is likely becoming less important as models become more capable.",
+      "zh": "我们建议把提示词组织成若干独立区块（比如 <background_information>、<instructions>、## Tool guidance、## Output description 等），并用 XML 标签或 Markdown 标题这类手法来划分这些区块——不过随着模型能力增强，提示词的具体格式大概会越来越不重要。"
+    },
+    {
+      "en": "Regardless of how you decide to structure your system prompt, you should be striving for the minimal set of information that fully outlines your expected behavior. (Note that minimal does not necessarily mean short; you still need to give the agent sufficient information up front to ensure it adheres to the desired behavior.) It’s best to start by testing a minimal prompt with the best model available to see how it performs on your task, and then add clear instructions and examples to improve performance based on failure modes found during initial testing.",
+      "zh": "无论你决定如何组织系统提示词，都应该力求用最少的信息完整勾勒出你期望的行为。（注意，最少不一定等于简短；你仍然需要预先给 Agent 足够的信息，确保它遵循期望的行为。）最好的做法是先用当前最好的模型测试一个极简提示词，看它在你的任务上表现如何，然后根据初测中发现的失败模式，补充清晰的指令和示例来提升表现。"
+    },
+    {
+      "en": "Tools allow agents to operate with their environment and pull in new, additional context as they work. Because tools define the contract between agents and their information/action space, it’s extremely important that tools promote efficiency, both by returning information that is token efficient and by encouraging efficient agent behaviors.",
+      "zh": "工具让 Agent 能够与环境交互，并在工作过程中拉取新的、额外的上下文。由于工具定义了 Agent 与其信息／动作空间之间的契约，因此工具必须促进效率：既要返回 token 高效的信息，也要鼓励 Agent 采取高效的行为。"
+    },
+    {
+      "en": "In Writing tools for AI agents – with AI agents, we discussed building tools that are well understood by LLMs and have minimal overlap in functionality. Similar to the functions of a well-designed codebase, tools should be self-contained, robust to error, and extremely clear with respect to their intended use. Input parameters should similarly be descriptive, unambiguous, and play to the inherent strengths of the model.",
+      "zh": "在《Writing tools for AI agents – with AI agents》一文中，我们讨论过如何构建让 LLM 易于理解、功能重叠最小的工具。就像设计良好的代码库中的函数一样，工具应当自包含、对错误有鲁棒性，并且对其预期用途表述得极其清晰。输入参数同样应当描述性强、无歧义，并能发挥模型固有的长处。"
+    },
+    {
+      "en": "One of the most common failure modes we see is bloated tool sets that cover too much functionality or lead to ambiguous decision points about which tool to use. If a human engineer can’t definitively say which tool should be used in a given situation, an AI agent can’t be expected to do better. As we’ll discuss later, curating a minimal viable set of tools for the agent can also lead to more reliable maintenance and pruning of context over long interactions.",
+      "zh": "我们见到最常见的失败模式之一，是工具集臃肿：覆盖的功能太多，或者在\"该用哪个工具\"上留下模糊的决策点。如果一位人类工程师都无法明确判断某种情况下该用哪个工具，就别指望 AI Agent 能做得更好。正如后文将讨论的，为 Agent 精心筛选一套最小可用的工具集，也能让长交互过程中的上下文维护和裁剪更可靠。"
+    },
+    {
+      "en": "Providing examples, otherwise known as few-shot prompting, is a well known best practice that we continue to strongly advise. However, teams will often stuff a laundry list of edge cases into a prompt in an attempt to articulate every possible rule the LLM should follow for a particular task. We do not recommend this. Instead, we recommend working to curate a set of diverse, canonical examples that effectively portray the expected behavior of the agent. For an LLM, examples are the “pictures” worth a thousand words.",
+      "zh": "提供示例，也就是所谓的少样本提示（few-shot prompting），是一条广为人知的最佳实践，我们至今仍强烈推荐。但很多团队常常把一长串边缘情况塞进提示词里，试图把 LLM 在某个任务中该遵守的每一条规则都写清楚。我们不推荐这么做。相反，我们建议花心思挑选一组多样、典型的示例，让它们切实展现你期望 agent 表现出的行为。对 LLM 来说，示例就是那种\"一图胜千言\"的图。"
+    },
+    {
+      "en": "Our overall guidance across the different components of context (system prompts, tools, examples, message history, etc) is to be thoughtful and keep your context informative, yet tight. Now let's dive into dynamically retrieving context at runtime.",
+      "zh": "对于上下文的各个组成部分（系统提示词、工具、示例、消息历史等），我们的总体建议是：用心设计，让上下文信息充分，同时保持精简。接下来我们深入聊聊如何在运行时动态检索上下文。"
+    },
+    {
+      "en": "## Context retrieval and agentic search",
+      "zh": "## 上下文检索与 agentic search"
+    },
+    {
+      "en": "In Building effective AI agents, we highlighted the differences between LLM-based workflows and agents. Since we wrote that post, we’ve gravitated towards a simple definition for agents: LLMs autonomously using tools in a loop.",
+      "zh": "在《Building effective AI agents》一文中，我们强调了基于 LLM 的工作流（workflow）与 agent 之间的区别。自那篇文章发表以来，我们逐渐倾向于一个简洁的 agent 定义：LLM 在循环中自主使用工具。"
+    },
+    {
+      "en": "Working alongside our customers, we’ve seen the field converging on this simple paradigm. As the underlying models become more capable, the level of autonomy of agents can scale: smarter models allow agents to independently navigate nuanced problem spaces and recover from errors.",
+      "zh": "在与客户的合作中，我们看到整个领域正在向这一简单范式收敛。随着底层模型能力增强，agent 的自主程度也能随之提升：更聪明的模型让 agent 能够独立穿行于微妙复杂的问题空间，并从错误中恢复。"
+    },
+    {
+      "en": "We’re now seeing a shift in how engineers think about designing context for agents. Today, many AI-native applications employ some form of embedding-based pre-inference time retrieval to surface important context for the agent to reason over. As the field transitions to more agentic approaches, we increasingly see teams augmenting these retrieval systems with “just in time” context strategies.",
+      "zh": "我们如今看到，工程师在为 agent 设计上下文时的思路正在转变。今天，许多 AI 原生应用会采用某种基于 embedding 的推理前检索，把重要上下文提前捞出来供 agent 推理。而随着整个领域转向更具 agentic 特性的做法，我们越来越多地看到团队用\"即时\"（just in time）上下文策略来补充这些检索系统。"
+    },
+    {
+      "en": "Rather than pre-processing all relevant data up front, agents built with the “just in time” approach maintain lightweight identifiers (file paths, stored queries, web links, etc.) and use these references to dynamically load data into context at runtime using tools. Anthropic’s agentic coding solution Claude Code uses this approach to perform complex data analysis over large databases. The model can write targeted queries, store results, and leverage Bash commands like head and tail to analyze large volumes of data without ever loading the full data objects into context. This approach mirrors human cognition: we generally don’t memorize entire corpuses of information, but rather introduce external organization and indexing systems like file systems, inboxes, and bookmarks to retrieve relevant information on demand.",
+      "zh": "采用\"即时\"方式构建的 agent 不会预先把所有相关数据处理一遍，而是维护一批轻量级标识符（文件路径、已保存的查询、网页链接等），并在运行时借助工具，通过这些引用把数据动态加载进上下文。Anthropic 的 agentic 编程方案 Claude Code 就用这种方式在大型数据库上做复杂的数据分析。模型可以编写有针对性的查询、存储结果，并利用 head、tail 这类 Bash 命令分析海量数据，而完全不必把完整的数据对象载入上下文。这种做法与人类认知如出一辙：我们通常不会把整套资料背下来，而是引入文件系统、收件箱、书签这类外部组织与索引机制，按需检索相关信息。"
+    },
+    {
+      "en": "Beyond storage efficiency, the metadata of these references provides a mechanism to efficiently refine behavior, whether explicitly provided or intuitive. To an agent operating in a file system, the presence of a file named test_utils.py in a tests folder implies a different purpose than a file with the same name located in src/core_logic/ Folder hierarchies, naming conventions, and timestamps all provide important signals that help both humans and agents understand how and when to utilize information.",
+      "zh": "除了节省存储空间，这些引用的元数据还提供了一种高效调整行为的机制——无论这种信号是显式给出的还是靠直觉领会的。对一个在文件系统中工作的 agent 来说，tests 文件夹里名为 test_utils.py 的文件，与位于 src/core_logic/ 下的同名文件，暗示的用途截然不同。文件夹层级、命名规范和时间戳都是重要信号，能帮助人和 agent 判断该如何、何时使用某项信息。"
+    },
+    {
+      "en": "Letting agents navigate and retrieve data autonomously also enables progressive disclosure—in other words, allows agents to incrementally discover relevant context through exploration. Each interaction yields context that informs the next decision: file sizes suggest complexity; naming conventions hint at purpose; timestamps can be a proxy for relevance. Agents can assemble understanding layer by layer, maintaining only what's necessary in working memory and leveraging note-taking strategies for additional persistence. This self-managed context window keeps the agent focused on relevant subsets rather than drowning in exhaustive but potentially irrelevant information.",
+      "zh": "让 agent 自主导航和检索数据，还能实现渐进式披露（progressive disclosure）——换句话说，允许 agent 通过探索逐步发现相关上下文。每一次交互都会产出指导下一步决策的上下文：文件大小暗示复杂度；命名规范透露用途；时间戳可以作为相关性的替代指标。agent 可以一层层拼出理解，工作记忆里只保留必要内容，并借助记笔记的策略实现额外的持久化。这种自我管理的上下文窗口让 agent 聚焦于相关的信息子集，而不至于淹没在详尽却可能无关的信息里。"
+    },
+    {
+      "en": "Of course, there's a trade-off: runtime exploration is slower than retrieving pre-computed data. Not only that, but opinionated and thoughtful engineering is required to ensure that an LLM has the right tools and heuristics for effectively navigating its information landscape. Without proper guidance, an agent can waste context by misusing tools, chasing dead-ends, or failing to identify key information.",
+      "zh": "当然，这里有取舍：运行时探索比检索预先算好的数据要慢。不仅如此，还需要有主见、有思考的工程设计，才能确保 LLM 拥有合适的工具和启发式规则，有效地在自己的信息版图中导航。缺乏恰当引导，agent 可能会误用工具、钻进死胡同，或者找不到关键信息，白白浪费上下文。"
+    },
+    {
+      "en": "In certain settings, the most effective agents might employ a hybrid strategy, retrieving some data up front for speed, and pursuing further autonomous exploration at its discretion. The decision boundary for the ‘right’ level of autonomy depends on the task. Claude Code is an agent that employs this hybrid model: CLAUDE.md files are naively dropped into context up front, while primitives like glob and grep allow it to navigate its environment and retrieve files just-in-time, effectively bypassing the issues of stale indexing and complex syntax trees.",
+      "zh": "在某些场景下，最有效的 agent 可能采用混合策略：为了速度先检索一部分数据，再自行判断是否继续自主探索。至于\"合适\"的自主程度边界在哪里，取决于具体任务。Claude Code 就是采用这种混合模式的 agent：CLAUDE.md 文件会被直接放进上下文，而 glob、grep 这类原语则让它能在环境中导航、即时检索文件，从而有效绕开索引过期和复杂语法树带来的问题。"
+    },
+    {
+      "en": "The hybrid strategy might be better suited for contexts with less dynamic content, such as legal or finance work. As model capabilities improve, agentic design will trend towards letting intelligent models act intelligently, with progressively less human curation. Given the rapid pace of progress in the field, \"do the simplest thing that works\" will likely remain our best advice for teams building agents on top of Claude.",
+      "zh": "混合策略可能更适合内容变动较少的场景，比如法律或金融工作。随着模型能力提升，agentic 设计会越来越倾向于让聪明的模型聪明地行事，人工筛选整理会越来越少。鉴于这个领域进展飞快，\"做能奏效的最简单的事\"大概仍会是我们给基于 Claude 构建 agent 的团队的最佳建议。"
+    },
+    {
+      "en": "### Context engineering for long-horizon tasks",
+      "zh": "### 长周期任务的上下文工程"
+    },
+    {
+      "en": "Long-horizon tasks require agents to maintain coherence, context, and goal-directed behavior over sequences of actions where the token count exceeds the LLM’s context window. For tasks that span tens of minutes to multiple hours of continuous work, like large codebase migrations or comprehensive research projects, agents require specialized techniques to work around the context window size limitation.",
+      "zh": "长周期任务要求 agent 在一连串动作中保持连贯性、上下文和目标导向的行为，而这些动作的 token 总量超出了 LLM 的上下文窗口。对于需要连续工作几十分钟到数小时的任务，比如大型代码库迁移或全面的研究项目，agent 需要专门的技术来绕过上下文窗口大小的限制。"
+    },
+    {
+      "en": "Waiting for larger context windows might seem like an obvious tactic. But it's likely that for the foreseeable future, context windows of all sizes will be subject to context pollution and information relevance concerns—at least for situations where the strongest agent performance is desired. To enable agents to work effectively across extended time horizons, we've developed a few techniques that address these context pollution constraints directly: compaction, structured note-taking, and multi-agent architectures.",
+      "zh": "等着上下文窗口变大，看起来是个显而易见的办法。但在可预见的未来，无论窗口多大，恐怕都逃不开上下文污染和信息相关性的问题——至少在追求最强 agent 表现的场景下是如此。为了让 agent 能在长时间跨度上有效工作，我们开发了几种直接应对上下文污染约束的技术：压缩（compaction）、结构化笔记和多 agent 架构。"
+    },
+    {
+      "en": "#### Compaction",
+      "zh": "#### 压缩（Compaction）"
+    },
+    {
+      "en": "Compaction is the practice of taking a conversation nearing the context window limit, summarizing its contents, and reinitiating a new context window with the summary. Compaction typically serves as the first lever in context engineering to drive better long-term coherence. At its core, compaction distills the contents of a context window in a high-fidelity manner, enabling the agent to continue with minimal performance degradation.",
+      "zh": "压缩指的是：当一段对话接近上下文窗口上限时，总结其内容，再用这份摘要开启一个新的上下文窗口。在上下文工程中，压缩通常是提升长期连贯性的第一个抓手。它的核心是以高保真的方式提炼上下文窗口中的内容，让 agent 得以继续工作，性能损失极小。"
+    },
+    {
+      "en": "In Claude Code, for example, we implement this by passing the message history to the model to summarize and compress the most critical details. The model preserves architectural decisions, unresolved bugs, and implementation details while discarding redundant tool outputs or messages. The agent can then continue with this compressed context plus the five most recently accessed files. Users get continuity without worrying about context window limitations.",
+      "zh": "以 Claude Code 为例，我们的实现方式是把消息历史交给模型，让它总结并压缩最关键的细节。模型会保留架构决策、未解决的 bug 和实现细节，丢弃冗余的工具输出或消息。之后 agent 就能带着这份压缩后的上下文，外加最近访问过的五个文件继续工作。用户获得了连续性，不必操心上下文窗口的限制。"
+    },
+    {
+      "en": "The art of compaction lies in the selection of what to keep versus what to discard, as overly aggressive compaction can result in the loss of subtle but critical context whose importance only becomes apparent later. For engineers implementing compaction systems, we recommend carefully tuning your prompt on complex agent traces. Start by maximizing recall to ensure your compaction prompt captures every relevant piece of information from the trace, then iterate to improve precision by eliminating superfluous content.",
+      "zh": "压缩的艺术在于取舍：留什么、丢什么。过于激进的压缩可能丢掉那些细微却关键的上下文，而它们的重要性往往要到后来才显现。对于要实现压缩系统的工程师，我们建议在复杂的 agent 执行轨迹上仔细调优你的提示词。先从最大化召回率入手，确保压缩提示词能捕捉轨迹中每一条相关信息，然后再迭代提升精确率，剔除多余内容。"
+    },
+    {
+      "en": "An example of low-hanging superfluous content is clearing tool calls and results – once a tool has been called deep in the message history, why would the agent need to see the raw result again? One of the safest lightest touch forms of compaction is tool result clearing, most recently launched as a feature on the Claude Developer Platform.",
+      "zh": "一个唾手可得的多余内容例子，就是清理工具调用及其结果——既然某个工具早在消息历史深处就被调用过了，agent 为什么还需要再看一遍原始结果？工具结果清理是最安全、最轻量的压缩形式之一，最近已作为功能上线 Claude Developer Platform。"
+    },
+    {
+      "en": "#### Structured note-taking",
+      "zh": "#### 结构化笔记"
+    },
+    {
+      "en": "Structured note-taking, or agentic memory, is a technique where the agent regularly writes notes persisted to memory outside of the context window. These notes get pulled back into the context window at later times.",
+      "zh": "结构化笔记，或者说 agentic memory，是一种让 agent 定期把笔记写到上下文窗口之外的持久化存储中的技术。这些笔记会在之后被重新拉回上下文窗口。"
+    },
+    {
+      "en": "This strategy provides persistent memory with minimal overhead. Like Claude Code creating a to-do list, or your custom agent maintaining a NOTES.md file, this simple pattern allows the agent to track progress across complex tasks, maintaining critical context and dependencies that would otherwise be lost across dozens of tool calls.",
+      "zh": "这种策略以极小的开销提供了持久记忆。就像 Claude Code 创建待办清单，或者你自定义的 agent 维护一个 NOTES.md 文件，这个简单的模式让 agent 能够在复杂任务中追踪进度，保住那些原本会在几十次工具调用之间丢失的关键上下文和依赖关系。"
+    },
+    {
+      "en": "Claude playing Pokémon demonstrates how memory transforms agent capabilities in non-coding domains. The agent maintains precise tallies across thousands of game steps—tracking objectives like \"for the last 1,234 steps I've been training my Pokémon in Route 1, Pikachu has gained 8 levels toward the target of 10.\" Without any prompting about memory structure, it develops maps of explored regions, remembers which key achievements it has unlocked, and maintains strategic notes of combat strategies that help it learn which attacks work best against different opponents.",
+      "zh": "Claude 玩宝可梦的例子展示了记忆如何在非编程领域改变 Agent 的能力。这个 Agent 能在数千个游戏步骤中保持精确的计数——追踪诸如\"过去 1,234 步我一直在 1 号道路训练我的宝可梦，皮卡丘已经升了 8 级，距离 10 级的目标还差一些\"这样的进度。在没有任何关于记忆结构的提示的情况下，它自己绘制出已探索区域的地图，记住哪些关键成就已经解锁，还会记下战斗策略笔记，帮它摸清哪些招式对付不同对手最有效。"
+    },
+    {
+      "en": "After context resets, the agent reads its own notes and continues multi-hour training sequences or dungeon explorations. This coherence across summarization steps enables long-horizon strategies that would be impossible when keeping all the information in the LLM’s context window alone.",
+      "zh": "上下文重置之后，Agent 会读取自己留下的笔记，继续长达数小时的训练流程或迷宫探索。这种跨越多次摘要压缩的连贯性，让长周期策略成为可能——如果只把所有信息塞进 LLM 的上下文窗口，这些策略根本无法实现。"
+    },
+    {
+      "en": "As part of our Sonnet 4.5 launch, we released a memory tool in public beta on the Claude Developer Platform that makes it easier to store and consult information outside the context window through a file-based system. This allows agents to build up knowledge bases over time, maintain project state across sessions, and reference previous work without keeping everything in context.",
+      "zh": "配合 Sonnet 4.5 的发布，我们在 Claude 开发者平台上以公开测试版的形式推出了一个记忆工具（memory tool），通过基于文件的系统，让信息的存储和查阅可以更方便地在上下文窗口之外进行。这样，Agent 就能随时间积累知识库、跨会话保持项目状态、引用此前的工作成果，而不必把所有东西都留在上下文里。"
+    },
+    {
+      "en": "#### Sub-agent architectures",
+      "zh": "#### 子 Agent 架构"
+    },
+    {
+      "en": "Sub-agent architectures provide another way around context limitations. Rather than one agent attempting to maintain state across an entire project, specialized sub-agents can handle focused tasks with clean context windows. The main agent coordinates with a high-level plan while subagents perform deep technical work or use tools to find relevant information. Each subagent might explore extensively, using tens of thousands of tokens or more, but returns only a condensed, distilled summary of its work (often 1,000-2,000 tokens).",
+      "zh": "子 Agent 架构提供了另一种绕开上下文限制的思路。与其让一个 Agent 在整个项目中独自维护状态，不如让专门的子 Agent 在干净的上下文窗口里处理聚焦的任务。主 Agent 依据高层计划做协调，子 Agent 则执行深度技术工作，或使用工具查找相关信息。每个子 Agent 可能会做大量探索，消耗数万甚至更多 token，但最终只返回一份浓缩提炼后的工作摘要（通常 1,000–2,000 token）。"
+    },
+    {
+      "en": "This approach achieves a clear separation of concerns—the detailed search context remains isolated within sub-agents, while the lead agent focuses on synthesizing and analyzing the results. This pattern, discussed in How we built our multi-agent research system, showed a substantial improvement over single-agent systems on complex research tasks.",
+      "zh": "这种做法实现了清晰的关注点分离——详细的搜索上下文被隔离在子 Agent 内部，主 Agent 则专注于综合与分析结果。我们在《我们如何构建多 Agent 研究系统》一文中讨论过这一模式：在复杂研究任务上，它相比单 Agent 系统有显著提升。"
+    },
+    {
+      "en": "The choice between these approaches depends on task characteristics. For example:",
+      "zh": "在这几种方案之间如何选择，取决于任务的特点。例如："
+    },
+    {
+      "en": "- Compaction maintains conversational flow for tasks requiring extensive back-and-forth;",
+      "zh": "- 对于需要大量来回交互的任务，压缩能保持对话的流畅；"
+    },
+    {
+      "en": "- Note-taking excels for iterative development with clear milestones;",
+      "zh": "- 对于有明确里程碑的迭代式开发，记笔记的方式表现出色；"
+    },
+    {
+      "en": "- Multi-agent architectures handle complex research and analysis where parallel exploration pays dividends.",
+      "zh": "- 对于并行探索能带来回报的复杂研究与分析，多 Agent 架构更为合适。"
+    },
+    {
+      "en": "Even as models continue to improve, the challenge of maintaining coherence across extended interactions will remain central to building more effective agents.",
+      "zh": "即便模型不断进步，如何在长时间交互中保持连贯，仍将是构建更高效 Agent 的核心挑战。"
+    },
+    {
+      "en": "## Conclusion",
+      "zh": "## 结语"
+    },
+    {
+      "en": "Context engineering represents a fundamental shift in how we build with LLMs. As models become more capable, the challenge isn't just crafting the perfect prompt—it's thoughtfully curating what information enters the model's limited attention budget at each step. Whether you're implementing compaction for long-horizon tasks, designing token-efficient tools, or enabling agents to explore their environment just-in-time, the guiding principle remains the same: find the smallest set of high-signal tokens that maximize the likelihood of your desired outcome.",
+      "zh": "上下文工程代表了我们使用 LLM 构建应用方式的一次根本转变。随着模型能力增强，挑战不再只是写出完美的提示词，而是在每一步都用心筛选：哪些信息值得进入模型有限的注意力预算。无论你是在为长周期任务实现压缩、设计节省 token 的工具，还是让 Agent 按需即时探索环境，指导原则始终不变：找到那组最小的高信号 token 集合，让你得到理想结果的可能性最大化。"
+    },
+    {
+      "en": "The techniques we've outlined will continue evolving as models improve. We're already seeing that smarter models require less prescriptive engineering, allowing agents to operate with more autonomy. But even as capabilities scale, treating context as a precious, finite resource will remain central to building reliable, effective agents.",
+      "zh": "随着模型的进步，我们介绍的这些技术也会持续演进。我们已经看到，更聪明的模型需要更少事无巨细的工程约束，Agent 因此能以更高的自主性运作。但即便能力不断扩展，把上下文视为宝贵而有限的资源，仍将是构建可靠、高效 Agent 的核心。"
+    },
+    {
+      "en": "Get started with context engineering in the Claude Developer Platform today, and access helpful tips and best practices via our memory and context management cookbook.",
+      "zh": "现在就在 Claude 开发者平台上开始你的上下文工程实践吧，也可以通过我们的记忆与上下文管理 cookbook 获取实用技巧和最佳实践。"
+    },
+    {
+      "en": "## Acknowledgments",
+      "zh": "## 致谢"
+    },
+    {
+      "en": "Written by Anthropic's Applied AI team: Prithvi Rajasekaran, Ethan Dixon, Carly Ryan, and Jeremy Hadfield, with contributions from team members Rafi Ayub, Hannah Moran, Cal Rueb, and Connor Jennings. Special thanks to Molly Vorwerck, Stuart Ritchie, and Maggie Vo for their support.",
+      "zh": "本文由 Anthropic 应用 AI 团队撰写：Prithvi Rajasekaran、Ethan Dixon、Carly Ryan 和 Jeremy Hadfield，团队成员 Rafi Ayub、Hannah Moran、Cal Rueb 和 Connor Jennings 亦有贡献。特别感谢 Molly Vorwerck、Stuart Ritchie 和 Maggie Vo 的支持。"
+    }
+  ]
+}

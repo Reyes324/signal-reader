@@ -1,0 +1,1660 @@
+{
+  "id": "dwarkesh-satya-nadella",
+  "title": "Satya Nadella (Microsoft CEO) — AI Infrastructure, AGI & Future of Software",
+  "author": "Satya Nadella × Dwarkesh Patel",
+  "org": "Microsoft / Dwarkesh Podcast",
+  "category": "AI 前沿访谈",
+  "type": "podcast",
+  "url": "https://www.dwarkesh.com/p/satya-nadella",
+  "wordCount": 12218,
+  "zhCharCount": 24100,
+  "audioFile": "/data/audio/dwarkesh-satya-nadella.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:41:30.503Z",
+  "summaryData": {
+    "title_zh": "纳德拉对话Dwarkesh：别迷信AGI，真正的标尺是全球经济10%增长",
+    "one_liner": "纳德拉不信AGI里程碑，只信AI能否带来10%经济增长；企业市场不会赢家通吃。",
+    "summary": "这是微软CEO萨提亚·纳德拉做客Dwarkesh Podcast的深度访谈，恰逢微软同日在《Nature》发表拓扑量子比特Majorana芯片与游戏世界模型两项突破。纳德拉以34年从业经历为底色，复盘客户端-服务器、Web、云三次浪潮的教训：看对技术趋势还不够，更要看对价值在哪里创造——微软当年拥抱了浏览器，却错失了搜索这一最大商业模式。由此他给出AI时代的判断：超大规模基础设施是确定性赢家，因为智能约等于算力的对数，而Agent会让算力需求指数级膨胀；但企业买家绝不容忍赢家通吃，开源与政府力量会持续制衡闭源模型。他明确反对把AGI当作基准，认为认知劳动不是静态存量，自动化一层就会催生更高一层，真正该盯的是AI能否推动世界经济从2%走向10%增长。对产品与技术从业者的启发在于：不要把赌注押在某个模型或某个终局叙事上，而要押在规模化的运营know-how、分布式推理布局，以及医疗、教育、公共部门这些被严重低估的场景。",
+    "key_points": [
+      "AI价值的第一确定性在超大规模层：若智能是算力的对数，谁能堆算力谁就赢；Agent由一个人调用程序、再调用更多程序，算力消耗将指数级增长，且训练之外还要为test-time compute和RL备足舰队。",
+      "企业市场结构性地不会赢家通吃——买家是企业、IT部门，必然要多供应商；当年投资人说AWS已锁定胜局，纳德拉靠对抗Oracle和IBM的经验判断Azure仍有位置。模型层同理，闭源旁边一定长出开源作为制衡，国家力量也不会袖手旁观。",
+      "“规模化之下没有商品”：云曾被视作机架加服务器的commodity，但Azure横跨60多个区域的运营know-how极难复制；光速就是光速，不可能靠德州一个数据中心服务全世界，推理舰队必须全球分布，存储与常规计算也要贴近加速器。",
+      "他不接受AGI式定义：认知劳动不是静态的，今天的知识工作可被自动化，但会生出新的更高层认知任务——“别把知识工作者和知识工作混为一谈”。真正的基准是世界经济能否实现10%增长；他还设想用量子+AI把化学与材料领域250年的进展压缩进25年。"
+    ],
+    "quotes": [
+      "你不仅要看对技术趋势，还要看对价值将在这个趋势的哪个环节被创造出来。商业模式的迁移，往往比技术趋势的变化更难。",
+      "谁说我这辈子的人生目标是给邮件分诊？让AI Agent去分诊好了。但分诊完之后，请给我一个更高层次的认知任务。"
+    ],
+    "tags": [
+      "微软",
+      "AI基础设施",
+      "AGI"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "Playback speed",
+      "zh": "播放速度"
+    },
+    {
+      "en": "Share post",
+      "zh": "分享本期节目"
+    },
+    {
+      "en": "Share post at current time",
+      "zh": "从当前时间点分享"
+    },
+    {
+      "en": "Share from 0:00",
+      "zh": "从 0:00 开始分享"
+    },
+    {
+      "en": "## Satya Nadella — Microsoft’s AGI plan & quantum breakthrough",
+      "zh": "## Satya Nadella——微软的 AGI 计划与量子突破"
+    },
+    {
+      "en": "AGI is not the real benchmark: 10% economic growth is",
+      "zh": "AGI 不是真正的衡量标准，10% 的经济增长才是"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Feb 19, 2025",
+      "zh": "2025 年 2 月 19 日"
+    },
+    {
+      "en": "Transcript",
+      "zh": "文字实录"
+    },
+    {
+      "en": "Satya Nadella on:",
+      "zh": "Satya Nadella 谈到："
+    },
+    {
+      "en": "Why he doesn’t believe in AGI but does believe in 10% economic growth,",
+      "zh": "为什么他不相信 AGI，却相信 10% 的经济增长；"
+    },
+    {
+      "en": "Microsoft’s new topological qubit breakthrough and gaming world models,",
+      "zh": "微软在拓扑量子比特上的新突破，以及游戏世界模型；"
+    },
+    {
+      "en": "Whether Office commoditizes LLMs or the other way around,",
+      "zh": "究竟是 Office 让 LLM 商品化，还是反过来。"
+    },
+    {
+      "en": "Watch on Youtube; listen on Apple Podcasts or Spotify.",
+      "zh": "可在 YouTube 观看，或在 Apple Podcasts、Spotify 收听。"
+    },
+    {
+      "en": "## Sponsors",
+      "zh": "## 赞助商"
+    },
+    {
+      "en": "Scale partners with major AI labs like Meta, Google Deepmind, and OpenAI. Through Scale’s Data Foundry, labs get access to high-quality data to fuel post-training, including advanced reasoning capabilities. If you’re an AI researcher or engineer, learn about how Scale’s Data Foundry and research lab, SEAL, can help you go beyond the current frontier at scale.com/dwarkesh",
+      "zh": "Scale 与 Meta、Google DeepMind、OpenAI 等主流 AI 实验室合作。通过 Scale 的 Data Foundry，这些实验室能获得高质量数据，用于支撑后训练（post-training），包括高级推理能力。如果你是 AI 研究者或工程师，可以到 scale.com/dwarkesh 了解 Scale 的 Data Foundry 和研究实验室 SEAL 如何帮你突破当前的能力边界。"
+    },
+    {
+      "en": "Linear&#x27;s project management tools have become the default choice for product teams at companies like Ramp, CashApp, OpenAI, and Scale. These teams use Linear so they can stay close to their products and move fast. If you’re curious why so many companies are making the switch, visit linear.app/dwarkesh",
+      "zh": "Linear 的项目管理工具已成为 Ramp、CashApp、OpenAI、Scale 等公司产品团队的默认选择。这些团队用 Linear，是为了贴近自己的产品、快速推进。如果你好奇为什么这么多公司都在转用 Linear，可以访问 linear.app/dwarkesh。"
+    },
+    {
+      "en": "To sponsor a future episode, visit dwarkeshpatel.com/p/advertise.",
+      "zh": "想赞助未来的节目，请访问 dwarkeshpatel.com/p/advertise。"
+    },
+    {
+      "en": "## Timestamps",
+      "zh": "## 时间轴"
+    },
+    {
+      "en": "(0:00:00) - Intro",
+      "zh": "(0:00:00) - 开场"
+    },
+    {
+      "en": "(0:05:04) - AI won&#x27;t be winner-take-all",
+      "zh": "(0:05:04) - AI 不会是赢家通吃"
+    },
+    {
+      "en": "(0:15:18) - World economy growing by 10%",
+      "zh": "(0:15:18) - 世界经济实现 10% 增长"
+    },
+    {
+      "en": "(0:21:39) - Decreasing price of intelligence",
+      "zh": "(0:21:39) - 智能的价格不断下降"
+    },
+    {
+      "en": "(0:30:19) - Quantum breakthrough",
+      "zh": "(0:30:19) - 量子突破"
+    },
+    {
+      "en": "(0:42:51) - How Muse will change gaming",
+      "zh": "(0:42:51) - Muse 将如何改变游戏"
+    },
+    {
+      "en": "(0:49:51) - Legal barriers to AI",
+      "zh": "(0:49:51) - AI 面临的法律障碍"
+    },
+    {
+      "en": "(0:55:46) - Getting AGI safety right",
+      "zh": "(0:55:46) - 把 AGI 安全做对"
+    },
+    {
+      "en": "(1:04:59) - 34 years at Microsoft",
+      "zh": "(1:04:59) - 在微软的 34 年"
+    },
+    {
+      "en": "(1:10:46) - Does Satya Nadella believe in AGI?",
+      "zh": "(1:10:46) - Satya Nadella 相信 AGI 吗？"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 文字实录"
+    },
+    {
+      "en": "### 0:00:00 - Intro",
+      "zh": "### 0:00:00 - 开场"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Satya, thank you so much for coming on the podcast.",
+      "zh": "Satya，非常感谢你来上我的播客。"
+    },
+    {
+      "en": "In a second, we&#x27;re going to get to the two breakthroughs that Microsoft has just made, and congratulations, same day in Nature: the Majorana zero chip, which we have in front of us right here, and also the world human action models. But can we just continue the conversation we were having a second ago? You&#x27;re describing the ways in which the things you were seeing in the 80s and 90s, you&#x27;re seeing them happen again.",
+      "zh": "稍后我们会聊到微软刚刚取得的两项突破——恭喜，同一天登上《自然》：一项是马约拉纳零模（Majorana zero）芯片，就摆在我们面前；另一项是世界人类动作模型。不过我们能不能先接着刚才的话题聊？你说你在 80、90 年代看到的那些事情，如今又在重演。"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "The thing that is exciting for me... Dwarkesh, first of all, it&#x27;s fantastic to be on your podcast. I&#x27;m a big listener, and I love the way that you do these interviews and the broad topics that you explore.",
+      "zh": "让我兴奋的是……Dwarkesh，首先，能上你的播客太好了。我是你的忠实听众，很喜欢你做访谈的方式，以及你涉猎的那些广泛话题。"
+    },
+    {
+      "en": "The thing that is exciting for me… It reminds me a little bit of my, I&#x27;d say, first few years even in the tech industry, starting in the 90s, where there was real debate about whether it&#x27;s going to be RISC or CISC, or, \"Hey, are we really going to be able to build servers using x86?\"",
+      "zh": "让我兴奋的是……这有点让我想起自己刚进入科技行业的那几年，也就是 90 年代初。当时人们真的在争论：到底是 RISC 还是 CISC？或者说，“我们真能用 x86 来搭服务器吗？”"
+    },
+    {
+      "en": "When I joined Microsoft, that was the beginning of what was Windows NT. So, everything from the core silicon platform to the operating system to the app tier- that full stack approach- the entire thing is being litigated.",
+      "zh": "我加入微软的时候，正是 Windows NT 起步的阶段。所以从底层的芯片平台，到操作系统，再到应用层——这种全栈的路径——整件事都还在被反复争论、验证。"
+    },
+    {
+      "en": "You could say cloud did a bunch of that, and obviously distributed computing and cloud did change client-server. The web changed massively. But this does feel a little more like maybe more full-stack than even the past that at least I&#x27;ve been involved in.",
+      "zh": "你可以说云计算已经做了不少这样的事，分布式计算和云显然改变了客户端-服务器架构，Web 也带来了巨大的变化。但这一次的感觉，比我至少亲身经历过的以往任何一次，都更像是全栈层面的重构。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "When you think about which decisions ended up being the long-term winners in the 80s and 90s, and which ones didn&#x27;t, and especially when you think about- you were at Sun Microsystems, they had an interesting experience with the 90s dotcom bubble. People talk about this data center build-out as being a bubble, but at the same time, we have the Internet today as a result of what was built out then.",
+      "zh": "当你回想 80、90 年代哪些决策最终成了长期的赢家、哪些没有，尤其是想到——你当年在 Sun Microsystems，他们在 90 年代的互联网泡沫中有一段很有意思的经历。人们说这一轮数据中心建设是泡沫，但同时，我们今天拥有的互联网，正是当年那波建设的产物。"
+    },
+    {
+      "en": "What are the lessons about what will stand the test of time? What is an inherent secular trend? What is just ephemeral?",
+      "zh": "关于什么能经受时间考验，有哪些经验教训？什么是内在的长期趋势？什么只是昙花一现？"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "If I go back, the four big transformations that I&#x27;ve been part of, the client and the client-server. So that&#x27;s the birth of the graphical user interface and the x86 architecture, basically allowing us to build servers.",
+      "zh": "回过头看，我参与过四次大的变革。第一次是客户端，以及客户端-服务器架构。也就是图形用户界面的诞生，加上 x86 架构基本上让我们能够用它来搭建服务器。"
+    },
+    {
+      "en": "It was very clear to me. I remember going to what is PDC in &#x27;91, in fact I was at Sun at that time. In &#x27;91, I went to Moscone. That&#x27;s when Microsoft first described the Win32 interface and it was pretty clear to me what was going to happen, where the server was also going to be an x86 thing. When you have the scale advantages accruing to something, that&#x27;s the secular bet you have to place. What happened in the client was going to happen on the server side, and then you were able to actually build client-server applications. So, the app model became clear.",
+      "zh": "这一点我当时看得很清楚。我记得 1991 年去参加 PDC（专业开发者大会），那时我其实还在 Sun。1991 年我去了 Moscone 会展中心，微软就是在那次会上第一次介绍 Win32 接口。当时我就很清楚接下来会发生什么：服务器也会变成 x86 的东西。当规模优势开始向某个东西聚集时，这就是你必须押注的长期趋势。客户端上发生的事情，会在服务器端重演，然后你就能真正构建客户端-服务器应用了。于是应用模型也就清晰了。"
+    },
+    {
+      "en": "Then the web was the big thing for us, which we had to deal with in starting, in fact as soon as I joined Microsoft, the Netscape browser or the Mosaic browser came out what, I think, December or November of &#x27;93, right? I think is when Andreessen and crew had that.",
+      "zh": "接下来对我们来说的大事是 Web，这是我们一开始就必须应对的。事实上，我刚加入微软，Netscape 浏览器、或者说 Mosaic 浏览器就发布了，是 1993 年 12 月还是 11 月来着？我记得就是 Andreessen 那帮人搞出来的那个时候。"
+    },
+    {
+      "en": "So that was a big game-changer, in an interesting way, just as we were getting going on what was the client-server wave, and it was clear that we were going to win it as well. We had the browser moment, and so we had to adjust. And we did a pretty good job of adjusting to it because the browser was a new app model.",
+      "zh": "所以那是个巨大的变局，而且时机很微妙：我们才刚刚在客户端-服务器这波浪潮上起步，并且眼看着也要赢下这一局，结果浏览器时刻来了，我们必须调整。我们调整得还算不错，因为浏览器是一种新的应用模型。"
+    },
+    {
+      "en": "We were able to embrace it with everything we did, whether it was HTML in Word or building a new thing called the browser ourselves and competing for it, and then building a web server on our server stack and go after it. Except, of course, we missed what turned out to be the biggest business model on the web, because we all assumed the web is all about being distributed, who would have thought that search would be the biggest winner in organizing the web? And so that&#x27;s where we obviously didn&#x27;t see it, and Google saw it and executed super well.",
+      "zh": "我们把它全面拥抱进了自己做的所有事情里：在 Word 里支持 HTML，自己做一个叫“浏览器”的新东西去竞争，然后在我们的服务器技术栈上做 Web 服务器去抢占市场。只不过，我们当然错过了后来被证明是 Web 上最大的商业模式——因为我们都以为 Web 的核心在于分布式，谁能想到搜索会是整理 Web 信息的最大赢家呢？所以这一块我们显然没看到，而 Google 看到了，并且执行得非常出色。"
+    },
+    {
+      "en": "So that&#x27;s one lesson learned for me: you have to not only get the tech trend right, you also have to get where the value is going to be created with that trend. These business model shifts are probably tougher than even the tech trend changes.",
+      "zh": "这对我来说是一个教训：你不仅要把技术趋势判断对，还得判断对价值会在这个趋势的哪个环节被创造出来。商业模式的转变，可能比技术趋势的变化更难把握。"
+    },
+    {
+      "en": "### 0:05:04 - AI won&#x27;t be winner-take-all",
+      "zh": "### 0:05:04 - AI 不会是赢家通吃"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Where is the value going to be created in AI?",
+      "zh": "在 AI 里，价值会在哪里被创造出来？"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "That&#x27;s a great one. So I think there are two places where I can say with some confidence. One is the hyperscalers that do well, because the fundamental thing is if you sort of go back to even how Sam and others describe it, if intelligence is log of compute, whoever can do lots of compute is a big winner.",
+      "zh": "这是个好问题。我觉得有两个地方我可以比较有把握地说。一个是做得好的超大规模云厂商（hyperscaler）。因为根本的逻辑在于，回到 Sam 和其他人的说法：如果智能是算力的对数函数，那么谁能提供大量算力，谁就是大赢家。"
+    },
+    {
+      "en": "The other interesting thing is, if you look at underneath even any AI workload, like take ChatGPT, it&#x27;s not like everybody&#x27;s excited about what&#x27;s happening on the GPU side, it&#x27;s great. In fact, I think of my fleet even as a ratio of the AI accelerator to storage, to compute. And at scale, you&#x27;ve got to grow it.",
+      "zh": "另一件有意思的事是，你看任何一个 AI 工作负载的底层，比如 ChatGPT，大家兴奋的可不只是 GPU 那边发生的事——那当然很棒。事实上，我在看自己的机群时，会看 AI 加速器、存储、通用算力之间的配比。而在规模化之后，你还得让它继续增长。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "And so, that infrastructure need for the world is just going to be exponentially growing.",
+      "zh": "所以，全世界对这类基础设施的需求只会指数级增长。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Right.",
+      "zh": "没错。"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "So in fact it&#x27;s manna from heaven to have these AI workloads because guess what? They&#x27;re more hungry for more compute, not just for training, but we now know, for test time. When you think of an AI agent, it turns out the AI agent is going to exponentially increase compute usage because you&#x27;re not even bound by just one human invoking a program. It&#x27;s one human invoking programs that invoke lots more programs. That&#x27;s going to create massive, massive demand and scale for compute infrastructure. So our hyperscale business, Azure business, and other hyperscalers, I think that’s a big thing.",
+      "zh": "所以说，有这些 AI 工作负载简直是天上掉下来的馅饼。为什么？因为它们对算力的胃口更大，不只是训练，我们现在知道，测试时（test time）也一样。想想 AI agent，你会发现 agent 会让算力消耗指数级上升，因为你不再受限于“一个人调用一个程序”——而是一个人调用的程序，又去调用更多的程序。这会为算力基础设施创造出极其庞大的需求和规模。所以我们的超大规模业务、Azure 业务，以及其他超大规模厂商，我认为这是一件大事。"
+    },
+    {
+      "en": "Then after that, it becomes a little fuzzy. You could say, hey, there is a winner-take-all model- I just don&#x27;t see it. This, by the way, is the other thing I’ve learned: being very good at understanding what are winner-take-all markets and what are not winner-take-all markets is, in some sense, everything. I remember even in the early days when I was getting into Azure, Amazon had a very significant lead and people would come to me, and investors would come to me, and say, \"Oh, it&#x27;s game over. You&#x27;ll never make it. Amazon, it&#x27;s winner-take-all.\"",
+      "zh": "再往后就有点模糊了。有人会说，嘿，这是个赢家通吃的格局——我并不这么看。顺便说，这也是我学到的另一件事：能准确分辨哪些市场是赢家通吃、哪些不是，某种意义上就是一切。我记得早年刚开始做 Azure 的时候，亚马逊领先幅度非常大，很多人、包括投资人跑来跟我说：“结束了，你们不可能做成。亚马逊那是赢家通吃。”"
+    },
+    {
+      "en": "Having competed against Oracle and IBM in client-server, I knew that the buyers will not tolerate winner-take-all. Structurally, hyperscale will never be a winner-take-all because buyers are smart.",
+      "zh": "但我在客户端-服务器时代跟 Oracle 和 IBM 交过手，我知道买家不会容忍赢家通吃。从结构上讲，超大规模云永远不会是赢家通吃，因为买家很聪明。"
+    },
+    {
+      "en": "Consumer markets sometimes can be winner-take-all, but anything where the buyer is a corporation, an enterprise, an IT department, they will want multiple suppliers. And so you got to be one of the multiple suppliers.",
+      "zh": "消费市场有时确实会赢家通吃，但只要买家是公司、是企业、是 IT 部门，他们就一定会想要多家供应商。所以你要做的，是成为这几家供应商之一。"
+    },
+    {
+      "en": "That, I think, is what will happen even on the model side. There will be open-source. There will be a governor. Just like on Windows, one of the big lessons learned for me was, if you have a closed-source operating system, there will be a complement to it, which will be open source.",
+      "zh": "我认为，即便在模型这一层，情况也会是这样。会有开源，会有一个制约者。就像 Windows 一样，我学到的一个重要教训是：如果你有一个闭源操作系统，就一定会出现一个与之互补的开源系统。"
+    },
+    {
+      "en": "And so to some degree that&#x27;s a real check on what happens. I think in models there is one dimension of, maybe there will be a few closed source, but there will definitely be an open source alternative, and the open-source alternative will actually make sure that the closed-source, winner-take-all is mitigated.",
+      "zh": "所以在某种程度上，这是一个实实在在的制衡。我觉得在模型上有一个维度是这样的：也许会有几家闭源的，但一定会有开源替代方案，而开源替代方案会切实地削弱闭源赢家通吃的局面。"
+    },
+    {
+      "en": "That&#x27;s my feeling on the model side. And by the way, let&#x27;s not discount if this thing is really as powerful as people make it out to be, the state is not going to sit around and wait for private companies to go around and… all over the world. So, I don&#x27;t see it as a winner-take-all.",
+      "zh": "这是我对模型这一层的看法。顺便说一句，如果这东西真像人们说的那么强大，我们也不该低估一点：国家不会袖手旁观，等着私营公司在全球各地……四处扩张。所以我不认为这会是赢家通吃。"
+    },
+    {
+      "en": "Then above that, I think it&#x27;s going to be the same old stuff, which is in consumer, in some categories, there may be some winner-take-all network effect. After all, ChatGPT is a great example.",
+      "zh": "再往上，我觉得还是那些老规律：在消费端，某些品类里可能会出现赢家通吃的网络效应。ChatGPT 就是个很好的例子。"
+    },
+    {
+      "en": "It&#x27;s an at-scale consumer property that has already got real escape velocity. I go to the App Store, and I see it&#x27;s always there in the top five, and I say “wow, that&#x27;s pretty unbelievable”.",
+      "zh": "它是一个已经形成规模、真正达到逃逸速度的消费级产品。我打开 App Store，总能看到它稳居前五，我会想\"哇，这真是不可思议\"。"
+    },
+    {
+      "en": "So they were able to use that early advantage and parlay that into an app advantage. In consumer, that could happen. In the enterprise again, I think there will be, by category, different winners. That&#x27;s sort of at least how I analyze it.",
+      "zh": "所以他们能把早期优势转化为应用层面的优势。在消费端，这种情况可能发生。而在企业端，我还是认为不同品类会有不同的赢家。至少我是这么分析的。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "I have so many follow-up questions. We have to get to quantum in just a second, but on the idea that maybe the models get commoditized: maybe somebody could have made a similar argument a couple of decades ago about the cloud – that fundamentally, it&#x27;s just a chip and a box.",
+      "zh": "我有太多追问了。量子计算我们马上就得聊，但先说说模型可能被商品化这个观点：几十年前，也许有人对云计算做过类似的论断——说到底，不就是一块芯片加一个机箱嘛。"
+    },
+    {
+      "en": "But in the end, of course, you and many others figured out how to get amazing profit margins in the cloud. You figured out ways to get economies of scale and add other value. Fundamentally, even forgetting the jargon, if you&#x27;ve got AGI and it&#x27;s helping you make better AIs – right now, it&#x27;s synthetic data and RL; maybe in the future, it&#x27;s an automated AI researcher – that seems like a good way to entrench your advantage there. I&#x27;m curious what you make of that, just the idea that it really matters to be ahead there.",
+      "zh": "但最后，你和其他很多人显然都想办法在云上做出了惊人的利润率。你们找到了实现规模经济、叠加其他价值的办法。根本上说，抛开那些术语不谈，如果你有了 AGI，而它在帮你造出更好的 AI——现在是合成数据和强化学习（RL），未来也许是自动化的 AI 研究员——这看起来是巩固优势的好路子。我很好奇你怎么看，就是\"在这件事上领先真的很重要\"这个想法。"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "At scale, nothing is commodity. To your point about cloud, everybody would say, \"Oh, cloud&#x27;s a commodity.\" Except, when you scale... That&#x27;s why the know-how of running a hyperscaler... You could say, \"Oh, what the heck? I can just rack and stack servers.\"",
+      "zh": "到了规模层面，没有什么是大宗商品。就拿你说的云来讲，所有人都会说：\"哦，云是大宗商品。\"可一旦你把规模做起来……这就是为什么运营超大规模云的 know-how 那么关键……你可能会说：\"这有什么？我不就是把服务器上架堆起来嘛。\""
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Right.",
+      "zh": "对。"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "In fact, in the early days of hyperscale, most people thought “there are all these hosters, and those are not great businesses. Will there be anything? Is there a business even in hyperscale?” And it turns out there is a real business, just because of the know-how of running, in the case of Azure, the world&#x27;s computing of 60-plus regions with all the compute. It&#x27;s just a tough thing to duplicate.",
+      "zh": "事实上，在超大规模云的早期，大多数人都觉得：\"市面上有那么多主机托管商，那都不是什么好生意。这里能有什么名堂？超大规模到底有没有生意可做？\"结果证明，这确实是一门实打实的生意，靠的就是运营的 know-how——以 Azure 为例，要在全球 60 多个区域调度所有算力。这件事很难复制。"
+    },
+    {
+      "en": "So I was more making the point, is it one winner? Is it a winner-take-all or not? Because that you&#x27;ve got to get right. I like to enter categories which are big TAMs, where you don&#x27;t have to have the risk of it all being winner-take-all. The best news to be in is a big market that can accommodate a couple of winners, and you&#x27;re one of them.",
+      "zh": "所以我更想说的是：会不会只有一个赢家？是不是赢家通吃？这一点你必须判断对。我喜欢进入 TAM（潜在市场总量）很大的品类，这样就不必承担赢家通吃的风险。最好的处境是：身处一个能容纳几个赢家的大市场，而你是其中之一。"
+    },
+    {
+      "en": "That&#x27;s what I meant by the hyperscale layer. In the model layer, one is models need ultimately to run on some hyperscale compute. So that nexus, I feel, is going to be there forever. It&#x27;s not just the model; the model needs state, that means it needs storage, and it needs regular compute for running these agents and the agent environments.",
+      "zh": "这就是我说的超大规模这一层的意思。在模型这一层，第一，模型最终都得跑在某种超大规模算力上。所以我觉得，这个结合点会永远存在。不只是模型本身；模型需要状态，也就意味着需要存储，还需要常规算力来运行这些 Agent 以及 Agent 的运行环境。"
+    },
+    {
+      "en": "And so that&#x27;s how I think about why the limit of one person running away with one model and building it all may not happen.",
+      "zh": "所以我就是这么想的：某一个人靠一个模型一骑绝尘、把所有东西都包揽下来，这种局面未必会出现。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "On the hyperscaler side, and by the way, it&#x27;s also interesting the advantage you as a hyperscaler would have in the sense that, especially with inference time scaling and if that&#x27;s involved in training future models, you can amortize your data centers and GPUs, not only for the training, but then use them again for inference.",
+      "zh": "说到超大规模这一侧，顺便一提，你们作为超大规模厂商所拥有的优势也很有意思：尤其是有了推理时扩展（inference time scaling），如果它还参与到未来模型的训练中，你就可以把数据中心和 GPU 的成本摊薄——不只用于训练，之后还能再拿来做推理。"
+    },
+    {
+      "en": "I&#x27;m curious what kind of hyperscaler you consider Microsoft and Azure to be. Is it on the pre-training side? Is it on providing the O3-type inference? Or are you just, we’re going to host and deploy any single model that&#x27;s out there in the market, and we are sort of agnostic about that?",
+      "zh": "我很好奇，你认为微软和 Azure 属于哪一类超大规模厂商？是偏预训练那一侧？还是提供 O3 那类推理服务？或者说，你们就是\"市面上任何一个模型我们都托管、都部署\"，对具体是哪个模型保持中立？"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "It’s a good point. The way we want to build out the fleet is [to], in some sense ride Moore&#x27;s law. I think this will be like what we&#x27;ve done with everything else in the past: every year keep refreshing the fleet, you depreciate it over whatever the lifetime value of these things are, and then get very very good at the placement of the fleet such that you can run different jobs at it with high utilization. Sometimes there are very big training jobs that need to have highly concentrated peak flops that are provisioned to it that also need to cohere. That&#x27;s great. We should have enough data center footprint to be able to give that.",
+      "zh": "问得好。我们建设机群的方式，某种意义上是要顺着摩尔定律走。我觉得这会和我们过去做其他事情一样：每年不断刷新机群，按这些设备的使用寿命去折旧，然后把机群的调度摆放做到极其精细，让不同的任务都能在上面跑，保持高利用率。有时候会有非常大的训练任务，需要为它配置高度集中的峰值浮点算力，而且这些算力还得紧密互联。这没问题。我们应该有足够的数据中心布局来提供这些。"
+    },
+    {
+      "en": "But at the end of the day, these are all becoming so big, even in terms of if you take pre-training scale, if it needs to keep going, even pre-training scale at some point has to cross data center boundaries. It&#x27;s all more or less there.",
+      "zh": "但说到底，这些任务的规模都在变得极其庞大。就拿预训练的规模来说，如果要继续往上走，到某个点上，预训练也必须跨越数据中心的边界。现在差不多已经到了这一步。"
+    },
+    {
+      "en": "So, great, once you start crossing pre-training data center boundaries, is it that different than anything else? The way I think about it is hey, distributed computing will remain distributed, so go build out your fleet such that it&#x27;s ready for large training jobs, it&#x27;s ready for test-time compute, it’s ready- in fact, if this RL thing that might happens, you build one large model, and then after that, there’s tons of RL going on. To me, it&#x27;s kind of like more training flops, because you want to create these highly specialized, distilled models for different tasks.",
+      "zh": "那么好，一旦预训练开始跨数据中心，它跟别的事情又有多大区别呢？我的想法是：分布式计算终究还是分布式计算，所以你去建机群时，就要让它既能承接大型训练任务，也能承接测试时计算（test-time compute），还要能承接——事实上，如果 RL 这条路真的走通了，你先训出一个大模型，之后会有海量的 RL 在跑。在我看来，这更像是更多的训练算力需求，因为你要为不同任务蒸馏出高度专门化的模型。"
+    },
+    {
+      "en": "So you want that fleet, and then the serving needs. At the end of the day, speed of light is speed of light, so you can&#x27;t have one data center in Texas and say, \"I&#x27;m going to serve the world from there.\"",
+      "zh": "所以你需要这样的机群，再加上服务侧的需求。归根结底，光速就是光速，你不可能只在得克萨斯州建一个数据中心，然后说\"我要从这里服务全世界\"。"
+    },
+    {
+      "en": "You&#x27;ve got to serve the world based on having an inference fleet everywhere in the world. That&#x27;s how I think of our build-out of a true hyperscale fleet.",
+      "zh": "你必须在全球各地都部署推理机群，才能服务全世界。这就是我对我们建设一支真正的超大规模机群的理解。"
+    },
+    {
+      "en": "Oh, and by the way, I want my storage and compute also close to all of these things, because it&#x27;s not just AI accelerators that are stateless. My training data itself needs storage, and then I want to be able to multiplex multiple training jobs, I want to be able to then have memory, I want to be able to have these environments in which these agents can go execute programs. That&#x27;s kind of how I think about it.",
+      "zh": "哦，顺便说一句，我还希望存储和常规算力也都离这些东西很近，因为不只是无状态的 AI 加速器那么简单。我的训练数据本身就需要存储；我还希望能复用同一批资源跑多个训练任务，希望有内存，希望有能让这些 Agent 去执行程序的环境。大致我就是这么想的。"
+    },
+    {
+      "en": "### 0:15:18 - World economy growing by 10%",
+      "zh": "### 0:15:18 - 世界经济实现 10% 增长"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "You recently reported that your yearly revenue from AI is $13 billion. But if you look at your year-on-year growth on that, in like four years, it&#x27;ll be 10x that. You&#x27;ll have $130 billion in revenue from AI, if the trend continues. If it does, what do you anticipate doing with all that intelligence, this industrial scale use?",
+      "zh": "你最近披露，AI 业务的年收入是 130 亿美元。但如果看它的同比增长，照这个势头，大约四年后就会是现在的 10 倍。如果趋势延续，你的 AI 收入将达到 1300 亿美元。真是这样的话，你打算怎么消化这么多智能？这种工业级的使用会是什么样子？"
+    },
+    {
+      "en": "Is it going to be through Office? Is it going to be you deploying it for others to host? You&#x27;ve got to have the AGIs to have $130 billion in revenue? What does it look like?",
+      "zh": "是通过 Office 吗？还是你们把它部署出去、让别人来托管？要做到 1300 亿美元的收入，是不是得先有 AGI？那会是什么样？"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "The way I come at it, Dwarkesh, it&#x27;s a great question because at some level, if you&#x27;re going to have this explosion, abundance, whatever, commodity of intelligence available, the first thing we have to observe is GDP growth.",
+      "zh": "Dwarkesh，我是这么看的——这是个很好的问题，因为在某种意义上，如果真会出现智能的爆发、丰裕，或者随便怎么说，智能变成随手可得的大宗商品，那我们首先要观察的指标就是 GDP 增长。"
+    },
+    {
+      "en": "Before I get to what Microsoft&#x27;s revenue will look like, there&#x27;s only one governor in all of this. This is where we get a little bit ahead of ourselves with all this AGI hype. Remember the developed world, which is what? 2% growth and if you adjust for inflation it’s zero?",
+      "zh": "在谈微软的收入会变成什么样之前，我想说，这一切当中只有一个真正的制约因素。这也是我们在 AGI 的各种炒作里有点冲过头的地方。想想发达国家的增长是多少？2%，扣掉通胀就是零，对吧？"
+    },
+    {
+      "en": "So in 2025, as we sit here, I&#x27;m not an economist, at least I look at it and say we have a real growth challenge. So, the first thing that we all have to do is, when we say this is like the Industrial Revolution, let&#x27;s have that Industrial Revolution type of growth.",
+      "zh": "所以在 2025 年的当下，我们坐在这儿——我不是经济学家，但至少在我看来，我们面临的是实实在在的增长难题。所以我们要做的第一件事是：既然我们说这像是工业革命，那就拿出工业革命级别的增长来。"
+    },
+    {
+      "en": "That means to me, 10%, 7%, developed world, inflation-adjusted, growing at 5%. That&#x27;s the real marker. It can&#x27;t just be supply-side.",
+      "zh": "对我来说，这意味着 10%、7%，发达国家扣除通胀后能有 5% 的增长。这才是真正的标尺。不能只有供给侧的热闹。"
+    },
+    {
+      "en": "In fact that’s the thing, a lot of people are writing about it, and I&#x27;m glad they are, which is the big winners here are not going to be tech companies. The winners are going to be the broader industry that uses this commodity that, by the way, is abundant. Suddenly productivity goes up and the economy is growing at a faster rate. When that happens, we&#x27;ll be fine as an industry.",
+      "zh": "其实这正是关键所在。很多人在写这个话题，我很高兴他们在写：这场变革最大的赢家不会是科技公司，而是那些使用这种商品的各行各业——顺便说一句，这种商品是充裕的。生产率突然上去了，经济增速也更快了。真到那一天，我们这个行业就没问题了。"
+    },
+    {
+      "en": "But that&#x27;s to me the moment. Us self-claiming some AGI milestone, that&#x27;s just nonsensical benchmark hacking to me. The real benchmark is: the world growing at 10%.",
+      "zh": "但对我来说，那才是真正的时刻。我们自己宣称达到了某个 AGI 里程碑，在我看来不过是毫无意义的刷榜行为。真正的基准是：世界经济以 10% 的速度增长。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Okay, so if the world grew at 10%, the world economy is $100 trillion or something, if the world grew at 10%, that&#x27;s like an extra $10 trillion in value produced every single year. If that is the case, you as a hyperscaler... It seems like $80 billion is a lot of money. Shouldn&#x27;t you be doing like $800 billion?",
+      "zh": "好，那假设世界真的以 10% 的速度增长。现在全球经济总量大概是 100 万亿美元，如果增长 10%，那就相当于每年多创造出 10 万亿美元的价值。要真是这样，你作为一家超大规模云厂商……800 亿美元听起来是很多钱，可你是不是应该投个 8000 亿才对？"
+    },
+    {
+      "en": "If you really think in a couple of years, we could be really growing the world economy at this rate, and the key bottleneck would be: do you have the compute necessary to deploy these AIs to do all this work?",
+      "zh": "如果你真的相信，再过几年世界经济就能以这个速度增长，而关键瓶颈在于：你有没有足够的算力去部署这些 AI，让它们干完所有这些活儿？"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "That is correct. But by the way, the classic supply side is, \"Hey, let me build it and they’ll come.\" That&#x27;s an argument, and after all we&#x27;ve done that, we&#x27;ve taken enough risk to go do it.",
+      "zh": "没错。不过话说回来，典型的供给侧逻辑就是：\"我先建起来，他们自然会来。\"这也是一种说法，而且我们毕竟已经这么干了，已经承担了足够多的风险去做这件事。"
+    },
+    {
+      "en": "But at some point, the supply and demand have to map. That&#x27;s why I&#x27;m tracking both sides of it. You can go off the rails completely when you are hyping yourself with the supply-side, versus really understanding how to translate that into real value to customers.",
+      "zh": "但到了某个节点，供给和需求必须对得上。这就是为什么我两边都在盯。如果你只顾着用供给侧的故事给自己打气，而不是真正搞清楚怎么把它转化成客户的实际价值，那你完全可能跑偏。"
+    },
+    {
+      "en": "That&#x27;s why I look at my inference revenue. That&#x27;s one of the reasons why even the disclosure on the inference revenue... It&#x27;s interesting that not many people are talking about their real revenue, but to me, that is important as a governor for how you think about it.",
+      "zh": "所以我会看自己的推理业务收入。这也是我连推理收入都要单独披露的原因之一……有意思的是，没多少人在谈自己真实的收入，但对我来说，这是思考这件事时的一个重要调节阀。"
+    },
+    {
+      "en": "You&#x27;re not going to say they have to symmetrically meet at any given point in time, but you need to have existence proof that you are able to parlay yesterday&#x27;s, let’s call it capital, into today&#x27;s demand, so that then you can again invest, maybe exponentially even, knowing that you&#x27;re not going to be completely rate mismatched.",
+      "zh": "你当然不会说供需在任何一个时间点上都必须对称地匹配，但你需要有存在性证明：你能把昨天的投入——姑且称之为资本——转化成今天的需求。有了这个证明，你才能继续投资，甚至是指数级地加码，因为你知道自己的节奏不会完全错配。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "I wonder if there&#x27;s a contradiction in these two different viewpoints, because one of the things you&#x27;ve done wonderfully is make these early bets. You invested in OpenAI in 2019, even before there was Copilot and any applications.",
+      "zh": "我在想这两种视角之间是不是有矛盾。因为你做得非常出色的一点，恰恰是敢于提前下注。你在 2019 年就投资了 OpenAI，那时候连 Copilot 和任何应用都还没有。"
+    },
+    {
+      "en": "If you look at the Industrial Revolution, these 6%, 10% build-outs of railways and whatever things, many of those were not like, \"We&#x27;ve got revenue from the tickets, and now we&#x27;re going to...\"",
+      "zh": "你看工业革命时期，那些 6%、10% 规模的铁路之类的大建设，很多都不是\"我们先靠卖票有了收入，然后再去……\"这种路子。"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "There was a lot of money lost.",
+      "zh": "那时候亏掉的钱可不少。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "That&#x27;s true. So, if you really think there&#x27;s some potential here to 10x or 5x the growth rate of the world, and then you&#x27;re like, \"Well, what is the revenue from GPT-4?\"",
+      "zh": "确实。所以，如果你真觉得这里有机会把世界经济增速提高 10 倍或 5 倍，然后你却在那儿问：\"那 GPT-4 的收入是多少？\""
+    },
+    {
+      "en": "If you really think that&#x27;s the possibility from the next level up, shouldn&#x27;t you just, \"Let&#x27;s go crazy, let&#x27;s do the hundreds of billions of dollars of compute?\" I mean, there&#x27;s some chance, right?",
+      "zh": "如果你真认为下一个量级会带来这种可能性，难道不该干脆放开手脚，砸几千亿美元买算力吗？我是说，这总有一定的概率能成，对吧？"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "Here’s the interesting thing, right? That&#x27;s why even that balanced approach to the fleet, at least, is very important to me. It&#x27;s not about building compute. It&#x27;s about building compute that can actually help me not only train the next big model but also serve the next big model. Until you do those two things, you&#x27;re not going to be able to really be in a position to take advantage of even your investment.",
+      "zh": "有意思的地方就在这儿。这也是为什么至少在机群（fleet）的建设上，那种平衡的思路对我非常重要。重点不是建算力，而是建那种既能帮我训练下一个大模型、又能帮我服务下一个大模型的算力。这两件事做不到，你就没法真正把自己的投资利用起来。"
+    },
+    {
+      "en": "So, that&#x27;s kind of where it&#x27;s not a race to just building a model, it&#x27;s a race to creating a commodity that is getting used in the world to drive… You have to have a complete thought, not just one thing that you’re thinking about.",
+      "zh": "所以这不是一场单纯造模型的竞赛，而是一场创造商品的竞赛——这种商品得在现实世界里被用起来，去驱动……你得有一个完整的思路，不能只盯着其中一件事。"
+    },
+    {
+      "en": "And by the way, one of the things is that there will be overbuild. To your point about what happened in the dotcom era, the memo has gone out that, hey, you know, you need more energy, and you need more compute. Thank God for it. So, everybody&#x27;s going to race.",
+      "zh": "另外还有一点：一定会出现过度建设。就像你说的互联网泡沫时期的情况，现在信号已经发出去了——你需要更多能源，需要更多算力。谢天谢地。于是所有人都会往前冲。"
+    },
+    {
+      "en": "In fact, it&#x27;s not just companies deploying, countries are going to deploy capital, and there will be clearly... I&#x27;m so excited to be a leaser, because, by the way; I build a lot, I lease a lot. I am thrilled that I&#x27;m going to be leasing a lot of capacity in &#x27;27, &#x27;28 because I look at the builds, and I&#x27;m saying, \"This is fantastic.\" The only thing that&#x27;s going to happen with all the compute builds is the prices are going to come down.",
+      "zh": "事实上，不只是企业在投，各国也会投入资本，而且显然会……我特别高兴自己能当一个承租方，因为顺便说一句，我自建很多，也租很多。我很期待在 2027、2028 年租进大量容量，因为我看着这些在建项目，心里想的是：\"太棒了。\"这么多算力建起来，唯一会发生的事情就是价格往下走。"
+    },
+    {
+      "en": "### 0:21:39 - Decreasing price of intelligence",
+      "zh": "### 0:21:39 - 智能的价格不断下降"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Speaking of prices coming down, you recently tweeted after the DeepSeek model came out about Jevons’ Paradox. I&#x27;m curious if you can flesh that out. Jevons’ Paradox occurs when the demand for something is highly elastic. Is intelligence that bottlenecked on prices going down?",
+      "zh": "说到价格下降，DeepSeek 的模型出来之后，你最近发推提到了杰文斯悖论（Jevons' Paradox）。我很好奇你能不能展开讲讲。杰文斯悖论发生在需求高度弹性的时候。智能的需求真的被价格卡住了吗？降价就能释放出来？"
+    },
+    {
+      "en": "Because when I think about, at least my use cases as a consumer, intelligence is already so cheap. It&#x27;s like two cents per million tokens. Do I really need it to go down to 0.02 cents? I&#x27;m just really bottlenecked on it becoming smarter. If you need to charge me 100x, do a 100x bigger training run. I&#x27;m happy for companies to take that.",
+      "zh": "因为至少从我作为消费者的使用场景来看，智能已经便宜得不得了了。差不多每百万 token 两美分。我真需要它降到 0.02 美分吗？我真正的瓶颈是它能不能变得更聪明。如果你要收我 100 倍的价钱，那就去做一次规模大 100 倍的训练。我很乐意让公司赚这笔钱。"
+    },
+    {
+      "en": "But maybe you&#x27;re seeing something different on the enterprise side or something. What is the key use case of intelligence that really requires it to get to 0.002 cents per million tokens?",
+      "zh": "但也许你在企业侧看到的是另一番景象。到底什么样的智能应用场景，真的需要价格降到每百万 token 0.002 美分？"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "I think the real thing is the utility of the tokens. Both need to happen: One is intelligence needs to get better and cheaper. And anytime there&#x27;s a breakthrough, like even what DeepSeek did, with the efficient frontier of performance per token changes, the curve gets bent, and the frontier moves. That just brings more demand. That&#x27;s what happened with cloud.",
+      "zh": "我觉得关键在于 token 的效用。两件事都得发生：一是智能要变得更好、更便宜。而每当出现突破——比如 DeepSeek 做的那样，把每 token 性能的效率前沿改变了——曲线就被掰弯，前沿就往外推。这只会带来更多需求。云计算当年就是这样。"
+    },
+    {
+      "en": "Here’s an interesting thing: We used to think “oh my God, we&#x27;ve sold all the servers in the client-server era”. Except once we started putting servers in the cloud, suddenly people started consuming more because they could buy it cheaper, and it was elastic, and they could buy it as a meter versus a license, and it completely expanded.",
+      "zh": "有个很有意思的事：我们过去总觉得\"天哪，客户端—服务器时代的服务器都已经卖光了\"。结果一旦我们把服务器搬上云，人们突然开始消费更多，因为可以买得更便宜，可以弹性伸缩，可以按用量计费而不是买许可证——市场就这么彻底扩大了。"
+    },
+    {
+      "en": "I remember going, let’s say, to a country like India and talking about “here is SQL Server”. We sold a little, but man, the cloud in India is so much bigger than anything that we were able to do in the server era. I think that&#x27;s going to be true.",
+      "zh": "我记得去印度这样的国家推销\"这是 SQL Server\"。我们卖出了一些，但天哪，云在印度的体量，远远超过我们在服务器时代所能做到的一切。我认为这次也会是这样。"
+    },
+    {
+      "en": "If you think about, if you want to really have, in the Global South, in a developing country, if you had these tokens that were available for healthcare that were really cheap, that would be the biggest change ever.",
+      "zh": "你想想，在全球南方、在发展中国家，如果有真正便宜的、能用于医疗的 token，那将是有史以来最大的改变。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "I think it&#x27;s quite reasonable for somebody to hear people like me in San Francisco and think “they&#x27;re kind of silly; they don&#x27;t know what it&#x27;s actually like to deploy things in the real world”.",
+      "zh": "我觉得，有人听到像我这样待在旧金山的人说话，会觉得\"这帮人有点傻，根本不知道在真实世界里落地是怎么回事\"——这种反应挺合理的。"
+    },
+    {
+      "en": "As somebody who works with these Fortune 500s and is working with them to deploy things for hundreds of millions, billions of people, what&#x27;s your sense on how fast deployment of these capabilities will be?",
+      "zh": "你是跟这些财富 500 强打交道的人，是在帮他们把东西部署给几亿、几十亿人用的人。你的判断是，这些能力的落地会有多快？"
+    },
+    {
+      "en": "Even when you have working agents, even when you have things that can do remote work for you, with all the compliance and with all the inherent bottlenecks, is that going to be a big bottleneck, or is that going to move past pretty fast?",
+      "zh": "就算你已经有了能用的 Agent，就算已经有能替你远程干活的东西，考虑到各种合规要求和固有的瓶颈，这会不会成为一个大障碍？还是说很快就能跨过去？"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "It is going to be a real challenge because the real issue is change management or process change. Here&#x27;s an interesting thing: one of the analogies I use is, just imagine how a multinational corporation like us did forecasts pre-PC, and email, and spreadsheets. Faxes went around. Somebody then got those faxes and did an interoffice memo that then went around, and people entered numbers, and then ultimately a forecast came, maybe just in time for the next quarter.",
+      "zh": "这会是个实实在在的挑战，因为真正的问题在于变革管理，或者说流程变革。有个有意思的类比：想象一下像我们这样的跨国公司，在 PC、电子邮件和电子表格出现之前是怎么做预测的。传真来回传，有人收到传真后写一份内部备忘录再传一圈，大家把数字录进去，最后终于出来一份预测——可能刚好赶上下个季度。"
+    },
+    {
+      "en": "Then somebody said, \"Hey, I&#x27;m just going to take an Excel spreadsheet, put it in email, send it around. People will go edit it, and I&#x27;ll have a forecast.\" So, the entire forecasting business process changed because the work artifact and the workflow changed.",
+      "zh": "后来有人说：\"我干脆做个 Excel 表格，放进邮件里发一圈，大家上去改，我就有预测了。\"于是整个预测业务流程都变了，因为工作产物和工作流变了。"
+    },
+    {
+      "en": "That is what needs to happen with AI being introduced into knowledge work. In fact, when we think about all these agents, the fundamental thing is there&#x27;s a new work and workflow.",
+      "zh": "AI 进入知识工作，需要发生的正是这件事。事实上，当我们谈论所有这些 Agent 时，最根本的一点是：出现了新的工作方式和新的工作流。"
+    },
+    {
+      "en": "For example, even prepping for our podcast, I go to my copilot and I say, \"Hey, I&#x27;m going to talk to Dwarkesh about our quantum announcement and this new model that we built for game generation. Give me a summary of all the stuff that I should read up on before going.\" It knew the two Nature papers, it took that. I even said, \"Hey, go give it to me in a podcast format.\" And so, it even did a nice job of two of us chatting about it.",
+      "zh": "举个例子，就连准备我们这期播客，我也会去问我的 Copilot：“我要跟 Dwarkesh 聊我们的量子计算发布，还有我们为游戏生成做的那个新模型。把上节目前我该读的东西都给我总结一下。”它知道那两篇 Nature 论文，就把它们找了出来。我甚至说：“把它做成播客的形式给我。”结果它把我们俩围绕这个话题对话的样子做得还挺像样。"
+    },
+    {
+      "en": "So that became—and in fact, then I shared it with my team. I took it and put it into Pages, which is our artifact, and then shared. So the new workflow for me is I think with AI and work with my colleagues.",
+      "zh": "于是这就成了——事实上我还把它分享给了团队。我把它放进 Pages，也就是我们的 artifact（产出物）功能里，然后分享出去。所以对我来说，新的工作流就是：先和 AI 一起想，再和同事一起做。"
+    },
+    {
+      "en": "That&#x27;s a fundamental change management of everyone who&#x27;s doing knowledge work, suddenly figuring out these new patterns of \"How am I going to get my knowledge work done in new ways?\" That is going to take time. It&#x27;s going to be something like in sales, and in finance, and supply chain.",
+      "zh": "对每一个做知识工作的人来说，这是一次根本性的变革管理：突然之间，大家都得摸索这些新模式——“我要怎么用新的方式把知识工作做完？”这需要时间。销售、财务、供应链，都会经历类似的过程。"
+    },
+    {
+      "en": "For an incumbent, I think that this is going to be one of those things where—you know, let&#x27;s take one of the analogies I like to use is what manufacturers did with Lean. I love that because, in some sense, if you look at it, Lean became a methodology of how one could take an end-to-end process in manufacturing and become more efficient. It&#x27;s that continuous improvement, which is reduce waste and increase value.",
+      "zh": "对于一家老牌企业来说，我觉得这会是那样一类事情——你知道，我喜欢用的一个类比，是制造业当年搞精益（Lean）的做法。我很喜欢这个类比，因为某种意义上，你会发现精益变成了一套方法论：怎么把制造中一条端到端的流程变得更高效。核心就是持续改进——减少浪费，增加价值。"
+    },
+    {
+      "en": "That&#x27;s what&#x27;s going to come to knowledge. This is like Lean for knowledge work, in particular. And that&#x27;s going to be the hard work of management teams and individuals who are doing knowledge work, and that&#x27;s going to take its time.",
+      "zh": "这套东西也会来到知识领域。这就像是为知识工作量身定制的精益。而这正是管理团队和每一位知识工作者要下的苦功夫，也需要时间。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Can I ask you just briefly about that analogy? One of the things Lean did is physically transform what a factory floor looks like. It revealed bottlenecks that people didn&#x27;t realize until you&#x27;re really paying attention to the processes and workflows.",
+      "zh": "关于这个类比，我能简单问一句吗？精益做的事情之一，是从物理上改变了工厂车间的样子。它把那些瓶颈暴露了出来——只有当你真正盯着流程和工作流看时，才会意识到它们的存在。"
+    },
+    {
+      "en": "You mentioned briefly what your own workflow—how your own workflow has changed as a result of AIs. I&#x27;m curious if we can add more color to what will it be like to run a big company when you have these AI agents that are getting smarter and smarter over time?",
+      "zh": "你刚才简单提到你自己的工作流——AI 让它发生了怎样的变化。我很好奇能不能再讲具体一点：当这些 AI agent 随着时间变得越来越聪明，经营一家大公司会是什么样子？"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "It&#x27;s interesting you ask that. I was thinking, for example, today if I look at it, we are very email heavy. I get in in the morning, and I’m like, man my inbox is full, and I&#x27;m responding, and so I can&#x27;t wait for some of these Copilot agents to automatically populate my drafts so that I can start reviewing and sending.",
+      "zh": "你这个问题很有意思。我在想，比如今天，我们非常依赖邮件。早上到公司，一看收件箱满了，然后就开始一封封回。所以我特别期待某些 Copilot agent 能自动帮我把回复草稿填好，我只要审阅、发送就行。"
+    },
+    {
+      "en": "But I already have in Copilot at least ten agents, which I query them different things for different tasks. I feel like there&#x27;s a new inbox that&#x27;s going to get created, which is my millions of agents that I&#x27;m working with will have to invoke some exceptions to me, notifications to me, ask for instructions.",
+      "zh": "但我在 Copilot 里已经有至少十个 agent，针对不同任务问它们不同的问题。我感觉会出现一个新的收件箱：和我协作的那成千上万个 agent，总得把一些例外情况抛给我，给我发通知，向我请示。"
+    },
+    {
+      "en": "So at least what I&#x27;m thinking is that there&#x27;s a new scaffolding, which is the agent manager. It&#x27;s not just a chat interface. I need a smarter thing than a chat interface to manage all the agents and their dialogue.",
+      "zh": "所以至少在我看来，会出现一套新的支架，也就是“agent 管理器”。它不只是一个聊天界面。要管理所有 agent 及它们之间的对话，我需要比聊天界面更聪明的东西。"
+    },
+    {
+      "en": "That&#x27;s why I think of this Copilot, as the UI for AI, is a big, big deal. Each of us is going to have it. So basically, think of it as: there is knowledge work, and there&#x27;s a knowledge worker. The knowledge work may be done by many, many agents, but you still have a knowledge worker who is dealing with all the knowledge workers. And that, I think, is the interface that one has to build.",
+      "zh": "这也是为什么我认为把 Copilot 看作“AI 的 UI”是件非常非常大的事。我们每个人都会拥有它。基本上可以这么理解：有知识工作，也有知识工作者。知识工作可能由许许多多个 agent 来完成，但你仍然有一个知识工作者，在跟所有这些“知识工作者”打交道。我认为，这就是必须构建出来的那个界面。"
+    },
+    {
+      "en": "### 0:30:19 - Quantum Breakthrough",
+      "zh": "### 0:30:19 - 量子突破"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "You&#x27;re one of the few people in the world who can say that you have access to 200,000… you have this swarm of intelligence around you in the form of Microsoft the company and all its employees. And you have to manage that, and you have to interface with that, how to make best use of that. Hopefully, more of the world will get to have that experience in the future.",
+      "zh": "你是世界上少数几个可以说自己“能调动 20 万人”的人……你身边环绕着一整群智能，那就是微软这家公司和它所有的员工。你得管理它，得与它对接，想办法把它用到最好。希望未来世界上能有更多人拥有这样的体验。"
+    },
+    {
+      "en": "I&#x27;d be curious about how your inbox, if that means everybody&#x27;s inbox, will look like yours in the morning.",
+      "zh": "我很好奇，你的收件箱——如果这意味着每个人的收件箱——早上打开时会是什么样子。"
+    },
+    {
+      "en": "Okay, before we get to that, I want to keep asking you more about AI, but I really want to ask you about the big breakthrough in quantum that Microsoft Research has announced. So can you explain what&#x27;s going on?",
+      "zh": "好，在聊这个之前，我还想多问你一些 AI 的问题，但我实在很想问问微软研究院宣布的那项量子计算重大突破。能解释一下这是怎么回事吗？"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "This has been another 30-year journey for us. It&#x27;s unbelievable. I&#x27;m the third CEO of Microsoft who&#x27;s been excited about quantum.",
+      "zh": "这对我们来说又是一段 30 年的旅程。简直难以置信。我是微软第三位在任时为量子计算感到兴奋的 CEO。"
+    },
+    {
+      "en": "The fundamental breakthrough here, or the vision that we&#x27;ve always had is, you need a physics breakthrough in order to build a utility-scale quantum computer that works. We took the path of saying, the one way for having a less noisy or more reliable qubit is to bet on a physical property that by definition is more reliable and that&#x27;s what led us to the Majorana zero modes, which was theorized in the 1930s. The question was, can we actually physically fabricate these things? Can we actually build them?",
+      "zh": "这里根本性的突破，或者说我们一直以来的判断是：要造出一台真正能用、达到实用规模的量子计算机，你需要一次物理学上的突破。我们选的路是：想要噪声更小、更可靠的量子比特，办法之一就是押注一种从定义上就更可靠的物理属性——这就把我们引向了马约拉纳零模（Majorana zero modes），它在 1930 年代就被理论预言了。问题在于，我们能不能真的把它物理上做出来？能不能真的造出来？"
+    },
+    {
+      "en": "So the big breakthrough effectively, and I know you talked to Chetan, was that we now finally have existence proof and a physics breakthrough of Majorana zero modes in a new phase of matter effectively. This is why we like the analogy of thinking of this as the transistor moment of quantum computing, where we effectively have a new phase, which is the topological phase, which means we can even now reliably hide the quantum information, measure it, and we can fabricate it. And so now that we have it, we feel like with that core foundational fabrication technique out of the way, we can start building a Majorana chip.",
+      "zh": "所以这次重大突破，实际上——我知道你跟 Chetan 聊过——就是我们终于拿到了存在性证明，在一种全新的物质相中实现了马约拉纳零模，这是物理学上的突破。这也是为什么我们喜欢把它类比为量子计算的“晶体管时刻”：我们有了一种新的相，也就是拓扑相，这意味着我们现在能够可靠地把量子信息隐藏起来、对它进行测量，而且能够把它制造出来。既然已经有了它，我们觉得最核心的基础制造工艺这一关过了，就可以开始造马约拉纳芯片了。"
+    },
+    {
+      "en": "That Majorana One which I think is going to basically be the first chip that will be capable of a million qubits, physical. And then on that, thousands of logical qubits, error-corrected. And then it&#x27;s game on. You suddenly have the ability to build a real utility-scale quantum computer, and that to me is now so much more feasible. Without something like this, you will still be able to achieve milestones, but you&#x27;ll never be able to build a utility-scale computer. That&#x27;s why we&#x27;re excited about it.",
+      "zh": "也就是 Majorana One，我认为它基本上会是第一块能容纳一百万个物理量子比特的芯片。在此基础上，做出数千个经过纠错的逻辑量子比特。然后就正式开局了。你突然就有能力造出一台真正达到实用规模的量子计算机，对我来说，这件事现在的可行性高多了。没有这样的东西，你依然能达成一个个里程碑，但永远造不出实用规模的计算机。这就是我们兴奋的原因。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Amazing. And by the way, I believe this is it right here.",
+      "zh": "太厉害了。顺便说一句，我想就是这个吧，在这儿。"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "That is it.",
+      "zh": "就是它。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "I forget now, are we calling it Majorana? Yes, that&#x27;s right. Majorana One. I&#x27;m glad we named it after that.",
+      "zh": "我现在都忘了，我们是叫它 Majorana 吗？对，没错，Majorana One。我很高兴我们用了这个名字。"
+    },
+    {
+      "en": "To think that we are able to build something like a million-qubit quantum computer in a thing of this size is just unbelievable. That&#x27;s the crux of it: unless and until we could do that, you can&#x27;t dream of building a utility-scale quantum computer.",
+      "zh": "想想看，我们能在这么小的一个东西里造出百万量子比特级别的量子计算机，简直不可思议。关键就在这儿：做不到这一点，你就别想造出实用规模的量子计算机。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "And you&#x27;re saying the eventual million qubits will go on a chip this size? Okay, amazing.",
+      "zh": "你是说，最终那一百万个量子比特会放在这么大的一块芯片上？好吧，太惊人了。"
+    },
+    {
+      "en": "Other companies have announced 100 physical qubits, Google&#x27;s, IBM&#x27;s, others. When you say you&#x27;ve announced one, but you&#x27;re saying that yours is way more scalable in the limit.",
+      "zh": "其他公司已经宣布了 100 个物理量子比特，谷歌的、IBM 的，还有别家的。你说你们宣布的是“一个”，但同时又说你们的方案在极限情况下可扩展性要强得多。"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "Yeah. The one thing we’ve also done is we&#x27;ve taken an approach where we&#x27;ve separated our software and our hardware. We&#x27;re building out our software stack, and we now have, with the neutral atom folks, the ion trap folks, we&#x27;re also working with others who even have pretty good approaches with photonics and what have you, that means there&#x27;ll be different types of quantum computers. In fact, we have what, I think that the last thing that we announced was 24 logical qubits. So we have also got some fantastic breakthroughs on error correction and that&#x27;s what is allowing us, even on neutral atom and ion trap quantum computers, to build these 20 plus, and I think that&#x27;ll keep going even throughout the year; you&#x27;ll see us improve that yardstick.",
+      "zh": "是的。我们还做了一件事，就是把软件和硬件分开。我们在搭建自己的软件栈，现在和中性原子路线的团队、离子阱路线的团队都有合作，也在和其他一些团队合作，他们在光子学等方向上也有相当不错的路子——这意味着会有不同类型的量子计算机。事实上，我记得我们上一次公布的是 24 个逻辑量子比特。所以我们在纠错上也取得了一些非常出色的突破，正是这些突破让我们即便在中性原子和离子阱量子计算机上，也能做到 20 多个。我想这一年里这个数字还会继续往上走，你会看到我们不断刷新这个标尺。"
+    },
+    {
+      "en": "But we also then said, \"Let&#x27;s go to the first principles and build our own quantum computer that is betting on the topological qubit.\" And that&#x27;s what this breakthrough is about.",
+      "zh": "但我们同时也说：“回到第一性原理，造我们自己的量子计算机，押注拓扑量子比特。”这次突破讲的就是这件事。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Amazing. The million topological qubits, thousands of logical qubits, what is the estimated timeline to scale up to that level? What does the Moore&#x27;s law here, if you&#x27;ve got the first transistor, look like?",
+      "zh": "太棒了。一百万个拓扑量子比特、数千个逻辑量子比特，预计要多久才能扩展到这个量级？如果你已经有了第一个“晶体管”，那这里的摩尔定律会是什么样子？"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "We&#x27;ve obviously been working on this for 30 years. I&#x27;m glad we now have the physics breakthrough and the fabrication breakthrough.",
+      "zh": "显然，我们已经在这上面做了 30 年。我很高兴现在我们既有了物理学上的突破，也有了制造工艺上的突破。"
+    },
+    {
+      "en": "I wish we had a quantum computer because by the way, the first thing the quantum computer will allow us to do is build quantum computers, because it&#x27;s going to be so much easier to simulate atom-by-atom construction of these new quantum gates.",
+      "zh": "我真希望我们现在就有一台量子计算机，因为顺便说一句，量子计算机能帮我们做的第一件事，就是造量子计算机——用它来逐个原子地模拟这些新型量子门的构造，会容易得多。"
+    },
+    {
+      "en": "But in any case, the next real thing is, now that we have the fabrication technique, let us go build that first fault-tolerant quantum computer. And that will be the logical thing.",
+      "zh": "但不管怎样，接下来真正要做的是：既然我们已经掌握了制造工艺，那就去造出第一台容错量子计算机。这才是顺理成章的下一步。"
+    },
+    {
+      "en": "So, I would say now I can say, \"Oh, maybe &#x27;27, &#x27;28, &#x27;29, we will be able to actually build this.\" Now that we have this one gate, can I put the thing into an integrated circuit and then actually put these integrated circuits into a real computer? That is where the next logical step is.",
+      "zh": "所以现在我可以说了：\"也许到 27、28、29 年，我们真能把它造出来。\"既然已经有了这么一个量子门，我能不能把它做成集成电路，再把这些集成电路装进一台真正的计算机？这就是下一个合乎逻辑的步骤。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "And what do you see as, in &#x27;27, &#x27;28, you&#x27;ve got it working? Is it a thing you access through the API? Is it something you&#x27;re using internally for your own research in materials and chemistry?",
+      "zh": "那你设想一下，到 27、28 年它跑起来了，会是什么形态？是通过 API 访问的东西？还是你们内部用来做材料和化学研究的东西？"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "It’s a great question. One thing that I&#x27;ve been excited about is, even in today&#x27;s world… we had this quantum program, and we added some APIs to it. The breakthrough we had maybe two years ago was to think of this HPC stack, and AI stack, and quantum together.",
+      "zh": "这是个好问题。有一件事一直让我很兴奋：即便在今天……我们有这个量子项目，还给它加了一些 API。大概两年前我们的突破在于，把 HPC（高性能计算）栈、AI 栈和量子放在一起考虑。"
+    },
+    {
+      "en": "In fact, if you think about it, AI is like an emulator of the simulator. Quantum is like a simulator of nature. What is quantum going to do? By the way, quantum is not going to replace classical. Quantum is great at what quantum can do, and classical will also...",
+      "zh": "其实你想想，AI 就像模拟器的仿真器，而量子就像大自然的模拟器。量子要做什么？顺便说一句，量子不会取代经典计算。量子擅长它擅长的事，经典计算也会……"
+    },
+    {
+      "en": "Quantum is going to be fantastic for anything that is not data-heavy but is exploration-heavy in terms of the state space. It should be data-light but exponential states that you want to explore. Simulation is a great one: chemical physics, what have you, biology.",
+      "zh": "对于那些数据量不大、但需要在状态空间里大量探索的问题，量子会非常出色。应该是数据轻、但你要探索的状态呈指数级的那类问题。模拟就是绝佳场景：化学物理，诸如此类，还有生物学。"
+    },
+    {
+      "en": "One of the things that we&#x27;ve started doing is really using AI as the emulation engine. But you can then train. So the way I think of it is, if you have AI plus quantum, maybe you&#x27;ll use quantum to generate synthetic data that then gets used by AI to train better models that know how to model something like chemistry or physics or what have you. These two things will get used together.",
+      "zh": "我们已经开始做的一件事，是真正把 AI 当作仿真引擎来用。但你还可以接着训练。我的思路是：如果你把 AI 和量子结合起来，也许你会用量子生成合成数据，再让 AI 用这些数据训练出更好的模型，让它懂得如何为化学、物理之类的东西建模。这两样东西会被放在一起用。"
+    },
+    {
+      "en": "So even today, that&#x27;s effectively what we&#x27;re doing with the combination of HPC and AI. I hope to replace some of the HPC pieces with quantum computers.",
+      "zh": "所以即便在今天，我们把 HPC 和 AI 结合起来做的，本质上就是这件事。我希望未来能用量子计算机替换掉其中一部分 HPC 环节。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Can you tell me a little bit about how you make these research decisions which, in 20 years time, 30 years time, will actually pay dividends, especially at a company of Microsoft&#x27;s scale? Obviously, you&#x27;re in great touch with the technical details in this project. Is it feasible for you to do that with all the things Microsoft Research does?",
+      "zh": "能不能讲讲你是怎么做这类研究决策的——那些要在 20 年、30 年后才真正见效的决策，尤其是在微软这种体量的公司？显然，在这个项目上你对技术细节了如指掌。微软研究院做的所有事情，你都有可能这样深入吗？"
+    },
+    {
+      "en": "How do you know the current bet you&#x27;re making will pay out in 20 years? Does it just have to emerge organically through the org, or how are you keeping track of all this?",
+      "zh": "你怎么知道现在下的这个注，20 年后会有回报？它只能靠组织内部自然生长出来，还是说你有办法追踪这一切？"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "The thing that I feel was fantastic is when Bill, when he started MSR back in &#x27;95 I guess. I think in the long history of these curiosity-driven research organizations, to just do a research org that is about fundamental research and MSR, over the years, has built up that institutional strength so when I think about capital allocation or budgets, we first put the chips in and say, \"Here is MSR&#x27;s budget.\" We gotta go at it each year knowing that most of these bets are not going to pay off in any finite time frame. Maybe the sixth CEO of Microsoft will benefit from it. And in tech that is I think a given.",
+      "zh": "我觉得特别了不起的一件事，是比尔当年创办 MSR（微软研究院），我记得是 95 年。在这类由好奇心驱动的研究机构的漫长历史中，单纯做一个专注基础研究的研究院——MSR 这些年积累起了这样的机构实力。所以我在考虑资本配置或预算时，我们会先把筹码放下去，说：\"这是 MSR 的预算。\"每年都得这么干，同时清楚这里面的大多数押注在任何有限的时间框架内都不会有回报。也许受益的是微软的第六任 CEO。而在科技行业，我认为这是理所当然的事。"
+    },
+    {
+      "en": "The real thing that I think about is, when the time has come for something like quantum or a new model or what have you, can you capitalize? So as an incumbent, if you look at the history of tech, it&#x27;s not that people didn&#x27;t invest. It&#x27;s that you need to have a culture that knows how to take an innovation and scale it.",
+      "zh": "我真正在意的是：当量子、某个新模型或者别的什么东西时机成熟时，你能不能把它变现？作为在位者，你回头看科技史会发现，问题不在于大家没投入，而在于你需要一种文化，懂得如何把一项创新拿去规模化。"
+    },
+    {
+      "en": "That&#x27;s the hard part, quite frankly, for CEOs and management teams. Which is kind of fascinating. It&#x27;s as much about good judgment as it is about good culture. Sometimes we&#x27;ve gotten it right; sometimes we&#x27;ve gotten it wrong; I can tell you the thousand projects from MSR that we should have probably led with, but we didn&#x27;t. And I always ask myself why. It&#x27;s because we were not able to get enough conviction and that complete thought of how to not only take the innovation but make it into a useful product with a business model that we can then go to market with.",
+      "zh": "坦白说，这才是 CEO 和管理团队最难的部分。这一点挺有意思的：它既考验判断力，也考验文化。有时我们做对了，有时做错了。我能给你列出 MSR 的上千个项目，本来应该由我们来引领，但我们没有。我总在问自己为什么。原因是我们没能形成足够的信念，也没能想清楚完整的路径——不只是拿到这项创新，还要把它做成有用的产品，配上商业模式，然后推向市场。"
+    },
+    {
+      "en": "That&#x27;s the job of CEOs and management teams: not to just be excited about any one thing, but to be able to actually execute on a complete thing. And that&#x27;s easier said than done.",
+      "zh": "这就是 CEO 和管理团队的工作：不是对某一件事感到兴奋就完了，而是真正能把一件完整的事情执行落地。这说起来容易做起来难。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "When you mentioned the possibility of three subsequent CEOs of Microsoft, if each of them increases the market cap by an order of magnitude, by the time you&#x27;ve got the next breakthrough, you&#x27;ll be like the world economy or something.",
+      "zh": "你刚提到微软后面可能还有三任 CEO，如果他们每人都把市值提高一个数量级，那等到下一个突破出现时，微软的体量大概就跟世界经济差不多了。"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "Or remember, the world is going to be growing at 10%, so we&#x27;ll be fine.",
+      "zh": "别忘了，到时候世界经济会以 10% 的速度增长，所以我们没问题。"
+    },
+    {
+      "en": "### 0:42:51 - How Muse will change gaming",
+      "zh": "### 0:42:51 - Muse 将如何改变游戏"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Let&#x27;s dig into the other big breakthrough you&#x27;ve just made. It&#x27;s amazing that you have both of them coming out the same day, in your gaming world models. I&#x27;d love if you can tell me a little bit about that.",
+      "zh": "我们再聊聊你们刚刚取得的另一个重大突破。两项成果同一天发布，真是了不起——说说你们的游戏世界模型吧，我很想听你讲讲。"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "We&#x27;re going to call it Muse. It&#x27;s going to be the model of this world action, or human action model.",
+      "zh": "我们打算叫它 Muse。它会是一个世界动作模型，或者说人类动作模型。"
+    },
+    {
+      "en": "This is very cool. One of the things is that obviously, Dall-E and Sora have been unbelievable in what they&#x27;ve been able to do in terms of generative models. One thing that we wanted to go after was using gameplay data. Can you actually generate games that are both consistent and then have the ability to generate the diversity of what that game represents, and then are persistent to user mods?",
+      "zh": "这非常酷。一方面，Dall-E 和 Sora 在生成式模型上的表现已经令人难以置信。我们想攻克的一件事，是利用游戏对局数据：你能不能真正生成一款游戏，既保持一致性，又能生成这款游戏所代表的多样性，还能持续支持用户的 mod（模组）？"
+    },
+    {
+      "en": "That&#x27;s what this is. They were able to work with one of our game studios, and this is the other publication in Nature.",
+      "zh": "这就是我们做出来的东西。团队和我们的一家游戏工作室合作完成了它，这也是另一篇发在《Nature》上的论文。"
+    },
+    {
+      "en": "The cool thing is what I&#x27;m excited about is bringing--we&#x27;re going to have a catalog of games soon that we will start using these models, or we&#x27;re going to train these models to generate, and then start playing them.",
+      "zh": "让我兴奋的酷点在于——我们很快会有一批游戏目录，我们会开始用这些模型，或者说训练这些模型去生成游戏，然后开始玩它们。"
+    },
+    {
+      "en": "In fact, when Phil Spencer first showed it to me, he had an Xbox controller and this model basically took the input and generated the output based on the input. And it was consistent with the game. That to me is a massive moment of “wow”. It&#x27;s kind of like the first time we saw ChatGPT complete sentences, or Dall-E draw, or Sora. This is one such moment.",
+      "zh": "事实上，Phil Spencer 第一次给我演示时，他手里拿着一个 Xbox 手柄，这个模型接收输入，然后根据输入生成输出，而且和游戏本身是一致的。对我来说，那是一个巨大的\"哇\"时刻。有点像我们第一次看到 ChatGPT 补全句子、Dall-E 画画，或者 Sora 的那一刻。这就是这样一个时刻。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "I got a chance to see some of the videos in the real-time demo this morning with your lead researcher Katja on this. Only once I talked to her did it really hit me how incredible this is, in the sense that we&#x27;ve used AI in the past to model agents, and just using that same technique to model the world around the agent gives consistent real-time – we&#x27;ll superimpose videos of what this looks like atop this podcast so people can get a chance to see it for themselves. I guess it&#x27;ll be out by then, so they can also watch it there.",
+      "zh": "今天早上我有机会看了实时演示的一些视频，是你们的首席研究员 Katja 带我看的。直到跟她聊完，我才真正意识到这有多不可思议：过去我们用 AI 来建模 agent，而现在用同样的技术去建模 agent 周围的世界，就能得到一致的实时画面——我们会把这部分的视频叠加在这期播客上方，让大家有机会亲眼看看。我想到那时应该已经发布了，所以他们也可以直接去看。"
+    },
+    {
+      "en": "This in itself is incredible. You, through your span as CEO, have invested tens of hundreds of billions of dollars in building up Microsoft Gaming and acquiring IP.",
+      "zh": "这件事本身就足够惊人。在你担任 CEO 期间，你投入了几百上千亿美元来建设微软游戏业务、收购 IP。"
+    },
+    {
+      "en": "In retrospect, if you can just merge all of this data into one big model that can give you this experience of visiting and going through multiple worlds at the same time, and if this is the direction gaming is headed, it seems like a pretty good investment to have made. Did you have any premonition about this?",
+      "zh": "回过头看，如果能把所有这些数据融进一个大模型，让你同时游历、穿行于多个世界，而如果这就是游戏未来的方向，那这笔投资看起来相当划算。你当初有过什么预感吗？"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "I wouldn&#x27;t say that we invested in gaming to build models. We invested, quite frankly, because- here&#x27;s an interesting thing about our history: We built our first game before we built Windows. Flight Simulator was a Microsoft product long before we even built Windows.",
+      "zh": "我不会说我们投资游戏是为了做模型。坦白讲，我们投资是因为——我们的历史里有件有趣的事：我们做出第一款游戏，比做出 Windows 还早。早在 Windows 之前，《飞行模拟器》就已经是微软的产品了。"
+    },
+    {
+      "en": "So, gaming has got a long history at the company, and we want to be in gaming for gaming&#x27;s sake. I always start by saying I hate to be in businesses where they&#x27;re means to some other end. They have to be ends unto themselves.",
+      "zh": "所以游戏在这家公司有很长的历史，我们做游戏就是为了游戏本身。我总是先说这一点：我不喜欢做那种只是通往其他目的的手段的业务。它们必须本身就是目的。"
+    },
+    {
+      "en": "And then, yes, we&#x27;re not a conglomerate. We are a company where we have to bring all these assets together and be better owners by adding value. For example, cloud gaming is a natural thing for us to invest in because that will just expand the TAM and expand the ability for people to play games everywhere.",
+      "zh": "然后，没错，我们不是一家多元化控股集团。我们是一家必须把这些资产整合起来、通过增加价值成为更好的持有者的公司。举个例子，云游戏对我们来说是很自然的投入方向，因为它会扩大 TAM（潜在市场规模），让人们随时随地都能玩游戏。"
+    },
+    {
+      "en": "The same thing with AI and gaming: we definitely think that it can be helpful in maybe changing- it&#x27;s kind of like the CGI moment, even for gaming long-term. And it&#x27;s great. As the biggest, world&#x27;s largest publisher, this will be helpful. But at the same time, we&#x27;ve got to produce great quality games. I mean, you can&#x27;t be a gaming publisher without, sort of, first and foremost being focused on that.",
+      "zh": "AI 和游戏也是同样的道理：我们确实认为它能带来改变——长远来看，对游戏行业而言，这有点像 CGI（计算机生成图像）出现的那个时刻。这是好事。作为全球最大的游戏发行商，这对我们会有帮助。但同时，我们也必须做出高品质的游戏。我的意思是，做游戏发行商，首要的、最根本的事情就是专注于此，否则就谈不上是发行商。"
+    },
+    {
+      "en": "But the fact that this data asset is going to be interesting, not just in a gaming context, but it&#x27;s going to be a general action model and a world model, it&#x27;s fantastic. I mean like, you know, I think about gaming data as perhaps, you know, what YouTube is perhaps to Google, gaming data is to Microsoft. And so therefore I&#x27;m excited about that.",
+      "zh": "而这份数据资产的价值不止于游戏场景，它会成为一个通用的行动模型和世界模型，这一点非常了不起。我常想，YouTube 之于 Google 意味着什么，游戏数据之于微软或许就意味着什么。所以我对这件事很兴奋。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Yeah, and that&#x27;s what I meant, just in the sense of like, you can have one unified experience across many different kinds of games. How does this fit into the other, separate from AI, the other things that Microsoft has worked on in the past, like mixed reality? Maybe giving smaller game studios a chance to build these AAA action games? Just like five, ten years from now, what kinds of ways could you imagine?",
+      "zh": "对，我就是这个意思——你可以在许多不同类型的游戏之间拥有一种统一的体验。抛开 AI 不谈，这和微软过去做过的其他事情，比如混合现实，怎么衔接？比如给小型游戏工作室一个机会去做 3A 级动作游戏？往后看五年、十年，你能想象出哪些可能性？"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "I&#x27;ve thought about these three things as the cornerstones of, in an interesting way, even five, six, seven years ago is when I said the three big bets that we want to place [are] AI, quantum, and mixed reality. And I still believe in them, because in some sense, what are the big problems to be solved?",
+      "zh": "我一直把这三件事看作基石。有意思的是，早在五、六、七年前我就说过，我们要下的三个大注是 AI、量子和混合现实。我至今仍然相信它们，因为从某种意义上说，还有哪些大问题需要解决呢？"
+    },
+    {
+      "en": "Presence. That&#x27;s the dream of mixed reality. Can you create real presence? Like you and I doing a podcast like this.",
+      "zh": "临场感（presence）。这是混合现实的梦想。你能创造出真正的临场感吗？就像你和我现在这样录一期播客。"
+    },
+    {
+      "en": "I think it’s still proving to be the harder one of those challenges, quite honestly. I thought it was going to be more solvable. It&#x27;s tougher, perhaps, just because of the social side of it: wearing things and so on.",
+      "zh": "说实话，我觉得这仍然是这几个挑战里更难的那一个。我原以为它会更容易解决。它更难，也许恰恰是因为社会层面的因素：要往身上戴东西之类的问题。"
+    },
+    {
+      "en": "We&#x27;re excited about, in fact, what we&#x27;re going to do with Anduril and Palmer, now, with even how they&#x27;ll take forward the IVAS program, because that&#x27;s a fantastic use case. And so we&#x27;ll continue on that front.",
+      "zh": "事实上，我们对接下来要和 Anduril、Palmer 一起做的事情很兴奋，包括他们将如何推进 IVAS 项目，因为那是一个极好的应用场景。所以我们会在这条线上继续走下去。"
+    },
+    {
+      "en": "But also, the 2D surfaces. It turns out things like Teams, right, thanks to the pandemic, we&#x27;ve really gotten the ability to create essentially presence through even 2D. And that I think will continue. That&#x27;s one secular piece.",
+      "zh": "但还有二维屏幕这一面。事实证明，像 Teams 这样的产品——多亏了疫情——我们已经真正具备了哪怕通过二维画面也能营造临场感的能力。我认为这会持续下去。这是一个长期趋势。"
+    },
+    {
+      "en": "Quantum we talked about, and AI is the other one. So these are the three things that I look at and say, how do you bring these things together? Ultimately, not as tech for tech&#x27;s sake, but solving some of the fundamental things that we, as humans, want in our life, and more, we want them in our economy, driving our productivity. And so if we can somehow get that right, then I think we will have really made progress.",
+      "zh": "量子我们刚才谈过了，AI 是另一个。所以我关注的就是这三件事，并且思考：怎么把它们结合起来？归根结底，不是为了技术而技术，而是去解决一些我们作为人在生活中想要的根本性东西，更进一步，是我们希望在经济中拥有、能驱动生产率的东西。如果我们能把这件事做对，我认为那才算真正取得了进展。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "When you write your next book, you&#x27;ve got to have some explanation of why those three pieces all came together around the same time, right? Like, there&#x27;s no intrinsic reason you would think quantum and AI should happen in 2028 and 2025 and so forth.",
+      "zh": "等你写下一本书的时候，得解释一下为什么这三件事几乎在同一时间汇聚到了一起，对吧？毕竟没有什么内在的理由让你觉得量子和 AI 就该分别发生在 2028 年和 2025 年之类的。"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "That&#x27;s right. At some level, I look at it and say: the simple model I have is, hey is there a systems breakthrough? To me, the systems breakthrough is the quantum thing.",
+      "zh": "没错。某种程度上，我是这么看的：我有一个简单的模型——有没有系统层面的突破？对我来说，系统层面的突破就是量子。"
+    },
+    {
+      "en": "Is there a business logic breakthrough? That&#x27;s AI to me, which is: can the logic tier be fundamentally reasoned differently? Instead of imperatively writing code, can you have a learning system? That&#x27;s the AI one.",
+      "zh": "有没有业务逻辑层面的突破？对我来说那就是 AI：逻辑层能不能以一种根本不同的方式来推理？不再用命令式的方式写代码，而是拥有一个会学习的系统？这就是 AI 那一块。"
+    },
+    {
+      "en": "And then the UI side of it is presence.",
+      "zh": "然后 UI 那一侧，就是临场感。"
+    },
+    {
+      "en": "### 0:49:51 - Legal barriers to AI",
+      "zh": "### 0:49:51 - AI 面临的法律障碍"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Going back to AI for a second, in your 2017 book… 2019 you invest in OpenAI, very early, 2017 is even earlier, you say in your book, \"One might also say that we&#x27;re birthing a new species, one whose intelligence may have no upper limits.\"",
+      "zh": "回到 AI 这个话题。在你 2017 年的书里……你们 2019 年就投资了 OpenAI，非常早，2017 年更早。你在书里说：\"也可以说，我们正在孕育一个新物种，一个智能可能没有上限的物种。\""
+    },
+    {
+      "en": "Now, super-early, of course, to be talking about this in 2017. We&#x27;ve been talking in a granular fashion about agents, Office Copilot, capex, and so forth. But if you zoom out and consider this statement you&#x27;ve made, and you think about you as a hyperscaler, as the person doing research in these models as well, providing training, inference, and research for building a new species, how do you think about this in the grand scheme of things?",
+      "zh": "当然，在 2017 年谈这个是非常超前的。我们刚才一直在很具体地聊 Agent、Office Copilot、资本开支等等。但如果把视角拉远，想想你说过的这句话，再想想你作为一家超大规模云服务商的角色，同时也是这些模型的研究者，为孕育一个新物种提供训练、推理和研究——从宏观层面看，你怎么理解这件事？"
+    },
+    {
+      "en": "Do you think we&#x27;re headed towards superhuman intelligence in your time as CEO?",
+      "zh": "你认为在你担任 CEO 期间，我们会走向超越人类的智能吗？"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "I think even Mustafa uses that term. In fact he’s used that term more recently, this “new species”.",
+      "zh": "我想连 Mustafa 也用过这个说法。事实上他最近还用了\"新物种\"这个词。"
+    },
+    {
+      "en": "The way I come at it is, you definitely need trust. Before we claim it is something as big as a species, the fundamental thing that we&#x27;ve got to get right is that there is real trust, whether it&#x27;s personal or societal level trust, that&#x27;s baked in. That&#x27;s the hard problem.",
+      "zh": "我的看法是：你绝对需要信任。在我们宣称它是\"一个物种\"这么重大的东西之前，我们必须先做对的根本一件事，是让真正的信任内建其中——无论是个人层面还是社会层面的信任。这才是难题。"
+    },
+    {
+      "en": "I think the one biggest rate limiter to the power here will be how does our legal… call it infrastructure, we’re talking about all the compute infrastructure, well how does the legal infrastructure evolve to deal with this? This entire world is constructed with things like humans owning property, having rights, and being liable. That’s the fundamental thing that one has to first say, okay what does that mean for anything that now humans are using as tools? And if humans are going to delegate more authority to these things, then how does that structure evolve? Until that really gets resolved, I don&#x27;t think just talking about the tech capability is going to happen.",
+      "zh": "我认为这里最大的限速因素，是我们的法律……姑且叫它基础设施吧。我们一直在谈算力基础设施，那么法律基础设施要如何演进以应对这一切？整个世界是建立在诸如人拥有财产、享有权利、承担责任这些东西之上的。这是首先必须搞清楚的根本问题：对于人类如今当作工具使用的任何东西，这意味着什么？如果人类要把更多权限委托给这些东西，那这套结构又该如何演变？在这个问题真正解决之前，我不认为光谈技术能力就能成事。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "As in, we won&#x27;t be able to deploy these kinds of intelligences until we figure out how to…?",
+      "zh": "也就是说，在我们弄清楚怎么……之前，这类智能没法部署？"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "Absolutely. Because at the end of the day, there is no way. Today, you cannot deploy these intelligences unless and until there&#x27;s someone indemnifying it as a human.",
+      "zh": "完全正确。因为说到底，没有别的路可走。今天，除非有某个人类为其提供担保兜底，否则你无法部署这些智能。"
+    },
+    {
+      "en": "To your point, I think that&#x27;s one of the reasons why I think about even the most powerful AI is essentially working with some delegated authority from some human. You can say, oh, that&#x27;s all alignment and this, that, and the other. That&#x27;s why I think you have to really get these alignments to work and be verifiable in some way, but I just don&#x27;t think that you can deploy intelligences that are out of control. For example, this AI takeoff problem may be a real problem, but before it is a real problem, the real problem will be in the courts. No society is going to allow for some human to say, \"AI did that.\"",
+      "zh": "顺着你的观点，我认为这也是为什么在我看来，即便最强大的 AI，本质上也是在行使某个人类委托给它的权限。你可以说，哦，这都是对齐问题，还有这个那个的。正因如此，我认为你必须真正让这些对齐机制起作用，并且在某种程度上可验证；但我就是不认为你能部署失控的智能。举个例子，AI 起飞（takeoff）也许是个真问题，但在它成为真问题之前，真正的问题会先出现在法庭上。没有哪个社会会允许某个人说：\"那是 AI 干的。\""
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Yes. Well, there&#x27;s a lot of societies in the world, and I wonder if any one of them might not have a legal system that might be more amenable. And if you can&#x27;t have a takeoff, then you might worry. It doesn&#x27;t have to happen in America, right?",
+      "zh": "是的。不过世界上有很多社会，我在想会不会其中某一个的法律体系更为宽松。如果起飞没法发生，那你或许该担心——它不一定非得发生在美国，对吧？"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "We think that no society cares about it, right? There can be rogue actors, I&#x27;m not saying there won&#x27;t be rogue actors; there are cyber criminals and rogue states; they&#x27;re going to be there.",
+      "zh": "我们认为没有哪个社会不在乎这件事，对吧？可能会有 rogue actor（不法行为者），我不是说不会有；网络罪犯和无赖国家一直存在，将来也会有。"
+    },
+    {
+      "en": "But to think that human society at large doesn&#x27;t care about it is also not going to be true. I think we all will care. We know how to deal with rogue states and rogue actors today. The world doesn&#x27;t sit around and say “we’ll tolerate that”. That&#x27;s why I&#x27;m glad that we have a world order in which anyone who is a rogue actor in a rogue state has consequences.",
+      "zh": "但要认为整个人类社会对此毫不在意，那也不成立。我想我们都会在意。今天我们知道怎么对付无赖国家和不法行为者。世界不会坐在那里说\"我们就容忍吧\"。所以我庆幸我们有这样一个世界秩序：任何身处无赖国家的不法行为者都要承担后果。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Right. But if you have this picture where you can have 10% economic growth, I think it really depends on getting something like AGI working, because tens of trillions of dollars of value, that sounds closer to the total of human wages, around $60 trillion of the economy. Getting that magnitude, you kind of have to automate labor or supplement labor in a very significant way.",
+      "zh": "对。但如果你设想的是能实现 10% 经济增长的图景，我觉得这真的取决于让 AGI 之类的东西跑起来，因为几十万亿美元的价值，听起来更接近人类工资总额——大约 60 万亿美元的经济体量。要达到那个量级，你必须以非常显著的方式自动化劳动或补充劳动。"
+    },
+    {
+      "en": "If that is possible, and once we figure out the legal ramifications for it, it seems quite plausible, even within your tenure that we figure that out. Are you thinking about superhuman intelligence? Like, the biggest thing you do in your career is this?",
+      "zh": "如果这是可能的，而且一旦我们理清其中的法律后果——在你的任期内搞定这件事似乎相当有可能。你在考虑超越人类的智能吗？比如说，这是你职业生涯中做的最大的一件事？"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "You bring up another point. I know David Autor and others have talked a lot about this which is, 60% of labor- I think the other question that needs to happen, let’s at least talk about our democratic societies. I think that in order to have a stable social structure, and democracies function, you can’t just have a return on capital and no return on labor. We can talk about it, but that 60% has to be revalued.",
+      "zh": "你提到了另一点。我知道 David Autor 等人谈过很多这个问题，也就是劳动占 60% 这件事——我认为还有一个必须提出的问题，我们至少先谈谈我们的民主社会。我认为，要有稳定的社会结构、要让民主制度运转，你不能只有资本回报而没有劳动回报。我们可以讨论，但那 60% 必须被重新估值。"
+    },
+    {
+      "en": "In my own simple way, maybe you can call it naive, we&#x27;ll start valuing different types of human labor. What is today considered high-value human labor may be a commodity. There may be new things that we will value.",
+      "zh": "用我自己朴素的方式来说——也许你可以称之为天真——我们会开始重视不同类型的人类劳动。今天被视为高价值的人类劳动，可能会变成大宗商品。而可能会出现一些新的、我们会赋予价值的东西。"
+    },
+    {
+      "en": "Including that person who comes to me and helps me with my physical therapy or whatever, whatever is going to be the case that we value, but ultimately, if we don&#x27;t have return on labor, and there&#x27;s meaning in work and dignity in work and all of that, that&#x27;s another rate limiter to any of these things being deployed.",
+      "zh": "包括那个来帮我做物理治疗的人，或者别的什么——不管我们最终会看重的是什么。但归根结底，如果劳动没有回报，而工作本身承载着意义、尊严等等这些东西，那这就是所有这些技术能否落地的另一个限速因素。"
+    },
+    {
+      "en": "### 0:55:46 - Getting AGI right",
+      "zh": "### 0:55:46 - 把 AGI 做对"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "On the alignment side, two years ago, you guys released Sydney Bing. Just to be clear, I think given the level of capabilities at the time, it was a charming, endearing, kind of funny example of misalignment.",
+      "zh": "说到对齐，两年前你们发布了 Sydney Bing。说清楚一点：考虑到当时的能力水平，我觉得那是一个挺迷人、挺讨人喜欢、甚至有点好笑的失准案例。"
+    },
+    {
+      "en": "But that was because, at the time, it was like chatbots. They can go think for 30 seconds and give you some funny or inappropriate response. But if you think about that kind of system--that, I think to a New York Times reporter, tried to get him to leave his wife or something--if you think about that going forward, and you have these agents that are for hours, weeks, months going forward, just like autonomous swarms of AGIs, who could be in similar ways misaligned and screwing stuff up, maybe coordinating with each other, what&#x27;s your plan going forward so that when you get the big one, you get it right?",
+      "zh": "但那之所以还行，是因为当时它就是个聊天机器人。它可以想上三十秒，然后给你一句好笑或者不太得体的回复。可如果你顺着这类系统往前想——就是那个据说试图劝一位《纽约时报》记者离开妻子的系统——再想想未来，你手上是能干上几小时、几周、几个月的 agent，甚至是自主行动的 AGI 集群，它们同样可能以类似的方式失准、把事情搞砸，还可能彼此串通，那你接下来的打算是什么，好让你在真正造出那个大家伙的时候，能把它做对？"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "That is correct. That&#x27;s one of the reasons why when we usually allocate compute, let&#x27;s allocate compute for what is that alignment challenge?",
+      "zh": "说得对。这也是为什么我们平时分配算力的时候会说：拿出一些算力来，专门解决对齐这个难题。"
+    },
+    {
+      "en": "And then more importantly, what is the runtime environment in which you are really going to be able to monitor these things? The observability around it? We do deal with a lot of these things today in the classical side of things as well, like cyber. We don&#x27;t just write software and then just let it go. You have software and then you monitor it. You monitor it for cyber attacks, you monitor it for fault injections, and what have you.",
+      "zh": "更重要的是，你要在什么样的运行时环境里，才能真正监控这些东西？围绕它的可观测性怎么做？其实在传统那一侧，我们今天已经在处理很多类似问题了，比如网络安全。我们不是写完软件就撒手不管。你有了软件，还得监控它：监控网络攻击，监控故障注入，等等。"
+    },
+    {
+      "en": "Therefore, I think we will have to build enough software engineering around the deployment side of these, and then inside the model itself, what&#x27;s the alignment? These are all, some of them are real science problems. Some of them are real engineering problems, and then we will have to tackle it.",
+      "zh": "所以我认为，我们必须在部署这一侧构建足够扎实的软件工程，同时在模型内部解决对齐问题。这些里面有些是真正的科学问题，有些是真正的工程问题，我们都得一个个去攻克。"
+    },
+    {
+      "en": "That also means taking our own liability in all of this. So that&#x27;s why I&#x27;m more interested in deploying these things in where you can actually govern what the scope of these things is, and the scale of these things is. You just can&#x27;t unleash something out there in the world that creates harm, because the social permission for that is not going to be there.",
+      "zh": "这也意味着我们要为这一切承担自己的责任。所以我更感兴趣的是把这些东西部署在你能真正管控其作用范围、管控其规模的地方。你不能就这么把一个会造成伤害的东西放到世界上去，因为社会不会给这件事许可。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "When you get the agents that can really just do weeks worth of tasks for you, what is the minimum assurance you want before you can let it run a random Fortune 500?",
+      "zh": "等到你有了那种真能替你干上几周活的 agent，在你敢让它去随便经营一家《财富》500 强公司之前，你想要的最低保障是什么？"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "I think when I use something like Deep Research, even, the minimum assurance I think we want is before we especially have physical embodiment of anything, that I think is kind of one of those thresholds, when you cross. That might be one place.",
+      "zh": "我想，哪怕只是用 Deep Research 这类东西，我们想要的最低保障——尤其是在任何东西获得物理实体之前，我觉得那是其中一道门槛，一旦跨过去就不一样了。那可能是一个节点。"
+    },
+    {
+      "en": "Then the other one is, for example, the permissions of the runtime environment in which this is operating. You may want guarantees that it&#x27;s sandboxed, it is not going out of that sandbox.",
+      "zh": "另一个是，比如它运行所在的运行时环境的权限。你可能希望有保证：它被沙箱隔离，而且不会跑出那个沙箱。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "I mean, we already have web search and we already have it out of the sandbox.",
+      "zh": "可我们已经有网页搜索了，它已经跑出沙箱了。"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "But even what it does with web search and what it writes -- for example to your point, if it&#x27;s just going to write a bunch of code in order to do some computation, where is that code deployed? And is that code ephemeral for just creating that output, versus just going and springing that code out into the world?",
+      "zh": "但即便是它用网页搜索做了什么、写了什么——比如按你说的，如果它只是为了做某个计算而写一堆代码，那这些代码部署在哪里？这些代码是不是只为产出那个结果而临时存在，还是会被直接释放到外部世界去？"
+    },
+    {
+      "en": "Those are things that you could, in the action space, actually go control.",
+      "zh": "这些都是在行动空间里你实际可以去控制的东西。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "And separate from the safety issues, as you think about your own product suite, and you think about, if you do have AIs this powerful, at some point, it&#x27;s not just like Copilot- an example you mentioned about how you were prepping for this podcast- it&#x27;s more similar to how you actually delegate work to your colleagues.",
+      "zh": "撇开安全问题不谈，当你思考自家的产品矩阵，思考如果某天你真有了这么强的 AI，那它就不只是 Copilot 了——你提到过自己怎么用它准备这期播客——而更像是你真正把活儿委派给同事。"
+    },
+    {
+      "en": "What does it look like, given your current suite, to add that in? I mean, there&#x27;s one question about whether LLMs get commodified by other things.",
+      "zh": "以你现在的产品矩阵，要把这一层加进去，会是什么样子？我的意思是，一个问题是 LLM 会不会被别的东西商品化。"
+    },
+    {
+      "en": "I wonder if these databases or canvases or Excel sheets or whatever -- if the LLM is your main gate point into accessing all these things, is it possible that the LLMs commodify Office?",
+      "zh": "我在想的是那些数据库、画布、Excel 表格之类的东西——如果 LLM 成了你访问这一切的主要入口，有没有可能反过来是 LLM 把 Office 商品化了？"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "It&#x27;s an interesting one. The way I think about the first phase, at least, would be: Can the LLM help me do my knowledge work using all of these tools or canvases more effectively?",
+      "zh": "这个问题很有意思。至少在第一阶段，我的想法是：LLM 能不能帮我借助所有这些工具或画布，更高效地完成我的知识工作？"
+    },
+    {
+      "en": "One of the best demos that I&#x27;ve seen is a doctor getting ready for a tumor board workflow. She&#x27;s going into a tumor board meeting, and the first thing she uses Copilot for is to create an agenda for the meeting because the LLM helps reason about all the cases, which are in some SharePoint site. It says, \"Hey, these cases -- obviously, a tumor board meeting is a high-stakes meeting where you want to be mindful of the differences in cases so that you can then allocate the right time.\"",
+      "zh": "我见过最好的演示之一，是一位医生为肿瘤会诊（tumor board）流程做准备。她要去参加一场肿瘤会诊会议，她用 Copilot 做的第一件事是为这场会议生成议程，因为 LLM 能帮着推理梳理所有病例——这些病例都存在某个 SharePoint 站点上。它会说：\"嘿，这些病例——显然，肿瘤会诊是一场高风险的会议，你得留意病例之间的差异，才能分配好合适的时间。\""
+    },
+    {
+      "en": "Even that reasoning task of creating an agenda that knows how to split time- super. So, I use the LLM to do that. Then I go into the meeting, I&#x27;m in a Teams call with all my colleagues. I&#x27;m focused on the actual case versus taking notes, because you now have this AI copilot doing a full transcription of all of this. It&#x27;s not just a transcript, but a database entry of what is in the meeting that is recallable for all time.",
+      "zh": "就连\"生成一份懂得如何分配时间的议程\"这么一个推理任务，都非常棒。于是我用 LLM 来做这件事。然后我进入会议，和所有同事一起开 Teams 通话。我可以专注于病例本身，而不是忙着记笔记，因为现在有 AI copilot 在做全程转录。而且它产出的不只是一份文字记录，而是一条会议内容的数据库条目，随时可以永久回溯。"
+    },
+    {
+      "en": "Then she comes out of the meeting, having discussed the case and not been distracted by note-taking. She&#x27;s a teaching doctor; she wants to go and prep for her class. And so she goes into Copilot and says, \"Take my tumor board meeting and create a PowerPoint slide deck out of it so that I can talk to my students about it.\"",
+      "zh": "接着她走出会议室，讨论完了病例，没有被记笔记分心。她还是一位带教医生，想去备课。于是她打开 Copilot 说：\"把我的肿瘤会诊会议内容做成一套 PowerPoint 幻灯片，好让我拿去给学生讲。\""
+    },
+    {
+      "en": "So that’s the type. The UI and the scaffolding that I have are canvases that are now getting populated using LLMs. And the workflow itself is being reshaped; knowledge work is getting done.",
+      "zh": "就是这么个形态。我拥有的 UI 和脚手架，是那些如今由 LLM 来填充内容的画布。而工作流本身正在被重塑，知识工作就这样被完成了。"
+    },
+    {
+      "en": "Here&#x27;s an interesting thing: If someone came to me in the late &#x27;80s and said, \"You&#x27;re going to have a million documents on your desk,\" I would say, \"What the heck is that?\" I would have literally thought there was going to be a million physical copies of things on my desk. Except, we do have a million spreadsheets and a million documents.",
+      "zh": "这里有件有意思的事：如果在八十年代末有人跑来跟我说\"你桌上会有一百万份文档\"，我会说\"那是什么鬼东西？\"我真的会以为桌上要堆一百万份纸质文件。可事实上，我们确实有一百万张电子表格、一百万份文档。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "I don’t, you do.",
+      "zh": "我没有，你有。"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "They&#x27;re all there. And so, that&#x27;s what&#x27;s going to happen with even agents. There will be a UI layer. To me, Office is not just about the office of today; it&#x27;s the UI layer for knowledge work. It&#x27;ll evolve as the workflows evolve. That&#x27;s what we want to build.",
+      "zh": "它们都在那儿。所以，agent 也会是这样。会有一层 UI。对我来说，Office 不只是今天意义上的办公软件，它是知识工作的 UI 层。工作流怎么演进，它就怎么演进。这才是我们想做的东西。"
+    },
+    {
+      "en": "I do think the SaaS applications that exist today, these CRUD applications, are going to fundamentally be changed because the business logic will go more into this agentic tier. In fact, one of the other cool things today in my Copilot experience is when I say, \"Hey, I&#x27;m getting ready for a meeting with a customer,\" I just go and say, \"Give me all the notes for it that I should know.\" It pulls from my CRM database, it pulls from my Microsoft Graph, creates a composite, essentially artifact, and then it applies even logic on it. That, to me, is going to transform the SaaS applications as we know of it today.",
+      "zh": "我确实认为，今天存在的这些 SaaS 应用、这些 CRUD 应用，会发生根本性的改变，因为业务逻辑会更多地转移到 agent 这一层。事实上，我用 Copilot 时另一件很酷的事是：当我说\"嘿，我要准备一场和客户的会议\"，我只要说一句\"把我该知道的所有相关笔记给我\"。它会从我的 CRM 数据库里拉数据，从我的 Microsoft Graph 里拉数据，合成出一份复合的产出物，然后在上面再施加一层逻辑。在我看来，这会彻底改变我们今天所认识的 SaaS 应用。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "SaaS as an industry might be worth hundreds of billions to trillions of dollars a year, depending on how you count. If really that can just get collapsed by AI, is the next step up in your next decade 10X-ing the market cap of Microsoft again? Because you&#x27;re talking about trillions of dollars...",
+      "zh": "SaaS 作为一个产业，一年的规模可能是几千亿到几万亿美元，取决于你怎么算。如果这块真的能被 AI 吞掉，那接下来十年，你的下一步是不是让微软的市值再翻十倍？因为你说的可是几万亿美元……"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "It would also create a lot of value in the SaaS. One thing we don&#x27;t pay as much attention to perhaps is the amount of IT backlog there is in the world.",
+      "zh": "这也会在 SaaS 里创造大量价值。有件事我们也许关注得不够：这个世界上积压了多少 IT 需求没被满足。"
+    },
+    {
+      "en": "These code gen things, plus the fact that I can interrogate all of your SaaS applications using agents and get more utility will be the greatest explosion of apps, they&#x27;ll be called agents, so that for every vertical, in every industry, in every category, we&#x27;re suddenly going to have the ability to be serviced.",
+      "zh": "这些代码生成的能力，再加上我可以用 agent 去盘问、调用你所有的 SaaS 应用从而榨出更多效用，会带来应用数量的最大一次爆发——它们会被叫做 agent——于是在每一个垂直领域、每一个行业、每一个品类里，我们突然都有能力获得服务。"
+    },
+    {
+      "en": "So there&#x27;s going to be a lot of value. You can&#x27;t stay still. You can&#x27;t just say the old thing of, \"Oh, I schematized some narrow business process, and I have a UI in the browser, and that&#x27;s my thing.\" That&#x27;s ain’t going to be the case. You have to go up-stack and say, \"What&#x27;s the task that I have to participate in?\"",
+      "zh": "所以会有大量价值被创造出来。但你不能原地不动。你不能还抱着老一套说：\"哦，我把某个狭窄的业务流程做了结构化建模，在浏览器里给它配了个 UI，这就是我的产品。\"以后不会是这样了。你必须往栈的上层走，问自己：\"我要参与的任务到底是什么？\""
+    },
+    {
+      "en": "You will want to be able to take your SaaS application and make it a fantastic agent that participates in a multi-agent world. As long as you can do that, then I think you can even increase the value.",
+      "zh": "你会希望把自己的 SaaS 应用变成一个出色的 Agent，让它参与到多 Agent 的世界中去。只要能做到这一点，我认为你甚至能提升自身的价值。"
+    },
+    {
+      "en": "### 1:04:59 - 34 years at Microsoft",
+      "zh": "### 1:04:59 - 在微软的 34 年"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Can I ask you some questions about your time at Microsoft?",
+      "zh": "我能问几个关于你在微软这段经历的问题吗？"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Is being a company man underrated? So you&#x27;ve spent most of your career at Microsoft, and you could say that one of the reasons you&#x27;ve been able to add so much value is you&#x27;ve seen the culture, the history, and the technology. You have all this context by rising up through the ranks. Should more companies be run by people who have this level of context?",
+      "zh": "\"公司人\"（company man）这种身份是不是被低估了？你的职业生涯大部分时间都在微软度过，可以说，你之所以能创造这么大的价值，原因之一就是你了解这家公司的文化、历史和技术。一路从基层升上来，让你积累了这些背景认知。是不是应该有更多公司，交给具备这种深度背景的人来经营？"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "That&#x27;s a great question. I&#x27;ve not thought about it that way.",
+      "zh": "这个问题很好。我还从没这么想过。"
+    },
+    {
+      "en": "Through my 34 years now of Microsoft, each year I felt more excited about being at Microsoft versus thinking that, oh, I&#x27;m a company person or what have you. I take that seriously, even for anybody joining Microsoft. It&#x27;s not like they&#x27;re joining Microsoft as long as they feel that they can use this as a platform for their both economic return, but also a sense of purpose and a sense of mission that they can accomplish by using us as a platform. That&#x27;s the contract.",
+      "zh": "在微软这 34 年里，我每一年都对身处微软感到更兴奋，而不是想着\"哦，我是个公司人\"之类的。我很认真地看待这件事，对任何加入微软的人也是如此。他们加入微软，前提是觉得自己可以把这里当作一个平台——既能获得经济回报，也能获得一种目标感和使命感，借助我们这个平台去实现它。这就是那份契约。"
+    },
+    {
+      "en": "So I think yes, companies have to create a culture that allows people to come in and become company people like me. Microsoft got it more right than wrong, at least in my case, and I hope that remains the case.",
+      "zh": "所以我觉得，是的，公司必须营造一种文化，让人进来之后能成为像我这样的\"公司人\"。至少在我身上，微软做对的地方多于做错的地方，我希望这一点能延续下去。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "The sixth CEO that you’re talking about, who’ll get to use the research you’re starting now, what are you doing to retain the future Satya Nadellas so that they&#x27;re in a position to become future leaders?",
+      "zh": "你提到的第六任 CEO，将来会用上你们现在启动的研究成果。那么你现在做了些什么，来留住未来的\"Satya Nadella\"们，让他们有机会成长为未来的领导者？"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "It&#x27;s fascinating. This is our 50th year, and I think a lot about it. The way to think about it is, longevity is not a goal; relevance is.",
+      "zh": "这事很有意思。今年是我们成立 50 周年，我想了很多。可以这样理解：长寿不是目标，保持相关性才是。"
+    },
+    {
+      "en": "The thing that I have to do and all 200,000 of us have to do every day is: Are we doing things that are useful and relevant for the world as we see it evolving, not just today, but tomorrow?",
+      "zh": "我和我们全部 20 万人每天都必须做的事是：面对我们所看到的这个不断演进的世界，我们做的事情是否有用、是否切中要害——不只是今天，还有明天？"
+    },
+    {
+      "en": "We live in an industry where there&#x27;s no franchise value, so that’s the other hard part. If you take the R&D budget that we will spend this year, it’s all speculation on what&#x27;s going to happen five years from now. You have to basically go in with that attitude, saying, \"We are doing things that we think are going to be relevant.\"",
+      "zh": "我们所在的这个行业没有\"特许经营权\"式的护城河价值，这是另一个难点。看看我们今年的研发预算，那全是在押注五年后会发生什么。你必须抱着这样的心态出发：\"我们在做的，是我们认为将来会有价值的事。\""
+    },
+    {
+      "en": "So that&#x27;s what you have to focus on. Then know that there&#x27;s a batting average, and you&#x27;re not going to get- you have to have a high tolerance for failure. You have to take enough shots on goal to be able to say, \"Okay, we will make it to the other side as a company.\" That&#x27;s what makes it tricky in this industry.",
+      "zh": "所以这才是你要专注的东西。然后你得明白，这里面有个命中率的问题，你不可能每次都——你必须对失败有很高的容忍度。你得尝试足够多次，才能说：\"好吧，作为一家公司，我们能走到彼岸。\"这就是这个行业棘手的地方。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Speaking of- you just mentioned that you&#x27;re two months away from your 50th anniversary of Microsoft’s founding. If you look at the top 10 companies by market cap, or top 5, basically, everybody else but Microsoft is younger than Microsoft. It&#x27;s an interesting observation about why the most successful companies often are quite young. The average Fortune 500 company will last 10 to 15 years.",
+      "zh": "说到这个——你刚提到，距离微软成立 50 周年还有两个月。如果看市值前十的公司，或者前五，基本上除了微软之外，其他都比微软年轻。这是个有意思的观察：为什么最成功的公司往往相当年轻。《财富》500 强公司的平均寿命只有 10 到 15 年。"
+    },
+    {
+      "en": "What has Microsoft done to remain relevant for this many years? How do you keep refounding?",
+      "zh": "微软做了什么，才能在这么多年里始终保持相关性？你们是怎么不断\"重新创业\"的？"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "I love that, Reed Hoffman uses that term, \"refounding.\" That&#x27;s the mindset. People talk about founder mode, but for us mere mortal CEOs, it&#x27;s more like refounder mode.",
+      "zh": "我很喜欢这个说法。Reid Hoffman 用过\"refounding\"（重新创业）这个词。这就是那种心态。人们谈论\"创始人模式\"（founder mode），但对我们这些凡人 CEO 来说，更像是\"再创始人模式\"（refounder mode）。"
+    },
+    {
+      "en": "To be able to see things again in a fresh way is the key. To your question: can we culturally create an environment where refounding becomes a habit thing? Every day we come in and say, \"We feel we have a stake in this place to be able to change the core assumptions of what we do and how we relate to the world around us. Do we give ourselves permission?” I think many times, companies feel over-constrained by either business model or whatever. You just have to unconstrain yourself.",
+      "zh": "能够重新以全新的眼光看待事物，这是关键。回到你的问题：我们能不能在文化上创造一种环境，让\"重新创业\"成为一种习惯？每天走进办公室，我们都说：\"我们觉得自己在这家公司有一份主人翁的责任，可以去改变我们做事的核心假设，以及我们与周遭世界相处的方式。我们给自己这个许可了吗？\"我觉得很多时候，公司会觉得自己被商业模式或别的什么东西过度束缚了。你必须给自己松绑。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "If you did leave Microsoft, what company would you start?",
+      "zh": "如果你真的离开微软，你会创办一家什么样的公司？"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "Company I would start? Man. That’s where the company man and me sort of says, “I&#x27;ll never leave Microsoft.”",
+      "zh": "我会创办什么公司？天哪。这时候我心里那个\"公司人\"就冒出来说：\"我永远不会离开微软。\""
+    },
+    {
+      "en": "If I were thinking of doing something, I think picking a domain that has... When I look at the dream of tech, we&#x27;ve always said technology is about the biggest, greatest democratizing force.",
+      "zh": "如果真要做点什么，我想会挑一个领域……回望科技的梦想，我们一直说，技术是最强大、最伟大的普惠力量。"
+    },
+    {
+      "en": "I feel like finally, we have that ability. If you say those tokens per dollar per watt is what we can generate, I would love to find some domain in which that can be applied, where it is so underserved.",
+      "zh": "我觉得我们终于有了这个能力。如果说\"每美元每瓦特能产出多少 token\"是我们可以生成的东西，那我很想找到一个服务严重不足的领域，把它用上去。"
+    },
+    {
+      "en": "That&#x27;s where healthcare, education... Public sector would be another place. If you take those domains, which are the underserved places, where my life as a citizen of this country or a member of this society or anywhere, would I be better off if somehow all this abundance translated into better healthcare, better education, and better public sector institutions serving me as a citizen? That would be a place.",
+      "zh": "那就是医疗、教育……公共部门也会是一个方向。看看这些服务不足的领域：作为这个国家的公民、这个社会的一员，或者任何地方的一员，如果所有这些丰裕能转化为更好的医疗、更好的教育，以及更好地为我这个公民服务的公共机构，我的生活是不是会更好？那就是我会去的地方。"
+    },
+    {
+      "en": "### 1:10:46 - Does Satya Nadella believe in AGI?",
+      "zh": "### 1:10:46 - Satya Nadella 相信 AGI 吗？"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "One thing I&#x27;m not sure about, hearing your answers on different questions, is whether you think AGI is a thing. Will there be a thing which automates all cognitive labor, like anything anybody can do on a computer?",
+      "zh": "听你对不同问题的回答，有一点我不太确定：你是否认为 AGI 是个真实存在的东西？会不会出现某种东西，把所有认知劳动都自动化——也就是任何人在电脑上能做的任何事？"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "This is where I have a problem with the definitions of how people talk about it. Cognitive labor is not a static thing. There is cognitive labor today. If I have an inbox that is managing all my agents, is that new cognitive labor?",
+      "zh": "这正是我对人们讨论它时所用的定义有意见的地方。认知劳动不是一个静态的东西。今天有今天的认知劳动。如果我有一个收件箱在管理我所有的 Agent，那算不算新的认知劳动？"
+    },
+    {
+      "en": "Today&#x27;s cognitive labor may be automated. What about the new cognitive labor that gets created? Both of those things have to be thought of, which is the shifting…",
+      "zh": "今天的认知劳动可能会被自动化。那新产生的认知劳动呢？这两件事都得考虑进去，这就是那个不断变化的……"
+    },
+    {
+      "en": "That&#x27;s why I make this distinction, at least in my head: Don&#x27;t conflate knowledge worker with knowledge work. The knowledge work of today could probably be automated. Who said my life&#x27;s goal is to triage my email? Let an AI agent triage my email.",
+      "zh": "所以我才做这个区分，至少在我脑子里是这样：不要把\"知识工作者\"和\"知识工作\"混为一谈。今天的知识工作大概是可以被自动化的。谁说我的人生目标就是给邮件分优先级？让 AI Agent 去给我的邮件分类好了。"
+    },
+    {
+      "en": "But after having triaged my email, give me a higher-level cognitive labor task of, \"Hey, these are the three drafts I really want you to review.\" That&#x27;s a different abstraction.",
+      "zh": "但在分完邮件之后，给我一个更高层次的认知任务：\"嘿，这三份草稿是我真正希望你审阅的。\"那是另一个抽象层级。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "But will AI ever get to the second thing?",
+      "zh": "但 AI 有没有可能做到第二件事？"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "It may, but as soon as it gets to that second thing, there will be a third thing. Why are we thinking that somehow, when we have dealt with tools that have changed what cognitive labor is in history, why are we worried that all cognitive labor will go away?",
+      "zh": "有可能。但它一旦做到第二件事，就会出现第三件事。历史上我们已经对付过那些改变了\"认知劳动\"内涵的工具，为什么现在反倒担心所有认知劳动都会消失？"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "I&#x27;m sure you&#x27;ve heard these examples before, but the idea that horses can still be good for certain things, there are certain terrains you can&#x27;t take a car on. But the idea that you&#x27;re going to see horses around the street, they’re going to employ millions of horses, it’s just not happening.",
+      "zh": "我相信你听过这些例子：马在某些事情上仍然有用，有些地形汽车开不进去。但要说街上还能看到马、还能雇用几百万匹马，那是不可能发生的。"
+    },
+    {
+      "en": "And then the idea is, could a similar thing happen with humans?",
+      "zh": "那么问题是，人类身上会不会发生类似的事？"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "But in one very narrow dimension? It&#x27;s only 200 years of history of humans where we have valued some narrow sort of things called \"cognitive labor\" as we understand it.",
+      "zh": "但那只是在一个非常狭窄的维度上啊。人类历史上，我们把某种狭隘的东西——也就是我们如今理解的\"认知劳动\"——看得有价值，也不过才 200 年。"
+    },
+    {
+      "en": "Let&#x27;s take something like chemistry. If this thing, quantum plus AI really helped us do a lot of novel material science and so on, that&#x27;s fantastic to have novel material science being done by it. Does that take away from all the other things that humans can do?",
+      "zh": "就拿化学来说。如果量子计算加 AI 真的帮我们做出大量新颖的材料科学研究，那由它来做这些新材料研究，是件很棒的事。这会剥夺人类能做的其他所有事情吗？"
+    },
+    {
+      "en": "Why can&#x27;t we exist in a world where there are powerful cognitive machines, knowing that our cognitive agency has not been taken away?",
+      "zh": "为什么我们不能生活在这样一个世界里：存在着强大的认知机器，同时我们清楚自己的认知能动性并没有被夺走？"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "I&#x27;ll ask this question, not about you, but in a different scenario, so maybe you can answer it without embarrassment. Suppose on the Microsoft board, could you ever see adding an AI to the board? Could it ever have the judgment, context, and holistic understanding to be a useful advisor?",
+      "zh": "我问这个问题不是针对你，而是换一个场景，这样你或许可以不用尴尬地回答。假设在微软董事会里，你能想象有一天加入一位 AI 董事吗？它有没有可能具备足够的判断力、背景认知和全局理解，成为一个有用的顾问？"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "It&#x27;s a great example. One of the things we added was a facilitator agent in Teams. The goal there, it&#x27;s in the early stages, is can that facilitator agent use long-term memory, not just on the context of the meeting, but with the context of projects I&#x27;m working on, and the team, and what have you, be a great facilitator?",
+      "zh": "这是个很好的例子。我们加的东西之一，是 Teams 里的一个\"引导者 Agent\"（facilitator agent）。它的目标——目前还在早期阶段——是：这个引导者 Agent 能否运用长期记忆，不只掌握这场会议的上下文，还掌握我正在做的项目、团队等等背景，从而成为一个出色的会议引导者？"
+    },
+    {
+      "en": "I would love it even in a board meeting, where it&#x27;s easy to get distracted. After all, board members come once a quarter, and they&#x27;re trying to digest what is happening with a complex company like Microsoft. A facilitator agent that actually helped human beings all stay on topic and focus on the issues that matter, that&#x27;s fantastic.",
+      "zh": "我很希望它在董事会会议上也能发挥作用，因为董事会很容易跑题。毕竟董事们一个季度才来一次，他们要努力消化微软这样一家复杂公司正在发生什么。如果有一个引导者 Agent，能真正帮助所有人保持在议题上、聚焦于真正重要的问题，那太棒了。"
+    },
+    {
+      "en": "That&#x27;s kind of literally having, to your point about even going back to your previous question, having something that has infinite memory that can even help us. You know, after all, what is that Herbert Simon thing? We are all bounded rationality. So if the bounded rationality of humans can actually be dealt with because there is a cognitive amplifier outside, that&#x27;s great.",
+      "zh": "这其实就是字面意义上的——回到你前面那个问题——拥有一个具备无限记忆的东西，它甚至能帮到我们。你知道，赫伯特·西蒙那句话怎么说的来着？我们都是有限理性的。所以，如果人类的有限理性能够因为外部有一个认知放大器而得到弥补，那就太好了。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Speaking of materials and chemistry stuff, I think you said recently that you want the next 250 years of progress in those fields to happen in the next 25 years. Now, when I think about what&#x27;s going to be possible in the next 250 years, I&#x27;m thinking like space travel, and space elevators, and immortality, and curing all diseases. Next 25 years, you think?",
+      "zh": "说到材料和化学这些领域，我记得你最近说过，希望把这些领域未来 250 年的进展压缩到未来 25 年里完成。可我一想到未来 250 年可能实现什么，脑子里冒出来的是星际旅行、太空电梯、长生不老、治愈所有疾病。25 年，你觉得行吗？"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "One of the reasons why I brought that up was, I love that thing of, the industrial revolution was the 250 years. We have to take this entire change from a carbon-based system to something different.",
+      "zh": "我之所以提这个，原因之一是我特别喜欢那个说法：工业革命是 250 年。我们必须把从碳基系统转向某种全新系统的这整场变革，都装进这段时间里。"
+    },
+    {
+      "en": "That means you have to fundamentally reinvent all of what has happened with chemistry over the last 250 years. That&#x27;s where I hope we have this quantum computer, this quantum computer helps us get to new materials, and then we can fabricate those new materials that help us with all of the challenges we have on this planet. And then I&#x27;m all for interplanetary travel.",
+      "zh": "这意味着你得从根本上重做过去 250 年化学领域的所有成果。我希望我们能有一台量子计算机，这台量子计算机帮我们找到新材料，然后我们能把这些新材料制造出来，用它们应对这个星球上面临的各种挑战。至于星际旅行，我完全赞成。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Amazing. Satya, thank you so much for your time.",
+      "zh": "太棒了。Satya，非常感谢你抽出时间。"
+    },
+    {
+      "en": "Satya Nadella",
+      "zh": "Satya Nadella"
+    },
+    {
+      "en": "Thank you so much. It&#x27;s wonderful. Thanks.",
+      "zh": "非常感谢。聊得很愉快。谢谢。"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Great, thank you.",
+      "zh": "很好，谢谢你。"
+    },
+    {
+      "en": "#### Discussion about this video",
+      "zh": "#### 关于本视频的讨论"
+    },
+    {
+      "en": "CommentsRestacks",
+      "zh": "评论 Restacks"
+    },
+    {
+      "en": "Dwarkesh Podcast",
+      "zh": "Dwarkesh Podcast"
+    },
+    {
+      "en": "Deeply researched interviews",
+      "zh": "深度调研的访谈"
+    },
+    {
+      "en": "Deeply researched interviews",
+      "zh": "深度调研的访谈"
+    },
+    {
+      "en": "Subscribe",
+      "zh": "订阅"
+    },
+    {
+      "en": "Listen on",
+      "zh": "收听平台"
+    },
+    {
+      "en": "Substack App",
+      "zh": "Substack App"
+    },
+    {
+      "en": "Apple Podcasts",
+      "zh": "Apple Podcasts"
+    },
+    {
+      "en": "Spotify",
+      "zh": "Spotify"
+    },
+    {
+      "en": "YouTube",
+      "zh": "YouTube"
+    },
+    {
+      "en": "RSS Feed",
+      "zh": "RSS 订阅源"
+    },
+    {
+      "en": "Appears in episode",
+      "zh": "本期嘉宾"
+    },
+    {
+      "en": "Dwarkesh Patel",
+      "zh": "Dwarkesh Patel"
+    },
+    {
+      "en": "Recent Episodes",
+      "zh": "近期节目"
+    },
+    {
+      "en": "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil",
+      "zh": "AI 研究者激辩：我们下一步该做什么 —— Daniel Kokotajlo 与 Ege Erdil"
+    },
+    {
+      "en": "Nov 27 • Dwarkesh Patel",
+      "zh": "11 月 27 日 • Dwarkesh Patel"
+    },
+    {
+      "en": "Responding to objections to recursive self-improvement",
+      "zh": "回应对递归自我改进的质疑"
+    },
+    {
+      "en": "Nov 24 • Dwarkesh Patel",
+      "zh": "11 月 24 日 • Dwarkesh Patel"
+    },
+    {
+      "en": "Paul Christiano – We could be 12 months away from AIs that can overthrow the government",
+      "zh": "Paul Christiano —— 距离能推翻政府的 AI，可能只剩 12 个月"
+    },
+    {
+      "en": "Nov 16 • Dwarkesh Patel",
+      "zh": "11 月 16 日 • Dwarkesh Patel"
+    },
+    {
+      "en": "What Robert Caro learned about power after studying it for 50 years",
+      "zh": "研究权力 50 年后，Robert Caro 对权力的理解"
+    },
+    {
+      "en": "Oct 30 • Dwarkesh Patel",
+      "zh": "10 月 30 日 • Dwarkesh Patel"
+    },
+    {
+      "en": "What I learned about power from LBJ and Robert Moses",
+      "zh": "我从 LBJ 和 Robert Moses 身上学到的权力之道"
+    },
+    {
+      "en": "Oct 29 • Dwarkesh Patel",
+      "zh": "10 月 29 日 • Dwarkesh Patel"
+    },
+    {
+      "en": "What will computer chips look like in 2045?",
+      "zh": "2045 年的计算机芯片会是什么样？"
+    },
+    {
+      "en": "Oct 22 • Dwarkesh Patel",
+      "zh": "10 月 22 日 • Dwarkesh Patel"
+    },
+    {
+      "en": "Si Sheppard – How did a few hundred Spanish soldiers topple two empires?",
+      "zh": "Si Sheppard —— 几百名西班牙士兵是如何颠覆两大帝国的？"
+    },
+    {
+      "en": "Oct 1 • Dwarkesh Patel",
+      "zh": "10 月 1 日 • Dwarkesh Patel"
+    },
+    {
+      "en": "Noam Brown – Agent swarms, alignment, & recursive self-improvement",
+      "zh": "Noam Brown —— Agent 集群、对齐与递归自我改进"
+    },
+    {
+      "en": "Sep 17 • Dwarkesh Patel",
+      "zh": "9 月 17 日 • Dwarkesh Patel"
+    }
+  ]
+}

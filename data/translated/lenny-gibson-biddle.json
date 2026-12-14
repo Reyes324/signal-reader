@@ -1,0 +1,970 @@
+{
+  "id": "lenny-gibson-biddle",
+  "title": "Gibson Biddle (ex-Netflix VP Product): DHM product strategy framework",
+  "author": "Gibson Biddle × Lenny Rachitsky",
+  "org": "前 Netflix 产品副总裁",
+  "category": "产品战略与思维",
+  "type": "podcast",
+  "url": "https://github.com/ChatPRD/lennys-podcast-transcripts/blob/main/episodes/gibson-biddle/transcript.md",
+  "wordCount": 12656,
+  "zhCharCount": 27602,
+  "audioFile": "/data/audio/lenny-gibson-biddle.mp3",
+  "model": "qwen4-max",
+  "translatedAt": "2026-12-14T15:33:18.461Z",
+  "summaryData": {
+    "title_zh": "前 Netflix 产品副总裁 Gibson Biddle：用 DHM 框架把「产品战略」从玄学变成算术",
+    "one_liner": "好战略是以难以复制、提升利润的方式取悦用户——而取悦与赚钱的取舍，要用 A/B 测试算出来。",
+    "summary": "Gibson Biddle 曾在 EA、Netflix（2005–2010）和 Chegg 担任产品负责人，如今全职做产品教学，自称累计影响过 50 万到 100 万名产品经理。在与 Lenny Rachitsky 的这场对谈中，他把自己最广为流传的战略模型 DHM 拆成三个词：Delight（取悦用户）、Hard to copy（难以复制）、Margin enhancing（提升利润）。这套思路直接来自 Reed Hastings——当年做背景调查时，Hastings 只问了一个问题：「Gib 能取悦用户吗？」Biddle 强调，「取悦」不是「满足」，而是 Peter Thiel 所说的 10 倍级体验；而只做易被抄袭的改进（比如注册页放一张幸福家庭照），一周内就会被 Blockbuster 复制。最难的是取悦与利润的权衡：他用 Netflix 的「完美新片测试」演示如何把体验改善折算成留存、LTV 与口碑系数，再与成本对比。对从业者而言，这期内容的价值在于把模糊的「战略感」变成可验证、可计算的决策语言，并延伸到职业本身——把人生当产品，提假设、做实验、大胆起步。",
+    "key_points": [
+      "DHM 三要素缺一不可：取悦用户（追求 10 倍级体验而非「满意」）、难以复制（否则优势一周就被对手抄走）、提升利润（本质就是赚钱）。Reed Hastings 的背景调查只问一句「他能取悦用户吗」，可见 delight 在 Netflix 的分量。",
+      "「完美新片测试」是全文最硬的论据：约 100 万用户中抽 1 万人享受次日送达新片 DVD，月流失率仅从 4.5% 降到 4.45%。全量推广约多留住 5000 人，按当时 LTV 100 美元 × 2 倍口碑系数计算，价值约 100 万美元——用户嘴上最想要的东西，实测收益可能远低于直觉。",
+      "留存是衡量「取悦」的核心指标：Netflix 月流失率从创立初期的约 10%，降到 2005 年的 4.5%，再到今天的约 2%。战略讨论必须落到这类可测量的长期指标上，而不是停留在焦点小组里用户的口头诉求。",
+      "日常习惯与职业方法论同样可操作：带着意图开始一天（明确 3–5 件事）、压缩会议、大量接触用户（焦点小组/可用性测试/调研数据/A/B 测试）、在「做事」与「思考」间保持平衡；把职业当产品来做假设与实验，组建个人董事会，别听父母的建议，勇敢一点、明天就开始。"
+    ],
+    "quotes": [
+      "我敢拿我的工资打赌：一周之内，Blockbuster 也会在他们的沙发上摆一张幸福家庭照。这就是做容易被复制的事情的问题所在。",
+      "人们需要经理的唯一原因是：我们需要有人逼我们去做那些重要、但我们并不喜欢做的事。所以我一直在自我管理。"
+    ],
+    "tags": [
+      "产品战略",
+      "DHM框架",
+      "Netflix",
+      "A/B测试与留存",
+      "产品经理成长"
+    ]
+  },
+  "paragraphs": [
+    {
+      "en": "# 35 years of product design wisdom from Apple, Disney, Pinterest and beyond | Bob Baxley",
+      "zh": "# 来自苹果、迪士尼、Pinterest 等公司的 35 年产品设计智慧 | Bob Baxley"
+    },
+    {
+      "en": "## Transcript",
+      "zh": "## 访谈实录"
+    },
+    {
+      "en": "Lenny (00:04):\nGibson Biddle, whose name is really fun to say, by the way, has directly taught and worked with more PMs than only a handful of other people in the world. Before going full time on teaching, he was VP of product at Netflix and at Chegg, and has written what is almost surely the most popular Medium post on product strategy.",
+      "zh": "Lenny (00:04):\nGibson Biddle——顺便说一句，这名字念起来特别有意思——他亲自教过、共事过的产品经理数量，全世界大概只有极少数人能比得上。在全职做教学之前，他是 Netflix 和 Chegg 的产品副总裁，还写过一篇几乎可以肯定是 Medium 上最火的产品战略文章。"
+    },
+    {
+      "en": "Lenny (00:21):\nIn our chat, we learned about Gibson's very popular product strategy and prioritization framework, and we go through a bunch of real life case studies from his time in Netflix to see how they apply in the real world. I love how Gibson comes up with such clear and memorable frameworks, which help demystify the vagueness that surround strategy and prioritization. We're really lucky to have Gibson share these with us, and I hope you enjoy it.",
+      "zh": "Lenny (00:21):\n在这次对谈里，我们聊到了 Gibson 那套广受欢迎的产品战略与优先级排序框架，还结合他在 Netflix 时期的一堆真实案例，看看这些框架在现实中怎么用。我特别喜欢 Gibson 总能提炼出清晰好记的框架，把笼罩在\"战略\"和\"优先级\"周围的那层模糊感一层层剥开。能请到 Gibson 来分享这些，我们真的很幸运，希望你也听得开心。"
+    },
+    {
+      "en": "Lenny (00:45):\nThis episode is brought to you by Flat File. Think the last time imported a spreadsheet. Did it work the first time? Chances are it did not. You probably got some weird error, had to try a bunch of things like removing the blank title rows above your column headers, or Googling how to save with UTF-8 encoding. What even is UTF? Who cares? You're just trying to get your file where it needs to go so you can do your actual job.",
+      "zh": "Lenny (00:45):\n本期节目由 Flat File 赞助播出。回想一下你上次导入电子表格的经历，一次就成功了吗？大概率没有。你多半撞上了某个莫名其妙的报错，然后不得不各种折腾：删掉列标题上方那些空白的标题行，或者上网搜怎么另存为 UTF-8 编码。UTF 到底是个啥？谁在乎啊？你只是想把文件送到该去的地方，好去干自己真正的活儿。"
+    },
+    {
+      "en": "Lenny (01:07):\nYour customers run into the same issues when it matters most, right after signing up for your product. Enter Flat File. Flat File is the data onboarding platform built to take the acute pain out of importing customer data into your product so they can see the magic that you promised them. Flat File is SOC type one and two certified, GDPR compliant, and even HIPAA compliant, ensuring your customers, no matter where in the world they're located, are sharing their data securely and in compliance every step of the way. No more emailing files back and forth. No more help articles that just don't land. Just clean data on day one, when it matters most. Get started importing millions of rows of customer data in minutes at FlatFile.com/Lenny.",
+      "zh": "Lenny (01:07):\n你的客户也会遇到同样的问题，而且偏偏是在最关键的时刻——刚注册完你的产品之后。这时候就该 Flat File 出场了。Flat File 是一个数据接入平台，专门用来消除把客户数据导入你产品时那种钻心的痛，让客户能真正看到你承诺给他们的神奇体验。Flat File 已通过 SOC Type 1 和 Type 2 认证，符合 GDPR，甚至符合 HIPAA，确保你的客户无论身处世界哪个角落，每一步的数据共享都安全合规。不用再来回邮件传文件，不用再写那些根本没人看懂的帮助文档。就在最重要的第一天，拿到干净的数据。访问 FlatFile.com/Lenny，几分钟内就能开始导入数百万行客户数据。"
+    },
+    {
+      "en": "Lenny (01:50):\nThis episode is brought to you by Coda. Coda is an all in one doc that combines the best of documents, spreadsheets, and apps in one place. I actually use Coda every single day. It's my home base for organizing my newsletter writing. It's where I plan my content calendar, capture my research, and write the first drafts of each and every post. It's also where I curate my private knowledge repository for paid newsletter subscribers, and it's also how I manage the workflow for this very podcast.",
+      "zh": "Lenny (01:50):\n本期节目由 Coda 赞助播出。Coda 是一款一体化文档工具，把文档、表格和应用各自的长处集于一身。我自己每天都在用 Coda。它是我组织 newsletter 写作的大本营：内容日历在这儿排，调研素材在这儿存，每一篇文章的初稿也都在这儿写。我还用它整理给付费订阅者的私有知识库，以及管理这档播客本身的工作流。"
+    },
+    {
+      "en": "Lenny (02:15):\nOver the years I've seen Coda evolve from being a tool that makes teams more productive to one that also helps bring the best practices across the tech industry to life, with an incredibly rich collection of templates and guides in the Coda doc gallery, including resources for many guests on this podcast, including Shreyas, Gokul, and Shishir, the CEO of Coda. Some of the best teams out there, like Pinterest, Spotify, Square and Uber, use Koda to run effectively and have published their templates for anyone to use.",
+      "zh": "Lenny (02:15):\n这些年我看着 Coda 一路演进：从一个提升团队效率的工具，变成还能把整个科技行业的最佳实践落地的平台。Coda 的文档模板库里有极其丰富的模板和指南，其中不少来自本播客的嘉宾，比如 Shreyas、Gokul，还有 Coda 的 CEO Shishir。像 Pinterest、Spotify、Square 和 Uber 这些顶尖团队都在用 Coda 高效运转，并且把自己的模板公开出来供所有人使用。"
+    },
+    {
+      "en": "Lenny (02:43):\nIf you're ping ponging between lots of documents and spreadsheets, make your life better and start using Coda. You can take advantage of a special limited time offer just for startups. Head over to Coda.io/Lenny to sign up and get a thousand dollar credit on your first statement. That's C-O-D-A.io/Lenny to sign up and get a thousand dollars in credit on your account.",
+      "zh": "Lenny (02:43):\n如果你还在一堆文档和表格之间来回横跳，那就让生活轻松点，开始用 Coda 吧。现在有一个专门面向初创公司的限时优惠：前往 Coda.io/Lenny 注册，首期账单可抵扣 1000 美元。再说一遍，C-O-D-A.io/Lenny，注册即可在账户中获得 1000 美元额度。"
+    },
+    {
+      "en": "Lenny (03:14):\nGibson, I am so excited to be doing this. We've collaborated on some writing. We've done a couple of fireside chats together, but we've never really dug deep into anything, and so I'm really excited for this opportunity to chat. So, welcome.",
+      "zh": "Lenny (03:14):\nGibson，能做这期节目我太兴奋了。我们一起写过东西，也一起做过几场炉边对谈，但从来没有真正深入聊过什么话题，所以这次有机会深聊，我特别期待。欢迎你。"
+    },
+    {
+      "en": "Gibson Biddle (03:27):\nGreat, Lenny. Thanks for having me. It's fun to virtually be in the same place at the same time. Someday we'll do that in person.",
+      "zh": "Gibson Biddle (03:27):\n太好了，Lenny。谢谢你邀请我。能在同一时间\"虚拟地\"待在同一个地方，挺有意思的。总有一天我们会面对面聊。"
+    },
+    {
+      "en": "Lenny (03:35):\nOh man, I can't wait. For folks that aren't that familiar with you, could you just share a very brief overview of your journey through product?",
+      "zh": "Lenny (03:35):\n天哪，我等不及了。对于还不太熟悉你的听众，能不能简单讲讲你在产品这条路上的经历？"
+    },
+    {
+      "en": "Gibson Biddle (03:43):\nIt's hard, because I'm older than dirt, to be very brief, but I'll give my best shot. The intro was, I discovered I loved teaching early. I ran a sailing school, took a year off from college. That was my first startup. And then, the three chapters of my life. The first one was in marketing, so I actually started in the mail room at an ad agency, and then went into account services and created a service that helped name new companies and products, like if you're in the Bay Area, the Versatel, or the Versateller, it's a Bank of America name.",
+      "zh": "Gibson Biddle (03:43):\n这有点难，因为我年纪比土还老，要讲得简短不容易，但我尽力。开场白是：我很早就发现自己热爱教学。我开过一家帆船学校，为此从大学休学了一年，那是我的第一次创业。接下来是我人生的三个篇章。第一章是做市场营销——我其实是从一家广告公司的收发室干起的，后来转到客户服务部门，还创立了一项帮新公司和新产品起名的服务。比如你在湾区的话，Versatel，或者说 Versateller，那就是美国银行（Bank of America）的一个名字。"
+    },
+    {
+      "en": "Lenny (04:10):\nI've always been so curious about that industry, but that's a discussion for another time.",
+      "zh": "Lenny (04:10):\n我一直对这个行业特别好奇，不过那是另一次的话题了。"
+    },
+    {
+      "en": "Gibson Biddle (04:14):\nOh yeah, well, we can come around to that. But at the end of the day, it's all about packaging and positioning and branding. And so, I was curious about that. I got good at it. And then, I lived in Silicon Valley, and I wanted to go into tech, and so I decided to go back to business school, and I went back to Tuck, which is at Dartmouth. It's the only ski... it's the only business school that has its own ski area, which is why I went there. It's in Hanover, New Hampshire.",
+      "zh": "Gibson Biddle (04:14):\n哦对，我们可以回头再聊那个。但说到底，这一行讲的就是包装、定位和品牌。我当时对这些很好奇，也做得不错。后来我住在硅谷，想进科技行业，于是决定回去读商学院，去了达特茅斯的 Tuck。它是唯一一所滑雪……唯一一所自带滑雪场的商学院，我就是冲这个去的。它在新罕布什尔州的汉诺威。"
+    },
+    {
+      "en": "Lenny (04:35):\nOkay, that feels like a product market fit for Gibson.",
+      "zh": "Lenny (04:35):\n好吧，这听起来就是 Gibson 的 product-market fit。"
+    },
+    {
+      "en": "Gibson Biddle (04:37):\nExactly. And then, after the school, this is the tech journey, I joined Electronic Arts. Punk kid in the right place at the right time. I joined in marketing, and then I switched over to product. It was a great place to learn product. They called it Producer College. I learned a ton, and my first startup was actually a joint venture between Electronic Arts and Disney. We created what's called EA Kits at the beginning, and that became Creative Wonders, and we sold that company to Mr. Wonderful from Shark Tank. He was the CEO of the Learning Company that made Reader Rabbit software and Oregon Trails. That dates me, because most of the listeners have probably played Oregon Trails as a kid.",
+      "zh": "Gibson Biddle (04:37):\n没错。毕业之后就进入科技这段旅程了，我加入了艺电（Electronic Arts）。一个愣头青，在对的时间出现在对的地点。我先是做市场，后来转到产品。那是个学产品的绝佳地方，他们管那儿叫\"制作人学院\"（Producer College）。我学到了海量东西。我的第一家创业公司其实是艺电和迪士尼的合资企业，一开始叫 EA Kits，后来变成了 Creative Wonders，我们把这家公司卖给了《创智赢家》（Shark Tank）里的\"完美先生\"（Mr. Wonderful）。他当时是 The Learning Company 的 CEO，那家公司做过 Reader Rabbit 和《俄勒冈之旅》（Oregon Trail）这些软件。这话一说就暴露年龄了，因为在座大多数听众小时候大概都玩过《俄勒冈之旅》。"
+    },
+    {
+      "en": "Lenny (05:13):\nDying of dysentery. That's what I remember.",
+      "zh": "Lenny (05:13):\n死于痢疾。我就记得这个。"
+    },
+    {
+      "en": "Gibson Biddle (05:15):\nYeah, yeah. And so, the product roles I grew up into, I call it a muckety muck, but a VP of product or a chief product officer. Joined Netflix in 2005. I left out some failed startups. That's important. It's important to let folks know I had some failed startups, but you can gloss over in the brief version. Netflix 2005, and then 2010 I went back to my heart, which is teaching. Chegg was a textbook rental and homework help company. It continues to exist. We took that public sort of 2014.",
+      "zh": "Gibson Biddle (05:15):\n对对。后来我一路做到的产品岗位，我管它叫\"大人物\"（muckety muck），也就是产品副总裁或首席产品官。2005 年加入 Netflix。中间我略过了几家失败的创业公司——这点很重要，得让大家知道我也搞砸过几家创业公司，只是在简短版本里可以一笔带过。2005 年 Netflix，然后 2010 年我回归了自己的初心，也就是教学。Chegg 是一家做教材租赁和作业辅导的公司，现在还在。我们大概在 2014 年把它做上市了。"
+    },
+    {
+      "en": "Gibson Biddle (05:44):\nAnd then, last five years I stopped direct deposit, and I'm really back to the coda in my career. I'm back to teaching, which I really love to do. So I do talks, workshops all over the world. I do more writing, which really saves my voice, and then experiment with different ways to really try to be helpful to product leaders around the world.",
+      "zh": "Gibson Biddle (05:44):\n最近这五年，我停掉了工资直存（direct deposit），真正回到了职业生涯的尾声乐章（coda）。我又回到教学，这是我真心热爱的事。所以我在世界各地做演讲、办工作坊，也写更多东西——写作真的很省嗓子——同时尝试各种方式，努力给全世界的产品负责人提供实实在在的帮助。"
+    },
+    {
+      "en": "Lenny (06:02):\nAwesome. We're going to be spending time digging into some of that stuff. Did you describe this point in your career as stopping direct deposit?",
+      "zh": "Lenny (06:02):\n太棒了。我们待会儿会花时间深入聊聊其中一些内容。你刚才把职业生涯的这个阶段形容成\"停掉工资直存\"？"
+    },
+    {
+      "en": "Gibson Biddle (06:08):\nI did.",
+      "zh": "Gibson Biddle (06:08):\n是的。"
+    },
+    {
+      "en": "Lenny (06:09):\nThat's amazing. Wow. I've never heard it that way.",
+      "zh": "Lenny (06:09):\n太妙了。哇，我从没听过这种说法。"
+    },
+    {
+      "en": "Gibson Biddle (06:14):\nAt least you understood that.",
+      "zh": "Gibson Biddle (06:14):\n至少你听懂了。"
+    },
+    {
+      "en": "Lenny (06:15):\nI totally get that. Amazing. So, a question I ask folks in your line of work especially is, how many PMs would you say you've helped train, free workshops and advising and online courses, and anything else you've done?",
+      "zh": "Lenny (06:15):\n我完全懂。太妙了。那么，有个问题我尤其爱问你这类从业者：算上免费工作坊、顾问咨询、线上课程，以及你做过的其他所有事情，你觉得自己一共帮助培养过多少产品经理？"
+    },
+    {
+      "en": "Gibson Biddle (06:28):\nI thought it was going to be a, how many PMs does it take to screw in a light bulb? I thought it was going to be a joke. Yeah, yeah. Okay, my SWAG. SWAG is a stupid wild-ass guess, important idea. So, my guess is, in real life I've worked with product leaders where I was in the building with them. It would be like 500 to 1000. When I would manage an organization, there might be 200 or 300 people in it. So, that's in real life.",
+      "zh": "Gibson Biddle (06:28):\n我还以为你要问\"换一个灯泡需要几个产品经理\"呢，以为是个段子。哈哈，好吧。说说我的 SWAG。SWAG 就是 stupid wild-ass guess，瞎蒙一通的粗估，这是个重要的概念。我猜，现实中真正和我共事过、我在同一栋楼里带过的产品负责人，大概有 500 到 1000 人。我管理一个组织的时候，里面可能有两三百号人。这是线下的部分。"
+    },
+    {
+      "en": "Gibson Biddle (06:53):\nThe next one would be via talks, workshops, newsletter. That's probably, I kind of can SWAG my way into that. Probably 50 to 100,000 a year. The reason I sort of know, I'm a feedback freak, so there's a Survey Monkey at the end of everything I do. So for instance, every morning I wake up, it's always feedback for the same talk. I did a Branding for Builders talk for Product School and there'll be like 10 surveys. I've got like 6,000 surveys for that. They're all watching and recording. My guess is, that means like 60,000 people have watched that one video, for instance.",
+      "zh": "Gibson Biddle (06:53):\n下一个渠道是演讲、工作坊和 newsletter。这个我大概也能 SWAG 出来，一年可能有五万到十万人。我之所以心里有点数，是因为我是个反馈狂——我做的每件事最后都会挂一个 SurveyMonkey 问卷。比如每天早上醒来，看到的都是同一场演讲的反馈。我给 Product School 做过一场叫《Branding for Builders》的演讲，一次就有十来份问卷，那场演讲我攒了差不多六千份问卷。他们都是看了录播的。所以我猜，光那一个视频，大概就有六万人看过。"
+    },
+    {
+      "en": "Gibson Biddle (07:26):\nAnyways, and then lifetime, it's probably getting into 500,000 to a million. So, that's my SWAG. I could be 2X wrong on either side.",
+      "zh": "Gibson Biddle (07:26):\n总之，再算上整个职业生涯累计的话， probably 五十万到一百万人。这就是我的 SWAG，往哪边偏两倍都有可能。"
+    },
+    {
+      "en": "Lenny (07:34):\nOkay, a million, potentially.",
+      "zh": "Lenny (07:34):\n好，可能有一百万。"
+    },
+    {
+      "en": "Gibson Biddle (07:36):\nWell, your number's bigger. You could just go off of, what, 115,000 subscribers your newsletter?",
+      "zh": "Gibson Biddle (07:36):\n你的数字更大。你直接拿 newsletter 的订阅数算就行了吧，十一万五千？"
+    },
+    {
+      "en": "Lenny (07:43):\nYeah.",
+      "zh": "Lenny (07:43):\n对。"
+    },
+    {
+      "en": "Gibson Biddle (07:44):\nYou're getting to a billion, Lenny. You're going to get to the next level. 500 million to a billion.",
+      "zh": "Gibson Biddle (07:44):\n你要奔着十亿去了，Lenny。你会进到下一个量级：五亿到十亿。"
+    },
+    {
+      "en": "Lenny (07:49):\nI feel like the level that you've helped PMs is at a deeper level for most of the folks, especially the courses you've done and things like that. So, it's a little hard to compare. But anyway, that's really impressive, and I feel like when I ask people this question, I feel like this is going to be a high bar to meet.",
+      "zh": "Lenny (07:49):\n我觉得你对产品经理的帮助，对大多数人来说是在更深的层面上，尤其是你做的那些课程之类的。所以这两者不太好比。不过话说回来，这真的很了不起。我感觉以后我再问别人这个问题，这就是个很难够到的标杆了。"
+    },
+    {
+      "en": "Lenny (08:04):\nSo, I'm excited to dig into a lot of the stuff that you've learned along this journey. Maybe the area you spend most of your time on is helping PMs build their product strategy, muscle through your workshops, and you have these legendary Medium posts about product strategy. So, I'd love to spend the majority of our time talking through just helping people build this muscle. And maybe just start, you have this really simple model for describing what product strategy should be for companies: to delight customers in hard to copy margin enhancing ways. So, there's kind of these three parts, customers, hard to copy, margin enhancing. I'd love to just kind of hear your take on each of these three parts, how you came up with this, and then maybe a story or two of how you relied on this and used this at Netflix.",
+      "zh": "Lenny (08:04):\n所以我很期待深入聊聊你这一路学到的东西。你花时间最多的领域，可能就是通过工作坊帮产品经理练出产品策略这块肌肉，你还写过几篇关于产品策略的传奇 Medium 文章。我想把大部分时间用来聊怎么帮大家练出这块肌肉。要不就先从这儿开始：你有一个非常简洁的模型，用来描述公司的产品策略应该是什么——以难以复制、提升利润的方式取悦用户（to delight customers in hard to copy, margin enhancing ways）。这里其实有三个部分：用户、难以复制、提升利润。我很想听听你对这三部分各自的看法，你是怎么想出这套东西的，再讲一两个你在 Netflix 依靠它、运用它的故事。"
+    },
+    {
+      "en": "Gibson Biddle (08:42):\nSure. You got the model right. And I mean, the short answer is, I definitely learned it from Reed Hastings when I started at Netflix. Actually, he did a reference check to a friend of mine, checking up on me, and the only question he asked my pal, whose name is John Daz, was, \"Hey, John, is Gib ready? Can Gib delight customers?\" That was the only question he asked in the reference check.",
+      "zh": "Gibson Biddle (08:42):\n没问题，模型你说对了。简短的回答是：这确实是我刚进 Netflix 时从 Reed Hastings 那儿学来的。实际上，他当时找我的一位朋友做背景调查，了解我的情况，而他只问了我这位叫 John Daz 的朋友一个问题：“John，Gib 准备好了吗？Gib 能取悦用户吗？”整场背景调查他就问了这一个。"
+    },
+    {
+      "en": "Gibson Biddle (09:05):\nLuckily, I built really delightful kids software. Back then, people were talking about satisfying customers, listening carefully, understanding them, et cetera. And the delight, it just said, no, no, no. The job is to delight customers. Like Peter Thiel, his book, From Zero to One. The job of an entrepreneur at the beginning is just to find out something that's 10X better. Delight is trying to work in that magnitude.",
+      "zh": "Gibson Biddle (09:05):\n幸运的是，我做过非常讨孩子喜欢的软件。那时候大家讲的是让用户满意、认真倾听、理解他们等等。而“取悦”这个词就是在说：不不不，你的工作是取悦用户。就像 Peter Thiel 在《从 0 到 1》里说的，创业者一开始的任务就是找出某个好上十倍的东西。“取悦”追求的就是那个量级。"
+    },
+    {
+      "en": "Gibson Biddle (09:28):\nThe hard to copy part, definitely I learned that. I had a product leader who worked for me, his name was HB Mock. He was focused on the non-member page. That's where people sign up for. They put in their email, their credit card, they would get a free trial. He'd looked like crap, like everything at startups sucks at the beginning, but he put a happy family on the couch on this screen, and that's where you put in your email. And that got a lot more people engaged. And so, it delighted customers, but it was helping to build the business, because more folks were setting up for a free trial.",
+      "zh": "Gibson Biddle (09:28):\n“难以复制”这部分，我也是学来的。我手下有位产品负责人叫 HB Mock，他负责非会员页面，也就是人们注册的地方：填邮箱、填信用卡，然后拿到免费试用。那页面一开始很烂——创业公司早期什么都烂——但他在页面上放了一家人其乐融融坐在沙发上的画面，你就在那儿填邮箱。结果参与的人多了很多。所以它取悦了用户，同时也在帮着把生意做起来，因为更多人来开通免费试用了。"
+    },
+    {
+      "en": "Gibson Biddle (09:58):\nI'm like, that's great HB, but I'll bet my paycheck that within a week, Blockbuster's going to put a happy family on their couch, too. And this is the problem of doing things that are easy to copy. So in the long term, if you can delight customers and create hard to copy advantage, things are just a lot better.",
+      "zh": "Gibson Biddle (09:58):\n我就说，HB 这很棒，但我敢拿我的工资打赌，一周之内 Blockbuster 也会在他们页面上放一张一家人坐沙发的照片。这就是做容易被复制的事情的问题所在。所以长期来看，如果你既能取悦用户，又能建立难以复制的优势，情况就会好得多。"
+    },
+    {
+      "en": "Gibson Biddle (10:17):\nAnd so the last phrase, margin enhancement, that's just a fancy phrase for making money. Margin technically would mean profit. I just gave you example with that non-member page, with the happy family on the couch. It delights folks, it helps build a better business, but in that case, Blockbuster was able to copy it.",
+      "zh": "Gibson Biddle (10:17):\n最后一个短语，“提升利润”，说白了就是赚钱。严格来说 margin 指的是利润。我刚举的那个非会员页面的例子——沙发上幸福的一家人——它取悦了用户，也帮着把生意做得更好，但在那个案例里，Blockbuster 是能抄走的。"
+    },
+    {
+      "en": "Gibson Biddle (10:37):\nSo, that's the model. The hardest part in that model is, how do you balance delight versus margin? So if Netflix said, hey, everybody, you're paying $20 bucks a day, but you're going to get exactly the same service tomorrow for $5 bucks a month, you'd be just like, this is fricking awesome. You'd be really delighted. But Netflix would not, the business wouldn't work.",
+      "zh": "Gibson Biddle (10:37):\n这就是那个模型。模型里最难的部分是：怎么在“取悦”和“利润”之间做平衡？假如 Netflix 说，各位，你们现在每天付 20 美元，但明天开始同样的服务只要每月 5 美元，你肯定觉得这也太爽了吧，你会非常开心。但 Netflix 不行，这门生意就跑不通了。"
+    },
+    {
+      "en": "Gibson Biddle (10:56):\nSo, one of the first places we sort of experiment on how to evaluate trade offs between delight and margin, in the old days, Netflix was a DVD by mail company, and if you ask customers what they wanted, then they all said the same thing. I want my new release DVDs faster, right? Back then, most customers would have to wait a week or two or four weeks. Back then, a movie came out in the theater, two months later it came out on DVD. We just couldn't afford to buy for that initial demand. So, the way it worked was, some people got it the next day in the mail, and some people had to wait two months.",
+      "zh": "Gibson Biddle (10:56):\n我们最早试着评估“取悦”与“利润”之间取舍的地方之一是这样的：早年 Netflix 是一家 DVD 邮寄公司，你要是问用户想要什么，所有人都说同一句话——我想更快拿到新片 DVD，对吧？那时候大多数用户得等一周、两周甚至四周。当时一部电影在影院上映，两个月后才出 DVD，我们买不起足够多的碟来满足最初那波需求。所以实际情况是：有些人第二天就收到了，有些人得等两个月。"
+    },
+    {
+      "en": "Gibson Biddle (11:31):\nAnd so, the A/B test we set up, we said, okay, everybody says they want this, in focus groups and qualitative and surveys. Well, let's A/B test and see what we really learn. So, the AB test was called the Perfect New Release Test. Imagine we're at about a million customers circa 2005. 10,000 peeps are in a test cell. They get their new release DVD the next day in the mail. Awesome, right? And the control gets it whenever. Let's say, average maybe two weeks later.",
+      "zh": "Gibson Biddle (11:31):\n于是我们做了个 A/B 测试。我们说，好吧，焦点小组、定性访谈、问卷里所有人都说想要这个，那我们就 A/B 测一下，看看到底能学到什么。这个测试叫“完美新片测试”（Perfect New Release Test）。设想一下，2005 年前后我们大概有一百万用户，其中一万人被放进实验组，他们第二天就能收到新片 DVD，很爽对吧？对照组则是什么时候到算什么时候，平均大概两周之后。"
+    },
+    {
+      "en": "Gibson Biddle (12:01):\nAnd so, the way we measure delight in this A/B test is, will you improve retention for the folks that are getting their DVD the next day in the mail? That's how we measured, it was retention. When Netflix started, it was like 10% canceled every month. 2005, it was about four and a half percent canceled every month. Today it's about 2% cancel every month. So, I'll just put it back to you. Do you think, when we looked at the AB test results... By the way, you can't get this wrong, Lenny, so just relax.",
+      "zh": "Gibson Biddle (12:01):\n在这个 A/B 测试里，我们衡量“取悦”的方式是：那些第二天就收到 DVD 的人，留存率会不会提高？我们就是靠留存来衡量的。Netflix 刚起步时，每个月大概有 10% 的用户取消订阅；2005 年是每月约 4.5%；今天大约是每月 2%。那我把问题抛回给你：你觉得我们看 A/B 测试结果的时候……顺便说一句，Lenny，这题你怎么答都不会错，放松点。"
+    },
+    {
+      "en": "Lenny (12:35):\nExcellent.",
+      "zh": "Lenny (12:35):\n太好了。"
+    },
+    {
+      "en": "Gibson Biddle (12:35):\nDo you think the Perfect New Release Experience improved retention?",
+      "zh": "Gibson Biddle (12:35):\n你觉得“完美新片体验”提升了留存吗？"
+    },
+    {
+      "en": "Lenny (12:40):\nMy guess is, because you're telling this story, it's going to be a surprise, and I would guess that it did not.",
+      "zh": "Lenny (12:40):\n我猜，既然你专门讲这个故事，结果肯定出人意料，所以我猜是没有。"
+    },
+    {
+      "en": "Gibson Biddle (12:45):\nOkay, so your guess is we won't see an improvement in retention. And I'm guessing people listening to us right now, there's going to be some folks that, oh, shit, yes, that's what everybody's asking for. Of course we should deliver it to them, right? Well, in this case, both right, right? We saw a very small change in retention. That was the surprise. And so, it went from something like 4.5% canceled in the control. It was 4.45. Very small change. We can measure it.",
+      "zh": "Gibson Biddle (12:45):\n好，你猜留存没有改善。我估计现在正在听我们节目的人里，也有一些会想：搞什么，这不就是所有人都在要的东西吗？当然应该给他们啊，对吧？其实在这个案例里，两边都对。我们看到的留存变化非常小，这就是意外之处。对照组大概是 4.5% 的取消率，实验组是 4.45%，变化极小，但我们能测出来。"
+    },
+    {
+      "en": "Gibson Biddle (13:13):\nAnd so, now you get in the math of delight versus margin. If you push this out to all million customers, you would essentially save 5,000 customers. And so, what's the value in saving 5,000 customers? The way we valued it, we said, well we've got 5,000 customers. The lifetime value of a customer then was a hundred bucks. And then we multiplied it by two, which is our word of mouth factor. So our theory was, if you loved it, Lenny, you'd tell your friends about it, you'd rave about it, and you'd bring in one other customer for free into Netflix. And so, we used this 2X word of mouth factor. And so if you do that math, it was worth about a million bucks to us as a company.",
+      "zh": "Gibson Biddle (13:13):\n接下来就要算“取悦”与“利润”这笔账了。如果把这个推广到全部一百万用户，你基本上能多留住五千个用户。那留住五千个用户值多少钱？我们的算法是：好，我们有五千个用户，当时一个用户的终身价值是一百美元，然后再乘以二，这是我们的口碑系数。我们的理论是，Lenny，如果你特别喜欢这个服务，你会告诉朋友、会到处夸，从而免费给 Netflix 带来另一个用户。所以我们用了这个两倍的口碑系数。这么一算，对公司来说大约值一百万美元。"
+    },
+    {
+      "en": "Gibson Biddle (13:52):\nSo now you get into, okay, what's the cost of that additional inventory? And the answer was $5 million bucks. So on one hand, you're bringing in a million bucks of value by retaining more customers, but you're spending $5 million more, so it doesn't seem to make sense.",
+      "zh": "Gibson Biddle (13:52):\n那再看成本：多买这些碟片要花多少钱？答案是五百万美元。所以一边是靠留住更多用户带来一百万美元的价值，另一边是多花五百万美元，看起来就不划算了。"
+    },
+    {
+      "en": "Gibson Biddle (14:06):\nOkay, so easy question. I don't overthink this one, Lenny. Would you roll this out to all customers?",
+      "zh": "Gibson Biddle (14:06):\n好，简单的问题，这题我不为难你，Lenny。你会把它推给所有用户吗？"
+    },
+    {
+      "en": "Lenny (14:10):\nI would not.",
+      "zh": "Lenny (14:10):\n我不会。"
+    },
+    {
+      "en": "Gibson Biddle (14:11):\nYou would not. Okay. Can you help build an argument for somebody who would choose to roll it out?",
+      "zh": "Gibson Biddle (14:11):\n你不会。好。那你能帮那些选择推广的人构建一套理由吗？"
+    },
+    {
+      "en": "Lenny (14:17):\nOh, no. Give me the hint. I'll take it.",
+      "zh": "Lenny (14:17):\n噢，不行。给我点提示吧，我接着。"
+    },
+    {
+      "en": "Gibson Biddle (14:18):\nThe hint was, there was an assumption in my formula. I said 5,000 customers times $100 bucks lifetime value, times a 2X word of mouth. So the argument for why somebody might do it, they disagree with the 2X word of mouth, and what the algorithm is.",
+      "zh": "Gibson Biddle (14:18):\n提示是，我那个公式里有一个假设。我说的是 5,000 个客户乘以 100 美元的终身价值，再乘以 2 倍的口碑效应。所以如果有人反对这么做，理由就是他不认同这个 2 倍口碑，以及背后的算法。"
+    },
+    {
+      "en": "Lenny (14:33):\nYeah, I see where this is going. Basically, the experience is so much better that word of mouth increases. It's so delightful.",
+      "zh": "Lenny (14:33):\n嗯，我明白你的意思了。基本上就是体验好得多，口碑随之提升。它太让人惊喜了。"
+    },
+    {
+      "en": "Gibson Biddle (14:38):\nYeah. Amazon would use a 10X, right? And so, sort of a wash there. You'd probably lean forward and do it. We actually worked hard to try to isolate what that word of mouth factor was. It was really frustrating. And then, the reality was, Barry McCarthy was the CFO. He was apoplectic about the idea of using a 2X, because it means you'll invest more in building a better product. If you let the product team use 10x, Barry's like, \"We don't have the money. We don't have the money to spend $5 million on DVDs.\"",
+      "zh": "Gibson Biddle (14:38):\n对。亚马逊会用 10 倍，对吧？这么一算基本就抵平了，你大概会倾向于放手去做。我们当时其实很努力地想把那个口碑系数单独测算出来，过程特别让人抓狂。而现实是，当时的 CFO 是 Barry McCarthy，他对用 2 倍这个数简直要暴跳如雷，因为这意味着你要在打造更好的产品上投入更多钱。如果你让产品团队用 10 倍，Barry 就会说：\"我们没这个钱。我们没有 500 万美元去买 DVD。\""
+    },
+    {
+      "en": "Gibson Biddle (15:03):\nAnyways, this is where we sort of refined our thinking about the model of delighting customers in hard to copy, margin enhancing ways. Pop quiz, I know the answer, Lenny, but want everybody else thinking about it. What makes Netflix hard to copy?",
+      "zh": "Gibson Biddle (15:03):\n总之，我们就是在这个过程中不断打磨自己的思路，形成了那个模型：以难以复制、能提升利润率的方式取悦用户。来个小测验，Lenny，我知道答案，但我想让其他人也一起想想。是什么让 Netflix 难以被复制？"
+    },
+    {
+      "en": "Lenny (15:18):\nThe licensing deals and content that they're creating.",
+      "zh": "Lenny (15:18):\n版权授权协议，还有他们自己制作的内容。"
+    },
+    {
+      "en": "Gibson Biddle (15:22):\nOriginal content, yeah. Keep going.",
+      "zh": "Gibson Biddle (15:22):\n原创内容，对。继续。"
+    },
+    {
+      "en": "Lenny (15:24):\nTheir brand that they've built over time.",
+      "zh": "Lenny (15:24):\n他们多年积累起来的品牌。"
+    },
+    {
+      "en": "Gibson Biddle (15:26):\nYou trust them with their credit card every month for $20 bucks, right?",
+      "zh": "Gibson Biddle (15:26):\n你每个月都放心把信用卡交给他们扣 20 美元，对吧？"
+    },
+    {
+      "en": "Lenny (15:28):\nOh, absolutely. I think I've been a customer for five years.",
+      "zh": "Lenny (15:28):\n哦，那当然。我好像已经当了五年用户了。"
+    },
+    {
+      "en": "Gibson Biddle (15:31):\nYeah, yeah. What else makes them hard to copy?",
+      "zh": "Gibson Biddle (15:31):\n是啊，是啊。还有什么让他们难以被复制？"
+    },
+    {
+      "en": "Lenny (15:34):\nI imagine, their tech that used to be the ranking algorithm recommendation engine.",
+      "zh": "Lenny (15:34):\n我猜是他们的技术，以前主要是排序算法、推荐引擎。"
+    },
+    {
+      "en": "Gibson Biddle (15:37):\nYeah, so there's unique technology. Personalization is a great example. You just brought that up. There's only one other idea that I think is... Well, there's probably be two others for Netflix. So keep going, dig deep.",
+      "zh": "Gibson Biddle (15:37):\n对，所以有独特的技术。个性化就是个很好的例子，你刚提到了。我觉得还有一个点是……嗯，对 Netflix 来说可能还有两个。继续想，往深处挖。"
+    },
+    {
+      "en": "Lenny (15:48):\nMaybe, I don't know if this is an answer you're thinking, but just the talent they've built up over time is probably something.",
+      "zh": "Lenny (15:48):\n也许吧，我不知道这是不是你想要的答案，但他们多年培养起来的人才，应该也算一项。"
+    },
+    {
+      "en": "Gibson Biddle (15:53):\nThat's really interesting. People go to culture, and then I sort of specify, what makes the Netflix product hard to copy? So, I won't allow that one.",
+      "zh": "Gibson Biddle (15:53):\n这个很有意思。大家往往会说到文化，然后我会把问题收窄一下：是什么让 Netflix 的**产品**难以被复制？所以这个答案我不收。"
+    },
+    {
+      "en": "Lenny (16:01):\nOh, man.",
+      "zh": "Lenny (16:01):\n唉，天哪。"
+    },
+    {
+      "en": "Gibson Biddle (16:02):\nOkay, keep going.",
+      "zh": "Gibson Biddle (16:02):\n好吧，继续。"
+    },
+    {
+      "en": "Lenny (16:03):\nWhat makes Netflix hard to copy?",
+      "zh": "Lenny (16:03):\n是什么让 Netflix 难以被复制？"
+    },
+    {
+      "en": "Gibson Biddle (16:05):\nI'll give you one clue.",
+      "zh": "Gibson Biddle (16:05):\n我给你一条线索。"
+    },
+    {
+      "en": "Lenny (16:06):\nOkay.",
+      "zh": "Lenny (16:06):\n好。"
+    },
+    {
+      "en": "Gibson Biddle (16:06):\nWhat made Facebook wicked hard to copy?",
+      "zh": "Gibson Biddle (16:06):\n是什么让 Facebook 极其难以被复制？"
+    },
+    {
+      "en": "Lenny (16:08):\nTheir network effects and growth loops.",
+      "zh": "Lenny (16:08):\n他们的网络效应和增长循环。"
+    },
+    {
+      "en": "Gibson Biddle (16:12):\nYeah, yeah. We actually tried to experiment with friends and social, getting movie ideas from your friends. The idea is, your friends were on the network, you wouldn't want to leave. And you'd also get great movie ideas. By the way, that was a failed hypothesis.",
+      "zh": "Gibson Biddle (16:12):\n对，对。我们其实试过做好友和社交功能，让你从朋友那里获得看片的灵感。想法是：你的朋友都在这个网络里，你就不想离开了，同时你还能得到很棒的片单推荐。顺便说一句，那是个失败的假设。"
+    },
+    {
+      "en": "Lenny (16:25):\nRight, I was just going to say, I remember that did not work out. I don't see it anywhere.",
+      "zh": "Lenny (16:25):\n对，我正想说，我记得那个没做成。我现在哪儿都没看到它。"
+    },
+    {
+      "en": "Gibson Biddle (16:28):\nYeah. It did not work out. Yeah, I guess we could make an argument today, every screen in the world is magically prewired so you can watch Netflix anytime, anywhere. There's sort of a kind of flywheel or network effect at work. But anyways, that's great. So, that's just a model. But I have found that model to be helpful in my thinking a bunch of times.",
+      "zh": "Gibson Biddle (16:28):\n是啊，没做成。不过我想今天我们可以这样论证：全世界每一块屏幕都被神奇地预装好了线路，让你随时随地都能看 Netflix。这里头有某种飞轮或网络效应在起作用。总之，这挺好的。所以这只是个模型，但我发现它在我很多次思考中都很有帮助。"
+    },
+    {
+      "en": "Lenny (16:44):\nThere's a couple things I wanted to follow up on there, because there's a lot there. One is this idea of testing the ideal almost, and kind of working backwards from that. That's something I always find found really helpful. Is that something that you espouse and find to be really powerful?",
+      "zh": "Lenny (16:44):\n这里有几点我想追问一下，因为信息量很大。一个是先设想近乎理想的状态，再从那儿倒推回来的思路。我一直觉得这个方法特别有用。你也推崇它、觉得它很有威力吗？"
+    },
+    {
+      "en": "Gibson Biddle (16:58):\nHonestly, I think of these product strategies as these high level theories, these hypotheses about how you will delight customers in hard to copy, margin enhancing ways. I just gave a failed hypothesis, the social one. You actually brought up a winning hypothesis. Personalization delights customers, because it makes it easier to find movies you'll love. It's hard to copy. Netflix sort of knows the movie tastes of a billion people worldwide. That's 222 members times about five profiles per. And then the margin, this is an interesting one.",
+      "zh": "Gibson Biddle (16:58):\n说实话，我把这些产品策略看作高层次的理论，是关于你将如何以难以复制、能提升利润率的方式取悦用户的假设。我刚讲了一个失败的假设，就是社交那个。而你其实提到了一个成功的假设：个性化能取悦用户，因为它让你更容易找到自己会喜欢的片子。它难以被复制——Netflix 大致掌握了全球十亿人的观影口味。也就是 2.22 亿会员，乘以每人约五个用户档案。然后是利润率，这一点挺有意思。"
+    },
+    {
+      "en": "Gibson Biddle (17:27):\nWhen Netflix is making an investment in a TV show or movie, they kind of can guess how many people will watch it. So, they guessed that 100 million people would watch Stranger Things, so they were willing to invest $500 million. They guessed that 20 million people would watch BoJack Horseman, I'm a freak, so they're willing to make $100 million. I call that right sizing the investment, but that's how personalization helps Netflix to build margin, or to build a better business.",
+      "zh": "Gibson Biddle (17:27):\nNetflix 在投一部剧或一部电影时，大致能估出会有多少人看。比如他们估计有一亿人会看《怪奇物语》，所以愿意投 5 亿美元。他们估计有两千万人会看《马男波杰克》——我就是那种怪咖——所以愿意投 1 亿美元。我把这叫作\"给投资定合适的规模\"（right sizing the investment），这就是个性化帮 Netflix 建立利润率、或者说建立更好生意的方式。"
+    },
+    {
+      "en": "Gibson Biddle (17:54):\nAnyways, back to your original question. I mainly was just trying to find these high level theories and hypotheses that I hoped would delight in hard to copy, margin enhancing ways. The reality was, we'd have 10 ideas and probably six of them would fail, but a lot of value in the three or the four that worked.",
+      "zh": "Gibson Biddle (17:54):\n总之，回到你最初的问题。我主要就是想找出这些高层次的理论和假设，希望它们能以难以复制、提升利润率的方式取悦用户。现实是，我们可能有 10 个想法，其中大概六个会失败，但成功的那三四个能带来大量价值。"
+    },
+    {
+      "en": "Gibson Biddle (18:10):\nWhen we went to TV based systems, we actually couldn't A/B test at first, so we were going back to qual and they were looking over people's shoulders, and focus groups, et cetera. But eventually, Netflix could A/B test what's a good experience on a TV based system. They have server based systems now where they can create different experiences for different folks. So I guess my short answer was, so hard to find these product strategies that worked. There was no notion of building a perfect experience of all these things together, so we just took it one theory at a time.",
+      "zh": "Gibson Biddle (18:10):\n当我们转向基于电视的系统时，一开始其实没法做 A/B 测试，所以又回到了定性研究：站在用户身后观察、焦点小组等等。但最终 Netflix 也能在电视系统上做 A/B 测试，验证什么样的体验才算好。现在他们用的是服务端系统，可以为不同人群创造不同的体验。所以我的简短回答大概是：找到真正有效的产品策略太难了。当时根本没有\"把所有这些东西拼成一个完美体验\"的概念，我们就是一个理论一个理论地试。"
+    },
+    {
+      "en": "Lenny (18:40):\nGot it. And then, on that concept of delight, I always wanted to ask you this question. I've never had a chance. For B2B, do you find this is also something companies should really prioritize and do? Because not a lot of B2B products are delightful, and a lot of them are still really successful. How do you think about that kind of framework in B2B?",
+      "zh": "Lenny (18:40):\n明白了。然后关于\"取悦\"这个概念，有个问题我一直想问你，一直没机会。对 B2B 来说，你觉得这也是公司应该真正优先去做的事吗？因为很多 B2B 产品并不令人愉悦，但依然非常成功。你怎么看这套框架在 B2B 里的适用性？"
+    },
+    {
+      "en": "Gibson Biddle (18:55):\nOkay, first, I think that most all of the frameworks I use work for both consumer and B2B. Personally, I've spent my whole career on consumer. The thing about consumer is, you're sort of trying to catch lightning in a bottle, right? Where enterprise, you can actually walk into it a little bit more thoughtfully. You can always find your first customers, et cetera.",
+      "zh": "Gibson Biddle (18:55):\n好，首先，我认为我用的几乎所有框架，对消费级和 B2B 都适用。就我个人而言，整个职业生涯都在做消费级产品。消费级的特点是，你有点像要把闪电装进瓶子里，对吧？而企业级，你可以更有章法地一步步走进去，总能先找到你的第一批客户，等等。"
+    },
+    {
+      "en": "Gibson Biddle (19:15):\nAnyways, I was thinking about what's different. For instance, one of the hard to copy advantages of B2B is switching costs, right? I didn't bring that up in the context of Netflix. It's wicked hard to cancel. It's wicked easy to cancel Netflix and restart Disney+, whatever you want to do.",
+      "zh": "Gibson Biddle (19:15):\n总之，我当时在想有什么不一样。比如说，B2B 的一项难以复制的优势是转换成本，对吧？我在讲 Netflix 时没提这一点。取消 Netflix 一点都不难，反而极其容易——退掉 Netflix、重新订 Disney+，随你怎么折腾。"
+    },
+    {
+      "en": "Gibson Biddle (19:29):\nI was thinking about, I used to complain that the user interface for B2B software was horrible, and it's like, you've got to do better than this. And of course, at Netflix we proved that a simple, easy experience actually improves retention. So I would advocate, this is important, and they would explain to me all the basics. Hey, Gib. Actually, one of the basics surprised me. The people that are using our software are using it 10, 12, 14 hours a day. That's very different from a Netflix experience. And in fact, they want and need to engage in the complexity. There's stuff that they're trying to do that is really complex.",
+      "zh": "Gibson Biddle (19:29):\n我还想到，我以前老抱怨 B2B 软件的用户界面糟糕透顶，心想你们总得做得比这好一点吧。当然，在 Netflix 我们证明了简单、易用的体验确实能提升留存。所以我会主张这件事很重要，而他们就会给我讲那些基本道理。嘿，Gib，其实有一条 basics 让我挺意外：用我们软件的人，一天要用 10 小时、12 小时、14 小时。这跟 Netflix 的使用体验完全不同。而且事实上，他们想要、也需要深入那些复杂功能，因为他们要做的事情本身就非常复杂。"
+    },
+    {
+      "en": "Gibson Biddle (20:07):\nYou can just think about our use of spreadsheets to build a cash flow statement. I'm highlighting some differences, but the model I think is still there. If you're starting a punk B2B SaaS company, I think at the end of the day, you're trying to find something that's 10X better than what's currently out there today, and then over time, your hard to copy advantage. It will be different from Netflix. It'll be different for every startup. But if you can delight your customers in these hard to copy ways, that also builds a business.",
+      "zh": "Gibson Biddle (20:07):\n你可以想想我们用电子表格做现金流量表的情形。我是在强调一些差异，但我认为那个模型依然成立。如果你要开一家小小的 B2B SaaS 公司，我觉得归根结底，你是想找到比市面上现有方案好 10 倍的东西，然后随着时间推移，建立起你难以复制的优势。它会跟 Netflix 不一样，每家创业公司都不一样。但如果你能以这些难以复制的方式取悦用户，同时还能把生意做起来，那就成了。"
+    },
+    {
+      "en": "Gibson Biddle (20:36):\nI mean, the reason you do that, you want to feel like you don't have to compete with peeps, really. You don't like it when you're always on guard about what your competitors should do. You sort of want to get to this place where you don't really care, and your sort of true North is okay, how can we best serve our customer? And that's what I really love about that particular model.",
+      "zh": "Gibson Biddle (20:36):\n我是说，你之所以这么做，是因为你想有一种不必跟同行贴身缠斗的感觉。老是提防竞争对手下一步要干什么，那种滋味不好受。你希望走到一个位置：你其实不太在意他们，你的北极星就是——好，我们怎样才能最好地服务客户？这正是我特别喜欢那个模型的地方。"
+    },
+    {
+      "en": "Gibson Biddle (20:53):\nLenny, I would be very careful about anything I say about enterprise and B2B, because I've spent zero hours in this, okay? Now, you said half of my audience is in B2B and enterprise, and you hear a lot about the consumerization of enterprise software, and I think that's good. I think that's helpful and important.",
+      "zh": "Gibson Biddle (20:53):\nLenny，我说的任何关于企业级和 B2B 的话，你都得非常小心地听，因为我在这上面花的时间是零小时，明白吗？你说我的听众里有一半是做 B2B 和企业级的，而大家经常听到\"企业软件消费化\"这个说法，我觉得这是好事。我认为这很有帮助，也很重要。"
+    },
+    {
+      "en": "Lenny (21:13):\nAwesome. That's a really helpful caveat for folks listening, that if you're building a B2B business, maybe don't follow all this advice to the letter. But I imagine there's still a lot you can pull out.",
+      "zh": "Lenny (21:13):\n太好了。这个提醒对正在收听的人很有帮助——如果你在做 B2B 业务，也许别把这些建议一字不差地照搬。不过我想，里面还是有很多东西可以借鉴。"
+    },
+    {
+      "en": "Gibson Biddle (21:21):\nWell, honestly, it's so idiosyncratic. It's going to be different for each company, or each startup, or different stage. And that's why the tools, the models, the frameworks I use, they have to work generally, but then people have to apply their own good judgment.",
+      "zh": "Gibson Biddle (21:21):\n说实话，这事儿特别因人而异。每家公司、每家创业公司、每个不同阶段，情况都不一样。所以我用的那些工具、模型、框架，必须在普遍意义上成立，但接下来还得靠每个人自己的判断力去应用。"
+    },
+    {
+      "en": "Lenny (21:33):\nSweet. Okay. What I'd love to do is get a little more concrete using this model, and go through a few examples of how you may have thought through problems you were tackling at Netflix through this lens, to kind of see how it actually works in practice. Does that sound good?",
+      "zh": "Lenny (21:33):\n不错。好，那我想把这个模型用得更具体一点，走几个例子，看看你在 Netflix 处理那些问题时，是怎么透过这个视角思考的，这样能看出它在实践中到底怎么运作。这样可以吗？"
+    },
+    {
+      "en": "Gibson Biddle (21:48):\nThat sounds like we're going to do some rapid fire mini cases.",
+      "zh": "Gibson Biddle (21:48):\n听起来我们要来一轮快问快答式的迷你案例了。"
+    },
+    {
+      "en": "Lenny (21:50):\nThat's exactly right.",
+      "zh": "Lenny (21:50):\n完全正确。"
+    },
+    {
+      "en": "Gibson Biddle (21:51):\nAnd I'm going to put you in the hot seat, Lenny. You're the proxy for the listeners today.",
+      "zh": "Gibson Biddle (21:51):\n而且我要把你放到\"热座\"上，Lenny。今天你就代表所有听众。"
+    },
+    {
+      "en": "Lenny (21:55):\nAll right. Just make sure they're easy questions.",
+      "zh": "Lenny (21:55):\n行啊。只要保证问题简单点就行。"
+    },
+    {
+      "en": "Gibson Biddle (21:58):\nNo matter what you say, I'll make you look smart.",
+      "zh": "Gibson Biddle (21:58):\n不管你说什么，我都会让你显得很聪明。"
+    },
+    {
+      "en": "Lenny (22:01):\nI like this. I just want that applied to all of life. Okay, so the first mini case study is something that I've seen a lot of people build, kind of hack together, is this idea of watching Netflix together with friends. I think one app is called Netflix Party. So the question there is, should Netflix launch a Netflix Party feature? Basically letting people watch Netflix together but in different places?",
+      "zh": "Lenny (22:01):\n我喜欢这样。我真希望这条规则能适用于人生的方方面面。好，第一个迷你案例，是我见过很多人自己动手拼凑出来的东西：和朋友一起看 Netflix。我记得有个应用叫 Netflix Party。所以问题是：Netflix 该不该推出一个 Netflix Party 功能？基本上就是让人们在不同地方一起看 Netflix。"
+    },
+    {
+      "en": "Gibson Biddle (22:22):\nYeah, yeah. It's kind of a real case. A bunch of engineers at Patreon, six or seven of them, they actually enabled, if you're using Netflix, they let you connect with your friends on Netflix, watch the same TV show or movie at the same time, and chat with each other while you're watching it, trash talk each other or use emojis, what have you. They called it Netflix party. The Netflix lawyers noticed it, and so they renamed it Teleparty. It exists. You can use it across multiple games, across Disney and Netflix, whatever you want.",
+      "zh": "Gibson Biddle (22:22):\n对，对。这算是个真实案例。Patreon 有一群工程师，六七个人，他们做了个东西：如果你在用 Netflix，它能让你和朋友在 Netflix 上连起来，同时看同一部剧或同一部电影，边看边聊，互相吐槽，或者发表情包，诸如此类。他们把它叫做 Netflix Party。Netflix 的律师注意到了，于是他们改名叫 Teleparty。这东西现在还在。你可以跨多个平台用它，Disney、Netflix，随便你想用哪个。"
+    },
+    {
+      "en": "Gibson Biddle (22:52):\nOkay, so the hypothesis is, Netflix should launch this idea for real, not just download the silver light, download the...",
+      "zh": "Gibson Biddle (22:52):\n好，那么假设是：Netflix 应该正式推出这个功能，而不是让用户去下载 Silverlight、下载那个……"
+    },
+    {
+      "en": "Lenny (23:01):\nChrome extension?",
+      "zh": "Lenny (23:01):\nChrome 扩展？"
+    },
+    {
+      "en": "Gibson Biddle (23:02):\nChrome extension. There you go.",
+      "zh": "Gibson Biddle (23:02):\nChrome 扩展。对了。"
+    },
+    {
+      "en": "Lenny (23:03):\nYeah, yeah, yeah. I think I've tried it, actually. It's pretty cool.",
+      "zh": "Lenny (23:03):\n对对对。我好像还真试过。挺酷的。"
+    },
+    {
+      "en": "Gibson Biddle (23:06):\nYeah. It's complicated, right? I mean, you and I are both freaks, so we can figure it out. So the idea is that we'll delight customers, because this sounds like fun, especially during COVID. We can have this connected experience when we're also disconnected. Hard to copy advantage. We're kind of building a network effect. You and I will be connected and watching on Netflix. We don't want to quit because we don't want to leave each other behind. And then, the margin. For Netflix, it's largely about will it improve retention? Netflix today, 2% are canceling. Netflix has just ticked away at it point by point. It's just, it's these kinds of things that create a little bit more value, that improve retention.",
+      "zh": "Gibson Biddle (23:06):\n是啊。但它挺麻烦的，对吧？我是说，咱俩都是折腾狂，所以我们能搞明白。那么这个想法是：它能让用户惊喜，因为这听起来很好玩，尤其是在疫情期间——我们人在物理上是隔离的，却还能有这种连在一起的体验。难以复制的优势方面，我们其实在构建一种网络效应：你和我在 Netflix 上连着一起看，我们不想退订，因为不想把对方一个人丢下。然后是利润率。对 Netflix 来说，主要就看它能不能改善留存。今天的 Netflix，取消率是 2%。Netflix 就是一个百分点一个百分点地往下抠。正是这类事情多创造一点价值，从而改善留存。"
+    },
+    {
+      "en": "Gibson Biddle (23:45):\nThe way I think about this is, the way that addition of this feature would actually improve retention is if some reasonable number of customers actually used it. And so, what I look out for is, I don't like two percenters. So if you find an idea that only works for 2% of your customers, now you're creating complexity, one more thing to choose. What happens when I hit this button?",
+      "zh": "Gibson Biddle (23:45):\n我的思路是这样：加这个功能之所以能改善留存，前提是得有相当数量的用户真的去用它。所以我会警惕一件事——我不喜欢\"2% 功能\"。如果你找到一个只对 2% 用户有用的点子，那你其实是在制造复杂度，让用户多一个要选的东西：我按了这个按钮会发生什么？"
+    },
+    {
+      "en": "Gibson Biddle (24:10):\nAnd frankly, some complexity that everybody else building the product forgets, right? This happened to me a lot. We'd have, in the old days, there was a profiles feature. When we launched streaming, we forgot about the profiles feature for DVD. Like, oh, crap. So, as a rule, I never used rules as thumbs, but these two percenters, I would kill them. If I launched something and it was only 2% we'd, we called it scraping the barnacles, just get rid of it.",
+      "zh": "Gibson Biddle (24:10):\n而且坦白说，还有一种复杂度是所有其他做产品的人都会忘掉的，对吧？这种事我遇到过很多次。早年我们有个\"个人资料（profiles）\"功能。上线流媒体的时候，我们把 DVD 那边的 profiles 功能给忘了。当时就想：糟糕。所以，一般来说我从不把经验法则当铁律，但对这些\"2% 功能\"，我会直接砍掉。如果我上线了某个东西，结果只有 2% 的人用，我们就——我们管这叫\"刮藤壶\"——直接把它清理掉。"
+    },
+    {
+      "en": "Gibson Biddle (24:34):\nSo, I think the key question here is, what percent of Netflix members would use Netflix Party if you launched to all? You want to guess at that, Lenny?",
+      "zh": "Gibson Biddle (24:34):\n所以我觉得这里的关键问题是：如果向所有人推出 Netflix Party，会有百分之多少的 Netflix 会员使用它？你想猜一下吗，Lenny？"
+    },
+    {
+      "en": "Lenny (24:44):\nLet's say 5%.",
+      "zh": "Lenny (24:44):\n就说 5% 吧。"
+    },
+    {
+      "en": "Gibson Biddle (24:46):\n5%. Okay. I think that's good guess. I'm going to give you some historical context. We actually did Xbox Party back in 2008, 2009. My guess with the Xbox team was it would be a two percenter. I think it barely squeaked to 5%. And then, because it was only at 5%, we killed it. So I think that's a great guess. If you had said 10 or 15%, then I would've been scratching my head. Could that actually have a shot at improving retention?",
+      "zh": "Gibson Biddle (24:46):\n5%。好，我觉得这个猜测很准。我给你补点历史背景。我们在 2008、2009 年其实做过 Xbox Party。当时我和 Xbox 团队的判断是，这会是个\"2% 功能\"。我记得它勉强爬到了 5%。然后，正因为只有 5%，我们把它砍了。所以你猜得很好。如果你说 10% 或 15%，那我就要挠头了：这真有机会改善留存吗？"
+    },
+    {
+      "en": "Gibson Biddle (25:14):\nAnyways, Netflix hasn't launched this. They could, of course, test it, but I think the history, the failed hypothesis of social, kind of leans against it, and I just gave you two examples. The friends network getting, giving ideas of friends and Netflix, and the second, the Xbox Party. Those are two failed instances of social. Netflix will keep experimenting with this, but in this case they chose not to. So, not enough delight despite the fact that it could build hard to copy advantage. And if you don't have enough delight, enough usage, there's no shot at improving margin.",
+      "zh": "Gibson Biddle (25:14):\n总之，Netflix 没有推出这个功能。当然他们可以测试，但我认为历史上社交方向那些失败的假设，是不支持这么做的，我刚给你举了两个例子：一个是 Friends 网络，想在 Netflix 里引入好友推荐；第二个是 Xbox Party。这是社交方向两次失败的尝试。Netflix 还会继续在这方面做实验，但这一次他们选择了不做。所以，尽管它有可能构建难以复制的优势，但带来的惊喜不够。而如果惊喜不够、使用量不够，那就根本没机会改善利润率。"
+    },
+    {
+      "en": "Gibson Biddle (25:45):\nOkay. You were awesome, Lenny. I told you, you sounded exceedingly smart. Okay, what do you got? What's the next one?",
+      "zh": "Gibson Biddle (25:45):\n好。你表现太棒了，Lenny。我说过的，你会显得极其聪明。好，下一个是什么？"
+    },
+    {
+      "en": "Lenny (25:51):\nNailed it. Just real quick, I really like the reminder of just focusing on reach and making... As good as the idea might be, just always coming back to what is the reach of this thing? Even if conversion increases like 50%, if like 10 people see it, it doesn't really matter.",
+      "zh": "Lenny (25:51):\n搞定。快速说一句，我特别喜欢这个提醒：要盯着覆盖面。不管一个点子有多好，永远都要回到这个问题——它的覆盖面有多大？就算转化率提升 50%，如果只有 10 个人看到，那也没什么意义。"
+    },
+    {
+      "en": "Gibson Biddle (26:05):\nYeah.",
+      "zh": "Gibson Biddle (26:05):\n是的。"
+    },
+    {
+      "en": "Lenny (26:05):\nThat's such a good reminder.",
+      "zh": "Lenny (26:05):\n这个提醒真的很好。"
+    },
+    {
+      "en": "Gibson Biddle (26:06):\nCool.",
+      "zh": "Gibson Biddle (26:06):\n酷。"
+    },
+    {
+      "en": "Lenny (26:06):\nOkay, next one is, something that you've shared is that during COVID, Netflix auto-canceled, apparently, something like half a percent of its members because they were inactive. And so, the question there would be, why do they do that, and how would Netflix have thought about that?",
+      "zh": "Lenny (26:06):\n好，下一个是你分享过的一件事：疫情期间，Netflix  apparently 自动取消了大约 0.5% 的会员，因为他们不活跃。所以问题是：他们为什么这么做？Netflix 当时是怎么思考这件事的？"
+    },
+    {
+      "en": "Gibson Biddle (26:20):\nYeah. Probably seen Netflix's stock history. But the beginning of COVID, they thought they were going to have 8 million new members, Q1 2020. They picked up 16 million. So, that was awesome. It was about that time that my perception as the product manager at Netflix was looking at the data focused on non-member experience, I think his name is Eddie Woo. And he was looking at the data, and he noticed half percent of the members weren't actually enjoying the service, like for a year. They clearly had entered their credit card, their email a year ago, and then just forgot that they had the service.",
+      "zh": "Gibson Biddle (26:20):\n对。你大概看过 Netflix 的股价走势。疫情刚开始时，他们预计 2020 年第一季度会新增 800 万会员，结果新增了 1600 万。所以那很棒。差不多就在那个时候，我印象中 Netflix 有位负责非会员体验的产品经理在看数据，我记得他叫 Eddie Woo。他看着数据，发现有 0.5% 的会员其实一整年都没在享受这项服务。他们显然是一年前填了信用卡、填了邮箱，然后就把这事给忘了。"
+    },
+    {
+      "en": "Gibson Biddle (26:51):\nAnd so, when he thought about it, he said, you know, I feel like it's the right thing to actually auto cancel people who aren't using the service they're paying. Of course, he was doing it a time where there was great growth, okay? So, let's use the delight and hard to copy margin enhancing model. Is this a delightful thing to do?",
+      "zh": "Gibson Biddle (26:51):\n于是他想了想，说：我觉得，把那些没在使用自己付费服务的人自动取消掉，才是正确的做法。当然，他做这件事的时候，正处在增长非常强劲的时期，明白吗？那我们套用一下\"惊喜—难以复制—提升利润率\"这个模型：这么做，是一件让用户惊喜的事吗？"
+    },
+    {
+      "en": "Lenny (27:10):\nAbsolutely. I feel really good.",
+      "zh": "Lenny (27:10):\n绝对是。我会感觉特别好。"
+    },
+    {
+      "en": "Gibson Biddle (27:11):\nThat's my question. Okay.",
+      "zh": "Gibson Biddle (27:11):\n这就是我要问的。好。"
+    },
+    {
+      "en": "Lenny (27:11):\nYeah, if a company's like, hey, okay, here, take your money back. You're not using this thing.",
+      "zh": "Lenny (27:11):\n是啊，如果一家公司说：\"嘿，来，把钱退给你，你根本没在用这个东西。\""
+    },
+    {
+      "en": "Gibson Biddle (27:15):\nExactly. And what's the hard to copy advantage that you'd be building by engaging in this best practice?",
+      "zh": "Gibson Biddle (27:15):\n没错。那么，采取这种最佳实践，你会构建起什么样的难以复制的优势？"
+    },
+    {
+      "en": "Lenny (27:22):\nI imagine there's kind of a brand halo, just you feel good about Netflix being really good to you.",
+      "zh": "Lenny (27:22):\n我想会有某种品牌光环吧——你会因为 Netflix 对你这么好而对它心生好感。"
+    },
+    {
+      "en": "Gibson Biddle (27:27):\nTotally. So if I told you, and this is the case, Netflix chose to auto cancel these folks like, huh, that's a really cool thing to do. And then the margin, the bad news, you're going to lose a hundred million bucks. So, there is delight, there is hard to copy advantage, and you're going to lose a hundred million bucks. Does that delight and hard to copy advantage outweigh the negative of losing a hundred million?",
+      "zh": "Gibson Biddle (27:27):\n完全正确。那如果我告诉你——事实也正是如此——Netflix 选择自动取消这些人的订阅，你会想：\"哇，这事儿做得真酷。\"然后是利润率，坏消息是：你要损失一亿美元。所以，有惊喜，有难以复制的优势，同时你要损失一亿美元。这份惊喜和难以复制的优势，能不能抵得过损失一亿美元的负面影响？"
+    },
+    {
+      "en": "Gibson Biddle (27:50):\nI'm just going to ask you two more questions. Is this a high stakes decision or a low stakes decision? Eddie's decision to auto cancel these folks and lose a hundred million bucks. High stakes or low stakes? You're the product manager, Lenny.",
+      "zh": "Gibson Biddle (27:50):\n我再问你两个问题。这是个高风险决策，还是低风险决策？Eddie 决定给这些用户自动取消订阅、损失一亿美元——高风险还是低风险？你是产品经理，Lenny。"
+    },
+    {
+      "en": "Lenny (28:04):\nIt all depends on how much a hundred million is worth to the business. I imagine Netflix is such a large scale where it's not a huge deal, and it's a one off that's not recurring, and so you could give it a shot.",
+      "zh": "Lenny (28:04):\n这完全取决于一亿美元对这家公司意味着多少。我想 Netflix 的体量已经足够大，这笔钱不算什么大事，而且它是一次性的、不会反复发生，所以可以试一试。"
+    },
+    {
+      "en": "Gibson Biddle (28:13):\nOkay, so you've skipped ahead. You're looking too smart. On magnitude, it's a hundred million against a company that's doing 30 billion in revenue. And then, the second thing you brought up is, it's reversible, which is, he could do it now, but he doesn't have to continue this practice forever. And so, my joke there, I got married 30 years ago. I was anxious about getting married. My friend said, \"Gib, if it doesn't work out you can always get divorced.\" So they're saying it's reversible. Now I've been married 30 years, so it's worked out.",
+      "zh": "Gibson Biddle (28:13):\n好，你已经跳到后面了，显得太聪明了。先说量级：一亿美元，对应的是一家年营收 300 亿美元的公司。第二点你也提到了——它是可逆的。他现在可以这么做，但不必永远这么做下去。我在这儿常开个玩笑：我 30 年前结婚，当时特别焦虑。我朋友说：\"Gib，要是不合适，你随时可以离婚。\"意思就是，这事是可逆的。现在我结婚 30 年了，看来还挺合适。"
+    },
+    {
+      "en": "Gibson Biddle (28:39):\nBut my point here is, as product managers, we feel like every decision we make is high stakes. It's good occasionally to think about, hey, what's the magnitude? And then, is it reversible? Amazon calls those, this was a two-way door decision. It's reversible. The one way door, those are the bigger deal. And I think frankly, most people would argue that getting married is a one way door, but hey, half of folks don't.",
+      "zh": "Gibson Biddle (28:39):\n但我想说的是，作为产品经理，我们总觉得自己的每个决策都是高风险的。偶尔停下来想一想是有好处的：嘿，这个决策的量级有多大？它可逆吗？亚马逊把这类决策叫\"双向门\"决策——可逆。而\"单向门\"才是真正的大事。说实话，我觉得大多数人会认为结婚是单向门，不过嘛，有一半人并不这么看。"
+    },
+    {
+      "en": "Lenny (29:01):\nYeah, very hard to reverse. Reversible but expensive.",
+      "zh": "Lenny (29:01):\n是啊，很难逆转。可逆，但代价高昂。"
+    },
+    {
+      "en": "Gibson Biddle (29:04):\nOkay, what else you got?",
+      "zh": "Gibson Biddle (29:04):\n好，你还想到什么？"
+    },
+    {
+      "en": "Lenny (29:05):\nOkay, so you touched on Netflix's recent troubles with growth. And so, something that's always come up is this idea of why don't they offer a really cheap plan, or a free plan that's advertise supported. And so, I imagine you've thought about that a lot, and Netflix has thought about that a lot. How does that work with your framework?",
+      "zh": "Lenny (29:05):\n你刚才提到了 Netflix 最近在增长上遇到的麻烦。有个问题一直被拿出来讨论：他们为什么不推出一个非常便宜的套餐，或者一个靠广告支撑的免费套餐？我想你琢磨过很多次，Netflix 内部也琢磨过很多次。用你的框架来看，这件事该怎么分析？"
+    },
+    {
+      "en": "Gibson Biddle (29:21):\nWell, let's fast forward two years. Netflix earnings Q1 2022 were bad. For the first time in 10 years, they actually lost customers, and they'd like to get the growth going again. Okay, that's a different context, right? Today.",
+      "zh": "Gibson Biddle (29:21):\n那我们快进两年。Netflix 2022 年第一季度的财报很糟糕。十年来第一次，他们真的流失了用户，他们希望重新把增长跑起来。好，这就是一个不同的语境了，对吧？说的是今天。"
+    },
+    {
+      "en": "Lenny (29:37):\nThis episode is brought to you by PostHog. PostHog offers a suite of product analysis tools, including funnels, heat maps, session recording and experimentation, all in one easy to use platform. PostHog is open source, so you can host it on your own infrastructure, which means that you have control over who has access to your data and makes regulatory compliance a breeze, because you don't need to send user info to third parties.",
+      "zh": "Lenny (29:37):\n本期节目由 PostHog 赞助。PostHog 提供一整套产品分析工具，包括漏斗、热力图、会话录制和实验，全部集成在一个易用的平台上。PostHog 是开源的，你可以把它部署在自己的基础设施上，这意味着数据的访问权限完全由你掌控，合规也变得轻而易举——因为你不需要把用户信息发送给第三方。"
+    },
+    {
+      "en": "Lenny (30:00):\nPost Hog's app system works seamlessly with your data warehouse, both for importing and exporting data, which enables you to bring your data into one place and easily understand user behavior across a range of touchpoints. If you'd like to learn more, check them out at PostHog.com/Lenny.",
+      "zh": "Lenny (30:00):\nPostHog 的应用体系能与你的数据仓库无缝对接，导入导出都很顺畅，让你把数据汇集到一处，轻松理解用户在各个触点上的行为。想了解更多，请访问 PostHog.com/Lenny。"
+    },
+    {
+      "en": "Gibson Biddle (30:18):\nSo your question is, should Netflix have a lower-priced, advertising-supported plan?",
+      "zh": "Gibson Biddle (30:18):\n所以你的问题是：Netflix 该不该做一个价格更低、靠广告支撑的套餐？"
+    },
+    {
+      "en": "Lenny (30:25):\nOkay, great.",
+      "zh": "Lenny (30:25):\n对，就是这个。"
+    },
+    {
+      "en": "Gibson Biddle (30:25):\nOkay, let's do it. We'll DHM it. Would an ad-supported plan that's lower price be delightful for customers, Lenny?",
+      "zh": "Gibson Biddle (30:25):\n好，那我们就来分析一下，用 DHM 过一遍。Lenny，一个价格更低的广告套餐，会让用户感到惊喜愉悦（delight）吗？"
+    },
+    {
+      "en": "Lenny (30:33):\nI don't know if delightful is the right word, but if I didn't have a lot of cash, it would feel really nice to be able to use Netflix.",
+      "zh": "Lenny (30:33):\n我不确定\"惊喜愉悦\"是不是恰当的词，但如果我手头没多少钱，能用上 Netflix 会让我觉得挺不错。"
+    },
+    {
+      "en": "Gibson Biddle (30:39):\nOkay, so the possible delight is, it might only cost you five bucks, or who knows, it might be free, I don't know. But for a set of customers who are ad tolerant, that might be a reasonable trade off, right? You don't have to pay $10 or $15 or $20 bucks. You could pay maybe five, or two? I don't really know what the right price is.",
+      "zh": "Gibson Biddle (30:39):\n好，那可能的 delight 就在于：也许只要五美元，或者谁知道呢，说不定免费，我也不确定。但对于一批能容忍广告的用户来说，这可能是个合理的取舍，对吧？你不用付 10 美元、15 美元或 20 美元，也许付五块，或者两块？我确实不知道合适的定价是多少。"
+    },
+    {
+      "en": "Gibson Biddle (30:56):\nOkay, so the next one is, would Netflix be building hard to copy advantage if they did this?",
+      "zh": "Gibson Biddle (30:56):\n好，下一个问题：如果 Netflix 这么做，会不会建立起难以复制的优势（hard to copy advantage）？"
+    },
+    {
+      "en": "Lenny (31:00):\nI guess the hards of copy pieces, if there's a network effect, they just accelerate that further, and that gives them some advantage. I don't know.",
+      "zh": "Lenny (31:00):\n我想难以复制的那部分在于，如果存在网络效应，他们会把这个效应进一步放大，从而获得一些优势。我也说不准。"
+    },
+    {
+      "en": "Gibson Biddle (31:06):\nMaybe. So if they pick up a new set of people, a new set of profiles, it's a technical term, as you get big, is you build economies of scale. So if they are able to grow, Netflix, they'll spend about $18 billion on content this year, whereas poor Amazon will only spend $8 billion. I just love saying poor Amazon. Because Netflix can amortize it across 220 million members. So, more growth, more customers, and hopefully a different segment of customers that they haven't gotten yet, so it's not just cannibalistic, could build more hard copy advantage.",
+      "zh": "Gibson Biddle (31:06):\n有可能。如果他们吸纳了一批新用户、一类新的用户画像（profile）——规模做大之后，用一个专业术语说，就是形成规模经济。所以只要 Netflix 能继续增长，他们今年会在内容上投入约 180 亿美元，而可怜的亚马逊只会花 80 亿。我就爱说\"可怜的亚马逊\"。因为 Netflix 可以把这笔钱摊到 2.2 亿会员身上。所以，更多增长、更多用户，而且最好是一批他们此前还没触达的细分人群，这样就不只是自我蚕食——这就可能构建起更强的难以复制的优势。"
+    },
+    {
+      "en": "Gibson Biddle (31:39):\nMy argument, I'm just going to skip ahead, if you cross fingers, I mean, you are picking up a new customer profile, new customer type, so you're going to have incremental revenues, which is really what Netflix is looking for. For me, I just want to tell you why Netflix hasn't done advertising yet. We actually did do it, 5, 6, 7, 8... 2005 through 2008. We put big-ass ad banners on every page on the site, even for the members. We did a retention test, and it actually did not hurt retention. A big surprise. And that was the first year that we generated an operating income of $20 million bucks. It was like the first profitable year.",
+      "zh": "Gibson Biddle (31:39):\n我的看法是——我直接跳到结论——如果一切顺利，你确实是在获取一类新的用户画像、新的用户类型，因此会带来增量收入，而这正是 Netflix 想要的。至于我，我只想告诉你 Netflix 为什么至今没做广告。其实我们做过，五、六、七、八……2005 年到 2008 年。我们在网站的每一个页面上都挂了巨大的广告横幅，连会员页面也不例外。我们做了一次留存测试，结果发现它并没有损害留存率，这让人大吃一惊。而那也是我们第一次实现 2000 万美元营业利润的年份，算是第一个盈利年。"
+    },
+    {
+      "en": "Gibson Biddle (32:14):\nWe also did this at our business. We were selling used discs, previously viewed discs. That's how we first made money, and Reed Hastings, the CEO, came to me in 2008 and said, \"Gib, I need you to kill advertising and previously viewed, because I think we can deliver a profit in our core business.\" And he wanted to keep things simple, create this simple experience that's part of a subscription.",
+      "zh": "Gibson Biddle (32:14):\n我们业务里还做过另一件事：卖二手碟片，也就是\"已观看碟片\"（previously viewed）。我们最早就是靠这个赚钱的。2008 年，CEO Reed Hastings 来找我，说：\"Gib，我需要你砍掉广告和'已观看碟片'业务，因为我认为我们的核心业务本身就能做出利润。\"他想把事情做简单，打造一种简洁的体验，让它成为订阅服务的一部分。"
+    },
+    {
+      "en": "Gibson Biddle (32:34):\nYou have had this. We had a lot of pride and ownership. He didn't involve me in the decision, all of these things, right? He's just sort of sticking a gun to my head. He only asked me two questions. He said, \"Gib, who's going to be the best in the world at advertising?\" And I said, \"Google.\" And then his second question is, \"Who needs to be the best in the world of personalization?\" I said, \"We do.\" And his argument was to kill previously viewed and advertising to create a simple experience for the customers, and so that we could stay manically focused on personalization.",
+      "zh": "Gibson Biddle (32:34):\n你有过这种感受吧。我们当时对这些业务有很强的自豪感和主人翁意识。他没让我参与这个决策，所有这些事都没让我参与，对吧？他简直就是拿枪顶着我的脑袋。他只问了我两个问题。他说：\"Gib，谁会成为全世界最擅长做广告的公司？\"我说：\"Google。\"接着他问第二个问题：\"谁必须成为全世界最擅长做个性化的公司？\"我说：\"我们必须。\"他的逻辑是：砍掉\"已观看碟片\"和广告，为用户创造简洁的体验，这样我们才能近乎偏执地专注于个性化。"
+    },
+    {
+      "en": "Gibson Biddle (33:02):\nNow fast forward, so on the earnings call, for him, the debate is really between simplicity, which he's a huge fan of. But during the earnings call he said, \"Actually, there's something I believe in even more, and that's customer choice.\" And he was saying, you know what? I think for this new set of customers, giving them the choice to have a $5 a month plan with advertising... He did not say the $5 bucks. I'm just plugging that in. In this case, customer choice may be more important than delight. And in this case, rather, customer choice may be more important than the complexity of advertising, or maybe the stinky experience.",
+      "zh": "Gibson Biddle (33:02):\n现在快进到后来。在那次财报电话会上，对他而言，真正的权衡是在\"简洁\"——他是简洁的忠实拥趸——和别的东西之间。但他在电话会上说：\"其实，有一样东西我比简洁更看重，那就是用户的选择权。\"他的意思是：你们知道吗？对于这批新用户，给他们一个选择，让他们能用每月 5 美元的带广告套餐……\"5 美元\"不是他说的，是我自己填进去的。在这个案例里，用户选择权可能比 delight 更重要；更准确地说，用户选择权可能比广告带来的复杂性、或者说那种糟糕的体验更重要。"
+    },
+    {
+      "en": "Gibson Biddle (33:39):\nWhew. There's something important. What he said is, today it's relatively straightforward to execute an advertising-based business doing this. There's a zillion partners who could do it, so we could continue to focus on the core of what we do, which is personalization. Which I thought was a really thoughtful response. So my guess is, they will do advertising, but he was very contrite. Stock had half of its value. He felt he had disappointed shareholders. So I think he was looking for ways to earn back that trust.",
+      "zh": "Gibson Biddle (33:39):\n呼，这里有个关键点。他说的是：如今要落地一个基于广告的业务，执行起来相对简单。有无数合作伙伴能做这件事，所以我们仍然可以继续专注于自己的核心——个性化。我觉得这是个非常有想法的回答。所以我猜他们会做广告。但他当时姿态很低，股价已经腰斩，他觉得自己让股东失望了。所以我认为他是在想办法重新赢回信任。"
+    },
+    {
+      "en": "Lenny (34:05):\nYeah. The market sometimes forces you to do something you didn't expect. I really like the Socratic Method that Reed uses in the story you shared, where he kind of asks you these questions that help you get to the same conclusion he got to.",
+      "zh": "Lenny (34:05):\n是啊。市场有时会逼着你去做原本没打算做的事。我很喜欢你讲的这个故事里 Reed 用的苏格拉底式提问法——他通过问你这些问题，引导你自己得出和他一样的结论。"
+    },
+    {
+      "en": "Gibson Biddle (34:16):\nHonestly, I reflected on that for five years. Why didn't he engage me in the decision? And then I just realized... I mean, by the way, this being a CEO is a really hard job. But I realized I had so much pride and ownership, he just knew that I wouldn't want to kill it, that it would be hard for me to be objective. And he felt strongly that he believed he knew the right answer and said, hey, I just need you to do this. And he was right. So, it took me five years to process that, but there's a lot of things you do to support the CEO, because that job is really hard.",
+      "zh": "Gibson Biddle (34:16):\n说实话，这件事我反思了五年：他为什么不让我参与决策？后来我才想明白……顺便说一句，当 CEO 真的是份很难的工作。但我意识到，我对那块业务的自豪感和主人翁意识太强了，他很清楚我不会愿意砍掉它，也很难保持客观。而他坚信自己知道正确答案，于是说：嘿，我只需要你照做。他是对的。所以，我花了五年才消化这件事。但你会做很多事去支持 CEO，因为那份工作真的很难。"
+    },
+    {
+      "en": "Lenny (34:47):\nWe're going to talk a bit about the role of a CPO and what you learned on that journey, but one final mini case study. Should Netflix charge for customers to share their accounts with other people, outside of their home, especially?",
+      "zh": "Lenny (34:47)：\n我们接下来会聊聊 CPO 这个角色，以及你在这段经历中学到了什么。不过最后再来一个小案例：Netflix 该不该对用户把账号分享给家庭之外的人这件事收费？"
+    },
+    {
+      "en": "Gibson Biddle (34:59):\nYeah, this one's got a lot of history. Okay, so I sort of told you a bit of the story, which is Netflix's growth has been excellent until now, and the reason they had that challenging earnings call is, it was just really hard to forecast. They had the influx of customers at the beginning of COVID, I call them fence sitters, that just happened to join en masse. And then, are they going to leave when COVID lifts? Are they going to leave when the theaters open up again? They shut down, for 700,000 Russian members, they shut off the service. You can imagine that in Eastern and central Europe, churn was a little higher than expected. Just nasty.",
+      "zh": "Gibson Biddle (34:59)：\n这个问题背后有很长的历史。好，我前面大致讲过一点：Netflix 的增长一直非常出色，直到现在。他们那次财报电话会议之所以那么难熬，就是因为预测实在太难了。疫情初期涌进来一大批用户，我把他们叫做\"骑墙派\"，就是碰巧在那个时间点集体加入了。那么疫情缓解之后，他们会不会走？影院重新开门之后，他们会不会走？还有，他们给 70 万俄罗斯会员断了服务。你可以想象，在东欧和中欧，流失率比预期高了一些。真是一团糟。"
+    },
+    {
+      "en": "Gibson Biddle (35:38):\nOne of the things that this cloud of COVID forecasting did, obscured how the large extent to which sharing happens. And so, what they said was, in the US and Canada, there's a hundred million customers total. They think there's about 30 million folks that are sharing their email password outside the home.",
+      "zh": "Gibson Biddle (35:38)：\n疫情带来的这层预测迷雾，还掩盖了一件事：账号共享的规模到底有多大。他们的说法是，在美国和加拿大总共有 1 亿用户，其中估计有大约 3000 万人把自己的邮箱和密码分享给了家庭之外的人。"
+    },
+    {
+      "en": "Gibson Biddle (35:57):\nSo, how did Netflix get here? Netflix generally, they've got three prices, $10, $15 and $20 bucks, and they're always trying to give people reason for choosing the $20 one. And so, if you looked at their, I call it the price and plan page, it looks like a gas pump. Do you want to the left one, the middle one, or the right hand one? One of the incentives that they provided for folks to choose the $20 a month was the number of multiple streams. They had gone all the way to four streams at the same time. So in my household, four people could be watching the same time.",
+      "zh": "Gibson Biddle (35:57)：\n那 Netflix 是怎么走到这一步的？Netflix 基本上有三档价格：10 美元、15 美元和 20 美元，他们一直在想办法给用户理由去选 20 美元那一档。如果你看过他们那个页面——我把它叫做\"价格与套餐页\"——它看起来就像加油机：你要左边那个、中间那个，还是右边那个？他们给 20 美元月费套餐提供的诱因之一，就是同时观看的路数。他们一路做到了四路同时播放。也就是说在我家，四个人可以同时看。"
+    },
+    {
+      "en": "Gibson Biddle (36:27):\nAnd of course people shared outside the house, right? And by the way, I don't think Netflix was clear that you couldn't. So now, if you look at the price and plan page today, they're not sort of pitching for multiple streams as the reason you should go to $20 bucks. They're pitching other things. There's better resolution. That's the key one. Better sound quality. You're going to have HDR sound and video. And then, they did clarify in the fine print that you can use one, two, or four streams for members in your household.",
+      "zh": "Gibson Biddle (36:27)：\n当然，人们也会分享到家庭之外，对吧？顺便说一句，我觉得 Netflix 当初并没有明确说过不能这么做。所以现在你再去看那个价格与套餐页，他们不再把多路同时观看当作你该升级到 20 美元的理由了，而是主打别的东西：更高的分辨率，这是关键的一条；更好的音质；你能享受到 HDR 的画面和声音。然后他们在小字条款里明确写了：一路、两路或四路同时观看，是给同一家庭内的成员用的。"
+    },
+    {
+      "en": "Gibson Biddle (37:00):\nAnd that was a new clarification, because it used to be kind of with a family. Kelsey and Brit are my daughters. They're in the house, of course they can use it. They go off to college, they're still my daughters, they're part of the family. Of course they can use it. Kelsey gets married. Okay, so this is the first time they clarified it.",
+      "zh": "Gibson Biddle (37:00)：\n这是一次新的澄清，因为过去的说法更像是\"一家人\"。Kelsey 和 Brit 是我女儿，她们住在家里，当然可以用。她们去上大学了，仍然是我女儿，仍然是这个家的一部分，当然可以用。Kelsey 结婚了……好吧，所以这是他们第一次把这件事说清楚。"
+    },
+    {
+      "en": "Gibson Biddle (37:14):\nSo now, I come all the way back to your question. As a potential growth opportunity, they'd obviously like to clarify how this should work, and they started testing in three different countries. Peru is one, and I think in the Caribbean. These smaller countries, I'm sure they're focused with new members to figure this out first. And so, they have two different things. You could let a person outside your household, you could actually pay a little extra for them as the primary, as the sponsor, if you will. And the other is a function where a person who's sharing your account in a different household can bump up to their own membership.",
+      "zh": "Gibson Biddle (37:14)：\n现在绕回到你的问题。作为一个潜在的增长机会，他们显然希望把规则讲清楚，于是开始在三个不同的国家做测试。秘鲁是其中一个，我记得还有加勒比地区的国家。都是些比较小的市场，我猜他们是想先聚焦新用户，把这件事摸清楚。他们试了两种做法：一种是让主账号持有人——也就是\"出资人\"——多付一点钱，把家庭之外的某个人加进来；另一种是让在另一个家庭里蹭你账号的人，直接升级成自己的独立会员。"
+    },
+    {
+      "en": "Gibson Biddle (37:48):\nSo, this is just complicated. Can I make the DHM model work with this? Well it explains why they did it. They were giving multiple streams because it was a really delightful experience. And Netflix says it in the rules. They were very permissive. I don't really think they worried about this. Was it building hard to copy advantage? Absolutely. More taste profiles, right? And you wouldn't leave because you didn't want to cancel the service to your daughter's and using out on the east coast. And was it building margin? Actually, it was driving people up to the $20 price point, and it was improving churn. You're getting more value out of service, okay?",
+      "zh": "Gibson Biddle (37:48)：\n所以这事挺复杂的。我能用 DHM 模型来解释吗？至少它能说明他们当初为什么这么做。他们提供多路同时观看，是因为那确实是一种令人愉悦的体验。而且 Netflix 在规则里写得很宽松，我不觉得他们真的担心过这件事。这在构建难以复制的优势吗？绝对是。更多的口味档案，对吧？而且你不会离开，因为你不想把东海岸女儿正在用的服务给停掉。这在提升利润率吗？其实是有的——它把用户推向了 20 美元这一档，也改善了流失率。你从服务里获得了更多价值，对吧？"
+    },
+    {
+      "en": "Gibson Biddle (38:21):\nSo now, what do they do? For me, this is just testing and math. Like, honestly, let's try it, Lenny. Well, think about those 30 million folks. If you get an email saying, hey, we've noticed you're enjoying the service on somebody else's nickel, would you like to upgrade to your own plan? What percent of those folks are going to say yes, right? I mean, do you have a guess on that? I don't have a guess and I don't have an answer. But this is the game, right?",
+      "zh": "Gibson Biddle (38:21)：\n那现在他们该怎么办？对我来说，这就是测试加算术。老实说，试试呗，Lenny。想想那 3000 万人。如果你收到一封邮件说：\"嘿，我们注意到你一直在花别人的钱享受我们的服务，要不要升级成你自己的套餐？\"这些人里会有多少比例说\"好\"？你有猜测吗？我既没有猜测，也没有答案。但这就是这场游戏本身，对吧？"
+    },
+    {
+      "en": "Lenny (38:47):\nI find with emails, open rates and all these things, it ends up always being really tiny. So I guess, again, probably 5%, maybe 3%.",
+      "zh": "Lenny (38:47)：\n就邮件而言，打开率之类的数据最后总是低得可怜。所以我猜，大概 5% 吧，也许 3%。"
+    },
+    {
+      "en": "Gibson Biddle (38:54):\nOkay. I think that's a fine guess. I'll just give you a different perspective. This is kind of like a free trial, right? they've been using a free trial. And the free trial conversion at the end of a month was 90% at Netflix, right? 90% enjoyed their first month so much that they continued with the service.",
+      "zh": "Gibson Biddle (38:54)：\n好，我觉得这个猜测挺合理。我给你换个视角。这其实有点像免费试用，对吧？他们一直在用一种\"免费试用\"。而 Netflix 当年一个月免费试用结束时的转化率是 90%——90% 的人第一个月体验得太满意了，于是继续付费使用。"
+    },
+    {
+      "en": "Gibson Biddle (39:13):\nSo, I mean, I agree with you, it might be five or 10%. I was just giving you that 90% to get you to imagine, huh, maybe it could be 10%, right? Maybe it could be 20%. This is just speculation. I think they're experimenting in these smaller countries. As we do this, if it were 10%, they'd pick up an additional 3 million in a quarter. I think that's going to help them when their growth is at a standstill.",
+      "zh": "Gibson Biddle (39:13)：\n我同意你的判断，可能就是 5% 或 10%。我抛出那个 90%，只是想让你想象一下：嗯，也许能到 10%？也许能到 20%？这纯属推测。我想他们正在那些小市场里做实验。按这个算法，如果是 10%，他们一个季度就能多拿下 300 万用户。在他们增长停滞的时候，我认为这会帮上忙。"
+    },
+    {
+      "en": "Gibson Biddle (39:36):\nThe other question would be, would the primary account quit when you tell them their daughters on the east coast can no longer use the service, right?",
+      "zh": "Gibson Biddle (39:36)：\n另一个问题是：当你告诉主账号持有人，他在东海岸的女儿不能再用了，这个主账号会不会干脆退订？"
+    },
+    {
+      "en": "Lenny (39:45):\nRight.",
+      "zh": "Lenny (39:45)：\n对。"
+    },
+    {
+      "en": "Gibson Biddle (39:46):\nI think where I'm going on this is, I don't know if we can give any real insight. The team at Netflix, this is what they live for, and the team at Netflix is testing and experimenting. They've probably put in an assumption like yours, 5% will convert, and now they're seeing if they're right or wrong, and they're figuring it in on these smaller countries, and a year or two from now, they will have worked it all out and we'll see the answer in North America. But I think it's going to take them a year or two to figure this out, because it's really hard. But they're keenly motivated, because they're trying to get the growth going again.",
+      "zh": "Gibson Biddle (39:46)：\n我想说的是，我不知道我们能不能给出什么真正有价值的洞察。Netflix 的团队就是靠这个吃饭的，他们正在测试、正在做实验。他们大概也放了一个跟你差不多的假设——5% 会转化——然后看看自己是对是错，先在那些小市场里把账算明白。一两年之后，他们会把整套逻辑跑通，我们就能在北美看到答案了。但我觉得这得花他们一两年时间，因为真的很难。不过他们动力十足，因为他们正试图让增长重新跑起来。"
+    },
+    {
+      "en": "Lenny (40:17):\nI was trying to watch Super Pumped on Showtime recently, and Showtime wasn't working, and I have to call my dad, because I'm leaching off their cable login account. And turned out that they moved and they changed their cable plan, and I'm probably the reason they're keeping a lot of it.",
+      "zh": "Lenny (40:17)：\n我最近想在 Showtime 上看《Super Pumped》，结果 Showtime 用不了，我只好打电话给我爸，因为我一直在蹭他家的有线电视登录账号。后来发现他们搬家了，换了有线电视套餐，而我大概就是他们还保留着其中一大堆服务的原因。"
+    },
+    {
+      "en": "Gibson Biddle (40:32):\nWell, so, Lenny, I was thinking about it. I'm open. I don't know the answer on this one, but just you and me comparing notes, what do you think? This is the kind of behavior that I love all product leaders to engage in. I call it building your personal board of directors. You're on mine, because I've been learning a lot about newsletters from you, right? Super helpful.",
+      "zh": "Gibson Biddle (40:32)：\nLenny，我一直在想这件事。我持开放态度，这个问题我也不知道答案，但就咱俩交流交流，你怎么看？这正是我希望所有产品负责人都去做的那种行为。我把它叫做\"组建你自己的私人董事会\"。你就在我的董事会里，因为我从你这儿学到了很多关于 newsletter 的东西，对吧？特别有帮助。"
+    },
+    {
+      "en": "Gibson Biddle (40:51):\nBut when I would have questions like these, I would reach out to my pals, like, okay, what's the right level of investment on a mobile app versus desktop? That was a moving target for years. And I would just text my pals, and they would just give me the data. That's amazing insight, just by having peers in the business that you talk to, which this is the behavior that I want everybody out there engaged in. I call it building your personal board of directors.",
+      "zh": "Gibson Biddle (40:51)：\n以前碰到这类问题，我就会去找我的朋友们：比如，移动端 App 和桌面端之间，投入的合理配比是多少？这个问题多年来一直在变。我就给朋友发条消息，他们直接把数据给我。这是极其宝贵的洞察，仅仅因为你在行业里有可以对话的同行。这就是我希望每个人都去做的事，我把它叫做\"组建你自己的私人董事会\"。"
+    },
+    {
+      "en": "Lenny (41:14):\nI'd love to hear a little bit more on that, actually. How do people do that? Is it pick a few people on a topic and have them as your standing board?",
+      "zh": "Lenny (41:14)：\n说实话，我很想再多听一点。具体怎么做？是针对某个话题挑几个人，让他们成为你的常设董事会吗？"
+    },
+    {
+      "en": "Gibson Biddle (41:21):\nI didn't even know I was doing this. This concept began for me, I was probably 30-ish. 30, yep. I got promoted to VP and I asked my CEO, \"How do I learn how to do the job well?\" And he said, \"I don't know. Reach out and build your community of peers.\" Like, oh, that was good advice. It really was.",
+      "zh": "Gibson Biddle (41:21)：\n我当时甚至都不知道自己在做这件事。这个概念对我来说始于大概 30 岁左右。30 岁，没错。我被提拔为 VP，就问我的 CEO：\"我怎么才能把这个岗位做好？\"他说：\"我不知道。去外面建立你的同行圈子吧。\"我当时想，哦，这建议真不错。确实如此。"
+    },
+    {
+      "en": "Gibson Biddle (41:39):\nSo, at any moment in time... You actually had one of my board members on a podcast, Melissa Perri. She's on my board, right?",
+      "zh": "Gibson Biddle (41:39)：\n所以在任何时候……你其实还请过我董事会里的一位成员上播客，Melissa Perri。她就在我的董事会里，对吧？"
+    },
+    {
+      "en": "Lenny (41:46):\nAmazing.",
+      "zh": "Lenny (41:46)：\n太棒了。"
+    },
+    {
+      "en": "Gibson Biddle (41:46):\nYeah, you voted for her. So, short answer is, it's really easy to build your community of peers. Just keep up your former colleagues. Keep up on LinkedIn. The harder part is building the mentors. And the first rule of thumb is, don't ask a person to be your mentor. That's really awkward. First, identify them. Say, this is a person I think that could be helpful to me. And then, find ways to be helpful. Everybody needs help. Everybody, everybody, everybody.",
+      "zh": "Gibson Biddle (41:46):\n对，你投了她一票。所以简单说，建立你的同侪圈子其实很容易。跟前同事保持联系就行，在 LinkedIn 上多互动。难的是找到导师。第一条经验法则是：别直接请人当你的导师，那太尴尬了。先锁定人选——这个人我觉得可能帮得上我。然后想办法去帮他们。每个人都需要帮助，每个人、每个人、每个人都是。"
+    },
+    {
+      "en": "Gibson Biddle (42:13):\nSo, to help you understand the kind of help I need, my greatest fear is aging ungracefully, right? So I'm trying to understand what's going on. Okay, I asked you earlier, should I be on Discord, right? Like, oh, crap, do I have to be on Discord? But in many cases, somebody can help me to understand Discord. That's super helpful to me. And that's how those sort of mentor relationships eventually end up, and between the peers and the mentors, the mentors can help you to see around corners.",
+      "zh": "Gibson Biddle (42:13):\n举个例子，让你明白我需要什么样的帮助：我最怕的就是老得不体面，对吧？所以我一直在努力搞懂现在都在发生什么。前面我问过你，我该不该上 Discord？就是那种\"天哪，我是不是也得玩 Discord\"的感觉。很多时候，有人能帮我搞懂 Discord，这对我就特别有价值。导师关系往往就是这么慢慢建立起来的。同侪和导师这两类人里，导师能帮你提前看到拐角后面的东西。"
+    },
+    {
+      "en": "Gibson Biddle (42:43):\nActually, my favorite story of somebody who did approach me, they were in data, they wanted to be in product. They kept asking me, \"Hey, do you have any startups I can work with on the weekends?\" That's a good idea. I didn't have any answers. I got sort of frustrated with them. I said, \"Just build me a website, a baby website.\" He said, \"I can't build a website.\" So I gave him my credit card and said, \"Get on Squarespace.\" If you go to GibsonBiddle.com, that's my baby website that John Lou built for me. That was incredibly helpful to me. Someday I should get a real one, but I've decided it's not that important.",
+      "zh": "Gibson Biddle (42:43):\n其实我最喜欢的一個故事，是有个人主动来找我。他做数据，想转产品。他一直问我：\"你有没有什么创业公司，我可以周末去帮忙的？\"这主意不错，但我当时没什么可推荐的，被他问得有点烦，就说：\"那你干脆给我做个网站吧，一个简易版的。\"他说：\"我不会做网站。\"于是我把信用卡给他，说：\"去用 Squarespace。\"你现在打开 GibsonBiddle.com，那就是 John Lou 给我做的简易网站。这对我帮助极大。哪天我该做个正经的网站，不过我后来觉得，这事没那么重要。"
+    },
+    {
+      "en": "Lenny (43:13):\nI also have a baby website on Squarespace.",
+      "zh": "Lenny (43:13):\n我也有一个用 Squarespace 做的简易网站。"
+    },
+    {
+      "en": "Gibson Biddle (43:15):\nExactly.",
+      "zh": "Gibson Biddle (43:15):\n就是这样。"
+    },
+    {
+      "en": "Lenny (43:16):\nWe're in good company.",
+      "zh": "Lenny (43:16):\n看来我们不是孤例。"
+    },
+    {
+      "en": "Gibson Biddle (43:17):\nAnyways, that's the concept of a personal board of directors. It's really important and helpful career advice in the long term.",
+      "zh": "Gibson Biddle (43:17):\n总之，这就是\"个人董事会\"的概念。从长期看，这是非常重要、也非常有用的职业建议。"
+    },
+    {
+      "en": "Lenny (43:23):\nAwesome. I'm glad we chatted about that. That wasn't something we planned to chat About. Something else I wanted to dive into, beyond strategy, is prioritization. You have a really great model for our prioritization called the JAM model, that I share often with folks. I'd love to just kind of hear your overview of this model, and when it makes sense, and just roughly how to use it.",
+      "zh": "Lenny (43:23):\n太好了，很高兴我们聊到这个，这原本不在我们的计划里。除了战略，我还想深入聊一个话题：优先级排序。你有一个很棒的优先级模型，叫 JAM 模型，我经常分享给别人。我想听你概述一下这个模型，什么时候适用，以及大致怎么用。"
+    },
+    {
+      "en": "Gibson Biddle (43:39):\nYeah, well, it's a lot easier because it spells something, right? As opposed to saying... I'll just give you a good case. I joined Chegg 2010. We were inventing a concept of renting textbooks to students instead of buying them, saving them a lot of money. And my first week was challenging, because on one end of the hall, the CEO, Dan, was saying, \"Grow, baby. Grow. The most important thing we can do as a startup is grow.\" And at the other end of the hall, I had my CFO partner, Greg, saying, \"Slow, slow, slow. We actually don't know if we have a business model that works.\" And I could tell he was sort of, the company's got like 40 people, sort of driving folks crazy.",
+      "zh": "Gibson Biddle (43:39):\n嗯，它好记多了，因为三个词的首字母正好拼成一个单词，对吧？不像别的……我给你举个真实的例子。我 2010 年加入 Chegg。我们当时在开创一个新概念：让学生租教科书而不是买，帮他们省下一大笔钱。我入职第一周就很难熬，因为走廊这头，CEO Dan 在喊：\"增长啊，快增长。作为一家创业公司，我们能做的最重要的事就是增长。\"走廊那头，我的搭档、CFO Greg 在说：\"慢点，慢点，慢点。我们其实还不知道自己的商业模式跑不跑得通。\"当时公司大概 40 个人，我看得出来，他这么念叨快把大家逼疯了。"
+    },
+    {
+      "en": "Gibson Biddle (44:15):\nSo, as the product leader, what the heck should I do? And the answer was, I got them in a room and I said, \"Listen, I just need you to force rank these three factors for me: growth, engagement, and monetization. And I need the two of you to agree.\" So, you could say growth is most important. When we say growth, it's basically year over year customer growth. Do you want it to be 50% or 10%?",
+      "zh": "Gibson Biddle (44:15):\n那作为产品负责人，我到底该怎么办？我的做法是，把他们俩叫到一个房间，说：\"听着，我只需要你们给这三个要素强制排个序：增长、参与度、变现。而且你们俩必须达成一致。\"比如你可以说增长最重要。我们说的增长，基本就是客户数的同比增长。你希望它是 50% 还是 10%？"
+    },
+    {
+      "en": "Gibson Biddle (44:40):\nWhatever the answer is, engagement is how I think about product quality. A more engaging product is a better product. So if you think investing in building a better product is super important, then you go with engagement, and the proxy metric that I use for that at Netflix was retention. And then, the third is monetization. You have these customers, you have this product, and how much effort do you put into turning that into a business?",
+      "zh": "Gibson Biddle (44:40):\n不管答案是什么，参与度是我衡量产品质量的方式。参与度更高的产品，就是更好的产品。所以如果你觉得投入资源把产品做得更好极其重要，那就选参与度。我在 Netflix 用的代理指标是留存率。第三个是变现。你有了这些客户，有了这个产品，你愿意花多少力气把它变成一门生意？"
+    },
+    {
+      "en": "Gibson Biddle (45:04):\nSo, Dan said, \"Well, that's easy. Growth, engagement, and monetization.\" And Greg said, \"Yeah, that's easy. Monetization, engagement and growth.\" He did the flip, right? I'm like, \"I'm going to come back in two hours. You guys got to fight this out.\" Which is sort of what happened.",
+      "zh": "Gibson Biddle (45:04):\nDan 说：\"这很简单啊。增长、参与度、变现。\"Greg 说：\"是啊，很简单。变现、参与度、增长。\"他把顺序完全倒过来了，对吧？我就说：\"我两小时后回来，你们俩自己吵出个结果。\"后来差不多就是这么解决的。"
+    },
+    {
+      "en": "Gibson Biddle (45:19):\nSo, they agreed on growth first, engagement second, monetization third. And then, a couple months later, it started to happen again. Greg started to say, \"No, no, no.\" And so, it was that point that Greg actually left the company. Which was, these are the kinds of fundamental misalignments that can wreck startups. I'm not saying that one or the other was right or wrong, but as leaders in the organization, we've got to get some of the basic stories straight, including how do we fundamentally prioritize growth versus engagement versus monetization?",
+      "zh": "Gibson Biddle (45:19):\n最后他们达成一致：增长第一，参与度第二，变现第三。可几个月后，同样的事又开始了，Greg 又开始说\"不行不行不行\"。也正是那个时候，Greg 离开了公司。这类根本性的分歧，是能把创业公司搞垮的。我不是说谁对谁错，但作为组织的领导者，我们必须把一些最基本的叙事对齐，包括：增长、参与度、变现，我们到底该怎么排优先级？"
+    },
+    {
+      "en": "Gibson Biddle (45:56):\nThis is really the number one source of misalignment that I discover among startups. And startups, you're always flipping back and forth between growth and engagement. Grow faster, build a better product. Grow fact forth, and then later, you get a little later to monetization. But this model, I find it super helpful to get leaders across an organization fundamentally more aligned.",
+      "zh": "Gibson Biddle (45:56):\n这其实是我在创业公司里发现的头号分歧来源。创业公司总是在增长和参与度之间来回切换：要么增长更快，要么把产品做得更好。先快速增长，变现可以稍微往后放。但我发现这个模型特别有用，能让整个组织的领导层在根本上更加对齐。"
+    },
+    {
+      "en": "Lenny (46:17):\nSo, if you're a PM, or maybe a founder, thinking about using this model, would the first step be get your leaders above you to kind of align with you on, of these three things, here's how we stack rank it?",
+      "zh": "Lenny (46:17):\n那如果你是个 PM，或者是个创始人，想用这个模型，第一步是不是先跟你上面的领导对齐：这三件事，我们该怎么排序？"
+    },
+    {
+      "en": "Gibson Biddle (46:27):\nPersonally, I'd start with a SWAG. I would take a shot, a stupid, wild-ass guess of what I think is right, so at least I started with a point of view before I shared it with my team. And frankly, the next most important thing that happens is, if you're trying to create a metric focused organization that appreciates data and learning through numbers, deciding, I mean, the hardest one is, what is your engagement metric? How do you measure product quality?",
+      "zh": "Gibson Biddle (46:27):\n我个人会先从一个 SWAG 开始。我会先拍一个脑袋——SWAG 就是 stupid, wild-ass guess，愚蠢的瞎猜——先给出我认为对的答案，这样在跟团队分享之前，我至少已经有了一个观点。坦白说，接下来最重要的一件事是：如果你想打造一个以指标为中心、重视数据、习惯从数字中学习的组织，就得把指标定下来。我是说，最难的那个问题是：你的参与度指标是什么？你怎么衡量产品质量？"
+    },
+    {
+      "en": "Gibson Biddle (46:52):\nAt Netflix, it's monthly retention, but that's a hard conversation. The growth story's pretty, like, it's usually some percentage year over year of customer growth. I mean, but it's always different, but the only variation on what you said was, have a point of view yourself, and then get everybody's feedback.",
+      "zh": "Gibson Biddle (46:52):\n在 Netflix，用的是月度留存率，但这是个很难谈拢的话题。增长的口径相对清楚，通常就是客户数的某个同比百分比。当然每家都不一样。我跟你说的唯一一点补充是：自己先有个观点，然后再去收集所有人的反馈。"
+    },
+    {
+      "en": "Gibson Biddle (47:07):\nThat's frankly, when I would join a new company, I would give myself two weeks to develop the product strategy for that company, which is a little outrageous, but I would just do it fast. I would develop the SWAG, but then I'd go to one person. \"Hey, this is my best thinking, what do you think?\" And of course, they had been there for four years. They were much smarter than I, and they would refine my thinking.",
+      "zh": "Gibson Biddle (47:07):\n说实话，我每加入一家新公司，都会给自己两周时间做出这家公司的产品战略。这有点离谱，但我就是做得很快。我先弄出那个 SWAG，然后去找一个人：\"嘿，这是我目前想到的最好版本，你怎么看？\"当然，人家在那儿待了四年，比我懂得多，他们会把我的想法打磨一遍。"
+    },
+    {
+      "en": "Gibson Biddle (47:25):\nI'd do that one by one, and then maybe six weeks later, I could share a product strategy across the company. But this is the value of a SWAG, which is a stupid, wild-ass guess. And don't be afraid to start at that level.",
+      "zh": "Gibson Biddle (47:25):\n我就这样一个个聊过去，大概六周之后，就能向全公司分享一份产品战略了。这就是 SWAG 的价值——一个愚蠢的瞎猜。别怕从这个层次起步。"
+    },
+    {
+      "en": "Lenny (47:36):\nI really like that strategy, versus going in a little hole, spending months just thinking about the perfect answer, and only then presenting. I find this works better.",
+      "zh": "Lenny (47:36):\n我很喜欢这个做法，比躲进小黑屋、花几个月琢磨完美答案、然后才拿出来讲要好。我也觉得这样更有效。"
+    },
+    {
+      "en": "Gibson Biddle (47:44):\nWe're hiring a consulting company to do it. Go shoot me, okay?",
+      "zh": "Gibson Biddle (47:44):\n（相比之下）\"我们打算请一家咨询公司来做\"——听到这话我真想一枪崩了自己，行吗？"
+    },
+    {
+      "en": "Lenny (47:47):\nI like that you're hiding your mouth as you say that.",
+      "zh": "Lenny (47:47):\n我喜欢你说这话时还捂着嘴。"
+    },
+    {
+      "en": "Gibson Biddle (47:50):\nYeah. Only Lenny can see. Yeah, but this is a podcast, Gib. Nobody can see you.",
+      "zh": "Gibson Biddle (47:50):\n是啊，只有 Lenny 看得见。……不对，Gib，这是播客，没人看得见你。"
+    },
+    {
+      "en": "Lenny (47:54):\nYeah. I will reveal. Okay, so on that topic actually, I'd love to transition and talk about our last topic, which is around career, or product manager. So, you're the CPO at two very successful companies, or maybe you're called the VP of product, but roughly a head of product. You have these two muckety mucks, right? Chief Muckety Muck. And in theory, this is kind of the end state of a PM career if you stay along the path. A lot of PMs go on different paths, but in theory, this is kind of where your career is heading. What would you say it takes to become a CPO someday? What kind of skills do you think you need to build that are maybe not obvious to someone that's not in that role yet?",
+      "zh": "Lenny (47:54):\n对，我来揭穿一下。好，顺着这个话题，我想切到我们最后一个主题：职业发展和产品经理。你在两家非常成功的公司做过 CPO，或者头衔是产品 VP，但大致就是产品一号位。这两个都是\"大头目\"（Chief Muckety Muck），对吧？理论上，如果你一直沿着这条路走，这就是 PM 职业生涯的终点状态。很多 PM 会走上别的路，但理论上，你的职业方向大致就是这里。你觉得要有一天成为 CPO，需要具备什么？有哪些能力是你认为必须建立、但对还没坐到那个位置上的人来说不那么显而易见的？"
+    },
+    {
+      "en": "Gibson Biddle (48:28):\nYeah, let's take a little step by step. Individual contributor, and then to manager. When you're just starting, you're just trying to learn the job. And I'd say, at a high level, you're just trying to optimize for learning in your entire career. But for individuals, building products is hard, and there's a number of technical skills that are required. So yes, some technical, but a lot of creative skills. There's some consumer science, that's the A/B testing. There's the management. How do you get people working together to actually build stuff? These are technical design skills, right? These are the technical skills.",
+      "zh": "Gibson Biddle (48:28):\n好，我们一步一步来。先是从个人贡献者到管理者。刚入行的时候，你只是在学着把这份工作做明白。往大了说，整个职业生涯你都该以\"学到东西\"为最优目标。但对个人来说，做产品这件事很难，需要一堆技术性的技能。所以是的，有一些技术能力，但更多的是创造性能力。还有消费者科学，也就是 A/B 测试。还有管理——怎么让一群人协同起来，真的把东西做出来？这些是技术性的设计能力，对吧？这些就是硬技能。"
+    },
+    {
+      "en": "Gibson Biddle (48:59):\nSo, early in your career, you're just trying to learn the job. And by the way, the job is hard. And second, it's different from every company to company in different stage. So you, Lenny and I, we're just trying to be helpful in a leveraged way. But the key thing is, the job's a little different in everything. So, just try to become expert in your area, expert in whatever your one thing is that you're building.",
+      "zh": "Gibson Biddle (48:59):\n所以职业生涯早期，你就是在学着把这份工作做明白。顺便说一句，这活儿不好干。第二，每家公司、每个阶段，这份工作都不一样。所以你、我、Lenny，我们只是想用一种有杠杆的方式帮上忙。但关键在于，这份工作在每家公司的样子都略有不同。所以，就努力成为你所在领域的专家，成为你手上正在做的那件事的专家。"
+    },
+    {
+      "en": "Gibson Biddle (49:19):\nAnd then, the next step to become a manager is, there's a lot of, communication is sort of the heart, and that's why I try to... Product strategy is a great way to communicate what's important and what's not, try to demystify it. If you're early in your career, ask if you could be on interview teams, even if you're not hiring, because then you're starting to practice something that's really important as you want to grow your career later, which is it's really hiring and recruiting people.",
+      "zh": "Gibson Biddle (49:19):\n接下来，要成为管理者，有很多东西，而沟通算是核心。这也是为什么我一直试着……产品战略是个很好的方式，能讲清楚什么重要、什么不重要，我想把它去神秘化。如果你还在职业早期，主动问问能不能加入面试小组，哪怕招人的不是你——因为这样你就开始练习一件在你日后往上走时极其重要的事，那就是招聘和挖人。"
+    },
+    {
+      "en": "Gibson Biddle (49:45):\nWhen I was in the thick of that, I spent one to two days a week hiring and recruiting. It's really the most important thing. And then, some amazing opportunity would come along at the company and they'd say, you know what? Maybe somebody on Gib's team should do it, right? Because they knew I could replace people. There's always somebody new to pop in. So, I really was expert in hiring and recruiting later in your career.",
+      "zh": "Gibson Biddle (49:45):\n我在一线做这些事的时候，每周要花一到两天在招聘和挖人上。这真的是最重要的事。然后公司里冒出个特别好的机会，他们会说，要不这样？让 Gib 团队里的人去做吧，对吧？因为他们知道我能把人补上，总有新人可以顶进来。所以到了职业生涯后期，我在招聘和挖人上确实是专家。"
+    },
+    {
+      "en": "Gibson Biddle (50:07):\nIf you want to be a muckety muck, my theory is the skills of a leader are the same, whether you're head of product, or the chief financial officer, or head of data. When I'm interviewing any of those kinds of candidates, I am looking for leadership skills. Can they do inspired communication of a vision? I do look for product strategy skills. That helps you to frame what that vision is. I do look for management skills. Have they built and managed teams?",
+      "zh": "Gibson Biddle (50:07):\n如果你想当个\"大人物\"，我的理论是：领导者的技能是一样的，不管你是产品负责人、首席财务官，还是数据负责人。我面试这类候选人时，看的是领导力。他们能不能把一个愿景讲得让人心潮澎湃？我也会看产品战略能力，那能帮你把愿景框出来。我还会看管理能力：他们有没有搭建并管理过团队？"
+    },
+    {
+      "en": "Gibson Biddle (50:38):\nI look for people who are proactive, results oriented. For me, leaders lead. You can't be a follower. So, I look for really proactive, results oriented folks. And this is pretty nuanced, but later in career, I look for folks who understand how important culture is, because culture helps people to understand the skills and behaviors that are wanted of everyone within the building, and they let you provide leadership in a highly leveraged way, instead of using evil processes and meetings and rules. I look for people who appreciate culture as a tool to help lead organizations.",
+      "zh": "Gibson Biddle (50:38):\n我找的是主动、结果导向的人。对我来说，领导者就得带头，你不能是个跟随者。所以我找的是真正主动、结果导向的人。还有一点比较微妙：到了职业后期，我会看这个人是否理解文化有多重要。因为文化能让所有人明白，在这栋楼里，大家被期待具备什么样的能力和行为方式；它让你能以极高杠杆的方式施加领导力，而不是靠那些讨厌的流程、会议和规章。我找的是懂得把文化当作领导组织的工具的人。"
+    },
+    {
+      "en": "Gibson Biddle (51:18):\nAnd then, of course, they had to grow up as a builder. They had to learn all those damn technical skills for product manager. If I abstract outside of all that, honestly, the thing that I probably did best, I think maybe I did three things best. To know me, I was an English major. I'm non-technical, and I didn't care. First I was in marketing, and then I went into product, which I just loved.",
+      "zh": "Gibson Biddle (51:18):\n当然，他们还得是作为一个\"建造者\"成长起来的，得把产品经理那些该死的技术性技能全学会。如果把这些都抽象掉，说实话，我做得最好的地方——我觉得大概有三件事我做得最好。了解我的人都知道，我是英语专业出身，不懂技术，我也不在乎。我先做市场营销，后来转做产品，我特别热爱产品。"
+    },
+    {
+      "en": "Gibson Biddle (51:37):\nI think I did a good job with sort of optimizing for learning. Actually, one of my hacks was, I started doing talks. I used to call it Topic This and That, on Friday mornings, about something I had just learned. That was the easiest way for me to learn something. So, optimized for learning.",
+      "zh": "Gibson Biddle (51:37):\n我觉得我在\"以学习为最优目标\"这件事上做得不错。其实我的一个小窍门是，我开始做分享。我以前管它叫\"周五早上聊这个聊那个\"，讲讲我刚学到的东西。那是我最轻松的学习方式。所以，以学习为最优目标。"
+    },
+    {
+      "en": "Gibson Biddle (51:50):\nWe talked about building a personal board of directors, and that has been incredibly helpful for me, and that probably gets to the third thing. I was a pretty good picker, and the reason I was a good picker of companies is, I would lean on my personal board of directors. Some of them were CFOs. I'm like, \"Hey, Barry, I'm thinking about joining this startup, Chegg.\" Hey, as a CFO, as a VC, would you invest in it, right? It's the same question I have to ask, should I invest my time?",
+      "zh": "Gibson Biddle (51:50):\n我们聊过组建个人董事会，这对我帮助极大，而这大概也引出第三件事：我挺会挑的。我之所以会挑公司，是因为我会依靠我的个人董事会。里面有几位是 CFO。我就问：\"嘿 Barry，我在考虑加入这家创业公司 Chegg。\"作为 CFO、作为 VC，你会投它吗，对吧？这跟我自己要问的是同一个问题：我该不该把我的时间投进去？"
+    },
+    {
+      "en": "Gibson Biddle (52:16):\nSo, I had people like that who helped me to isolate, was Electronic Arts a good company to join in 1991? Yes. Was Netflix a good company join in 2005? Yes. Was Chegg a good company to join in 2010? Yes. So, I was fundamentally a good picker, and I would really give a lot of credit to that personal board of directors that I had for that.",
+      "zh": "Gibson Biddle (52:16):\n所以我有这样一群人帮我判断：1991 年加入 Electronic Arts（艺电）是不是个好选择？是。2005 年加入 Netflix 呢？是。2010 年加入 Chegg 呢？是。所以我本质上是个很会挑的人，而这真的要大大归功于我那个个人董事会。"
+    },
+    {
+      "en": "Lenny (52:36):\nWhat about just day to day as a PM, what have you found to be really good habits, and kind of like a routine that PMs follow, that you've seen to kind of contribute to the success of an ICPM, especially?",
+      "zh": "Lenny (52:36):\n那具体到 PM 的日常呢？你观察到哪些真正好的习惯，或者说 PM 们遵循的某种日常节奏，尤其是对一个 IC PM（个人贡献者产品经理）的成功有帮助的？"
+    },
+    {
+      "en": "Gibson Biddle (52:49):\nMy short answer is, begin your day with intent, okay? What are the three to five things I'm hoping to do today? Second, minimize meetings, okay? Minimize meetings. That sucks the life out of everybody, including you.",
+      "zh": "Gibson Biddle (52:49):\n简短回答：带着意图开始你的一天，好吗？今天我希望完成哪三到五件事？第二，把会议降到最少，好吗？把会议降到最少。那玩意儿会把所有人的生命力抽干，包括你自己。"
+    },
+    {
+      "en": "Gibson Biddle (53:03):\nSpend a lot of time with your customers. It could be focus groups, it could be usability, it could be looking at survey data, it could be digging the dirt to understand their behavior to the data, and it could be designing and executing A/B test results. Those are all ways of becoming the voice of your customer, and that's a big part of your job as a product leader.",
+      "zh": "Gibson Biddle (53:03):\n花大量时间和你的用户待在一起。可以是焦点小组，可以是可用性测试，可以是看问卷数据，可以是刨数据、从数据里挖出他们的行为，也可以是设计并执行 A/B 测试、看结果。这些都是让你成为用户代言人的方式，而这是你作为产品负责人的工作中很大的一块。"
+    },
+    {
+      "en": "Gibson Biddle (53:24):\nFind a balance between doing and thinking. Most of us do, do, do. Occasionally stop and ask yourself, okay, what's important here? What should I really be doing right now, as opposed to the things that I enjoy doing? Self-managing yourself. The only reason people need managers is that we need someone to force us to do the things that are important that we don't enjoy doing. So, I'm always self-managing myself. Gib, you have to do an invoice. Crap, I've got to bill people. That's no fun, right?",
+      "zh": "Gibson Biddle (53:24):\n在\"做事\"和\"思考\"之间找到平衡。我们大多数人就是做、做、做。偶尔停下来问问自己：好，这里什么才重要？此刻我真正该做的是什么，而不是我喜欢做的那些事？自我管理。人之所以需要经理，唯一的原因就是我们需要有人逼着我们去做那些重要但我们不喜欢做的事。所以我一直在自我管理。Gib，你得开一张发票。糟糕，我得给人开票了。这可一点都不好玩，对吧？"
+    },
+    {
+      "en": "Lenny (53:56):\nThat inside voice, inside Gib.",
+      "zh": "Lenny (53:56):\n那个内心的声音，内心的 Gib。"
+    },
+    {
+      "en": "Gibson Biddle (53:57):\nYeah, that invoice voice. Yeah, our in-voice. Gib, you should write a damn book.",
+      "zh": "Gibson Biddle (53:57):\n对，那个催发票的声音。对，我们的\"in-voice\"（内心之声／发票之声）。Gib，你该写本该死的书了。"
+    },
+    {
+      "en": "Lenny (54:02):\nOr not.",
+      "zh": "Lenny (54:02):\n或者不写。"
+    },
+    {
+      "en": "Gibson Biddle (54:02):\nWe're ignoring that inside voice. Yeah, you and me both. And then, I don't know, for me, exercise is awesome for me. It keeps me happy. And don't watch too much TV, and I watch too much TV. So, there you go. And don't do what I do. Do what I say.",
+      "zh": "Gibson Biddle (54:02):\n我们都在无视那个内心声音。是啊，你我都一样。然后，我不知道，对我来说，运动特别棒，它让我保持开心。还有别看电视看太多——而我电视看得太多了。就这样。别学我做的，照我说的做。"
+    },
+    {
+      "en": "Lenny (54:17):\nRight. Yeah. I also probably watch too much TV. Funny coming from someone that helped build Netflix, but I totally get it. So, too good. It's too good.",
+      "zh": "Lenny (54:17):\n对，是的。我大概也电视看太多了。这话从一个参与打造 Netflix 的人嘴里说出来挺好笑的，但我完全懂。太好了，内容做得太好了。"
+    },
+    {
+      "en": "Gibson Biddle (54:25):\nWell, my wife's trying to cure cancer. She's like, \"Oh, congratulations, Gib. You helped invent binge watching, you idiot. What good are you doing for humanity?\"",
+      "zh": "Gibson Biddle (54:25):\n唉，我太太在攻克癌症。她会说：\"哦，恭喜啊 Gib，你帮着发明了刷剧，你个笨蛋。你到底为人类做了什么好事？\""
+    },
+    {
+      "en": "Lenny (54:34):\nOh, man. Brings us delight, and that's valuable.",
+      "zh": "Lenny (54:34):\n哎呀。它给我们带来快乐，这也很有价值。"
+    },
+    {
+      "en": "Gibson Biddle (54:37):\nYeah, yeah. Thank you very much.",
+      "zh": "Gibson Biddle (54:37):\n是啊是啊，太谢谢你了。"
+    },
+    {
+      "en": "Lenny (54:39):\nFinal question. You've had this illustrious career. What's one piece of advice that you'd give a PM in the beginning stages of their career, and then maybe as a bonus, I want maybe mid stage. What comes to mind?",
+      "zh": "Lenny (54:39):\n最后一个问题。你有这么辉煌的职业生涯。对于处在职业起步阶段的 PM，你会给哪一条建议？然后再加个彩蛋，也许说说中期阶段。你想到什么？"
+    },
+    {
+      "en": "Gibson Biddle (54:50):\nYeah, I think I did the early stuff. Pick the right company. At some point, understand that you are responsible for your career, not your workplace. And that's one of the reasons I encourage people to start building that personal board of directors, so you can compare notes. The other thing I say is, don't listen to your parents, because they're a generation ahead. They really don't know what the future looks like. I mean, I know I would give bad advice to my daughter, and so don't listen to your parents.",
+      "zh": "Gibson Biddle (54:50):\n嗯，早期的部分我觉得我已经讲过了。挑对公司。到某个时候要明白：对你的职业生涯负责的是你自己，不是你的雇主。这也是我鼓励大家开始组建个人董事会的原因之一，这样你可以互相印证、比对判断。另一件我要说的是：别听你父母的，因为他们比你早了一代人，他们真的不知道未来长什么样。我是说，我知道我给女儿的建议会是糟糕的建议，所以，别听你父母的。"
+    },
+    {
+      "en": "Gibson Biddle (55:16):\nAnd then later, ever since I stopped direct deposit, I think of myself as just purely career hacking. So in your career, it's just a lot like building a product. You have theories and hypotheses, you find ways to experiment with them, and then you were successful or you failed. So one of my hypothesis, whenever it was, six years ago, was I would enjoy teaching. I actually tried it. I taught at Stanford, entrepreneurship for graduate level engineers, and I really liked it, but I didn't love it, largely because I was required to be in Palo Alto every fall. I couldn't travel as much as I like to, right?",
+      "zh": "Gibson Biddle (55:16):\n再往后，自从我停掉那份直接打卡领薪的工作以后，我就把自己看成纯粹在做\"职业黑客\"。你的职业生涯，其实很像做一个产品：你有理论和假设，你想办法去做实验，然后要么成了，要么失败了。比如我的一个假设，大概是六年前吧，是我会喜欢教书。我真的试了。我在斯坦福教课，给研究生阶段的工程师讲创业，我挺喜欢，但没到热爱的程度，主要是因为我每年秋天都必须待在 Palo Alto，没法像我想的那样到处跑，对吧？"
+    },
+    {
+      "en": "Gibson Biddle (55:52):\nOkay, so on one hand, okay, don't teach in the classroom, and my next vector was, what if I teach outside the classroom? That's what I really love to do. I do talks, workshops, all around the world in the last two years, virtually. I just love doing that, and I have a ton of flexibility. So, that's just a little example of me treating my career like, what's my hypothesis? Finding where to experiment with, and then, based on the results, do the next thing. And I've really been doing that my entire career,",
+      "zh": "Gibson Biddle (55:52):\n好，那么一方面，结论是别在教室里教书。我的下一个方向就是：如果我在教室之外教呢？这才是我真正热爱的事情。过去两年，我在世界各地做演讲、办工作坊，都是线上进行。我特别喜欢这么做，而且时间上非常灵活。这就是一个小例子，说明我怎么把职业生涯当成产品来做：我的假设是什么？找到可以验证它的地方，然后根据结果决定下一步做什么。我整个职业生涯其实一直都是这么干的。"
+    },
+    {
+      "en": "Gibson Biddle (56:16):\nSo, if you embrace this idea of experimentation, you're like a product, you need to have hypothesis, you need to try see what works. The next thing you need to do in building a product or building your career is be bold. So, don't wimp out. At some point, when I'm working with different companies, they all kind of get attracted to the small, incremental wins, and they sort of forgot what made them a successful startup in the beginning, which is taking on fundamental risk. And so, I just nicely encourage people to be bold, to go a little bit out of your comfort zone, because that's where you learn more, and that comes back to this idea of optimizing for learning.",
+      "zh": "Gibson Biddle (56:16):\n所以，如果你接受\"实验\"这个思路——把自己当成一款产品，你需要有假设，需要去试，看什么行得通。那么在做产品或者经营职业生涯时，接下来要做的一件事就是：大胆一点。别怂。我在跟不同公司合作时发现，到某个阶段，它们都会被那些小的、渐进式的胜利吸引，然后忘了当初让自己成为一家成功创业公司的东西是什么——那就是承担根本性的风险。所以我总是善意地鼓励大家大胆一些，稍微走出舒适区，因为那才是你学到更多东西的地方。这又回到了\"为学习而优化\"这个理念。"
+    },
+    {
+      "en": "Gibson Biddle (56:52):\nAnyways, and how do you encourage people to be bold? How do you encourage them to try new things? And the simple thing is, just start. Try it tomorrow. For me, the baby step was when I, on talks, I would just ask my friends if I could drop by and do a talk. I just did it. I didn't overthink it. I didn't spend 97 years setting up my display and getting the right clicker. I just gave a really bad talk. But that's how I started, and then I sort of optimized from there.",
+      "zh": "Gibson Biddle (56:52):\n话说回来，你怎么鼓励别人大胆？怎么鼓励他们尝试新东西？最简单的办法就是：开始做。明天就试。对我来说，最初那一小步是，我想做演讲，就直接问朋友能不能过去讲一场。我就这么做了，没有想太多。我没有花上 97 年去布置演示、挑一个合适的翻页笔。我就是讲了一场特别糟糕的演讲。但这就是我起步的方式，然后再从那儿慢慢优化。"
+    },
+    {
+      "en": "Lenny (57:21):\nWhat a perfect way to end our chat. Really inspiring and helpful advice that I'm going to try to re-listen to and use myself. Just to close, where can folks find you, reach out to you, and then also just, how can listeners be useful to you?",
+      "zh": "Lenny (57:21):\n用这个来收尾我们的对话真是再合适不过了。这些建议特别有启发、也特别实用，我打算再听一遍，自己也用起来。最后问一下，大家可以在哪里找到你、联系你？另外，听众们能帮你做点什么？"
+    },
+    {
+      "en": "Gibson Biddle (57:33):\nThat's a great question. Thank you. The first, I would say that Lenny has been a mentor for me in \"Ask Gib\" Product Newsletter. So, I reached out to him via a Twitter and asked him lots of stupid early questions, so he was incredibly helpful. So, probably the most important thing is to know that I write a newsletter every two weeks. That's the cadence I'm on now. Lenny knew me at the beginning when I was doing dailies. He's like, \"Dude, don't burn out.\" It's called Ask Gib. I've answered like 63 questions so far. I really have enjoyed it.",
+      "zh": "Gibson Biddle (57:33):\n这个问题问得好，谢谢。首先我要说，Lenny 一直是我做 \"Ask Gib\" 产品 newsletter 路上的导师。我当时通过 Twitter 联系他，问了一堆很蠢的入门问题，他帮了我大忙。所以最重要的一点大概是，让大家知道我每两周写一期 newsletter，这是我现在的节奏。Lenny 认识我的时候我还是日更，他就说：\"哥们儿，别把自己烧干了。\"它叫 Ask Gib，到目前为止我已经回答了大概 63 个问题。我真的很享受这件事。"
+    },
+    {
+      "en": "Gibson Biddle (58:04):\nSecond thing would be my baby website GibsonBiddle.com. I have the advantage of being the only Gibson Biddle on the internet. I'm sure you're the only Lenny, but nobody can spell your last name, right?",
+      "zh": "Gibson Biddle (58:04):\n第二是我的小网站 GibsonBiddle.com。我有个优势：整个互联网上只有我一个 Gibson Biddle。我相信 Lenny 也只有你一个，但没人拼得出你的姓，对吧？"
+    },
+    {
+      "en": "Gibson Biddle (58:15):\nYeah, and then the third, how can people be useful? I'm a feedback freak, so you'll notice at the end of every talk I do, every essay, whether you find me on Medium, or Ask Gib, wherever, there's a link to give me feedback. And it's always the same question: On a scale of zero to 10, where zero sucks, 10 is excellent, how likely would you be to recommend this to a friend?",
+      "zh": "Gibson Biddle (58:15):\n对，然后第三点，大家能帮我什么？我是个反馈狂。你会注意到，我做的每一场演讲、写的每一篇文章结尾——不管是在 Medium 上还是在 Ask Gib，随便哪儿——都有一个给我反馈的链接。而且问题永远是同一个：从 0 到 10 打分，0 分是烂透了，10 分是棒极了，你有多大可能把这个推荐给朋友？"
+    },
+    {
+      "en": "Gibson Biddle (58:38):\nThat has been incredibly helpful to me, and that's how I've learned to slowly get better at everything I do. The insight I get each day from folks is amazing. And I'll ask one follow up: but what'd you like, and what could be better? And it's just been incredibly helpful. So, don't ignore that link at the end. Don't treat it like United Airlines asking how is your flight? This is important, damn it! And your feedback is incredibly helpful to me, so thank you.",
+      "zh": "Gibson Biddle (58:38):\n这对我帮助极大，我就是靠这个，慢慢把自己做的每件事都做得更好一点。每天从大家那里得到的洞察都很惊人。我还会追问一句：你喜欢哪些地方？哪些地方可以更好？这真的帮了我太多。所以，别忽略结尾那个链接。别把它当成美联航问你\"本次航班体验如何\"那种敷衍。这事儿很重要，真的！你的反馈对我极其有用，谢谢你。"
+    },
+    {
+      "en": "Lenny (59:04):\nI'm going to go answer some of your surveys now. Thank you so much for doing this. I learned a ton, and I really appreciate your time.",
+      "zh": "Lenny (59:04):\n我现在就去填几份你的问卷。非常感谢你来聊这一期，我学到了特别多，也很感谢你抽出时间。"
+    },
+    {
+      "en": "Gibson Biddle (59:10):\nThat was great fun, Lenny, and thanks a ton for your help with my Ask Gib newsletter, as well.",
+      "zh": "Gibson Biddle (59:10):\n聊得特别开心，Lenny。也非常感谢你在我 Ask Gib newsletter 上给我的帮助。"
+    },
+    {
+      "en": "Lenny (59:15):\nForever and Ever.",
+      "zh": "Lenny (59:15):\n永远随时效劳。"
+    },
+    {
+      "en": "Gibson Biddle (59:16):\nOkay, cool. I'll hold you to that.",
+      "zh": "Gibson Biddle (59:16):\n好，那我可记住你这句话了。"
+    },
+    {
+      "en": "Lenny (59:19):\nThat was awesome. Thank you for listening. If you enjoyed the chat, don't forget to subscribe to the podcast. You could also learn more at LennysPodcast.com. I'll see you in the next episode.",
+      "zh": "Lenny (59:19):\n今天聊得太棒了。感谢收听。如果你喜欢这期对话，别忘了订阅这个播客。你也可以在 LennysPodcast.com 上了解更多。我们下期再见。"
+    }
+  ]
+}
