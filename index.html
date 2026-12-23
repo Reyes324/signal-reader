@@ -199,7 +199,9 @@ html[data-theme="dark"] ::selection{background:rgba(255,255,255,.2);}
 .md-table tr:last-child td{border-bottom:none;}
 .media-card{margin:.5em 0;border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden;}
 .media-card video{display:block;width:100%;height:auto;max-height:460px;background:#000;}
+.media-card img{display:block;width:100%;height:auto;background:var(--surface2);}
 .media-cap{padding:9px 13px;font-size:12.5px;line-height:1.55;color:var(--sub);border-top:1px solid var(--line);background:var(--surface2);}
+.md-quote{margin:.35em 0;padding:11px 15px;border-left:3px solid var(--ink);background:var(--surface2);border-radius:0 10px 10px 0;font-size:.94em;line-height:1.7;color:var(--ink);}
 .speaker{font-weight:700;color:var(--ink);}
 .article-end{text-align:center;color:var(--faint);font-size:12px;margin-top:40px;letter-spacing:.3em;}
 
@@ -700,12 +702,24 @@ function renderBlockMD(text,isEn){
       +'<pre class="code-pre"><code>'+esc(cm[2])+'</code></pre>'
     +'</div>';
   }
+  var im=t.match(/^!\[([^\]]*)\]\(((?:\/|https?:\/\/)[^\s)]+)\)$/);
+  if(im){
+    var cap=im[1].trim();
+    return '<figure class="media-card">'
+      +'<img src="'+esc(im[2])+'" alt="'+esc(cap)+'" loading="lazy">'
+      +(cap?'<figcaption class="media-cap">'+esc(cap)+'</figcaption>':'')
+    +'</figure>';
+  }
   var vm=t.match(/^\[(?:视频|Video)[:：]\s*([\s\S]+?)\]\((https:\/\/[^\s)]+\.mp4)\)$/i);
   if(vm){
     return '<figure class="media-card">'
       +'<video src="'+esc(vm[2])+'" controls playsinline muted loop preload="metadata"></video>'
       +'<figcaption class="media-cap">'+esc(vm[1].trim())+'</figcaption>'
     +'</figure>';
+  }
+  if(/^>\s+/.test(t)){
+    var qt=t.split("\n").map(function(l){return l.replace(/^>\s?/,"");}).join("\n");
+    return '<blockquote class="md-quote">'+inlineMD(qt)+'</blockquote>';
   }
   var lines=t.split("\n");
   if(lines.length>=2 && lines[0].trim().charAt(0)==="|" && /^\|[\s:|\-]+\|$/.test(lines[1].trim())){
